@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,1125,19867248,5.66,61.4,14.1,https://bagelshopatlas.com/stats/
+NJ,New Jersey,773,9500851,8.14,65.1,16.3,https://bagelshopatlas.com/stats/
+CA,California,661,39431263,1.68,65.8,33.7,https://bagelshopatlas.com/stats/
+FL,Florida,476,23372215,2.04,57.4,31.3,https://bagelshopatlas.com/stats/
+TX,Texas,295,31290831,0.94,46.1,33.6,https://bagelshopatlas.com/stats/
+PA,Pennsylvania,272,13078751,2.08,73.2,24.6,https://bagelshopatlas.com/stats/
+IL,Illinois,170,12710158,1.34,61.8,24.1,https://bagelshopatlas.com/stats/
+MA,Massachusetts,170,7136171,2.38,77.1,29.4,https://bagelshopatlas.com/stats/
+NC,North Carolina,162,11046024,1.47,63.6,27.8,https://bagelshopatlas.com/stats/
+CO,Colorado,143,5957493,2.4,45.5,49.7,https://bagelshopatlas.com/stats/
+MI,Michigan,135,10140459,1.33,57.0,20.0,https://bagelshopatlas.com/stats/
+VA,Virginia,126,8811195,1.43,61.9,23.0,https://bagelshopatlas.com/stats/
+OH,Ohio,119,11883304,1.0,67.2,31.9,https://bagelshopatlas.com/stats/
+GA,Georgia,112,11180878,1.0,56.2,41.1,https://bagelshopatlas.com/stats/
+CT,Connecticut,109,3675069,2.97,76.1,32.1,https://bagelshopatlas.com/stats/
+MD,Maryland,109,6263220,1.74,64.2,19.3,https://bagelshopatlas.com/stats/
+AZ,Arizona,107,7582384,1.41,44.9,57.0,https://bagelshopatlas.com/stats/
+WA,Washington,80,7958180,1.01,66.2,32.5,https://bagelshopatlas.com/stats/
+OR,Oregon,73,4272371,1.71,63.0,23.3,https://bagelshopatlas.com/stats/
+MN,Minnesota,72,5793151,1.24,65.3,37.5,https://bagelshopatlas.com/stats/
+SC,South Carolina,64,5478831,1.17,70.3,21.9,https://bagelshopatlas.com/stats/
+TN,Tennessee,64,7227750,0.89,51.6,28.1,https://bagelshopatlas.com/stats/
+WI,Wisconsin,54,5960975,0.91,51.9,35.2,https://bagelshopatlas.com/stats/
+UT,Utah,51,3503613,1.46,39.2,58.8,https://bagelshopatlas.com/stats/
+IN,Indiana,49,6924275,0.71,63.3,22.4,https://bagelshopatlas.com/stats/
+MO,Missouri,48,6245466,0.77,52.1,31.2,https://bagelshopatlas.com/stats/
+NV,Nevada,47,3267467,1.44,38.3,44.7,https://bagelshopatlas.com/stats/
+NH,New Hampshire,35,1409032,2.48,65.7,25.7,https://bagelshopatlas.com/stats/
+OK,Oklahoma,35,4095393,0.85,65.7,40.0,https://bagelshopatlas.com/stats/
+KY,Kentucky,34,4588372,0.74,58.8,29.4,https://bagelshopatlas.com/stats/
+VT,Vermont,33,648493,5.09,75.8,27.3,https://bagelshopatlas.com/stats/
+ME,Maine,31,1405012,2.21,77.4,22.6,https://bagelshopatlas.com/stats/
+AL,Alabama,30,5157699,0.58,66.7,40.0,https://bagelshopatlas.com/stats/
+AR,Arkansas,28,3088354,0.91,64.3,14.3,https://bagelshopatlas.com/stats/
+NM,New Mexico,27,2130256,1.27,25.9,44.4,https://bagelshopatlas.com/stats/
+DC,District of Columbia,24,702250,3.42,54.2,20.8,https://bagelshopatlas.com/stats/
+LA,Louisiana,24,4597740,0.52,62.5,8.3,https://bagelshopatlas.com/stats/
+DE,Delaware,23,1051917,2.19,78.3,26.1,https://bagelshopatlas.com/stats/
+ID,Idaho,22,2001619,1.1,63.6,40.9,https://bagelshopatlas.com/stats/
+RI,Rhode Island,22,1112308,1.98,77.3,40.9,https://bagelshopatlas.com/stats/
+IA,Iowa,21,3241488,0.65,71.4,42.9,https://bagelshopatlas.com/stats/
+KS,Kansas,19,2970606,0.64,57.9,47.4,https://bagelshopatlas.com/stats/
+NE,Nebraska,16,2005465,0.8,81.2,50.0,https://bagelshopatlas.com/stats/
+SD,South Dakota,16,924669,1.73,50.0,31.2,https://bagelshopatlas.com/stats/
+MS,Mississippi,15,2943045,0.51,33.3,6.7,https://bagelshopatlas.com/stats/
+MT,Montana,15,1137233,1.32,60.0,26.7,https://bagelshopatlas.com/stats/
+WY,Wyoming,11,587618,1.87,72.7,0.0,https://bagelshopatlas.com/stats/
+AK,Alaska,10,740133,1.35,60.0,10.0,https://bagelshopatlas.com/stats/
+HI,Hawaii,10,1446146,0.69,40.0,20.0,https://bagelshopatlas.com/stats/
+ND,North Dakota,6,796568,0.75,50.0,0.0,https://bagelshopatlas.com/stats/
+WV,West Virginia,3,1769979,0.17,66.7,33.3,https://bagelshopatlas.com/stats/

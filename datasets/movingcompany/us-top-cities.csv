@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,155,https://movingcompanyatlas.com/texas/houston/,https://movingcompanyatlas.com/stats/
+2,New York,NY,New York,142,https://movingcompanyatlas.com/new-york/new-york/,https://movingcompanyatlas.com/stats/
+3,Dallas,TX,Texas,120,https://movingcompanyatlas.com/texas/dallas/,https://movingcompanyatlas.com/stats/
+4,Los Angeles,CA,California,112,https://movingcompanyatlas.com/california/los-angeles/,https://movingcompanyatlas.com/stats/
+5,Brooklyn,NY,New York,110,https://movingcompanyatlas.com/new-york/brooklyn/,https://movingcompanyatlas.com/stats/
+6,San Diego,CA,California,96,https://movingcompanyatlas.com/california/san-diego/,https://movingcompanyatlas.com/stats/
+7,Phoenix,AZ,Arizona,94,https://movingcompanyatlas.com/arizona/phoenix/,https://movingcompanyatlas.com/stats/
+8,Chicago,IL,Illinois,92,https://movingcompanyatlas.com/illinois/chicago/,https://movingcompanyatlas.com/stats/
+9,Miami,FL,Florida,85,https://movingcompanyatlas.com/florida/miami/,https://movingcompanyatlas.com/stats/
+10,Atlanta,GA,Georgia,83,https://movingcompanyatlas.com/georgia/atlanta/,https://movingcompanyatlas.com/stats/
+11,Denver,CO,Colorado,78,https://movingcompanyatlas.com/colorado/denver/,https://movingcompanyatlas.com/stats/
+12,Tampa,FL,Florida,75,https://movingcompanyatlas.com/florida/tampa/,https://movingcompanyatlas.com/stats/
+13,San Francisco,CA,California,68,https://movingcompanyatlas.com/california/san-francisco/,https://movingcompanyatlas.com/stats/
+14,Austin,TX,Texas,66,https://movingcompanyatlas.com/texas/austin/,https://movingcompanyatlas.com/stats/
+15,Charlotte,NC,North Carolina,66,https://movingcompanyatlas.com/north-carolina/charlotte/,https://movingcompanyatlas.com/stats/
+16,Las Vegas,NV,Nevada,65,https://movingcompanyatlas.com/nevada/las-vegas/,https://movingcompanyatlas.com/stats/
+17,San Antonio,TX,Texas,63,https://movingcompanyatlas.com/texas/san-antonio/,https://movingcompanyatlas.com/stats/
+18,Orlando,FL,Florida,58,https://movingcompanyatlas.com/florida/orlando/,https://movingcompanyatlas.com/stats/
+19,Seattle,WA,Washington,54,https://movingcompanyatlas.com/washington/seattle/,https://movingcompanyatlas.com/stats/
+20,Fort Lauderdale,FL,Florida,48,https://movingcompanyatlas.com/florida/fort-lauderdale/,https://movingcompanyatlas.com/stats/
+21,Jacksonville,FL,Florida,47,https://movingcompanyatlas.com/florida/jacksonville/,https://movingcompanyatlas.com/stats/
+22,San Jose,CA,California,45,https://movingcompanyatlas.com/california/san-jose/,https://movingcompanyatlas.com/stats/
+23,Indianapolis,IN,Indiana,40,https://movingcompanyatlas.com/indiana/indianapolis/,https://movingcompanyatlas.com/stats/
+24,Portland,OR,Oregon,40,https://movingcompanyatlas.com/oregon/portland/,https://movingcompanyatlas.com/stats/
+25,Pompano Beach,FL,Florida,36,https://movingcompanyatlas.com/florida/pompano-beach/,https://movingcompanyatlas.com/stats/
+26,Fort Worth,TX,Texas,35,https://movingcompanyatlas.com/texas/fort-worth/,https://movingcompanyatlas.com/stats/
+27,Bronx,NY,New York,34,https://movingcompanyatlas.com/new-york/bronx/,https://movingcompanyatlas.com/stats/
+28,Baltimore,MD,Maryland,33,https://movingcompanyatlas.com/maryland/baltimore/,https://movingcompanyatlas.com/stats/
+29,Raleigh,NC,North Carolina,33,https://movingcompanyatlas.com/north-carolina/raleigh/,https://movingcompanyatlas.com/stats/
+30,Tucson,AZ,Arizona,33,https://movingcompanyatlas.com/arizona/tucson/,https://movingcompanyatlas.com/stats/
+31,Boca Raton,FL,Florida,32,https://movingcompanyatlas.com/florida/boca-raton/,https://movingcompanyatlas.com/stats/
+32,Sarasota,FL,Florida,31,https://movingcompanyatlas.com/florida/sarasota/,https://movingcompanyatlas.com/stats/
+33,Colorado Springs,CO,Colorado,29,https://movingcompanyatlas.com/colorado/colorado-springs/,https://movingcompanyatlas.com/stats/
+34,Minneapolis,MN,Minnesota,28,https://movingcompanyatlas.com/minnesota/minneapolis/,https://movingcompanyatlas.com/stats/
+35,Sacramento,CA,California,28,https://movingcompanyatlas.com/california/sacramento/,https://movingcompanyatlas.com/stats/
+36,Columbus,OH,Ohio,27,https://movingcompanyatlas.com/ohio/columbus/,https://movingcompanyatlas.com/stats/
+37,Rockville,MD,Maryland,27,https://movingcompanyatlas.com/maryland/rockville/,https://movingcompanyatlas.com/stats/
+38,South San Francisco,CA,California,27,https://movingcompanyatlas.com/california/south-san-francisco/,https://movingcompanyatlas.com/stats/
+39,Sterling,VA,Virginia,27,https://movingcompanyatlas.com/virginia/sterling/,https://movingcompanyatlas.com/stats/
+40,West Palm Beach,FL,Florida,27,https://movingcompanyatlas.com/florida/west-palm-beach/,https://movingcompanyatlas.com/stats/
+41,Cleveland,OH,Ohio,26,https://movingcompanyatlas.com/ohio/cleveland/,https://movingcompanyatlas.com/stats/
+42,Boston,MA,Massachusetts,25,https://movingcompanyatlas.com/massachusetts/boston/,https://movingcompanyatlas.com/stats/
+43,Oklahoma City,OK,Oklahoma,25,https://movingcompanyatlas.com/oklahoma/oklahoma-city/,https://movingcompanyatlas.com/stats/
+44,Cincinnati,OH,Ohio,24,https://movingcompanyatlas.com/ohio/cincinnati/,https://movingcompanyatlas.com/stats/
+45,Hallandale Beach,FL,Florida,24,https://movingcompanyatlas.com/florida/hallandale-beach/,https://movingcompanyatlas.com/stats/
+46,Louisville,KY,Kentucky,24,https://movingcompanyatlas.com/kentucky/louisville/,https://movingcompanyatlas.com/stats/
+47,Naples,FL,Florida,24,https://movingcompanyatlas.com/florida/naples/,https://movingcompanyatlas.com/stats/
+48,Omaha,NE,Nebraska,24,https://movingcompanyatlas.com/nebraska/omaha/,https://movingcompanyatlas.com/stats/
+49,Philadelphia,PA,Pennsylvania,24,https://movingcompanyatlas.com/pennsylvania/philadelphia/,https://movingcompanyatlas.com/stats/
+50,Richmond,VA,Virginia,24,https://movingcompanyatlas.com/virginia/richmond/,https://movingcompanyatlas.com/stats/
+51,Memphis,TN,Tennessee,23,https://movingcompanyatlas.com/tennessee/memphis/,https://movingcompanyatlas.com/stats/
+52,Nashville,TN,Tennessee,23,https://movingcompanyatlas.com/tennessee/nashville/,https://movingcompanyatlas.com/stats/
+53,North Hollywood,CA,California,23,https://movingcompanyatlas.com/california/north-hollywood/,https://movingcompanyatlas.com/stats/
+54,Saint Louis,MO,Missouri,23,https://movingcompanyatlas.com/missouri/saint-louis/,https://movingcompanyatlas.com/stats/
+55,Hollywood,FL,Florida,22,https://movingcompanyatlas.com/florida/hollywood/,https://movingcompanyatlas.com/stats/
+56,Mesa,AZ,Arizona,22,https://movingcompanyatlas.com/arizona/mesa/,https://movingcompanyatlas.com/stats/
+57,Alexandria,VA,Virginia,21,https://movingcompanyatlas.com/virginia/alexandria/,https://movingcompanyatlas.com/stats/
+58,Hayward,CA,California,21,https://movingcompanyatlas.com/california/hayward/,https://movingcompanyatlas.com/stats/
+59,Scottsdale,AZ,Arizona,21,https://movingcompanyatlas.com/arizona/scottsdale/,https://movingcompanyatlas.com/stats/
+60,Fort Myers,FL,Florida,20,https://movingcompanyatlas.com/florida/fort-myers/,https://movingcompanyatlas.com/stats/
+61,Jersey City,NJ,New Jersey,20,https://movingcompanyatlas.com/new-jersey/jersey-city/,https://movingcompanyatlas.com/stats/
+62,Long Island City,NY,New York,20,https://movingcompanyatlas.com/new-york/long-island-city/,https://movingcompanyatlas.com/stats/
+63,Milwaukee,WI,Wisconsin,20,https://movingcompanyatlas.com/wisconsin/milwaukee/,https://movingcompanyatlas.com/stats/
+64,Clearwater,FL,Florida,19,https://movingcompanyatlas.com/florida/clearwater/,https://movingcompanyatlas.com/stats/
+65,El Paso,TX,Texas,19,https://movingcompanyatlas.com/texas/el-paso/,https://movingcompanyatlas.com/stats/
+66,Fayetteville,NC,North Carolina,19,https://movingcompanyatlas.com/north-carolina/fayetteville/,https://movingcompanyatlas.com/stats/
+67,Fremont,CA,California,19,https://movingcompanyatlas.com/california/fremont/,https://movingcompanyatlas.com/stats/
+68,Kansas City,MO,Missouri,19,https://movingcompanyatlas.com/missouri/kansas-city/,https://movingcompanyatlas.com/stats/
+69,Plano,TX,Texas,19,https://movingcompanyatlas.com/texas/plano/,https://movingcompanyatlas.com/stats/
+70,Salt Lake City,UT,Utah,19,https://movingcompanyatlas.com/utah/salt-lake-city/,https://movingcompanyatlas.com/stats/
+71,Delray Beach,FL,Florida,18,https://movingcompanyatlas.com/florida/delray-beach/,https://movingcompanyatlas.com/stats/
+72,Gaithersburg,MD,Maryland,18,https://movingcompanyatlas.com/maryland/gaithersburg/,https://movingcompanyatlas.com/stats/
+73,Norcross,GA,Georgia,18,https://movingcompanyatlas.com/georgia/norcross/,https://movingcompanyatlas.com/stats/
+74,Tulsa,OK,Oklahoma,18,https://movingcompanyatlas.com/oklahoma/tulsa/,https://movingcompanyatlas.com/stats/
+75,Virginia Beach,VA,Virginia,18,https://movingcompanyatlas.com/virginia/virginia-beach/,https://movingcompanyatlas.com/stats/
+76,Arlington,TX,Texas,17,https://movingcompanyatlas.com/texas/arlington/,https://movingcompanyatlas.com/stats/
+77,Fairfax,VA,Virginia,17,https://movingcompanyatlas.com/virginia/fairfax/,https://movingcompanyatlas.com/stats/
+78,Frisco,TX,Texas,17,https://movingcompanyatlas.com/texas/frisco/,https://movingcompanyatlas.com/stats/
+79,Irvine,CA,California,16,https://movingcompanyatlas.com/california/irvine/,https://movingcompanyatlas.com/stats/
+80,Katy,TX,Texas,16,https://movingcompanyatlas.com/texas/katy/,https://movingcompanyatlas.com/stats/
+81,Kent,WA,Washington,16,https://movingcompanyatlas.com/washington/kent/,https://movingcompanyatlas.com/stats/
+82,Tempe,AZ,Arizona,16,https://movingcompanyatlas.com/arizona/tempe/,https://movingcompanyatlas.com/stats/
+83,Washington,DC,District of Columbia,16,https://movingcompanyatlas.com/district-of-columbia/washington/,https://movingcompanyatlas.com/stats/
+84,Aurora,CO,Colorado,15,https://movingcompanyatlas.com/colorado/aurora/,https://movingcompanyatlas.com/stats/
+85,Boise,ID,Idaho,15,https://movingcompanyatlas.com/idaho/boise/,https://movingcompanyatlas.com/stats/
+86,Boynton Beach,FL,Florida,15,https://movingcompanyatlas.com/florida/boynton-beach/,https://movingcompanyatlas.com/stats/
+87,Columbus,GA,Georgia,15,https://movingcompanyatlas.com/georgia/columbus/,https://movingcompanyatlas.com/stats/
+88,Detroit,MI,Michigan,15,https://movingcompanyatlas.com/michigan/detroit/,https://movingcompanyatlas.com/stats/
+89,Hackensack,NJ,New Jersey,15,https://movingcompanyatlas.com/new-jersey/hackensack/,https://movingcompanyatlas.com/stats/
+90,Honolulu,HI,Hawaii,15,https://movingcompanyatlas.com/hawaii/honolulu/,https://movingcompanyatlas.com/stats/
+91,Huntsville,AL,Alabama,15,https://movingcompanyatlas.com/alabama/huntsville/,https://movingcompanyatlas.com/stats/
+92,Lexington,KY,Kentucky,15,https://movingcompanyatlas.com/kentucky/lexington/,https://movingcompanyatlas.com/stats/
+93,Madison,WI,Wisconsin,15,https://movingcompanyatlas.com/wisconsin/madison/,https://movingcompanyatlas.com/stats/
+94,Marietta,GA,Georgia,15,https://movingcompanyatlas.com/georgia/marietta/,https://movingcompanyatlas.com/stats/
+95,Medley,FL,Florida,15,https://movingcompanyatlas.com/florida/medley/,https://movingcompanyatlas.com/stats/
+96,Van Nuys,CA,California,15,https://movingcompanyatlas.com/california/van-nuys/,https://movingcompanyatlas.com/stats/
+97,Woodbridge,VA,Virginia,15,https://movingcompanyatlas.com/virginia/woodbridge/,https://movingcompanyatlas.com/stats/
+98,Birmingham,AL,Alabama,14,https://movingcompanyatlas.com/alabama/birmingham/,https://movingcompanyatlas.com/stats/
+99,Carrollton,TX,Texas,14,https://movingcompanyatlas.com/texas/carrollton/,https://movingcompanyatlas.com/stats/
+100,Davie,FL,Florida,14,https://movingcompanyatlas.com/florida/davie/,https://movingcompanyatlas.com/stats/
+101,Fort Collins,CO,Colorado,14,https://movingcompanyatlas.com/colorado/fort-collins/,https://movingcompanyatlas.com/stats/
+102,Greensboro,NC,North Carolina,14,https://movingcompanyatlas.com/north-carolina/greensboro/,https://movingcompanyatlas.com/stats/
+103,Long Beach,CA,California,14,https://movingcompanyatlas.com/california/long-beach/,https://movingcompanyatlas.com/stats/
+104,Manassas,VA,Virginia,14,https://movingcompanyatlas.com/virginia/manassas/,https://movingcompanyatlas.com/stats/
+105,Melbourne,FL,Florida,14,https://movingcompanyatlas.com/florida/melbourne/,https://movingcompanyatlas.com/stats/
+106,Myrtle Beach,SC,South Carolina,14,https://movingcompanyatlas.com/south-carolina/myrtle-beach/,https://movingcompanyatlas.com/stats/
+107,Round Rock,TX,Texas,14,https://movingcompanyatlas.com/texas/round-rock/,https://movingcompanyatlas.com/stats/
+108,Chandler,AZ,Arizona,13,https://movingcompanyatlas.com/arizona/chandler/,https://movingcompanyatlas.com/stats/
+109,Chattanooga,TN,Tennessee,13,https://movingcompanyatlas.com/tennessee/chattanooga/,https://movingcompanyatlas.com/stats/
+110,Huntington Beach,CA,California,13,https://movingcompanyatlas.com/california/huntington-beach/,https://movingcompanyatlas.com/stats/
+111,Lubbock,TX,Texas,13,https://movingcompanyatlas.com/texas/lubbock/,https://movingcompanyatlas.com/stats/
+112,North Charleston,SC,South Carolina,13,https://movingcompanyatlas.com/south-carolina/north-charleston/,https://movingcompanyatlas.com/stats/
+113,Saint Paul,MN,Minnesota,13,https://movingcompanyatlas.com/minnesota/saint-paul/,https://movingcompanyatlas.com/stats/
+114,Salinas,CA,California,13,https://movingcompanyatlas.com/california/salinas/,https://movingcompanyatlas.com/stats/
+115,Santa Ana,CA,California,13,https://movingcompanyatlas.com/california/santa-ana/,https://movingcompanyatlas.com/stats/
+116,Staten Island,NY,New York,13,https://movingcompanyatlas.com/new-york/staten-island/,https://movingcompanyatlas.com/stats/
+117,Albuquerque,NM,New Mexico,12,https://movingcompanyatlas.com/new-mexico/albuquerque/,https://movingcompanyatlas.com/stats/
+118,Amarillo,TX,Texas,12,https://movingcompanyatlas.com/texas/amarillo/,https://movingcompanyatlas.com/stats/
+119,Baton Rouge,LA,Louisiana,12,https://movingcompanyatlas.com/louisiana/baton-rouge/,https://movingcompanyatlas.com/stats/
+120,Deerfield Beach,FL,Florida,12,https://movingcompanyatlas.com/florida/deerfield-beach/,https://movingcompanyatlas.com/stats/
+121,Gardena,CA,California,12,https://movingcompanyatlas.com/california/gardena/,https://movingcompanyatlas.com/stats/
+122,Grand Rapids,MI,Michigan,12,https://movingcompanyatlas.com/michigan/grand-rapids/,https://movingcompanyatlas.com/stats/
+123,Irving,TX,Texas,12,https://movingcompanyatlas.com/texas/irving/,https://movingcompanyatlas.com/stats/
+124,Lansing,MI,Michigan,12,https://movingcompanyatlas.com/michigan/lansing/,https://movingcompanyatlas.com/stats/
+125,Oakland,CA,California,12,https://movingcompanyatlas.com/california/oakland/,https://movingcompanyatlas.com/stats/
+126,Pittsburgh,PA,Pennsylvania,12,https://movingcompanyatlas.com/pennsylvania/pittsburgh/,https://movingcompanyatlas.com/stats/
+127,Roanoke,VA,Virginia,12,https://movingcompanyatlas.com/virginia/roanoke/,https://movingcompanyatlas.com/stats/
+128,San Leandro,CA,California,12,https://movingcompanyatlas.com/california/san-leandro/,https://movingcompanyatlas.com/stats/
+129,Tallahassee,FL,Florida,12,https://movingcompanyatlas.com/florida/tallahassee/,https://movingcompanyatlas.com/stats/
+130,Wichita,KS,Kansas,12,https://movingcompanyatlas.com/kansas/wichita/,https://movingcompanyatlas.com/stats/
+131,Anaheim,CA,California,11,https://movingcompanyatlas.com/california/anaheim/,https://movingcompanyatlas.com/stats/
+132,Augusta,GA,Georgia,11,https://movingcompanyatlas.com/georgia/augusta/,https://movingcompanyatlas.com/stats/
+133,Beltsville,MD,Maryland,11,https://movingcompanyatlas.com/maryland/beltsville/,https://movingcompanyatlas.com/stats/
+134,Durham,NC,North Carolina,11,https://movingcompanyatlas.com/north-carolina/durham/,https://movingcompanyatlas.com/stats/
+135,Elk Grove Village,IL,Illinois,11,https://movingcompanyatlas.com/illinois/elk-grove-village/,https://movingcompanyatlas.com/stats/
+136,Farmers Branch,TX,Texas,11,https://movingcompanyatlas.com/texas/farmers-branch/,https://movingcompanyatlas.com/stats/
+137,Fort Wayne,IN,Indiana,11,https://movingcompanyatlas.com/indiana/fort-wayne/,https://movingcompanyatlas.com/stats/
+138,Gainesville,FL,Florida,11,https://movingcompanyatlas.com/florida/gainesville/,https://movingcompanyatlas.com/stats/
+139,Glendale,AZ,Arizona,11,https://movingcompanyatlas.com/arizona/glendale/,https://movingcompanyatlas.com/stats/
+140,Hyattsville,MD,Maryland,11,https://movingcompanyatlas.com/maryland/hyattsville/,https://movingcompanyatlas.com/stats/
+141,Norfolk,VA,Virginia,11,https://movingcompanyatlas.com/virginia/norfolk/,https://movingcompanyatlas.com/stats/
+142,North Las Vegas,NV,Nevada,11,https://movingcompanyatlas.com/nevada/north-las-vegas/,https://movingcompanyatlas.com/stats/
+143,Owings Mills,MD,Maryland,11,https://movingcompanyatlas.com/maryland/owings-mills/,https://movingcompanyatlas.com/stats/
+144,Pensacola,FL,Florida,11,https://movingcompanyatlas.com/florida/pensacola/,https://movingcompanyatlas.com/stats/
+145,Rochester,NY,New York,11,https://movingcompanyatlas.com/new-york/rochester/,https://movingcompanyatlas.com/stats/
+146,Walnut Creek,CA,California,11,https://movingcompanyatlas.com/california/walnut-creek/,https://movingcompanyatlas.com/stats/
+147,Arlington,VA,Virginia,10,https://movingcompanyatlas.com/virginia/arlington/,https://movingcompanyatlas.com/stats/
+148,Canoga Park,CA,California,10,https://movingcompanyatlas.com/california/canoga-park/,https://movingcompanyatlas.com/stats/
+149,Charleston,SC,South Carolina,10,https://movingcompanyatlas.com/south-carolina/charleston/,https://movingcompanyatlas.com/stats/
+150,Chatsworth,CA,California,10,https://movingcompanyatlas.com/california/chatsworth/,https://movingcompanyatlas.com/stats/
+151,Clarksville,TN,Tennessee,10,https://movingcompanyatlas.com/tennessee/clarksville/,https://movingcompanyatlas.com/stats/
+152,Davenport,IA,Iowa,10,https://movingcompanyatlas.com/iowa/davenport/,https://movingcompanyatlas.com/stats/
+153,Des Moines,IA,Iowa,10,https://movingcompanyatlas.com/iowa/des-moines/,https://movingcompanyatlas.com/stats/
+154,Kapolei,HI,Hawaii,10,https://movingcompanyatlas.com/hawaii/kapolei/,https://movingcompanyatlas.com/stats/
+155,Knoxville,TN,Tennessee,10,https://movingcompanyatlas.com/tennessee/knoxville/,https://movingcompanyatlas.com/stats/
+156,Largo,FL,Florida,10,https://movingcompanyatlas.com/florida/largo/,https://movingcompanyatlas.com/stats/
+157,Lawrenceville,GA,Georgia,10,https://movingcompanyatlas.com/georgia/lawrenceville/,https://movingcompanyatlas.com/stats/
+158,Lawton,OK,Oklahoma,10,https://movingcompanyatlas.com/oklahoma/lawton/,https://movingcompanyatlas.com/stats/
+159,Lincoln,NE,Nebraska,10,https://movingcompanyatlas.com/nebraska/lincoln/,https://movingcompanyatlas.com/stats/
+160,Macon,GA,Georgia,10,https://movingcompanyatlas.com/georgia/macon/,https://movingcompanyatlas.com/stats/
+161,New Orleans,LA,Louisiana,10,https://movingcompanyatlas.com/louisiana/new-orleans/,https://movingcompanyatlas.com/stats/
+162,Pembroke Pines,FL,Florida,10,https://movingcompanyatlas.com/florida/pembroke-pines/,https://movingcompanyatlas.com/stats/
+163,Savannah,GA,Georgia,10,https://movingcompanyatlas.com/georgia/savannah/,https://movingcompanyatlas.com/stats/
+164,St Petersburg,FL,Florida,10,https://movingcompanyatlas.com/florida/st-petersburg/,https://movingcompanyatlas.com/stats/
+165,Tacoma,WA,Washington,10,https://movingcompanyatlas.com/washington/tacoma/,https://movingcompanyatlas.com/stats/
+166,Temecula,CA,California,10,https://movingcompanyatlas.com/california/temecula/,https://movingcompanyatlas.com/stats/
+167,Toledo,OH,Ohio,10,https://movingcompanyatlas.com/ohio/toledo/,https://movingcompanyatlas.com/stats/
+168,Wilmington,NC,North Carolina,10,https://movingcompanyatlas.com/north-carolina/wilmington/,https://movingcompanyatlas.com/stats/
+169,Yonkers,NY,New York,10,https://movingcompanyatlas.com/new-york/yonkers/,https://movingcompanyatlas.com/stats/
+170,Alpharetta,GA,Georgia,9,https://movingcompanyatlas.com/georgia/alpharetta/,https://movingcompanyatlas.com/stats/
+171,Anchorage,AK,Alaska,9,https://movingcompanyatlas.com/alaska/anchorage/,https://movingcompanyatlas.com/stats/
+172,Bradenton,FL,Florida,9,https://movingcompanyatlas.com/florida/bradenton/,https://movingcompanyatlas.com/stats/
+173,Buffalo,NY,New York,9,https://movingcompanyatlas.com/new-york/buffalo/,https://movingcompanyatlas.com/stats/
+174,Columbia,SC,South Carolina,9,https://movingcompanyatlas.com/south-carolina/columbia/,https://movingcompanyatlas.com/stats/
+175,Commerce City,CO,Colorado,9,https://movingcompanyatlas.com/colorado/commerce-city/,https://movingcompanyatlas.com/stats/
+176,Dayton,OH,Ohio,9,https://movingcompanyatlas.com/ohio/dayton/,https://movingcompanyatlas.com/stats/
+177,Doral,FL,Florida,9,https://movingcompanyatlas.com/florida/doral/,https://movingcompanyatlas.com/stats/
+178,Fort Pierce,FL,Florida,9,https://movingcompanyatlas.com/florida/fort-pierce/,https://movingcompanyatlas.com/stats/
+179,Fort Walton Beach,FL,Florida,9,https://movingcompanyatlas.com/florida/fort-walton-beach/,https://movingcompanyatlas.com/stats/
+180,Garland,TX,Texas,9,https://movingcompanyatlas.com/texas/garland/,https://movingcompanyatlas.com/stats/
+181,Hialeah,FL,Florida,9,https://movingcompanyatlas.com/florida/hialeah/,https://movingcompanyatlas.com/stats/
+182,Jamaica,NY,New York,9,https://movingcompanyatlas.com/new-york/jamaica/,https://movingcompanyatlas.com/stats/
+183,Killeen,TX,Texas,9,https://movingcompanyatlas.com/texas/killeen/,https://movingcompanyatlas.com/stats/
+184,Lynnwood,WA,Washington,9,https://movingcompanyatlas.com/washington/lynnwood/,https://movingcompanyatlas.com/stats/
+185,McKinney,TX,Texas,9,https://movingcompanyatlas.com/texas/mckinney/,https://movingcompanyatlas.com/stats/
+186,Murfreesboro,TN,Tennessee,9,https://movingcompanyatlas.com/tennessee/murfreesboro/,https://movingcompanyatlas.com/stats/
+187,Murrieta,CA,California,9,https://movingcompanyatlas.com/california/murrieta/,https://movingcompanyatlas.com/stats/
+188,Newport Beach,CA,California,9,https://movingcompanyatlas.com/california/newport-beach/,https://movingcompanyatlas.com/stats/
+189,Northridge,CA,California,9,https://movingcompanyatlas.com/california/northridge/,https://movingcompanyatlas.com/stats/
+190,Ocala,FL,Florida,9,https://movingcompanyatlas.com/florida/ocala/,https://movingcompanyatlas.com/stats/
+191,Orange,CA,California,9,https://movingcompanyatlas.com/california/orange/,https://movingcompanyatlas.com/stats/
+192,Paterson,NJ,New Jersey,9,https://movingcompanyatlas.com/new-jersey/paterson/,https://movingcompanyatlas.com/stats/
+193,Santa Clara,CA,California,9,https://movingcompanyatlas.com/california/santa-clara/,https://movingcompanyatlas.com/stats/
+194,Santa Rosa,CA,California,9,https://movingcompanyatlas.com/california/santa-rosa/,https://movingcompanyatlas.com/stats/
+195,Springfield,MO,Missouri,9,https://movingcompanyatlas.com/missouri/springfield/,https://movingcompanyatlas.com/stats/
+196,Stamford,CT,Connecticut,9,https://movingcompanyatlas.com/connecticut/stamford/,https://movingcompanyatlas.com/stats/
+197,Stoughton,MA,Massachusetts,9,https://movingcompanyatlas.com/massachusetts/stoughton/,https://movingcompanyatlas.com/stats/
+198,Sunrise,FL,Florida,9,https://movingcompanyatlas.com/florida/sunrise/,https://movingcompanyatlas.com/stats/
+199,Topeka,KS,Kansas,9,https://movingcompanyatlas.com/kansas/topeka/,https://movingcompanyatlas.com/stats/
+200,Vero Beach,FL,Florida,9,https://movingcompanyatlas.com/florida/vero-beach/,https://movingcompanyatlas.com/stats/
+201,Waco,TX,Texas,9,https://movingcompanyatlas.com/texas/waco/,https://movingcompanyatlas.com/stats/
+202,Ann Arbor,MI,Michigan,8,https://movingcompanyatlas.com/michigan/ann-arbor/,https://movingcompanyatlas.com/stats/
+203,Boulder,CO,Colorado,8,https://movingcompanyatlas.com/colorado/boulder/,https://movingcompanyatlas.com/stats/
+204,Charlottesville,VA,Virginia,8,https://movingcompanyatlas.com/virginia/charlottesville/,https://movingcompanyatlas.com/stats/
+205,Cheyenne,WY,Wyoming,8,https://movingcompanyatlas.com/wyoming/cheyenne/,https://movingcompanyatlas.com/stats/
+206,Coral Springs,FL,Florida,8,https://movingcompanyatlas.com/florida/coral-springs/,https://movingcompanyatlas.com/stats/
+207,Daytona Beach,FL,Florida,8,https://movingcompanyatlas.com/florida/daytona-beach/,https://movingcompanyatlas.com/stats/
+208,Dothan,AL,Alabama,8,https://movingcompanyatlas.com/alabama/dothan/,https://movingcompanyatlas.com/stats/
+209,Evansville,IN,Indiana,8,https://movingcompanyatlas.com/indiana/evansville/,https://movingcompanyatlas.com/stats/
+210,Frederick,MD,Maryland,8,https://movingcompanyatlas.com/maryland/frederick/,https://movingcompanyatlas.com/stats/
+211,Fresno,CA,California,8,https://movingcompanyatlas.com/california/fresno/,https://movingcompanyatlas.com/stats/
+212,Glendale,CA,California,8,https://movingcompanyatlas.com/california/glendale/,https://movingcompanyatlas.com/stats/
+213,Grand Prairie,TX,Texas,8,https://movingcompanyatlas.com/texas/grand-prairie/,https://movingcompanyatlas.com/stats/
+214,Henderson,NV,Nevada,8,https://movingcompanyatlas.com/nevada/henderson/,https://movingcompanyatlas.com/stats/
+215,Kissimmee,FL,Florida,8,https://movingcompanyatlas.com/florida/kissimmee/,https://movingcompanyatlas.com/stats/
+216,Lafayette,LA,Louisiana,8,https://movingcompanyatlas.com/louisiana/lafayette/,https://movingcompanyatlas.com/stats/
+217,Lakeland,FL,Florida,8,https://movingcompanyatlas.com/florida/lakeland/,https://movingcompanyatlas.com/stats/
+218,Littleton,CO,Colorado,8,https://movingcompanyatlas.com/colorado/littleton/,https://movingcompanyatlas.com/stats/
+219,North Miami Beach,FL,Florida,8,https://movingcompanyatlas.com/florida/north-miami-beach/,https://movingcompanyatlas.com/stats/
+220,Saint Petersburg,FL,Florida,8,https://movingcompanyatlas.com/florida/saint-petersburg/,https://movingcompanyatlas.com/stats/
+221,San Rafael,CA,California,8,https://movingcompanyatlas.com/california/san-rafael/,https://movingcompanyatlas.com/stats/
+222,Santa Barbara,CA,California,8,https://movingcompanyatlas.com/california/santa-barbara/,https://movingcompanyatlas.com/stats/
+223,Sugar Land,TX,Texas,8,https://movingcompanyatlas.com/texas/sugar-land/,https://movingcompanyatlas.com/stats/
+224,Sunnyvale,CA,California,8,https://movingcompanyatlas.com/california/sunnyvale/,https://movingcompanyatlas.com/stats/
+225,Torrance,CA,California,8,https://movingcompanyatlas.com/california/torrance/,https://movingcompanyatlas.com/stats/
+226,Winter Park,FL,Florida,8,https://movingcompanyatlas.com/florida/winter-park/,https://movingcompanyatlas.com/stats/
+227,Woodland Hills,CA,California,8,https://movingcompanyatlas.com/california/woodland-hills/,https://movingcompanyatlas.com/stats/
+228,Addison,IL,Illinois,7,https://movingcompanyatlas.com/illinois/addison/,https://movingcompanyatlas.com/stats/
+229,Albany,NY,New York,7,https://movingcompanyatlas.com/new-york/albany/,https://movingcompanyatlas.com/stats/
+230,Bakersfield,CA,California,7,https://movingcompanyatlas.com/california/bakersfield/,https://movingcompanyatlas.com/stats/
+231,Beaverton,OR,Oregon,7,https://movingcompanyatlas.com/oregon/beaverton/,https://movingcompanyatlas.com/stats/
+232,Billings,MT,Montana,7,https://movingcompanyatlas.com/montana/billings/,https://movingcompanyatlas.com/stats/
+233,Bozeman,MT,Montana,7,https://movingcompanyatlas.com/montana/bozeman/,https://movingcompanyatlas.com/stats/
+234,Broadview,IL,Illinois,7,https://movingcompanyatlas.com/illinois/broadview/,https://movingcompanyatlas.com/stats/
+235,Cocoa,FL,Florida,7,https://movingcompanyatlas.com/florida/cocoa/,https://movingcompanyatlas.com/stats/
+236,Corona,CA,California,7,https://movingcompanyatlas.com/california/corona/,https://movingcompanyatlas.com/stats/
+237,Costa Mesa,CA,California,7,https://movingcompanyatlas.com/california/costa-mesa/,https://movingcompanyatlas.com/stats/
+238,Duluth,GA,Georgia,7,https://movingcompanyatlas.com/georgia/duluth/,https://movingcompanyatlas.com/stats/
+239,El Cajon,CA,California,7,https://movingcompanyatlas.com/california/el-cajon/,https://movingcompanyatlas.com/stats/
+240,Everett,WA,Washington,7,https://movingcompanyatlas.com/washington/everett/,https://movingcompanyatlas.com/stats/
+241,Fairfield,NJ,New Jersey,7,https://movingcompanyatlas.com/new-jersey/fairfield/,https://movingcompanyatlas.com/stats/
+242,Garden Grove,CA,California,7,https://movingcompanyatlas.com/california/garden-grove/,https://movingcompanyatlas.com/stats/
+243,Gilbert,AZ,Arizona,7,https://movingcompanyatlas.com/arizona/gilbert/,https://movingcompanyatlas.com/stats/
+244,Great Falls,MT,Montana,7,https://movingcompanyatlas.com/montana/great-falls/,https://movingcompanyatlas.com/stats/
+245,Greenville,SC,South Carolina,7,https://movingcompanyatlas.com/south-carolina/greenville/,https://movingcompanyatlas.com/stats/
+246,Hampton,VA,Virginia,7,https://movingcompanyatlas.com/virginia/hampton/,https://movingcompanyatlas.com/stats/
+247,Jessup,MD,Maryland,7,https://movingcompanyatlas.com/maryland/jessup/,https://movingcompanyatlas.com/stats/
+248,Lake Worth,FL,Florida,7,https://movingcompanyatlas.com/florida/lake-worth/,https://movingcompanyatlas.com/stats/
+249,Laredo,TX,Texas,7,https://movingcompanyatlas.com/texas/laredo/,https://movingcompanyatlas.com/stats/
+250,Linden,NJ,New Jersey,7,https://movingcompanyatlas.com/new-jersey/linden/,https://movingcompanyatlas.com/stats/

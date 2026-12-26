@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3270,39431263,8.29,69.7,1.4,https://mediterraneanfoodatlas.com/stats/
+NY,New York,2356,19867248,11.86,63.6,0.9,https://mediterraneanfoodatlas.com/stats/
+FL,Florida,1519,23372215,6.5,64.3,0.7,https://mediterraneanfoodatlas.com/stats/
+TX,Texas,1442,31290831,4.61,66.8,1.1,https://mediterraneanfoodatlas.com/stats/
+NJ,New Jersey,925,9500851,9.74,64.6,1.0,https://mediterraneanfoodatlas.com/stats/
+IL,Illinois,895,12710158,7.04,66.6,1.6,https://mediterraneanfoodatlas.com/stats/
+MI,Michigan,829,10140459,8.18,64.5,1.7,https://mediterraneanfoodatlas.com/stats/
+PA,Pennsylvania,697,13078751,5.33,66.0,1.6,https://mediterraneanfoodatlas.com/stats/
+VA,Virginia,696,8811195,7.9,71.1,2.0,https://mediterraneanfoodatlas.com/stats/
+OH,Ohio,599,11883304,5.04,65.6,2.0,https://mediterraneanfoodatlas.com/stats/
+GA,Georgia,492,11180878,4.4,68.5,1.0,https://mediterraneanfoodatlas.com/stats/
+MA,Massachusetts,480,7136171,6.73,73.5,1.7,https://mediterraneanfoodatlas.com/stats/
+NC,North Carolina,472,11046024,4.27,73.3,0.8,https://mediterraneanfoodatlas.com/stats/
+MD,Maryland,427,6263220,6.82,71.2,1.2,https://mediterraneanfoodatlas.com/stats/
+WA,Washington,412,7958180,5.18,66.0,0.7,https://mediterraneanfoodatlas.com/stats/
+AZ,Arizona,366,7582384,4.83,69.4,3.3,https://mediterraneanfoodatlas.com/stats/
+TN,Tennessee,327,7227750,4.52,65.1,2.4,https://mediterraneanfoodatlas.com/stats/
+CO,Colorado,276,5957493,4.63,71.7,0.7,https://mediterraneanfoodatlas.com/stats/
+OR,Oregon,256,4272371,5.99,62.5,1.2,https://mediterraneanfoodatlas.com/stats/
+CT,Connecticut,240,3675069,6.53,65.4,0.0,https://mediterraneanfoodatlas.com/stats/
+IN,Indiana,239,6924275,3.45,64.9,2.9,https://mediterraneanfoodatlas.com/stats/
+LA,Louisiana,201,4597740,4.37,58.2,1.0,https://mediterraneanfoodatlas.com/stats/
+MN,Minnesota,198,5793151,3.42,68.7,3.0,https://mediterraneanfoodatlas.com/stats/
+MO,Missouri,193,6245466,3.09,60.6,0.5,https://mediterraneanfoodatlas.com/stats/
+DC,District of Columbia,192,702250,27.34,69.3,1.6,https://mediterraneanfoodatlas.com/stats/
+NV,Nevada,188,3267467,5.75,74.5,2.1,https://mediterraneanfoodatlas.com/stats/
+SC,South Carolina,178,5478831,3.25,73.6,2.8,https://mediterraneanfoodatlas.com/stats/
+WI,Wisconsin,157,5960975,2.63,66.2,0.6,https://mediterraneanfoodatlas.com/stats/
+AL,Alabama,149,5157699,2.89,80.5,4.7,https://mediterraneanfoodatlas.com/stats/
+OK,Oklahoma,118,4095393,2.88,61.0,2.5,https://mediterraneanfoodatlas.com/stats/
+UT,Utah,116,3503613,3.31,68.1,0.9,https://mediterraneanfoodatlas.com/stats/
+KY,Kentucky,108,4588372,2.35,58.3,1.9,https://mediterraneanfoodatlas.com/stats/
+IA,Iowa,75,3241488,2.31,62.7,0.0,https://mediterraneanfoodatlas.com/stats/
+KS,Kansas,74,2970606,2.49,77.0,5.4,https://mediterraneanfoodatlas.com/stats/
+RI,Rhode Island,68,1112308,6.11,61.8,4.4,https://mediterraneanfoodatlas.com/stats/
+AR,Arkansas,61,3088354,1.98,67.2,0.0,https://mediterraneanfoodatlas.com/stats/
+NE,Nebraska,59,2005465,2.94,67.8,1.7,https://mediterraneanfoodatlas.com/stats/
+DE,Delaware,53,1051917,5.04,71.7,0.0,https://mediterraneanfoodatlas.com/stats/
+NH,New Hampshire,53,1409032,3.76,67.9,0.0,https://mediterraneanfoodatlas.com/stats/
+MS,Mississippi,48,2943045,1.63,60.4,2.1,https://mediterraneanfoodatlas.com/stats/
+NM,New Mexico,48,2130256,2.25,66.7,0.0,https://mediterraneanfoodatlas.com/stats/
+ID,Idaho,46,2001619,2.3,67.4,2.2,https://mediterraneanfoodatlas.com/stats/
+ME,Maine,46,1405012,3.27,67.4,0.0,https://mediterraneanfoodatlas.com/stats/
+HI,Hawaii,40,1446146,2.77,62.5,0.0,https://mediterraneanfoodatlas.com/stats/
+WV,West Virginia,28,1769979,1.58,57.1,3.6,https://mediterraneanfoodatlas.com/stats/
+MT,Montana,25,1137233,2.2,72.0,0.0,https://mediterraneanfoodatlas.com/stats/
+AK,Alaska,22,740133,2.97,59.1,0.0,https://mediterraneanfoodatlas.com/stats/
+VT,Vermont,16,648493,2.47,75.0,0.0,https://mediterraneanfoodatlas.com/stats/
+ND,North Dakota,11,796568,1.38,63.6,0.0,https://mediterraneanfoodatlas.com/stats/
+SD,South Dakota,8,924669,0.87,75.0,0.0,https://mediterraneanfoodatlas.com/stats/
+WY,Wyoming,3,587618,0.51,66.7,0.0,https://mediterraneanfoodatlas.com/stats/

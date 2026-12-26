@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1324,39431263,3.36,59.7,1.6,https://movingcompanyatlas.com/stats/
+FL,Florida,1233,23372215,5.28,59.0,2.2,https://movingcompanyatlas.com/stats/
+TX,Texas,929,31290831,2.97,62.1,1.5,https://movingcompanyatlas.com/stats/
+NY,New York,621,19867248,3.13,53.6,1.6,https://movingcompanyatlas.com/stats/
+GA,Georgia,350,11180878,3.13,55.4,2.9,https://movingcompanyatlas.com/stats/
+IL,Illinois,327,12710158,2.57,62.4,1.8,https://movingcompanyatlas.com/stats/
+VA,Virginia,301,8811195,3.42,55.5,2.3,https://movingcompanyatlas.com/stats/
+NC,North Carolina,294,11046024,2.66,59.9,1.7,https://movingcompanyatlas.com/stats/
+NJ,New Jersey,279,9500851,2.94,60.9,2.5,https://movingcompanyatlas.com/stats/
+AZ,Arizona,261,7582384,3.44,60.9,1.5,https://movingcompanyatlas.com/stats/
+MA,Massachusetts,253,7136171,3.55,71.1,3.2,https://movingcompanyatlas.com/stats/
+MD,Maryland,252,6263220,4.02,56.0,1.2,https://movingcompanyatlas.com/stats/
+CO,Colorado,244,5957493,4.1,54.5,2.0,https://movingcompanyatlas.com/stats/
+OH,Ohio,231,11883304,1.94,59.3,3.5,https://movingcompanyatlas.com/stats/
+WA,Washington,229,7958180,2.88,69.0,3.1,https://movingcompanyatlas.com/stats/
+MI,Michigan,201,10140459,1.98,62.7,2.0,https://movingcompanyatlas.com/stats/
+PA,Pennsylvania,176,13078751,1.35,70.5,0.0,https://movingcompanyatlas.com/stats/
+TN,Tennessee,155,7227750,2.14,60.6,1.3,https://movingcompanyatlas.com/stats/
+MO,Missouri,137,6245466,2.19,56.9,4.4,https://movingcompanyatlas.com/stats/
+MN,Minnesota,123,5793151,2.12,63.4,0.8,https://movingcompanyatlas.com/stats/
+WI,Wisconsin,123,5960975,2.06,66.7,0.8,https://movingcompanyatlas.com/stats/
+IN,Indiana,121,6924275,1.75,60.3,2.5,https://movingcompanyatlas.com/stats/
+SC,South Carolina,116,5478831,2.12,64.7,0.0,https://movingcompanyatlas.com/stats/
+OR,Oregon,108,4272371,2.53,67.6,1.9,https://movingcompanyatlas.com/stats/
+AL,Alabama,102,5157699,1.98,58.8,0.0,https://movingcompanyatlas.com/stats/
+NV,Nevada,101,3267467,3.09,51.5,0.0,https://movingcompanyatlas.com/stats/
+LA,Louisiana,90,4597740,1.96,54.4,1.1,https://movingcompanyatlas.com/stats/
+CT,Connecticut,79,3675069,2.15,63.3,1.3,https://movingcompanyatlas.com/stats/
+KY,Kentucky,69,4588372,1.5,58.0,0.0,https://movingcompanyatlas.com/stats/
+OK,Oklahoma,68,4095393,1.66,57.4,7.4,https://movingcompanyatlas.com/stats/
+IA,Iowa,67,3241488,2.07,55.2,1.5,https://movingcompanyatlas.com/stats/
+KS,Kansas,60,2970606,2.02,58.3,3.3,https://movingcompanyatlas.com/stats/
+UT,Utah,58,3503613,1.66,60.3,0.0,https://movingcompanyatlas.com/stats/
+AR,Arkansas,49,3088354,1.59,53.1,6.1,https://movingcompanyatlas.com/stats/
+NE,Nebraska,47,2005465,2.34,63.8,10.6,https://movingcompanyatlas.com/stats/
+NH,New Hampshire,43,1409032,3.05,72.1,0.0,https://movingcompanyatlas.com/stats/
+HI,Hawaii,42,1446146,2.9,54.8,0.0,https://movingcompanyatlas.com/stats/
+ID,Idaho,38,2001619,1.9,84.2,2.6,https://movingcompanyatlas.com/stats/
+MS,Mississippi,32,2943045,1.09,53.1,6.2,https://movingcompanyatlas.com/stats/
+MT,Montana,32,1137233,2.81,68.8,6.2,https://movingcompanyatlas.com/stats/
+ME,Maine,31,1405012,2.21,74.2,0.0,https://movingcompanyatlas.com/stats/
+NM,New Mexico,26,2130256,1.22,61.5,0.0,https://movingcompanyatlas.com/stats/
+AK,Alaska,21,740133,2.84,52.4,4.8,https://movingcompanyatlas.com/stats/
+RI,Rhode Island,21,1112308,1.89,81.0,0.0,https://movingcompanyatlas.com/stats/
+ND,North Dakota,19,796568,2.39,78.9,0.0,https://movingcompanyatlas.com/stats/
+SD,South Dakota,19,924669,2.05,68.4,5.3,https://movingcompanyatlas.com/stats/
+WV,West Virginia,18,1769979,1.02,55.6,0.0,https://movingcompanyatlas.com/stats/
+DE,Delaware,17,1051917,1.62,58.8,0.0,https://movingcompanyatlas.com/stats/
+DC,District of Columbia,16,702250,2.28,62.5,0.0,https://movingcompanyatlas.com/stats/
+WY,Wyoming,16,587618,2.72,43.8,0.0,https://movingcompanyatlas.com/stats/
+VT,Vermont,14,648493,2.16,64.3,0.0,https://movingcompanyatlas.com/stats/

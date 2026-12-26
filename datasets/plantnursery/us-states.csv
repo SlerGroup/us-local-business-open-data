@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2695,39431263,6.83,60.8,8.5,https://plantnurseryatlas.com/stats/
+FL,Florida,2445,23372215,10.46,56.1,8.4,https://plantnurseryatlas.com/stats/
+TX,Texas,1793,31290831,5.73,52.3,7.1,https://plantnurseryatlas.com/stats/
+PA,Pennsylvania,1416,13078751,10.83,56.8,7.2,https://plantnurseryatlas.com/stats/
+NY,New York,1399,19867248,7.04,59.4,8.7,https://plantnurseryatlas.com/stats/
+OH,Ohio,1227,11883304,10.33,57.5,9.9,https://plantnurseryatlas.com/stats/
+MI,Michigan,1180,10140459,11.64,55.3,6.1,https://plantnurseryatlas.com/stats/
+NC,North Carolina,1110,11046024,10.05,53.6,9.1,https://plantnurseryatlas.com/stats/
+OR,Oregon,881,4272371,20.62,64.5,9.5,https://plantnurseryatlas.com/stats/
+IL,Illinois,862,12710158,6.78,60.9,9.0,https://plantnurseryatlas.com/stats/
+WI,Wisconsin,797,5960975,13.37,58.1,8.3,https://plantnurseryatlas.com/stats/
+GA,Georgia,774,11180878,6.92,55.3,8.8,https://plantnurseryatlas.com/stats/
+WA,Washington,770,7958180,9.68,63.6,9.6,https://plantnurseryatlas.com/stats/
+NJ,New Jersey,694,9500851,7.3,61.8,9.9,https://plantnurseryatlas.com/stats/
+TN,Tennessee,674,7227750,9.33,51.8,8.0,https://plantnurseryatlas.com/stats/
+MN,Minnesota,661,5793151,11.41,60.4,6.5,https://plantnurseryatlas.com/stats/
+VA,Virginia,658,8811195,7.47,56.4,6.2,https://plantnurseryatlas.com/stats/
+IN,Indiana,652,6924275,9.42,52.0,6.0,https://plantnurseryatlas.com/stats/
+MO,Missouri,631,6245466,10.1,48.0,7.1,https://plantnurseryatlas.com/stats/
+MA,Massachusetts,560,7136171,7.85,63.0,9.5,https://plantnurseryatlas.com/stats/
+SC,South Carolina,504,5478831,9.2,48.8,7.9,https://plantnurseryatlas.com/stats/
+KY,Kentucky,475,4588372,10.35,42.5,8.6,https://plantnurseryatlas.com/stats/
+CO,Colorado,452,5957493,7.59,62.2,8.2,https://plantnurseryatlas.com/stats/
+AL,Alabama,417,5157699,8.09,41.7,6.5,https://plantnurseryatlas.com/stats/
+MD,Maryland,417,6263220,6.66,67.1,8.9,https://plantnurseryatlas.com/stats/
+LA,Louisiana,414,4597740,9.0,44.2,8.7,https://plantnurseryatlas.com/stats/
+IA,Iowa,395,3241488,12.19,56.2,9.6,https://plantnurseryatlas.com/stats/
+CT,Connecticut,372,3675069,10.12,64.8,8.9,https://plantnurseryatlas.com/stats/
+OK,Oklahoma,358,4095393,8.74,47.2,7.3,https://plantnurseryatlas.com/stats/
+AZ,Arizona,329,7582384,4.34,63.2,10.9,https://plantnurseryatlas.com/stats/
+ME,Maine,291,1405012,20.71,56.7,6.2,https://plantnurseryatlas.com/stats/
+KS,Kansas,290,2970606,9.76,53.1,7.2,https://plantnurseryatlas.com/stats/
+AR,Arkansas,269,3088354,8.71,49.8,3.3,https://plantnurseryatlas.com/stats/
+MS,Mississippi,234,2943045,7.95,41.9,6.8,https://plantnurseryatlas.com/stats/
+ID,Idaho,231,2001619,11.54,57.1,5.2,https://plantnurseryatlas.com/stats/
+NE,Nebraska,224,2005465,11.17,58.9,8.5,https://plantnurseryatlas.com/stats/
+UT,Utah,218,3503613,6.22,59.2,7.8,https://plantnurseryatlas.com/stats/
+NH,New Hampshire,209,1409032,14.83,65.1,8.6,https://plantnurseryatlas.com/stats/
+HI,Hawaii,174,1446146,12.03,56.9,8.6,https://plantnurseryatlas.com/stats/
+MT,Montana,170,1137233,14.95,57.6,7.6,https://plantnurseryatlas.com/stats/
+WV,West Virginia,159,1769979,8.98,35.2,5.0,https://plantnurseryatlas.com/stats/
+VT,Vermont,145,648493,22.36,57.2,8.3,https://plantnurseryatlas.com/stats/
+NM,New Mexico,132,2130256,6.2,59.1,7.6,https://plantnurseryatlas.com/stats/
+RI,Rhode Island,116,1112308,10.43,54.3,9.5,https://plantnurseryatlas.com/stats/
+NV,Nevada,112,3267467,3.43,66.1,9.8,https://plantnurseryatlas.com/stats/
+SD,South Dakota,103,924669,11.14,53.4,7.8,https://plantnurseryatlas.com/stats/
+AK,Alaska,94,740133,12.7,51.1,7.4,https://plantnurseryatlas.com/stats/
+DE,Delaware,90,1051917,8.56,64.4,11.1,https://plantnurseryatlas.com/stats/
+ND,North Dakota,82,796568,10.29,47.6,12.2,https://plantnurseryatlas.com/stats/
+WY,Wyoming,58,587618,9.87,56.9,5.2,https://plantnurseryatlas.com/stats/
+DC,District of Columbia,16,702250,2.28,87.5,6.2,https://plantnurseryatlas.com/stats/

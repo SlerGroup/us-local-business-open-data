@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,2425,31290831,7.75,68.9,1.9,https://clothingboutiqueatlas.com/stats/
+FL,Florida,1603,23372215,6.86,73.0,1.9,https://clothingboutiqueatlas.com/stats/
+CA,California,1511,39431263,3.83,71.3,1.4,https://clothingboutiqueatlas.com/stats/
+GA,Georgia,1022,11180878,9.14,68.6,2.4,https://clothingboutiqueatlas.com/stats/
+NC,North Carolina,850,11046024,7.7,75.6,1.9,https://clothingboutiqueatlas.com/stats/
+IL,Illinois,797,12710158,6.27,75.5,3.3,https://clothingboutiqueatlas.com/stats/
+NY,New York,788,19867248,3.97,70.6,0.3,https://clothingboutiqueatlas.com/stats/
+OH,Ohio,685,11883304,5.76,74.0,1.5,https://clothingboutiqueatlas.com/stats/
+TN,Tennessee,651,7227750,9.01,68.8,3.4,https://clothingboutiqueatlas.com/stats/
+AL,Alabama,616,5157699,11.94,67.5,1.3,https://clothingboutiqueatlas.com/stats/
+PA,Pennsylvania,591,13078751,4.52,73.1,1.4,https://clothingboutiqueatlas.com/stats/
+MI,Michigan,574,10140459,5.66,70.4,2.3,https://clothingboutiqueatlas.com/stats/
+LA,Louisiana,572,4597740,12.44,74.5,2.4,https://clothingboutiqueatlas.com/stats/
+MO,Missouri,525,6245466,8.41,73.7,1.3,https://clothingboutiqueatlas.com/stats/
+SC,South Carolina,507,5478831,9.25,71.0,1.2,https://clothingboutiqueatlas.com/stats/
+MS,Mississippi,476,2943045,16.17,66.0,1.5,https://clothingboutiqueatlas.com/stats/
+IN,Indiana,470,6924275,6.79,71.3,2.8,https://clothingboutiqueatlas.com/stats/
+NJ,New Jersey,453,9500851,4.77,75.3,1.1,https://clothingboutiqueatlas.com/stats/
+VA,Virginia,401,8811195,4.55,76.8,1.2,https://clothingboutiqueatlas.com/stats/
+KY,Kentucky,399,4588372,8.7,71.2,2.5,https://clothingboutiqueatlas.com/stats/
+CO,Colorado,352,5957493,5.91,71.6,4.3,https://clothingboutiqueatlas.com/stats/
+OK,Oklahoma,351,4095393,8.57,68.1,1.1,https://clothingboutiqueatlas.com/stats/
+MN,Minnesota,349,5793151,6.02,75.4,1.7,https://clothingboutiqueatlas.com/stats/
+WI,Wisconsin,341,5960975,5.72,72.7,2.1,https://clothingboutiqueatlas.com/stats/
+AR,Arkansas,338,3088354,10.94,70.1,2.7,https://clothingboutiqueatlas.com/stats/
+AZ,Arizona,297,7582384,3.92,70.7,2.4,https://clothingboutiqueatlas.com/stats/
+IA,Iowa,294,3241488,9.07,71.4,0.7,https://clothingboutiqueatlas.com/stats/
+WA,Washington,276,7958180,3.47,71.7,1.4,https://clothingboutiqueatlas.com/stats/
+MA,Massachusetts,273,7136171,3.83,74.0,1.1,https://clothingboutiqueatlas.com/stats/
+MD,Maryland,253,6263220,4.04,73.1,1.2,https://clothingboutiqueatlas.com/stats/
+KS,Kansas,221,2970606,7.44,77.4,1.8,https://clothingboutiqueatlas.com/stats/
+OR,Oregon,196,4272371,4.59,72.4,3.1,https://clothingboutiqueatlas.com/stats/
+NE,Nebraska,189,2005465,9.42,79.9,1.6,https://clothingboutiqueatlas.com/stats/
+NV,Nevada,138,3267467,4.22,73.2,0.7,https://clothingboutiqueatlas.com/stats/
+CT,Connecticut,122,3675069,3.32,78.7,2.5,https://clothingboutiqueatlas.com/stats/
+UT,Utah,116,3503613,3.31,71.6,0.9,https://clothingboutiqueatlas.com/stats/
+NM,New Mexico,107,2130256,5.02,67.3,2.8,https://clothingboutiqueatlas.com/stats/
+SD,South Dakota,100,924669,10.81,79.0,2.0,https://clothingboutiqueatlas.com/stats/
+HI,Hawaii,99,1446146,6.85,74.7,5.1,https://clothingboutiqueatlas.com/stats/
+ID,Idaho,95,2001619,4.75,77.9,0.0,https://clothingboutiqueatlas.com/stats/
+MT,Montana,88,1137233,7.74,75.0,2.3,https://clothingboutiqueatlas.com/stats/
+WV,West Virginia,88,1769979,4.97,70.5,4.5,https://clothingboutiqueatlas.com/stats/
+ND,North Dakota,74,796568,9.29,82.4,4.1,https://clothingboutiqueatlas.com/stats/
+DE,Delaware,60,1051917,5.7,78.3,0.0,https://clothingboutiqueatlas.com/stats/
+NH,New Hampshire,59,1409032,4.19,81.4,0.0,https://clothingboutiqueatlas.com/stats/
+RI,Rhode Island,48,1112308,4.32,81.2,0.0,https://clothingboutiqueatlas.com/stats/
+AK,Alaska,41,740133,5.54,75.6,0.0,https://clothingboutiqueatlas.com/stats/
+ME,Maine,35,1405012,2.49,80.0,0.0,https://clothingboutiqueatlas.com/stats/
+VT,Vermont,34,648493,5.24,82.4,0.0,https://clothingboutiqueatlas.com/stats/
+WY,Wyoming,34,587618,5.79,76.5,0.0,https://clothingboutiqueatlas.com/stats/
+DC,District of Columbia,22,702250,3.13,90.9,0.0,https://clothingboutiqueatlas.com/stats/

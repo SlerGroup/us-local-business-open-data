@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,278,https://antiquestoreatlas.com/new-york/new-york/,https://antiquestoreatlas.com/stats/
+2,Los Angeles,CA,California,130,https://antiquestoreatlas.com/california/los-angeles/,https://antiquestoreatlas.com/stats/
+3,Houston,TX,Texas,122,https://antiquestoreatlas.com/texas/houston/,https://antiquestoreatlas.com/stats/
+4,Chicago,IL,Illinois,101,https://antiquestoreatlas.com/illinois/chicago/,https://antiquestoreatlas.com/stats/
+5,Dallas,TX,Texas,100,https://antiquestoreatlas.com/texas/dallas/,https://antiquestoreatlas.com/stats/
+6,New Orleans,LA,Louisiana,83,https://antiquestoreatlas.com/louisiana/new-orleans/,https://antiquestoreatlas.com/stats/
+7,San Francisco,CA,California,82,https://antiquestoreatlas.com/california/san-francisco/,https://antiquestoreatlas.com/stats/
+8,Atlanta,GA,Georgia,72,https://antiquestoreatlas.com/georgia/atlanta/,https://antiquestoreatlas.com/stats/
+9,Oklahoma City,OK,Oklahoma,70,https://antiquestoreatlas.com/oklahoma/oklahoma-city/,https://antiquestoreatlas.com/stats/
+10,San Antonio,TX,Texas,63,https://antiquestoreatlas.com/texas/san-antonio/,https://antiquestoreatlas.com/stats/
+11,Denver,CO,Colorado,60,https://antiquestoreatlas.com/colorado/denver/,https://antiquestoreatlas.com/stats/
+12,Las Vegas,NV,Nevada,58,https://antiquestoreatlas.com/nevada/las-vegas/,https://antiquestoreatlas.com/stats/
+13,Portland,OR,Oregon,57,https://antiquestoreatlas.com/oregon/portland/,https://antiquestoreatlas.com/stats/
+14,Louisville,KY,Kentucky,55,https://antiquestoreatlas.com/kentucky/louisville/,https://antiquestoreatlas.com/stats/
+15,Kansas City,MO,Missouri,54,https://antiquestoreatlas.com/missouri/kansas-city/,https://antiquestoreatlas.com/stats/
+16,Philadelphia,PA,Pennsylvania,52,https://antiquestoreatlas.com/pennsylvania/philadelphia/,https://antiquestoreatlas.com/stats/
+17,Miami,FL,Florida,50,https://antiquestoreatlas.com/florida/miami/,https://antiquestoreatlas.com/stats/
+18,West Palm Beach,FL,Florida,50,https://antiquestoreatlas.com/florida/west-palm-beach/,https://antiquestoreatlas.com/stats/
+19,Nashville,TN,Tennessee,49,https://antiquestoreatlas.com/tennessee/nashville/,https://antiquestoreatlas.com/stats/
+20,Brooklyn,NY,New York,47,https://antiquestoreatlas.com/new-york/brooklyn/,https://antiquestoreatlas.com/stats/
+21,Jacksonville,FL,Florida,47,https://antiquestoreatlas.com/florida/jacksonville/,https://antiquestoreatlas.com/stats/
+22,Indianapolis,IN,Indiana,46,https://antiquestoreatlas.com/indiana/indianapolis/,https://antiquestoreatlas.com/stats/
+23,Tucson,AZ,Arizona,46,https://antiquestoreatlas.com/arizona/tucson/,https://antiquestoreatlas.com/stats/
+24,Seattle,WA,Washington,45,https://antiquestoreatlas.com/washington/seattle/,https://antiquestoreatlas.com/stats/
+25,Austin,TX,Texas,44,https://antiquestoreatlas.com/texas/austin/,https://antiquestoreatlas.com/stats/
+26,Hudson,NY,New York,44,https://antiquestoreatlas.com/new-york/hudson/,https://antiquestoreatlas.com/stats/
+27,San Diego,CA,California,44,https://antiquestoreatlas.com/california/san-diego/,https://antiquestoreatlas.com/stats/
+28,Phoenix,AZ,Arizona,43,https://antiquestoreatlas.com/arizona/phoenix/,https://antiquestoreatlas.com/stats/
+29,Round Top,TX,Texas,42,https://antiquestoreatlas.com/texas/round-top/,https://antiquestoreatlas.com/stats/
+30,St Louis,MO,Missouri,40,https://antiquestoreatlas.com/missouri/st-louis/,https://antiquestoreatlas.com/stats/
+31,Charleston,SC,South Carolina,39,https://antiquestoreatlas.com/south-carolina/charleston/,https://antiquestoreatlas.com/stats/
+32,Fort Worth,TX,Texas,37,https://antiquestoreatlas.com/texas/fort-worth/,https://antiquestoreatlas.com/stats/
+33,Pittsburgh,PA,Pennsylvania,37,https://antiquestoreatlas.com/pennsylvania/pittsburgh/,https://antiquestoreatlas.com/stats/
+34,Raleigh,NC,North Carolina,37,https://antiquestoreatlas.com/north-carolina/raleigh/,https://antiquestoreatlas.com/stats/
+35,Savannah,GA,Georgia,37,https://antiquestoreatlas.com/georgia/savannah/,https://antiquestoreatlas.com/stats/
+36,Spokane,WA,Washington,37,https://antiquestoreatlas.com/washington/spokane/,https://antiquestoreatlas.com/stats/
+37,Grand Rapids,MI,Michigan,36,https://antiquestoreatlas.com/michigan/grand-rapids/,https://antiquestoreatlas.com/stats/
+38,Sacramento,CA,California,36,https://antiquestoreatlas.com/california/sacramento/,https://antiquestoreatlas.com/stats/
+39,Pensacola,FL,Florida,35,https://antiquestoreatlas.com/florida/pensacola/,https://antiquestoreatlas.com/stats/
+40,Albuquerque,NM,New Mexico,34,https://antiquestoreatlas.com/new-mexico/albuquerque/,https://antiquestoreatlas.com/stats/
+41,Lubbock,TX,Texas,34,https://antiquestoreatlas.com/texas/lubbock/,https://antiquestoreatlas.com/stats/
+42,Sarasota,FL,Florida,34,https://antiquestoreatlas.com/florida/sarasota/,https://antiquestoreatlas.com/stats/
+43,Franklin,TN,Tennessee,33,https://antiquestoreatlas.com/tennessee/franklin/,https://antiquestoreatlas.com/stats/
+44,Knoxville,TN,Tennessee,33,https://antiquestoreatlas.com/tennessee/knoxville/,https://antiquestoreatlas.com/stats/
+45,Lexington,KY,Kentucky,33,https://antiquestoreatlas.com/kentucky/lexington/,https://antiquestoreatlas.com/stats/
+46,Baltimore,MD,Maryland,32,https://antiquestoreatlas.com/maryland/baltimore/,https://antiquestoreatlas.com/stats/
+47,Chattanooga,TN,Tennessee,32,https://antiquestoreatlas.com/tennessee/chattanooga/,https://antiquestoreatlas.com/stats/
+48,Memphis,TN,Tennessee,32,https://antiquestoreatlas.com/tennessee/memphis/,https://antiquestoreatlas.com/stats/
+49,Minneapolis,MN,Minnesota,32,https://antiquestoreatlas.com/minnesota/minneapolis/,https://antiquestoreatlas.com/stats/
+50,Mobile,AL,Alabama,32,https://antiquestoreatlas.com/alabama/mobile/,https://antiquestoreatlas.com/stats/
+51,Sevierville,TN,Tennessee,31,https://antiquestoreatlas.com/tennessee/sevierville/,https://antiquestoreatlas.com/stats/
+52,Tulsa,OK,Oklahoma,31,https://antiquestoreatlas.com/oklahoma/tulsa/,https://antiquestoreatlas.com/stats/
+53,Columbus,OH,Ohio,30,https://antiquestoreatlas.com/ohio/columbus/,https://antiquestoreatlas.com/stats/
+54,Richmond,VA,Virginia,30,https://antiquestoreatlas.com/virginia/richmond/,https://antiquestoreatlas.com/stats/
+55,Santa Fe,NM,New Mexico,30,https://antiquestoreatlas.com/new-mexico/santa-fe/,https://antiquestoreatlas.com/stats/
+56,St Petersburg,FL,Florida,30,https://antiquestoreatlas.com/florida/st-petersburg/,https://antiquestoreatlas.com/stats/
+57,Wichita,KS,Kansas,30,https://antiquestoreatlas.com/kansas/wichita/,https://antiquestoreatlas.com/stats/
+58,Baton Rouge,LA,Louisiana,29,https://antiquestoreatlas.com/louisiana/baton-rouge/,https://antiquestoreatlas.com/stats/
+59,Boston,MA,Massachusetts,29,https://antiquestoreatlas.com/massachusetts/boston/,https://antiquestoreatlas.com/stats/
+60,Huntsville,AL,Alabama,28,https://antiquestoreatlas.com/alabama/huntsville/,https://antiquestoreatlas.com/stats/
+61,New Braunfels,TX,Texas,28,https://antiquestoreatlas.com/texas/new-braunfels/,https://antiquestoreatlas.com/stats/
+62,Asheville,NC,North Carolina,27,https://antiquestoreatlas.com/north-carolina/asheville/,https://antiquestoreatlas.com/stats/
+63,Birmingham,AL,Alabama,27,https://antiquestoreatlas.com/alabama/birmingham/,https://antiquestoreatlas.com/stats/
+64,Cincinnati,OH,Ohio,27,https://antiquestoreatlas.com/ohio/cincinnati/,https://antiquestoreatlas.com/stats/
+65,Orange,CA,California,27,https://antiquestoreatlas.com/california/orange/,https://antiquestoreatlas.com/stats/
+66,Hagerstown,MD,Maryland,26,https://antiquestoreatlas.com/maryland/hagerstown/,https://antiquestoreatlas.com/stats/
+67,Omaha,NE,Nebraska,26,https://antiquestoreatlas.com/nebraska/omaha/,https://antiquestoreatlas.com/stats/
+68,Tampa,FL,Florida,26,https://antiquestoreatlas.com/florida/tampa/,https://antiquestoreatlas.com/stats/
+69,Amarillo,TX,Texas,25,https://antiquestoreatlas.com/texas/amarillo/,https://antiquestoreatlas.com/stats/
+70,Colorado Springs,CO,Colorado,25,https://antiquestoreatlas.com/colorado/colorado-springs/,https://antiquestoreatlas.com/stats/
+71,Melbourne,FL,Florida,25,https://antiquestoreatlas.com/florida/melbourne/,https://antiquestoreatlas.com/stats/
+72,Alexandria,VA,Virginia,24,https://antiquestoreatlas.com/virginia/alexandria/,https://antiquestoreatlas.com/stats/
+73,Bakersfield,CA,California,24,https://antiquestoreatlas.com/california/bakersfield/,https://antiquestoreatlas.com/stats/
+74,Corpus Christi,TX,Texas,24,https://antiquestoreatlas.com/texas/corpus-christi/,https://antiquestoreatlas.com/stats/
+75,Fredericksburg,VA,Virginia,24,https://antiquestoreatlas.com/virginia/fredericksburg/,https://antiquestoreatlas.com/stats/
+76,Lakeland,FL,Florida,24,https://antiquestoreatlas.com/florida/lakeland/,https://antiquestoreatlas.com/stats/
+77,Marietta,GA,Georgia,24,https://antiquestoreatlas.com/georgia/marietta/,https://antiquestoreatlas.com/stats/
+78,Milwaukee,WI,Wisconsin,24,https://antiquestoreatlas.com/wisconsin/milwaukee/,https://antiquestoreatlas.com/stats/
+79,Monroe,GA,Georgia,24,https://antiquestoreatlas.com/georgia/monroe/,https://antiquestoreatlas.com/stats/
+80,Pasadena,CA,California,24,https://antiquestoreatlas.com/california/pasadena/,https://antiquestoreatlas.com/stats/
+81,Waco,TX,Texas,24,https://antiquestoreatlas.com/texas/waco/,https://antiquestoreatlas.com/stats/
+82,Clinton,TN,Tennessee,23,https://antiquestoreatlas.com/tennessee/clinton/,https://antiquestoreatlas.com/stats/
+83,Dothan,AL,Alabama,23,https://antiquestoreatlas.com/alabama/dothan/,https://antiquestoreatlas.com/stats/
+84,Frederick,MD,Maryland,23,https://antiquestoreatlas.com/maryland/frederick/,https://antiquestoreatlas.com/stats/
+85,Lafayette,LA,Louisiana,23,https://antiquestoreatlas.com/louisiana/lafayette/,https://antiquestoreatlas.com/stats/
+86,Lincoln,NE,Nebraska,23,https://antiquestoreatlas.com/nebraska/lincoln/,https://antiquestoreatlas.com/stats/
+87,Mesa,AZ,Arizona,23,https://antiquestoreatlas.com/arizona/mesa/,https://antiquestoreatlas.com/stats/
+88,Tacoma,WA,Washington,23,https://antiquestoreatlas.com/washington/tacoma/,https://antiquestoreatlas.com/stats/
+89,Topeka,KS,Kansas,23,https://antiquestoreatlas.com/kansas/topeka/,https://antiquestoreatlas.com/stats/
+90,Woodbury,CT,Connecticut,23,https://antiquestoreatlas.com/connecticut/woodbury/,https://antiquestoreatlas.com/stats/
+91,Cleburne,TX,Texas,22,https://antiquestoreatlas.com/texas/cleburne/,https://antiquestoreatlas.com/stats/
+92,Fort Wayne,IN,Indiana,22,https://antiquestoreatlas.com/indiana/fort-wayne/,https://antiquestoreatlas.com/stats/
+93,Galveston,TX,Texas,22,https://antiquestoreatlas.com/texas/galveston/,https://antiquestoreatlas.com/stats/
+94,Long Beach,CA,California,22,https://antiquestoreatlas.com/california/long-beach/,https://antiquestoreatlas.com/stats/
+95,Scottsdale,AZ,Arizona,22,https://antiquestoreatlas.com/arizona/scottsdale/,https://antiquestoreatlas.com/stats/
+96,Virginia Beach,VA,Virginia,22,https://antiquestoreatlas.com/virginia/virginia-beach/,https://antiquestoreatlas.com/stats/
+97,Waynesville,OH,Ohio,22,https://antiquestoreatlas.com/ohio/waynesville/,https://antiquestoreatlas.com/stats/
+98,Augusta,GA,Georgia,21,https://antiquestoreatlas.com/georgia/augusta/,https://antiquestoreatlas.com/stats/
+99,Brimfield,MA,Massachusetts,21,https://antiquestoreatlas.com/massachusetts/brimfield/,https://antiquestoreatlas.com/stats/
+100,Clarksville,TN,Tennessee,21,https://antiquestoreatlas.com/tennessee/clarksville/,https://antiquestoreatlas.com/stats/
+101,Cleveland,OH,Ohio,21,https://antiquestoreatlas.com/ohio/cleveland/,https://antiquestoreatlas.com/stats/
+102,Conroe,TX,Texas,21,https://antiquestoreatlas.com/texas/conroe/,https://antiquestoreatlas.com/stats/
+103,Little Rock,AR,Arkansas,21,https://antiquestoreatlas.com/arkansas/little-rock/,https://antiquestoreatlas.com/stats/
+104,Norfolk,VA,Virginia,21,https://antiquestoreatlas.com/virginia/norfolk/,https://antiquestoreatlas.com/stats/
+105,Olympia,WA,Washington,21,https://antiquestoreatlas.com/washington/olympia/,https://antiquestoreatlas.com/stats/
+106,Prescott,AZ,Arizona,21,https://antiquestoreatlas.com/arizona/prescott/,https://antiquestoreatlas.com/stats/
+107,Rochester,NY,New York,21,https://antiquestoreatlas.com/new-york/rochester/,https://antiquestoreatlas.com/stats/
+108,Winston-Salem,NC,North Carolina,21,https://antiquestoreatlas.com/north-carolina/winston-salem/,https://antiquestoreatlas.com/stats/
+109,Columbia,PA,Pennsylvania,20,https://antiquestoreatlas.com/pennsylvania/columbia/,https://antiquestoreatlas.com/stats/
+110,Denham Springs,LA,Louisiana,20,https://antiquestoreatlas.com/louisiana/denham-springs/,https://antiquestoreatlas.com/stats/
+111,Greenville,SC,South Carolina,20,https://antiquestoreatlas.com/south-carolina/greenville/,https://antiquestoreatlas.com/stats/
+112,Hendersonville,NC,North Carolina,20,https://antiquestoreatlas.com/north-carolina/hendersonville/,https://antiquestoreatlas.com/stats/
+113,High Point,NC,North Carolina,20,https://antiquestoreatlas.com/north-carolina/high-point/,https://antiquestoreatlas.com/stats/
+114,Orlando,FL,Florida,20,https://antiquestoreatlas.com/florida/orlando/,https://antiquestoreatlas.com/stats/
+115,Ozark,MO,Missouri,20,https://antiquestoreatlas.com/missouri/ozark/,https://antiquestoreatlas.com/stats/
+116,Snohomish,WA,Washington,20,https://antiquestoreatlas.com/washington/snohomish/,https://antiquestoreatlas.com/stats/
+117,Spring,TX,Texas,20,https://antiquestoreatlas.com/texas/spring/,https://antiquestoreatlas.com/stats/
+118,Washington,DC,District of Columbia,20,https://antiquestoreatlas.com/district-of-columbia/washington/,https://antiquestoreatlas.com/stats/
+119,Abilene,TX,Texas,19,https://antiquestoreatlas.com/texas/abilene/,https://antiquestoreatlas.com/stats/
+120,Boise,ID,Idaho,19,https://antiquestoreatlas.com/idaho/boise/,https://antiquestoreatlas.com/stats/
+121,Broken Arrow,OK,Oklahoma,19,https://antiquestoreatlas.com/oklahoma/broken-arrow/,https://antiquestoreatlas.com/stats/
+122,Buffalo,NY,New York,19,https://antiquestoreatlas.com/new-york/buffalo/,https://antiquestoreatlas.com/stats/
+123,Carmine,TX,Texas,19,https://antiquestoreatlas.com/texas/carmine/,https://antiquestoreatlas.com/stats/
+124,Charlotte,NC,North Carolina,19,https://antiquestoreatlas.com/north-carolina/charlotte/,https://antiquestoreatlas.com/stats/
+125,Crown Point,IN,Indiana,19,https://antiquestoreatlas.com/indiana/crown-point/,https://antiquestoreatlas.com/stats/
+126,Fairhope,AL,Alabama,19,https://antiquestoreatlas.com/alabama/fairhope/,https://antiquestoreatlas.com/stats/
+127,Florence,CO,Colorado,19,https://antiquestoreatlas.com/colorado/florence/,https://antiquestoreatlas.com/stats/
+128,Greensboro,NC,North Carolina,19,https://antiquestoreatlas.com/north-carolina/greensboro/,https://antiquestoreatlas.com/stats/
+129,Kensington,MD,Maryland,19,https://antiquestoreatlas.com/maryland/kensington/,https://antiquestoreatlas.com/stats/
+130,Olathe,KS,Kansas,19,https://antiquestoreatlas.com/kansas/olathe/,https://antiquestoreatlas.com/stats/
+131,Roswell,GA,Georgia,19,https://antiquestoreatlas.com/georgia/roswell/,https://antiquestoreatlas.com/stats/
+132,Tomball,TX,Texas,19,https://antiquestoreatlas.com/texas/tomball/,https://antiquestoreatlas.com/stats/
+133,Anderson,SC,South Carolina,18,https://antiquestoreatlas.com/south-carolina/anderson/,https://antiquestoreatlas.com/stats/
+134,Arlington,TX,Texas,18,https://antiquestoreatlas.com/texas/arlington/,https://antiquestoreatlas.com/stats/
+135,East Ridge,TN,Tennessee,18,https://antiquestoreatlas.com/tennessee/east-ridge/,https://antiquestoreatlas.com/stats/
+136,Fort Myers,FL,Florida,18,https://antiquestoreatlas.com/florida/fort-myers/,https://antiquestoreatlas.com/stats/
+137,Lincoln City,OR,Oregon,18,https://antiquestoreatlas.com/oregon/lincoln-city/,https://antiquestoreatlas.com/stats/
+138,Madison,WI,Wisconsin,18,https://antiquestoreatlas.com/wisconsin/madison/,https://antiquestoreatlas.com/stats/
+139,Paducah,KY,Kentucky,18,https://antiquestoreatlas.com/kentucky/paducah/,https://antiquestoreatlas.com/stats/
+140,Tyler,TX,Texas,18,https://antiquestoreatlas.com/texas/tyler/,https://antiquestoreatlas.com/stats/
+141,Waxahachie,TX,Texas,18,https://antiquestoreatlas.com/texas/waxahachie/,https://antiquestoreatlas.com/stats/
+142,Alton,IL,Illinois,17,https://antiquestoreatlas.com/illinois/alton/,https://antiquestoreatlas.com/stats/
+143,Arcadia,FL,Florida,17,https://antiquestoreatlas.com/florida/arcadia/,https://antiquestoreatlas.com/stats/
+144,Clovis,CA,California,17,https://antiquestoreatlas.com/california/clovis/,https://antiquestoreatlas.com/stats/
+145,Columbia,TN,Tennessee,17,https://antiquestoreatlas.com/tennessee/columbia/,https://antiquestoreatlas.com/stats/
+146,Cullman,AL,Alabama,17,https://antiquestoreatlas.com/alabama/cullman/,https://antiquestoreatlas.com/stats/
+147,El Paso,TX,Texas,17,https://antiquestoreatlas.com/texas/el-paso/,https://antiquestoreatlas.com/stats/
+148,Fayetteville,NC,North Carolina,17,https://antiquestoreatlas.com/north-carolina/fayetteville/,https://antiquestoreatlas.com/stats/
+149,Fort Smith,AR,Arkansas,17,https://antiquestoreatlas.com/arkansas/fort-smith/,https://antiquestoreatlas.com/stats/
+150,Gladewater,TX,Texas,17,https://antiquestoreatlas.com/texas/gladewater/,https://antiquestoreatlas.com/stats/
+151,Jackson,CA,California,17,https://antiquestoreatlas.com/california/jackson/,https://antiquestoreatlas.com/stats/
+152,Lambertville,NJ,New Jersey,17,https://antiquestoreatlas.com/new-jersey/lambertville/,https://antiquestoreatlas.com/stats/
+153,Rockford,IL,Illinois,17,https://antiquestoreatlas.com/illinois/rockford/,https://antiquestoreatlas.com/stats/
+154,Saint Louis,MO,Missouri,17,https://antiquestoreatlas.com/missouri/saint-louis/,https://antiquestoreatlas.com/stats/
+155,Springfield,MO,Missouri,17,https://antiquestoreatlas.com/missouri/springfield/,https://antiquestoreatlas.com/stats/
+156,St Augustine,FL,Florida,17,https://antiquestoreatlas.com/florida/st-augustine/,https://antiquestoreatlas.com/stats/
+157,Toledo,OH,Ohio,17,https://antiquestoreatlas.com/ohio/toledo/,https://antiquestoreatlas.com/stats/
+158,Weatherford,TX,Texas,17,https://antiquestoreatlas.com/texas/weatherford/,https://antiquestoreatlas.com/stats/
+159,West Monroe,LA,Louisiana,17,https://antiquestoreatlas.com/louisiana/west-monroe/,https://antiquestoreatlas.com/stats/
+160,Boerne,TX,Texas,16,https://antiquestoreatlas.com/texas/boerne/,https://antiquestoreatlas.com/stats/
+161,Charlottesville,VA,Virginia,16,https://antiquestoreatlas.com/virginia/charlottesville/,https://antiquestoreatlas.com/stats/
+162,Davenport,IA,Iowa,16,https://antiquestoreatlas.com/iowa/davenport/,https://antiquestoreatlas.com/stats/
+163,Fredericksburg,TX,Texas,16,https://antiquestoreatlas.com/texas/fredericksburg/,https://antiquestoreatlas.com/stats/
+164,Millersburg,OH,Ohio,16,https://antiquestoreatlas.com/ohio/millersburg/,https://antiquestoreatlas.com/stats/
+165,Mineola,TX,Texas,16,https://antiquestoreatlas.com/texas/mineola/,https://antiquestoreatlas.com/stats/
+166,Portsmouth,OH,Ohio,16,https://antiquestoreatlas.com/ohio/portsmouth/,https://antiquestoreatlas.com/stats/
+167,Red Bank,NJ,New Jersey,16,https://antiquestoreatlas.com/new-jersey/red-bank/,https://antiquestoreatlas.com/stats/
+168,Rome,GA,Georgia,16,https://antiquestoreatlas.com/georgia/rome/,https://antiquestoreatlas.com/stats/
+169,Shreveport,LA,Louisiana,16,https://antiquestoreatlas.com/louisiana/shreveport/,https://antiquestoreatlas.com/stats/
+170,St Paul,MN,Minnesota,16,https://antiquestoreatlas.com/minnesota/st-paul/,https://antiquestoreatlas.com/stats/
+171,Urbana,OH,Ohio,16,https://antiquestoreatlas.com/ohio/urbana/,https://antiquestoreatlas.com/stats/
+172,Vancouver,WA,Washington,16,https://antiquestoreatlas.com/washington/vancouver/,https://antiquestoreatlas.com/stats/
+173,Waynesville,NC,North Carolina,16,https://antiquestoreatlas.com/north-carolina/waynesville/,https://antiquestoreatlas.com/stats/
+174,Wells,ME,Maine,16,https://antiquestoreatlas.com/maine/wells/,https://antiquestoreatlas.com/stats/
+175,West Hollywood,CA,California,16,https://antiquestoreatlas.com/california/west-hollywood/,https://antiquestoreatlas.com/stats/
+176,Wilmington,NC,North Carolina,16,https://antiquestoreatlas.com/north-carolina/wilmington/,https://antiquestoreatlas.com/stats/
+177,Winter Haven,FL,Florida,16,https://antiquestoreatlas.com/florida/winter-haven/,https://antiquestoreatlas.com/stats/
+178,Akron,OH,Ohio,15,https://antiquestoreatlas.com/ohio/akron/,https://antiquestoreatlas.com/stats/
+179,Appleton,WI,Wisconsin,15,https://antiquestoreatlas.com/wisconsin/appleton/,https://antiquestoreatlas.com/stats/
+180,Aurora,OR,Oregon,15,https://antiquestoreatlas.com/oregon/aurora/,https://antiquestoreatlas.com/stats/
+181,Bloomington,IN,Indiana,15,https://antiquestoreatlas.com/indiana/bloomington/,https://antiquestoreatlas.com/stats/
+182,Carlisle,PA,Pennsylvania,15,https://antiquestoreatlas.com/pennsylvania/carlisle/,https://antiquestoreatlas.com/stats/
+183,Chesapeake,VA,Virginia,15,https://antiquestoreatlas.com/virginia/chesapeake/,https://antiquestoreatlas.com/stats/
+184,Cumming,GA,Georgia,15,https://antiquestoreatlas.com/georgia/cumming/,https://antiquestoreatlas.com/stats/
+185,Dayton,OH,Ohio,15,https://antiquestoreatlas.com/ohio/dayton/,https://antiquestoreatlas.com/stats/
+186,Denver,PA,Pennsylvania,15,https://antiquestoreatlas.com/pennsylvania/denver/,https://antiquestoreatlas.com/stats/
+187,Evansville,IN,Indiana,15,https://antiquestoreatlas.com/indiana/evansville/,https://antiquestoreatlas.com/stats/
+188,Fernandina Beach,FL,Florida,15,https://antiquestoreatlas.com/florida/fernandina-beach/,https://antiquestoreatlas.com/stats/
+189,Fort Lauderdale,FL,Florida,15,https://antiquestoreatlas.com/florida/fort-lauderdale/,https://antiquestoreatlas.com/stats/
+190,Gettysburg,PA,Pennsylvania,15,https://antiquestoreatlas.com/pennsylvania/gettysburg/,https://antiquestoreatlas.com/stats/
+191,Griffin,GA,Georgia,15,https://antiquestoreatlas.com/georgia/griffin/,https://antiquestoreatlas.com/stats/
+192,Honolulu,HI,Hawaii,15,https://antiquestoreatlas.com/hawaii/honolulu/,https://antiquestoreatlas.com/stats/
+193,Hot Springs,AR,Arkansas,15,https://antiquestoreatlas.com/arkansas/hot-springs/,https://antiquestoreatlas.com/stats/
+194,Kingsport,TN,Tennessee,15,https://antiquestoreatlas.com/tennessee/kingsport/,https://antiquestoreatlas.com/stats/
+195,Lebanon,MO,Missouri,15,https://antiquestoreatlas.com/missouri/lebanon/,https://antiquestoreatlas.com/stats/
+196,Leesburg,VA,Virginia,15,https://antiquestoreatlas.com/virginia/leesburg/,https://antiquestoreatlas.com/stats/
+197,Macon,GA,Georgia,15,https://antiquestoreatlas.com/georgia/macon/,https://antiquestoreatlas.com/stats/
+198,Maryville,TN,Tennessee,15,https://antiquestoreatlas.com/tennessee/maryville/,https://antiquestoreatlas.com/stats/
+199,McKinney,TX,Texas,15,https://antiquestoreatlas.com/texas/mckinney/,https://antiquestoreatlas.com/stats/
+200,Mechanicsville,VA,Virginia,15,https://antiquestoreatlas.com/virginia/mechanicsville/,https://antiquestoreatlas.com/stats/
+201,Midland,TX,Texas,15,https://antiquestoreatlas.com/texas/midland/,https://antiquestoreatlas.com/stats/
+202,Milton,FL,Florida,15,https://antiquestoreatlas.com/florida/milton/,https://antiquestoreatlas.com/stats/
+203,Murfreesboro,TN,Tennessee,15,https://antiquestoreatlas.com/tennessee/murfreesboro/,https://antiquestoreatlas.com/stats/
+204,New Hope,PA,Pennsylvania,15,https://antiquestoreatlas.com/pennsylvania/new-hope/,https://antiquestoreatlas.com/stats/
+205,Noblesville,IN,Indiana,15,https://antiquestoreatlas.com/indiana/noblesville/,https://antiquestoreatlas.com/stats/
+206,Petaluma,CA,California,15,https://antiquestoreatlas.com/california/petaluma/,https://antiquestoreatlas.com/stats/
+207,Plano,TX,Texas,15,https://antiquestoreatlas.com/texas/plano/,https://antiquestoreatlas.com/stats/
+208,Pueblo,CO,Colorado,15,https://antiquestoreatlas.com/colorado/pueblo/,https://antiquestoreatlas.com/stats/
+209,Ringgold,GA,Georgia,15,https://antiquestoreatlas.com/georgia/ringgold/,https://antiquestoreatlas.com/stats/
+210,Roanoke,VA,Virginia,15,https://antiquestoreatlas.com/virginia/roanoke/,https://antiquestoreatlas.com/stats/
+211,Salt Lake City,UT,Utah,15,https://antiquestoreatlas.com/utah/salt-lake-city/,https://antiquestoreatlas.com/stats/
+212,Sioux Falls,SD,South Dakota,15,https://antiquestoreatlas.com/south-dakota/sioux-falls/,https://antiquestoreatlas.com/stats/
+213,Summerville,SC,South Carolina,15,https://antiquestoreatlas.com/south-carolina/summerville/,https://antiquestoreatlas.com/stats/
+214,Tallahassee,FL,Florida,15,https://antiquestoreatlas.com/florida/tallahassee/,https://antiquestoreatlas.com/stats/
+215,Tupelo,MS,Mississippi,15,https://antiquestoreatlas.com/mississippi/tupelo/,https://antiquestoreatlas.com/stats/
+216,Alpharetta,GA,Georgia,14,https://antiquestoreatlas.com/georgia/alpharetta/,https://antiquestoreatlas.com/stats/
+217,Annapolis,MD,Maryland,14,https://antiquestoreatlas.com/maryland/annapolis/,https://antiquestoreatlas.com/stats/
+218,Athens,GA,Georgia,14,https://antiquestoreatlas.com/georgia/athens/,https://antiquestoreatlas.com/stats/
+219,Canton,OH,Ohio,14,https://antiquestoreatlas.com/ohio/canton/,https://antiquestoreatlas.com/stats/
+220,Centralia,WA,Washington,14,https://antiquestoreatlas.com/washington/centralia/,https://antiquestoreatlas.com/stats/
+221,Chillicothe,OH,Ohio,14,https://antiquestoreatlas.com/ohio/chillicothe/,https://antiquestoreatlas.com/stats/
+222,Claremore,OK,Oklahoma,14,https://antiquestoreatlas.com/oklahoma/claremore/,https://antiquestoreatlas.com/stats/
+223,Cleveland,TN,Tennessee,14,https://antiquestoreatlas.com/tennessee/cleveland/,https://antiquestoreatlas.com/stats/
+224,Columbia,SC,South Carolina,14,https://antiquestoreatlas.com/south-carolina/columbia/,https://antiquestoreatlas.com/stats/
+225,Decatur,AL,Alabama,14,https://antiquestoreatlas.com/alabama/decatur/,https://antiquestoreatlas.com/stats/
+226,Detroit,MI,Michigan,14,https://antiquestoreatlas.com/michigan/detroit/,https://antiquestoreatlas.com/stats/
+227,Duluth,MN,Minnesota,14,https://antiquestoreatlas.com/minnesota/duluth/,https://antiquestoreatlas.com/stats/
+228,Ellicott City,MD,Maryland,14,https://antiquestoreatlas.com/maryland/ellicott-city/,https://antiquestoreatlas.com/stats/
+229,Fayetteville,TN,Tennessee,14,https://antiquestoreatlas.com/tennessee/fayetteville/,https://antiquestoreatlas.com/stats/
+230,Franklin,IN,Indiana,14,https://antiquestoreatlas.com/indiana/franklin/,https://antiquestoreatlas.com/stats/
+231,Fremont,CA,California,14,https://antiquestoreatlas.com/california/fremont/,https://antiquestoreatlas.com/stats/
+232,Havre de Grace,MD,Maryland,14,https://antiquestoreatlas.com/maryland/havre-de-grace/,https://antiquestoreatlas.com/stats/
+233,Huntington,WV,West Virginia,14,https://antiquestoreatlas.com/west-virginia/huntington/,https://antiquestoreatlas.com/stats/
+234,Jackson,MS,Mississippi,14,https://antiquestoreatlas.com/mississippi/jackson/,https://antiquestoreatlas.com/stats/
+235,Monterey,CA,California,14,https://antiquestoreatlas.com/california/monterey/,https://antiquestoreatlas.com/stats/
+236,Mt Dora,FL,Florida,14,https://antiquestoreatlas.com/florida/mt-dora/,https://antiquestoreatlas.com/stats/
+237,Oakland,CA,California,14,https://antiquestoreatlas.com/california/oakland/,https://antiquestoreatlas.com/stats/
+238,Ocala,FL,Florida,14,https://antiquestoreatlas.com/florida/ocala/,https://antiquestoreatlas.com/stats/
+239,Point Pleasant Beach,NJ,New Jersey,14,https://antiquestoreatlas.com/new-jersey/point-pleasant-beach/,https://antiquestoreatlas.com/stats/
+240,San Jose,CA,California,14,https://antiquestoreatlas.com/california/san-jose/,https://antiquestoreatlas.com/stats/
+241,Springfield,OR,Oregon,14,https://antiquestoreatlas.com/oregon/springfield/,https://antiquestoreatlas.com/stats/
+242,St Charles,MO,Missouri,14,https://antiquestoreatlas.com/missouri/st-charles/,https://antiquestoreatlas.com/stats/
+243,Walnut,IA,Iowa,14,https://antiquestoreatlas.com/iowa/walnut/,https://antiquestoreatlas.com/stats/
+244,Wichita Falls,TX,Texas,14,https://antiquestoreatlas.com/texas/wichita-falls/,https://antiquestoreatlas.com/stats/
+245,Williamsburg,VA,Virginia,14,https://antiquestoreatlas.com/virginia/williamsburg/,https://antiquestoreatlas.com/stats/
+246,Attalla,AL,Alabama,13,https://antiquestoreatlas.com/alabama/attalla/,https://antiquestoreatlas.com/stats/
+247,Bradenton,FL,Florida,13,https://antiquestoreatlas.com/florida/bradenton/,https://antiquestoreatlas.com/stats/
+248,Branson,MO,Missouri,13,https://antiquestoreatlas.com/missouri/branson/,https://antiquestoreatlas.com/stats/
+249,Burlington,NC,North Carolina,13,https://antiquestoreatlas.com/north-carolina/burlington/,https://antiquestoreatlas.com/stats/
+250,Camden,SC,South Carolina,13,https://antiquestoreatlas.com/south-carolina/camden/,https://antiquestoreatlas.com/stats/

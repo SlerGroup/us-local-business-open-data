@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,19,https://exoticvetatlas.com/texas/houston/,https://exoticvetatlas.com/stats/
+2,San Antonio,TX,Texas,19,https://exoticvetatlas.com/texas/san-antonio/,https://exoticvetatlas.com/stats/
+3,Tucson,AZ,Arizona,14,https://exoticvetatlas.com/arizona/tucson/,https://exoticvetatlas.com/stats/
+4,El Paso,TX,Texas,13,https://exoticvetatlas.com/texas/el-paso/,https://exoticvetatlas.com/stats/
+5,Miami,FL,Florida,13,https://exoticvetatlas.com/florida/miami/,https://exoticvetatlas.com/stats/
+6,Austin,TX,Texas,11,https://exoticvetatlas.com/texas/austin/,https://exoticvetatlas.com/stats/
+7,Cincinnati,OH,Ohio,11,https://exoticvetatlas.com/ohio/cincinnati/,https://exoticvetatlas.com/stats/
+8,Los Angeles,CA,California,11,https://exoticvetatlas.com/california/los-angeles/,https://exoticvetatlas.com/stats/
+9,Charlotte,NC,North Carolina,10,https://exoticvetatlas.com/north-carolina/charlotte/,https://exoticvetatlas.com/stats/
+10,Colorado Springs,CO,Colorado,10,https://exoticvetatlas.com/colorado/colorado-springs/,https://exoticvetatlas.com/stats/
+11,Columbus,OH,Ohio,10,https://exoticvetatlas.com/ohio/columbus/,https://exoticvetatlas.com/stats/
+12,Phoenix,AZ,Arizona,10,https://exoticvetatlas.com/arizona/phoenix/,https://exoticvetatlas.com/stats/
+13,Tampa,FL,Florida,10,https://exoticvetatlas.com/florida/tampa/,https://exoticvetatlas.com/stats/
+14,Knoxville,TN,Tennessee,9,https://exoticvetatlas.com/tennessee/knoxville/,https://exoticvetatlas.com/stats/
+15,New York,NY,New York,9,https://exoticvetatlas.com/new-york/new-york/,https://exoticvetatlas.com/stats/
+16,Omaha,NE,Nebraska,9,https://exoticvetatlas.com/nebraska/omaha/,https://exoticvetatlas.com/stats/
+17,San Diego,CA,California,9,https://exoticvetatlas.com/california/san-diego/,https://exoticvetatlas.com/stats/
+18,San Jose,CA,California,9,https://exoticvetatlas.com/california/san-jose/,https://exoticvetatlas.com/stats/
+19,Dallas,TX,Texas,8,https://exoticvetatlas.com/texas/dallas/,https://exoticvetatlas.com/stats/
+20,Jacksonville,FL,Florida,8,https://exoticvetatlas.com/florida/jacksonville/,https://exoticvetatlas.com/stats/
+21,Louisville,KY,Kentucky,8,https://exoticvetatlas.com/kentucky/louisville/,https://exoticvetatlas.com/stats/
+22,Mandeville,LA,Louisiana,8,https://exoticvetatlas.com/louisiana/mandeville/,https://exoticvetatlas.com/stats/
+23,Orlando,FL,Florida,8,https://exoticvetatlas.com/florida/orlando/,https://exoticvetatlas.com/stats/
+24,Philadelphia,PA,Pennsylvania,8,https://exoticvetatlas.com/pennsylvania/philadelphia/,https://exoticvetatlas.com/stats/
+25,Portland,OR,Oregon,8,https://exoticvetatlas.com/oregon/portland/,https://exoticvetatlas.com/stats/
+26,Scottsdale,AZ,Arizona,8,https://exoticvetatlas.com/arizona/scottsdale/,https://exoticvetatlas.com/stats/
+27,Arlington,TX,Texas,7,https://exoticvetatlas.com/texas/arlington/,https://exoticvetatlas.com/stats/
+28,Asheville,NC,North Carolina,7,https://exoticvetatlas.com/north-carolina/asheville/,https://exoticvetatlas.com/stats/
+29,Bradenton,FL,Florida,7,https://exoticvetatlas.com/florida/bradenton/,https://exoticvetatlas.com/stats/
+30,Chicago,IL,Illinois,7,https://exoticvetatlas.com/illinois/chicago/,https://exoticvetatlas.com/stats/
+31,Fort Myers,FL,Florida,7,https://exoticvetatlas.com/florida/fort-myers/,https://exoticvetatlas.com/stats/
+32,Lexington,KY,Kentucky,7,https://exoticvetatlas.com/kentucky/lexington/,https://exoticvetatlas.com/stats/
+33,Naples,FL,Florida,7,https://exoticvetatlas.com/florida/naples/,https://exoticvetatlas.com/stats/
+34,Oklahoma City,OK,Oklahoma,7,https://exoticvetatlas.com/oklahoma/oklahoma-city/,https://exoticvetatlas.com/stats/
+35,Raleigh,NC,North Carolina,7,https://exoticvetatlas.com/north-carolina/raleigh/,https://exoticvetatlas.com/stats/
+36,Rancho Cucamonga,CA,California,7,https://exoticvetatlas.com/california/rancho-cucamonga/,https://exoticvetatlas.com/stats/
+37,Tulsa,OK,Oklahoma,7,https://exoticvetatlas.com/oklahoma/tulsa/,https://exoticvetatlas.com/stats/
+38,Anaheim,CA,California,6,https://exoticvetatlas.com/california/anaheim/,https://exoticvetatlas.com/stats/
+39,Fayetteville,AR,Arkansas,6,https://exoticvetatlas.com/arkansas/fayetteville/,https://exoticvetatlas.com/stats/
+40,Huntington Beach,CA,California,6,https://exoticvetatlas.com/california/huntington-beach/,https://exoticvetatlas.com/stats/
+41,Lancaster,PA,Pennsylvania,6,https://exoticvetatlas.com/pennsylvania/lancaster/,https://exoticvetatlas.com/stats/
+42,Largo,FL,Florida,6,https://exoticvetatlas.com/florida/largo/,https://exoticvetatlas.com/stats/
+43,Las Vegas,NV,Nevada,6,https://exoticvetatlas.com/nevada/las-vegas/,https://exoticvetatlas.com/stats/
+44,Lutz,FL,Florida,6,https://exoticvetatlas.com/florida/lutz/,https://exoticvetatlas.com/stats/
+45,Mesa,AZ,Arizona,6,https://exoticvetatlas.com/arizona/mesa/,https://exoticvetatlas.com/stats/
+46,Pittsburgh,PA,Pennsylvania,6,https://exoticvetatlas.com/pennsylvania/pittsburgh/,https://exoticvetatlas.com/stats/
+47,Tallahassee,FL,Florida,6,https://exoticvetatlas.com/florida/tallahassee/,https://exoticvetatlas.com/stats/
+48,Virginia Beach,VA,Virginia,6,https://exoticvetatlas.com/virginia/virginia-beach/,https://exoticvetatlas.com/stats/
+49,Akron,OH,Ohio,5,https://exoticvetatlas.com/ohio/akron/,https://exoticvetatlas.com/stats/
+50,Atlanta,GA,Georgia,5,https://exoticvetatlas.com/georgia/atlanta/,https://exoticvetatlas.com/stats/
+51,Chesapeake,VA,Virginia,5,https://exoticvetatlas.com/virginia/chesapeake/,https://exoticvetatlas.com/stats/
+52,College Station,TX,Texas,5,https://exoticvetatlas.com/texas/college-station/,https://exoticvetatlas.com/stats/
+53,Conway,AR,Arkansas,5,https://exoticvetatlas.com/arkansas/conway/,https://exoticvetatlas.com/stats/
+54,Coral Springs,FL,Florida,5,https://exoticvetatlas.com/florida/coral-springs/,https://exoticvetatlas.com/stats/
+55,Decatur,GA,Georgia,5,https://exoticvetatlas.com/georgia/decatur/,https://exoticvetatlas.com/stats/
+56,Fort Lauderdale,FL,Florida,5,https://exoticvetatlas.com/florida/fort-lauderdale/,https://exoticvetatlas.com/stats/
+57,Fort Worth,TX,Texas,5,https://exoticvetatlas.com/texas/fort-worth/,https://exoticvetatlas.com/stats/
+58,Fremont,CA,California,5,https://exoticvetatlas.com/california/fremont/,https://exoticvetatlas.com/stats/
+59,Gainesville,FL,Florida,5,https://exoticvetatlas.com/florida/gainesville/,https://exoticvetatlas.com/stats/
+60,Honolulu,HI,Hawaii,5,https://exoticvetatlas.com/hawaii/honolulu/,https://exoticvetatlas.com/stats/
+61,Johns Creek,GA,Georgia,5,https://exoticvetatlas.com/georgia/johns-creek/,https://exoticvetatlas.com/stats/
+62,Kissimmee,FL,Florida,5,https://exoticvetatlas.com/florida/kissimmee/,https://exoticvetatlas.com/stats/
+63,Lincoln,NE,Nebraska,5,https://exoticvetatlas.com/nebraska/lincoln/,https://exoticvetatlas.com/stats/
+64,Littleton,CO,Colorado,5,https://exoticvetatlas.com/colorado/littleton/,https://exoticvetatlas.com/stats/
+65,Long Beach,CA,California,5,https://exoticvetatlas.com/california/long-beach/,https://exoticvetatlas.com/stats/
+66,Madison,WI,Wisconsin,5,https://exoticvetatlas.com/wisconsin/madison/,https://exoticvetatlas.com/stats/
+67,Orange,CA,California,5,https://exoticvetatlas.com/california/orange/,https://exoticvetatlas.com/stats/
+68,San Angelo,TX,Texas,5,https://exoticvetatlas.com/texas/san-angelo/,https://exoticvetatlas.com/stats/
+69,San Francisco,CA,California,5,https://exoticvetatlas.com/california/san-francisco/,https://exoticvetatlas.com/stats/
+70,Santa Rosa,CA,California,5,https://exoticvetatlas.com/california/santa-rosa/,https://exoticvetatlas.com/stats/
+71,Terre Haute,IN,Indiana,5,https://exoticvetatlas.com/indiana/terre-haute/,https://exoticvetatlas.com/stats/
+72,Thousand Oaks,CA,California,5,https://exoticvetatlas.com/california/thousand-oaks/,https://exoticvetatlas.com/stats/
+73,Ventura,CA,California,5,https://exoticvetatlas.com/california/ventura/,https://exoticvetatlas.com/stats/
+74,Wesley Chapel,FL,Florida,5,https://exoticvetatlas.com/florida/wesley-chapel/,https://exoticvetatlas.com/stats/
+75,Abilene,TX,Texas,4,https://exoticvetatlas.com/texas/abilene/,https://exoticvetatlas.com/stats/
+76,Albuquerque,NM,New Mexico,4,https://exoticvetatlas.com/new-mexico/albuquerque/,https://exoticvetatlas.com/stats/
+77,Bakersfield,CA,California,4,https://exoticvetatlas.com/california/bakersfield/,https://exoticvetatlas.com/stats/
+78,Baltimore,MD,Maryland,4,https://exoticvetatlas.com/maryland/baltimore/,https://exoticvetatlas.com/stats/
+79,Billings,MT,Montana,4,https://exoticvetatlas.com/montana/billings/,https://exoticvetatlas.com/stats/
+80,Boise,ID,Idaho,4,https://exoticvetatlas.com/idaho/boise/,https://exoticvetatlas.com/stats/
+81,Brooklyn,NY,New York,4,https://exoticvetatlas.com/new-york/brooklyn/,https://exoticvetatlas.com/stats/
+82,Campbell,CA,California,4,https://exoticvetatlas.com/california/campbell/,https://exoticvetatlas.com/stats/
+83,Cape Coral,FL,Florida,4,https://exoticvetatlas.com/florida/cape-coral/,https://exoticvetatlas.com/stats/
+84,Corona,CA,California,4,https://exoticvetatlas.com/california/corona/,https://exoticvetatlas.com/stats/
+85,Cumming,GA,Georgia,4,https://exoticvetatlas.com/georgia/cumming/,https://exoticvetatlas.com/stats/
+86,Dover,OH,Ohio,4,https://exoticvetatlas.com/ohio/dover/,https://exoticvetatlas.com/stats/
+87,Eugene,OR,Oregon,4,https://exoticvetatlas.com/oregon/eugene/,https://exoticvetatlas.com/stats/
+88,Greensboro,NC,North Carolina,4,https://exoticvetatlas.com/north-carolina/greensboro/,https://exoticvetatlas.com/stats/
+89,Hilliard,OH,Ohio,4,https://exoticvetatlas.com/ohio/hilliard/,https://exoticvetatlas.com/stats/
+90,Hollywood,FL,Florida,4,https://exoticvetatlas.com/florida/hollywood/,https://exoticvetatlas.com/stats/
+91,Independence,MO,Missouri,4,https://exoticvetatlas.com/missouri/independence/,https://exoticvetatlas.com/stats/
+92,Jackson,TN,Tennessee,4,https://exoticvetatlas.com/tennessee/jackson/,https://exoticvetatlas.com/stats/
+93,Madison,AL,Alabama,4,https://exoticvetatlas.com/alabama/madison/,https://exoticvetatlas.com/stats/
+94,Marietta,GA,Georgia,4,https://exoticvetatlas.com/georgia/marietta/,https://exoticvetatlas.com/stats/
+95,McKinney,TX,Texas,4,https://exoticvetatlas.com/texas/mckinney/,https://exoticvetatlas.com/stats/
+96,Metairie,LA,Louisiana,4,https://exoticvetatlas.com/louisiana/metairie/,https://exoticvetatlas.com/stats/
+97,Mt Sterling,KY,Kentucky,4,https://exoticvetatlas.com/kentucky/mt-sterling/,https://exoticvetatlas.com/stats/
+98,Myrtle Beach,SC,South Carolina,4,https://exoticvetatlas.com/south-carolina/myrtle-beach/,https://exoticvetatlas.com/stats/
+99,Nashua,NH,New Hampshire,4,https://exoticvetatlas.com/new-hampshire/nashua/,https://exoticvetatlas.com/stats/
+100,Nashville,TN,Tennessee,4,https://exoticvetatlas.com/tennessee/nashville/,https://exoticvetatlas.com/stats/
+101,New Orleans,LA,Louisiana,4,https://exoticvetatlas.com/louisiana/new-orleans/,https://exoticvetatlas.com/stats/
+102,New Port Richey,FL,Florida,4,https://exoticvetatlas.com/florida/new-port-richey/,https://exoticvetatlas.com/stats/
+103,Newberry,FL,Florida,4,https://exoticvetatlas.com/florida/newberry/,https://exoticvetatlas.com/stats/
+104,Palm Beach Gardens,FL,Florida,4,https://exoticvetatlas.com/florida/palm-beach-gardens/,https://exoticvetatlas.com/stats/
+105,Plano,TX,Texas,4,https://exoticvetatlas.com/texas/plano/,https://exoticvetatlas.com/stats/
+106,Rockford,IL,Illinois,4,https://exoticvetatlas.com/illinois/rockford/,https://exoticvetatlas.com/stats/
+107,Roseville,CA,California,4,https://exoticvetatlas.com/california/roseville/,https://exoticvetatlas.com/stats/
+108,Seattle,WA,Washington,4,https://exoticvetatlas.com/washington/seattle/,https://exoticvetatlas.com/stats/
+109,Simi Valley,CA,California,4,https://exoticvetatlas.com/california/simi-valley/,https://exoticvetatlas.com/stats/
+110,Springfield,MO,Missouri,4,https://exoticvetatlas.com/missouri/springfield/,https://exoticvetatlas.com/stats/
+111,St Petersburg,FL,Florida,4,https://exoticvetatlas.com/florida/st-petersburg/,https://exoticvetatlas.com/stats/
+112,Stockton,CA,California,4,https://exoticvetatlas.com/california/stockton/,https://exoticvetatlas.com/stats/
+113,Tempe,AZ,Arizona,4,https://exoticvetatlas.com/arizona/tempe/,https://exoticvetatlas.com/stats/
+114,Topeka,KS,Kansas,4,https://exoticvetatlas.com/kansas/topeka/,https://exoticvetatlas.com/stats/
+115,Tracy,CA,California,4,https://exoticvetatlas.com/california/tracy/,https://exoticvetatlas.com/stats/
+116,West Monroe,LA,Louisiana,4,https://exoticvetatlas.com/louisiana/west-monroe/,https://exoticvetatlas.com/stats/
+117,Wilmington,DE,Delaware,4,https://exoticvetatlas.com/delaware/wilmington/,https://exoticvetatlas.com/stats/
+118,Wilmington,NC,North Carolina,4,https://exoticvetatlas.com/north-carolina/wilmington/,https://exoticvetatlas.com/stats/
+119,Ann Arbor,MI,Michigan,3,https://exoticvetatlas.com/michigan/ann-arbor/,https://exoticvetatlas.com/stats/
+120,Ashburn,VA,Virginia,3,https://exoticvetatlas.com/virginia/ashburn/,https://exoticvetatlas.com/stats/
+121,Aurora,CO,Colorado,3,https://exoticvetatlas.com/colorado/aurora/,https://exoticvetatlas.com/stats/
+122,Aurora,IL,Illinois,3,https://exoticvetatlas.com/illinois/aurora/,https://exoticvetatlas.com/stats/
+123,Baton Rouge,LA,Louisiana,3,https://exoticvetatlas.com/louisiana/baton-rouge/,https://exoticvetatlas.com/stats/
+124,Bellingham,WA,Washington,3,https://exoticvetatlas.com/washington/bellingham/,https://exoticvetatlas.com/stats/
+125,Bloomington,IL,Illinois,3,https://exoticvetatlas.com/illinois/bloomington/,https://exoticvetatlas.com/stats/
+126,Boerne,TX,Texas,3,https://exoticvetatlas.com/texas/boerne/,https://exoticvetatlas.com/stats/
+127,Buna,TX,Texas,3,https://exoticvetatlas.com/texas/buna/,https://exoticvetatlas.com/stats/
+128,Canton,GA,Georgia,3,https://exoticvetatlas.com/georgia/canton/,https://exoticvetatlas.com/stats/
+129,Carmel,IN,Indiana,3,https://exoticvetatlas.com/indiana/carmel/,https://exoticvetatlas.com/stats/
+130,Carrollton,GA,Georgia,3,https://exoticvetatlas.com/georgia/carrollton/,https://exoticvetatlas.com/stats/
+131,Cary,IL,Illinois,3,https://exoticvetatlas.com/illinois/cary/,https://exoticvetatlas.com/stats/
+132,Centennial,CO,Colorado,3,https://exoticvetatlas.com/colorado/centennial/,https://exoticvetatlas.com/stats/
+133,Clearwater,FL,Florida,3,https://exoticvetatlas.com/florida/clearwater/,https://exoticvetatlas.com/stats/
+134,Costa Mesa,CA,California,3,https://exoticvetatlas.com/california/costa-mesa/,https://exoticvetatlas.com/stats/
+135,Covington,GA,Georgia,3,https://exoticvetatlas.com/georgia/covington/,https://exoticvetatlas.com/stats/
+136,Cranberry Twp,PA,Pennsylvania,3,https://exoticvetatlas.com/pennsylvania/cranberry-twp/,https://exoticvetatlas.com/stats/
+137,Cypress,TX,Texas,3,https://exoticvetatlas.com/texas/cypress/,https://exoticvetatlas.com/stats/
+138,Davenport,IA,Iowa,3,https://exoticvetatlas.com/iowa/davenport/,https://exoticvetatlas.com/stats/
+139,Dayton,OH,Ohio,3,https://exoticvetatlas.com/ohio/dayton/,https://exoticvetatlas.com/stats/
+140,Denver,CO,Colorado,3,https://exoticvetatlas.com/colorado/denver/,https://exoticvetatlas.com/stats/
+141,Des Moines,IA,Iowa,3,https://exoticvetatlas.com/iowa/des-moines/,https://exoticvetatlas.com/stats/
+142,Detroit,MI,Michigan,3,https://exoticvetatlas.com/michigan/detroit/,https://exoticvetatlas.com/stats/
+143,Easton,MD,Maryland,3,https://exoticvetatlas.com/maryland/easton/,https://exoticvetatlas.com/stats/
+144,Encinitas,CA,California,3,https://exoticvetatlas.com/california/encinitas/,https://exoticvetatlas.com/stats/
+145,Escondido,CA,California,3,https://exoticvetatlas.com/california/escondido/,https://exoticvetatlas.com/stats/
+146,Fort Collins,CO,Colorado,3,https://exoticvetatlas.com/colorado/fort-collins/,https://exoticvetatlas.com/stats/
+147,Franklin,IN,Indiana,3,https://exoticvetatlas.com/indiana/franklin/,https://exoticvetatlas.com/stats/
+148,Fredericksburg,VA,Virginia,3,https://exoticvetatlas.com/virginia/fredericksburg/,https://exoticvetatlas.com/stats/
+149,Fresno,CA,California,3,https://exoticvetatlas.com/california/fresno/,https://exoticvetatlas.com/stats/
+150,Garland,TX,Texas,3,https://exoticvetatlas.com/texas/garland/,https://exoticvetatlas.com/stats/
+151,Gilbert,AZ,Arizona,3,https://exoticvetatlas.com/arizona/gilbert/,https://exoticvetatlas.com/stats/
+152,Glendale,AZ,Arizona,3,https://exoticvetatlas.com/arizona/glendale/,https://exoticvetatlas.com/stats/
+153,Golden,CO,Colorado,3,https://exoticvetatlas.com/colorado/golden/,https://exoticvetatlas.com/stats/
+154,Grapevine,TX,Texas,3,https://exoticvetatlas.com/texas/grapevine/,https://exoticvetatlas.com/stats/
+155,Green Bay,WI,Wisconsin,3,https://exoticvetatlas.com/wisconsin/green-bay/,https://exoticvetatlas.com/stats/
+156,Grove City,OH,Ohio,3,https://exoticvetatlas.com/ohio/grove-city/,https://exoticvetatlas.com/stats/
+157,Harrisburg,PA,Pennsylvania,3,https://exoticvetatlas.com/pennsylvania/harrisburg/,https://exoticvetatlas.com/stats/
+158,Henrico,VA,Virginia,3,https://exoticvetatlas.com/virginia/henrico/,https://exoticvetatlas.com/stats/
+159,Huntersville,NC,North Carolina,3,https://exoticvetatlas.com/north-carolina/huntersville/,https://exoticvetatlas.com/stats/
+160,Huntsville,AL,Alabama,3,https://exoticvetatlas.com/alabama/huntsville/,https://exoticvetatlas.com/stats/
+161,Inglewood,CA,California,3,https://exoticvetatlas.com/california/inglewood/,https://exoticvetatlas.com/stats/
+162,Janesville,WI,Wisconsin,3,https://exoticvetatlas.com/wisconsin/janesville/,https://exoticvetatlas.com/stats/
+163,Johnson City,TN,Tennessee,3,https://exoticvetatlas.com/tennessee/johnson-city/,https://exoticvetatlas.com/stats/
+164,Kansas City,KS,Kansas,3,https://exoticvetatlas.com/kansas/kansas-city/,https://exoticvetatlas.com/stats/
+165,Katy,TX,Texas,3,https://exoticvetatlas.com/texas/katy/,https://exoticvetatlas.com/stats/
+166,Kerrville,TX,Texas,3,https://exoticvetatlas.com/texas/kerrville/,https://exoticvetatlas.com/stats/
+167,Lafayette,IN,Indiana,3,https://exoticvetatlas.com/indiana/lafayette/,https://exoticvetatlas.com/stats/
+168,Laguna Hills,CA,California,3,https://exoticvetatlas.com/california/laguna-hills/,https://exoticvetatlas.com/stats/
+169,Lakeland,FL,Florida,3,https://exoticvetatlas.com/florida/lakeland/,https://exoticvetatlas.com/stats/
+170,Little Rock,AR,Arkansas,3,https://exoticvetatlas.com/arkansas/little-rock/,https://exoticvetatlas.com/stats/
+171,Livonia,MI,Michigan,3,https://exoticvetatlas.com/michigan/livonia/,https://exoticvetatlas.com/stats/
+172,Long Beach,MS,Mississippi,3,https://exoticvetatlas.com/mississippi/long-beach/,https://exoticvetatlas.com/stats/
+173,Longmont,CO,Colorado,3,https://exoticvetatlas.com/colorado/longmont/,https://exoticvetatlas.com/stats/
+174,Lubbock,TX,Texas,3,https://exoticvetatlas.com/texas/lubbock/,https://exoticvetatlas.com/stats/
+175,Magnolia,TX,Texas,3,https://exoticvetatlas.com/texas/magnolia/,https://exoticvetatlas.com/stats/
+176,Marysville,OH,Ohio,3,https://exoticvetatlas.com/ohio/marysville/,https://exoticvetatlas.com/stats/
+177,Marysville,WA,Washington,3,https://exoticvetatlas.com/washington/marysville/,https://exoticvetatlas.com/stats/
+178,Middletown,CT,Connecticut,3,https://exoticvetatlas.com/connecticut/middletown/,https://exoticvetatlas.com/stats/
+179,Midlothian,VA,Virginia,3,https://exoticvetatlas.com/virginia/midlothian/,https://exoticvetatlas.com/stats/
+180,Milwaukee,WI,Wisconsin,3,https://exoticvetatlas.com/wisconsin/milwaukee/,https://exoticvetatlas.com/stats/
+181,Missoula,MT,Montana,3,https://exoticvetatlas.com/montana/missoula/,https://exoticvetatlas.com/stats/
+182,Mobile,AL,Alabama,3,https://exoticvetatlas.com/alabama/mobile/,https://exoticvetatlas.com/stats/
+183,Monroeville,PA,Pennsylvania,3,https://exoticvetatlas.com/pennsylvania/monroeville/,https://exoticvetatlas.com/stats/
+184,Morgantown,WV,West Virginia,3,https://exoticvetatlas.com/west-virginia/morgantown/,https://exoticvetatlas.com/stats/
+185,Murfreesboro,TN,Tennessee,3,https://exoticvetatlas.com/tennessee/murfreesboro/,https://exoticvetatlas.com/stats/
+186,Muskogee,OK,Oklahoma,3,https://exoticvetatlas.com/oklahoma/muskogee/,https://exoticvetatlas.com/stats/
+187,Ocala,FL,Florida,3,https://exoticvetatlas.com/florida/ocala/,https://exoticvetatlas.com/stats/
+188,Olathe,KS,Kansas,3,https://exoticvetatlas.com/kansas/olathe/,https://exoticvetatlas.com/stats/
+189,Oregon City,OR,Oregon,3,https://exoticvetatlas.com/oregon/oregon-city/,https://exoticvetatlas.com/stats/
+190,Palm Harbor,FL,Florida,3,https://exoticvetatlas.com/florida/palm-harbor/,https://exoticvetatlas.com/stats/
+191,Palmdale,CA,California,3,https://exoticvetatlas.com/california/palmdale/,https://exoticvetatlas.com/stats/
+192,Pasadena,CA,California,3,https://exoticvetatlas.com/california/pasadena/,https://exoticvetatlas.com/stats/
+193,Pensacola,FL,Florida,3,https://exoticvetatlas.com/florida/pensacola/,https://exoticvetatlas.com/stats/
+194,Pinecrest,FL,Florida,3,https://exoticvetatlas.com/florida/pinecrest/,https://exoticvetatlas.com/stats/
+195,Richmond,VA,Virginia,3,https://exoticvetatlas.com/virginia/richmond/,https://exoticvetatlas.com/stats/
+196,Rock Hill,SC,South Carolina,3,https://exoticvetatlas.com/south-carolina/rock-hill/,https://exoticvetatlas.com/stats/
+197,Rockledge,FL,Florida,3,https://exoticvetatlas.com/florida/rockledge/,https://exoticvetatlas.com/stats/
+198,Roswell,GA,Georgia,3,https://exoticvetatlas.com/georgia/roswell/,https://exoticvetatlas.com/stats/
+199,Sacramento,CA,California,3,https://exoticvetatlas.com/california/sacramento/,https://exoticvetatlas.com/stats/
+200,Santa Clarita,CA,California,3,https://exoticvetatlas.com/california/santa-clarita/,https://exoticvetatlas.com/stats/
+201,Shreveport,LA,Louisiana,3,https://exoticvetatlas.com/louisiana/shreveport/,https://exoticvetatlas.com/stats/
+202,Sioux Falls,SD,South Dakota,3,https://exoticvetatlas.com/south-dakota/sioux-falls/,https://exoticvetatlas.com/stats/
+203,South Miami,FL,Florida,3,https://exoticvetatlas.com/florida/south-miami/,https://exoticvetatlas.com/stats/
+204,Spokane,WA,Washington,3,https://exoticvetatlas.com/washington/spokane/,https://exoticvetatlas.com/stats/
+205,Spring Hill,FL,Florida,3,https://exoticvetatlas.com/florida/spring-hill/,https://exoticvetatlas.com/stats/
+206,St Louis,MO,Missouri,3,https://exoticvetatlas.com/missouri/st-louis/,https://exoticvetatlas.com/stats/
+207,Stillwater,OK,Oklahoma,3,https://exoticvetatlas.com/oklahoma/stillwater/,https://exoticvetatlas.com/stats/
+208,Tacoma,WA,Washington,3,https://exoticvetatlas.com/washington/tacoma/,https://exoticvetatlas.com/stats/
+209,Tamaqua,PA,Pennsylvania,3,https://exoticvetatlas.com/pennsylvania/tamaqua/,https://exoticvetatlas.com/stats/
+210,Temecula,CA,California,3,https://exoticvetatlas.com/california/temecula/,https://exoticvetatlas.com/stats/
+211,Weaverville,NC,North Carolina,3,https://exoticvetatlas.com/north-carolina/weaverville/,https://exoticvetatlas.com/stats/
+212,West Chester,PA,Pennsylvania,3,https://exoticvetatlas.com/pennsylvania/west-chester/,https://exoticvetatlas.com/stats/
+213,West Des Moines,IA,Iowa,3,https://exoticvetatlas.com/iowa/west-des-moines/,https://exoticvetatlas.com/stats/
+214,Wichita,KS,Kansas,3,https://exoticvetatlas.com/kansas/wichita/,https://exoticvetatlas.com/stats/
+215,Yorktown,VA,Virginia,3,https://exoticvetatlas.com/virginia/yorktown/,https://exoticvetatlas.com/stats/
+216,Zanesville,OH,Ohio,3,https://exoticvetatlas.com/ohio/zanesville/,https://exoticvetatlas.com/stats/
+217,Acton,MA,Massachusetts,2,https://exoticvetatlas.com/massachusetts/acton/,https://exoticvetatlas.com/stats/
+218,Alamogordo,NM,New Mexico,2,https://exoticvetatlas.com/new-mexico/alamogordo/,https://exoticvetatlas.com/stats/
+219,Alexandria,VA,Virginia,2,https://exoticvetatlas.com/virginia/alexandria/,https://exoticvetatlas.com/stats/
+220,Algonquin,IL,Illinois,2,https://exoticvetatlas.com/illinois/algonquin/,https://exoticvetatlas.com/stats/
+221,Allentown,PA,Pennsylvania,2,https://exoticvetatlas.com/pennsylvania/allentown/,https://exoticvetatlas.com/stats/
+222,Altadena,CA,California,2,https://exoticvetatlas.com/california/altadena/,https://exoticvetatlas.com/stats/
+223,Ames,IA,Iowa,2,https://exoticvetatlas.com/iowa/ames/,https://exoticvetatlas.com/stats/
+224,Anchorage,AK,Alaska,2,https://exoticvetatlas.com/alaska/anchorage/,https://exoticvetatlas.com/stats/
+225,Antioch,TN,Tennessee,2,https://exoticvetatlas.com/tennessee/antioch/,https://exoticvetatlas.com/stats/
+226,Apopka,FL,Florida,2,https://exoticvetatlas.com/florida/apopka/,https://exoticvetatlas.com/stats/
+227,Apple Valley,CA,California,2,https://exoticvetatlas.com/california/apple-valley/,https://exoticvetatlas.com/stats/
+228,Arab,AL,Alabama,2,https://exoticvetatlas.com/alabama/arab/,https://exoticvetatlas.com/stats/
+229,Arnold,MD,Maryland,2,https://exoticvetatlas.com/maryland/arnold/,https://exoticvetatlas.com/stats/
+230,Ashland,VA,Virginia,2,https://exoticvetatlas.com/virginia/ashland/,https://exoticvetatlas.com/stats/
+231,Athens,GA,Georgia,2,https://exoticvetatlas.com/georgia/athens/,https://exoticvetatlas.com/stats/
+232,Augusta,GA,Georgia,2,https://exoticvetatlas.com/georgia/augusta/,https://exoticvetatlas.com/stats/
+233,Aurora,OH,Ohio,2,https://exoticvetatlas.com/ohio/aurora/,https://exoticvetatlas.com/stats/
+234,Ballston Spa,NY,New York,2,https://exoticvetatlas.com/new-york/ballston-spa/,https://exoticvetatlas.com/stats/
+235,Banner Elk,NC,North Carolina,2,https://exoticvetatlas.com/north-carolina/banner-elk/,https://exoticvetatlas.com/stats/
+236,Batavia,OH,Ohio,2,https://exoticvetatlas.com/ohio/batavia/,https://exoticvetatlas.com/stats/
+237,Batesville,AR,Arkansas,2,https://exoticvetatlas.com/arkansas/batesville/,https://exoticvetatlas.com/stats/
+238,Bel Air,MD,Maryland,2,https://exoticvetatlas.com/maryland/bel-air/,https://exoticvetatlas.com/stats/
+239,Bellevue,WA,Washington,2,https://exoticvetatlas.com/washington/bellevue/,https://exoticvetatlas.com/stats/
+240,Bellville,TX,Texas,2,https://exoticvetatlas.com/texas/bellville/,https://exoticvetatlas.com/stats/
+241,Bend,OR,Oregon,2,https://exoticvetatlas.com/oregon/bend/,https://exoticvetatlas.com/stats/
+242,Biloxi,MS,Mississippi,2,https://exoticvetatlas.com/mississippi/biloxi/,https://exoticvetatlas.com/stats/
+243,Bismarck,ND,North Dakota,2,https://exoticvetatlas.com/north-dakota/bismarck/,https://exoticvetatlas.com/stats/
+244,Blue Ridge,GA,Georgia,2,https://exoticvetatlas.com/georgia/blue-ridge/,https://exoticvetatlas.com/stats/
+245,Bluffton,SC,South Carolina,2,https://exoticvetatlas.com/south-carolina/bluffton/,https://exoticvetatlas.com/stats/
+246,Boca Raton,FL,Florida,2,https://exoticvetatlas.com/florida/boca-raton/,https://exoticvetatlas.com/stats/
+247,Boulder,CO,Colorado,2,https://exoticvetatlas.com/colorado/boulder/,https://exoticvetatlas.com/stats/
+248,Bowling Green,KY,Kentucky,2,https://exoticvetatlas.com/kentucky/bowling-green/,https://exoticvetatlas.com/stats/
+249,Bozeman,MT,Montana,2,https://exoticvetatlas.com/montana/bozeman/,https://exoticvetatlas.com/stats/
+250,Brandon,FL,Florida,2,https://exoticvetatlas.com/florida/brandon/,https://exoticvetatlas.com/stats/

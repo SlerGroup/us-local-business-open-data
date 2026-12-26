@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1669,39431263,4.23,65.1,14.5,https://thebookstoreatlas.com/stats/
+NY,New York,1077,19867248,5.42,69.3,13.9,https://thebookstoreatlas.com/stats/
+TX,Texas,1056,31290831,3.37,62.3,14.9,https://thebookstoreatlas.com/stats/
+FL,Florida,826,23372215,3.53,58.8,11.6,https://thebookstoreatlas.com/stats/
+PA,Pennsylvania,678,13078751,5.18,65.3,16.2,https://thebookstoreatlas.com/stats/
+IL,Illinois,560,12710158,4.41,67.0,14.6,https://thebookstoreatlas.com/stats/
+MI,Michigan,544,10140459,5.36,63.8,14.7,https://thebookstoreatlas.com/stats/
+NC,North Carolina,534,11046024,4.83,59.7,13.3,https://thebookstoreatlas.com/stats/
+OH,Ohio,513,11883304,4.32,62.2,16.4,https://thebookstoreatlas.com/stats/
+MA,Massachusetts,461,7136171,6.46,70.5,15.6,https://thebookstoreatlas.com/stats/
+GA,Georgia,452,11180878,4.04,61.7,12.8,https://thebookstoreatlas.com/stats/
+WA,Washington,445,7958180,5.59,70.1,15.1,https://thebookstoreatlas.com/stats/
+VA,Virginia,439,8811195,4.98,65.6,15.0,https://thebookstoreatlas.com/stats/
+NJ,New Jersey,341,9500851,3.59,64.2,15.8,https://thebookstoreatlas.com/stats/
+TN,Tennessee,340,7227750,4.7,61.5,11.5,https://thebookstoreatlas.com/stats/
+CO,Colorado,326,5957493,5.47,62.0,17.8,https://thebookstoreatlas.com/stats/
+IN,Indiana,321,6924275,4.64,61.4,15.0,https://thebookstoreatlas.com/stats/
+OR,Oregon,319,4272371,7.47,69.3,14.1,https://thebookstoreatlas.com/stats/
+MO,Missouri,294,6245466,4.71,63.3,11.9,https://thebookstoreatlas.com/stats/
+WI,Wisconsin,286,5960975,4.8,67.5,16.4,https://thebookstoreatlas.com/stats/
+MN,Minnesota,266,5793151,4.59,70.3,12.8,https://thebookstoreatlas.com/stats/
+AZ,Arizona,261,7582384,3.44,60.5,12.6,https://thebookstoreatlas.com/stats/
+MD,Maryland,261,6263220,4.17,67.8,11.9,https://thebookstoreatlas.com/stats/
+KY,Kentucky,234,4588372,5.1,63.7,13.2,https://thebookstoreatlas.com/stats/
+SC,South Carolina,229,5478831,4.18,63.3,13.5,https://thebookstoreatlas.com/stats/
+AL,Alabama,220,5157699,4.27,65.5,11.8,https://thebookstoreatlas.com/stats/
+CT,Connecticut,196,3675069,5.33,64.3,14.3,https://thebookstoreatlas.com/stats/
+OK,Oklahoma,195,4095393,4.76,58.5,15.4,https://thebookstoreatlas.com/stats/
+UT,Utah,166,3503613,4.74,68.1,12.0,https://thebookstoreatlas.com/stats/
+IA,Iowa,164,3241488,5.06,65.9,18.3,https://thebookstoreatlas.com/stats/
+LA,Louisiana,163,4597740,3.55,57.7,8.0,https://thebookstoreatlas.com/stats/
+ME,Maine,154,1405012,10.96,64.9,11.7,https://thebookstoreatlas.com/stats/
+AR,Arkansas,142,3088354,4.6,54.2,13.4,https://thebookstoreatlas.com/stats/
+KS,Kansas,139,2970606,4.68,64.0,9.4,https://thebookstoreatlas.com/stats/
+NV,Nevada,125,3267467,3.83,63.2,10.4,https://thebookstoreatlas.com/stats/
+NM,New Mexico,123,2130256,5.77,65.9,13.0,https://thebookstoreatlas.com/stats/
+NH,New Hampshire,113,1409032,8.02,66.4,13.3,https://thebookstoreatlas.com/stats/
+MS,Mississippi,112,2943045,3.81,50.0,8.0,https://thebookstoreatlas.com/stats/
+WV,West Virginia,100,1769979,5.65,64.0,7.0,https://thebookstoreatlas.com/stats/
+ID,Idaho,93,2001619,4.65,60.2,12.9,https://thebookstoreatlas.com/stats/
+NE,Nebraska,92,2005465,4.59,59.8,16.3,https://thebookstoreatlas.com/stats/
+MT,Montana,90,1137233,7.91,62.2,11.1,https://thebookstoreatlas.com/stats/
+VT,Vermont,75,648493,11.57,80.0,14.7,https://thebookstoreatlas.com/stats/
+RI,Rhode Island,64,1112308,5.75,68.8,17.2,https://thebookstoreatlas.com/stats/
+DE,Delaware,54,1051917,5.13,64.8,9.3,https://thebookstoreatlas.com/stats/
+HI,Hawaii,53,1446146,3.66,52.8,15.1,https://thebookstoreatlas.com/stats/
+AK,Alaska,51,740133,6.89,62.7,19.6,https://thebookstoreatlas.com/stats/
+DC,District of Columbia,50,702250,7.12,70.0,20.0,https://thebookstoreatlas.com/stats/
+ND,North Dakota,46,796568,5.77,58.7,17.4,https://thebookstoreatlas.com/stats/
+WY,Wyoming,43,587618,7.32,48.8,11.6,https://thebookstoreatlas.com/stats/
+SD,South Dakota,36,924669,3.89,61.1,8.3,https://thebookstoreatlas.com/stats/

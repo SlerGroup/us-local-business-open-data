@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,954,https://pharmacyatlas.com/new-york/new-york/,https://pharmacyatlas.com/stats/
+2,Houston,TX,Texas,558,https://pharmacyatlas.com/texas/houston/,https://pharmacyatlas.com/stats/
+3,Brooklyn,NY,New York,446,https://pharmacyatlas.com/new-york/brooklyn/,https://pharmacyatlas.com/stats/
+4,Los Angeles,CA,California,330,https://pharmacyatlas.com/california/los-angeles/,https://pharmacyatlas.com/stats/
+5,Chicago,IL,Illinois,292,https://pharmacyatlas.com/illinois/chicago/,https://pharmacyatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,274,https://pharmacyatlas.com/pennsylvania/philadelphia/,https://pharmacyatlas.com/stats/
+7,Bronx,NY,New York,234,https://pharmacyatlas.com/new-york/bronx/,https://pharmacyatlas.com/stats/
+8,San Antonio,TX,Texas,222,https://pharmacyatlas.com/texas/san-antonio/,https://pharmacyatlas.com/stats/
+9,Miami,FL,Florida,220,https://pharmacyatlas.com/florida/miami/,https://pharmacyatlas.com/stats/
+10,Las Vegas,NV,Nevada,194,https://pharmacyatlas.com/nevada/las-vegas/,https://pharmacyatlas.com/stats/
+11,Tampa,FL,Florida,191,https://pharmacyatlas.com/florida/tampa/,https://pharmacyatlas.com/stats/
+12,Dallas,TX,Texas,186,https://pharmacyatlas.com/texas/dallas/,https://pharmacyatlas.com/stats/
+13,Phoenix,AZ,Arizona,157,https://pharmacyatlas.com/arizona/phoenix/,https://pharmacyatlas.com/stats/
+14,Detroit,MI,Michigan,146,https://pharmacyatlas.com/michigan/detroit/,https://pharmacyatlas.com/stats/
+15,Orlando,FL,Florida,137,https://pharmacyatlas.com/florida/orlando/,https://pharmacyatlas.com/stats/
+16,Indianapolis,IN,Indiana,122,https://pharmacyatlas.com/indiana/indianapolis/,https://pharmacyatlas.com/stats/
+17,Austin,TX,Texas,121,https://pharmacyatlas.com/texas/austin/,https://pharmacyatlas.com/stats/
+18,Jacksonville,FL,Florida,117,https://pharmacyatlas.com/florida/jacksonville/,https://pharmacyatlas.com/stats/
+19,Baltimore,MD,Maryland,114,https://pharmacyatlas.com/maryland/baltimore/,https://pharmacyatlas.com/stats/
+20,Fort Worth,TX,Texas,113,https://pharmacyatlas.com/texas/fort-worth/,https://pharmacyatlas.com/stats/
+21,Charlotte,NC,North Carolina,112,https://pharmacyatlas.com/north-carolina/charlotte/,https://pharmacyatlas.com/stats/
+22,Columbus,OH,Ohio,112,https://pharmacyatlas.com/ohio/columbus/,https://pharmacyatlas.com/stats/
+23,San Diego,CA,California,109,https://pharmacyatlas.com/california/san-diego/,https://pharmacyatlas.com/stats/
+24,Atlanta,GA,Georgia,102,https://pharmacyatlas.com/georgia/atlanta/,https://pharmacyatlas.com/stats/
+25,Washington,DC,District of Columbia,99,https://pharmacyatlas.com/district-of-columbia/washington/,https://pharmacyatlas.com/stats/
+26,Flushing,NY,New York,95,https://pharmacyatlas.com/new-york/flushing/,https://pharmacyatlas.com/stats/
+27,Louisville,KY,Kentucky,93,https://pharmacyatlas.com/kentucky/louisville/,https://pharmacyatlas.com/stats/
+28,San Jose,CA,California,93,https://pharmacyatlas.com/california/san-jose/,https://pharmacyatlas.com/stats/
+29,Tucson,AZ,Arizona,90,https://pharmacyatlas.com/arizona/tucson/,https://pharmacyatlas.com/stats/
+30,San Francisco,CA,California,83,https://pharmacyatlas.com/california/san-francisco/,https://pharmacyatlas.com/stats/
+31,Pittsburgh,PA,Pennsylvania,82,https://pharmacyatlas.com/pennsylvania/pittsburgh/,https://pharmacyatlas.com/stats/
+32,Hialeah,FL,Florida,81,https://pharmacyatlas.com/florida/hialeah/,https://pharmacyatlas.com/stats/
+33,Nashville,TN,Tennessee,80,https://pharmacyatlas.com/tennessee/nashville/,https://pharmacyatlas.com/stats/
+34,Raleigh,NC,North Carolina,79,https://pharmacyatlas.com/north-carolina/raleigh/,https://pharmacyatlas.com/stats/
+35,Albuquerque,NM,New Mexico,78,https://pharmacyatlas.com/new-mexico/albuquerque/,https://pharmacyatlas.com/stats/
+36,Sacramento,CA,California,77,https://pharmacyatlas.com/california/sacramento/,https://pharmacyatlas.com/stats/
+37,Seattle,WA,Washington,76,https://pharmacyatlas.com/washington/seattle/,https://pharmacyatlas.com/stats/
+38,Jersey City,NJ,New Jersey,75,https://pharmacyatlas.com/new-jersey/jersey-city/,https://pharmacyatlas.com/stats/
+39,Omaha,NE,Nebraska,75,https://pharmacyatlas.com/nebraska/omaha/,https://pharmacyatlas.com/stats/
+40,Bakersfield,CA,California,74,https://pharmacyatlas.com/california/bakersfield/,https://pharmacyatlas.com/stats/
+41,Oklahoma City,OK,Oklahoma,74,https://pharmacyatlas.com/oklahoma/oklahoma-city/,https://pharmacyatlas.com/stats/
+42,El Paso,TX,Texas,71,https://pharmacyatlas.com/texas/el-paso/,https://pharmacyatlas.com/stats/
+43,Cincinnati,OH,Ohio,70,https://pharmacyatlas.com/ohio/cincinnati/,https://pharmacyatlas.com/stats/
+44,Denver,CO,Colorado,70,https://pharmacyatlas.com/colorado/denver/,https://pharmacyatlas.com/stats/
+45,Memphis,TN,Tennessee,69,https://pharmacyatlas.com/tennessee/memphis/,https://pharmacyatlas.com/stats/
+46,Portland,OR,Oregon,66,https://pharmacyatlas.com/oregon/portland/,https://pharmacyatlas.com/stats/
+47,Baton Rouge,LA,Louisiana,65,https://pharmacyatlas.com/louisiana/baton-rouge/,https://pharmacyatlas.com/stats/
+48,Staten Island,NY,New York,65,https://pharmacyatlas.com/new-york/staten-island/,https://pharmacyatlas.com/stats/
+49,Mesa,AZ,Arizona,64,https://pharmacyatlas.com/arizona/mesa/,https://pharmacyatlas.com/stats/
+50,Little Rock,AR,Arkansas,63,https://pharmacyatlas.com/arkansas/little-rock/,https://pharmacyatlas.com/stats/
+51,Plano,TX,Texas,62,https://pharmacyatlas.com/texas/plano/,https://pharmacyatlas.com/stats/
+52,Dearborn,MI,Michigan,60,https://pharmacyatlas.com/michigan/dearborn/,https://pharmacyatlas.com/stats/
+53,Fresno,CA,California,60,https://pharmacyatlas.com/california/fresno/,https://pharmacyatlas.com/stats/
+54,Knoxville,TN,Tennessee,60,https://pharmacyatlas.com/tennessee/knoxville/,https://pharmacyatlas.com/stats/
+55,Scottsdale,AZ,Arizona,60,https://pharmacyatlas.com/arizona/scottsdale/,https://pharmacyatlas.com/stats/
+56,Katy,TX,Texas,59,https://pharmacyatlas.com/texas/katy/,https://pharmacyatlas.com/stats/
+57,Newark,NJ,New Jersey,59,https://pharmacyatlas.com/new-jersey/newark/,https://pharmacyatlas.com/stats/
+58,Arlington,TX,Texas,58,https://pharmacyatlas.com/texas/arlington/,https://pharmacyatlas.com/stats/
+59,Colorado Springs,CO,Colorado,58,https://pharmacyatlas.com/colorado/colorado-springs/,https://pharmacyatlas.com/stats/
+60,Milwaukee,WI,Wisconsin,58,https://pharmacyatlas.com/wisconsin/milwaukee/,https://pharmacyatlas.com/stats/
+61,Glendale,CA,California,57,https://pharmacyatlas.com/california/glendale/,https://pharmacyatlas.com/stats/
+62,Tulsa,OK,Oklahoma,57,https://pharmacyatlas.com/oklahoma/tulsa/,https://pharmacyatlas.com/stats/
+63,Richmond,VA,Virginia,55,https://pharmacyatlas.com/virginia/richmond/,https://pharmacyatlas.com/stats/
+64,New Orleans,LA,Louisiana,53,https://pharmacyatlas.com/louisiana/new-orleans/,https://pharmacyatlas.com/stats/
+65,Jamaica,NY,New York,51,https://pharmacyatlas.com/new-york/jamaica/,https://pharmacyatlas.com/stats/
+66,Lexington,KY,Kentucky,51,https://pharmacyatlas.com/kentucky/lexington/,https://pharmacyatlas.com/stats/
+67,Minneapolis,MN,Minnesota,51,https://pharmacyatlas.com/minnesota/minneapolis/,https://pharmacyatlas.com/stats/
+68,Boston,MA,Massachusetts,50,https://pharmacyatlas.com/massachusetts/boston/,https://pharmacyatlas.com/stats/
+69,Birmingham,AL,Alabama,49,https://pharmacyatlas.com/alabama/birmingham/,https://pharmacyatlas.com/stats/
+70,Columbia,SC,South Carolina,49,https://pharmacyatlas.com/south-carolina/columbia/,https://pharmacyatlas.com/stats/
+71,Fort Myers,FL,Florida,48,https://pharmacyatlas.com/florida/fort-myers/,https://pharmacyatlas.com/stats/
+72,Greensboro,NC,North Carolina,48,https://pharmacyatlas.com/north-carolina/greensboro/,https://pharmacyatlas.com/stats/
+73,Kansas City,MO,Missouri,48,https://pharmacyatlas.com/missouri/kansas-city/,https://pharmacyatlas.com/stats/
+74,Long Beach,CA,California,48,https://pharmacyatlas.com/california/long-beach/,https://pharmacyatlas.com/stats/
+75,Naples,FL,Florida,48,https://pharmacyatlas.com/florida/naples/,https://pharmacyatlas.com/stats/
+76,Sarasota,FL,Florida,48,https://pharmacyatlas.com/florida/sarasota/,https://pharmacyatlas.com/stats/
+77,Cleveland,OH,Ohio,47,https://pharmacyatlas.com/ohio/cleveland/,https://pharmacyatlas.com/stats/
+78,Mobile,AL,Alabama,47,https://pharmacyatlas.com/alabama/mobile/,https://pharmacyatlas.com/stats/
+79,Saint Louis,MO,Missouri,47,https://pharmacyatlas.com/missouri/saint-louis/,https://pharmacyatlas.com/stats/
+80,Anaheim,CA,California,46,https://pharmacyatlas.com/california/anaheim/,https://pharmacyatlas.com/stats/
+81,Sugar Land,TX,Texas,45,https://pharmacyatlas.com/texas/sugar-land/,https://pharmacyatlas.com/stats/
+82,Santa Ana,CA,California,44,https://pharmacyatlas.com/california/santa-ana/,https://pharmacyatlas.com/stats/
+83,Yonkers,NY,New York,44,https://pharmacyatlas.com/new-york/yonkers/,https://pharmacyatlas.com/stats/
+84,Alexandria,VA,Virginia,43,https://pharmacyatlas.com/virginia/alexandria/,https://pharmacyatlas.com/stats/
+85,Aurora,CO,Colorado,43,https://pharmacyatlas.com/colorado/aurora/,https://pharmacyatlas.com/stats/
+86,St Louis,MO,Missouri,43,https://pharmacyatlas.com/missouri/st-louis/,https://pharmacyatlas.com/stats/
+87,West Palm Beach,FL,Florida,43,https://pharmacyatlas.com/florida/west-palm-beach/,https://pharmacyatlas.com/stats/
+88,Dayton,OH,Ohio,41,https://pharmacyatlas.com/ohio/dayton/,https://pharmacyatlas.com/stats/
+89,Greenville,SC,South Carolina,41,https://pharmacyatlas.com/south-carolina/greenville/,https://pharmacyatlas.com/stats/
+90,Huntsville,AL,Alabama,41,https://pharmacyatlas.com/alabama/huntsville/,https://pharmacyatlas.com/stats/
+91,Irvine,CA,California,41,https://pharmacyatlas.com/california/irvine/,https://pharmacyatlas.com/stats/
+92,Lubbock,TX,Texas,41,https://pharmacyatlas.com/texas/lubbock/,https://pharmacyatlas.com/stats/
+93,Ocala,FL,Florida,41,https://pharmacyatlas.com/florida/ocala/,https://pharmacyatlas.com/stats/
+94,Paterson,NJ,New Jersey,41,https://pharmacyatlas.com/new-jersey/paterson/,https://pharmacyatlas.com/stats/
+95,Spring,TX,Texas,41,https://pharmacyatlas.com/texas/spring/,https://pharmacyatlas.com/stats/
+96,Warren,MI,Michigan,41,https://pharmacyatlas.com/michigan/warren/,https://pharmacyatlas.com/stats/
+97,Wichita,KS,Kansas,41,https://pharmacyatlas.com/kansas/wichita/,https://pharmacyatlas.com/stats/
+98,Allentown,PA,Pennsylvania,40,https://pharmacyatlas.com/pennsylvania/allentown/,https://pharmacyatlas.com/stats/
+99,Salt Lake City,UT,Utah,40,https://pharmacyatlas.com/utah/salt-lake-city/,https://pharmacyatlas.com/stats/
+100,Savannah,GA,Georgia,40,https://pharmacyatlas.com/georgia/savannah/,https://pharmacyatlas.com/stats/
+101,Toledo,OH,Ohio,40,https://pharmacyatlas.com/ohio/toledo/,https://pharmacyatlas.com/stats/
+102,Westminster,CA,California,40,https://pharmacyatlas.com/california/westminster/,https://pharmacyatlas.com/stats/
+103,Irving,TX,Texas,39,https://pharmacyatlas.com/texas/irving/,https://pharmacyatlas.com/stats/
+104,Marietta,GA,Georgia,39,https://pharmacyatlas.com/georgia/marietta/,https://pharmacyatlas.com/stats/
+105,Rochester,NY,New York,39,https://pharmacyatlas.com/new-york/rochester/,https://pharmacyatlas.com/stats/
+106,Fort Wayne,IN,Indiana,38,https://pharmacyatlas.com/indiana/fort-wayne/,https://pharmacyatlas.com/stats/
+107,Garden Grove,CA,California,38,https://pharmacyatlas.com/california/garden-grove/,https://pharmacyatlas.com/stats/
+108,Honolulu,HI,Hawaii,38,https://pharmacyatlas.com/hawaii/honolulu/,https://pharmacyatlas.com/stats/
+109,Lafayette,LA,Louisiana,38,https://pharmacyatlas.com/louisiana/lafayette/,https://pharmacyatlas.com/stats/
+110,St Petersburg,FL,Florida,38,https://pharmacyatlas.com/florida/st-petersburg/,https://pharmacyatlas.com/stats/
+111,Virginia Beach,VA,Virginia,38,https://pharmacyatlas.com/virginia/virginia-beach/,https://pharmacyatlas.com/stats/
+112,Burbank,CA,California,37,https://pharmacyatlas.com/california/burbank/,https://pharmacyatlas.com/stats/
+113,Chandler,AZ,Arizona,37,https://pharmacyatlas.com/arizona/chandler/,https://pharmacyatlas.com/stats/
+114,Corpus Christi,TX,Texas,37,https://pharmacyatlas.com/texas/corpus-christi/,https://pharmacyatlas.com/stats/
+115,Kissimmee,FL,Florida,37,https://pharmacyatlas.com/florida/kissimmee/,https://pharmacyatlas.com/stats/
+116,Lincoln,NE,Nebraska,37,https://pharmacyatlas.com/nebraska/lincoln/,https://pharmacyatlas.com/stats/
+117,Winston-Salem,NC,North Carolina,37,https://pharmacyatlas.com/north-carolina/winston-salem/,https://pharmacyatlas.com/stats/
+118,Boca Raton,FL,Florida,36,https://pharmacyatlas.com/florida/boca-raton/,https://pharmacyatlas.com/stats/
+119,Tallahassee,FL,Florida,36,https://pharmacyatlas.com/florida/tallahassee/,https://pharmacyatlas.com/stats/
+120,Frisco,TX,Texas,35,https://pharmacyatlas.com/texas/frisco/,https://pharmacyatlas.com/stats/
+121,Grand Rapids,MI,Michigan,35,https://pharmacyatlas.com/michigan/grand-rapids/,https://pharmacyatlas.com/stats/
+122,Henderson,NV,Nevada,35,https://pharmacyatlas.com/nevada/henderson/,https://pharmacyatlas.com/stats/
+123,New Port Richey,FL,Florida,35,https://pharmacyatlas.com/florida/new-port-richey/,https://pharmacyatlas.com/stats/
+124,Pensacola,FL,Florida,35,https://pharmacyatlas.com/florida/pensacola/,https://pharmacyatlas.com/stats/
+125,Riverside,CA,California,35,https://pharmacyatlas.com/california/riverside/,https://pharmacyatlas.com/stats/
+126,Amarillo,TX,Texas,34,https://pharmacyatlas.com/texas/amarillo/,https://pharmacyatlas.com/stats/
+127,Buffalo,NY,New York,34,https://pharmacyatlas.com/new-york/buffalo/,https://pharmacyatlas.com/stats/
+128,Cary,NC,North Carolina,34,https://pharmacyatlas.com/north-carolina/cary/,https://pharmacyatlas.com/stats/
+129,Columbus,GA,Georgia,34,https://pharmacyatlas.com/georgia/columbus/,https://pharmacyatlas.com/stats/
+130,Flint,MI,Michigan,34,https://pharmacyatlas.com/michigan/flint/,https://pharmacyatlas.com/stats/
+131,Fort Lauderdale,FL,Florida,34,https://pharmacyatlas.com/florida/fort-lauderdale/,https://pharmacyatlas.com/stats/
+132,Oakland,CA,California,34,https://pharmacyatlas.com/california/oakland/,https://pharmacyatlas.com/stats/
+133,Shreveport,LA,Louisiana,34,https://pharmacyatlas.com/louisiana/shreveport/,https://pharmacyatlas.com/stats/
+134,Tacoma,WA,Washington,34,https://pharmacyatlas.com/washington/tacoma/,https://pharmacyatlas.com/stats/
+135,Garland,TX,Texas,33,https://pharmacyatlas.com/texas/garland/,https://pharmacyatlas.com/stats/
+136,Gilbert,AZ,Arizona,33,https://pharmacyatlas.com/arizona/gilbert/,https://pharmacyatlas.com/stats/
+137,Modesto,CA,California,33,https://pharmacyatlas.com/california/modesto/,https://pharmacyatlas.com/stats/
+138,Spokane,WA,Washington,33,https://pharmacyatlas.com/washington/spokane/,https://pharmacyatlas.com/stats/
+139,Stockton,CA,California,33,https://pharmacyatlas.com/california/stockton/,https://pharmacyatlas.com/stats/
+140,Clearwater,FL,Florida,32,https://pharmacyatlas.com/florida/clearwater/,https://pharmacyatlas.com/stats/
+141,Durham,NC,North Carolina,32,https://pharmacyatlas.com/north-carolina/durham/,https://pharmacyatlas.com/stats/
+142,Evansville,IN,Indiana,32,https://pharmacyatlas.com/indiana/evansville/,https://pharmacyatlas.com/stats/
+143,Glendale,AZ,Arizona,32,https://pharmacyatlas.com/arizona/glendale/,https://pharmacyatlas.com/stats/
+144,Littleton,CO,Colorado,32,https://pharmacyatlas.com/colorado/littleton/,https://pharmacyatlas.com/stats/
+145,Livonia,MI,Michigan,32,https://pharmacyatlas.com/michigan/livonia/,https://pharmacyatlas.com/stats/
+146,Montgomery,AL,Alabama,32,https://pharmacyatlas.com/alabama/montgomery/,https://pharmacyatlas.com/stats/
+147,Pembroke Pines,FL,Florida,32,https://pharmacyatlas.com/florida/pembroke-pines/,https://pharmacyatlas.com/stats/
+148,Reno,NV,Nevada,32,https://pharmacyatlas.com/nevada/reno/,https://pharmacyatlas.com/stats/
+149,McAllen,TX,Texas,31,https://pharmacyatlas.com/texas/mcallen/,https://pharmacyatlas.com/stats/
+150,Metairie,LA,Louisiana,31,https://pharmacyatlas.com/louisiana/metairie/,https://pharmacyatlas.com/stats/
+151,Sterling Heights,MI,Michigan,31,https://pharmacyatlas.com/michigan/sterling-heights/,https://pharmacyatlas.com/stats/
+152,Bradenton,FL,Florida,30,https://pharmacyatlas.com/florida/bradenton/,https://pharmacyatlas.com/stats/
+153,Cypress,TX,Texas,30,https://pharmacyatlas.com/texas/cypress/,https://pharmacyatlas.com/stats/
+154,Fayetteville,NC,North Carolina,30,https://pharmacyatlas.com/north-carolina/fayetteville/,https://pharmacyatlas.com/stats/
+155,Jackson Heights,NY,New York,30,https://pharmacyatlas.com/new-york/jackson-heights/,https://pharmacyatlas.com/stats/
+156,Madison,WI,Wisconsin,30,https://pharmacyatlas.com/wisconsin/madison/,https://pharmacyatlas.com/stats/
+157,Overland Park,KS,Kansas,30,https://pharmacyatlas.com/kansas/overland-park/,https://pharmacyatlas.com/stats/
+158,Pasadena,CA,California,30,https://pharmacyatlas.com/california/pasadena/,https://pharmacyatlas.com/stats/
+159,Pasadena,TX,Texas,30,https://pharmacyatlas.com/texas/pasadena/,https://pharmacyatlas.com/stats/
+160,Pearland,TX,Texas,30,https://pharmacyatlas.com/texas/pearland/,https://pharmacyatlas.com/stats/
+161,Roanoke,VA,Virginia,30,https://pharmacyatlas.com/virginia/roanoke/,https://pharmacyatlas.com/stats/
+162,Springfield,MO,Missouri,30,https://pharmacyatlas.com/missouri/springfield/,https://pharmacyatlas.com/stats/
+163,Torrance,CA,California,30,https://pharmacyatlas.com/california/torrance/,https://pharmacyatlas.com/stats/
+164,Vancouver,WA,Washington,30,https://pharmacyatlas.com/washington/vancouver/,https://pharmacyatlas.com/stats/
+165,Arlington,VA,Virginia,29,https://pharmacyatlas.com/virginia/arlington/,https://pharmacyatlas.com/stats/
+166,Brownsville,TX,Texas,29,https://pharmacyatlas.com/texas/brownsville/,https://pharmacyatlas.com/stats/
+167,Charleston,SC,South Carolina,29,https://pharmacyatlas.com/south-carolina/charleston/,https://pharmacyatlas.com/stats/
+168,Florence,SC,South Carolina,29,https://pharmacyatlas.com/south-carolina/florence/,https://pharmacyatlas.com/stats/
+169,Hollywood,FL,Florida,29,https://pharmacyatlas.com/florida/hollywood/,https://pharmacyatlas.com/stats/
+170,Macon,GA,Georgia,29,https://pharmacyatlas.com/georgia/macon/,https://pharmacyatlas.com/stats/
+171,Melbourne,FL,Florida,29,https://pharmacyatlas.com/florida/melbourne/,https://pharmacyatlas.com/stats/
+172,Wilmington,NC,North Carolina,29,https://pharmacyatlas.com/north-carolina/wilmington/,https://pharmacyatlas.com/stats/
+173,Augusta,GA,Georgia,28,https://pharmacyatlas.com/georgia/augusta/,https://pharmacyatlas.com/stats/
+174,Chattanooga,TN,Tennessee,28,https://pharmacyatlas.com/tennessee/chattanooga/,https://pharmacyatlas.com/stats/
+175,Des Moines,IA,Iowa,28,https://pharmacyatlas.com/iowa/des-moines/,https://pharmacyatlas.com/stats/
+176,Gainesville,FL,Florida,28,https://pharmacyatlas.com/florida/gainesville/,https://pharmacyatlas.com/stats/
+177,Huntington Beach,CA,California,28,https://pharmacyatlas.com/california/huntington-beach/,https://pharmacyatlas.com/stats/
+178,Lawrenceville,GA,Georgia,28,https://pharmacyatlas.com/georgia/lawrenceville/,https://pharmacyatlas.com/stats/
+179,Monroe,LA,Louisiana,28,https://pharmacyatlas.com/louisiana/monroe/,https://pharmacyatlas.com/stats/
+180,Southfield,MI,Michigan,28,https://pharmacyatlas.com/michigan/southfield/,https://pharmacyatlas.com/stats/
+181,Tyler,TX,Texas,28,https://pharmacyatlas.com/texas/tyler/,https://pharmacyatlas.com/stats/
+182,Beverly Hills,CA,California,27,https://pharmacyatlas.com/california/beverly-hills/,https://pharmacyatlas.com/stats/
+183,Conroe,TX,Texas,27,https://pharmacyatlas.com/texas/conroe/,https://pharmacyatlas.com/stats/
+184,Elizabeth,NJ,New Jersey,27,https://pharmacyatlas.com/new-jersey/elizabeth/,https://pharmacyatlas.com/stats/
+185,Worcester,MA,Massachusetts,27,https://pharmacyatlas.com/massachusetts/worcester/,https://pharmacyatlas.com/stats/
+186,Chesapeake,VA,Virginia,26,https://pharmacyatlas.com/virginia/chesapeake/,https://pharmacyatlas.com/stats/
+187,Columbia,MO,Missouri,26,https://pharmacyatlas.com/missouri/columbia/,https://pharmacyatlas.com/stats/
+188,Decatur,AL,Alabama,26,https://pharmacyatlas.com/alabama/decatur/,https://pharmacyatlas.com/stats/
+189,Fairfax,VA,Virginia,26,https://pharmacyatlas.com/virginia/fairfax/,https://pharmacyatlas.com/stats/
+190,Hempstead,NY,New York,26,https://pharmacyatlas.com/new-york/hempstead/,https://pharmacyatlas.com/stats/
+191,Johnson City,TN,Tennessee,26,https://pharmacyatlas.com/tennessee/johnson-city/,https://pharmacyatlas.com/stats/
+192,Lake Charles,LA,Louisiana,26,https://pharmacyatlas.com/louisiana/lake-charles/,https://pharmacyatlas.com/stats/
+193,Lakeland,FL,Florida,26,https://pharmacyatlas.com/florida/lakeland/,https://pharmacyatlas.com/stats/
+194,Lansing,MI,Michigan,26,https://pharmacyatlas.com/michigan/lansing/,https://pharmacyatlas.com/stats/
+195,Myrtle Beach,SC,South Carolina,26,https://pharmacyatlas.com/south-carolina/myrtle-beach/,https://pharmacyatlas.com/stats/
+196,Richmond,TX,Texas,26,https://pharmacyatlas.com/texas/richmond/,https://pharmacyatlas.com/stats/
+197,Akron,OH,Ohio,25,https://pharmacyatlas.com/ohio/akron/,https://pharmacyatlas.com/stats/
+198,Asheville,NC,North Carolina,25,https://pharmacyatlas.com/north-carolina/asheville/,https://pharmacyatlas.com/stats/
+199,Charleston,WV,West Virginia,25,https://pharmacyatlas.com/west-virginia/charleston/,https://pharmacyatlas.com/stats/
+200,Corona,CA,California,25,https://pharmacyatlas.com/california/corona/,https://pharmacyatlas.com/stats/
+201,Decatur,GA,Georgia,25,https://pharmacyatlas.com/georgia/decatur/,https://pharmacyatlas.com/stats/
+202,Edinburg,TX,Texas,25,https://pharmacyatlas.com/texas/edinburg/,https://pharmacyatlas.com/stats/
+203,Edmond,OK,Oklahoma,25,https://pharmacyatlas.com/oklahoma/edmond/,https://pharmacyatlas.com/stats/
+204,Fort Smith,AR,Arkansas,25,https://pharmacyatlas.com/arkansas/fort-smith/,https://pharmacyatlas.com/stats/
+205,Missouri City,TX,Texas,25,https://pharmacyatlas.com/texas/missouri-city/,https://pharmacyatlas.com/stats/
+206,Peoria,AZ,Arizona,25,https://pharmacyatlas.com/arizona/peoria/,https://pharmacyatlas.com/stats/
+207,Saint Paul,MN,Minnesota,25,https://pharmacyatlas.com/minnesota/saint-paul/,https://pharmacyatlas.com/stats/
+208,Silver Spring,MD,Maryland,25,https://pharmacyatlas.com/maryland/silver-spring/,https://pharmacyatlas.com/stats/
+209,Tempe,AZ,Arizona,25,https://pharmacyatlas.com/arizona/tempe/,https://pharmacyatlas.com/stats/
+210,Union City,NJ,New Jersey,25,https://pharmacyatlas.com/new-jersey/union-city/,https://pharmacyatlas.com/stats/
+211,Boise,ID,Idaho,24,https://pharmacyatlas.com/idaho/boise/,https://pharmacyatlas.com/stats/
+212,Boynton Beach,FL,Florida,24,https://pharmacyatlas.com/florida/boynton-beach/,https://pharmacyatlas.com/stats/
+213,Cedar Rapids,IA,Iowa,24,https://pharmacyatlas.com/iowa/cedar-rapids/,https://pharmacyatlas.com/stats/
+214,Delray Beach,FL,Florida,24,https://pharmacyatlas.com/florida/delray-beach/,https://pharmacyatlas.com/stats/
+215,Lancaster,PA,Pennsylvania,24,https://pharmacyatlas.com/pennsylvania/lancaster/,https://pharmacyatlas.com/stats/
+216,Murfreesboro,TN,Tennessee,24,https://pharmacyatlas.com/tennessee/murfreesboro/,https://pharmacyatlas.com/stats/
+217,Paducah,KY,Kentucky,24,https://pharmacyatlas.com/kentucky/paducah/,https://pharmacyatlas.com/stats/
+218,Richardson,TX,Texas,24,https://pharmacyatlas.com/texas/richardson/,https://pharmacyatlas.com/stats/
+219,San Bernardino,CA,California,24,https://pharmacyatlas.com/california/san-bernardino/,https://pharmacyatlas.com/stats/
+220,Santa Monica,CA,California,24,https://pharmacyatlas.com/california/santa-monica/,https://pharmacyatlas.com/stats/
+221,Topeka,KS,Kansas,24,https://pharmacyatlas.com/kansas/topeka/,https://pharmacyatlas.com/stats/
+222,Wilmington,DE,Delaware,24,https://pharmacyatlas.com/delaware/wilmington/,https://pharmacyatlas.com/stats/
+223,Dothan,AL,Alabama,23,https://pharmacyatlas.com/alabama/dothan/,https://pharmacyatlas.com/stats/
+224,Fargo,ND,North Dakota,23,https://pharmacyatlas.com/north-dakota/fargo/,https://pharmacyatlas.com/stats/
+225,Gulfport,MS,Mississippi,23,https://pharmacyatlas.com/mississippi/gulfport/,https://pharmacyatlas.com/stats/
+226,Laredo,TX,Texas,23,https://pharmacyatlas.com/texas/laredo/,https://pharmacyatlas.com/stats/
+227,McKinney,TX,Texas,23,https://pharmacyatlas.com/texas/mckinney/,https://pharmacyatlas.com/stats/
+228,Sioux Falls,SD,South Dakota,23,https://pharmacyatlas.com/south-dakota/sioux-falls/,https://pharmacyatlas.com/stats/
+229,Spartanburg,SC,South Carolina,23,https://pharmacyatlas.com/south-carolina/spartanburg/,https://pharmacyatlas.com/stats/
+230,Syracuse,NY,New York,23,https://pharmacyatlas.com/new-york/syracuse/,https://pharmacyatlas.com/stats/
+231,Trenton,NJ,New Jersey,23,https://pharmacyatlas.com/new-jersey/trenton/,https://pharmacyatlas.com/stats/
+232,Abilene,TX,Texas,22,https://pharmacyatlas.com/texas/abilene/,https://pharmacyatlas.com/stats/
+233,Athens,GA,Georgia,22,https://pharmacyatlas.com/georgia/athens/,https://pharmacyatlas.com/stats/
+234,Aurora,IL,Illinois,22,https://pharmacyatlas.com/illinois/aurora/,https://pharmacyatlas.com/stats/
+235,Bayonne,NJ,New Jersey,22,https://pharmacyatlas.com/new-jersey/bayonne/,https://pharmacyatlas.com/stats/
+236,Bowling Green,KY,Kentucky,22,https://pharmacyatlas.com/kentucky/bowling-green/,https://pharmacyatlas.com/stats/
+237,Charlottesville,VA,Virginia,22,https://pharmacyatlas.com/virginia/charlottesville/,https://pharmacyatlas.com/stats/
+238,Clifton,NJ,New Jersey,22,https://pharmacyatlas.com/new-jersey/clifton/,https://pharmacyatlas.com/stats/
+239,Frederick,MD,Maryland,22,https://pharmacyatlas.com/maryland/frederick/,https://pharmacyatlas.com/stats/
+240,Fredericksburg,VA,Virginia,22,https://pharmacyatlas.com/virginia/fredericksburg/,https://pharmacyatlas.com/stats/
+241,Grand Prairie,TX,Texas,22,https://pharmacyatlas.com/texas/grand-prairie/,https://pharmacyatlas.com/stats/
+242,Orange,CA,California,22,https://pharmacyatlas.com/california/orange/,https://pharmacyatlas.com/stats/
+243,Oxnard,CA,California,22,https://pharmacyatlas.com/california/oxnard/,https://pharmacyatlas.com/stats/
+244,Peoria,IL,Illinois,22,https://pharmacyatlas.com/illinois/peoria/,https://pharmacyatlas.com/stats/
+245,Saginaw,MI,Michigan,22,https://pharmacyatlas.com/michigan/saginaw/,https://pharmacyatlas.com/stats/
+246,Simi Valley,CA,California,22,https://pharmacyatlas.com/california/simi-valley/,https://pharmacyatlas.com/stats/
+247,Springfield,IL,Illinois,22,https://pharmacyatlas.com/illinois/springfield/,https://pharmacyatlas.com/stats/
+248,Springfield,MA,Massachusetts,22,https://pharmacyatlas.com/massachusetts/springfield/,https://pharmacyatlas.com/stats/
+249,Westland,MI,Michigan,22,https://pharmacyatlas.com/michigan/westland/,https://pharmacyatlas.com/stats/
+250,Anchorage,AK,Alaska,21,https://pharmacyatlas.com/alaska/anchorage/,https://pharmacyatlas.com/stats/

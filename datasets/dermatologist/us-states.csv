@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+FL,Florida,1052,23372215,4.5,79.3,2.0,https://dermatologistatlas.com/stats/
+CA,California,1033,39431263,2.62,74.1,2.1,https://dermatologistatlas.com/stats/
+NY,New York,752,19867248,3.79,77.9,1.5,https://dermatologistatlas.com/stats/
+TX,Texas,695,31290831,2.22,79.9,1.4,https://dermatologistatlas.com/stats/
+NJ,New Jersey,313,9500851,3.29,74.4,1.3,https://dermatologistatlas.com/stats/
+PA,Pennsylvania,313,13078751,2.39,80.8,1.6,https://dermatologistatlas.com/stats/
+IL,Illinois,279,12710158,2.2,76.0,0.7,https://dermatologistatlas.com/stats/
+MI,Michigan,278,10140459,2.74,79.9,1.1,https://dermatologistatlas.com/stats/
+OH,Ohio,272,11883304,2.29,70.2,1.1,https://dermatologistatlas.com/stats/
+NC,North Carolina,260,11046024,2.35,83.5,0.8,https://dermatologistatlas.com/stats/
+GA,Georgia,256,11180878,2.29,82.4,2.3,https://dermatologistatlas.com/stats/
+AZ,Arizona,242,7582384,3.19,82.6,2.5,https://dermatologistatlas.com/stats/
+VA,Virginia,205,8811195,2.33,79.5,2.4,https://dermatologistatlas.com/stats/
+MD,Maryland,186,6263220,2.97,68.8,2.7,https://dermatologistatlas.com/stats/
+MA,Massachusetts,182,7136171,2.55,76.9,1.6,https://dermatologistatlas.com/stats/
+TN,Tennessee,173,7227750,2.39,79.2,4.0,https://dermatologistatlas.com/stats/
+CO,Colorado,161,5957493,2.7,77.6,0.6,https://dermatologistatlas.com/stats/
+WA,Washington,144,7958180,1.81,83.3,0.7,https://dermatologistatlas.com/stats/
+IN,Indiana,134,6924275,1.94,87.3,3.0,https://dermatologistatlas.com/stats/
+MO,Missouri,121,6245466,1.94,81.0,5.8,https://dermatologistatlas.com/stats/
+AL,Alabama,119,5157699,2.31,79.0,5.9,https://dermatologistatlas.com/stats/
+LA,Louisiana,116,4597740,2.52,72.4,2.6,https://dermatologistatlas.com/stats/
+SC,South Carolina,114,5478831,2.08,76.3,1.8,https://dermatologistatlas.com/stats/
+WI,Wisconsin,100,5960975,1.68,83.0,2.0,https://dermatologistatlas.com/stats/
+CT,Connecticut,95,3675069,2.58,73.7,6.3,https://dermatologistatlas.com/stats/
+OR,Oregon,95,4272371,2.22,82.1,4.2,https://dermatologistatlas.com/stats/
+KY,Kentucky,92,4588372,2.01,69.6,10.9,https://dermatologistatlas.com/stats/
+NV,Nevada,79,3267467,2.42,79.7,0.0,https://dermatologistatlas.com/stats/
+MN,Minnesota,78,5793151,1.35,80.8,3.8,https://dermatologistatlas.com/stats/
+OK,Oklahoma,73,4095393,1.78,69.9,1.4,https://dermatologistatlas.com/stats/
+IA,Iowa,71,3241488,2.19,66.2,1.4,https://dermatologistatlas.com/stats/
+UT,Utah,69,3503613,1.97,87.0,0.0,https://dermatologistatlas.com/stats/
+MS,Mississippi,63,2943045,2.14,60.3,0.0,https://dermatologistatlas.com/stats/
+KS,Kansas,60,2970606,2.02,68.3,3.3,https://dermatologistatlas.com/stats/
+AR,Arkansas,53,3088354,1.72,86.8,0.0,https://dermatologistatlas.com/stats/
+ID,Idaho,53,2001619,2.65,92.5,0.0,https://dermatologistatlas.com/stats/
+NE,Nebraska,53,2005465,2.64,73.6,1.9,https://dermatologistatlas.com/stats/
+WV,West Virginia,42,1769979,2.37,73.8,0.0,https://dermatologistatlas.com/stats/
+HI,Hawaii,41,1446146,2.84,87.8,2.4,https://dermatologistatlas.com/stats/
+NH,New Hampshire,37,1409032,2.63,86.5,0.0,https://dermatologistatlas.com/stats/
+RI,Rhode Island,37,1112308,3.33,64.9,2.7,https://dermatologistatlas.com/stats/
+NM,New Mexico,36,2130256,1.69,77.8,5.6,https://dermatologistatlas.com/stats/
+MT,Montana,29,1137233,2.55,79.3,0.0,https://dermatologistatlas.com/stats/
+DE,Delaware,21,1051917,2.0,76.2,0.0,https://dermatologistatlas.com/stats/
+ME,Maine,19,1405012,1.35,78.9,0.0,https://dermatologistatlas.com/stats/
+DC,District of Columbia,18,702250,2.56,88.9,0.0,https://dermatologistatlas.com/stats/
+WY,Wyoming,18,587618,3.06,83.3,0.0,https://dermatologistatlas.com/stats/
+AK,Alaska,16,740133,2.16,93.8,0.0,https://dermatologistatlas.com/stats/
+SD,South Dakota,16,924669,1.73,93.8,0.0,https://dermatologistatlas.com/stats/
+VT,Vermont,10,648493,1.54,70.0,0.0,https://dermatologistatlas.com/stats/
+ND,North Dakota,8,796568,1.0,100.0,0.0,https://dermatologistatlas.com/stats/

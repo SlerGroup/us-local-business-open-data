@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Los Angeles,CA,California,163,https://doggroomeratlas.com/california/los-angeles/,https://doggroomeratlas.com/stats/
+2,New York,NY,New York,159,https://doggroomeratlas.com/new-york/new-york/,https://doggroomeratlas.com/stats/
+3,Houston,TX,Texas,134,https://doggroomeratlas.com/texas/houston/,https://doggroomeratlas.com/stats/
+4,Chicago,IL,Illinois,128,https://doggroomeratlas.com/illinois/chicago/,https://doggroomeratlas.com/stats/
+5,Las Vegas,NV,Nevada,123,https://doggroomeratlas.com/nevada/las-vegas/,https://doggroomeratlas.com/stats/
+6,San Antonio,TX,Texas,109,https://doggroomeratlas.com/texas/san-antonio/,https://doggroomeratlas.com/stats/
+7,Phoenix,AZ,Arizona,102,https://doggroomeratlas.com/arizona/phoenix/,https://doggroomeratlas.com/stats/
+8,Miami,FL,Florida,99,https://doggroomeratlas.com/florida/miami/,https://doggroomeratlas.com/stats/
+9,San Diego,CA,California,97,https://doggroomeratlas.com/california/san-diego/,https://doggroomeratlas.com/stats/
+10,El Paso,TX,Texas,83,https://doggroomeratlas.com/texas/el-paso/,https://doggroomeratlas.com/stats/
+11,Albuquerque,NM,New Mexico,75,https://doggroomeratlas.com/new-mexico/albuquerque/,https://doggroomeratlas.com/stats/
+12,Jacksonville,FL,Florida,72,https://doggroomeratlas.com/florida/jacksonville/,https://doggroomeratlas.com/stats/
+13,Austin,TX,Texas,71,https://doggroomeratlas.com/texas/austin/,https://doggroomeratlas.com/stats/
+14,Colorado Springs,CO,Colorado,65,https://doggroomeratlas.com/colorado/colorado-springs/,https://doggroomeratlas.com/stats/
+15,Tucson,AZ,Arizona,62,https://doggroomeratlas.com/arizona/tucson/,https://doggroomeratlas.com/stats/
+16,Tampa,FL,Florida,58,https://doggroomeratlas.com/florida/tampa/,https://doggroomeratlas.com/stats/
+17,Orlando,FL,Florida,57,https://doggroomeratlas.com/florida/orlando/,https://doggroomeratlas.com/stats/
+18,Dallas,TX,Texas,51,https://doggroomeratlas.com/texas/dallas/,https://doggroomeratlas.com/stats/
+19,Indianapolis,IN,Indiana,51,https://doggroomeratlas.com/indiana/indianapolis/,https://doggroomeratlas.com/stats/
+20,Sarasota,FL,Florida,50,https://doggroomeratlas.com/florida/sarasota/,https://doggroomeratlas.com/stats/
+21,Denver,CO,Colorado,49,https://doggroomeratlas.com/colorado/denver/,https://doggroomeratlas.com/stats/
+22,Oklahoma City,OK,Oklahoma,49,https://doggroomeratlas.com/oklahoma/oklahoma-city/,https://doggroomeratlas.com/stats/
+23,Cincinnati,OH,Ohio,44,https://doggroomeratlas.com/ohio/cincinnati/,https://doggroomeratlas.com/stats/
+24,Mesa,AZ,Arizona,44,https://doggroomeratlas.com/arizona/mesa/,https://doggroomeratlas.com/stats/
+25,Charlotte,NC,North Carolina,43,https://doggroomeratlas.com/north-carolina/charlotte/,https://doggroomeratlas.com/stats/
+26,Louisville,KY,Kentucky,42,https://doggroomeratlas.com/kentucky/louisville/,https://doggroomeratlas.com/stats/
+27,Wichita,KS,Kansas,42,https://doggroomeratlas.com/kansas/wichita/,https://doggroomeratlas.com/stats/
+28,Wilmington,NC,North Carolina,41,https://doggroomeratlas.com/north-carolina/wilmington/,https://doggroomeratlas.com/stats/
+29,Columbus,OH,Ohio,40,https://doggroomeratlas.com/ohio/columbus/,https://doggroomeratlas.com/stats/
+30,Omaha,NE,Nebraska,40,https://doggroomeratlas.com/nebraska/omaha/,https://doggroomeratlas.com/stats/
+31,Portland,OR,Oregon,40,https://doggroomeratlas.com/oregon/portland/,https://doggroomeratlas.com/stats/
+32,Amarillo,TX,Texas,39,https://doggroomeratlas.com/texas/amarillo/,https://doggroomeratlas.com/stats/
+33,Naples,FL,Florida,39,https://doggroomeratlas.com/florida/naples/,https://doggroomeratlas.com/stats/
+34,Raleigh,NC,North Carolina,39,https://doggroomeratlas.com/north-carolina/raleigh/,https://doggroomeratlas.com/stats/
+35,San Francisco,CA,California,39,https://doggroomeratlas.com/california/san-francisco/,https://doggroomeratlas.com/stats/
+36,Bakersfield,CA,California,38,https://doggroomeratlas.com/california/bakersfield/,https://doggroomeratlas.com/stats/
+37,Philadelphia,PA,Pennsylvania,38,https://doggroomeratlas.com/pennsylvania/philadelphia/,https://doggroomeratlas.com/stats/
+38,San Jose,CA,California,38,https://doggroomeratlas.com/california/san-jose/,https://doggroomeratlas.com/stats/
+39,Brooklyn,NY,New York,37,https://doggroomeratlas.com/new-york/brooklyn/,https://doggroomeratlas.com/stats/
+40,Fort Wayne,IN,Indiana,37,https://doggroomeratlas.com/indiana/fort-wayne/,https://doggroomeratlas.com/stats/
+41,Fresno,CA,California,37,https://doggroomeratlas.com/california/fresno/,https://doggroomeratlas.com/stats/
+42,Knoxville,TN,Tennessee,36,https://doggroomeratlas.com/tennessee/knoxville/,https://doggroomeratlas.com/stats/
+43,Scottsdale,AZ,Arizona,36,https://doggroomeratlas.com/arizona/scottsdale/,https://doggroomeratlas.com/stats/
+44,Spokane,WA,Washington,36,https://doggroomeratlas.com/washington/spokane/,https://doggroomeratlas.com/stats/
+45,St Louis,MO,Missouri,36,https://doggroomeratlas.com/missouri/st-louis/,https://doggroomeratlas.com/stats/
+46,Fort Myers,FL,Florida,35,https://doggroomeratlas.com/florida/fort-myers/,https://doggroomeratlas.com/stats/
+47,Tulsa,OK,Oklahoma,34,https://doggroomeratlas.com/oklahoma/tulsa/,https://doggroomeratlas.com/stats/
+48,Boise,ID,Idaho,33,https://doggroomeratlas.com/idaho/boise/,https://doggroomeratlas.com/stats/
+49,Lexington,KY,Kentucky,33,https://doggroomeratlas.com/kentucky/lexington/,https://doggroomeratlas.com/stats/
+50,Long Beach,CA,California,33,https://doggroomeratlas.com/california/long-beach/,https://doggroomeratlas.com/stats/
+51,Nashville,TN,Tennessee,33,https://doggroomeratlas.com/tennessee/nashville/,https://doggroomeratlas.com/stats/
+52,Virginia Beach,VA,Virginia,33,https://doggroomeratlas.com/virginia/virginia-beach/,https://doggroomeratlas.com/stats/
+53,Atlanta,GA,Georgia,32,https://doggroomeratlas.com/georgia/atlanta/,https://doggroomeratlas.com/stats/
+54,Reno,NV,Nevada,32,https://doggroomeratlas.com/nevada/reno/,https://doggroomeratlas.com/stats/
+55,St Petersburg,FL,Florida,32,https://doggroomeratlas.com/florida/st-petersburg/,https://doggroomeratlas.com/stats/
+56,Pensacola,FL,Florida,31,https://doggroomeratlas.com/florida/pensacola/,https://doggroomeratlas.com/stats/
+57,Seattle,WA,Washington,31,https://doggroomeratlas.com/washington/seattle/,https://doggroomeratlas.com/stats/
+58,Springfield,MO,Missouri,31,https://doggroomeratlas.com/missouri/springfield/,https://doggroomeratlas.com/stats/
+59,Cape Coral,FL,Florida,30,https://doggroomeratlas.com/florida/cape-coral/,https://doggroomeratlas.com/stats/
+60,Kansas City,MO,Missouri,30,https://doggroomeratlas.com/missouri/kansas-city/,https://doggroomeratlas.com/stats/
+61,Katy,TX,Texas,30,https://doggroomeratlas.com/texas/katy/,https://doggroomeratlas.com/stats/
+62,Rochester,NY,New York,30,https://doggroomeratlas.com/new-york/rochester/,https://doggroomeratlas.com/stats/
+63,Yuma,AZ,Arizona,30,https://doggroomeratlas.com/arizona/yuma/,https://doggroomeratlas.com/stats/
+64,Boca Raton,FL,Florida,29,https://doggroomeratlas.com/florida/boca-raton/,https://doggroomeratlas.com/stats/
+65,Fort Worth,TX,Texas,29,https://doggroomeratlas.com/texas/fort-worth/,https://doggroomeratlas.com/stats/
+66,Pittsburgh,PA,Pennsylvania,29,https://doggroomeratlas.com/pennsylvania/pittsburgh/,https://doggroomeratlas.com/stats/
+67,Port St Lucie,FL,Florida,29,https://doggroomeratlas.com/florida/port-st-lucie/,https://doggroomeratlas.com/stats/
+68,Riverside,CA,California,29,https://doggroomeratlas.com/california/riverside/,https://doggroomeratlas.com/stats/
+69,Vancouver,WA,Washington,29,https://doggroomeratlas.com/washington/vancouver/,https://doggroomeratlas.com/stats/
+70,Columbia,SC,South Carolina,28,https://doggroomeratlas.com/south-carolina/columbia/,https://doggroomeratlas.com/stats/
+71,Kissimmee,FL,Florida,28,https://doggroomeratlas.com/florida/kissimmee/,https://doggroomeratlas.com/stats/
+72,Littleton,CO,Colorado,28,https://doggroomeratlas.com/colorado/littleton/,https://doggroomeratlas.com/stats/
+73,Henderson,NV,Nevada,27,https://doggroomeratlas.com/nevada/henderson/,https://doggroomeratlas.com/stats/
+74,Honolulu,HI,Hawaii,27,https://doggroomeratlas.com/hawaii/honolulu/,https://doggroomeratlas.com/stats/
+75,New Port Richey,FL,Florida,27,https://doggroomeratlas.com/florida/new-port-richey/,https://doggroomeratlas.com/stats/
+76,Sacramento,CA,California,27,https://doggroomeratlas.com/california/sacramento/,https://doggroomeratlas.com/stats/
+77,Hialeah,FL,Florida,26,https://doggroomeratlas.com/florida/hialeah/,https://doggroomeratlas.com/stats/
+78,McAllen,TX,Texas,26,https://doggroomeratlas.com/texas/mcallen/,https://doggroomeratlas.com/stats/
+79,Springfield,IL,Illinois,26,https://doggroomeratlas.com/illinois/springfield/,https://doggroomeratlas.com/stats/
+80,Chandler,AZ,Arizona,25,https://doggroomeratlas.com/arizona/chandler/,https://doggroomeratlas.com/stats/
+81,Lakeland,FL,Florida,25,https://doggroomeratlas.com/florida/lakeland/,https://doggroomeratlas.com/stats/
+82,Spring Hill,FL,Florida,25,https://doggroomeratlas.com/florida/spring-hill/,https://doggroomeratlas.com/stats/
+83,Lincoln,NE,Nebraska,24,https://doggroomeratlas.com/nebraska/lincoln/,https://doggroomeratlas.com/stats/
+84,Mobile,AL,Alabama,24,https://doggroomeratlas.com/alabama/mobile/,https://doggroomeratlas.com/stats/
+85,Baltimore,MD,Maryland,23,https://doggroomeratlas.com/maryland/baltimore/,https://doggroomeratlas.com/stats/
+86,Corpus Christi,TX,Texas,23,https://doggroomeratlas.com/texas/corpus-christi/,https://doggroomeratlas.com/stats/
+87,Marietta,GA,Georgia,23,https://doggroomeratlas.com/georgia/marietta/,https://doggroomeratlas.com/stats/
+88,Milwaukee,WI,Wisconsin,23,https://doggroomeratlas.com/wisconsin/milwaukee/,https://doggroomeratlas.com/stats/
+89,Spring,TX,Texas,23,https://doggroomeratlas.com/texas/spring/,https://doggroomeratlas.com/stats/
+90,Toledo,OH,Ohio,23,https://doggroomeratlas.com/ohio/toledo/,https://doggroomeratlas.com/stats/
+91,Asheville,NC,North Carolina,22,https://doggroomeratlas.com/north-carolina/asheville/,https://doggroomeratlas.com/stats/
+92,Baton Rouge,LA,Louisiana,22,https://doggroomeratlas.com/louisiana/baton-rouge/,https://doggroomeratlas.com/stats/
+93,Fort Lauderdale,FL,Florida,22,https://doggroomeratlas.com/florida/fort-lauderdale/,https://doggroomeratlas.com/stats/
+94,Fredericksburg,VA,Virginia,22,https://doggroomeratlas.com/virginia/fredericksburg/,https://doggroomeratlas.com/stats/
+95,Gilbert,AZ,Arizona,22,https://doggroomeratlas.com/arizona/gilbert/,https://doggroomeratlas.com/stats/
+96,Grand Rapids,MI,Michigan,22,https://doggroomeratlas.com/michigan/grand-rapids/,https://doggroomeratlas.com/stats/
+97,Kennewick,WA,Washington,22,https://doggroomeratlas.com/washington/kennewick/,https://doggroomeratlas.com/stats/
+98,Redding,CA,California,22,https://doggroomeratlas.com/california/redding/,https://doggroomeratlas.com/stats/
+99,Santa Rosa,CA,California,22,https://doggroomeratlas.com/california/santa-rosa/,https://doggroomeratlas.com/stats/
+100,Torrance,CA,California,22,https://doggroomeratlas.com/california/torrance/,https://doggroomeratlas.com/stats/
+101,Winston-Salem,NC,North Carolina,22,https://doggroomeratlas.com/north-carolina/winston-salem/,https://doggroomeratlas.com/stats/
+102,Anderson,SC,South Carolina,21,https://doggroomeratlas.com/south-carolina/anderson/,https://doggroomeratlas.com/stats/
+103,Bradenton,FL,Florida,21,https://doggroomeratlas.com/florida/bradenton/,https://doggroomeratlas.com/stats/
+104,Brownsville,TX,Texas,21,https://doggroomeratlas.com/texas/brownsville/,https://doggroomeratlas.com/stats/
+105,Buffalo,NY,New York,21,https://doggroomeratlas.com/new-york/buffalo/,https://doggroomeratlas.com/stats/
+106,Chattanooga,TN,Tennessee,21,https://doggroomeratlas.com/tennessee/chattanooga/,https://doggroomeratlas.com/stats/
+107,Edmond,OK,Oklahoma,21,https://doggroomeratlas.com/oklahoma/edmond/,https://doggroomeratlas.com/stats/
+108,Evansville,IN,Indiana,21,https://doggroomeratlas.com/indiana/evansville/,https://doggroomeratlas.com/stats/
+109,Greeley,CO,Colorado,21,https://doggroomeratlas.com/colorado/greeley/,https://doggroomeratlas.com/stats/
+110,Greenville,SC,South Carolina,21,https://doggroomeratlas.com/south-carolina/greenville/,https://doggroomeratlas.com/stats/
+111,Huntington Beach,CA,California,21,https://doggroomeratlas.com/california/huntington-beach/,https://doggroomeratlas.com/stats/
+112,Huntsville,AL,Alabama,21,https://doggroomeratlas.com/alabama/huntsville/,https://doggroomeratlas.com/stats/
+113,Melbourne,FL,Florida,21,https://doggroomeratlas.com/florida/melbourne/,https://doggroomeratlas.com/stats/
+114,Milton,FL,Florida,21,https://doggroomeratlas.com/florida/milton/,https://doggroomeratlas.com/stats/
+115,Plano,TX,Texas,21,https://doggroomeratlas.com/texas/plano/,https://doggroomeratlas.com/stats/
+116,Salem,OR,Oregon,21,https://doggroomeratlas.com/oregon/salem/,https://doggroomeratlas.com/stats/
+117,Aurora,CO,Colorado,20,https://doggroomeratlas.com/colorado/aurora/,https://doggroomeratlas.com/stats/
+118,Bend,OR,Oregon,20,https://doggroomeratlas.com/oregon/bend/,https://doggroomeratlas.com/stats/
+119,Billings,MT,Montana,20,https://doggroomeratlas.com/montana/billings/,https://doggroomeratlas.com/stats/
+120,Dayton,OH,Ohio,20,https://doggroomeratlas.com/ohio/dayton/,https://doggroomeratlas.com/stats/
+121,Glendale,AZ,Arizona,20,https://doggroomeratlas.com/arizona/glendale/,https://doggroomeratlas.com/stats/
+122,Greensboro,NC,North Carolina,20,https://doggroomeratlas.com/north-carolina/greensboro/,https://doggroomeratlas.com/stats/
+123,Idaho Falls,ID,Idaho,20,https://doggroomeratlas.com/idaho/idaho-falls/,https://doggroomeratlas.com/stats/
+124,Las Cruces,NM,New Mexico,20,https://doggroomeratlas.com/new-mexico/las-cruces/,https://doggroomeratlas.com/stats/
+125,Savannah,GA,Georgia,20,https://doggroomeratlas.com/georgia/savannah/,https://doggroomeratlas.com/stats/
+126,Frisco,TX,Texas,19,https://doggroomeratlas.com/texas/frisco/,https://doggroomeratlas.com/stats/
+127,Jonesboro,AR,Arkansas,19,https://doggroomeratlas.com/arkansas/jonesboro/,https://doggroomeratlas.com/stats/
+128,Lubbock,TX,Texas,19,https://doggroomeratlas.com/texas/lubbock/,https://doggroomeratlas.com/stats/
+129,Meridian,ID,Idaho,19,https://doggroomeratlas.com/idaho/meridian/,https://doggroomeratlas.com/stats/
+130,Minneapolis,MN,Minnesota,19,https://doggroomeratlas.com/minnesota/minneapolis/,https://doggroomeratlas.com/stats/
+131,Ocala,FL,Florida,19,https://doggroomeratlas.com/florida/ocala/,https://doggroomeratlas.com/stats/
+132,Shreveport,LA,Louisiana,19,https://doggroomeratlas.com/louisiana/shreveport/,https://doggroomeratlas.com/stats/
+133,Staten Island,NY,New York,19,https://doggroomeratlas.com/new-york/staten-island/,https://doggroomeratlas.com/stats/
+134,Venice,FL,Florida,19,https://doggroomeratlas.com/florida/venice/,https://doggroomeratlas.com/stats/
+135,Vero Beach,FL,Florida,19,https://doggroomeratlas.com/florida/vero-beach/,https://doggroomeratlas.com/stats/
+136,Arlington,TX,Texas,18,https://doggroomeratlas.com/texas/arlington/,https://doggroomeratlas.com/stats/
+137,Cleveland,OH,Ohio,18,https://doggroomeratlas.com/ohio/cleveland/,https://doggroomeratlas.com/stats/
+138,Lake Havasu City,AZ,Arizona,18,https://doggroomeratlas.com/arizona/lake-havasu-city/,https://doggroomeratlas.com/stats/
+139,Largo,FL,Florida,18,https://doggroomeratlas.com/florida/largo/,https://doggroomeratlas.com/stats/
+140,Lexington,NC,North Carolina,18,https://doggroomeratlas.com/north-carolina/lexington/,https://doggroomeratlas.com/stats/
+141,Mooresville,NC,North Carolina,18,https://doggroomeratlas.com/north-carolina/mooresville/,https://doggroomeratlas.com/stats/
+142,Mt Pleasant,SC,South Carolina,18,https://doggroomeratlas.com/south-carolina/mt-pleasant/,https://doggroomeratlas.com/stats/
+143,Myrtle Beach,SC,South Carolina,18,https://doggroomeratlas.com/south-carolina/myrtle-beach/,https://doggroomeratlas.com/stats/
+144,Panama City,FL,Florida,18,https://doggroomeratlas.com/florida/panama-city/,https://doggroomeratlas.com/stats/
+145,Richmond,VA,Virginia,18,https://doggroomeratlas.com/virginia/richmond/,https://doggroomeratlas.com/stats/
+146,Santa Fe,NM,New Mexico,18,https://doggroomeratlas.com/new-mexico/santa-fe/,https://doggroomeratlas.com/stats/
+147,St Augustine,FL,Florida,18,https://doggroomeratlas.com/florida/st-augustine/,https://doggroomeratlas.com/stats/
+148,Tacoma,WA,Washington,18,https://doggroomeratlas.com/washington/tacoma/,https://doggroomeratlas.com/stats/
+149,Anaheim,CA,California,17,https://doggroomeratlas.com/california/anaheim/,https://doggroomeratlas.com/stats/
+150,Dubuque,IA,Iowa,17,https://doggroomeratlas.com/iowa/dubuque/,https://doggroomeratlas.com/stats/
+151,Georgetown,KY,Kentucky,17,https://doggroomeratlas.com/kentucky/georgetown/,https://doggroomeratlas.com/stats/
+152,Hamilton,OH,Ohio,17,https://doggroomeratlas.com/ohio/hamilton/,https://doggroomeratlas.com/stats/
+153,Harrisburg,PA,Pennsylvania,17,https://doggroomeratlas.com/pennsylvania/harrisburg/,https://doggroomeratlas.com/stats/
+154,Midland,TX,Texas,17,https://doggroomeratlas.com/texas/midland/,https://doggroomeratlas.com/stats/
+155,New Orleans,LA,Louisiana,17,https://doggroomeratlas.com/louisiana/new-orleans/,https://doggroomeratlas.com/stats/
+156,Pasadena,CA,California,17,https://doggroomeratlas.com/california/pasadena/,https://doggroomeratlas.com/stats/
+157,Summerville,SC,South Carolina,17,https://doggroomeratlas.com/south-carolina/summerville/,https://doggroomeratlas.com/stats/
+158,Terre Haute,IN,Indiana,17,https://doggroomeratlas.com/indiana/terre-haute/,https://doggroomeratlas.com/stats/
+159,Ventura,CA,California,17,https://doggroomeratlas.com/california/ventura/,https://doggroomeratlas.com/stats/
+160,West Jordan,UT,Utah,17,https://doggroomeratlas.com/utah/west-jordan/,https://doggroomeratlas.com/stats/
+161,Bonita Springs,FL,Florida,16,https://doggroomeratlas.com/florida/bonita-springs/,https://doggroomeratlas.com/stats/
+162,Boston,MA,Massachusetts,16,https://doggroomeratlas.com/massachusetts/boston/,https://doggroomeratlas.com/stats/
+163,Brandon,FL,Florida,16,https://doggroomeratlas.com/florida/brandon/,https://doggroomeratlas.com/stats/
+164,Brookhaven,NY,New York,16,https://doggroomeratlas.com/new-york/brookhaven/,https://doggroomeratlas.com/stats/
+165,Canton,OH,Ohio,16,https://doggroomeratlas.com/ohio/canton/,https://doggroomeratlas.com/stats/
+166,Chula Vista,CA,California,16,https://doggroomeratlas.com/california/chula-vista/,https://doggroomeratlas.com/stats/
+167,Clarksville,TN,Tennessee,16,https://doggroomeratlas.com/tennessee/clarksville/,https://doggroomeratlas.com/stats/
+168,Independence,MO,Missouri,16,https://doggroomeratlas.com/missouri/independence/,https://doggroomeratlas.com/stats/
+169,Lakewood,CO,Colorado,16,https://doggroomeratlas.com/colorado/lakewood/,https://doggroomeratlas.com/stats/
+170,Little Rock,AR,Arkansas,16,https://doggroomeratlas.com/arkansas/little-rock/,https://doggroomeratlas.com/stats/
+171,Livonia,MI,Michigan,16,https://doggroomeratlas.com/michigan/livonia/,https://doggroomeratlas.com/stats/
+172,Magnolia,TX,Texas,16,https://doggroomeratlas.com/texas/magnolia/,https://doggroomeratlas.com/stats/
+173,McKinney,TX,Texas,16,https://doggroomeratlas.com/texas/mckinney/,https://doggroomeratlas.com/stats/
+174,Mission,TX,Texas,16,https://doggroomeratlas.com/texas/mission/,https://doggroomeratlas.com/stats/
+175,Nampa,ID,Idaho,16,https://doggroomeratlas.com/idaho/nampa/,https://doggroomeratlas.com/stats/
+176,Pocatello,ID,Idaho,16,https://doggroomeratlas.com/idaho/pocatello/,https://doggroomeratlas.com/stats/
+177,Port Charlotte,FL,Florida,16,https://doggroomeratlas.com/florida/port-charlotte/,https://doggroomeratlas.com/stats/
+178,Pueblo,CO,Colorado,16,https://doggroomeratlas.com/colorado/pueblo/,https://doggroomeratlas.com/stats/
+179,Punta Gorda,FL,Florida,16,https://doggroomeratlas.com/florida/punta-gorda/,https://doggroomeratlas.com/stats/
+180,Salt Lake City,UT,Utah,16,https://doggroomeratlas.com/utah/salt-lake-city/,https://doggroomeratlas.com/stats/
+181,Tallahassee,FL,Florida,16,https://doggroomeratlas.com/florida/tallahassee/,https://doggroomeratlas.com/stats/
+182,Temple,TX,Texas,16,https://doggroomeratlas.com/texas/temple/,https://doggroomeratlas.com/stats/
+183,York,PA,Pennsylvania,16,https://doggroomeratlas.com/pennsylvania/york/,https://doggroomeratlas.com/stats/
+184,Bellingham,WA,Washington,15,https://doggroomeratlas.com/washington/bellingham/,https://doggroomeratlas.com/stats/
+185,Burbank,CA,California,15,https://doggroomeratlas.com/california/burbank/,https://doggroomeratlas.com/stats/
+186,Cedar Rapids,IA,Iowa,15,https://doggroomeratlas.com/iowa/cedar-rapids/,https://doggroomeratlas.com/stats/
+187,Clearwater,FL,Florida,15,https://doggroomeratlas.com/florida/clearwater/,https://doggroomeratlas.com/stats/
+188,Clovis,CA,California,15,https://doggroomeratlas.com/california/clovis/,https://doggroomeratlas.com/stats/
+189,Concord,NC,North Carolina,15,https://doggroomeratlas.com/north-carolina/concord/,https://doggroomeratlas.com/stats/
+190,Conroe,TX,Texas,15,https://doggroomeratlas.com/texas/conroe/,https://doggroomeratlas.com/stats/
+191,Durham,NC,North Carolina,15,https://doggroomeratlas.com/north-carolina/durham/,https://doggroomeratlas.com/stats/
+192,Fayetteville,AR,Arkansas,15,https://doggroomeratlas.com/arkansas/fayetteville/,https://doggroomeratlas.com/stats/
+193,Gainesville,FL,Florida,15,https://doggroomeratlas.com/florida/gainesville/,https://doggroomeratlas.com/stats/
+194,Georgetown,TX,Texas,15,https://doggroomeratlas.com/texas/georgetown/,https://doggroomeratlas.com/stats/
+195,Grand Junction,CO,Colorado,15,https://doggroomeratlas.com/colorado/grand-junction/,https://doggroomeratlas.com/stats/
+196,Humble,TX,Texas,15,https://doggroomeratlas.com/texas/humble/,https://doggroomeratlas.com/stats/
+197,Laredo,TX,Texas,15,https://doggroomeratlas.com/texas/laredo/,https://doggroomeratlas.com/stats/
+198,Paragould,AR,Arkansas,15,https://doggroomeratlas.com/arkansas/paragould/,https://doggroomeratlas.com/stats/
+199,Prescott,AZ,Arizona,15,https://doggroomeratlas.com/arizona/prescott/,https://doggroomeratlas.com/stats/
+200,Topeka,KS,Kansas,15,https://doggroomeratlas.com/kansas/topeka/,https://doggroomeratlas.com/stats/
+201,Tyler,TX,Texas,15,https://doggroomeratlas.com/texas/tyler/,https://doggroomeratlas.com/stats/
+202,Waco,TX,Texas,15,https://doggroomeratlas.com/texas/waco/,https://doggroomeratlas.com/stats/
+203,Warwick,RI,Rhode Island,15,https://doggroomeratlas.com/rhode-island/warwick/,https://doggroomeratlas.com/stats/
+204,Washington,DC,District of Columbia,15,https://doggroomeratlas.com/district-of-columbia/washington/,https://doggroomeratlas.com/stats/
+205,Weatherford,TX,Texas,15,https://doggroomeratlas.com/texas/weatherford/,https://doggroomeratlas.com/stats/
+206,Wichita Falls,TX,Texas,15,https://doggroomeratlas.com/texas/wichita-falls/,https://doggroomeratlas.com/stats/
+207,Boynton Beach,FL,Florida,14,https://doggroomeratlas.com/florida/boynton-beach/,https://doggroomeratlas.com/stats/
+208,Carrollton,TX,Texas,14,https://doggroomeratlas.com/texas/carrollton/,https://doggroomeratlas.com/stats/
+209,Clermont,FL,Florida,14,https://doggroomeratlas.com/florida/clermont/,https://doggroomeratlas.com/stats/
+210,Cookeville,TN,Tennessee,14,https://doggroomeratlas.com/tennessee/cookeville/,https://doggroomeratlas.com/stats/
+211,Coral Springs,FL,Florida,14,https://doggroomeratlas.com/florida/coral-springs/,https://doggroomeratlas.com/stats/
+212,Corona,CA,California,14,https://doggroomeratlas.com/california/corona/,https://doggroomeratlas.com/stats/
+213,Cumming,GA,Georgia,14,https://doggroomeratlas.com/georgia/cumming/,https://doggroomeratlas.com/stats/
+214,Davie,FL,Florida,14,https://doggroomeratlas.com/florida/davie/,https://doggroomeratlas.com/stats/
+215,Des Moines,IA,Iowa,14,https://doggroomeratlas.com/iowa/des-moines/,https://doggroomeratlas.com/stats/
+216,Fayetteville,NC,North Carolina,14,https://doggroomeratlas.com/north-carolina/fayetteville/,https://doggroomeratlas.com/stats/
+217,Grants Pass,OR,Oregon,14,https://doggroomeratlas.com/oregon/grants-pass/,https://doggroomeratlas.com/stats/
+218,Green Bay,WI,Wisconsin,14,https://doggroomeratlas.com/wisconsin/green-bay/,https://doggroomeratlas.com/stats/
+219,Johnson City,TN,Tennessee,14,https://doggroomeratlas.com/tennessee/johnson-city/,https://doggroomeratlas.com/stats/
+220,Kalamazoo,MI,Michigan,14,https://doggroomeratlas.com/michigan/kalamazoo/,https://doggroomeratlas.com/stats/
+221,Kokomo,IN,Indiana,14,https://doggroomeratlas.com/indiana/kokomo/,https://doggroomeratlas.com/stats/
+222,Lake Elsinore,CA,California,14,https://doggroomeratlas.com/california/lake-elsinore/,https://doggroomeratlas.com/stats/
+223,Loveland,CO,Colorado,14,https://doggroomeratlas.com/colorado/loveland/,https://doggroomeratlas.com/stats/
+224,Lutz,FL,Florida,14,https://doggroomeratlas.com/florida/lutz/,https://doggroomeratlas.com/stats/
+225,Medford,OR,Oregon,14,https://doggroomeratlas.com/oregon/medford/,https://doggroomeratlas.com/stats/
+226,Memphis,TN,Tennessee,14,https://doggroomeratlas.com/tennessee/memphis/,https://doggroomeratlas.com/stats/
+227,Metairie,LA,Louisiana,14,https://doggroomeratlas.com/louisiana/metairie/,https://doggroomeratlas.com/stats/
+228,Modesto,CA,California,14,https://doggroomeratlas.com/california/modesto/,https://doggroomeratlas.com/stats/
+229,Murrieta,CA,California,14,https://doggroomeratlas.com/california/murrieta/,https://doggroomeratlas.com/stats/
+230,Newport News,VA,Virginia,14,https://doggroomeratlas.com/virginia/newport-news/,https://doggroomeratlas.com/stats/
+231,Norman,OK,Oklahoma,14,https://doggroomeratlas.com/oklahoma/norman/,https://doggroomeratlas.com/stats/
+232,Odessa,TX,Texas,14,https://doggroomeratlas.com/texas/odessa/,https://doggroomeratlas.com/stats/
+233,Palmdale,CA,California,14,https://doggroomeratlas.com/california/palmdale/,https://doggroomeratlas.com/stats/
+234,Pembroke Pines,FL,Florida,14,https://doggroomeratlas.com/florida/pembroke-pines/,https://doggroomeratlas.com/stats/
+235,San Marcos,CA,California,14,https://doggroomeratlas.com/california/san-marcos/,https://doggroomeratlas.com/stats/
+236,Santa Clarita,CA,California,14,https://doggroomeratlas.com/california/santa-clarita/,https://doggroomeratlas.com/stats/
+237,Visalia,CA,California,14,https://doggroomeratlas.com/california/visalia/,https://doggroomeratlas.com/stats/
+238,Vista,CA,California,14,https://doggroomeratlas.com/california/vista/,https://doggroomeratlas.com/stats/
+239,Warren,OH,Ohio,14,https://doggroomeratlas.com/ohio/warren/,https://doggroomeratlas.com/stats/
+240,Youngstown,OH,Ohio,14,https://doggroomeratlas.com/ohio/youngstown/,https://doggroomeratlas.com/stats/
+241,Akron,OH,Ohio,13,https://doggroomeratlas.com/ohio/akron/,https://doggroomeratlas.com/stats/
+242,Anchorage,AK,Alaska,13,https://doggroomeratlas.com/alaska/anchorage/,https://doggroomeratlas.com/stats/
+243,Anderson,IN,Indiana,13,https://doggroomeratlas.com/indiana/anderson/,https://doggroomeratlas.com/stats/
+244,Bellevue,NE,Nebraska,13,https://doggroomeratlas.com/nebraska/bellevue/,https://doggroomeratlas.com/stats/
+245,Bowling Green,KY,Kentucky,13,https://doggroomeratlas.com/kentucky/bowling-green/,https://doggroomeratlas.com/stats/
+246,Centennial,CO,Colorado,13,https://doggroomeratlas.com/colorado/centennial/,https://doggroomeratlas.com/stats/
+247,Charleston,SC,South Carolina,13,https://doggroomeratlas.com/south-carolina/charleston/,https://doggroomeratlas.com/stats/
+248,Chesapeake,VA,Virginia,13,https://doggroomeratlas.com/virginia/chesapeake/,https://doggroomeratlas.com/stats/
+249,Chillicothe,OH,Ohio,13,https://doggroomeratlas.com/ohio/chillicothe/,https://doggroomeratlas.com/stats/
+250,Columbus,IN,Indiana,13,https://doggroomeratlas.com/indiana/columbus/,https://doggroomeratlas.com/stats/

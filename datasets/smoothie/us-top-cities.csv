@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,381,https://smoothieatlas.com/new-york/new-york/,https://smoothieatlas.com/stats/
+2,Houston,TX,Texas,229,https://smoothieatlas.com/texas/houston/,https://smoothieatlas.com/stats/
+3,Los Angeles,CA,California,224,https://smoothieatlas.com/california/los-angeles/,https://smoothieatlas.com/stats/
+4,Brooklyn,NY,New York,151,https://smoothieatlas.com/new-york/brooklyn/,https://smoothieatlas.com/stats/
+5,San Diego,CA,California,144,https://smoothieatlas.com/california/san-diego/,https://smoothieatlas.com/stats/
+6,Miami,FL,Florida,139,https://smoothieatlas.com/florida/miami/,https://smoothieatlas.com/stats/
+7,Atlanta,GA,Georgia,121,https://smoothieatlas.com/georgia/atlanta/,https://smoothieatlas.com/stats/
+8,Chicago,IL,Illinois,121,https://smoothieatlas.com/illinois/chicago/,https://smoothieatlas.com/stats/
+9,Las Vegas,NV,Nevada,118,https://smoothieatlas.com/nevada/las-vegas/,https://smoothieatlas.com/stats/
+10,San Antonio,TX,Texas,115,https://smoothieatlas.com/texas/san-antonio/,https://smoothieatlas.com/stats/
+11,Austin,TX,Texas,114,https://smoothieatlas.com/texas/austin/,https://smoothieatlas.com/stats/
+12,Orlando,FL,Florida,113,https://smoothieatlas.com/florida/orlando/,https://smoothieatlas.com/stats/
+13,Dallas,TX,Texas,105,https://smoothieatlas.com/texas/dallas/,https://smoothieatlas.com/stats/
+14,Charlotte,NC,North Carolina,93,https://smoothieatlas.com/north-carolina/charlotte/,https://smoothieatlas.com/stats/
+15,Phoenix,AZ,Arizona,87,https://smoothieatlas.com/arizona/phoenix/,https://smoothieatlas.com/stats/
+16,Philadelphia,PA,Pennsylvania,79,https://smoothieatlas.com/pennsylvania/philadelphia/,https://smoothieatlas.com/stats/
+17,San Francisco,CA,California,78,https://smoothieatlas.com/california/san-francisco/,https://smoothieatlas.com/stats/
+18,Tampa,FL,Florida,77,https://smoothieatlas.com/florida/tampa/,https://smoothieatlas.com/stats/
+19,Nashville,TN,Tennessee,74,https://smoothieatlas.com/tennessee/nashville/,https://smoothieatlas.com/stats/
+20,Jacksonville,FL,Florida,73,https://smoothieatlas.com/florida/jacksonville/,https://smoothieatlas.com/stats/
+21,Tucson,AZ,Arizona,64,https://smoothieatlas.com/arizona/tucson/,https://smoothieatlas.com/stats/
+22,Washington,DC,District of Columbia,64,https://smoothieatlas.com/district-of-columbia/washington/,https://smoothieatlas.com/stats/
+23,Bronx,NY,New York,58,https://smoothieatlas.com/new-york/bronx/,https://smoothieatlas.com/stats/
+24,Portland,OR,Oregon,56,https://smoothieatlas.com/oregon/portland/,https://smoothieatlas.com/stats/
+25,Honolulu,HI,Hawaii,55,https://smoothieatlas.com/hawaii/honolulu/,https://smoothieatlas.com/stats/
+26,Denver,CO,Colorado,52,https://smoothieatlas.com/colorado/denver/,https://smoothieatlas.com/stats/
+27,New Orleans,LA,Louisiana,52,https://smoothieatlas.com/louisiana/new-orleans/,https://smoothieatlas.com/stats/
+28,El Paso,TX,Texas,50,https://smoothieatlas.com/texas/el-paso/,https://smoothieatlas.com/stats/
+29,Long Beach,CA,California,50,https://smoothieatlas.com/california/long-beach/,https://smoothieatlas.com/stats/
+30,Baltimore,MD,Maryland,48,https://smoothieatlas.com/maryland/baltimore/,https://smoothieatlas.com/stats/
+31,Columbus,OH,Ohio,47,https://smoothieatlas.com/ohio/columbus/,https://smoothieatlas.com/stats/
+32,Seattle,WA,Washington,46,https://smoothieatlas.com/washington/seattle/,https://smoothieatlas.com/stats/
+33,Baton Rouge,LA,Louisiana,45,https://smoothieatlas.com/louisiana/baton-rouge/,https://smoothieatlas.com/stats/
+34,Fort Worth,TX,Texas,45,https://smoothieatlas.com/texas/fort-worth/,https://smoothieatlas.com/stats/
+35,San Jose,CA,California,44,https://smoothieatlas.com/california/san-jose/,https://smoothieatlas.com/stats/
+36,Cincinnati,OH,Ohio,43,https://smoothieatlas.com/ohio/cincinnati/,https://smoothieatlas.com/stats/
+37,Sacramento,CA,California,42,https://smoothieatlas.com/california/sacramento/,https://smoothieatlas.com/stats/
+38,Fort Lauderdale,FL,Florida,41,https://smoothieatlas.com/florida/fort-lauderdale/,https://smoothieatlas.com/stats/
+39,Raleigh,NC,North Carolina,41,https://smoothieatlas.com/north-carolina/raleigh/,https://smoothieatlas.com/stats/
+40,Boca Raton,FL,Florida,40,https://smoothieatlas.com/florida/boca-raton/,https://smoothieatlas.com/stats/
+41,Scottsdale,AZ,Arizona,40,https://smoothieatlas.com/arizona/scottsdale/,https://smoothieatlas.com/stats/
+42,Memphis,TN,Tennessee,39,https://smoothieatlas.com/tennessee/memphis/,https://smoothieatlas.com/stats/
+43,Virginia Beach,VA,Virginia,39,https://smoothieatlas.com/virginia/virginia-beach/,https://smoothieatlas.com/stats/
+44,Albuquerque,NM,New Mexico,38,https://smoothieatlas.com/new-mexico/albuquerque/,https://smoothieatlas.com/stats/
+45,Boston,MA,Massachusetts,37,https://smoothieatlas.com/massachusetts/boston/,https://smoothieatlas.com/stats/
+46,Indianapolis,IN,Indiana,36,https://smoothieatlas.com/indiana/indianapolis/,https://smoothieatlas.com/stats/
+47,Sarasota,FL,Florida,36,https://smoothieatlas.com/florida/sarasota/,https://smoothieatlas.com/stats/
+48,Detroit,MI,Michigan,35,https://smoothieatlas.com/michigan/detroit/,https://smoothieatlas.com/stats/
+49,Pittsburgh,PA,Pennsylvania,35,https://smoothieatlas.com/pennsylvania/pittsburgh/,https://smoothieatlas.com/stats/
+50,Gilbert,AZ,Arizona,34,https://smoothieatlas.com/arizona/gilbert/,https://smoothieatlas.com/stats/
+51,Louisville,KY,Kentucky,34,https://smoothieatlas.com/kentucky/louisville/,https://smoothieatlas.com/stats/
+52,Fresno,CA,California,33,https://smoothieatlas.com/california/fresno/,https://smoothieatlas.com/stats/
+53,Omaha,NE,Nebraska,33,https://smoothieatlas.com/nebraska/omaha/,https://smoothieatlas.com/stats/
+54,Miami Beach,FL,Florida,32,https://smoothieatlas.com/florida/miami-beach/,https://smoothieatlas.com/stats/
+55,Naples,FL,Florida,32,https://smoothieatlas.com/florida/naples/,https://smoothieatlas.com/stats/
+56,Marietta,GA,Georgia,31,https://smoothieatlas.com/georgia/marietta/,https://smoothieatlas.com/stats/
+57,Staten Island,NY,New York,31,https://smoothieatlas.com/new-york/staten-island/,https://smoothieatlas.com/stats/
+58,Kissimmee,FL,Florida,30,https://smoothieatlas.com/florida/kissimmee/,https://smoothieatlas.com/stats/
+59,Richmond,VA,Virginia,30,https://smoothieatlas.com/virginia/richmond/,https://smoothieatlas.com/stats/
+60,Colorado Springs,CO,Colorado,29,https://smoothieatlas.com/colorado/colorado-springs/,https://smoothieatlas.com/stats/
+61,West Palm Beach,FL,Florida,29,https://smoothieatlas.com/florida/west-palm-beach/,https://smoothieatlas.com/stats/
+62,Bakersfield,CA,California,28,https://smoothieatlas.com/california/bakersfield/,https://smoothieatlas.com/stats/
+63,Chandler,AZ,Arizona,28,https://smoothieatlas.com/arizona/chandler/,https://smoothieatlas.com/stats/
+64,Frisco,TX,Texas,28,https://smoothieatlas.com/texas/frisco/,https://smoothieatlas.com/stats/
+65,Kansas City,MO,Missouri,28,https://smoothieatlas.com/missouri/kansas-city/,https://smoothieatlas.com/stats/
+66,Oklahoma City,OK,Oklahoma,28,https://smoothieatlas.com/oklahoma/oklahoma-city/,https://smoothieatlas.com/stats/
+67,Santa Monica,CA,California,28,https://smoothieatlas.com/california/santa-monica/,https://smoothieatlas.com/stats/
+68,Cleveland,OH,Ohio,27,https://smoothieatlas.com/ohio/cleveland/,https://smoothieatlas.com/stats/
+69,Fort Myers,FL,Florida,27,https://smoothieatlas.com/florida/fort-myers/,https://smoothieatlas.com/stats/
+70,Oakland,CA,California,27,https://smoothieatlas.com/california/oakland/,https://smoothieatlas.com/stats/
+71,Plano,TX,Texas,27,https://smoothieatlas.com/texas/plano/,https://smoothieatlas.com/stats/
+72,Wilmington,NC,North Carolina,27,https://smoothieatlas.com/north-carolina/wilmington/,https://smoothieatlas.com/stats/
+73,Mesa,AZ,Arizona,26,https://smoothieatlas.com/arizona/mesa/,https://smoothieatlas.com/stats/
+74,Tallahassee,FL,Florida,26,https://smoothieatlas.com/florida/tallahassee/,https://smoothieatlas.com/stats/
+75,Costa Mesa,CA,California,25,https://smoothieatlas.com/california/costa-mesa/,https://smoothieatlas.com/stats/
+76,Knoxville,TN,Tennessee,25,https://smoothieatlas.com/tennessee/knoxville/,https://smoothieatlas.com/stats/
+77,Norfolk,VA,Virginia,25,https://smoothieatlas.com/virginia/norfolk/,https://smoothieatlas.com/stats/
+78,Tempe,AZ,Arizona,25,https://smoothieatlas.com/arizona/tempe/,https://smoothieatlas.com/stats/
+79,Lexington,KY,Kentucky,24,https://smoothieatlas.com/kentucky/lexington/,https://smoothieatlas.com/stats/
+80,Tulsa,OK,Oklahoma,24,https://smoothieatlas.com/oklahoma/tulsa/,https://smoothieatlas.com/stats/
+81,Buffalo,NY,New York,23,https://smoothieatlas.com/new-york/buffalo/,https://smoothieatlas.com/stats/
+82,Greenville,SC,South Carolina,23,https://smoothieatlas.com/south-carolina/greenville/,https://smoothieatlas.com/stats/
+83,Reno,NV,Nevada,23,https://smoothieatlas.com/nevada/reno/,https://smoothieatlas.com/stats/
+84,Wichita,KS,Kansas,23,https://smoothieatlas.com/kansas/wichita/,https://smoothieatlas.com/stats/
+85,Minneapolis,MN,Minnesota,22,https://smoothieatlas.com/minnesota/minneapolis/,https://smoothieatlas.com/stats/
+86,Newport Beach,CA,California,22,https://smoothieatlas.com/california/newport-beach/,https://smoothieatlas.com/stats/
+87,Pembroke Pines,FL,Florida,22,https://smoothieatlas.com/florida/pembroke-pines/,https://smoothieatlas.com/stats/
+88,St Petersburg,FL,Florida,22,https://smoothieatlas.com/florida/st-petersburg/,https://smoothieatlas.com/stats/
+89,Chattanooga,TN,Tennessee,21,https://smoothieatlas.com/tennessee/chattanooga/,https://smoothieatlas.com/stats/
+90,Chula Vista,CA,California,21,https://smoothieatlas.com/california/chula-vista/,https://smoothieatlas.com/stats/
+91,Hollywood,FL,Florida,21,https://smoothieatlas.com/florida/hollywood/,https://smoothieatlas.com/stats/
+92,Metairie,LA,Louisiana,21,https://smoothieatlas.com/louisiana/metairie/,https://smoothieatlas.com/stats/
+93,Milwaukee,WI,Wisconsin,21,https://smoothieatlas.com/wisconsin/milwaukee/,https://smoothieatlas.com/stats/
+94,Salt Lake City,UT,Utah,21,https://smoothieatlas.com/utah/salt-lake-city/,https://smoothieatlas.com/stats/
+95,Spring,TX,Texas,21,https://smoothieatlas.com/texas/spring/,https://smoothieatlas.com/stats/
+96,Clearwater,FL,Florida,20,https://smoothieatlas.com/florida/clearwater/,https://smoothieatlas.com/stats/
+97,Columbia,SC,South Carolina,20,https://smoothieatlas.com/south-carolina/columbia/,https://smoothieatlas.com/stats/
+98,Doral,FL,Florida,20,https://smoothieatlas.com/florida/doral/,https://smoothieatlas.com/stats/
+99,Grand Rapids,MI,Michigan,20,https://smoothieatlas.com/michigan/grand-rapids/,https://smoothieatlas.com/stats/
+100,Irvine,CA,California,20,https://smoothieatlas.com/california/irvine/,https://smoothieatlas.com/stats/
+101,Katy,TX,Texas,20,https://smoothieatlas.com/texas/katy/,https://smoothieatlas.com/stats/
+102,Lafayette,LA,Louisiana,20,https://smoothieatlas.com/louisiana/lafayette/,https://smoothieatlas.com/stats/
+103,Charleston,SC,South Carolina,19,https://smoothieatlas.com/south-carolina/charleston/,https://smoothieatlas.com/stats/
+104,Corpus Christi,TX,Texas,19,https://smoothieatlas.com/texas/corpus-christi/,https://smoothieatlas.com/stats/
+105,Davie,FL,Florida,19,https://smoothieatlas.com/florida/davie/,https://smoothieatlas.com/stats/
+106,Glendale,AZ,Arizona,19,https://smoothieatlas.com/arizona/glendale/,https://smoothieatlas.com/stats/
+107,Santa Ana,CA,California,19,https://smoothieatlas.com/california/santa-ana/,https://smoothieatlas.com/stats/
+108,Aurora,CO,Colorado,18,https://smoothieatlas.com/colorado/aurora/,https://smoothieatlas.com/stats/
+109,Boise,ID,Idaho,18,https://smoothieatlas.com/idaho/boise/,https://smoothieatlas.com/stats/
+110,Boulder,CO,Colorado,18,https://smoothieatlas.com/colorado/boulder/,https://smoothieatlas.com/stats/
+111,Carlsbad,CA,California,18,https://smoothieatlas.com/california/carlsbad/,https://smoothieatlas.com/stats/
+112,Coral Springs,FL,Florida,18,https://smoothieatlas.com/florida/coral-springs/,https://smoothieatlas.com/stats/
+113,Cypress,TX,Texas,18,https://smoothieatlas.com/texas/cypress/,https://smoothieatlas.com/stats/
+114,Durham,NC,North Carolina,18,https://smoothieatlas.com/north-carolina/durham/,https://smoothieatlas.com/stats/
+115,Greensboro,NC,North Carolina,18,https://smoothieatlas.com/north-carolina/greensboro/,https://smoothieatlas.com/stats/
+116,Little Rock,AR,Arkansas,18,https://smoothieatlas.com/arkansas/little-rock/,https://smoothieatlas.com/stats/
+117,Myrtle Beach,SC,South Carolina,18,https://smoothieatlas.com/south-carolina/myrtle-beach/,https://smoothieatlas.com/stats/
+118,Riverside,CA,California,18,https://smoothieatlas.com/california/riverside/,https://smoothieatlas.com/stats/
+119,St George,UT,Utah,18,https://smoothieatlas.com/utah/st-george/,https://smoothieatlas.com/stats/
+120,St Louis,MO,Missouri,18,https://smoothieatlas.com/missouri/st-louis/,https://smoothieatlas.com/stats/
+121,Sugar Land,TX,Texas,18,https://smoothieatlas.com/texas/sugar-land/,https://smoothieatlas.com/stats/
+122,Ventura,CA,California,18,https://smoothieatlas.com/california/ventura/,https://smoothieatlas.com/stats/
+123,Birmingham,AL,Alabama,17,https://smoothieatlas.com/alabama/birmingham/,https://smoothieatlas.com/stats/
+124,Burbank,CA,California,17,https://smoothieatlas.com/california/burbank/,https://smoothieatlas.com/stats/
+125,Clermont,FL,Florida,17,https://smoothieatlas.com/florida/clermont/,https://smoothieatlas.com/stats/
+126,Decatur,GA,Georgia,17,https://smoothieatlas.com/georgia/decatur/,https://smoothieatlas.com/stats/
+127,Henderson,NV,Nevada,17,https://smoothieatlas.com/nevada/henderson/,https://smoothieatlas.com/stats/
+128,Jamaica,NY,New York,17,https://smoothieatlas.com/new-york/jamaica/,https://smoothieatlas.com/stats/
+129,Orange,CA,California,17,https://smoothieatlas.com/california/orange/,https://smoothieatlas.com/stats/
+130,Pasadena,CA,California,17,https://smoothieatlas.com/california/pasadena/,https://smoothieatlas.com/stats/
+131,Rancho Cucamonga,CA,California,17,https://smoothieatlas.com/california/rancho-cucamonga/,https://smoothieatlas.com/stats/
+132,Rochester,NY,New York,17,https://smoothieatlas.com/new-york/rochester/,https://smoothieatlas.com/stats/
+133,Torrance,CA,California,17,https://smoothieatlas.com/california/torrance/,https://smoothieatlas.com/stats/
+134,Winter Park,FL,Florida,17,https://smoothieatlas.com/florida/winter-park/,https://smoothieatlas.com/stats/
+135,Alexandria,VA,Virginia,16,https://smoothieatlas.com/virginia/alexandria/,https://smoothieatlas.com/stats/
+136,Anaheim,CA,California,16,https://smoothieatlas.com/california/anaheim/,https://smoothieatlas.com/stats/
+137,Ann Arbor,MI,Michigan,16,https://smoothieatlas.com/michigan/ann-arbor/,https://smoothieatlas.com/stats/
+138,Arlington,VA,Virginia,16,https://smoothieatlas.com/virginia/arlington/,https://smoothieatlas.com/stats/
+139,Boynton Beach,FL,Florida,16,https://smoothieatlas.com/florida/boynton-beach/,https://smoothieatlas.com/stats/
+140,Gainesville,FL,Florida,16,https://smoothieatlas.com/florida/gainesville/,https://smoothieatlas.com/stats/
+141,Jersey City,NJ,New Jersey,16,https://smoothieatlas.com/new-jersey/jersey-city/,https://smoothieatlas.com/stats/
+142,Kennesaw,GA,Georgia,16,https://smoothieatlas.com/georgia/kennesaw/,https://smoothieatlas.com/stats/
+143,Madison,WI,Wisconsin,16,https://smoothieatlas.com/wisconsin/madison/,https://smoothieatlas.com/stats/
+144,Melbourne,FL,Florida,16,https://smoothieatlas.com/florida/melbourne/,https://smoothieatlas.com/stats/
+145,Mobile,AL,Alabama,16,https://smoothieatlas.com/alabama/mobile/,https://smoothieatlas.com/stats/
+146,Roseville,CA,California,16,https://smoothieatlas.com/california/roseville/,https://smoothieatlas.com/stats/
+147,Alpharetta,GA,Georgia,15,https://smoothieatlas.com/georgia/alpharetta/,https://smoothieatlas.com/stats/
+148,Bradenton,FL,Florida,15,https://smoothieatlas.com/florida/bradenton/,https://smoothieatlas.com/stats/
+149,Brandon,FL,Florida,15,https://smoothieatlas.com/florida/brandon/,https://smoothieatlas.com/stats/
+150,Dayton,OH,Ohio,15,https://smoothieatlas.com/ohio/dayton/,https://smoothieatlas.com/stats/
+151,Delray Beach,FL,Florida,15,https://smoothieatlas.com/florida/delray-beach/,https://smoothieatlas.com/stats/
+152,Eugene,OR,Oregon,15,https://smoothieatlas.com/oregon/eugene/,https://smoothieatlas.com/stats/
+153,Fayetteville,NC,North Carolina,15,https://smoothieatlas.com/north-carolina/fayetteville/,https://smoothieatlas.com/stats/
+154,Fort Collins,CO,Colorado,15,https://smoothieatlas.com/colorado/fort-collins/,https://smoothieatlas.com/stats/
+155,Fort Wayne,IN,Indiana,15,https://smoothieatlas.com/indiana/fort-wayne/,https://smoothieatlas.com/stats/
+156,Franklin,TN,Tennessee,15,https://smoothieatlas.com/tennessee/franklin/,https://smoothieatlas.com/stats/
+157,Huntington Beach,CA,California,15,https://smoothieatlas.com/california/huntington-beach/,https://smoothieatlas.com/stats/
+158,McKinney,TX,Texas,15,https://smoothieatlas.com/texas/mckinney/,https://smoothieatlas.com/stats/
+159,Plantation,FL,Florida,15,https://smoothieatlas.com/florida/plantation/,https://smoothieatlas.com/stats/
+160,Sandy Springs,GA,Georgia,15,https://smoothieatlas.com/georgia/sandy-springs/,https://smoothieatlas.com/stats/
+161,Temecula,CA,California,15,https://smoothieatlas.com/california/temecula/,https://smoothieatlas.com/stats/
+162,Vancouver,WA,Washington,15,https://smoothieatlas.com/washington/vancouver/,https://smoothieatlas.com/stats/
+163,Arlington,TX,Texas,14,https://smoothieatlas.com/texas/arlington/,https://smoothieatlas.com/stats/
+164,Brownsville,TX,Texas,14,https://smoothieatlas.com/texas/brownsville/,https://smoothieatlas.com/stats/
+165,Chesapeake,VA,Virginia,14,https://smoothieatlas.com/virginia/chesapeake/,https://smoothieatlas.com/stats/
+166,Downey,CA,California,14,https://smoothieatlas.com/california/downey/,https://smoothieatlas.com/stats/
+167,Fullerton,CA,California,14,https://smoothieatlas.com/california/fullerton/,https://smoothieatlas.com/stats/
+168,Hartford,CT,Connecticut,14,https://smoothieatlas.com/connecticut/hartford/,https://smoothieatlas.com/stats/
+169,Hialeah,FL,Florida,14,https://smoothieatlas.com/florida/hialeah/,https://smoothieatlas.com/stats/
+170,Laredo,TX,Texas,14,https://smoothieatlas.com/texas/laredo/,https://smoothieatlas.com/stats/
+171,Lincoln,NE,Nebraska,14,https://smoothieatlas.com/nebraska/lincoln/,https://smoothieatlas.com/stats/
+172,McAllen,TX,Texas,14,https://smoothieatlas.com/texas/mcallen/,https://smoothieatlas.com/stats/
+173,Murfreesboro,TN,Tennessee,14,https://smoothieatlas.com/tennessee/murfreesboro/,https://smoothieatlas.com/stats/
+174,Saint Louis,MO,Missouri,14,https://smoothieatlas.com/missouri/saint-louis/,https://smoothieatlas.com/stats/
+175,Savannah,GA,Georgia,14,https://smoothieatlas.com/georgia/savannah/,https://smoothieatlas.com/stats/
+176,St Augustine,FL,Florida,14,https://smoothieatlas.com/florida/st-augustine/,https://smoothieatlas.com/stats/
+177,Athens,GA,Georgia,13,https://smoothieatlas.com/georgia/athens/,https://smoothieatlas.com/stats/
+178,Cary,NC,North Carolina,13,https://smoothieatlas.com/north-carolina/cary/,https://smoothieatlas.com/stats/
+179,Charlottesville,VA,Virginia,13,https://smoothieatlas.com/virginia/charlottesville/,https://smoothieatlas.com/stats/
+180,College Station,TX,Texas,13,https://smoothieatlas.com/texas/college-station/,https://smoothieatlas.com/stats/
+181,Concord,NC,North Carolina,13,https://smoothieatlas.com/north-carolina/concord/,https://smoothieatlas.com/stats/
+182,Cumming,GA,Georgia,13,https://smoothieatlas.com/georgia/cumming/,https://smoothieatlas.com/stats/
+183,Daytona Beach,FL,Florida,13,https://smoothieatlas.com/florida/daytona-beach/,https://smoothieatlas.com/stats/
+184,Duluth,GA,Georgia,13,https://smoothieatlas.com/georgia/duluth/,https://smoothieatlas.com/stats/
+185,Glendale,CA,California,13,https://smoothieatlas.com/california/glendale/,https://smoothieatlas.com/stats/
+186,Huntsville,AL,Alabama,13,https://smoothieatlas.com/alabama/huntsville/,https://smoothieatlas.com/stats/
+187,Irving,TX,Texas,13,https://smoothieatlas.com/texas/irving/,https://smoothieatlas.com/stats/
+188,Lubbock,TX,Texas,13,https://smoothieatlas.com/texas/lubbock/,https://smoothieatlas.com/stats/
+189,Montebello,CA,California,13,https://smoothieatlas.com/california/montebello/,https://smoothieatlas.com/stats/
+190,National City,CA,California,13,https://smoothieatlas.com/california/national-city/,https://smoothieatlas.com/stats/
+191,Ontario,CA,California,13,https://smoothieatlas.com/california/ontario/,https://smoothieatlas.com/stats/
+192,Overland Park,KS,Kansas,13,https://smoothieatlas.com/kansas/overland-park/,https://smoothieatlas.com/stats/
+193,Oxnard,CA,California,13,https://smoothieatlas.com/california/oxnard/,https://smoothieatlas.com/stats/
+194,Passaic,NJ,New Jersey,13,https://smoothieatlas.com/new-jersey/passaic/,https://smoothieatlas.com/stats/
+195,Providence,RI,Rhode Island,13,https://smoothieatlas.com/rhode-island/providence/,https://smoothieatlas.com/stats/
+196,Rockville,MD,Maryland,13,https://smoothieatlas.com/maryland/rockville/,https://smoothieatlas.com/stats/
+197,Santa Barbara,CA,California,13,https://smoothieatlas.com/california/santa-barbara/,https://smoothieatlas.com/stats/
+198,Santa Maria,CA,California,13,https://smoothieatlas.com/california/santa-maria/,https://smoothieatlas.com/stats/
+199,Stockton,CA,California,13,https://smoothieatlas.com/california/stockton/,https://smoothieatlas.com/stats/
+200,West Hollywood,CA,California,13,https://smoothieatlas.com/california/west-hollywood/,https://smoothieatlas.com/stats/
+201,Westminster,CA,California,13,https://smoothieatlas.com/california/westminster/,https://smoothieatlas.com/stats/
+202,Whittier,CA,California,13,https://smoothieatlas.com/california/whittier/,https://smoothieatlas.com/stats/
+203,Akron,OH,Ohio,12,https://smoothieatlas.com/ohio/akron/,https://smoothieatlas.com/stats/
+204,Amarillo,TX,Texas,12,https://smoothieatlas.com/texas/amarillo/,https://smoothieatlas.com/stats/
+205,Astoria,NY,New York,12,https://smoothieatlas.com/new-york/astoria/,https://smoothieatlas.com/stats/
+206,El Cajon,CA,California,12,https://smoothieatlas.com/california/el-cajon/,https://smoothieatlas.com/stats/
+207,Fairfax,VA,Virginia,12,https://smoothieatlas.com/virginia/fairfax/,https://smoothieatlas.com/stats/
+208,Fargo,ND,North Dakota,12,https://smoothieatlas.com/north-dakota/fargo/,https://smoothieatlas.com/stats/
+209,Garden Grove,CA,California,12,https://smoothieatlas.com/california/garden-grove/,https://smoothieatlas.com/stats/
+210,Grand Prairie,TX,Texas,12,https://smoothieatlas.com/texas/grand-prairie/,https://smoothieatlas.com/stats/
+211,Greenville,NC,North Carolina,12,https://smoothieatlas.com/north-carolina/greenville/,https://smoothieatlas.com/stats/
+212,Hoboken,NJ,New Jersey,12,https://smoothieatlas.com/new-jersey/hoboken/,https://smoothieatlas.com/stats/
+213,Idaho Falls,ID,Idaho,12,https://smoothieatlas.com/idaho/idaho-falls/,https://smoothieatlas.com/stats/
+214,Missouri City,TX,Texas,12,https://smoothieatlas.com/texas/missouri-city/,https://smoothieatlas.com/stats/
+215,Montclair,NJ,New Jersey,12,https://smoothieatlas.com/new-jersey/montclair/,https://smoothieatlas.com/stats/
+216,New Haven,CT,Connecticut,12,https://smoothieatlas.com/connecticut/new-haven/,https://smoothieatlas.com/stats/
+217,Newark,DE,Delaware,12,https://smoothieatlas.com/delaware/newark/,https://smoothieatlas.com/stats/
+218,Pensacola,FL,Florida,12,https://smoothieatlas.com/florida/pensacola/,https://smoothieatlas.com/stats/
+219,Port St. Lucie,FL,Florida,12,https://smoothieatlas.com/florida/port-st-lucie/,https://smoothieatlas.com/stats/
+220,Redondo Beach,CA,California,12,https://smoothieatlas.com/california/redondo-beach/,https://smoothieatlas.com/stats/
+221,Salinas,CA,California,12,https://smoothieatlas.com/california/salinas/,https://smoothieatlas.com/stats/
+222,Slidell,LA,Louisiana,12,https://smoothieatlas.com/louisiana/slidell/,https://smoothieatlas.com/stats/
+223,Southlake,TX,Texas,12,https://smoothieatlas.com/texas/southlake/,https://smoothieatlas.com/stats/
+224,Thousand Oaks,CA,California,12,https://smoothieatlas.com/california/thousand-oaks/,https://smoothieatlas.com/stats/
+225,Toledo,OH,Ohio,12,https://smoothieatlas.com/ohio/toledo/,https://smoothieatlas.com/stats/
+226,Upland,CA,California,12,https://smoothieatlas.com/california/upland/,https://smoothieatlas.com/stats/
+227,Wilmington,DE,Delaware,12,https://smoothieatlas.com/delaware/wilmington/,https://smoothieatlas.com/stats/
+228,Woodland Hills,CA,California,12,https://smoothieatlas.com/california/woodland-hills/,https://smoothieatlas.com/stats/
+229,Berkeley,CA,California,11,https://smoothieatlas.com/california/berkeley/,https://smoothieatlas.com/stats/
+230,Beverly Hills,CA,California,11,https://smoothieatlas.com/california/beverly-hills/,https://smoothieatlas.com/stats/
+231,Cape Coral,FL,Florida,11,https://smoothieatlas.com/florida/cape-coral/,https://smoothieatlas.com/stats/
+232,Carrollton,TX,Texas,11,https://smoothieatlas.com/texas/carrollton/,https://smoothieatlas.com/stats/
+233,Corona,CA,California,11,https://smoothieatlas.com/california/corona/,https://smoothieatlas.com/stats/
+234,Culver City,CA,California,11,https://smoothieatlas.com/california/culver-city/,https://smoothieatlas.com/stats/
+235,Elizabeth,NJ,New Jersey,11,https://smoothieatlas.com/new-jersey/elizabeth/,https://smoothieatlas.com/stats/
+236,Inglewood,CA,California,11,https://smoothieatlas.com/california/inglewood/,https://smoothieatlas.com/stats/
+237,Lewisville,TX,Texas,11,https://smoothieatlas.com/texas/lewisville/,https://smoothieatlas.com/stats/
+238,McDonough,GA,Georgia,11,https://smoothieatlas.com/georgia/mcdonough/,https://smoothieatlas.com/stats/
+239,Murrieta,CA,California,11,https://smoothieatlas.com/california/murrieta/,https://smoothieatlas.com/stats/
+240,Naperville,IL,Illinois,11,https://smoothieatlas.com/illinois/naperville/,https://smoothieatlas.com/stats/
+241,Newark,NJ,New Jersey,11,https://smoothieatlas.com/new-jersey/newark/,https://smoothieatlas.com/stats/
+242,San Marcos,CA,California,11,https://smoothieatlas.com/california/san-marcos/,https://smoothieatlas.com/stats/
+243,Shreveport,LA,Louisiana,11,https://smoothieatlas.com/louisiana/shreveport/,https://smoothieatlas.com/stats/
+244,Springfield,MO,Missouri,11,https://smoothieatlas.com/missouri/springfield/,https://smoothieatlas.com/stats/
+245,Sunrise,FL,Florida,11,https://smoothieatlas.com/florida/sunrise/,https://smoothieatlas.com/stats/
+246,Syracuse,NY,New York,11,https://smoothieatlas.com/new-york/syracuse/,https://smoothieatlas.com/stats/
+247,Troy,MI,Michigan,11,https://smoothieatlas.com/michigan/troy/,https://smoothieatlas.com/stats/
+248,Waco,TX,Texas,11,https://smoothieatlas.com/texas/waco/,https://smoothieatlas.com/stats/
+249,West Covina,CA,California,11,https://smoothieatlas.com/california/west-covina/,https://smoothieatlas.com/stats/
+250,Winston-Salem,NC,North Carolina,11,https://smoothieatlas.com/north-carolina/winston-salem/,https://smoothieatlas.com/stats/

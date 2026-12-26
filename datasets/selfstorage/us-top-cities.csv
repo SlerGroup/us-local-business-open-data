@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,432,https://selfstorageatlas.com/texas/houston/,https://selfstorageatlas.com/stats/
+2,San Antonio,TX,Texas,266,https://selfstorageatlas.com/texas/san-antonio/,https://selfstorageatlas.com/stats/
+3,Las Vegas,NV,Nevada,202,https://selfstorageatlas.com/nevada/las-vegas/,https://selfstorageatlas.com/stats/
+4,Phoenix,AZ,Arizona,175,https://selfstorageatlas.com/arizona/phoenix/,https://selfstorageatlas.com/stats/
+5,Austin,TX,Texas,162,https://selfstorageatlas.com/texas/austin/,https://selfstorageatlas.com/stats/
+6,Dallas,TX,Texas,161,https://selfstorageatlas.com/texas/dallas/,https://selfstorageatlas.com/stats/
+7,Chicago,IL,Illinois,147,https://selfstorageatlas.com/illinois/chicago/,https://selfstorageatlas.com/stats/
+8,Orlando,FL,Florida,144,https://selfstorageatlas.com/florida/orlando/,https://selfstorageatlas.com/stats/
+9,Los Angeles,CA,California,142,https://selfstorageatlas.com/california/los-angeles/,https://selfstorageatlas.com/stats/
+10,Jacksonville,FL,Florida,134,https://selfstorageatlas.com/florida/jacksonville/,https://selfstorageatlas.com/stats/
+11,Miami,FL,Florida,134,https://selfstorageatlas.com/florida/miami/,https://selfstorageatlas.com/stats/
+12,Fort Worth,TX,Texas,129,https://selfstorageatlas.com/texas/fort-worth/,https://selfstorageatlas.com/stats/
+13,Oklahoma City,OK,Oklahoma,128,https://selfstorageatlas.com/oklahoma/oklahoma-city/,https://selfstorageatlas.com/stats/
+14,New York,NY,New York,125,https://selfstorageatlas.com/new-york/new-york/,https://selfstorageatlas.com/stats/
+15,Brooklyn,NY,New York,124,https://selfstorageatlas.com/new-york/brooklyn/,https://selfstorageatlas.com/stats/
+16,Indianapolis,IN,Indiana,123,https://selfstorageatlas.com/indiana/indianapolis/,https://selfstorageatlas.com/stats/
+17,Colorado Springs,CO,Colorado,122,https://selfstorageatlas.com/colorado/colorado-springs/,https://selfstorageatlas.com/stats/
+18,Tucson,AZ,Arizona,117,https://selfstorageatlas.com/arizona/tucson/,https://selfstorageatlas.com/stats/
+19,Charlotte,NC,North Carolina,113,https://selfstorageatlas.com/north-carolina/charlotte/,https://selfstorageatlas.com/stats/
+20,Tampa,FL,Florida,112,https://selfstorageatlas.com/florida/tampa/,https://selfstorageatlas.com/stats/
+21,Albuquerque,NM,New Mexico,106,https://selfstorageatlas.com/new-mexico/albuquerque/,https://selfstorageatlas.com/stats/
+22,Memphis,TN,Tennessee,104,https://selfstorageatlas.com/tennessee/memphis/,https://selfstorageatlas.com/stats/
+23,Tulsa,OK,Oklahoma,103,https://selfstorageatlas.com/oklahoma/tulsa/,https://selfstorageatlas.com/stats/
+24,Louisville,KY,Kentucky,100,https://selfstorageatlas.com/kentucky/louisville/,https://selfstorageatlas.com/stats/
+25,Denver,CO,Colorado,95,https://selfstorageatlas.com/colorado/denver/,https://selfstorageatlas.com/stats/
+26,San Diego,CA,California,92,https://selfstorageatlas.com/california/san-diego/,https://selfstorageatlas.com/stats/
+27,Atlanta,GA,Georgia,90,https://selfstorageatlas.com/georgia/atlanta/,https://selfstorageatlas.com/stats/
+28,Sacramento,CA,California,90,https://selfstorageatlas.com/california/sacramento/,https://selfstorageatlas.com/stats/
+29,Raleigh,NC,North Carolina,89,https://selfstorageatlas.com/north-carolina/raleigh/,https://selfstorageatlas.com/stats/
+30,El Paso,TX,Texas,85,https://selfstorageatlas.com/texas/el-paso/,https://selfstorageatlas.com/stats/
+31,Columbus,OH,Ohio,84,https://selfstorageatlas.com/ohio/columbus/,https://selfstorageatlas.com/stats/
+32,Knoxville,TN,Tennessee,82,https://selfstorageatlas.com/tennessee/knoxville/,https://selfstorageatlas.com/stats/
+33,Philadelphia,PA,Pennsylvania,82,https://selfstorageatlas.com/pennsylvania/philadelphia/,https://selfstorageatlas.com/stats/
+34,Virginia Beach,VA,Virginia,82,https://selfstorageatlas.com/virginia/virginia-beach/,https://selfstorageatlas.com/stats/
+35,Mesa,AZ,Arizona,80,https://selfstorageatlas.com/arizona/mesa/,https://selfstorageatlas.com/stats/
+36,Portland,OR,Oregon,79,https://selfstorageatlas.com/oregon/portland/,https://selfstorageatlas.com/stats/
+37,Wichita,KS,Kansas,79,https://selfstorageatlas.com/kansas/wichita/,https://selfstorageatlas.com/stats/
+38,Corpus Christi,TX,Texas,74,https://selfstorageatlas.com/texas/corpus-christi/,https://selfstorageatlas.com/stats/
+39,Omaha,NE,Nebraska,73,https://selfstorageatlas.com/nebraska/omaha/,https://selfstorageatlas.com/stats/
+40,Baton Rouge,LA,Louisiana,71,https://selfstorageatlas.com/louisiana/baton-rouge/,https://selfstorageatlas.com/stats/
+41,Ocala,FL,Florida,70,https://selfstorageatlas.com/florida/ocala/,https://selfstorageatlas.com/stats/
+42,Pensacola,FL,Florida,69,https://selfstorageatlas.com/florida/pensacola/,https://selfstorageatlas.com/stats/
+43,Amarillo,TX,Texas,68,https://selfstorageatlas.com/texas/amarillo/,https://selfstorageatlas.com/stats/
+44,Arlington,TX,Texas,67,https://selfstorageatlas.com/texas/arlington/,https://selfstorageatlas.com/stats/
+45,Lubbock,TX,Texas,66,https://selfstorageatlas.com/texas/lubbock/,https://selfstorageatlas.com/stats/
+46,San Jose,CA,California,66,https://selfstorageatlas.com/california/san-jose/,https://selfstorageatlas.com/stats/
+47,Cincinnati,OH,Ohio,65,https://selfstorageatlas.com/ohio/cincinnati/,https://selfstorageatlas.com/stats/
+48,Vancouver,WA,Washington,64,https://selfstorageatlas.com/washington/vancouver/,https://selfstorageatlas.com/stats/
+49,Seattle,WA,Washington,63,https://selfstorageatlas.com/washington/seattle/,https://selfstorageatlas.com/stats/
+50,Greensboro,NC,North Carolina,62,https://selfstorageatlas.com/north-carolina/greensboro/,https://selfstorageatlas.com/stats/
+51,Nashville,TN,Tennessee,62,https://selfstorageatlas.com/tennessee/nashville/,https://selfstorageatlas.com/stats/
+52,Spring,TX,Texas,62,https://selfstorageatlas.com/texas/spring/,https://selfstorageatlas.com/stats/
+53,Reno,NV,Nevada,61,https://selfstorageatlas.com/nevada/reno/,https://selfstorageatlas.com/stats/
+54,Birmingham,AL,Alabama,59,https://selfstorageatlas.com/alabama/birmingham/,https://selfstorageatlas.com/stats/
+55,Mobile,AL,Alabama,59,https://selfstorageatlas.com/alabama/mobile/,https://selfstorageatlas.com/stats/
+56,Baltimore,MD,Maryland,58,https://selfstorageatlas.com/maryland/baltimore/,https://selfstorageatlas.com/stats/
+57,Columbia,SC,South Carolina,58,https://selfstorageatlas.com/south-carolina/columbia/,https://selfstorageatlas.com/stats/
+58,Little Rock,AR,Arkansas,58,https://selfstorageatlas.com/arkansas/little-rock/,https://selfstorageatlas.com/stats/
+59,Bakersfield,CA,California,57,https://selfstorageatlas.com/california/bakersfield/,https://selfstorageatlas.com/stats/
+60,Billings,MT,Montana,57,https://selfstorageatlas.com/montana/billings/,https://selfstorageatlas.com/stats/
+61,Marietta,GA,Georgia,57,https://selfstorageatlas.com/georgia/marietta/,https://selfstorageatlas.com/stats/
+62,Montgomery,AL,Alabama,57,https://selfstorageatlas.com/alabama/montgomery/,https://selfstorageatlas.com/stats/
+63,Tyler,TX,Texas,57,https://selfstorageatlas.com/texas/tyler/,https://selfstorageatlas.com/stats/
+64,Aurora,CO,Colorado,56,https://selfstorageatlas.com/colorado/aurora/,https://selfstorageatlas.com/stats/
+65,Fort Myers,FL,Florida,56,https://selfstorageatlas.com/florida/fort-myers/,https://selfstorageatlas.com/stats/
+66,Sarasota,FL,Florida,56,https://selfstorageatlas.com/florida/sarasota/,https://selfstorageatlas.com/stats/
+67,Clarksville,TN,Tennessee,55,https://selfstorageatlas.com/tennessee/clarksville/,https://selfstorageatlas.com/stats/
+68,Grand Junction,CO,Colorado,55,https://selfstorageatlas.com/colorado/grand-junction/,https://selfstorageatlas.com/stats/
+69,Katy,TX,Texas,54,https://selfstorageatlas.com/texas/katy/,https://selfstorageatlas.com/stats/
+70,Winston-Salem,NC,North Carolina,54,https://selfstorageatlas.com/north-carolina/winston-salem/,https://selfstorageatlas.com/stats/
+71,Augusta,GA,Georgia,52,https://selfstorageatlas.com/georgia/augusta/,https://selfstorageatlas.com/stats/
+72,Greenville,SC,South Carolina,52,https://selfstorageatlas.com/south-carolina/greenville/,https://selfstorageatlas.com/stats/
+73,Huntsville,AL,Alabama,52,https://selfstorageatlas.com/alabama/huntsville/,https://selfstorageatlas.com/stats/
+74,Boise,ID,Idaho,51,https://selfstorageatlas.com/idaho/boise/,https://selfstorageatlas.com/stats/
+75,Chattanooga,TN,Tennessee,51,https://selfstorageatlas.com/tennessee/chattanooga/,https://selfstorageatlas.com/stats/
+76,Riverside,CA,California,51,https://selfstorageatlas.com/california/riverside/,https://selfstorageatlas.com/stats/
+77,Conroe,TX,Texas,50,https://selfstorageatlas.com/texas/conroe/,https://selfstorageatlas.com/stats/
+78,Pittsburgh,PA,Pennsylvania,50,https://selfstorageatlas.com/pennsylvania/pittsburgh/,https://selfstorageatlas.com/stats/
+79,Plano,TX,Texas,50,https://selfstorageatlas.com/texas/plano/,https://selfstorageatlas.com/stats/
+80,Tacoma,WA,Washington,50,https://selfstorageatlas.com/washington/tacoma/,https://selfstorageatlas.com/stats/
+81,Wilmington,NC,North Carolina,50,https://selfstorageatlas.com/north-carolina/wilmington/,https://selfstorageatlas.com/stats/
+82,Bronx,NY,New York,49,https://selfstorageatlas.com/new-york/bronx/,https://selfstorageatlas.com/stats/
+83,Cypress,TX,Texas,49,https://selfstorageatlas.com/texas/cypress/,https://selfstorageatlas.com/stats/
+84,Durham,NC,North Carolina,49,https://selfstorageatlas.com/north-carolina/durham/,https://selfstorageatlas.com/stats/
+85,Milwaukee,WI,Wisconsin,49,https://selfstorageatlas.com/wisconsin/milwaukee/,https://selfstorageatlas.com/stats/
+86,Naples,FL,Florida,49,https://selfstorageatlas.com/florida/naples/,https://selfstorageatlas.com/stats/
+87,Salt Lake City,UT,Utah,49,https://selfstorageatlas.com/utah/salt-lake-city/,https://selfstorageatlas.com/stats/
+88,Savannah,GA,Georgia,49,https://selfstorageatlas.com/georgia/savannah/,https://selfstorageatlas.com/stats/
+89,Edmond,OK,Oklahoma,48,https://selfstorageatlas.com/oklahoma/edmond/,https://selfstorageatlas.com/stats/
+90,Rochester,NY,New York,48,https://selfstorageatlas.com/new-york/rochester/,https://selfstorageatlas.com/stats/
+91,Fresno,CA,California,47,https://selfstorageatlas.com/california/fresno/,https://selfstorageatlas.com/stats/
+92,Shreveport,LA,Louisiana,47,https://selfstorageatlas.com/louisiana/shreveport/,https://selfstorageatlas.com/stats/
+93,Fayetteville,NC,North Carolina,46,https://selfstorageatlas.com/north-carolina/fayetteville/,https://selfstorageatlas.com/stats/
+94,Lincoln,NE,Nebraska,46,https://selfstorageatlas.com/nebraska/lincoln/,https://selfstorageatlas.com/stats/
+95,Richmond,VA,Virginia,46,https://selfstorageatlas.com/virginia/richmond/,https://selfstorageatlas.com/stats/
+96,Tallahassee,FL,Florida,46,https://selfstorageatlas.com/florida/tallahassee/,https://selfstorageatlas.com/stats/
+97,Scottsdale,AZ,Arizona,44,https://selfstorageatlas.com/arizona/scottsdale/,https://selfstorageatlas.com/stats/
+98,Evansville,IN,Indiana,43,https://selfstorageatlas.com/indiana/evansville/,https://selfstorageatlas.com/stats/
+99,Lakeland,FL,Florida,43,https://selfstorageatlas.com/florida/lakeland/,https://selfstorageatlas.com/stats/
+100,Longview,TX,Texas,43,https://selfstorageatlas.com/texas/longview/,https://selfstorageatlas.com/stats/
+101,Myrtle Beach,SC,South Carolina,43,https://selfstorageatlas.com/south-carolina/myrtle-beach/,https://selfstorageatlas.com/stats/
+102,Fort Wayne,IN,Indiana,42,https://selfstorageatlas.com/indiana/fort-wayne/,https://selfstorageatlas.com/stats/
+103,Glendale,AZ,Arizona,42,https://selfstorageatlas.com/arizona/glendale/,https://selfstorageatlas.com/stats/
+104,Lexington,KY,Kentucky,42,https://selfstorageatlas.com/kentucky/lexington/,https://selfstorageatlas.com/stats/
+105,New Orleans,LA,Louisiana,42,https://selfstorageatlas.com/louisiana/new-orleans/,https://selfstorageatlas.com/stats/
+106,Salem,OR,Oregon,42,https://selfstorageatlas.com/oregon/salem/,https://selfstorageatlas.com/stats/
+107,Santa Fe,NM,New Mexico,42,https://selfstorageatlas.com/new-mexico/santa-fe/,https://selfstorageatlas.com/stats/
+108,Sioux Falls,SD,South Dakota,42,https://selfstorageatlas.com/south-dakota/sioux-falls/,https://selfstorageatlas.com/stats/
+109,West Palm Beach,FL,Florida,42,https://selfstorageatlas.com/florida/west-palm-beach/,https://selfstorageatlas.com/stats/
+110,Henderson,NV,Nevada,41,https://selfstorageatlas.com/nevada/henderson/,https://selfstorageatlas.com/stats/
+111,Kansas City,MO,Missouri,41,https://selfstorageatlas.com/missouri/kansas-city/,https://selfstorageatlas.com/stats/
+112,New Braunfels,TX,Texas,41,https://selfstorageatlas.com/texas/new-braunfels/,https://selfstorageatlas.com/stats/
+113,Spokane,WA,Washington,41,https://selfstorageatlas.com/washington/spokane/,https://selfstorageatlas.com/stats/
+114,Springfield,MO,Missouri,41,https://selfstorageatlas.com/missouri/springfield/,https://selfstorageatlas.com/stats/
+115,Stockton,CA,California,41,https://selfstorageatlas.com/california/stockton/,https://selfstorageatlas.com/stats/
+116,Summerville,SC,South Carolina,41,https://selfstorageatlas.com/south-carolina/summerville/,https://selfstorageatlas.com/stats/
+117,Topeka,KS,Kansas,41,https://selfstorageatlas.com/kansas/topeka/,https://selfstorageatlas.com/stats/
+118,Kissimmee,FL,Florida,40,https://selfstorageatlas.com/florida/kissimmee/,https://selfstorageatlas.com/stats/
+119,Odessa,TX,Texas,40,https://selfstorageatlas.com/texas/odessa/,https://selfstorageatlas.com/stats/
+120,Panama City,FL,Florida,40,https://selfstorageatlas.com/florida/panama-city/,https://selfstorageatlas.com/stats/
+121,Redding,CA,California,40,https://selfstorageatlas.com/california/redding/,https://selfstorageatlas.com/stats/
+122,Spartanburg,SC,South Carolina,40,https://selfstorageatlas.com/south-carolina/spartanburg/,https://selfstorageatlas.com/stats/
+123,Asheville,NC,North Carolina,39,https://selfstorageatlas.com/north-carolina/asheville/,https://selfstorageatlas.com/stats/
+124,Fort Lauderdale,FL,Florida,39,https://selfstorageatlas.com/florida/fort-lauderdale/,https://selfstorageatlas.com/stats/
+125,Hot Springs,AR,Arkansas,39,https://selfstorageatlas.com/arkansas/hot-springs/,https://selfstorageatlas.com/stats/
+126,Midland,TX,Texas,39,https://selfstorageatlas.com/texas/midland/,https://selfstorageatlas.com/stats/
+127,Murfreesboro,TN,Tennessee,39,https://selfstorageatlas.com/tennessee/murfreesboro/,https://selfstorageatlas.com/stats/
+128,Tempe,AZ,Arizona,39,https://selfstorageatlas.com/arizona/tempe/,https://selfstorageatlas.com/stats/
+129,Garland,TX,Texas,38,https://selfstorageatlas.com/texas/garland/,https://selfstorageatlas.com/stats/
+130,Grand Rapids,MI,Michigan,38,https://selfstorageatlas.com/michigan/grand-rapids/,https://selfstorageatlas.com/stats/
+131,Littleton,CO,Colorado,38,https://selfstorageatlas.com/colorado/littleton/,https://selfstorageatlas.com/stats/
+132,Norfolk,VA,Virginia,38,https://selfstorageatlas.com/virginia/norfolk/,https://selfstorageatlas.com/stats/
+133,Bradenton,FL,Florida,37,https://selfstorageatlas.com/florida/bradenton/,https://selfstorageatlas.com/stats/
+134,Columbus,GA,Georgia,37,https://selfstorageatlas.com/georgia/columbus/,https://selfstorageatlas.com/stats/
+135,St Louis,MO,Missouri,37,https://selfstorageatlas.com/missouri/st-louis/,https://selfstorageatlas.com/stats/
+136,Wichita Falls,TX,Texas,37,https://selfstorageatlas.com/texas/wichita-falls/,https://selfstorageatlas.com/stats/
+137,Abilene,TX,Texas,36,https://selfstorageatlas.com/texas/abilene/,https://selfstorageatlas.com/stats/
+138,Dayton,OH,Ohio,36,https://selfstorageatlas.com/ohio/dayton/,https://selfstorageatlas.com/stats/
+139,Gilbert,AZ,Arizona,36,https://selfstorageatlas.com/arizona/gilbert/,https://selfstorageatlas.com/stats/
+140,Macon,GA,Georgia,36,https://selfstorageatlas.com/georgia/macon/,https://selfstorageatlas.com/stats/
+141,Beaumont,TX,Texas,35,https://selfstorageatlas.com/texas/beaumont/,https://selfstorageatlas.com/stats/
+142,Elkhart,IN,Indiana,35,https://selfstorageatlas.com/indiana/elkhart/,https://selfstorageatlas.com/stats/
+143,Missoula,MT,Montana,35,https://selfstorageatlas.com/montana/missoula/,https://selfstorageatlas.com/stats/
+144,San Angelo,TX,Texas,35,https://selfstorageatlas.com/texas/san-angelo/,https://selfstorageatlas.com/stats/
+145,Vero Beach,FL,Florida,35,https://selfstorageatlas.com/florida/vero-beach/,https://selfstorageatlas.com/stats/
+146,Cumming,GA,Georgia,34,https://selfstorageatlas.com/georgia/cumming/,https://selfstorageatlas.com/stats/
+147,Irving,TX,Texas,34,https://selfstorageatlas.com/texas/irving/,https://selfstorageatlas.com/stats/
+148,Johnson City,TN,Tennessee,34,https://selfstorageatlas.com/tennessee/johnson-city/,https://selfstorageatlas.com/stats/
+149,McKinney,TX,Texas,34,https://selfstorageatlas.com/texas/mckinney/,https://selfstorageatlas.com/stats/
+150,Round Rock,TX,Texas,34,https://selfstorageatlas.com/texas/round-rock/,https://selfstorageatlas.com/stats/
+151,Waco,TX,Texas,34,https://selfstorageatlas.com/texas/waco/,https://selfstorageatlas.com/stats/
+152,Akron,OH,Ohio,33,https://selfstorageatlas.com/ohio/akron/,https://selfstorageatlas.com/stats/
+153,Carrollton,TX,Texas,33,https://selfstorageatlas.com/texas/carrollton/,https://selfstorageatlas.com/stats/
+154,Chesapeake,VA,Virginia,33,https://selfstorageatlas.com/virginia/chesapeake/,https://selfstorageatlas.com/stats/
+155,Fort Collins,CO,Colorado,33,https://selfstorageatlas.com/colorado/fort-collins/,https://selfstorageatlas.com/stats/
+156,Hattiesburg,MS,Mississippi,33,https://selfstorageatlas.com/mississippi/hattiesburg/,https://selfstorageatlas.com/stats/
+157,Puyallup,WA,Washington,33,https://selfstorageatlas.com/washington/puyallup/,https://selfstorageatlas.com/stats/
+158,Tomball,TX,Texas,33,https://selfstorageatlas.com/texas/tomball/,https://selfstorageatlas.com/stats/
+159,Cleveland,OH,Ohio,32,https://selfstorageatlas.com/ohio/cleveland/,https://selfstorageatlas.com/stats/
+160,Humble,TX,Texas,32,https://selfstorageatlas.com/texas/humble/,https://selfstorageatlas.com/stats/
+161,Long Beach,CA,California,32,https://selfstorageatlas.com/california/long-beach/,https://selfstorageatlas.com/stats/
+162,Madison,WI,Wisconsin,32,https://selfstorageatlas.com/wisconsin/madison/,https://selfstorageatlas.com/stats/
+163,Peoria,AZ,Arizona,32,https://selfstorageatlas.com/arizona/peoria/,https://selfstorageatlas.com/stats/
+164,San Francisco,CA,California,32,https://selfstorageatlas.com/california/san-francisco/,https://selfstorageatlas.com/stats/
+165,St Petersburg,FL,Florida,32,https://selfstorageatlas.com/florida/st-petersburg/,https://selfstorageatlas.com/stats/
+166,Appleton,WI,Wisconsin,31,https://selfstorageatlas.com/wisconsin/appleton/,https://selfstorageatlas.com/stats/
+167,Jackson,MS,Mississippi,31,https://selfstorageatlas.com/mississippi/jackson/,https://selfstorageatlas.com/stats/
+168,Lake Charles,LA,Louisiana,31,https://selfstorageatlas.com/louisiana/lake-charles/,https://selfstorageatlas.com/stats/
+169,Las Cruces,NM,New Mexico,31,https://selfstorageatlas.com/new-mexico/las-cruces/,https://selfstorageatlas.com/stats/
+170,Modesto,CA,California,31,https://selfstorageatlas.com/california/modesto/,https://selfstorageatlas.com/stats/
+171,Pasadena,TX,Texas,31,https://selfstorageatlas.com/texas/pasadena/,https://selfstorageatlas.com/stats/
+172,Saint Louis,MO,Missouri,31,https://selfstorageatlas.com/missouri/saint-louis/,https://selfstorageatlas.com/stats/
+173,Santa Rosa,CA,California,31,https://selfstorageatlas.com/california/santa-rosa/,https://selfstorageatlas.com/stats/
+174,Springdale,AR,Arkansas,31,https://selfstorageatlas.com/arkansas/springdale/,https://selfstorageatlas.com/stats/
+175,Anchorage,AK,Alaska,30,https://selfstorageatlas.com/alaska/anchorage/,https://selfstorageatlas.com/stats/
+176,Bend,OR,Oregon,30,https://selfstorageatlas.com/oregon/bend/,https://selfstorageatlas.com/stats/
+177,Eugene,OR,Oregon,30,https://selfstorageatlas.com/oregon/eugene/,https://selfstorageatlas.com/stats/
+178,Green Bay,WI,Wisconsin,30,https://selfstorageatlas.com/wisconsin/green-bay/,https://selfstorageatlas.com/stats/
+179,Jonesboro,AR,Arkansas,30,https://selfstorageatlas.com/arkansas/jonesboro/,https://selfstorageatlas.com/stats/
+180,Toledo,OH,Ohio,30,https://selfstorageatlas.com/ohio/toledo/,https://selfstorageatlas.com/stats/
+181,Washington,DC,District of Columbia,30,https://selfstorageatlas.com/district-of-columbia/washington/,https://selfstorageatlas.com/stats/
+182,Anderson,SC,South Carolina,29,https://selfstorageatlas.com/south-carolina/anderson/,https://selfstorageatlas.com/stats/
+183,Athens,GA,Georgia,29,https://selfstorageatlas.com/georgia/athens/,https://selfstorageatlas.com/stats/
+184,Clearwater,FL,Florida,29,https://selfstorageatlas.com/florida/clearwater/,https://selfstorageatlas.com/stats/
+185,Cleveland,TN,Tennessee,29,https://selfstorageatlas.com/tennessee/cleveland/,https://selfstorageatlas.com/stats/
+186,Columbia,MO,Missouri,29,https://selfstorageatlas.com/missouri/columbia/,https://selfstorageatlas.com/stats/
+187,Des Moines,IA,Iowa,29,https://selfstorageatlas.com/iowa/des-moines/,https://selfstorageatlas.com/stats/
+188,Irvine,CA,California,29,https://selfstorageatlas.com/california/irvine/,https://selfstorageatlas.com/stats/
+189,Joplin,MO,Missouri,29,https://selfstorageatlas.com/missouri/joplin/,https://selfstorageatlas.com/stats/
+190,Kent,WA,Washington,29,https://selfstorageatlas.com/washington/kent/,https://selfstorageatlas.com/stats/
+191,Lafayette,LA,Louisiana,29,https://selfstorageatlas.com/louisiana/lafayette/,https://selfstorageatlas.com/stats/
+192,Longmont,CO,Colorado,29,https://selfstorageatlas.com/colorado/longmont/,https://selfstorageatlas.com/stats/
+193,Pueblo,CO,Colorado,29,https://selfstorageatlas.com/colorado/pueblo/,https://selfstorageatlas.com/stats/
+194,St Augustine,FL,Florida,29,https://selfstorageatlas.com/florida/st-augustine/,https://selfstorageatlas.com/stats/
+195,Warner Robins,GA,Georgia,29,https://selfstorageatlas.com/georgia/warner-robins/,https://selfstorageatlas.com/stats/
+196,Yakima,WA,Washington,29,https://selfstorageatlas.com/washington/yakima/,https://selfstorageatlas.com/stats/
+197,York,PA,Pennsylvania,29,https://selfstorageatlas.com/pennsylvania/york/,https://selfstorageatlas.com/stats/
+198,Charleston,SC,South Carolina,28,https://selfstorageatlas.com/south-carolina/charleston/,https://selfstorageatlas.com/stats/
+199,College Station,TX,Texas,28,https://selfstorageatlas.com/texas/college-station/,https://selfstorageatlas.com/stats/
+200,Conway,AR,Arkansas,28,https://selfstorageatlas.com/arkansas/conway/,https://selfstorageatlas.com/stats/
+201,Decatur,GA,Georgia,28,https://selfstorageatlas.com/georgia/decatur/,https://selfstorageatlas.com/stats/
+202,Denton,TX,Texas,28,https://selfstorageatlas.com/texas/denton/,https://selfstorageatlas.com/stats/
+203,Gulfport,MS,Mississippi,28,https://selfstorageatlas.com/mississippi/gulfport/,https://selfstorageatlas.com/stats/
+204,Jacksonville,NC,North Carolina,28,https://selfstorageatlas.com/north-carolina/jacksonville/,https://selfstorageatlas.com/stats/
+205,Melbourne,FL,Florida,28,https://selfstorageatlas.com/florida/melbourne/,https://selfstorageatlas.com/stats/
+206,Minneapolis,MN,Minnesota,28,https://selfstorageatlas.com/minnesota/minneapolis/,https://selfstorageatlas.com/stats/
+207,Nampa,ID,Idaho,28,https://selfstorageatlas.com/idaho/nampa/,https://selfstorageatlas.com/stats/
+208,Newport News,VA,Virginia,28,https://selfstorageatlas.com/virginia/newport-news/,https://selfstorageatlas.com/stats/
+209,North Las Vegas,NV,Nevada,28,https://selfstorageatlas.com/nevada/north-las-vegas/,https://selfstorageatlas.com/stats/
+210,Oakland,CA,California,28,https://selfstorageatlas.com/california/oakland/,https://selfstorageatlas.com/stats/
+211,Pompano Beach,FL,Florida,28,https://selfstorageatlas.com/florida/pompano-beach/,https://selfstorageatlas.com/stats/
+212,Rogers,AR,Arkansas,28,https://selfstorageatlas.com/arkansas/rogers/,https://selfstorageatlas.com/stats/
+213,Broken Arrow,OK,Oklahoma,27,https://selfstorageatlas.com/oklahoma/broken-arrow/,https://selfstorageatlas.com/stats/
+214,Chandler,AZ,Arizona,27,https://selfstorageatlas.com/arizona/chandler/,https://selfstorageatlas.com/stats/
+215,Denham Springs,LA,Louisiana,27,https://selfstorageatlas.com/louisiana/denham-springs/,https://selfstorageatlas.com/stats/
+216,Gainesville,GA,Georgia,27,https://selfstorageatlas.com/georgia/gainesville/,https://selfstorageatlas.com/stats/
+217,Georgetown,TX,Texas,27,https://selfstorageatlas.com/texas/georgetown/,https://selfstorageatlas.com/stats/
+218,Killeen,TX,Texas,27,https://selfstorageatlas.com/texas/killeen/,https://selfstorageatlas.com/stats/
+219,Lawrenceville,GA,Georgia,27,https://selfstorageatlas.com/georgia/lawrenceville/,https://selfstorageatlas.com/stats/
+220,Lawton,OK,Oklahoma,27,https://selfstorageatlas.com/oklahoma/lawton/,https://selfstorageatlas.com/stats/
+221,Lexington,SC,South Carolina,27,https://selfstorageatlas.com/south-carolina/lexington/,https://selfstorageatlas.com/stats/
+222,Pearland,TX,Texas,27,https://selfstorageatlas.com/texas/pearland/,https://selfstorageatlas.com/stats/
+223,Richmond,TX,Texas,27,https://selfstorageatlas.com/texas/richmond/,https://selfstorageatlas.com/stats/
+224,Springfield,IL,Illinois,27,https://selfstorageatlas.com/illinois/springfield/,https://selfstorageatlas.com/stats/
+225,Victoria,TX,Texas,27,https://selfstorageatlas.com/texas/victoria/,https://selfstorageatlas.com/stats/
+226,Brownsville,TX,Texas,26,https://selfstorageatlas.com/texas/brownsville/,https://selfstorageatlas.com/stats/
+227,Cookeville,TN,Tennessee,26,https://selfstorageatlas.com/tennessee/cookeville/,https://selfstorageatlas.com/stats/
+228,Fort Smith,AR,Arkansas,26,https://selfstorageatlas.com/arkansas/fort-smith/,https://selfstorageatlas.com/stats/
+229,Grants Pass,OR,Oregon,26,https://selfstorageatlas.com/oregon/grants-pass/,https://selfstorageatlas.com/stats/
+230,Greeley,CO,Colorado,26,https://selfstorageatlas.com/colorado/greeley/,https://selfstorageatlas.com/stats/
+231,High Point,NC,North Carolina,26,https://selfstorageatlas.com/north-carolina/high-point/,https://selfstorageatlas.com/stats/
+232,Honolulu,HI,Hawaii,26,https://selfstorageatlas.com/hawaii/honolulu/,https://selfstorageatlas.com/stats/
+233,Idaho Falls,ID,Idaho,26,https://selfstorageatlas.com/idaho/idaho-falls/,https://selfstorageatlas.com/stats/
+234,Kalispell,MT,Montana,26,https://selfstorageatlas.com/montana/kalispell/,https://selfstorageatlas.com/stats/
+235,Layton,UT,Utah,26,https://selfstorageatlas.com/utah/layton/,https://selfstorageatlas.com/stats/
+236,Panama City Beach,FL,Florida,26,https://selfstorageatlas.com/florida/panama-city-beach/,https://selfstorageatlas.com/stats/
+237,Rock Hill,SC,South Carolina,26,https://selfstorageatlas.com/south-carolina/rock-hill/,https://selfstorageatlas.com/stats/
+238,San Bernardino,CA,California,26,https://selfstorageatlas.com/california/san-bernardino/,https://selfstorageatlas.com/stats/
+239,Sevierville,TN,Tennessee,26,https://selfstorageatlas.com/tennessee/sevierville/,https://selfstorageatlas.com/stats/
+240,Sheboygan,WI,Wisconsin,26,https://selfstorageatlas.com/wisconsin/sheboygan/,https://selfstorageatlas.com/stats/
+241,Spokane Valley,WA,Washington,26,https://selfstorageatlas.com/washington/spokane-valley/,https://selfstorageatlas.com/stats/
+242,Torrance,CA,California,26,https://selfstorageatlas.com/california/torrance/,https://selfstorageatlas.com/stats/
+243,Weatherford,TX,Texas,26,https://selfstorageatlas.com/texas/weatherford/,https://selfstorageatlas.com/stats/
+244,Alexandria,VA,Virginia,25,https://selfstorageatlas.com/virginia/alexandria/,https://selfstorageatlas.com/stats/
+245,Anaheim,CA,California,25,https://selfstorageatlas.com/california/anaheim/,https://selfstorageatlas.com/stats/
+246,Baytown,TX,Texas,25,https://selfstorageatlas.com/texas/baytown/,https://selfstorageatlas.com/stats/
+247,Bowling Green,KY,Kentucky,25,https://selfstorageatlas.com/kentucky/bowling-green/,https://selfstorageatlas.com/stats/
+248,Cocoa,FL,Florida,25,https://selfstorageatlas.com/florida/cocoa/,https://selfstorageatlas.com/stats/
+249,Concord,NC,North Carolina,25,https://selfstorageatlas.com/north-carolina/concord/,https://selfstorageatlas.com/stats/
+250,Eau Claire,WI,Wisconsin,25,https://selfstorageatlas.com/wisconsin/eau-claire/,https://selfstorageatlas.com/stats/

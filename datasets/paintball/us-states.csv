@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3236,39431263,8.21,63.4,17.4,https://paintballatlas.com/stats/
+FL,Florida,2829,23372215,12.1,57.8,13.8,https://paintballatlas.com/stats/
+TX,Texas,2751,31290831,8.79,60.3,18.9,https://paintballatlas.com/stats/
+NY,New York,1622,19867248,8.16,59.4,14.7,https://paintballatlas.com/stats/
+IL,Illinois,1554,12710158,12.23,59.1,16.2,https://paintballatlas.com/stats/
+PA,Pennsylvania,1436,13078751,10.98,58.6,16.2,https://paintballatlas.com/stats/
+OH,Ohio,1290,11883304,10.86,58.7,15.8,https://paintballatlas.com/stats/
+MI,Michigan,1125,10140459,11.09,61.8,15.7,https://paintballatlas.com/stats/
+NC,North Carolina,1113,11046024,10.08,57.1,19.2,https://paintballatlas.com/stats/
+GA,Georgia,928,11180878,8.3,57.0,16.3,https://paintballatlas.com/stats/
+VA,Virginia,853,8811195,9.68,63.0,17.9,https://paintballatlas.com/stats/
+NJ,New Jersey,852,9500851,8.97,59.4,15.8,https://paintballatlas.com/stats/
+MO,Missouri,823,6245466,13.18,61.2,14.8,https://paintballatlas.com/stats/
+WI,Wisconsin,819,5960975,13.74,58.2,15.6,https://paintballatlas.com/stats/
+TN,Tennessee,802,7227750,11.1,58.1,19.3,https://paintballatlas.com/stats/
+MN,Minnesota,730,5793151,12.6,61.4,13.4,https://paintballatlas.com/stats/
+MA,Massachusetts,727,7136171,10.19,62.7,19.5,https://paintballatlas.com/stats/
+CO,Colorado,724,5957493,12.15,61.3,16.6,https://paintballatlas.com/stats/
+IN,Indiana,723,6924275,10.44,58.4,17.7,https://paintballatlas.com/stats/
+WA,Washington,639,7958180,8.03,64.2,19.7,https://paintballatlas.com/stats/
+AZ,Arizona,562,7582384,7.41,63.2,20.5,https://paintballatlas.com/stats/
+SC,South Carolina,527,5478831,9.62,54.1,14.6,https://paintballatlas.com/stats/
+MD,Maryland,490,6263220,7.82,66.3,19.2,https://paintballatlas.com/stats/
+KY,Kentucky,461,4588372,10.05,55.7,12.8,https://paintballatlas.com/stats/
+AL,Alabama,455,5157699,8.82,52.1,15.4,https://paintballatlas.com/stats/
+OK,Oklahoma,442,4095393,10.79,58.4,18.1,https://paintballatlas.com/stats/
+NV,Nevada,431,3267467,13.19,59.6,19.7,https://paintballatlas.com/stats/
+UT,Utah,410,3503613,11.7,67.3,19.5,https://paintballatlas.com/stats/
+OR,Oregon,401,4272371,9.39,56.4,18.5,https://paintballatlas.com/stats/
+LA,Louisiana,393,4597740,8.55,57.0,18.1,https://paintballatlas.com/stats/
+IA,Iowa,377,3241488,11.63,53.8,12.7,https://paintballatlas.com/stats/
+AR,Arkansas,362,3088354,11.72,48.9,11.9,https://paintballatlas.com/stats/
+CT,Connecticut,354,3675069,9.63,64.7,18.6,https://paintballatlas.com/stats/
+KS,Kansas,336,2970606,11.31,57.4,14.3,https://paintballatlas.com/stats/
+MS,Mississippi,269,2943045,9.14,49.8,10.0,https://paintballatlas.com/stats/
+ID,Idaho,267,2001619,13.34,66.3,17.6,https://paintballatlas.com/stats/
+NH,New Hampshire,224,1409032,15.9,60.7,12.1,https://paintballatlas.com/stats/
+WV,West Virginia,201,1769979,11.36,48.8,9.0,https://paintballatlas.com/stats/
+ME,Maine,197,1405012,14.02,50.3,10.7,https://paintballatlas.com/stats/
+NE,Nebraska,188,2005465,9.37,61.7,20.2,https://paintballatlas.com/stats/
+MT,Montana,172,1137233,15.12,54.7,10.5,https://paintballatlas.com/stats/
+HI,Hawaii,171,1446146,11.82,60.8,21.6,https://paintballatlas.com/stats/
+NM,New Mexico,168,2130256,7.89,54.2,19.6,https://paintballatlas.com/stats/
+SD,South Dakota,154,924669,16.65,61.0,16.9,https://paintballatlas.com/stats/
+RI,Rhode Island,129,1112308,11.6,57.4,17.8,https://paintballatlas.com/stats/
+ND,North Dakota,122,796568,15.32,62.3,11.5,https://paintballatlas.com/stats/
+AK,Alaska,99,740133,13.38,56.6,15.2,https://paintballatlas.com/stats/
+VT,Vermont,99,648493,15.27,55.6,13.1,https://paintballatlas.com/stats/
+WY,Wyoming,91,587618,15.49,45.1,7.7,https://paintballatlas.com/stats/
+DE,Delaware,87,1051917,8.27,62.1,14.9,https://paintballatlas.com/stats/
+DC,District of Columbia,36,702250,5.13,63.9,25.0,https://paintballatlas.com/stats/

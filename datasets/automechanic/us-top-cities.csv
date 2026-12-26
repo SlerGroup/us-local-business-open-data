@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,2626,https://automechanicatlas.com/texas/houston/,https://automechanicatlas.com/stats/
+2,Los Angeles,CA,California,1338,https://automechanicatlas.com/california/los-angeles/,https://automechanicatlas.com/stats/
+3,San Antonio,TX,Texas,1067,https://automechanicatlas.com/texas/san-antonio/,https://automechanicatlas.com/stats/
+4,Chicago,IL,Illinois,1065,https://automechanicatlas.com/illinois/chicago/,https://automechanicatlas.com/stats/
+5,Phoenix,AZ,Arizona,1054,https://automechanicatlas.com/arizona/phoenix/,https://automechanicatlas.com/stats/
+6,Las Vegas,NV,Nevada,952,https://automechanicatlas.com/nevada/las-vegas/,https://automechanicatlas.com/stats/
+7,Dallas,TX,Texas,858,https://automechanicatlas.com/texas/dallas/,https://automechanicatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,754,https://automechanicatlas.com/pennsylvania/philadelphia/,https://automechanicatlas.com/stats/
+9,New York,NY,New York,742,https://automechanicatlas.com/new-york/new-york/,https://automechanicatlas.com/stats/
+10,Orlando,FL,Florida,732,https://automechanicatlas.com/florida/orlando/,https://automechanicatlas.com/stats/
+11,San Diego,CA,California,716,https://automechanicatlas.com/california/san-diego/,https://automechanicatlas.com/stats/
+12,Miami,FL,Florida,688,https://automechanicatlas.com/florida/miami/,https://automechanicatlas.com/stats/
+13,Austin,TX,Texas,643,https://automechanicatlas.com/texas/austin/,https://automechanicatlas.com/stats/
+14,Indianapolis,IN,Indiana,623,https://automechanicatlas.com/indiana/indianapolis/,https://automechanicatlas.com/stats/
+15,Tampa,FL,Florida,620,https://automechanicatlas.com/florida/tampa/,https://automechanicatlas.com/stats/
+16,Jacksonville,FL,Florida,616,https://automechanicatlas.com/florida/jacksonville/,https://automechanicatlas.com/stats/
+17,Fort Worth,TX,Texas,611,https://automechanicatlas.com/texas/fort-worth/,https://automechanicatlas.com/stats/
+18,Sacramento,CA,California,580,https://automechanicatlas.com/california/sacramento/,https://automechanicatlas.com/stats/
+19,Tucson,AZ,Arizona,573,https://automechanicatlas.com/arizona/tucson/,https://automechanicatlas.com/stats/
+20,Charlotte,NC,North Carolina,550,https://automechanicatlas.com/north-carolina/charlotte/,https://automechanicatlas.com/stats/
+21,Brooklyn,NY,New York,485,https://automechanicatlas.com/new-york/brooklyn/,https://automechanicatlas.com/stats/
+22,Oklahoma City,OK,Oklahoma,483,https://automechanicatlas.com/oklahoma/oklahoma-city/,https://automechanicatlas.com/stats/
+23,Portland,OR,Oregon,479,https://automechanicatlas.com/oregon/portland/,https://automechanicatlas.com/stats/
+24,Columbus,OH,Ohio,478,https://automechanicatlas.com/ohio/columbus/,https://automechanicatlas.com/stats/
+25,El Paso,TX,Texas,478,https://automechanicatlas.com/texas/el-paso/,https://automechanicatlas.com/stats/
+26,San Jose,CA,California,473,https://automechanicatlas.com/california/san-jose/,https://automechanicatlas.com/stats/
+27,Denver,CO,Colorado,457,https://automechanicatlas.com/colorado/denver/,https://automechanicatlas.com/stats/
+28,Mesa,AZ,Arizona,456,https://automechanicatlas.com/arizona/mesa/,https://automechanicatlas.com/stats/
+29,Bakersfield,CA,California,454,https://automechanicatlas.com/california/bakersfield/,https://automechanicatlas.com/stats/
+30,Colorado Springs,CO,Colorado,453,https://automechanicatlas.com/colorado/colorado-springs/,https://automechanicatlas.com/stats/
+31,Albuquerque,NM,New Mexico,449,https://automechanicatlas.com/new-mexico/albuquerque/,https://automechanicatlas.com/stats/
+32,Fresno,CA,California,432,https://automechanicatlas.com/california/fresno/,https://automechanicatlas.com/stats/
+33,Louisville,KY,Kentucky,420,https://automechanicatlas.com/kentucky/louisville/,https://automechanicatlas.com/stats/
+34,Detroit,MI,Michigan,408,https://automechanicatlas.com/michigan/detroit/,https://automechanicatlas.com/stats/
+35,Atlanta,GA,Georgia,375,https://automechanicatlas.com/georgia/atlanta/,https://automechanicatlas.com/stats/
+36,Memphis,TN,Tennessee,364,https://automechanicatlas.com/tennessee/memphis/,https://automechanicatlas.com/stats/
+37,Baltimore,MD,Maryland,352,https://automechanicatlas.com/maryland/baltimore/,https://automechanicatlas.com/stats/
+38,Tulsa,OK,Oklahoma,352,https://automechanicatlas.com/oklahoma/tulsa/,https://automechanicatlas.com/stats/
+39,Milwaukee,WI,Wisconsin,348,https://automechanicatlas.com/wisconsin/milwaukee/,https://automechanicatlas.com/stats/
+40,Raleigh,NC,North Carolina,344,https://automechanicatlas.com/north-carolina/raleigh/,https://automechanicatlas.com/stats/
+41,Marietta,GA,Georgia,332,https://automechanicatlas.com/georgia/marietta/,https://automechanicatlas.com/stats/
+42,Nashville,TN,Tennessee,328,https://automechanicatlas.com/tennessee/nashville/,https://automechanicatlas.com/stats/
+43,Cincinnati,OH,Ohio,322,https://automechanicatlas.com/ohio/cincinnati/,https://automechanicatlas.com/stats/
+44,Omaha,NE,Nebraska,312,https://automechanicatlas.com/nebraska/omaha/,https://automechanicatlas.com/stats/
+45,Cleveland,OH,Ohio,305,https://automechanicatlas.com/ohio/cleveland/,https://automechanicatlas.com/stats/
+46,Bronx,NY,New York,300,https://automechanicatlas.com/new-york/bronx/,https://automechanicatlas.com/stats/
+47,Richmond,VA,Virginia,297,https://automechanicatlas.com/virginia/richmond/,https://automechanicatlas.com/stats/
+48,Seattle,WA,Washington,291,https://automechanicatlas.com/washington/seattle/,https://automechanicatlas.com/stats/
+49,Riverside,CA,California,289,https://automechanicatlas.com/california/riverside/,https://automechanicatlas.com/stats/
+50,Pittsburgh,PA,Pennsylvania,283,https://automechanicatlas.com/pennsylvania/pittsburgh/,https://automechanicatlas.com/stats/
+51,West Palm Beach,FL,Florida,277,https://automechanicatlas.com/florida/west-palm-beach/,https://automechanicatlas.com/stats/
+52,Wichita,KS,Kansas,277,https://automechanicatlas.com/kansas/wichita/,https://automechanicatlas.com/stats/
+53,Virginia Beach,VA,Virginia,273,https://automechanicatlas.com/virginia/virginia-beach/,https://automechanicatlas.com/stats/
+54,Santa Ana,CA,California,266,https://automechanicatlas.com/california/santa-ana/,https://automechanicatlas.com/stats/
+55,Arlington,TX,Texas,260,https://automechanicatlas.com/texas/arlington/,https://automechanicatlas.com/stats/
+56,Sarasota,FL,Florida,259,https://automechanicatlas.com/florida/sarasota/,https://automechanicatlas.com/stats/
+57,Knoxville,TN,Tennessee,256,https://automechanicatlas.com/tennessee/knoxville/,https://automechanicatlas.com/stats/
+58,Rochester,NY,New York,248,https://automechanicatlas.com/new-york/rochester/,https://automechanicatlas.com/stats/
+59,Kansas City,MO,Missouri,246,https://automechanicatlas.com/missouri/kansas-city/,https://automechanicatlas.com/stats/
+60,St Louis,MO,Missouri,246,https://automechanicatlas.com/missouri/st-louis/,https://automechanicatlas.com/stats/
+61,Garland,TX,Texas,243,https://automechanicatlas.com/texas/garland/,https://automechanicatlas.com/stats/
+62,Salt Lake City,UT,Utah,241,https://automechanicatlas.com/utah/salt-lake-city/,https://automechanicatlas.com/stats/
+63,San Francisco,CA,California,240,https://automechanicatlas.com/california/san-francisco/,https://automechanicatlas.com/stats/
+64,Baton Rouge,LA,Louisiana,239,https://automechanicatlas.com/louisiana/baton-rouge/,https://automechanicatlas.com/stats/
+65,Corpus Christi,TX,Texas,239,https://automechanicatlas.com/texas/corpus-christi/,https://automechanicatlas.com/stats/
+66,Fort Myers,FL,Florida,237,https://automechanicatlas.com/florida/fort-myers/,https://automechanicatlas.com/stats/
+67,Lubbock,TX,Texas,232,https://automechanicatlas.com/texas/lubbock/,https://automechanicatlas.com/stats/
+68,Stockton,CA,California,224,https://automechanicatlas.com/california/stockton/,https://automechanicatlas.com/stats/
+69,Amarillo,TX,Texas,217,https://automechanicatlas.com/texas/amarillo/,https://automechanicatlas.com/stats/
+70,Tacoma,WA,Washington,216,https://automechanicatlas.com/washington/tacoma/,https://automechanicatlas.com/stats/
+71,Fort Lauderdale,FL,Florida,214,https://automechanicatlas.com/florida/fort-lauderdale/,https://automechanicatlas.com/stats/
+72,Long Beach,CA,California,214,https://automechanicatlas.com/california/long-beach/,https://automechanicatlas.com/stats/
+73,Glendale,AZ,Arizona,210,https://automechanicatlas.com/arizona/glendale/,https://automechanicatlas.com/stats/
+74,Spokane,WA,Washington,208,https://automechanicatlas.com/washington/spokane/,https://automechanicatlas.com/stats/
+75,Fontana,CA,California,205,https://automechanicatlas.com/california/fontana/,https://automechanicatlas.com/stats/
+76,Greensboro,NC,North Carolina,205,https://automechanicatlas.com/north-carolina/greensboro/,https://automechanicatlas.com/stats/
+77,Modesto,CA,California,203,https://automechanicatlas.com/california/modesto/,https://automechanicatlas.com/stats/
+78,Tempe,AZ,Arizona,202,https://automechanicatlas.com/arizona/tempe/,https://automechanicatlas.com/stats/
+79,Toledo,OH,Ohio,201,https://automechanicatlas.com/ohio/toledo/,https://automechanicatlas.com/stats/
+80,Honolulu,HI,Hawaii,200,https://automechanicatlas.com/hawaii/honolulu/,https://automechanicatlas.com/stats/
+81,Pompano Beach,FL,Florida,199,https://automechanicatlas.com/florida/pompano-beach/,https://automechanicatlas.com/stats/
+82,Spring,TX,Texas,199,https://automechanicatlas.com/texas/spring/,https://automechanicatlas.com/stats/
+83,Oakland,CA,California,198,https://automechanicatlas.com/california/oakland/,https://automechanicatlas.com/stats/
+84,Birmingham,AL,Alabama,195,https://automechanicatlas.com/alabama/birmingham/,https://automechanicatlas.com/stats/
+85,Fredericksburg,VA,Virginia,195,https://automechanicatlas.com/virginia/fredericksburg/,https://automechanicatlas.com/stats/
+86,Minneapolis,MN,Minnesota,195,https://automechanicatlas.com/minnesota/minneapolis/,https://automechanicatlas.com/stats/
+87,Buffalo,NY,New York,193,https://automechanicatlas.com/new-york/buffalo/,https://automechanicatlas.com/stats/
+88,Pensacola,FL,Florida,193,https://automechanicatlas.com/florida/pensacola/,https://automechanicatlas.com/stats/
+89,Tallahassee,FL,Florida,193,https://automechanicatlas.com/florida/tallahassee/,https://automechanicatlas.com/stats/
+90,Vancouver,WA,Washington,193,https://automechanicatlas.com/washington/vancouver/,https://automechanicatlas.com/stats/
+91,Fort Wayne,IN,Indiana,192,https://automechanicatlas.com/indiana/fort-wayne/,https://automechanicatlas.com/stats/
+92,Escondido,CA,California,190,https://automechanicatlas.com/california/escondido/,https://automechanicatlas.com/stats/
+93,Winston-Salem,NC,North Carolina,190,https://automechanicatlas.com/north-carolina/winston-salem/,https://automechanicatlas.com/stats/
+94,Akron,OH,Ohio,188,https://automechanicatlas.com/ohio/akron/,https://automechanicatlas.com/stats/
+95,Anaheim,CA,California,187,https://automechanicatlas.com/california/anaheim/,https://automechanicatlas.com/stats/
+96,Greenville,SC,South Carolina,187,https://automechanicatlas.com/south-carolina/greenville/,https://automechanicatlas.com/stats/
+97,Naples,FL,Florida,187,https://automechanicatlas.com/florida/naples/,https://automechanicatlas.com/stats/
+98,Ocala,FL,Florida,185,https://automechanicatlas.com/florida/ocala/,https://automechanicatlas.com/stats/
+99,San Bernardino,CA,California,185,https://automechanicatlas.com/california/san-bernardino/,https://automechanicatlas.com/stats/
+100,Odessa,TX,Texas,184,https://automechanicatlas.com/texas/odessa/,https://automechanicatlas.com/stats/
+101,Lincoln,NE,Nebraska,180,https://automechanicatlas.com/nebraska/lincoln/,https://automechanicatlas.com/stats/
+102,Costa Mesa,CA,California,178,https://automechanicatlas.com/california/costa-mesa/,https://automechanicatlas.com/stats/
+103,Huntington Beach,CA,California,178,https://automechanicatlas.com/california/huntington-beach/,https://automechanicatlas.com/stats/
+104,Reno,NV,Nevada,178,https://automechanicatlas.com/nevada/reno/,https://automechanicatlas.com/stats/
+105,Springfield,MO,Missouri,178,https://automechanicatlas.com/missouri/springfield/,https://automechanicatlas.com/stats/
+106,Aurora,CO,Colorado,175,https://automechanicatlas.com/colorado/aurora/,https://automechanicatlas.com/stats/
+107,Dayton,OH,Ohio,175,https://automechanicatlas.com/ohio/dayton/,https://automechanicatlas.com/stats/
+108,Des Moines,IA,Iowa,175,https://automechanicatlas.com/iowa/des-moines/,https://automechanicatlas.com/stats/
+109,Hialeah,FL,Florida,174,https://automechanicatlas.com/florida/hialeah/,https://automechanicatlas.com/stats/
+110,Columbia,SC,South Carolina,173,https://automechanicatlas.com/south-carolina/columbia/,https://automechanicatlas.com/stats/
+111,Durham,NC,North Carolina,173,https://automechanicatlas.com/north-carolina/durham/,https://automechanicatlas.com/stats/
+112,Rockville,MD,Maryland,173,https://automechanicatlas.com/maryland/rockville/,https://automechanicatlas.com/stats/
+113,Wilmington,NC,North Carolina,173,https://automechanicatlas.com/north-carolina/wilmington/,https://automechanicatlas.com/stats/
+114,Henderson,NV,Nevada,172,https://automechanicatlas.com/nevada/henderson/,https://automechanicatlas.com/stats/
+115,Hayward,CA,California,171,https://automechanicatlas.com/california/hayward/,https://automechanicatlas.com/stats/
+116,Clearwater,FL,Florida,170,https://automechanicatlas.com/florida/clearwater/,https://automechanicatlas.com/stats/
+117,Newark,NJ,New Jersey,170,https://automechanicatlas.com/new-jersey/newark/,https://automechanicatlas.com/stats/
+118,Fayetteville,NC,North Carolina,167,https://automechanicatlas.com/north-carolina/fayetteville/,https://automechanicatlas.com/stats/
+119,Irving,TX,Texas,167,https://automechanicatlas.com/texas/irving/,https://automechanicatlas.com/stats/
+120,Laredo,TX,Texas,167,https://automechanicatlas.com/texas/laredo/,https://automechanicatlas.com/stats/
+121,Santa Rosa,CA,California,166,https://automechanicatlas.com/california/santa-rosa/,https://automechanicatlas.com/stats/
+122,Boise,ID,Idaho,165,https://automechanicatlas.com/idaho/boise/,https://automechanicatlas.com/stats/
+123,Kissimmee,FL,Florida,165,https://automechanicatlas.com/florida/kissimmee/,https://automechanicatlas.com/stats/
+124,Plano,TX,Texas,164,https://automechanicatlas.com/texas/plano/,https://automechanicatlas.com/stats/
+125,Lexington,KY,Kentucky,163,https://automechanicatlas.com/kentucky/lexington/,https://automechanicatlas.com/stats/
+126,Billings,MT,Montana,162,https://automechanicatlas.com/montana/billings/,https://automechanicatlas.com/stats/
+127,Lakeland,FL,Florida,161,https://automechanicatlas.com/florida/lakeland/,https://automechanicatlas.com/stats/
+128,Pasadena,TX,Texas,161,https://automechanicatlas.com/texas/pasadena/,https://automechanicatlas.com/stats/
+129,Santa Clara,CA,California,158,https://automechanicatlas.com/california/santa-clara/,https://automechanicatlas.com/stats/
+130,Tyler,TX,Texas,158,https://automechanicatlas.com/texas/tyler/,https://automechanicatlas.com/stats/
+131,Bradenton,FL,Florida,157,https://automechanicatlas.com/florida/bradenton/,https://automechanicatlas.com/stats/
+132,Fremont,CA,California,156,https://automechanicatlas.com/california/fremont/,https://automechanicatlas.com/stats/
+133,Grand Rapids,MI,Michigan,154,https://automechanicatlas.com/michigan/grand-rapids/,https://automechanicatlas.com/stats/
+134,Anchorage,AK,Alaska,153,https://automechanicatlas.com/alaska/anchorage/,https://automechanicatlas.com/stats/
+135,Chula Vista,CA,California,152,https://automechanicatlas.com/california/chula-vista/,https://automechanicatlas.com/stats/
+136,Katy,TX,Texas,152,https://automechanicatlas.com/texas/katy/,https://automechanicatlas.com/stats/
+137,Scottsdale,AZ,Arizona,152,https://automechanicatlas.com/arizona/scottsdale/,https://automechanicatlas.com/stats/
+138,Augusta,GA,Georgia,151,https://automechanicatlas.com/georgia/augusta/,https://automechanicatlas.com/stats/
+139,Mobile,AL,Alabama,150,https://automechanicatlas.com/alabama/mobile/,https://automechanicatlas.com/stats/
+140,Lawrenceville,GA,Georgia,149,https://automechanicatlas.com/georgia/lawrenceville/,https://automechanicatlas.com/stats/
+141,Chesapeake,VA,Virginia,148,https://automechanicatlas.com/virginia/chesapeake/,https://automechanicatlas.com/stats/
+142,Salem,OR,Oregon,148,https://automechanicatlas.com/oregon/salem/,https://automechanicatlas.com/stats/
+143,El Cajon,CA,California,147,https://automechanicatlas.com/california/el-cajon/,https://automechanicatlas.com/stats/
+144,Ontario,CA,California,147,https://automechanicatlas.com/california/ontario/,https://automechanicatlas.com/stats/
+145,Orange,CA,California,146,https://automechanicatlas.com/california/orange/,https://automechanicatlas.com/stats/
+146,Allentown,PA,Pennsylvania,145,https://automechanicatlas.com/pennsylvania/allentown/,https://automechanicatlas.com/stats/
+147,Chattanooga,TN,Tennessee,143,https://automechanicatlas.com/tennessee/chattanooga/,https://automechanicatlas.com/stats/
+148,Torrance,CA,California,142,https://automechanicatlas.com/california/torrance/,https://automechanicatlas.com/stats/
+149,Englewood,CO,Colorado,140,https://automechanicatlas.com/colorado/englewood/,https://automechanicatlas.com/stats/
+150,Eugene,OR,Oregon,140,https://automechanicatlas.com/oregon/eugene/,https://automechanicatlas.com/stats/
+151,Conroe,TX,Texas,139,https://automechanicatlas.com/texas/conroe/,https://automechanicatlas.com/stats/
+152,Hollywood,FL,Florida,138,https://automechanicatlas.com/florida/hollywood/,https://automechanicatlas.com/stats/
+153,Lansing,MI,Michigan,133,https://automechanicatlas.com/michigan/lansing/,https://automechanicatlas.com/stats/
+154,Lewisville,TX,Texas,132,https://automechanicatlas.com/texas/lewisville/,https://automechanicatlas.com/stats/
+155,Sparks,NV,Nevada,132,https://automechanicatlas.com/nevada/sparks/,https://automechanicatlas.com/stats/
+156,Sterling,VA,Virginia,132,https://automechanicatlas.com/virginia/sterling/,https://automechanicatlas.com/stats/
+157,Wilmington,DE,Delaware,132,https://automechanicatlas.com/delaware/wilmington/,https://automechanicatlas.com/stats/
+158,Madison,WI,Wisconsin,131,https://automechanicatlas.com/wisconsin/madison/,https://automechanicatlas.com/stats/
+159,St Petersburg,FL,Florida,131,https://automechanicatlas.com/florida/st-petersburg/,https://automechanicatlas.com/stats/
+160,Glendale,CA,California,130,https://automechanicatlas.com/california/glendale/,https://automechanicatlas.com/stats/
+161,New Orleans,LA,Louisiana,130,https://automechanicatlas.com/louisiana/new-orleans/,https://automechanicatlas.com/stats/
+162,Shreveport,LA,Louisiana,130,https://automechanicatlas.com/louisiana/shreveport/,https://automechanicatlas.com/stats/
+163,Oxnard,CA,California,129,https://automechanicatlas.com/california/oxnard/,https://automechanicatlas.com/stats/
+164,Midland,TX,Texas,128,https://automechanicatlas.com/texas/midland/,https://automechanicatlas.com/stats/
+165,Whittier,CA,California,128,https://automechanicatlas.com/california/whittier/,https://automechanicatlas.com/stats/
+166,Erie,PA,Pennsylvania,125,https://automechanicatlas.com/pennsylvania/erie/,https://automechanicatlas.com/stats/
+167,Largo,FL,Florida,125,https://automechanicatlas.com/florida/largo/,https://automechanicatlas.com/stats/
+168,Alexandria,VA,Virginia,124,https://automechanicatlas.com/virginia/alexandria/,https://automechanicatlas.com/stats/
+169,Roanoke,VA,Virginia,124,https://automechanicatlas.com/virginia/roanoke/,https://automechanicatlas.com/stats/
+170,Spartanburg,SC,South Carolina,124,https://automechanicatlas.com/south-carolina/spartanburg/,https://automechanicatlas.com/stats/
+171,Warren,MI,Michigan,124,https://automechanicatlas.com/michigan/warren/,https://automechanicatlas.com/stats/
+172,Worcester,MA,Massachusetts,124,https://automechanicatlas.com/massachusetts/worcester/,https://automechanicatlas.com/stats/
+173,Clarksville,TN,Tennessee,123,https://automechanicatlas.com/tennessee/clarksville/,https://automechanicatlas.com/stats/
+174,Garden Grove,CA,California,123,https://automechanicatlas.com/california/garden-grove/,https://automechanicatlas.com/stats/
+175,North Hollywood,CA,California,123,https://automechanicatlas.com/california/north-hollywood/,https://automechanicatlas.com/stats/
+176,Pomona,CA,California,123,https://automechanicatlas.com/california/pomona/,https://automechanicatlas.com/stats/
+177,Columbus,GA,Georgia,122,https://automechanicatlas.com/georgia/columbus/,https://automechanicatlas.com/stats/
+178,Concord,NC,North Carolina,122,https://automechanicatlas.com/north-carolina/concord/,https://automechanicatlas.com/stats/
+179,Gilbert,AZ,Arizona,122,https://automechanicatlas.com/arizona/gilbert/,https://automechanicatlas.com/stats/
+180,McAllen,TX,Texas,122,https://automechanicatlas.com/texas/mcallen/,https://automechanicatlas.com/stats/
+181,Saint Louis,MO,Missouri,122,https://automechanicatlas.com/missouri/saint-louis/,https://automechanicatlas.com/stats/
+182,Vista,CA,California,122,https://automechanicatlas.com/california/vista/,https://automechanicatlas.com/stats/
+183,Lancaster,CA,California,121,https://automechanicatlas.com/california/lancaster/,https://automechanicatlas.com/stats/
+184,Manassas,VA,Virginia,120,https://automechanicatlas.com/virginia/manassas/,https://automechanicatlas.com/stats/
+185,Norfolk,VA,Virginia,119,https://automechanicatlas.com/virginia/norfolk/,https://automechanicatlas.com/stats/
+186,Montgomery,AL,Alabama,118,https://automechanicatlas.com/alabama/montgomery/,https://automechanicatlas.com/stats/
+187,Ogden,UT,Utah,118,https://automechanicatlas.com/utah/ogden/,https://automechanicatlas.com/stats/
+188,Aurora,IL,Illinois,117,https://automechanicatlas.com/illinois/aurora/,https://automechanicatlas.com/stats/
+189,Fort Collins,CO,Colorado,117,https://automechanicatlas.com/colorado/fort-collins/,https://automechanicatlas.com/stats/
+190,Gardena,CA,California,117,https://automechanicatlas.com/california/gardena/,https://automechanicatlas.com/stats/
+191,Redding,CA,California,117,https://automechanicatlas.com/california/redding/,https://automechanicatlas.com/stats/
+192,Rockford,IL,Illinois,117,https://automechanicatlas.com/illinois/rockford/,https://automechanicatlas.com/stats/
+193,Savannah,GA,Georgia,117,https://automechanicatlas.com/georgia/savannah/,https://automechanicatlas.com/stats/
+194,Cumming,GA,Georgia,116,https://automechanicatlas.com/georgia/cumming/,https://automechanicatlas.com/stats/
+195,Gaithersburg,MD,Maryland,116,https://automechanicatlas.com/maryland/gaithersburg/,https://automechanicatlas.com/stats/
+196,Brownsville,TX,Texas,115,https://automechanicatlas.com/texas/brownsville/,https://automechanicatlas.com/stats/
+197,Denton,TX,Texas,115,https://automechanicatlas.com/texas/denton/,https://automechanicatlas.com/stats/
+198,Evansville,IN,Indiana,115,https://automechanicatlas.com/indiana/evansville/,https://automechanicatlas.com/stats/
+199,Little Rock,AR,Arkansas,115,https://automechanicatlas.com/arkansas/little-rock/,https://automechanicatlas.com/stats/
+200,Pinellas Park,FL,Florida,115,https://automechanicatlas.com/florida/pinellas-park/,https://automechanicatlas.com/stats/
+201,Reading,PA,Pennsylvania,115,https://automechanicatlas.com/pennsylvania/reading/,https://automechanicatlas.com/stats/
+202,Staten Island,NY,New York,115,https://automechanicatlas.com/new-york/staten-island/,https://automechanicatlas.com/stats/
+203,Cape Coral,FL,Florida,114,https://automechanicatlas.com/florida/cape-coral/,https://automechanicatlas.com/stats/
+204,Salinas,CA,California,114,https://automechanicatlas.com/california/salinas/,https://automechanicatlas.com/stats/
+205,Alpharetta,GA,Georgia,113,https://automechanicatlas.com/georgia/alpharetta/,https://automechanicatlas.com/stats/
+206,Burbank,CA,California,113,https://automechanicatlas.com/california/burbank/,https://automechanicatlas.com/stats/
+207,Grand Junction,CO,Colorado,113,https://automechanicatlas.com/colorado/grand-junction/,https://automechanicatlas.com/stats/
+208,Hesperia,CA,California,113,https://automechanicatlas.com/california/hesperia/,https://automechanicatlas.com/stats/
+209,Corona,CA,California,112,https://automechanicatlas.com/california/corona/,https://automechanicatlas.com/stats/
+210,Harrisburg,PA,Pennsylvania,112,https://automechanicatlas.com/pennsylvania/harrisburg/,https://automechanicatlas.com/stats/
+211,Boca Raton,FL,Florida,111,https://automechanicatlas.com/florida/boca-raton/,https://automechanicatlas.com/stats/
+212,Killeen,TX,Texas,111,https://automechanicatlas.com/texas/killeen/,https://automechanicatlas.com/stats/
+213,Lafayette,LA,Louisiana,111,https://automechanicatlas.com/louisiana/lafayette/,https://automechanicatlas.com/stats/
+214,Elkhart,IN,Indiana,110,https://automechanicatlas.com/indiana/elkhart/,https://automechanicatlas.com/stats/
+215,Gainesville,FL,Florida,110,https://automechanicatlas.com/florida/gainesville/,https://automechanicatlas.com/stats/
+216,Pasadena,CA,California,110,https://automechanicatlas.com/california/pasadena/,https://automechanicatlas.com/stats/
+217,Santa Clarita,CA,California,110,https://automechanicatlas.com/california/santa-clarita/,https://automechanicatlas.com/stats/
+218,Sioux Falls,SD,South Dakota,110,https://automechanicatlas.com/south-dakota/sioux-falls/,https://automechanicatlas.com/stats/
+219,Chandler,AZ,Arizona,109,https://automechanicatlas.com/arizona/chandler/,https://automechanicatlas.com/stats/
+220,Huntsville,AL,Alabama,109,https://automechanicatlas.com/alabama/huntsville/,https://automechanicatlas.com/stats/
+221,Bend,OR,Oregon,108,https://automechanicatlas.com/oregon/bend/,https://automechanicatlas.com/stats/
+222,Conyers,GA,Georgia,108,https://automechanicatlas.com/georgia/conyers/,https://automechanicatlas.com/stats/
+223,Joliet,IL,Illinois,108,https://automechanicatlas.com/illinois/joliet/,https://automechanicatlas.com/stats/
+224,Lakewood,CO,Colorado,108,https://automechanicatlas.com/colorado/lakewood/,https://automechanicatlas.com/stats/
+225,Peoria,AZ,Arizona,108,https://automechanicatlas.com/arizona/peoria/,https://automechanicatlas.com/stats/
+226,Beaumont,TX,Texas,107,https://automechanicatlas.com/texas/beaumont/,https://automechanicatlas.com/stats/
+227,Frederick,MD,Maryland,107,https://automechanicatlas.com/maryland/frederick/,https://automechanicatlas.com/stats/
+228,El Monte,CA,California,105,https://automechanicatlas.com/california/el-monte/,https://automechanicatlas.com/stats/
+229,Topeka,KS,Kansas,105,https://automechanicatlas.com/kansas/topeka/,https://automechanicatlas.com/stats/
+230,Van Nuys,CA,California,105,https://automechanicatlas.com/california/van-nuys/,https://automechanicatlas.com/stats/
+231,Decatur,GA,Georgia,104,https://automechanicatlas.com/georgia/decatur/,https://automechanicatlas.com/stats/
+232,Edinburg,TX,Texas,104,https://automechanicatlas.com/texas/edinburg/,https://automechanicatlas.com/stats/
+233,Las Cruces,NM,New Mexico,104,https://automechanicatlas.com/new-mexico/las-cruces/,https://automechanicatlas.com/stats/
+234,Loveland,CO,Colorado,104,https://automechanicatlas.com/colorado/loveland/,https://automechanicatlas.com/stats/
+235,Melbourne,FL,Florida,104,https://automechanicatlas.com/florida/melbourne/,https://automechanicatlas.com/stats/
+236,Port St Lucie,FL,Florida,104,https://automechanicatlas.com/florida/port-st-lucie/,https://automechanicatlas.com/stats/
+237,Littleton,CO,Colorado,103,https://automechanicatlas.com/colorado/littleton/,https://automechanicatlas.com/stats/
+238,Macon,GA,Georgia,103,https://automechanicatlas.com/georgia/macon/,https://automechanicatlas.com/stats/
+239,Newport News,VA,Virginia,103,https://automechanicatlas.com/virginia/newport-news/,https://automechanicatlas.com/stats/
+240,North Charleston,SC,South Carolina,103,https://automechanicatlas.com/south-carolina/north-charleston/,https://automechanicatlas.com/stats/
+241,Oceanside,CA,California,103,https://automechanicatlas.com/california/oceanside/,https://automechanicatlas.com/stats/
+242,Ventura,CA,California,103,https://automechanicatlas.com/california/ventura/,https://automechanicatlas.com/stats/
+243,Visalia,CA,California,103,https://automechanicatlas.com/california/visalia/,https://automechanicatlas.com/stats/
+244,Asheville,NC,North Carolina,102,https://automechanicatlas.com/north-carolina/asheville/,https://automechanicatlas.com/stats/
+245,North Las Vegas,NV,Nevada,102,https://automechanicatlas.com/nevada/north-las-vegas/,https://automechanicatlas.com/stats/
+246,Grand Prairie,TX,Texas,101,https://automechanicatlas.com/texas/grand-prairie/,https://automechanicatlas.com/stats/
+247,Green Bay,WI,Wisconsin,101,https://automechanicatlas.com/wisconsin/green-bay/,https://automechanicatlas.com/stats/
+248,Hagerstown,MD,Maryland,101,https://automechanicatlas.com/maryland/hagerstown/,https://automechanicatlas.com/stats/
+249,Independence,MO,Missouri,101,https://automechanicatlas.com/missouri/independence/,https://automechanicatlas.com/stats/
+250,Chico,CA,California,100,https://automechanicatlas.com/california/chico/,https://automechanicatlas.com/stats/

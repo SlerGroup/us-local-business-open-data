@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,1530,19867248,7.7,54.1,6.2,https://thepubatlas.com/stats/
+PA,Pennsylvania,1099,13078751,8.4,56.3,8.3,https://thepubatlas.com/stats/
+IL,Illinois,1056,12710158,8.31,49.3,6.0,https://thepubatlas.com/stats/
+WI,Wisconsin,964,5960975,16.17,46.3,9.0,https://thepubatlas.com/stats/
+FL,Florida,957,23372215,4.09,50.9,8.8,https://thepubatlas.com/stats/
+CA,California,948,39431263,2.4,56.0,10.4,https://thepubatlas.com/stats/
+TX,Texas,850,31290831,2.72,48.1,6.5,https://thepubatlas.com/stats/
+OH,Ohio,820,11883304,6.9,51.1,7.1,https://thepubatlas.com/stats/
+MA,Massachusetts,646,7136171,9.05,61.1,10.7,https://thepubatlas.com/stats/
+MI,Michigan,567,10140459,5.59,53.3,7.4,https://thepubatlas.com/stats/
+NJ,New Jersey,493,9500851,5.19,51.5,7.3,https://thepubatlas.com/stats/
+WA,Washington,482,7958180,6.06,64.3,8.9,https://thepubatlas.com/stats/
+NC,North Carolina,422,11046024,3.82,56.6,9.2,https://thepubatlas.com/stats/
+OR,Oregon,401,4272371,9.39,58.1,10.7,https://thepubatlas.com/stats/
+IN,Indiana,388,6924275,5.6,48.2,7.2,https://thepubatlas.com/stats/
+MO,Missouri,329,6245466,5.27,48.9,8.8,https://thepubatlas.com/stats/
+MN,Minnesota,327,5793151,5.64,55.4,8.6,https://thepubatlas.com/stats/
+IA,Iowa,310,3241488,9.56,41.6,6.1,https://thepubatlas.com/stats/
+GA,Georgia,284,11180878,2.54,58.8,7.0,https://thepubatlas.com/stats/
+CO,Colorado,270,5957493,4.53,57.8,9.3,https://thepubatlas.com/stats/
+MD,Maryland,264,6263220,4.22,52.7,7.6,https://thepubatlas.com/stats/
+VA,Virginia,233,8811195,2.64,54.5,12.9,https://thepubatlas.com/stats/
+CT,Connecticut,231,3675069,6.29,58.9,9.1,https://thepubatlas.com/stats/
+TN,Tennessee,224,7227750,3.1,49.6,7.1,https://thepubatlas.com/stats/
+SC,South Carolina,213,5478831,3.89,48.4,10.3,https://thepubatlas.com/stats/
+NV,Nevada,182,3267467,5.57,61.0,4.4,https://thepubatlas.com/stats/
+LA,Louisiana,169,4597740,3.68,36.1,7.7,https://thepubatlas.com/stats/
+ME,Maine,162,1405012,11.53,56.8,11.7,https://thepubatlas.com/stats/
+AZ,Arizona,161,7582384,2.12,49.7,8.7,https://thepubatlas.com/stats/
+NH,New Hampshire,155,1409032,11.0,58.7,8.4,https://thepubatlas.com/stats/
+KY,Kentucky,152,4588372,3.31,39.5,5.9,https://thepubatlas.com/stats/
+RI,Rhode Island,142,1112308,12.77,54.9,6.3,https://thepubatlas.com/stats/
+NE,Nebraska,133,2005465,6.63,39.8,1.5,https://thepubatlas.com/stats/
+AL,Alabama,125,5157699,2.42,51.2,8.8,https://thepubatlas.com/stats/
+OK,Oklahoma,121,4095393,2.95,34.7,0.8,https://thepubatlas.com/stats/
+WV,West Virginia,118,1769979,6.67,36.4,2.5,https://thepubatlas.com/stats/
+VT,Vermont,109,648493,16.81,59.6,9.2,https://thepubatlas.com/stats/
+ID,Idaho,98,2001619,4.9,48.0,11.2,https://thepubatlas.com/stats/
+SD,South Dakota,98,924669,10.6,45.9,10.2,https://thepubatlas.com/stats/
+KS,Kansas,95,2970606,3.2,45.3,8.4,https://thepubatlas.com/stats/
+MT,Montana,76,1137233,6.68,46.1,7.9,https://thepubatlas.com/stats/
+AR,Arkansas,71,3088354,2.3,35.2,5.6,https://thepubatlas.com/stats/
+DE,Delaware,63,1051917,5.99,61.9,9.5,https://thepubatlas.com/stats/
+ND,North Dakota,61,796568,7.66,32.8,4.9,https://thepubatlas.com/stats/
+UT,Utah,59,3503613,1.68,52.5,6.8,https://thepubatlas.com/stats/
+MS,Mississippi,53,2943045,1.8,20.8,1.9,https://thepubatlas.com/stats/
+DC,District of Columbia,45,702250,6.41,66.7,0.0,https://thepubatlas.com/stats/
+AK,Alaska,36,740133,4.86,61.1,11.1,https://thepubatlas.com/stats/
+HI,Hawaii,35,1446146,2.42,54.3,0.0,https://thepubatlas.com/stats/
+NM,New Mexico,34,2130256,1.6,67.6,11.8,https://thepubatlas.com/stats/
+WY,Wyoming,33,587618,5.62,48.5,6.1,https://thepubatlas.com/stats/

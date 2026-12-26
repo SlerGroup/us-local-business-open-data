@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,937,https://tireshopsatlas.com/texas/houston/,https://tireshopsatlas.com/stats/
+2,Los Angeles,CA,California,399,https://tireshopsatlas.com/california/los-angeles/,https://tireshopsatlas.com/stats/
+3,San Antonio,TX,Texas,396,https://tireshopsatlas.com/texas/san-antonio/,https://tireshopsatlas.com/stats/
+4,Phoenix,AZ,Arizona,382,https://tireshopsatlas.com/arizona/phoenix/,https://tireshopsatlas.com/stats/
+5,Dallas,TX,Texas,315,https://tireshopsatlas.com/texas/dallas/,https://tireshopsatlas.com/stats/
+6,Miami,FL,Florida,298,https://tireshopsatlas.com/florida/miami/,https://tireshopsatlas.com/stats/
+7,Jacksonville,FL,Florida,281,https://tireshopsatlas.com/florida/jacksonville/,https://tireshopsatlas.com/stats/
+8,Chicago,IL,Illinois,266,https://tireshopsatlas.com/illinois/chicago/,https://tireshopsatlas.com/stats/
+9,Orlando,FL,Florida,257,https://tireshopsatlas.com/florida/orlando/,https://tireshopsatlas.com/stats/
+10,Las Vegas,NV,Nevada,246,https://tireshopsatlas.com/nevada/las-vegas/,https://tireshopsatlas.com/stats/
+11,Tampa,FL,Florida,231,https://tireshopsatlas.com/florida/tampa/,https://tireshopsatlas.com/stats/
+12,Indianapolis,IN,Indiana,210,https://tireshopsatlas.com/indiana/indianapolis/,https://tireshopsatlas.com/stats/
+13,Memphis,TN,Tennessee,203,https://tireshopsatlas.com/tennessee/memphis/,https://tireshopsatlas.com/stats/
+14,Austin,TX,Texas,195,https://tireshopsatlas.com/texas/austin/,https://tireshopsatlas.com/stats/
+15,Charlotte,NC,North Carolina,188,https://tireshopsatlas.com/north-carolina/charlotte/,https://tireshopsatlas.com/stats/
+16,New York,NY,New York,186,https://tireshopsatlas.com/new-york/new-york/,https://tireshopsatlas.com/stats/
+17,El Paso,TX,Texas,183,https://tireshopsatlas.com/texas/el-paso/,https://tireshopsatlas.com/stats/
+18,Tucson,AZ,Arizona,176,https://tireshopsatlas.com/arizona/tucson/,https://tireshopsatlas.com/stats/
+19,Columbus,OH,Ohio,174,https://tireshopsatlas.com/ohio/columbus/,https://tireshopsatlas.com/stats/
+20,Oklahoma City,OK,Oklahoma,165,https://tireshopsatlas.com/oklahoma/oklahoma-city/,https://tireshopsatlas.com/stats/
+21,Fort Worth,TX,Texas,164,https://tireshopsatlas.com/texas/fort-worth/,https://tireshopsatlas.com/stats/
+22,Sacramento,CA,California,161,https://tireshopsatlas.com/california/sacramento/,https://tireshopsatlas.com/stats/
+23,San Diego,CA,California,160,https://tireshopsatlas.com/california/san-diego/,https://tireshopsatlas.com/stats/
+24,Philadelphia,PA,Pennsylvania,158,https://tireshopsatlas.com/pennsylvania/philadelphia/,https://tireshopsatlas.com/stats/
+25,Bakersfield,CA,California,157,https://tireshopsatlas.com/california/bakersfield/,https://tireshopsatlas.com/stats/
+26,Fresno,CA,California,155,https://tireshopsatlas.com/california/fresno/,https://tireshopsatlas.com/stats/
+27,Atlanta,GA,Georgia,153,https://tireshopsatlas.com/georgia/atlanta/,https://tireshopsatlas.com/stats/
+28,Albuquerque,NM,New Mexico,149,https://tireshopsatlas.com/new-mexico/albuquerque/,https://tireshopsatlas.com/stats/
+29,Louisville,KY,Kentucky,146,https://tireshopsatlas.com/kentucky/louisville/,https://tireshopsatlas.com/stats/
+30,Cincinnati,OH,Ohio,142,https://tireshopsatlas.com/ohio/cincinnati/,https://tireshopsatlas.com/stats/
+31,Denver,CO,Colorado,137,https://tireshopsatlas.com/colorado/denver/,https://tireshopsatlas.com/stats/
+32,Nashville,TN,Tennessee,134,https://tireshopsatlas.com/tennessee/nashville/,https://tireshopsatlas.com/stats/
+33,Birmingham,AL,Alabama,126,https://tireshopsatlas.com/alabama/birmingham/,https://tireshopsatlas.com/stats/
+34,Detroit,MI,Michigan,120,https://tireshopsatlas.com/michigan/detroit/,https://tireshopsatlas.com/stats/
+35,San Jose,CA,California,120,https://tireshopsatlas.com/california/san-jose/,https://tireshopsatlas.com/stats/
+36,Colorado Springs,CO,Colorado,116,https://tireshopsatlas.com/colorado/colorado-springs/,https://tireshopsatlas.com/stats/
+37,Tulsa,OK,Oklahoma,115,https://tireshopsatlas.com/oklahoma/tulsa/,https://tireshopsatlas.com/stats/
+38,Richmond,VA,Virginia,113,https://tireshopsatlas.com/virginia/richmond/,https://tireshopsatlas.com/stats/
+39,Baton Rouge,LA,Louisiana,112,https://tireshopsatlas.com/louisiana/baton-rouge/,https://tireshopsatlas.com/stats/
+40,Kansas City,MO,Missouri,109,https://tireshopsatlas.com/missouri/kansas-city/,https://tireshopsatlas.com/stats/
+41,Marietta,GA,Georgia,107,https://tireshopsatlas.com/georgia/marietta/,https://tireshopsatlas.com/stats/
+42,Mesa,AZ,Arizona,107,https://tireshopsatlas.com/arizona/mesa/,https://tireshopsatlas.com/stats/
+43,Raleigh,NC,North Carolina,105,https://tireshopsatlas.com/north-carolina/raleigh/,https://tireshopsatlas.com/stats/
+44,Columbia,SC,South Carolina,101,https://tireshopsatlas.com/south-carolina/columbia/,https://tireshopsatlas.com/stats/
+45,Omaha,NE,Nebraska,99,https://tireshopsatlas.com/nebraska/omaha/,https://tireshopsatlas.com/stats/
+46,Baltimore,MD,Maryland,98,https://tireshopsatlas.com/maryland/baltimore/,https://tireshopsatlas.com/stats/
+47,Cleveland,OH,Ohio,98,https://tireshopsatlas.com/ohio/cleveland/,https://tireshopsatlas.com/stats/
+48,Brooklyn,NY,New York,95,https://tireshopsatlas.com/new-york/brooklyn/,https://tireshopsatlas.com/stats/
+49,Knoxville,TN,Tennessee,95,https://tireshopsatlas.com/tennessee/knoxville/,https://tireshopsatlas.com/stats/
+50,Portland,OR,Oregon,95,https://tireshopsatlas.com/oregon/portland/,https://tireshopsatlas.com/stats/
+51,Laredo,TX,Texas,94,https://tireshopsatlas.com/texas/laredo/,https://tireshopsatlas.com/stats/
+52,Hialeah,FL,Florida,93,https://tireshopsatlas.com/florida/hialeah/,https://tireshopsatlas.com/stats/
+53,Fort Myers,FL,Florida,91,https://tireshopsatlas.com/florida/fort-myers/,https://tireshopsatlas.com/stats/
+54,Greensboro,NC,North Carolina,91,https://tireshopsatlas.com/north-carolina/greensboro/,https://tireshopsatlas.com/stats/
+55,San Bernardino,CA,California,90,https://tireshopsatlas.com/california/san-bernardino/,https://tireshopsatlas.com/stats/
+56,St Louis,MO,Missouri,88,https://tireshopsatlas.com/missouri/st-louis/,https://tireshopsatlas.com/stats/
+57,Montgomery,AL,Alabama,84,https://tireshopsatlas.com/alabama/montgomery/,https://tireshopsatlas.com/stats/
+58,Wichita,KS,Kansas,84,https://tireshopsatlas.com/kansas/wichita/,https://tireshopsatlas.com/stats/
+59,Santa Ana,CA,California,83,https://tireshopsatlas.com/california/santa-ana/,https://tireshopsatlas.com/stats/
+60,Corpus Christi,TX,Texas,82,https://tireshopsatlas.com/texas/corpus-christi/,https://tireshopsatlas.com/stats/
+61,Stockton,CA,California,82,https://tireshopsatlas.com/california/stockton/,https://tireshopsatlas.com/stats/
+62,Greenville,SC,South Carolina,79,https://tireshopsatlas.com/south-carolina/greenville/,https://tireshopsatlas.com/stats/
+63,Riverside,CA,California,77,https://tireshopsatlas.com/california/riverside/,https://tireshopsatlas.com/stats/
+64,Fayetteville,NC,North Carolina,76,https://tireshopsatlas.com/north-carolina/fayetteville/,https://tireshopsatlas.com/stats/
+65,Rochester,NY,New York,75,https://tireshopsatlas.com/new-york/rochester/,https://tireshopsatlas.com/stats/
+66,Pittsburgh,PA,Pennsylvania,74,https://tireshopsatlas.com/pennsylvania/pittsburgh/,https://tireshopsatlas.com/stats/
+67,Toledo,OH,Ohio,74,https://tireshopsatlas.com/ohio/toledo/,https://tireshopsatlas.com/stats/
+68,Arlington,TX,Texas,73,https://tireshopsatlas.com/texas/arlington/,https://tireshopsatlas.com/stats/
+69,Milwaukee,WI,Wisconsin,73,https://tireshopsatlas.com/wisconsin/milwaukee/,https://tireshopsatlas.com/stats/
+70,Huntsville,AL,Alabama,71,https://tireshopsatlas.com/alabama/huntsville/,https://tireshopsatlas.com/stats/
+71,Ocala,FL,Florida,71,https://tireshopsatlas.com/florida/ocala/,https://tireshopsatlas.com/stats/
+72,Mobile,AL,Alabama,70,https://tireshopsatlas.com/alabama/mobile/,https://tireshopsatlas.com/stats/
+73,Virginia Beach,VA,Virginia,70,https://tireshopsatlas.com/virginia/virginia-beach/,https://tireshopsatlas.com/stats/
+74,West Palm Beach,FL,Florida,70,https://tireshopsatlas.com/florida/west-palm-beach/,https://tireshopsatlas.com/stats/
+75,Buffalo,NY,New York,69,https://tireshopsatlas.com/new-york/buffalo/,https://tireshopsatlas.com/stats/
+76,Seattle,WA,Washington,68,https://tireshopsatlas.com/washington/seattle/,https://tireshopsatlas.com/stats/
+77,Akron,OH,Ohio,67,https://tireshopsatlas.com/ohio/akron/,https://tireshopsatlas.com/stats/
+78,Aurora,CO,Colorado,67,https://tireshopsatlas.com/colorado/aurora/,https://tireshopsatlas.com/stats/
+79,Garland,TX,Texas,67,https://tireshopsatlas.com/texas/garland/,https://tireshopsatlas.com/stats/
+80,Longview,TX,Texas,67,https://tireshopsatlas.com/texas/longview/,https://tireshopsatlas.com/stats/
+81,Springfield,MO,Missouri,66,https://tireshopsatlas.com/missouri/springfield/,https://tireshopsatlas.com/stats/
+82,Chattanooga,TN,Tennessee,65,https://tireshopsatlas.com/tennessee/chattanooga/,https://tireshopsatlas.com/stats/
+83,Dayton,OH,Ohio,65,https://tireshopsatlas.com/ohio/dayton/,https://tireshopsatlas.com/stats/
+84,Fontana,CA,California,64,https://tireshopsatlas.com/california/fontana/,https://tireshopsatlas.com/stats/
+85,Fort Lauderdale,FL,Florida,64,https://tireshopsatlas.com/florida/fort-lauderdale/,https://tireshopsatlas.com/stats/
+86,Fort Wayne,IN,Indiana,64,https://tireshopsatlas.com/indiana/fort-wayne/,https://tireshopsatlas.com/stats/
+87,Little Rock,AR,Arkansas,64,https://tireshopsatlas.com/arkansas/little-rock/,https://tireshopsatlas.com/stats/
+88,Macon,GA,Georgia,64,https://tireshopsatlas.com/georgia/macon/,https://tireshopsatlas.com/stats/
+89,Lubbock,TX,Texas,63,https://tireshopsatlas.com/texas/lubbock/,https://tireshopsatlas.com/stats/
+90,Salt Lake City,UT,Utah,63,https://tireshopsatlas.com/utah/salt-lake-city/,https://tireshopsatlas.com/stats/
+91,Tyler,TX,Texas,63,https://tireshopsatlas.com/texas/tyler/,https://tireshopsatlas.com/stats/
+92,Augusta,GA,Georgia,62,https://tireshopsatlas.com/georgia/augusta/,https://tireshopsatlas.com/stats/
+93,Bradenton,FL,Florida,62,https://tireshopsatlas.com/florida/bradenton/,https://tireshopsatlas.com/stats/
+94,Katy,TX,Texas,62,https://tireshopsatlas.com/texas/katy/,https://tireshopsatlas.com/stats/
+95,Kissimmee,FL,Florida,62,https://tireshopsatlas.com/florida/kissimmee/,https://tireshopsatlas.com/stats/
+96,Lexington,KY,Kentucky,62,https://tireshopsatlas.com/kentucky/lexington/,https://tireshopsatlas.com/stats/
+97,Long Beach,CA,California,62,https://tireshopsatlas.com/california/long-beach/,https://tireshopsatlas.com/stats/
+98,Minneapolis,MN,Minnesota,62,https://tireshopsatlas.com/minnesota/minneapolis/,https://tireshopsatlas.com/stats/
+99,Amarillo,TX,Texas,61,https://tireshopsatlas.com/texas/amarillo/,https://tireshopsatlas.com/stats/
+100,Durham,NC,North Carolina,61,https://tireshopsatlas.com/north-carolina/durham/,https://tireshopsatlas.com/stats/
+101,Shreveport,LA,Louisiana,61,https://tireshopsatlas.com/louisiana/shreveport/,https://tireshopsatlas.com/stats/
+102,Decatur,GA,Georgia,60,https://tireshopsatlas.com/georgia/decatur/,https://tireshopsatlas.com/stats/
+103,Odessa,TX,Texas,60,https://tireshopsatlas.com/texas/odessa/,https://tireshopsatlas.com/stats/
+104,Winston-Salem,NC,North Carolina,60,https://tireshopsatlas.com/north-carolina/winston-salem/,https://tireshopsatlas.com/stats/
+105,Glendale,AZ,Arizona,59,https://tireshopsatlas.com/arizona/glendale/,https://tireshopsatlas.com/stats/
+106,Irving,TX,Texas,59,https://tireshopsatlas.com/texas/irving/,https://tireshopsatlas.com/stats/
+107,Lakeland,FL,Florida,59,https://tireshopsatlas.com/florida/lakeland/,https://tireshopsatlas.com/stats/
+108,Wilmington,NC,North Carolina,59,https://tireshopsatlas.com/north-carolina/wilmington/,https://tireshopsatlas.com/stats/
+109,Modesto,CA,California,58,https://tireshopsatlas.com/california/modesto/,https://tireshopsatlas.com/stats/
+110,Pompano Beach,FL,Florida,58,https://tireshopsatlas.com/florida/pompano-beach/,https://tireshopsatlas.com/stats/
+111,Sarasota,FL,Florida,58,https://tireshopsatlas.com/florida/sarasota/,https://tireshopsatlas.com/stats/
+112,Columbus,GA,Georgia,57,https://tireshopsatlas.com/georgia/columbus/,https://tireshopsatlas.com/stats/
+113,Lafayette,LA,Louisiana,57,https://tireshopsatlas.com/louisiana/lafayette/,https://tireshopsatlas.com/stats/
+114,Newark,NJ,New Jersey,57,https://tireshopsatlas.com/new-jersey/newark/,https://tireshopsatlas.com/stats/
+115,Pensacola,FL,Florida,57,https://tireshopsatlas.com/florida/pensacola/,https://tireshopsatlas.com/stats/
+116,Spring,TX,Texas,57,https://tireshopsatlas.com/texas/spring/,https://tireshopsatlas.com/stats/
+117,Pasadena,TX,Texas,56,https://tireshopsatlas.com/texas/pasadena/,https://tireshopsatlas.com/stats/
+118,Chula Vista,CA,California,53,https://tireshopsatlas.com/california/chula-vista/,https://tireshopsatlas.com/stats/
+119,Reno,NV,Nevada,53,https://tireshopsatlas.com/nevada/reno/,https://tireshopsatlas.com/stats/
+120,Savannah,GA,Georgia,53,https://tireshopsatlas.com/georgia/savannah/,https://tireshopsatlas.com/stats/
+121,Whittier,CA,California,53,https://tireshopsatlas.com/california/whittier/,https://tireshopsatlas.com/stats/
+122,Anaheim,CA,California,52,https://tireshopsatlas.com/california/anaheim/,https://tireshopsatlas.com/stats/
+123,Des Moines,IA,Iowa,52,https://tireshopsatlas.com/iowa/des-moines/,https://tireshopsatlas.com/stats/
+124,Norfolk,VA,Virginia,52,https://tireshopsatlas.com/virginia/norfolk/,https://tireshopsatlas.com/stats/
+125,Tallahassee,FL,Florida,52,https://tireshopsatlas.com/florida/tallahassee/,https://tireshopsatlas.com/stats/
+126,Fredericksburg,VA,Virginia,51,https://tireshopsatlas.com/virginia/fredericksburg/,https://tireshopsatlas.com/stats/
+127,Oakland,CA,California,51,https://tireshopsatlas.com/california/oakland/,https://tireshopsatlas.com/stats/
+128,North Las Vegas,NV,Nevada,50,https://tireshopsatlas.com/nevada/north-las-vegas/,https://tireshopsatlas.com/stats/
+129,Plano,TX,Texas,50,https://tireshopsatlas.com/texas/plano/,https://tireshopsatlas.com/stats/
+130,Tacoma,WA,Washington,50,https://tireshopsatlas.com/washington/tacoma/,https://tireshopsatlas.com/stats/
+131,Jackson,MS,Mississippi,49,https://tireshopsatlas.com/mississippi/jackson/,https://tireshopsatlas.com/stats/
+132,Brownsville,TX,Texas,48,https://tireshopsatlas.com/texas/brownsville/,https://tireshopsatlas.com/stats/
+133,Corona,CA,California,48,https://tireshopsatlas.com/california/corona/,https://tireshopsatlas.com/stats/
+134,Grand Prairie,TX,Texas,48,https://tireshopsatlas.com/texas/grand-prairie/,https://tireshopsatlas.com/stats/
+135,Lincoln,NE,Nebraska,48,https://tireshopsatlas.com/nebraska/lincoln/,https://tireshopsatlas.com/stats/
+136,St Petersburg,FL,Florida,47,https://tireshopsatlas.com/florida/st-petersburg/,https://tireshopsatlas.com/stats/
+137,Bronx,NY,New York,46,https://tireshopsatlas.com/new-york/bronx/,https://tireshopsatlas.com/stats/
+138,Hayward,CA,California,46,https://tireshopsatlas.com/california/hayward/,https://tireshopsatlas.com/stats/
+139,Hesperia,CA,California,46,https://tireshopsatlas.com/california/hesperia/,https://tireshopsatlas.com/stats/
+140,Lawrenceville,GA,Georgia,46,https://tireshopsatlas.com/georgia/lawrenceville/,https://tireshopsatlas.com/stats/
+141,Manassas,VA,Virginia,46,https://tireshopsatlas.com/virginia/manassas/,https://tireshopsatlas.com/stats/
+142,New Orleans,LA,Louisiana,46,https://tireshopsatlas.com/louisiana/new-orleans/,https://tireshopsatlas.com/stats/
+143,Beaumont,TX,Texas,44,https://tireshopsatlas.com/texas/beaumont/,https://tireshopsatlas.com/stats/
+144,Hollywood,FL,Florida,44,https://tireshopsatlas.com/florida/hollywood/,https://tireshopsatlas.com/stats/
+145,Ontario,CA,California,44,https://tireshopsatlas.com/california/ontario/,https://tireshopsatlas.com/stats/
+146,Spartanburg,SC,South Carolina,44,https://tireshopsatlas.com/south-carolina/spartanburg/,https://tireshopsatlas.com/stats/
+147,Clarksville,TN,Tennessee,43,https://tireshopsatlas.com/tennessee/clarksville/,https://tireshopsatlas.com/stats/
+148,McAllen,TX,Texas,43,https://tireshopsatlas.com/texas/mcallen/,https://tireshopsatlas.com/stats/
+149,North Charleston,SC,South Carolina,43,https://tireshopsatlas.com/south-carolina/north-charleston/,https://tireshopsatlas.com/stats/
+150,Spokane,WA,Washington,43,https://tireshopsatlas.com/washington/spokane/,https://tireshopsatlas.com/stats/
+151,Lake Charles,LA,Louisiana,42,https://tireshopsatlas.com/louisiana/lake-charles/,https://tireshopsatlas.com/stats/
+152,Tuscaloosa,AL,Alabama,42,https://tireshopsatlas.com/alabama/tuscaloosa/,https://tireshopsatlas.com/stats/
+153,Boise,ID,Idaho,41,https://tireshopsatlas.com/idaho/boise/,https://tireshopsatlas.com/stats/
+154,Clearwater,FL,Florida,41,https://tireshopsatlas.com/florida/clearwater/,https://tireshopsatlas.com/stats/
+155,Escondido,CA,California,41,https://tireshopsatlas.com/california/escondido/,https://tireshopsatlas.com/stats/
+156,Grand Rapids,MI,Michigan,41,https://tireshopsatlas.com/michigan/grand-rapids/,https://tireshopsatlas.com/stats/
+157,Gulfport,MS,Mississippi,41,https://tireshopsatlas.com/mississippi/gulfport/,https://tireshopsatlas.com/stats/
+158,Pomona,CA,California,41,https://tireshopsatlas.com/california/pomona/,https://tireshopsatlas.com/stats/
+159,Waco,TX,Texas,41,https://tireshopsatlas.com/texas/waco/,https://tireshopsatlas.com/stats/
+160,Fort Smith,AR,Arkansas,40,https://tireshopsatlas.com/arkansas/fort-smith/,https://tireshopsatlas.com/stats/
+161,Gainesville,FL,Florida,40,https://tireshopsatlas.com/florida/gainesville/,https://tireshopsatlas.com/stats/
+162,Roanoke,VA,Virginia,40,https://tireshopsatlas.com/virginia/roanoke/,https://tireshopsatlas.com/stats/
+163,Vancouver,WA,Washington,40,https://tireshopsatlas.com/washington/vancouver/,https://tireshopsatlas.com/stats/
+164,Visalia,CA,California,40,https://tireshopsatlas.com/california/visalia/,https://tireshopsatlas.com/stats/
+165,Allentown,PA,Pennsylvania,39,https://tireshopsatlas.com/pennsylvania/allentown/,https://tireshopsatlas.com/stats/
+166,Denton,TX,Texas,39,https://tireshopsatlas.com/texas/denton/,https://tireshopsatlas.com/stats/
+167,Mission,TX,Texas,39,https://tireshopsatlas.com/texas/mission/,https://tireshopsatlas.com/stats/
+168,Naples,FL,Florida,39,https://tireshopsatlas.com/florida/naples/,https://tireshopsatlas.com/stats/
+169,Paterson,NJ,New Jersey,39,https://tireshopsatlas.com/new-jersey/paterson/,https://tireshopsatlas.com/stats/
+170,Rock Hill,SC,South Carolina,39,https://tireshopsatlas.com/south-carolina/rock-hill/,https://tireshopsatlas.com/stats/
+171,Scottsdale,AZ,Arizona,39,https://tireshopsatlas.com/arizona/scottsdale/,https://tireshopsatlas.com/stats/
+172,Conroe,TX,Texas,38,https://tireshopsatlas.com/texas/conroe/,https://tireshopsatlas.com/stats/
+173,Fort Pierce,FL,Florida,38,https://tireshopsatlas.com/florida/fort-pierce/,https://tireshopsatlas.com/stats/
+174,Green Bay,WI,Wisconsin,38,https://tireshopsatlas.com/wisconsin/green-bay/,https://tireshopsatlas.com/stats/
+175,Harrisburg,PA,Pennsylvania,38,https://tireshopsatlas.com/pennsylvania/harrisburg/,https://tireshopsatlas.com/stats/
+176,Humble,TX,Texas,38,https://tireshopsatlas.com/texas/humble/,https://tireshopsatlas.com/stats/
+177,Joliet,IL,Illinois,38,https://tireshopsatlas.com/illinois/joliet/,https://tireshopsatlas.com/stats/
+178,Lancaster,PA,Pennsylvania,38,https://tireshopsatlas.com/pennsylvania/lancaster/,https://tireshopsatlas.com/stats/
+179,Newport News,VA,Virginia,38,https://tireshopsatlas.com/virginia/newport-news/,https://tireshopsatlas.com/stats/
+180,Pueblo,CO,Colorado,38,https://tireshopsatlas.com/colorado/pueblo/,https://tireshopsatlas.com/stats/
+181,Santa Rosa,CA,California,38,https://tireshopsatlas.com/california/santa-rosa/,https://tireshopsatlas.com/stats/
+182,Topeka,KS,Kansas,38,https://tireshopsatlas.com/kansas/topeka/,https://tireshopsatlas.com/stats/
+183,Chesapeake,VA,Virginia,37,https://tireshopsatlas.com/virginia/chesapeake/,https://tireshopsatlas.com/stats/
+184,Garden Grove,CA,California,37,https://tireshopsatlas.com/california/garden-grove/,https://tireshopsatlas.com/stats/
+185,High Point,NC,North Carolina,37,https://tireshopsatlas.com/north-carolina/high-point/,https://tireshopsatlas.com/stats/
+186,Kansas City,KS,Kansas,37,https://tireshopsatlas.com/kansas/kansas-city/,https://tireshopsatlas.com/stats/
+187,McDonough,GA,Georgia,37,https://tireshopsatlas.com/georgia/mcdonough/,https://tireshopsatlas.com/stats/
+188,Syracuse,NY,New York,37,https://tireshopsatlas.com/new-york/syracuse/,https://tireshopsatlas.com/stats/
+189,Valdosta,GA,Georgia,37,https://tireshopsatlas.com/georgia/valdosta/,https://tireshopsatlas.com/stats/
+190,Yuma,AZ,Arizona,37,https://tireshopsatlas.com/arizona/yuma/,https://tireshopsatlas.com/stats/
+191,Evansville,IN,Indiana,36,https://tireshopsatlas.com/indiana/evansville/,https://tireshopsatlas.com/stats/
+192,Abilene,TX,Texas,35,https://tireshopsatlas.com/texas/abilene/,https://tireshopsatlas.com/stats/
+193,Cape Coral,FL,Florida,35,https://tireshopsatlas.com/florida/cape-coral/,https://tireshopsatlas.com/stats/
+194,Cedar Rapids,IA,Iowa,35,https://tireshopsatlas.com/iowa/cedar-rapids/,https://tireshopsatlas.com/stats/
+195,Dothan,AL,Alabama,35,https://tireshopsatlas.com/alabama/dothan/,https://tireshopsatlas.com/stats/
+196,Edinburg,TX,Texas,35,https://tireshopsatlas.com/texas/edinburg/,https://tireshopsatlas.com/stats/
+197,Gainesville,GA,Georgia,35,https://tireshopsatlas.com/georgia/gainesville/,https://tireshopsatlas.com/stats/
+198,Hattiesburg,MS,Mississippi,35,https://tireshopsatlas.com/mississippi/hattiesburg/,https://tireshopsatlas.com/stats/
+199,Lancaster,CA,California,35,https://tireshopsatlas.com/california/lancaster/,https://tireshopsatlas.com/stats/
+200,Saint Louis,MO,Missouri,35,https://tireshopsatlas.com/missouri/saint-louis/,https://tireshopsatlas.com/stats/
+201,Washington,DC,District of Columbia,35,https://tireshopsatlas.com/district-of-columbia/washington/,https://tireshopsatlas.com/stats/
+202,Wilmington,DE,Delaware,35,https://tireshopsatlas.com/delaware/wilmington/,https://tireshopsatlas.com/stats/
+203,Albany,GA,Georgia,34,https://tireshopsatlas.com/georgia/albany/,https://tireshopsatlas.com/stats/
+204,Conyers,GA,Georgia,34,https://tireshopsatlas.com/georgia/conyers/,https://tireshopsatlas.com/stats/
+205,Douglasville,GA,Georgia,34,https://tireshopsatlas.com/georgia/douglasville/,https://tireshopsatlas.com/stats/
+206,Gastonia,NC,North Carolina,34,https://tireshopsatlas.com/north-carolina/gastonia/,https://tireshopsatlas.com/stats/
+207,Hickory,NC,North Carolina,34,https://tireshopsatlas.com/north-carolina/hickory/,https://tireshopsatlas.com/stats/
+208,Kent,WA,Washington,34,https://tireshopsatlas.com/washington/kent/,https://tireshopsatlas.com/stats/
+209,Murfreesboro,TN,Tennessee,34,https://tireshopsatlas.com/tennessee/murfreesboro/,https://tireshopsatlas.com/stats/
+210,Myrtle Beach,SC,South Carolina,34,https://tireshopsatlas.com/south-carolina/myrtle-beach/,https://tireshopsatlas.com/stats/
+211,Rockford,IL,Illinois,34,https://tireshopsatlas.com/illinois/rockford/,https://tireshopsatlas.com/stats/
+212,Athens,GA,Georgia,33,https://tireshopsatlas.com/georgia/athens/,https://tireshopsatlas.com/stats/
+213,Dalton,GA,Georgia,33,https://tireshopsatlas.com/georgia/dalton/,https://tireshopsatlas.com/stats/
+214,Lansing,MI,Michigan,33,https://tireshopsatlas.com/michigan/lansing/,https://tireshopsatlas.com/stats/
+215,Norcross,GA,Georgia,33,https://tireshopsatlas.com/georgia/norcross/,https://tireshopsatlas.com/stats/
+216,Orange,CA,California,33,https://tireshopsatlas.com/california/orange/,https://tireshopsatlas.com/stats/
+217,Salem,OR,Oregon,33,https://tireshopsatlas.com/oregon/salem/,https://tireshopsatlas.com/stats/
+218,Temecula,CA,California,33,https://tireshopsatlas.com/california/temecula/,https://tireshopsatlas.com/stats/
+219,Asheville,NC,North Carolina,32,https://tireshopsatlas.com/north-carolina/asheville/,https://tireshopsatlas.com/stats/
+220,Burlington,NC,North Carolina,32,https://tireshopsatlas.com/north-carolina/burlington/,https://tireshopsatlas.com/stats/
+221,Canton,OH,Ohio,32,https://tireshopsatlas.com/ohio/canton/,https://tireshopsatlas.com/stats/
+222,Greenville,NC,North Carolina,32,https://tireshopsatlas.com/north-carolina/greenville/,https://tireshopsatlas.com/stats/
+223,Jacksonville,NC,North Carolina,32,https://tireshopsatlas.com/north-carolina/jacksonville/,https://tireshopsatlas.com/stats/
+224,Las Cruces,NM,New Mexico,32,https://tireshopsatlas.com/new-mexico/las-cruces/,https://tireshopsatlas.com/stats/
+225,Littleton,CO,Colorado,32,https://tireshopsatlas.com/colorado/littleton/,https://tireshopsatlas.com/stats/
+226,Melbourne,FL,Florida,32,https://tireshopsatlas.com/florida/melbourne/,https://tireshopsatlas.com/stats/
+227,Moreno Valley,CA,California,32,https://tireshopsatlas.com/california/moreno-valley/,https://tireshopsatlas.com/stats/
+228,Oxnard,CA,California,32,https://tireshopsatlas.com/california/oxnard/,https://tireshopsatlas.com/stats/
+229,Tempe,AZ,Arizona,32,https://tireshopsatlas.com/arizona/tempe/,https://tireshopsatlas.com/stats/
+230,Vista,CA,California,32,https://tireshopsatlas.com/california/vista/,https://tireshopsatlas.com/stats/
+231,Warren,MI,Michigan,32,https://tireshopsatlas.com/michigan/warren/,https://tireshopsatlas.com/stats/
+232,Wilson,NC,North Carolina,32,https://tireshopsatlas.com/north-carolina/wilson/,https://tireshopsatlas.com/stats/
+233,York,PA,Pennsylvania,32,https://tireshopsatlas.com/pennsylvania/york/,https://tireshopsatlas.com/stats/
+234,Baytown,TX,Texas,31,https://tireshopsatlas.com/texas/baytown/,https://tireshopsatlas.com/stats/
+235,Costa Mesa,CA,California,31,https://tireshopsatlas.com/california/costa-mesa/,https://tireshopsatlas.com/stats/
+236,Cypress,TX,Texas,31,https://tireshopsatlas.com/texas/cypress/,https://tireshopsatlas.com/stats/
+237,Davie,FL,Florida,31,https://tireshopsatlas.com/florida/davie/,https://tireshopsatlas.com/stats/
+238,Gardena,CA,California,31,https://tireshopsatlas.com/california/gardena/,https://tireshopsatlas.com/stats/
+239,Hampton,VA,Virginia,31,https://tireshopsatlas.com/virginia/hampton/,https://tireshopsatlas.com/stats/
+240,Killeen,TX,Texas,31,https://tireshopsatlas.com/texas/killeen/,https://tireshopsatlas.com/stats/
+241,Midland,TX,Texas,31,https://tireshopsatlas.com/texas/midland/,https://tireshopsatlas.com/stats/
+242,Pharr,TX,Texas,31,https://tireshopsatlas.com/texas/pharr/,https://tireshopsatlas.com/stats/
+243,Reading,PA,Pennsylvania,31,https://tireshopsatlas.com/pennsylvania/reading/,https://tireshopsatlas.com/stats/
+244,Salinas,CA,California,31,https://tireshopsatlas.com/california/salinas/,https://tireshopsatlas.com/stats/
+245,Alpharetta,GA,Georgia,30,https://tireshopsatlas.com/georgia/alpharetta/,https://tireshopsatlas.com/stats/
+246,Brunswick,GA,Georgia,30,https://tireshopsatlas.com/georgia/brunswick/,https://tireshopsatlas.com/stats/
+247,Columbia,MO,Missouri,30,https://tireshopsatlas.com/missouri/columbia/,https://tireshopsatlas.com/stats/
+248,Compton,CA,California,30,https://tireshopsatlas.com/california/compton/,https://tireshopsatlas.com/stats/
+249,El Cajon,CA,California,30,https://tireshopsatlas.com/california/el-cajon/,https://tireshopsatlas.com/stats/
+250,Harrisonburg,VA,Virginia,30,https://tireshopsatlas.com/virginia/harrisonburg/,https://tireshopsatlas.com/stats/

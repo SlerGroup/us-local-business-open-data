@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3946,39431263,10.01,72.8,2.3,https://physicaltherapyatlas.com/stats/
+NY,New York,3238,19867248,16.3,69.0,2.1,https://physicaltherapyatlas.com/stats/
+FL,Florida,3109,23372215,13.3,68.1,1.8,https://physicaltherapyatlas.com/stats/
+TX,Texas,3070,31290831,9.81,75.1,2.7,https://physicaltherapyatlas.com/stats/
+PA,Pennsylvania,2120,13078751,16.21,76.8,1.6,https://physicaltherapyatlas.com/stats/
+NJ,New Jersey,2060,9500851,21.68,78.2,3.5,https://physicaltherapyatlas.com/stats/
+IL,Illinois,1924,12710158,15.14,78.7,2.3,https://physicaltherapyatlas.com/stats/
+MI,Michigan,1802,10140459,17.77,76.5,2.5,https://physicaltherapyatlas.com/stats/
+NC,North Carolina,1321,11046024,11.96,78.4,2.5,https://physicaltherapyatlas.com/stats/
+GA,Georgia,1293,11180878,11.56,78.0,2.8,https://physicaltherapyatlas.com/stats/
+OH,Ohio,1222,11883304,10.28,74.4,2.6,https://physicaltherapyatlas.com/stats/
+VA,Virginia,1193,8811195,13.54,78.6,2.0,https://physicaltherapyatlas.com/stats/
+WA,Washington,1151,7958180,14.46,80.8,3.8,https://physicaltherapyatlas.com/stats/
+MD,Maryland,1135,6263220,18.12,74.6,1.9,https://physicaltherapyatlas.com/stats/
+CO,Colorado,1111,5957493,18.65,76.4,2.8,https://physicaltherapyatlas.com/stats/
+AZ,Arizona,1092,7582384,14.4,78.2,3.9,https://physicaltherapyatlas.com/stats/
+MA,Massachusetts,1049,7136171,14.7,74.9,3.1,https://physicaltherapyatlas.com/stats/
+TN,Tennessee,969,7227750,13.41,78.4,2.6,https://physicaltherapyatlas.com/stats/
+IN,Indiana,758,6924275,10.95,80.7,1.5,https://physicaltherapyatlas.com/stats/
+SC,South Carolina,742,5478831,13.54,77.5,2.8,https://physicaltherapyatlas.com/stats/
+MO,Missouri,729,6245466,11.67,78.5,2.3,https://physicaltherapyatlas.com/stats/
+LA,Louisiana,689,4597740,14.99,73.4,2.0,https://physicaltherapyatlas.com/stats/
+OR,Oregon,685,4272371,16.03,80.4,2.6,https://physicaltherapyatlas.com/stats/
+AL,Alabama,684,5157699,13.26,79.4,2.5,https://physicaltherapyatlas.com/stats/
+WI,Wisconsin,672,5960975,11.27,80.5,2.1,https://physicaltherapyatlas.com/stats/
+CT,Connecticut,627,3675069,17.06,75.6,1.4,https://physicaltherapyatlas.com/stats/
+KY,Kentucky,562,4588372,12.25,76.5,2.3,https://physicaltherapyatlas.com/stats/
+MN,Minnesota,556,5793151,9.6,73.9,1.8,https://physicaltherapyatlas.com/stats/
+OK,Oklahoma,504,4095393,12.31,76.8,3.2,https://physicaltherapyatlas.com/stats/
+IA,Iowa,451,3241488,13.91,82.7,1.6,https://physicaltherapyatlas.com/stats/
+UT,Utah,425,3503613,12.13,76.7,2.6,https://physicaltherapyatlas.com/stats/
+AR,Arkansas,414,3088354,13.41,72.7,1.9,https://physicaltherapyatlas.com/stats/
+ID,Idaho,405,2001619,20.23,80.7,4.0,https://physicaltherapyatlas.com/stats/
+MS,Mississippi,395,2943045,13.42,74.9,1.3,https://physicaltherapyatlas.com/stats/
+KS,Kansas,387,2970606,13.03,75.2,3.6,https://physicaltherapyatlas.com/stats/
+NV,Nevada,379,3267467,11.6,76.8,2.4,https://physicaltherapyatlas.com/stats/
+NE,Nebraska,321,2005465,16.01,80.1,2.8,https://physicaltherapyatlas.com/stats/
+MT,Montana,266,1137233,23.39,71.8,1.9,https://physicaltherapyatlas.com/stats/
+NH,New Hampshire,256,1409032,18.17,81.6,3.9,https://physicaltherapyatlas.com/stats/
+ME,Maine,255,1405012,18.15,80.4,2.0,https://physicaltherapyatlas.com/stats/
+NM,New Mexico,229,2130256,10.75,73.4,3.1,https://physicaltherapyatlas.com/stats/
+DE,Delaware,224,1051917,21.29,78.6,0.9,https://physicaltherapyatlas.com/stats/
+WV,West Virginia,205,1769979,11.58,77.6,1.0,https://physicaltherapyatlas.com/stats/
+RI,Rhode Island,204,1112308,18.34,76.0,1.5,https://physicaltherapyatlas.com/stats/
+HI,Hawaii,196,1446146,13.55,66.3,1.0,https://physicaltherapyatlas.com/stats/
+WY,Wyoming,150,587618,25.53,80.0,2.0,https://physicaltherapyatlas.com/stats/
+VT,Vermont,143,648493,22.05,78.3,2.8,https://physicaltherapyatlas.com/stats/
+AK,Alaska,138,740133,18.65,92.0,5.1,https://physicaltherapyatlas.com/stats/
+SD,South Dakota,112,924669,12.11,83.0,2.7,https://physicaltherapyatlas.com/stats/
+DC,District of Columbia,105,702250,14.95,75.2,1.0,https://physicaltherapyatlas.com/stats/
+ND,North Dakota,98,796568,12.3,77.6,3.1,https://physicaltherapyatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,311,https://dermatologistatlas.com/new-york/new-york/,https://dermatologistatlas.com/stats/
+2,Houston,TX,Texas,72,https://dermatologistatlas.com/texas/houston/,https://dermatologistatlas.com/stats/
+3,Miami,FL,Florida,67,https://dermatologistatlas.com/florida/miami/,https://dermatologistatlas.com/stats/
+4,Los Angeles,CA,California,63,https://dermatologistatlas.com/california/los-angeles/,https://dermatologistatlas.com/stats/
+5,Beverly Hills,CA,California,57,https://dermatologistatlas.com/california/beverly-hills/,https://dermatologistatlas.com/stats/
+6,Tampa,FL,Florida,44,https://dermatologistatlas.com/florida/tampa/,https://dermatologistatlas.com/stats/
+7,Chicago,IL,Illinois,43,https://dermatologistatlas.com/illinois/chicago/,https://dermatologistatlas.com/stats/
+8,San Antonio,TX,Texas,41,https://dermatologistatlas.com/texas/san-antonio/,https://dermatologistatlas.com/stats/
+9,San Diego,CA,California,41,https://dermatologistatlas.com/california/san-diego/,https://dermatologistatlas.com/stats/
+10,Dallas,TX,Texas,39,https://dermatologistatlas.com/texas/dallas/,https://dermatologistatlas.com/stats/
+11,Phoenix,AZ,Arizona,39,https://dermatologistatlas.com/arizona/phoenix/,https://dermatologistatlas.com/stats/
+12,Las Vegas,NV,Nevada,37,https://dermatologistatlas.com/nevada/las-vegas/,https://dermatologistatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,36,https://dermatologistatlas.com/pennsylvania/philadelphia/,https://dermatologistatlas.com/stats/
+14,Atlanta,GA,Georgia,34,https://dermatologistatlas.com/georgia/atlanta/,https://dermatologistatlas.com/stats/
+15,Brooklyn,NY,New York,34,https://dermatologistatlas.com/new-york/brooklyn/,https://dermatologistatlas.com/stats/
+16,Orlando,FL,Florida,34,https://dermatologistatlas.com/florida/orlando/,https://dermatologistatlas.com/stats/
+17,Austin,TX,Texas,33,https://dermatologistatlas.com/texas/austin/,https://dermatologistatlas.com/stats/
+18,Boca Raton,FL,Florida,32,https://dermatologistatlas.com/florida/boca-raton/,https://dermatologistatlas.com/stats/
+19,Newport Beach,CA,California,30,https://dermatologistatlas.com/california/newport-beach/,https://dermatologistatlas.com/stats/
+20,Charlotte,NC,North Carolina,29,https://dermatologistatlas.com/north-carolina/charlotte/,https://dermatologistatlas.com/stats/
+21,Sarasota,FL,Florida,26,https://dermatologistatlas.com/florida/sarasota/,https://dermatologistatlas.com/stats/
+22,Tucson,AZ,Arizona,26,https://dermatologistatlas.com/arizona/tucson/,https://dermatologistatlas.com/stats/
+23,Fort Worth,TX,Texas,25,https://dermatologistatlas.com/texas/fort-worth/,https://dermatologistatlas.com/stats/
+24,Scottsdale,AZ,Arizona,25,https://dermatologistatlas.com/arizona/scottsdale/,https://dermatologistatlas.com/stats/
+25,Albuquerque,NM,New Mexico,24,https://dermatologistatlas.com/new-mexico/albuquerque/,https://dermatologistatlas.com/stats/
+26,Bradenton,FL,Florida,24,https://dermatologistatlas.com/florida/bradenton/,https://dermatologistatlas.com/stats/
+27,San Francisco,CA,California,24,https://dermatologistatlas.com/california/san-francisco/,https://dermatologistatlas.com/stats/
+28,Cincinnati,OH,Ohio,23,https://dermatologistatlas.com/ohio/cincinnati/,https://dermatologistatlas.com/stats/
+29,Naples,FL,Florida,23,https://dermatologistatlas.com/florida/naples/,https://dermatologistatlas.com/stats/
+30,Nashville,TN,Tennessee,22,https://dermatologistatlas.com/tennessee/nashville/,https://dermatologistatlas.com/stats/
+31,Delray Beach,FL,Florida,21,https://dermatologistatlas.com/florida/delray-beach/,https://dermatologistatlas.com/stats/
+32,Raleigh,NC,North Carolina,21,https://dermatologistatlas.com/north-carolina/raleigh/,https://dermatologistatlas.com/stats/
+33,Bronx,NY,New York,20,https://dermatologistatlas.com/new-york/bronx/,https://dermatologistatlas.com/stats/
+34,Jacksonville,FL,Florida,20,https://dermatologistatlas.com/florida/jacksonville/,https://dermatologistatlas.com/stats/
+35,Louisville,KY,Kentucky,20,https://dermatologistatlas.com/kentucky/louisville/,https://dermatologistatlas.com/stats/
+36,Mesa,AZ,Arizona,20,https://dermatologistatlas.com/arizona/mesa/,https://dermatologistatlas.com/stats/
+37,Honolulu,HI,Hawaii,19,https://dermatologistatlas.com/hawaii/honolulu/,https://dermatologistatlas.com/stats/
+38,Indianapolis,IN,Indiana,19,https://dermatologistatlas.com/indiana/indianapolis/,https://dermatologistatlas.com/stats/
+39,Irvine,CA,California,18,https://dermatologistatlas.com/california/irvine/,https://dermatologistatlas.com/stats/
+40,Oklahoma City,OK,Oklahoma,18,https://dermatologistatlas.com/oklahoma/oklahoma-city/,https://dermatologistatlas.com/stats/
+41,Pittsburgh,PA,Pennsylvania,18,https://dermatologistatlas.com/pennsylvania/pittsburgh/,https://dermatologistatlas.com/stats/
+42,St Petersburg,FL,Florida,18,https://dermatologistatlas.com/florida/st-petersburg/,https://dermatologistatlas.com/stats/
+43,Washington,DC,District of Columbia,18,https://dermatologistatlas.com/district-of-columbia/washington/,https://dermatologistatlas.com/stats/
+44,Alpharetta,GA,Georgia,17,https://dermatologistatlas.com/georgia/alpharetta/,https://dermatologistatlas.com/stats/
+45,Colorado Springs,CO,Colorado,17,https://dermatologistatlas.com/colorado/colorado-springs/,https://dermatologistatlas.com/stats/
+46,Coral Gables,FL,Florida,17,https://dermatologistatlas.com/florida/coral-gables/,https://dermatologistatlas.com/stats/
+47,Melbourne,FL,Florida,17,https://dermatologistatlas.com/florida/melbourne/,https://dermatologistatlas.com/stats/
+48,Plano,TX,Texas,17,https://dermatologistatlas.com/texas/plano/,https://dermatologistatlas.com/stats/
+49,Portland,OR,Oregon,17,https://dermatologistatlas.com/oregon/portland/,https://dermatologistatlas.com/stats/
+50,Tulsa,OK,Oklahoma,17,https://dermatologistatlas.com/oklahoma/tulsa/,https://dermatologistatlas.com/stats/
+51,Boynton Beach,FL,Florida,16,https://dermatologistatlas.com/florida/boynton-beach/,https://dermatologistatlas.com/stats/
+52,Frisco,TX,Texas,16,https://dermatologistatlas.com/texas/frisco/,https://dermatologistatlas.com/stats/
+53,Santa Monica,CA,California,16,https://dermatologistatlas.com/california/santa-monica/,https://dermatologistatlas.com/stats/
+54,New Orleans,LA,Louisiana,15,https://dermatologistatlas.com/louisiana/new-orleans/,https://dermatologistatlas.com/stats/
+55,Saint Louis,MO,Missouri,15,https://dermatologistatlas.com/missouri/saint-louis/,https://dermatologistatlas.com/stats/
+56,Seattle,WA,Washington,15,https://dermatologistatlas.com/washington/seattle/,https://dermatologistatlas.com/stats/
+57,Columbia,MD,Maryland,14,https://dermatologistatlas.com/maryland/columbia/,https://dermatologistatlas.com/stats/
+58,Fort Lauderdale,FL,Florida,14,https://dermatologistatlas.com/florida/fort-lauderdale/,https://dermatologistatlas.com/stats/
+59,Grand Rapids,MI,Michigan,14,https://dermatologistatlas.com/michigan/grand-rapids/,https://dermatologistatlas.com/stats/
+60,Lincoln,NE,Nebraska,14,https://dermatologistatlas.com/nebraska/lincoln/,https://dermatologistatlas.com/stats/
+61,Omaha,NE,Nebraska,14,https://dermatologistatlas.com/nebraska/omaha/,https://dermatologistatlas.com/stats/
+62,West Palm Beach,FL,Florida,14,https://dermatologistatlas.com/florida/west-palm-beach/,https://dermatologistatlas.com/stats/
+63,Birmingham,AL,Alabama,13,https://dermatologistatlas.com/alabama/birmingham/,https://dermatologistatlas.com/stats/
+64,Denver,CO,Colorado,13,https://dermatologistatlas.com/colorado/denver/,https://dermatologistatlas.com/stats/
+65,Fort Myers,FL,Florida,13,https://dermatologistatlas.com/florida/fort-myers/,https://dermatologistatlas.com/stats/
+66,Gilbert,AZ,Arizona,13,https://dermatologistatlas.com/arizona/gilbert/,https://dermatologistatlas.com/stats/
+67,Knoxville,TN,Tennessee,13,https://dermatologistatlas.com/tennessee/knoxville/,https://dermatologistatlas.com/stats/
+68,Lexington,KY,Kentucky,13,https://dermatologistatlas.com/kentucky/lexington/,https://dermatologistatlas.com/stats/
+69,Metairie,LA,Louisiana,13,https://dermatologistatlas.com/louisiana/metairie/,https://dermatologistatlas.com/stats/
+70,Ocala,FL,Florida,13,https://dermatologistatlas.com/florida/ocala/,https://dermatologistatlas.com/stats/
+71,San Jose,CA,California,13,https://dermatologistatlas.com/california/san-jose/,https://dermatologistatlas.com/stats/
+72,Aventura,FL,Florida,12,https://dermatologistatlas.com/florida/aventura/,https://dermatologistatlas.com/stats/
+73,Columbus,OH,Ohio,12,https://dermatologistatlas.com/ohio/columbus/,https://dermatologistatlas.com/stats/
+74,Encino,CA,California,12,https://dermatologistatlas.com/california/encino/,https://dermatologistatlas.com/stats/
+75,Jupiter,FL,Florida,12,https://dermatologistatlas.com/florida/jupiter/,https://dermatologistatlas.com/stats/
+76,Loveland,CO,Colorado,12,https://dermatologistatlas.com/colorado/loveland/,https://dermatologistatlas.com/stats/
+77,Overland Park,KS,Kansas,12,https://dermatologistatlas.com/kansas/overland-park/,https://dermatologistatlas.com/stats/
+78,Sacramento,CA,California,12,https://dermatologistatlas.com/california/sacramento/,https://dermatologistatlas.com/stats/
+79,St Louis,MO,Missouri,12,https://dermatologistatlas.com/missouri/st-louis/,https://dermatologistatlas.com/stats/
+80,The Villages,FL,Florida,12,https://dermatologistatlas.com/florida/the-villages/,https://dermatologistatlas.com/stats/
+81,Torrance,CA,California,12,https://dermatologistatlas.com/california/torrance/,https://dermatologistatlas.com/stats/
+82,Virginia Beach,VA,Virginia,12,https://dermatologistatlas.com/virginia/virginia-beach/,https://dermatologistatlas.com/stats/
+83,Winter Park,FL,Florida,12,https://dermatologistatlas.com/florida/winter-park/,https://dermatologistatlas.com/stats/
+84,Baton Rouge,LA,Louisiana,11,https://dermatologistatlas.com/louisiana/baton-rouge/,https://dermatologistatlas.com/stats/
+85,Bellevue,WA,Washington,11,https://dermatologistatlas.com/washington/bellevue/,https://dermatologistatlas.com/stats/
+86,Boston,MA,Massachusetts,11,https://dermatologistatlas.com/massachusetts/boston/,https://dermatologistatlas.com/stats/
+87,Charleston,SC,South Carolina,11,https://dermatologistatlas.com/south-carolina/charleston/,https://dermatologistatlas.com/stats/
+88,Chattanooga,TN,Tennessee,11,https://dermatologistatlas.com/tennessee/chattanooga/,https://dermatologistatlas.com/stats/
+89,Columbia,SC,South Carolina,11,https://dermatologistatlas.com/south-carolina/columbia/,https://dermatologistatlas.com/stats/
+90,El Paso,TX,Texas,11,https://dermatologistatlas.com/texas/el-paso/,https://dermatologistatlas.com/stats/
+91,Fairfax,VA,Virginia,11,https://dermatologistatlas.com/virginia/fairfax/,https://dermatologistatlas.com/stats/
+92,Fresno,CA,California,11,https://dermatologistatlas.com/california/fresno/,https://dermatologistatlas.com/stats/
+93,Great Neck,NY,New York,11,https://dermatologistatlas.com/new-york/great-neck/,https://dermatologistatlas.com/stats/
+94,Henderson,NV,Nevada,11,https://dermatologistatlas.com/nevada/henderson/,https://dermatologistatlas.com/stats/
+95,Katy,TX,Texas,11,https://dermatologistatlas.com/texas/katy/,https://dermatologistatlas.com/stats/
+96,Kissimmee,FL,Florida,11,https://dermatologistatlas.com/florida/kissimmee/,https://dermatologistatlas.com/stats/
+97,Los Gatos,CA,California,11,https://dermatologistatlas.com/california/los-gatos/,https://dermatologistatlas.com/stats/
+98,Mission Viejo,CA,California,11,https://dermatologistatlas.com/california/mission-viejo/,https://dermatologistatlas.com/stats/
+99,Rochester,NY,New York,11,https://dermatologistatlas.com/new-york/rochester/,https://dermatologistatlas.com/stats/
+100,Silver Spring,MD,Maryland,11,https://dermatologistatlas.com/maryland/silver-spring/,https://dermatologistatlas.com/stats/
+101,Thousand Oaks,CA,California,11,https://dermatologistatlas.com/california/thousand-oaks/,https://dermatologistatlas.com/stats/
+102,Anchorage,AK,Alaska,10,https://dermatologistatlas.com/alaska/anchorage/,https://dermatologistatlas.com/stats/
+103,Arlington,TX,Texas,10,https://dermatologistatlas.com/texas/arlington/,https://dermatologistatlas.com/stats/
+104,Bakersfield,CA,California,10,https://dermatologistatlas.com/california/bakersfield/,https://dermatologistatlas.com/stats/
+105,Bend,OR,Oregon,10,https://dermatologistatlas.com/oregon/bend/,https://dermatologistatlas.com/stats/
+106,Boise,ID,Idaho,10,https://dermatologistatlas.com/idaho/boise/,https://dermatologistatlas.com/stats/
+107,Burbank,CA,California,10,https://dermatologistatlas.com/california/burbank/,https://dermatologistatlas.com/stats/
+108,Cary,NC,North Carolina,10,https://dermatologistatlas.com/north-carolina/cary/,https://dermatologistatlas.com/stats/
+109,Chevy Chase,MD,Maryland,10,https://dermatologistatlas.com/maryland/chevy-chase/,https://dermatologistatlas.com/stats/
+110,Clearwater,FL,Florida,10,https://dermatologistatlas.com/florida/clearwater/,https://dermatologistatlas.com/stats/
+111,Greenville,SC,South Carolina,10,https://dermatologistatlas.com/south-carolina/greenville/,https://dermatologistatlas.com/stats/
+112,Huntington Beach,CA,California,10,https://dermatologistatlas.com/california/huntington-beach/,https://dermatologistatlas.com/stats/
+113,Laguna Hills,CA,California,10,https://dermatologistatlas.com/california/laguna-hills/,https://dermatologistatlas.com/stats/
+114,Long Beach,CA,California,10,https://dermatologistatlas.com/california/long-beach/,https://dermatologistatlas.com/stats/
+115,Mt Pleasant,SC,South Carolina,10,https://dermatologistatlas.com/south-carolina/mt-pleasant/,https://dermatologistatlas.com/stats/
+116,Rockville,MD,Maryland,10,https://dermatologistatlas.com/maryland/rockville/,https://dermatologistatlas.com/stats/
+117,Roseville,CA,California,10,https://dermatologistatlas.com/california/roseville/,https://dermatologistatlas.com/stats/
+118,Sugar Land,TX,Texas,10,https://dermatologistatlas.com/texas/sugar-land/,https://dermatologistatlas.com/stats/
+119,Venice,FL,Florida,10,https://dermatologistatlas.com/florida/venice/,https://dermatologistatlas.com/stats/
+120,Wellesley,MA,Massachusetts,10,https://dermatologistatlas.com/massachusetts/wellesley/,https://dermatologistatlas.com/stats/
+121,Beachwood,OH,Ohio,9,https://dermatologistatlas.com/ohio/beachwood/,https://dermatologistatlas.com/stats/
+122,Bellingham,WA,Washington,9,https://dermatologistatlas.com/washington/bellingham/,https://dermatologistatlas.com/stats/
+123,Boulder,CO,Colorado,9,https://dermatologistatlas.com/colorado/boulder/,https://dermatologistatlas.com/stats/
+124,Carmel,IN,Indiana,9,https://dermatologistatlas.com/indiana/carmel/,https://dermatologistatlas.com/stats/
+125,Frederick,MD,Maryland,9,https://dermatologistatlas.com/maryland/frederick/,https://dermatologistatlas.com/stats/
+126,Hialeah,FL,Florida,9,https://dermatologistatlas.com/florida/hialeah/,https://dermatologistatlas.com/stats/
+127,McKinney,TX,Texas,9,https://dermatologistatlas.com/texas/mckinney/,https://dermatologistatlas.com/stats/
+128,Minneapolis,MN,Minnesota,9,https://dermatologistatlas.com/minnesota/minneapolis/,https://dermatologistatlas.com/stats/
+129,Myrtle Beach,SC,South Carolina,9,https://dermatologistatlas.com/south-carolina/myrtle-beach/,https://dermatologistatlas.com/stats/
+130,Naperville,IL,Illinois,9,https://dermatologistatlas.com/illinois/naperville/,https://dermatologistatlas.com/stats/
+131,Palm Beach Gardens,FL,Florida,9,https://dermatologistatlas.com/florida/palm-beach-gardens/,https://dermatologistatlas.com/stats/
+132,Pensacola,FL,Florida,9,https://dermatologistatlas.com/florida/pensacola/,https://dermatologistatlas.com/stats/
+133,Rochester Hills,MI,Michigan,9,https://dermatologistatlas.com/michigan/rochester-hills/,https://dermatologistatlas.com/stats/
+134,Santa Barbara,CA,California,9,https://dermatologistatlas.com/california/santa-barbara/,https://dermatologistatlas.com/stats/
+135,Southlake,TX,Texas,9,https://dermatologistatlas.com/texas/southlake/,https://dermatologistatlas.com/stats/
+136,Staten Island,NY,New York,9,https://dermatologistatlas.com/new-york/staten-island/,https://dermatologistatlas.com/stats/
+137,Toms River,NJ,New Jersey,9,https://dermatologistatlas.com/new-jersey/toms-river/,https://dermatologistatlas.com/stats/
+138,Vero Beach,FL,Florida,9,https://dermatologistatlas.com/florida/vero-beach/,https://dermatologistatlas.com/stats/
+139,Wilmington,NC,North Carolina,9,https://dermatologistatlas.com/north-carolina/wilmington/,https://dermatologistatlas.com/stats/
+140,Annapolis,MD,Maryland,8,https://dermatologistatlas.com/maryland/annapolis/,https://dermatologistatlas.com/stats/
+141,Asheville,NC,North Carolina,8,https://dermatologistatlas.com/north-carolina/asheville/,https://dermatologistatlas.com/stats/
+142,Augusta,GA,Georgia,8,https://dermatologistatlas.com/georgia/augusta/,https://dermatologistatlas.com/stats/
+143,Chandler,AZ,Arizona,8,https://dermatologistatlas.com/arizona/chandler/,https://dermatologistatlas.com/stats/
+144,Covington,LA,Louisiana,8,https://dermatologistatlas.com/louisiana/covington/,https://dermatologistatlas.com/stats/
+145,Fort Wayne,IN,Indiana,8,https://dermatologistatlas.com/indiana/fort-wayne/,https://dermatologistatlas.com/stats/
+146,Fullerton,CA,California,8,https://dermatologistatlas.com/california/fullerton/,https://dermatologistatlas.com/stats/
+147,Greensboro,NC,North Carolina,8,https://dermatologistatlas.com/north-carolina/greensboro/,https://dermatologistatlas.com/stats/
+148,Greenwich,CT,Connecticut,8,https://dermatologistatlas.com/connecticut/greenwich/,https://dermatologistatlas.com/stats/
+149,Jackson,TN,Tennessee,8,https://dermatologistatlas.com/tennessee/jackson/,https://dermatologistatlas.com/stats/
+150,La Jolla,CA,California,8,https://dermatologistatlas.com/california/la-jolla/,https://dermatologistatlas.com/stats/
+151,Lakewood,CO,Colorado,8,https://dermatologistatlas.com/colorado/lakewood/,https://dermatologistatlas.com/stats/
+152,Leesburg,VA,Virginia,8,https://dermatologistatlas.com/virginia/leesburg/,https://dermatologistatlas.com/stats/
+153,Little Rock,AR,Arkansas,8,https://dermatologistatlas.com/arkansas/little-rock/,https://dermatologistatlas.com/stats/
+154,Marietta,GA,Georgia,8,https://dermatologistatlas.com/georgia/marietta/,https://dermatologistatlas.com/stats/
+155,Memphis,TN,Tennessee,8,https://dermatologistatlas.com/tennessee/memphis/,https://dermatologistatlas.com/stats/
+156,New Braunfels,TX,Texas,8,https://dermatologistatlas.com/texas/new-braunfels/,https://dermatologistatlas.com/stats/
+157,Niceville,FL,Florida,8,https://dermatologistatlas.com/florida/niceville/,https://dermatologistatlas.com/stats/
+158,Orland Park,IL,Illinois,8,https://dermatologistatlas.com/illinois/orland-park/,https://dermatologistatlas.com/stats/
+159,Paramus,NJ,New Jersey,8,https://dermatologistatlas.com/new-jersey/paramus/,https://dermatologistatlas.com/stats/
+160,Pasadena,CA,California,8,https://dermatologistatlas.com/california/pasadena/,https://dermatologistatlas.com/stats/
+161,Port Charlotte,FL,Florida,8,https://dermatologistatlas.com/florida/port-charlotte/,https://dermatologistatlas.com/stats/
+162,Port St Lucie,FL,Florida,8,https://dermatologistatlas.com/florida/port-st-lucie/,https://dermatologistatlas.com/stats/
+163,Reading,PA,Pennsylvania,8,https://dermatologistatlas.com/pennsylvania/reading/,https://dermatologistatlas.com/stats/
+164,Redlands,CA,California,8,https://dermatologistatlas.com/california/redlands/,https://dermatologistatlas.com/stats/
+165,Reno,NV,Nevada,8,https://dermatologistatlas.com/nevada/reno/,https://dermatologistatlas.com/stats/
+166,Riverside,CA,California,8,https://dermatologistatlas.com/california/riverside/,https://dermatologistatlas.com/stats/
+167,Smithtown,NY,New York,8,https://dermatologistatlas.com/new-york/smithtown/,https://dermatologistatlas.com/stats/
+168,St Augustine,FL,Florida,8,https://dermatologistatlas.com/florida/st-augustine/,https://dermatologistatlas.com/stats/
+169,Temecula,CA,California,8,https://dermatologistatlas.com/california/temecula/,https://dermatologistatlas.com/stats/
+170,Ventura,CA,California,8,https://dermatologistatlas.com/california/ventura/,https://dermatologistatlas.com/stats/
+171,Vienna,VA,Virginia,8,https://dermatologistatlas.com/virginia/vienna/,https://dermatologistatlas.com/stats/
+172,Ann Arbor,MI,Michigan,7,https://dermatologistatlas.com/michigan/ann-arbor/,https://dermatologistatlas.com/stats/
+173,Arlington,VA,Virginia,7,https://dermatologistatlas.com/virginia/arlington/,https://dermatologistatlas.com/stats/
+174,Baltimore,MD,Maryland,7,https://dermatologistatlas.com/maryland/baltimore/,https://dermatologistatlas.com/stats/
+175,Bloomfield Hills,MI,Michigan,7,https://dermatologistatlas.com/michigan/bloomfield-hills/,https://dermatologistatlas.com/stats/
+176,Brandon,FL,Florida,7,https://dermatologistatlas.com/florida/brandon/,https://dermatologistatlas.com/stats/
+177,Cape Coral,FL,Florida,7,https://dermatologistatlas.com/florida/cape-coral/,https://dermatologistatlas.com/stats/
+178,Casa Grande,AZ,Arizona,7,https://dermatologistatlas.com/arizona/casa-grande/,https://dermatologistatlas.com/stats/
+179,Chapel Hill,NC,North Carolina,7,https://dermatologistatlas.com/north-carolina/chapel-hill/,https://dermatologistatlas.com/stats/
+180,Charlottesville,VA,Virginia,7,https://dermatologistatlas.com/virginia/charlottesville/,https://dermatologistatlas.com/stats/
+181,Clermont,FL,Florida,7,https://dermatologistatlas.com/florida/clermont/,https://dermatologistatlas.com/stats/
+182,Clinton Twp,MI,Michigan,7,https://dermatologistatlas.com/michigan/clinton-twp/,https://dermatologistatlas.com/stats/
+183,Cumming,GA,Georgia,7,https://dermatologistatlas.com/georgia/cumming/,https://dermatologistatlas.com/stats/
+184,Englewood,CO,Colorado,7,https://dermatologistatlas.com/colorado/englewood/,https://dermatologistatlas.com/stats/
+185,Glendale,AZ,Arizona,7,https://dermatologistatlas.com/arizona/glendale/,https://dermatologistatlas.com/stats/
+186,Hinsdale,IL,Illinois,7,https://dermatologistatlas.com/illinois/hinsdale/,https://dermatologistatlas.com/stats/
+187,Idaho Falls,ID,Idaho,7,https://dermatologistatlas.com/idaho/idaho-falls/,https://dermatologistatlas.com/stats/
+188,Lady Lake,FL,Florida,7,https://dermatologistatlas.com/florida/lady-lake/,https://dermatologistatlas.com/stats/
+189,Lawrenceville,GA,Georgia,7,https://dermatologistatlas.com/georgia/lawrenceville/,https://dermatologistatlas.com/stats/
+190,Livonia,MI,Michigan,7,https://dermatologistatlas.com/michigan/livonia/,https://dermatologistatlas.com/stats/
+191,Manhattan Beach,CA,California,7,https://dermatologistatlas.com/california/manhattan-beach/,https://dermatologistatlas.com/stats/
+192,McLean,VA,Virginia,7,https://dermatologistatlas.com/virginia/mclean/,https://dermatologistatlas.com/stats/
+193,Miami Beach,FL,Florida,7,https://dermatologistatlas.com/florida/miami-beach/,https://dermatologistatlas.com/stats/
+194,New Haven,CT,Connecticut,7,https://dermatologistatlas.com/connecticut/new-haven/,https://dermatologistatlas.com/stats/
+195,Palm Desert,CA,California,7,https://dermatologistatlas.com/california/palm-desert/,https://dermatologistatlas.com/stats/
+196,Queens,NY,New York,7,https://dermatologistatlas.com/new-york/queens/,https://dermatologistatlas.com/stats/
+197,Rapid City,SD,South Dakota,7,https://dermatologistatlas.com/south-dakota/rapid-city/,https://dermatologistatlas.com/stats/
+198,Sandy Springs,GA,Georgia,7,https://dermatologistatlas.com/georgia/sandy-springs/,https://dermatologistatlas.com/stats/
+199,Savannah,GA,Georgia,7,https://dermatologistatlas.com/georgia/savannah/,https://dermatologistatlas.com/stats/
+200,South Miami,FL,Florida,7,https://dermatologistatlas.com/florida/south-miami/,https://dermatologistatlas.com/stats/
+201,Spring,TX,Texas,7,https://dermatologistatlas.com/texas/spring/,https://dermatologistatlas.com/stats/
+202,Stockbridge,GA,Georgia,7,https://dermatologistatlas.com/georgia/stockbridge/,https://dermatologistatlas.com/stats/
+203,Stuart,FL,Florida,7,https://dermatologistatlas.com/florida/stuart/,https://dermatologistatlas.com/stats/
+204,Sun City West,AZ,Arizona,7,https://dermatologistatlas.com/arizona/sun-city-west/,https://dermatologistatlas.com/stats/
+205,Syracuse,NY,New York,7,https://dermatologistatlas.com/new-york/syracuse/,https://dermatologistatlas.com/stats/
+206,Tempe,AZ,Arizona,7,https://dermatologistatlas.com/arizona/tempe/,https://dermatologistatlas.com/stats/
+207,Topeka,KS,Kansas,7,https://dermatologistatlas.com/kansas/topeka/,https://dermatologistatlas.com/stats/
+208,Valencia,CA,California,7,https://dermatologistatlas.com/california/valencia/,https://dermatologistatlas.com/stats/
+209,Visalia,CA,California,7,https://dermatologistatlas.com/california/visalia/,https://dermatologistatlas.com/stats/
+210,Wesley Chapel,FL,Florida,7,https://dermatologistatlas.com/florida/wesley-chapel/,https://dermatologistatlas.com/stats/
+211,Westlake Village,CA,California,7,https://dermatologistatlas.com/california/westlake-village/,https://dermatologistatlas.com/stats/
+212,Yorba Linda,CA,California,7,https://dermatologistatlas.com/california/yorba-linda/,https://dermatologistatlas.com/stats/
+213,Albany,NY,New York,6,https://dermatologistatlas.com/new-york/albany/,https://dermatologistatlas.com/stats/
+214,Anaheim,CA,California,6,https://dermatologistatlas.com/california/anaheim/,https://dermatologistatlas.com/stats/
+215,Athens,GA,Georgia,6,https://dermatologistatlas.com/georgia/athens/,https://dermatologistatlas.com/stats/
+216,Brookhaven,NY,New York,6,https://dermatologistatlas.com/new-york/brookhaven/,https://dermatologistatlas.com/stats/
+217,Calabasas,CA,California,6,https://dermatologistatlas.com/california/calabasas/,https://dermatologistatlas.com/stats/
+218,Camarillo,CA,California,6,https://dermatologistatlas.com/california/camarillo/,https://dermatologistatlas.com/stats/
+219,Carrollton,TX,Texas,6,https://dermatologistatlas.com/texas/carrollton/,https://dermatologistatlas.com/stats/
+220,Castle Rock,CO,Colorado,6,https://dermatologistatlas.com/colorado/castle-rock/,https://dermatologistatlas.com/stats/
+221,Centerville,OH,Ohio,6,https://dermatologistatlas.com/ohio/centerville/,https://dermatologistatlas.com/stats/
+222,Charleston,WV,West Virginia,6,https://dermatologistatlas.com/west-virginia/charleston/,https://dermatologistatlas.com/stats/
+223,Cleveland,OH,Ohio,6,https://dermatologistatlas.com/ohio/cleveland/,https://dermatologistatlas.com/stats/
+224,Conroe,TX,Texas,6,https://dermatologistatlas.com/texas/conroe/,https://dermatologistatlas.com/stats/
+225,Dayton,OH,Ohio,6,https://dermatologistatlas.com/ohio/dayton/,https://dermatologistatlas.com/stats/
+226,Daytona Beach,FL,Florida,6,https://dermatologistatlas.com/florida/daytona-beach/,https://dermatologistatlas.com/stats/
+227,Denton,TX,Texas,6,https://dermatologistatlas.com/texas/denton/,https://dermatologistatlas.com/stats/
+228,Edina,MN,Minnesota,6,https://dermatologistatlas.com/minnesota/edina/,https://dermatologistatlas.com/stats/
+229,Evans,GA,Georgia,6,https://dermatologistatlas.com/georgia/evans/,https://dermatologistatlas.com/stats/
+230,Fayetteville,GA,Georgia,6,https://dermatologistatlas.com/georgia/fayetteville/,https://dermatologistatlas.com/stats/
+231,Fort Collins,CO,Colorado,6,https://dermatologistatlas.com/colorado/fort-collins/,https://dermatologistatlas.com/stats/
+232,Franklin,TN,Tennessee,6,https://dermatologistatlas.com/tennessee/franklin/,https://dermatologistatlas.com/stats/
+233,Freehold,NJ,New Jersey,6,https://dermatologistatlas.com/new-jersey/freehold/,https://dermatologistatlas.com/stats/
+234,Germantown,TN,Tennessee,6,https://dermatologistatlas.com/tennessee/germantown/,https://dermatologistatlas.com/stats/
+235,Glendale,CA,California,6,https://dermatologistatlas.com/california/glendale/,https://dermatologistatlas.com/stats/
+236,Greenville,TX,Texas,6,https://dermatologistatlas.com/texas/greenville/,https://dermatologistatlas.com/stats/
+237,Hanford,CA,California,6,https://dermatologistatlas.com/california/hanford/,https://dermatologistatlas.com/stats/
+238,Hemet,CA,California,6,https://dermatologistatlas.com/california/hemet/,https://dermatologistatlas.com/stats/
+239,Hoover,AL,Alabama,6,https://dermatologistatlas.com/alabama/hoover/,https://dermatologistatlas.com/stats/
+240,Huntsville,AL,Alabama,6,https://dermatologistatlas.com/alabama/huntsville/,https://dermatologistatlas.com/stats/
+241,Irving,TX,Texas,6,https://dermatologistatlas.com/texas/irving/,https://dermatologistatlas.com/stats/
+242,Johnson City,TN,Tennessee,6,https://dermatologistatlas.com/tennessee/johnson-city/,https://dermatologistatlas.com/stats/
+243,Laguna Niguel,CA,California,6,https://dermatologistatlas.com/california/laguna-niguel/,https://dermatologistatlas.com/stats/
+244,Lake Mary,FL,Florida,6,https://dermatologistatlas.com/florida/lake-mary/,https://dermatologistatlas.com/stats/
+245,Lakeland,FL,Florida,6,https://dermatologistatlas.com/florida/lakeland/,https://dermatologistatlas.com/stats/
+246,Leesburg,FL,Florida,6,https://dermatologistatlas.com/florida/leesburg/,https://dermatologistatlas.com/stats/
+247,Longview,TX,Texas,6,https://dermatologistatlas.com/texas/longview/,https://dermatologistatlas.com/stats/
+248,Manteca,CA,California,6,https://dermatologistatlas.com/california/manteca/,https://dermatologistatlas.com/stats/
+249,Martinsburg,WV,West Virginia,6,https://dermatologistatlas.com/west-virginia/martinsburg/,https://dermatologistatlas.com/stats/
+250,Menlo Park,CA,California,6,https://dermatologistatlas.com/california/menlo-park/,https://dermatologistatlas.com/stats/

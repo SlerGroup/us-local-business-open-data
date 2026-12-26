@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1372,https://sushiatlas.com/new-york/new-york/,https://sushiatlas.com/stats/
+2,Los Angeles,CA,California,780,https://sushiatlas.com/california/los-angeles/,https://sushiatlas.com/stats/
+3,San Francisco,CA,California,488,https://sushiatlas.com/california/san-francisco/,https://sushiatlas.com/stats/
+4,Chicago,IL,Illinois,431,https://sushiatlas.com/illinois/chicago/,https://sushiatlas.com/stats/
+5,Las Vegas,NV,Nevada,416,https://sushiatlas.com/nevada/las-vegas/,https://sushiatlas.com/stats/
+6,Honolulu,HI,Hawaii,386,https://sushiatlas.com/hawaii/honolulu/,https://sushiatlas.com/stats/
+7,San Diego,CA,California,366,https://sushiatlas.com/california/san-diego/,https://sushiatlas.com/stats/
+8,Houston,TX,Texas,353,https://sushiatlas.com/texas/houston/,https://sushiatlas.com/stats/
+9,Seattle,WA,Washington,317,https://sushiatlas.com/washington/seattle/,https://sushiatlas.com/stats/
+10,Brooklyn,NY,New York,301,https://sushiatlas.com/new-york/brooklyn/,https://sushiatlas.com/stats/
+11,Miami,FL,Florida,274,https://sushiatlas.com/florida/miami/,https://sushiatlas.com/stats/
+12,Portland,OR,Oregon,249,https://sushiatlas.com/oregon/portland/,https://sushiatlas.com/stats/
+13,Orlando,FL,Florida,210,https://sushiatlas.com/florida/orlando/,https://sushiatlas.com/stats/
+14,Austin,TX,Texas,189,https://sushiatlas.com/texas/austin/,https://sushiatlas.com/stats/
+15,Philadelphia,PA,Pennsylvania,188,https://sushiatlas.com/pennsylvania/philadelphia/,https://sushiatlas.com/stats/
+16,Atlanta,GA,Georgia,187,https://sushiatlas.com/georgia/atlanta/,https://sushiatlas.com/stats/
+17,San Jose,CA,California,187,https://sushiatlas.com/california/san-jose/,https://sushiatlas.com/stats/
+18,Dallas,TX,Texas,178,https://sushiatlas.com/texas/dallas/,https://sushiatlas.com/stats/
+19,Denver,CO,Colorado,166,https://sushiatlas.com/colorado/denver/,https://sushiatlas.com/stats/
+20,Phoenix,AZ,Arizona,159,https://sushiatlas.com/arizona/phoenix/,https://sushiatlas.com/stats/
+21,Jacksonville,FL,Florida,148,https://sushiatlas.com/florida/jacksonville/,https://sushiatlas.com/stats/
+22,Sacramento,CA,California,146,https://sushiatlas.com/california/sacramento/,https://sushiatlas.com/stats/
+23,Charlotte,NC,North Carolina,139,https://sushiatlas.com/north-carolina/charlotte/,https://sushiatlas.com/stats/
+24,Tampa,FL,Florida,139,https://sushiatlas.com/florida/tampa/,https://sushiatlas.com/stats/
+25,Boston,MA,Massachusetts,138,https://sushiatlas.com/massachusetts/boston/,https://sushiatlas.com/stats/
+26,Washington,DC,District of Columbia,134,https://sushiatlas.com/district-of-columbia/washington/,https://sushiatlas.com/stats/
+27,Torrance,CA,California,124,https://sushiatlas.com/california/torrance/,https://sushiatlas.com/stats/
+28,San Antonio,TX,Texas,121,https://sushiatlas.com/texas/san-antonio/,https://sushiatlas.com/stats/
+29,Columbus,OH,Ohio,107,https://sushiatlas.com/ohio/columbus/,https://sushiatlas.com/stats/
+30,Irvine,CA,California,107,https://sushiatlas.com/california/irvine/,https://sushiatlas.com/stats/
+31,Indianapolis,IN,Indiana,101,https://sushiatlas.com/indiana/indianapolis/,https://sushiatlas.com/stats/
+32,Nashville,TN,Tennessee,100,https://sushiatlas.com/tennessee/nashville/,https://sushiatlas.com/stats/
+33,Tucson,AZ,Arizona,99,https://sushiatlas.com/arizona/tucson/,https://sushiatlas.com/stats/
+34,El Paso,TX,Texas,98,https://sushiatlas.com/texas/el-paso/,https://sushiatlas.com/stats/
+35,Fresno,CA,California,89,https://sushiatlas.com/california/fresno/,https://sushiatlas.com/stats/
+36,Albuquerque,NM,New Mexico,86,https://sushiatlas.com/new-mexico/albuquerque/,https://sushiatlas.com/stats/
+37,Oakland,CA,California,85,https://sushiatlas.com/california/oakland/,https://sushiatlas.com/stats/
+38,Pasadena,CA,California,82,https://sushiatlas.com/california/pasadena/,https://sushiatlas.com/stats/
+39,Colorado Springs,CO,Colorado,81,https://sushiatlas.com/colorado/colorado-springs/,https://sushiatlas.com/stats/
+40,Costa Mesa,CA,California,80,https://sushiatlas.com/california/costa-mesa/,https://sushiatlas.com/stats/
+41,Raleigh,NC,North Carolina,80,https://sushiatlas.com/north-carolina/raleigh/,https://sushiatlas.com/stats/
+42,Long Beach,CA,California,79,https://sushiatlas.com/california/long-beach/,https://sushiatlas.com/stats/
+43,Plano,TX,Texas,79,https://sushiatlas.com/texas/plano/,https://sushiatlas.com/stats/
+44,Virginia Beach,VA,Virginia,79,https://sushiatlas.com/virginia/virginia-beach/,https://sushiatlas.com/stats/
+45,Boca Raton,FL,Florida,77,https://sushiatlas.com/florida/boca-raton/,https://sushiatlas.com/stats/
+46,Scottsdale,AZ,Arizona,75,https://sushiatlas.com/arizona/scottsdale/,https://sushiatlas.com/stats/
+47,Flushing,NY,New York,72,https://sushiatlas.com/new-york/flushing/,https://sushiatlas.com/stats/
+48,Oklahoma City,OK,Oklahoma,71,https://sushiatlas.com/oklahoma/oklahoma-city/,https://sushiatlas.com/stats/
+49,Pittsburgh,PA,Pennsylvania,69,https://sushiatlas.com/pennsylvania/pittsburgh/,https://sushiatlas.com/stats/
+50,Salt Lake City,UT,Utah,67,https://sushiatlas.com/utah/salt-lake-city/,https://sushiatlas.com/stats/
+51,Bellevue,WA,Washington,66,https://sushiatlas.com/washington/bellevue/,https://sushiatlas.com/stats/
+52,Anaheim,CA,California,64,https://sushiatlas.com/california/anaheim/,https://sushiatlas.com/stats/
+53,Fort Worth,TX,Texas,64,https://sushiatlas.com/texas/fort-worth/,https://sushiatlas.com/stats/
+54,Sarasota,FL,Florida,64,https://sushiatlas.com/florida/sarasota/,https://sushiatlas.com/stats/
+55,San Mateo,CA,California,63,https://sushiatlas.com/california/san-mateo/,https://sushiatlas.com/stats/
+56,Bakersfield,CA,California,62,https://sushiatlas.com/california/bakersfield/,https://sushiatlas.com/stats/
+57,Huntington Beach,CA,California,61,https://sushiatlas.com/california/huntington-beach/,https://sushiatlas.com/stats/
+58,Baltimore,MD,Maryland,60,https://sushiatlas.com/maryland/baltimore/,https://sushiatlas.com/stats/
+59,Berkeley,CA,California,60,https://sushiatlas.com/california/berkeley/,https://sushiatlas.com/stats/
+60,Louisville,KY,Kentucky,59,https://sushiatlas.com/kentucky/louisville/,https://sushiatlas.com/stats/
+61,Minneapolis,MN,Minnesota,59,https://sushiatlas.com/minnesota/minneapolis/,https://sushiatlas.com/stats/
+62,Charleston,SC,South Carolina,58,https://sushiatlas.com/south-carolina/charleston/,https://sushiatlas.com/stats/
+63,Miami Beach,FL,Florida,58,https://sushiatlas.com/florida/miami-beach/,https://sushiatlas.com/stats/
+64,Staten Island,NY,New York,58,https://sushiatlas.com/new-york/staten-island/,https://sushiatlas.com/stats/
+65,Cincinnati,OH,Ohio,57,https://sushiatlas.com/ohio/cincinnati/,https://sushiatlas.com/stats/
+66,Gardena,CA,California,57,https://sushiatlas.com/california/gardena/,https://sushiatlas.com/stats/
+67,Katy,TX,Texas,57,https://sushiatlas.com/texas/katy/,https://sushiatlas.com/stats/
+68,Reno,NV,Nevada,57,https://sushiatlas.com/nevada/reno/,https://sushiatlas.com/stats/
+69,Fort Lauderdale,FL,Florida,56,https://sushiatlas.com/florida/fort-lauderdale/,https://sushiatlas.com/stats/
+70,Greensboro,NC,North Carolina,56,https://sushiatlas.com/north-carolina/greensboro/,https://sushiatlas.com/stats/
+71,Tacoma,WA,Washington,56,https://sushiatlas.com/washington/tacoma/,https://sushiatlas.com/stats/
+72,New Orleans,LA,Louisiana,55,https://sushiatlas.com/louisiana/new-orleans/,https://sushiatlas.com/stats/
+73,Frisco,TX,Texas,54,https://sushiatlas.com/texas/frisco/,https://sushiatlas.com/stats/
+74,Baton Rouge,LA,Louisiana,53,https://sushiatlas.com/louisiana/baton-rouge/,https://sushiatlas.com/stats/
+75,Columbia,SC,South Carolina,53,https://sushiatlas.com/south-carolina/columbia/,https://sushiatlas.com/stats/
+76,Gainesville,FL,Florida,53,https://sushiatlas.com/florida/gainesville/,https://sushiatlas.com/stats/
+77,Greenville,SC,South Carolina,53,https://sushiatlas.com/south-carolina/greenville/,https://sushiatlas.com/stats/
+78,Knoxville,TN,Tennessee,53,https://sushiatlas.com/tennessee/knoxville/,https://sushiatlas.com/stats/
+79,Memphis,TN,Tennessee,52,https://sushiatlas.com/tennessee/memphis/,https://sushiatlas.com/stats/
+80,Fremont,CA,California,50,https://sushiatlas.com/california/fremont/,https://sushiatlas.com/stats/
+81,Mesa,AZ,Arizona,50,https://sushiatlas.com/arizona/mesa/,https://sushiatlas.com/stats/
+82,Everett,WA,Washington,49,https://sushiatlas.com/washington/everett/,https://sushiatlas.com/stats/
+83,Glendale,CA,California,49,https://sushiatlas.com/california/glendale/,https://sushiatlas.com/stats/
+84,Henderson,NV,Nevada,49,https://sushiatlas.com/nevada/henderson/,https://sushiatlas.com/stats/
+85,Kansas City,MO,Missouri,49,https://sushiatlas.com/missouri/kansas-city/,https://sushiatlas.com/stats/
+86,Omaha,NE,Nebraska,49,https://sushiatlas.com/nebraska/omaha/,https://sushiatlas.com/stats/
+87,Fayetteville,NC,North Carolina,48,https://sushiatlas.com/north-carolina/fayetteville/,https://sushiatlas.com/stats/
+88,Tempe,AZ,Arizona,48,https://sushiatlas.com/arizona/tempe/,https://sushiatlas.com/stats/
+89,Alpharetta,GA,Georgia,47,https://sushiatlas.com/georgia/alpharetta/,https://sushiatlas.com/stats/
+90,Arcadia,CA,California,47,https://sushiatlas.com/california/arcadia/,https://sushiatlas.com/stats/
+91,Boise,ID,Idaho,47,https://sushiatlas.com/idaho/boise/,https://sushiatlas.com/stats/
+92,Duluth,GA,Georgia,47,https://sushiatlas.com/georgia/duluth/,https://sushiatlas.com/stats/
+93,Lexington,KY,Kentucky,47,https://sushiatlas.com/kentucky/lexington/,https://sushiatlas.com/stats/
+94,Roseville,CA,California,47,https://sushiatlas.com/california/roseville/,https://sushiatlas.com/stats/
+95,Savannah,GA,Georgia,47,https://sushiatlas.com/georgia/savannah/,https://sushiatlas.com/stats/
+96,Beaverton,OR,Oregon,46,https://sushiatlas.com/oregon/beaverton/,https://sushiatlas.com/stats/
+97,Durham,NC,North Carolina,46,https://sushiatlas.com/north-carolina/durham/,https://sushiatlas.com/stats/
+98,Fort Myers,FL,Florida,46,https://sushiatlas.com/florida/fort-myers/,https://sushiatlas.com/stats/
+99,Fullerton,CA,California,46,https://sushiatlas.com/california/fullerton/,https://sushiatlas.com/stats/
+100,Madison,WI,Wisconsin,46,https://sushiatlas.com/wisconsin/madison/,https://sushiatlas.com/stats/
+101,Orange,CA,California,46,https://sushiatlas.com/california/orange/,https://sushiatlas.com/stats/
+102,Santa Monica,CA,California,46,https://sushiatlas.com/california/santa-monica/,https://sushiatlas.com/stats/
+103,Eugene,OR,Oregon,45,https://sushiatlas.com/oregon/eugene/,https://sushiatlas.com/stats/
+104,Vancouver,WA,Washington,45,https://sushiatlas.com/washington/vancouver/,https://sushiatlas.com/stats/
+105,Kissimmee,FL,Florida,44,https://sushiatlas.com/florida/kissimmee/,https://sushiatlas.com/stats/
+106,Richmond,VA,Virginia,44,https://sushiatlas.com/virginia/richmond/,https://sushiatlas.com/stats/
+107,Wichita,KS,Kansas,44,https://sushiatlas.com/kansas/wichita/,https://sushiatlas.com/stats/
+108,Chandler,AZ,Arizona,43,https://sushiatlas.com/arizona/chandler/,https://sushiatlas.com/stats/
+109,Lynnwood,WA,Washington,43,https://sushiatlas.com/washington/lynnwood/,https://sushiatlas.com/stats/
+110,Rancho Cucamonga,CA,California,43,https://sushiatlas.com/california/rancho-cucamonga/,https://sushiatlas.com/stats/
+111,Santa Ana,CA,California,43,https://sushiatlas.com/california/santa-ana/,https://sushiatlas.com/stats/
+112,St Louis,MO,Missouri,43,https://sushiatlas.com/missouri/st-louis/,https://sushiatlas.com/stats/
+113,Tallahassee,FL,Florida,43,https://sushiatlas.com/florida/tallahassee/,https://sushiatlas.com/stats/
+114,Tulsa,OK,Oklahoma,43,https://sushiatlas.com/oklahoma/tulsa/,https://sushiatlas.com/stats/
+115,Anchorage,AK,Alaska,42,https://sushiatlas.com/alaska/anchorage/,https://sushiatlas.com/stats/
+116,Beverly Hills,CA,California,42,https://sushiatlas.com/california/beverly-hills/,https://sushiatlas.com/stats/
+117,Cambridge,MA,Massachusetts,42,https://sushiatlas.com/massachusetts/cambridge/,https://sushiatlas.com/stats/
+118,Riverside,CA,California,42,https://sushiatlas.com/california/riverside/,https://sushiatlas.com/stats/
+119,Santa Clara,CA,California,42,https://sushiatlas.com/california/santa-clara/,https://sushiatlas.com/stats/
+120,Santa Clarita,CA,California,42,https://sushiatlas.com/california/santa-clarita/,https://sushiatlas.com/stats/
+121,Carrollton,TX,Texas,41,https://sushiatlas.com/texas/carrollton/,https://sushiatlas.com/stats/
+122,Wilmington,NC,North Carolina,41,https://sushiatlas.com/north-carolina/wilmington/,https://sushiatlas.com/stats/
+123,Chattanooga,TN,Tennessee,40,https://sushiatlas.com/tennessee/chattanooga/,https://sushiatlas.com/stats/
+124,Marietta,GA,Georgia,40,https://sushiatlas.com/georgia/marietta/,https://sushiatlas.com/stats/
+125,McAllen,TX,Texas,40,https://sushiatlas.com/texas/mcallen/,https://sushiatlas.com/stats/
+126,Spokane,WA,Washington,40,https://sushiatlas.com/washington/spokane/,https://sushiatlas.com/stats/
+127,West Hollywood,CA,California,40,https://sushiatlas.com/california/west-hollywood/,https://sushiatlas.com/stats/
+128,Arlington,VA,Virginia,39,https://sushiatlas.com/virginia/arlington/,https://sushiatlas.com/stats/
+129,Cary,NC,North Carolina,39,https://sushiatlas.com/north-carolina/cary/,https://sushiatlas.com/stats/
+130,Mobile,AL,Alabama,39,https://sushiatlas.com/alabama/mobile/,https://sushiatlas.com/stats/
+131,Chula Vista,CA,California,38,https://sushiatlas.com/california/chula-vista/,https://sushiatlas.com/stats/
+132,Cupertino,CA,California,38,https://sushiatlas.com/california/cupertino/,https://sushiatlas.com/stats/
+133,Rockville,MD,Maryland,38,https://sushiatlas.com/maryland/rockville/,https://sushiatlas.com/stats/
+134,Tustin,CA,California,38,https://sushiatlas.com/california/tustin/,https://sushiatlas.com/stats/
+135,Winston-Salem,NC,North Carolina,38,https://sushiatlas.com/north-carolina/winston-salem/,https://sushiatlas.com/stats/
+136,Cleveland,OH,Ohio,37,https://sushiatlas.com/ohio/cleveland/,https://sushiatlas.com/stats/
+137,Huntsville,AL,Alabama,37,https://sushiatlas.com/alabama/huntsville/,https://sushiatlas.com/stats/
+138,Naples,FL,Florida,37,https://sushiatlas.com/florida/naples/,https://sushiatlas.com/stats/
+139,Pensacola,FL,Florida,37,https://sushiatlas.com/florida/pensacola/,https://sushiatlas.com/stats/
+140,Aurora,CO,Colorado,36,https://sushiatlas.com/colorado/aurora/,https://sushiatlas.com/stats/
+141,Doral,FL,Florida,36,https://sushiatlas.com/florida/doral/,https://sushiatlas.com/stats/
+142,Mountain View,CA,California,36,https://sushiatlas.com/california/mountain-view/,https://sushiatlas.com/stats/
+143,Temecula,CA,California,36,https://sushiatlas.com/california/temecula/,https://sushiatlas.com/stats/
+144,Arlington,TX,Texas,35,https://sushiatlas.com/texas/arlington/,https://sushiatlas.com/stats/
+145,Buena Park,CA,California,35,https://sushiatlas.com/california/buena-park/,https://sushiatlas.com/stats/
+146,Chesapeake,VA,Virginia,35,https://sushiatlas.com/virginia/chesapeake/,https://sushiatlas.com/stats/
+147,Fairfax,VA,Virginia,35,https://sushiatlas.com/virginia/fairfax/,https://sushiatlas.com/stats/
+148,Fort Collins,CO,Colorado,35,https://sushiatlas.com/colorado/fort-collins/,https://sushiatlas.com/stats/
+149,Glendale,AZ,Arizona,35,https://sushiatlas.com/arizona/glendale/,https://sushiatlas.com/stats/
+150,Jersey City,NJ,New Jersey,35,https://sushiatlas.com/new-jersey/jersey-city/,https://sushiatlas.com/stats/
+151,Laredo,TX,Texas,35,https://sushiatlas.com/texas/laredo/,https://sushiatlas.com/stats/
+152,Little Rock,AR,Arkansas,35,https://sushiatlas.com/arkansas/little-rock/,https://sushiatlas.com/stats/
+153,Milwaukee,WI,Wisconsin,35,https://sushiatlas.com/wisconsin/milwaukee/,https://sushiatlas.com/stats/
+154,Renton,WA,Washington,35,https://sushiatlas.com/washington/renton/,https://sushiatlas.com/stats/
+155,Salem,OR,Oregon,35,https://sushiatlas.com/oregon/salem/,https://sushiatlas.com/stats/
+156,Santa Rosa,CA,California,35,https://sushiatlas.com/california/santa-rosa/,https://sushiatlas.com/stats/
+157,Sunnyvale,CA,California,35,https://sushiatlas.com/california/sunnyvale/,https://sushiatlas.com/stats/
+158,Garden Grove,CA,California,34,https://sushiatlas.com/california/garden-grove/,https://sushiatlas.com/stats/
+159,St Petersburg,FL,Florida,34,https://sushiatlas.com/florida/st-petersburg/,https://sushiatlas.com/stats/
+160,Sugar Land,TX,Texas,34,https://sushiatlas.com/texas/sugar-land/,https://sushiatlas.com/stats/
+161,Birmingham,AL,Alabama,33,https://sushiatlas.com/alabama/birmingham/,https://sushiatlas.com/stats/
+162,Carlsbad,CA,California,33,https://sushiatlas.com/california/carlsbad/,https://sushiatlas.com/stats/
+163,Kent,WA,Washington,33,https://sushiatlas.com/washington/kent/,https://sushiatlas.com/stats/
+164,Kirkland,WA,Washington,33,https://sushiatlas.com/washington/kirkland/,https://sushiatlas.com/stats/
+165,Naperville,IL,Illinois,33,https://sushiatlas.com/illinois/naperville/,https://sushiatlas.com/stats/
+166,Rochester,NY,New York,33,https://sushiatlas.com/new-york/rochester/,https://sushiatlas.com/stats/
+167,Bradenton,FL,Florida,32,https://sushiatlas.com/florida/bradenton/,https://sushiatlas.com/stats/
+168,Milpitas,CA,California,32,https://sushiatlas.com/california/milpitas/,https://sushiatlas.com/stats/
+169,Myrtle Beach,SC,South Carolina,32,https://sushiatlas.com/south-carolina/myrtle-beach/,https://sushiatlas.com/stats/
+170,Newport Beach,CA,California,32,https://sushiatlas.com/california/newport-beach/,https://sushiatlas.com/stats/
+171,Alexandria,VA,Virginia,31,https://sushiatlas.com/virginia/alexandria/,https://sushiatlas.com/stats/
+172,Brookline,MA,Massachusetts,31,https://sushiatlas.com/massachusetts/brookline/,https://sushiatlas.com/stats/
+173,Buffalo,NY,New York,31,https://sushiatlas.com/new-york/buffalo/,https://sushiatlas.com/stats/
+174,Hollywood,FL,Florida,31,https://sushiatlas.com/florida/hollywood/,https://sushiatlas.com/stats/
+175,Pleasanton,CA,California,31,https://sushiatlas.com/california/pleasanton/,https://sushiatlas.com/stats/
+176,Redmond,WA,Washington,31,https://sushiatlas.com/washington/redmond/,https://sushiatlas.com/stats/
+177,Spring,TX,Texas,31,https://sushiatlas.com/texas/spring/,https://sushiatlas.com/stats/
+178,Burbank,CA,California,30,https://sushiatlas.com/california/burbank/,https://sushiatlas.com/stats/
+179,Clarksville,TN,Tennessee,30,https://sushiatlas.com/tennessee/clarksville/,https://sushiatlas.com/stats/
+180,Concord,CA,California,30,https://sushiatlas.com/california/concord/,https://sushiatlas.com/stats/
+181,Cypress,TX,Texas,30,https://sushiatlas.com/texas/cypress/,https://sushiatlas.com/stats/
+182,Elk Grove,CA,California,30,https://sushiatlas.com/california/elk-grove/,https://sushiatlas.com/stats/
+183,Lubbock,TX,Texas,30,https://sushiatlas.com/texas/lubbock/,https://sushiatlas.com/stats/
+184,Ocala,FL,Florida,30,https://sushiatlas.com/florida/ocala/,https://sushiatlas.com/stats/
+185,Puyallup,WA,Washington,30,https://sushiatlas.com/washington/puyallup/,https://sushiatlas.com/stats/
+186,Santa Barbara,CA,California,30,https://sushiatlas.com/california/santa-barbara/,https://sushiatlas.com/stats/
+187,Alameda,CA,California,29,https://sushiatlas.com/california/alameda/,https://sushiatlas.com/stats/
+188,Albany,NY,New York,29,https://sushiatlas.com/new-york/albany/,https://sushiatlas.com/stats/
+189,Clearwater,FL,Florida,29,https://sushiatlas.com/florida/clearwater/,https://sushiatlas.com/stats/
+190,Coral Springs,FL,Florida,29,https://sushiatlas.com/florida/coral-springs/,https://sushiatlas.com/stats/
+191,Corpus Christi,TX,Texas,29,https://sushiatlas.com/texas/corpus-christi/,https://sushiatlas.com/stats/
+192,Culver City,CA,California,29,https://sushiatlas.com/california/culver-city/,https://sushiatlas.com/stats/
+193,Fort Lee,NJ,New Jersey,29,https://sushiatlas.com/new-jersey/fort-lee/,https://sushiatlas.com/stats/
+194,Hilo,HI,Hawaii,29,https://sushiatlas.com/hawaii/hilo/,https://sushiatlas.com/stats/
+195,McKinney,TX,Texas,29,https://sushiatlas.com/texas/mckinney/,https://sushiatlas.com/stats/
+196,Norfolk,VA,Virginia,29,https://sushiatlas.com/virginia/norfolk/,https://sushiatlas.com/stats/
+197,Palmdale,CA,California,29,https://sushiatlas.com/california/palmdale/,https://sushiatlas.com/stats/
+198,Palo Alto,CA,California,29,https://sushiatlas.com/california/palo-alto/,https://sushiatlas.com/stats/
+199,Walnut Creek,CA,California,29,https://sushiatlas.com/california/walnut-creek/,https://sushiatlas.com/stats/
+200,West Palm Beach,FL,Florida,29,https://sushiatlas.com/florida/west-palm-beach/,https://sushiatlas.com/stats/
+201,Aiea,HI,Hawaii,28,https://sushiatlas.com/hawaii/aiea/,https://sushiatlas.com/stats/
+202,Alhambra,CA,California,28,https://sushiatlas.com/california/alhambra/,https://sushiatlas.com/stats/
+203,Ann Arbor,MI,Michigan,28,https://sushiatlas.com/michigan/ann-arbor/,https://sushiatlas.com/stats/
+204,Downey,CA,California,28,https://sushiatlas.com/california/downey/,https://sushiatlas.com/stats/
+205,Hillsboro,OR,Oregon,28,https://sushiatlas.com/oregon/hillsboro/,https://sushiatlas.com/stats/
+206,Irving,TX,Texas,28,https://sushiatlas.com/texas/irving/,https://sushiatlas.com/stats/
+207,Oceanside,CA,California,28,https://sushiatlas.com/california/oceanside/,https://sushiatlas.com/stats/
+208,Overland Park,KS,Kansas,28,https://sushiatlas.com/kansas/overland-park/,https://sushiatlas.com/stats/
+209,Richardson,TX,Texas,28,https://sushiatlas.com/texas/richardson/,https://sushiatlas.com/stats/
+210,Stockton,CA,California,28,https://sushiatlas.com/california/stockton/,https://sushiatlas.com/stats/
+211,Summerville,SC,South Carolina,28,https://sushiatlas.com/south-carolina/summerville/,https://sushiatlas.com/stats/
+212,Asheville,NC,North Carolina,27,https://sushiatlas.com/north-carolina/asheville/,https://sushiatlas.com/stats/
+213,Gilbert,AZ,Arizona,27,https://sushiatlas.com/arizona/gilbert/,https://sushiatlas.com/stats/
+214,Grand Rapids,MI,Michigan,27,https://sushiatlas.com/michigan/grand-rapids/,https://sushiatlas.com/stats/
+215,Modesto,CA,California,27,https://sushiatlas.com/california/modesto/,https://sushiatlas.com/stats/
+216,Murfreesboro,TN,Tennessee,27,https://sushiatlas.com/tennessee/murfreesboro/,https://sushiatlas.com/stats/
+217,Springfield,MO,Missouri,27,https://sushiatlas.com/missouri/springfield/,https://sushiatlas.com/stats/
+218,St Augustine,FL,Florida,27,https://sushiatlas.com/florida/st-augustine/,https://sushiatlas.com/stats/
+219,Akron,OH,Ohio,26,https://sushiatlas.com/ohio/akron/,https://sushiatlas.com/stats/
+220,Buford,GA,Georgia,26,https://sushiatlas.com/georgia/buford/,https://sushiatlas.com/stats/
+221,Centennial,CO,Colorado,26,https://sushiatlas.com/colorado/centennial/,https://sushiatlas.com/stats/
+222,Corona,CA,California,26,https://sushiatlas.com/california/corona/,https://sushiatlas.com/stats/
+223,Lafayette,LA,Louisiana,26,https://sushiatlas.com/louisiana/lafayette/,https://sushiatlas.com/stats/
+224,Lakeland,FL,Florida,26,https://sushiatlas.com/florida/lakeland/,https://sushiatlas.com/stats/
+225,Northridge,CA,California,26,https://sushiatlas.com/california/northridge/,https://sushiatlas.com/stats/
+226,Ventura,CA,California,26,https://sushiatlas.com/california/ventura/,https://sushiatlas.com/stats/
+227,Astoria,NY,New York,25,https://sushiatlas.com/new-york/astoria/,https://sushiatlas.com/stats/
+228,Bend,OR,Oregon,25,https://sushiatlas.com/oregon/bend/,https://sushiatlas.com/stats/
+229,Boulder,CO,Colorado,25,https://sushiatlas.com/colorado/boulder/,https://sushiatlas.com/stats/
+230,Chino Hills,CA,California,25,https://sushiatlas.com/california/chino-hills/,https://sushiatlas.com/stats/
+231,Kailua Kona,HI,Hawaii,25,https://sushiatlas.com/hawaii/kailua-kona/,https://sushiatlas.com/stats/
+232,Kapolei,HI,Hawaii,25,https://sushiatlas.com/hawaii/kapolei/,https://sushiatlas.com/stats/
+233,Lake Forest,CA,California,25,https://sushiatlas.com/california/lake-forest/,https://sushiatlas.com/stats/
+234,Lawrenceville,GA,Georgia,25,https://sushiatlas.com/georgia/lawrenceville/,https://sushiatlas.com/stats/
+235,Metairie,LA,Louisiana,25,https://sushiatlas.com/louisiana/metairie/,https://sushiatlas.com/stats/
+236,Monterey Park,CA,California,25,https://sushiatlas.com/california/monterey-park/,https://sushiatlas.com/stats/
+237,Newport News,VA,Virginia,25,https://sushiatlas.com/virginia/newport-news/,https://sushiatlas.com/stats/
+238,Ontario,CA,California,25,https://sushiatlas.com/california/ontario/,https://sushiatlas.com/stats/
+239,Redondo Beach,CA,California,25,https://sushiatlas.com/california/redondo-beach/,https://sushiatlas.com/stats/
+240,San Gabriel,CA,California,25,https://sushiatlas.com/california/san-gabriel/,https://sushiatlas.com/stats/
+241,West Covina,CA,California,25,https://sushiatlas.com/california/west-covina/,https://sushiatlas.com/stats/
+242,Augusta,GA,Georgia,24,https://sushiatlas.com/georgia/augusta/,https://sushiatlas.com/stats/
+243,Bellingham,WA,Washington,24,https://sushiatlas.com/washington/bellingham/,https://sushiatlas.com/stats/
+244,Brea,CA,California,24,https://sushiatlas.com/california/brea/,https://sushiatlas.com/stats/
+245,Coral Gables,FL,Florida,24,https://sushiatlas.com/florida/coral-gables/,https://sushiatlas.com/stats/
+246,Delray Beach,FL,Florida,24,https://sushiatlas.com/florida/delray-beach/,https://sushiatlas.com/stats/
+247,Federal Way,WA,Washington,24,https://sushiatlas.com/washington/federal-way/,https://sushiatlas.com/stats/
+248,Fountain Valley,CA,California,24,https://sushiatlas.com/california/fountain-valley/,https://sushiatlas.com/stats/
+249,Hayward,CA,California,24,https://sushiatlas.com/california/hayward/,https://sushiatlas.com/stats/
+250,Hoover,AL,Alabama,24,https://sushiatlas.com/alabama/hoover/,https://sushiatlas.com/stats/

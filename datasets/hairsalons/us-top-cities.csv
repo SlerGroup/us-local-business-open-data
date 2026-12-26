@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,3386,https://hairsalonsatlas.com/new-york/new-york/,https://hairsalonsatlas.com/stats/
+2,Houston,TX,Texas,2933,https://hairsalonsatlas.com/texas/houston/,https://hairsalonsatlas.com/stats/
+3,Chicago,IL,Illinois,2116,https://hairsalonsatlas.com/illinois/chicago/,https://hairsalonsatlas.com/stats/
+4,Los Angeles,CA,California,1926,https://hairsalonsatlas.com/california/los-angeles/,https://hairsalonsatlas.com/stats/
+5,San Antonio,TX,Texas,1380,https://hairsalonsatlas.com/texas/san-antonio/,https://hairsalonsatlas.com/stats/
+6,Atlanta,GA,Georgia,1227,https://hairsalonsatlas.com/georgia/atlanta/,https://hairsalonsatlas.com/stats/
+7,Dallas,TX,Texas,1223,https://hairsalonsatlas.com/texas/dallas/,https://hairsalonsatlas.com/stats/
+8,Charlotte,NC,North Carolina,1212,https://hairsalonsatlas.com/north-carolina/charlotte/,https://hairsalonsatlas.com/stats/
+9,Miami,FL,Florida,1207,https://hairsalonsatlas.com/florida/miami/,https://hairsalonsatlas.com/stats/
+10,Las Vegas,NV,Nevada,1144,https://hairsalonsatlas.com/nevada/las-vegas/,https://hairsalonsatlas.com/stats/
+11,Philadelphia,PA,Pennsylvania,1098,https://hairsalonsatlas.com/pennsylvania/philadelphia/,https://hairsalonsatlas.com/stats/
+12,Austin,TX,Texas,1058,https://hairsalonsatlas.com/texas/austin/,https://hairsalonsatlas.com/stats/
+13,San Diego,CA,California,1036,https://hairsalonsatlas.com/california/san-diego/,https://hairsalonsatlas.com/stats/
+14,Tampa,FL,Florida,949,https://hairsalonsatlas.com/florida/tampa/,https://hairsalonsatlas.com/stats/
+15,Phoenix,AZ,Arizona,907,https://hairsalonsatlas.com/arizona/phoenix/,https://hairsalonsatlas.com/stats/
+16,Orlando,FL,Florida,874,https://hairsalonsatlas.com/florida/orlando/,https://hairsalonsatlas.com/stats/
+17,Brooklyn,NY,New York,872,https://hairsalonsatlas.com/new-york/brooklyn/,https://hairsalonsatlas.com/stats/
+18,Jacksonville,FL,Florida,872,https://hairsalonsatlas.com/florida/jacksonville/,https://hairsalonsatlas.com/stats/
+19,San Francisco,CA,California,793,https://hairsalonsatlas.com/california/san-francisco/,https://hairsalonsatlas.com/stats/
+20,Denver,CO,Colorado,766,https://hairsalonsatlas.com/colorado/denver/,https://hairsalonsatlas.com/stats/
+21,Portland,OR,Oregon,729,https://hairsalonsatlas.com/oregon/portland/,https://hairsalonsatlas.com/stats/
+22,Seattle,WA,Washington,710,https://hairsalonsatlas.com/washington/seattle/,https://hairsalonsatlas.com/stats/
+23,Raleigh,NC,North Carolina,676,https://hairsalonsatlas.com/north-carolina/raleigh/,https://hairsalonsatlas.com/stats/
+24,Indianapolis,IN,Indiana,643,https://hairsalonsatlas.com/indiana/indianapolis/,https://hairsalonsatlas.com/stats/
+25,Fort Worth,TX,Texas,616,https://hairsalonsatlas.com/texas/fort-worth/,https://hairsalonsatlas.com/stats/
+26,Sacramento,CA,California,614,https://hairsalonsatlas.com/california/sacramento/,https://hairsalonsatlas.com/stats/
+27,Scottsdale,AZ,Arizona,583,https://hairsalonsatlas.com/arizona/scottsdale/,https://hairsalonsatlas.com/stats/
+28,San Jose,CA,California,575,https://hairsalonsatlas.com/california/san-jose/,https://hairsalonsatlas.com/stats/
+29,Columbus,OH,Ohio,563,https://hairsalonsatlas.com/ohio/columbus/,https://hairsalonsatlas.com/stats/
+30,Cincinnati,OH,Ohio,553,https://hairsalonsatlas.com/ohio/cincinnati/,https://hairsalonsatlas.com/stats/
+31,Tucson,AZ,Arizona,544,https://hairsalonsatlas.com/arizona/tucson/,https://hairsalonsatlas.com/stats/
+32,Memphis,TN,Tennessee,538,https://hairsalonsatlas.com/tennessee/memphis/,https://hairsalonsatlas.com/stats/
+33,Louisville,KY,Kentucky,533,https://hairsalonsatlas.com/kentucky/louisville/,https://hairsalonsatlas.com/stats/
+34,Nashville,TN,Tennessee,528,https://hairsalonsatlas.com/tennessee/nashville/,https://hairsalonsatlas.com/stats/
+35,Virginia Beach,VA,Virginia,512,https://hairsalonsatlas.com/virginia/virginia-beach/,https://hairsalonsatlas.com/stats/
+36,Oklahoma City,OK,Oklahoma,507,https://hairsalonsatlas.com/oklahoma/oklahoma-city/,https://hairsalonsatlas.com/stats/
+37,Colorado Springs,CO,Colorado,498,https://hairsalonsatlas.com/colorado/colorado-springs/,https://hairsalonsatlas.com/stats/
+38,Baton Rouge,LA,Louisiana,481,https://hairsalonsatlas.com/louisiana/baton-rouge/,https://hairsalonsatlas.com/stats/
+39,El Paso,TX,Texas,466,https://hairsalonsatlas.com/texas/el-paso/,https://hairsalonsatlas.com/stats/
+40,Baltimore,MD,Maryland,464,https://hairsalonsatlas.com/maryland/baltimore/,https://hairsalonsatlas.com/stats/
+41,Pittsburgh,PA,Pennsylvania,453,https://hairsalonsatlas.com/pennsylvania/pittsburgh/,https://hairsalonsatlas.com/stats/
+42,Albuquerque,NM,New Mexico,448,https://hairsalonsatlas.com/new-mexico/albuquerque/,https://hairsalonsatlas.com/stats/
+43,Columbia,SC,South Carolina,438,https://hairsalonsatlas.com/south-carolina/columbia/,https://hairsalonsatlas.com/stats/
+44,Kansas City,MO,Missouri,433,https://hairsalonsatlas.com/missouri/kansas-city/,https://hairsalonsatlas.com/stats/
+45,Boston,MA,Massachusetts,430,https://hairsalonsatlas.com/massachusetts/boston/,https://hairsalonsatlas.com/stats/
+46,Omaha,NE,Nebraska,425,https://hairsalonsatlas.com/nebraska/omaha/,https://hairsalonsatlas.com/stats/
+47,Tulsa,OK,Oklahoma,425,https://hairsalonsatlas.com/oklahoma/tulsa/,https://hairsalonsatlas.com/stats/
+48,Greensboro,NC,North Carolina,412,https://hairsalonsatlas.com/north-carolina/greensboro/,https://hairsalonsatlas.com/stats/
+49,Marietta,GA,Georgia,411,https://hairsalonsatlas.com/georgia/marietta/,https://hairsalonsatlas.com/stats/
+50,Richmond,VA,Virginia,408,https://hairsalonsatlas.com/virginia/richmond/,https://hairsalonsatlas.com/stats/
+51,Plano,TX,Texas,406,https://hairsalonsatlas.com/texas/plano/,https://hairsalonsatlas.com/stats/
+52,Milwaukee,WI,Wisconsin,404,https://hairsalonsatlas.com/wisconsin/milwaukee/,https://hairsalonsatlas.com/stats/
+53,Sarasota,FL,Florida,397,https://hairsalonsatlas.com/florida/sarasota/,https://hairsalonsatlas.com/stats/
+54,Greenville,SC,South Carolina,385,https://hairsalonsatlas.com/south-carolina/greenville/,https://hairsalonsatlas.com/stats/
+55,Minneapolis,MN,Minnesota,383,https://hairsalonsatlas.com/minnesota/minneapolis/,https://hairsalonsatlas.com/stats/
+56,Fort Myers,FL,Florida,373,https://hairsalonsatlas.com/florida/fort-myers/,https://hairsalonsatlas.com/stats/
+57,Arlington,TX,Texas,369,https://hairsalonsatlas.com/texas/arlington/,https://hairsalonsatlas.com/stats/
+58,Naples,FL,Florida,365,https://hairsalonsatlas.com/florida/naples/,https://hairsalonsatlas.com/stats/
+59,Rochester,NY,New York,363,https://hairsalonsatlas.com/new-york/rochester/,https://hairsalonsatlas.com/stats/
+60,Washington,DC,District of Columbia,356,https://hairsalonsatlas.com/district-of-columbia/washington/,https://hairsalonsatlas.com/stats/
+61,St Louis,MO,Missouri,353,https://hairsalonsatlas.com/missouri/st-louis/,https://hairsalonsatlas.com/stats/
+62,Knoxville,TN,Tennessee,345,https://hairsalonsatlas.com/tennessee/knoxville/,https://hairsalonsatlas.com/stats/
+63,Boca Raton,FL,Florida,344,https://hairsalonsatlas.com/florida/boca-raton/,https://hairsalonsatlas.com/stats/
+64,New Orleans,LA,Louisiana,344,https://hairsalonsatlas.com/louisiana/new-orleans/,https://hairsalonsatlas.com/stats/
+65,Wichita,KS,Kansas,343,https://hairsalonsatlas.com/kansas/wichita/,https://hairsalonsatlas.com/stats/
+66,Bronx,NY,New York,338,https://hairsalonsatlas.com/new-york/bronx/,https://hairsalonsatlas.com/stats/
+67,Long Beach,CA,California,332,https://hairsalonsatlas.com/california/long-beach/,https://hairsalonsatlas.com/stats/
+68,Katy,TX,Texas,330,https://hairsalonsatlas.com/texas/katy/,https://hairsalonsatlas.com/stats/
+69,Oakland,CA,California,328,https://hairsalonsatlas.com/california/oakland/,https://hairsalonsatlas.com/stats/
+70,Gilbert,AZ,Arizona,327,https://hairsalonsatlas.com/arizona/gilbert/,https://hairsalonsatlas.com/stats/
+71,Fort Lauderdale,FL,Florida,326,https://hairsalonsatlas.com/florida/fort-lauderdale/,https://hairsalonsatlas.com/stats/
+72,Frisco,TX,Texas,315,https://hairsalonsatlas.com/texas/frisco/,https://hairsalonsatlas.com/stats/
+73,Mesa,AZ,Arizona,313,https://hairsalonsatlas.com/arizona/mesa/,https://hairsalonsatlas.com/stats/
+74,Fresno,CA,California,309,https://hairsalonsatlas.com/california/fresno/,https://hairsalonsatlas.com/stats/
+75,Spring,TX,Texas,309,https://hairsalonsatlas.com/texas/spring/,https://hairsalonsatlas.com/stats/
+76,Durham,NC,North Carolina,308,https://hairsalonsatlas.com/north-carolina/durham/,https://hairsalonsatlas.com/stats/
+77,St Petersburg,FL,Florida,308,https://hairsalonsatlas.com/florida/st-petersburg/,https://hairsalonsatlas.com/stats/
+78,Augusta,GA,Georgia,305,https://hairsalonsatlas.com/georgia/augusta/,https://hairsalonsatlas.com/stats/
+79,Chattanooga,TN,Tennessee,304,https://hairsalonsatlas.com/tennessee/chattanooga/,https://hairsalonsatlas.com/stats/
+80,Fayetteville,NC,North Carolina,303,https://hairsalonsatlas.com/north-carolina/fayetteville/,https://hairsalonsatlas.com/stats/
+81,Beverly Hills,CA,California,298,https://hairsalonsatlas.com/california/beverly-hills/,https://hairsalonsatlas.com/stats/
+82,Honolulu,HI,Hawaii,298,https://hairsalonsatlas.com/hawaii/honolulu/,https://hairsalonsatlas.com/stats/
+83,Reno,NV,Nevada,298,https://hairsalonsatlas.com/nevada/reno/,https://hairsalonsatlas.com/stats/
+84,Detroit,MI,Michigan,296,https://hairsalonsatlas.com/michigan/detroit/,https://hairsalonsatlas.com/stats/
+85,Chandler,AZ,Arizona,293,https://hairsalonsatlas.com/arizona/chandler/,https://hairsalonsatlas.com/stats/
+86,Madison,WI,Wisconsin,293,https://hairsalonsatlas.com/wisconsin/madison/,https://hairsalonsatlas.com/stats/
+87,Winston-Salem,NC,North Carolina,291,https://hairsalonsatlas.com/north-carolina/winston-salem/,https://hairsalonsatlas.com/stats/
+88,Huntsville,AL,Alabama,283,https://hairsalonsatlas.com/alabama/huntsville/,https://hairsalonsatlas.com/stats/
+89,Lexington,KY,Kentucky,276,https://hairsalonsatlas.com/kentucky/lexington/,https://hairsalonsatlas.com/stats/
+90,Hialeah,FL,Florida,273,https://hairsalonsatlas.com/florida/hialeah/,https://hairsalonsatlas.com/stats/
+91,Birmingham,AL,Alabama,272,https://hairsalonsatlas.com/alabama/birmingham/,https://hairsalonsatlas.com/stats/
+92,Tallahassee,FL,Florida,268,https://hairsalonsatlas.com/florida/tallahassee/,https://hairsalonsatlas.com/stats/
+93,Wilmington,NC,North Carolina,265,https://hairsalonsatlas.com/north-carolina/wilmington/,https://hairsalonsatlas.com/stats/
+94,Glendale,AZ,Arizona,264,https://hairsalonsatlas.com/arizona/glendale/,https://hairsalonsatlas.com/stats/
+95,Pensacola,FL,Florida,264,https://hairsalonsatlas.com/florida/pensacola/,https://hairsalonsatlas.com/stats/
+96,Alexandria,VA,Virginia,263,https://hairsalonsatlas.com/virginia/alexandria/,https://hairsalonsatlas.com/stats/
+97,Buffalo,NY,New York,262,https://hairsalonsatlas.com/new-york/buffalo/,https://hairsalonsatlas.com/stats/
+98,Little Rock,AR,Arkansas,261,https://hairsalonsatlas.com/arkansas/little-rock/,https://hairsalonsatlas.com/stats/
+99,Savannah,GA,Georgia,258,https://hairsalonsatlas.com/georgia/savannah/,https://hairsalonsatlas.com/stats/
+100,Boise,ID,Idaho,255,https://hairsalonsatlas.com/idaho/boise/,https://hairsalonsatlas.com/stats/
+101,Grand Rapids,MI,Michigan,254,https://hairsalonsatlas.com/michigan/grand-rapids/,https://hairsalonsatlas.com/stats/
+102,Vancouver,WA,Washington,252,https://hairsalonsatlas.com/washington/vancouver/,https://hairsalonsatlas.com/stats/
+103,Corpus Christi,TX,Texas,251,https://hairsalonsatlas.com/texas/corpus-christi/,https://hairsalonsatlas.com/stats/
+104,Cary,NC,North Carolina,245,https://hairsalonsatlas.com/north-carolina/cary/,https://hairsalonsatlas.com/stats/
+105,Chesapeake,VA,Virginia,245,https://hairsalonsatlas.com/virginia/chesapeake/,https://hairsalonsatlas.com/stats/
+106,Aurora,CO,Colorado,244,https://hairsalonsatlas.com/colorado/aurora/,https://hairsalonsatlas.com/stats/
+107,Henderson,NV,Nevada,241,https://hairsalonsatlas.com/nevada/henderson/,https://hairsalonsatlas.com/stats/
+108,Springfield,MO,Missouri,240,https://hairsalonsatlas.com/missouri/springfield/,https://hairsalonsatlas.com/stats/
+109,Columbus,GA,Georgia,237,https://hairsalonsatlas.com/georgia/columbus/,https://hairsalonsatlas.com/stats/
+110,Charleston,SC,South Carolina,234,https://hairsalonsatlas.com/south-carolina/charleston/,https://hairsalonsatlas.com/stats/
+111,Lincoln,NE,Nebraska,234,https://hairsalonsatlas.com/nebraska/lincoln/,https://hairsalonsatlas.com/stats/
+112,West Palm Beach,FL,Florida,234,https://hairsalonsatlas.com/florida/west-palm-beach/,https://hairsalonsatlas.com/stats/
+113,Fort Wayne,IN,Indiana,232,https://hairsalonsatlas.com/indiana/fort-wayne/,https://hairsalonsatlas.com/stats/
+114,Alpharetta,GA,Georgia,231,https://hairsalonsatlas.com/georgia/alpharetta/,https://hairsalonsatlas.com/stats/
+115,Mobile,AL,Alabama,227,https://hairsalonsatlas.com/alabama/mobile/,https://hairsalonsatlas.com/stats/
+116,Decatur,GA,Georgia,226,https://hairsalonsatlas.com/georgia/decatur/,https://hairsalonsatlas.com/stats/
+117,Salt Lake City,UT,Utah,226,https://hairsalonsatlas.com/utah/salt-lake-city/,https://hairsalonsatlas.com/stats/
+118,Riverside,CA,California,225,https://hairsalonsatlas.com/california/riverside/,https://hairsalonsatlas.com/stats/
+119,Shreveport,LA,Louisiana,225,https://hairsalonsatlas.com/louisiana/shreveport/,https://hairsalonsatlas.com/stats/
+120,Bradenton,FL,Florida,222,https://hairsalonsatlas.com/florida/bradenton/,https://hairsalonsatlas.com/stats/
+121,Tacoma,WA,Washington,221,https://hairsalonsatlas.com/washington/tacoma/,https://hairsalonsatlas.com/stats/
+122,Overland Park,KS,Kansas,220,https://hairsalonsatlas.com/kansas/overland-park/,https://hairsalonsatlas.com/stats/
+123,Spokane,WA,Washington,219,https://hairsalonsatlas.com/washington/spokane/,https://hairsalonsatlas.com/stats/
+124,Lafayette,LA,Louisiana,218,https://hairsalonsatlas.com/louisiana/lafayette/,https://hairsalonsatlas.com/stats/
+125,Lawrenceville,GA,Georgia,217,https://hairsalonsatlas.com/georgia/lawrenceville/,https://hairsalonsatlas.com/stats/
+126,Bakersfield,CA,California,216,https://hairsalonsatlas.com/california/bakersfield/,https://hairsalonsatlas.com/stats/
+127,Irving,TX,Texas,215,https://hairsalonsatlas.com/texas/irving/,https://hairsalonsatlas.com/stats/
+128,Cleveland,OH,Ohio,214,https://hairsalonsatlas.com/ohio/cleveland/,https://hairsalonsatlas.com/stats/
+129,Ocala,FL,Florida,210,https://hairsalonsatlas.com/florida/ocala/,https://hairsalonsatlas.com/stats/
+130,Round Rock,TX,Texas,209,https://hairsalonsatlas.com/texas/round-rock/,https://hairsalonsatlas.com/stats/
+131,Clearwater,FL,Florida,208,https://hairsalonsatlas.com/florida/clearwater/,https://hairsalonsatlas.com/stats/
+132,Kissimmee,FL,Florida,208,https://hairsalonsatlas.com/florida/kissimmee/,https://hairsalonsatlas.com/stats/
+133,Lubbock,TX,Texas,206,https://hairsalonsatlas.com/texas/lubbock/,https://hairsalonsatlas.com/stats/
+134,Pasadena,CA,California,204,https://hairsalonsatlas.com/california/pasadena/,https://hairsalonsatlas.com/stats/
+135,Asheville,NC,North Carolina,201,https://hairsalonsatlas.com/north-carolina/asheville/,https://hairsalonsatlas.com/stats/
+136,Naperville,IL,Illinois,200,https://hairsalonsatlas.com/illinois/naperville/,https://hairsalonsatlas.com/stats/
+137,Huntington Beach,CA,California,199,https://hairsalonsatlas.com/california/huntington-beach/,https://hairsalonsatlas.com/stats/
+138,Clarksville,TN,Tennessee,197,https://hairsalonsatlas.com/tennessee/clarksville/,https://hairsalonsatlas.com/stats/
+139,McAllen,TX,Texas,197,https://hairsalonsatlas.com/texas/mcallen/,https://hairsalonsatlas.com/stats/
+140,Tempe,AZ,Arizona,197,https://hairsalonsatlas.com/arizona/tempe/,https://hairsalonsatlas.com/stats/
+141,Costa Mesa,CA,California,195,https://hairsalonsatlas.com/california/costa-mesa/,https://hairsalonsatlas.com/stats/
+142,Lakeland,FL,Florida,195,https://hairsalonsatlas.com/florida/lakeland/,https://hairsalonsatlas.com/stats/
+143,Glendale,CA,California,194,https://hairsalonsatlas.com/california/glendale/,https://hairsalonsatlas.com/stats/
+144,Pembroke Pines,FL,Florida,194,https://hairsalonsatlas.com/florida/pembroke-pines/,https://hairsalonsatlas.com/stats/
+145,Laredo,TX,Texas,193,https://hairsalonsatlas.com/texas/laredo/,https://hairsalonsatlas.com/stats/
+146,Fredericksburg,VA,Virginia,192,https://hairsalonsatlas.com/virginia/fredericksburg/,https://hairsalonsatlas.com/stats/
+147,Brandon,FL,Florida,189,https://hairsalonsatlas.com/florida/brandon/,https://hairsalonsatlas.com/stats/
+148,Myrtle Beach,SC,South Carolina,189,https://hairsalonsatlas.com/south-carolina/myrtle-beach/,https://hairsalonsatlas.com/stats/
+149,Santa Rosa,CA,California,189,https://hairsalonsatlas.com/california/santa-rosa/,https://hairsalonsatlas.com/stats/
+150,Dayton,OH,Ohio,188,https://hairsalonsatlas.com/ohio/dayton/,https://hairsalonsatlas.com/stats/
+151,Stockton,CA,California,188,https://hairsalonsatlas.com/california/stockton/,https://hairsalonsatlas.com/stats/
+152,Gainesville,FL,Florida,186,https://hairsalonsatlas.com/florida/gainesville/,https://hairsalonsatlas.com/stats/
+153,Roseville,CA,California,185,https://hairsalonsatlas.com/california/roseville/,https://hairsalonsatlas.com/stats/
+154,Murfreesboro,TN,Tennessee,184,https://hairsalonsatlas.com/tennessee/murfreesboro/,https://hairsalonsatlas.com/stats/
+155,Torrance,CA,California,184,https://hairsalonsatlas.com/california/torrance/,https://hairsalonsatlas.com/stats/
+156,Cape Coral,FL,Florida,183,https://hairsalonsatlas.com/florida/cape-coral/,https://hairsalonsatlas.com/stats/
+157,Salem,OR,Oregon,183,https://hairsalonsatlas.com/oregon/salem/,https://hairsalonsatlas.com/stats/
+158,Toledo,OH,Ohio,181,https://hairsalonsatlas.com/ohio/toledo/,https://hairsalonsatlas.com/stats/
+159,Peoria,AZ,Arizona,180,https://hairsalonsatlas.com/arizona/peoria/,https://hairsalonsatlas.com/stats/
+160,Summerville,SC,South Carolina,180,https://hairsalonsatlas.com/south-carolina/summerville/,https://hairsalonsatlas.com/stats/
+161,Anchorage,AK,Alaska,179,https://hairsalonsatlas.com/alaska/anchorage/,https://hairsalonsatlas.com/stats/
+162,Melbourne,FL,Florida,179,https://hairsalonsatlas.com/florida/melbourne/,https://hairsalonsatlas.com/stats/
+163,Sugar Land,TX,Texas,179,https://hairsalonsatlas.com/texas/sugar-land/,https://hairsalonsatlas.com/stats/
+164,Fort Collins,CO,Colorado,178,https://hairsalonsatlas.com/colorado/fort-collins/,https://hairsalonsatlas.com/stats/
+165,Hollywood,FL,Florida,177,https://hairsalonsatlas.com/florida/hollywood/,https://hairsalonsatlas.com/stats/
+166,Wilmington,DE,Delaware,175,https://hairsalonsatlas.com/delaware/wilmington/,https://hairsalonsatlas.com/stats/
+167,Frederick,MD,Maryland,174,https://hairsalonsatlas.com/maryland/frederick/,https://hairsalonsatlas.com/stats/
+168,Littleton,CO,Colorado,174,https://hairsalonsatlas.com/colorado/littleton/,https://hairsalonsatlas.com/stats/
+169,Metairie,LA,Louisiana,174,https://hairsalonsatlas.com/louisiana/metairie/,https://hairsalonsatlas.com/stats/
+170,Pearland,TX,Texas,174,https://hairsalonsatlas.com/texas/pearland/,https://hairsalonsatlas.com/stats/
+171,Silver Spring,MD,Maryland,174,https://hairsalonsatlas.com/maryland/silver-spring/,https://hairsalonsatlas.com/stats/
+172,Southfield,MI,Michigan,174,https://hairsalonsatlas.com/michigan/southfield/,https://hairsalonsatlas.com/stats/
+173,McKinney,TX,Texas,173,https://hairsalonsatlas.com/texas/mckinney/,https://hairsalonsatlas.com/stats/
+174,Amarillo,TX,Texas,171,https://hairsalonsatlas.com/texas/amarillo/,https://hairsalonsatlas.com/stats/
+175,Duluth,GA,Georgia,170,https://hairsalonsatlas.com/georgia/duluth/,https://hairsalonsatlas.com/stats/
+176,Roanoke,VA,Virginia,170,https://hairsalonsatlas.com/virginia/roanoke/,https://hairsalonsatlas.com/stats/
+177,Santa Ana,CA,California,170,https://hairsalonsatlas.com/california/santa-ana/,https://hairsalonsatlas.com/stats/
+178,Modesto,CA,California,169,https://hairsalonsatlas.com/california/modesto/,https://hairsalonsatlas.com/stats/
+179,Santa Monica,CA,California,169,https://hairsalonsatlas.com/california/santa-monica/,https://hairsalonsatlas.com/stats/
+180,Garland,TX,Texas,168,https://hairsalonsatlas.com/texas/garland/,https://hairsalonsatlas.com/stats/
+181,Lancaster,PA,Pennsylvania,168,https://hairsalonsatlas.com/pennsylvania/lancaster/,https://hairsalonsatlas.com/stats/
+182,Eugene,OR,Oregon,167,https://hairsalonsatlas.com/oregon/eugene/,https://hairsalonsatlas.com/stats/
+183,Montgomery,AL,Alabama,167,https://hairsalonsatlas.com/alabama/montgomery/,https://hairsalonsatlas.com/stats/
+184,Roswell,GA,Georgia,166,https://hairsalonsatlas.com/georgia/roswell/,https://hairsalonsatlas.com/stats/
+185,Tyler,TX,Texas,166,https://hairsalonsatlas.com/texas/tyler/,https://hairsalonsatlas.com/stats/
+186,Coral Springs,FL,Florida,165,https://hairsalonsatlas.com/florida/coral-springs/,https://hairsalonsatlas.com/stats/
+187,Winter Park,FL,Florida,165,https://hairsalonsatlas.com/florida/winter-park/,https://hairsalonsatlas.com/stats/
+188,Brownsville,TX,Texas,162,https://hairsalonsatlas.com/texas/brownsville/,https://hairsalonsatlas.com/stats/
+189,Temecula,CA,California,162,https://hairsalonsatlas.com/california/temecula/,https://hairsalonsatlas.com/stats/
+190,Bellevue,WA,Washington,160,https://hairsalonsatlas.com/washington/bellevue/,https://hairsalonsatlas.com/stats/
+191,Humble,TX,Texas,160,https://hairsalonsatlas.com/texas/humble/,https://hairsalonsatlas.com/stats/
+192,Anaheim,CA,California,158,https://hairsalonsatlas.com/california/anaheim/,https://hairsalonsatlas.com/stats/
+193,Chula Vista,CA,California,157,https://hairsalonsatlas.com/california/chula-vista/,https://hairsalonsatlas.com/stats/
+194,Delray Beach,FL,Florida,157,https://hairsalonsatlas.com/florida/delray-beach/,https://hairsalonsatlas.com/stats/
+195,Cypress,TX,Texas,156,https://hairsalonsatlas.com/texas/cypress/,https://hairsalonsatlas.com/stats/
+196,Macon,GA,Georgia,155,https://hairsalonsatlas.com/georgia/macon/,https://hairsalonsatlas.com/stats/
+197,Coral Gables,FL,Florida,154,https://hairsalonsatlas.com/florida/coral-gables/,https://hairsalonsatlas.com/stats/
+198,Newport News,VA,Virginia,154,https://hairsalonsatlas.com/virginia/newport-news/,https://hairsalonsatlas.com/stats/
+199,Newark,NJ,New Jersey,152,https://hairsalonsatlas.com/new-jersey/newark/,https://hairsalonsatlas.com/stats/
+200,Newport Beach,CA,California,151,https://hairsalonsatlas.com/california/newport-beach/,https://hairsalonsatlas.com/stats/
+201,Saint Louis,MO,Missouri,151,https://hairsalonsatlas.com/missouri/saint-louis/,https://hairsalonsatlas.com/stats/
+202,Allentown,PA,Pennsylvania,150,https://hairsalonsatlas.com/pennsylvania/allentown/,https://hairsalonsatlas.com/stats/
+203,Carmel,IN,Indiana,150,https://hairsalonsatlas.com/indiana/carmel/,https://hairsalonsatlas.com/stats/
+204,Cranston,RI,Rhode Island,149,https://hairsalonsatlas.com/rhode-island/cranston/,https://hairsalonsatlas.com/stats/
+205,Rockville,MD,Maryland,149,https://hairsalonsatlas.com/maryland/rockville/,https://hairsalonsatlas.com/stats/
+206,Staten Island,NY,New York,149,https://hairsalonsatlas.com/new-york/staten-island/,https://hairsalonsatlas.com/stats/
+207,Worcester,MA,Massachusetts,148,https://hairsalonsatlas.com/massachusetts/worcester/,https://hairsalonsatlas.com/stats/
+208,Des Moines,IA,Iowa,147,https://hairsalonsatlas.com/iowa/des-moines/,https://hairsalonsatlas.com/stats/
+209,Pasadena,TX,Texas,147,https://hairsalonsatlas.com/texas/pasadena/,https://hairsalonsatlas.com/stats/
+210,Spartanburg,SC,South Carolina,147,https://hairsalonsatlas.com/south-carolina/spartanburg/,https://hairsalonsatlas.com/stats/
+211,Stuart,FL,Florida,147,https://hairsalonsatlas.com/florida/stuart/,https://hairsalonsatlas.com/stats/
+212,Akron,OH,Ohio,146,https://hairsalonsatlas.com/ohio/akron/,https://hairsalonsatlas.com/stats/
+213,Appleton,WI,Wisconsin,146,https://hairsalonsatlas.com/wisconsin/appleton/,https://hairsalonsatlas.com/stats/
+214,Burbank,CA,California,146,https://hairsalonsatlas.com/california/burbank/,https://hairsalonsatlas.com/stats/
+215,Sandy Springs,GA,Georgia,146,https://hairsalonsatlas.com/georgia/sandy-springs/,https://hairsalonsatlas.com/stats/
+216,Kennesaw,GA,Georgia,145,https://hairsalonsatlas.com/georgia/kennesaw/,https://hairsalonsatlas.com/stats/
+217,Rancho Cucamonga,CA,California,145,https://hairsalonsatlas.com/california/rancho-cucamonga/,https://hairsalonsatlas.com/stats/
+218,Evansville,IN,Indiana,144,https://hairsalonsatlas.com/indiana/evansville/,https://hairsalonsatlas.com/stats/
+219,Providence,RI,Rhode Island,144,https://hairsalonsatlas.com/rhode-island/providence/,https://hairsalonsatlas.com/stats/
+220,Fargo,ND,North Dakota,143,https://hairsalonsatlas.com/north-dakota/fargo/,https://hairsalonsatlas.com/stats/
+221,Cedar Rapids,IA,Iowa,142,https://hairsalonsatlas.com/iowa/cedar-rapids/,https://hairsalonsatlas.com/stats/
+222,Henrico,VA,Virginia,142,https://hairsalonsatlas.com/virginia/henrico/,https://hairsalonsatlas.com/stats/
+223,Sioux Falls,SD,South Dakota,142,https://hairsalonsatlas.com/south-dakota/sioux-falls/,https://hairsalonsatlas.com/stats/
+224,Conroe,TX,Texas,141,https://hairsalonsatlas.com/texas/conroe/,https://hairsalonsatlas.com/stats/
+225,Edmond,OK,Oklahoma,141,https://hairsalonsatlas.com/oklahoma/edmond/,https://hairsalonsatlas.com/stats/
+226,Waco,TX,Texas,141,https://hairsalonsatlas.com/texas/waco/,https://hairsalonsatlas.com/stats/
+227,Charlottesville,VA,Virginia,140,https://hairsalonsatlas.com/virginia/charlottesville/,https://hairsalonsatlas.com/stats/
+228,Jersey City,NJ,New Jersey,140,https://hairsalonsatlas.com/new-jersey/jersey-city/,https://hairsalonsatlas.com/stats/
+229,Lynnwood,WA,Washington,140,https://hairsalonsatlas.com/washington/lynnwood/,https://hairsalonsatlas.com/stats/
+230,New Port Richey,FL,Florida,140,https://hairsalonsatlas.com/florida/new-port-richey/,https://hairsalonsatlas.com/stats/
+231,Syracuse,NY,New York,140,https://hairsalonsatlas.com/new-york/syracuse/,https://hairsalonsatlas.com/stats/
+232,Flushing,NY,New York,139,https://hairsalonsatlas.com/new-york/flushing/,https://hairsalonsatlas.com/stats/
+233,Mesquite,TX,Texas,139,https://hairsalonsatlas.com/texas/mesquite/,https://hairsalonsatlas.com/stats/
+234,Norfolk,VA,Virginia,139,https://hairsalonsatlas.com/virginia/norfolk/,https://hairsalonsatlas.com/stats/
+235,Palm Desert,CA,California,139,https://hairsalonsatlas.com/california/palm-desert/,https://hairsalonsatlas.com/stats/
+236,Ann Arbor,MI,Michigan,138,https://hairsalonsatlas.com/michigan/ann-arbor/,https://hairsalonsatlas.com/stats/
+237,Greenville,NC,North Carolina,138,https://hairsalonsatlas.com/north-carolina/greenville/,https://hairsalonsatlas.com/stats/
+238,Smyrna,GA,Georgia,138,https://hairsalonsatlas.com/georgia/smyrna/,https://hairsalonsatlas.com/stats/
+239,Arlington,VA,Virginia,137,https://hairsalonsatlas.com/virginia/arlington/,https://hairsalonsatlas.com/stats/
+240,Brookfield,WI,Wisconsin,136,https://hairsalonsatlas.com/wisconsin/brookfield/,https://hairsalonsatlas.com/stats/
+241,Laurel,MD,Maryland,136,https://hairsalonsatlas.com/maryland/laurel/,https://hairsalonsatlas.com/stats/
+242,Buford,GA,Georgia,134,https://hairsalonsatlas.com/georgia/buford/,https://hairsalonsatlas.com/stats/
+243,Franklin,TN,Tennessee,134,https://hairsalonsatlas.com/tennessee/franklin/,https://hairsalonsatlas.com/stats/
+244,Grand Junction,CO,Colorado,134,https://hairsalonsatlas.com/colorado/grand-junction/,https://hairsalonsatlas.com/stats/
+245,Manassas,VA,Virginia,134,https://hairsalonsatlas.com/virginia/manassas/,https://hairsalonsatlas.com/stats/
+246,Miami Beach,FL,Florida,134,https://hairsalonsatlas.com/florida/miami-beach/,https://hairsalonsatlas.com/stats/
+247,Springfield,IL,Illinois,134,https://hairsalonsatlas.com/illinois/springfield/,https://hairsalonsatlas.com/stats/
+248,Ventura,CA,California,134,https://hairsalonsatlas.com/california/ventura/,https://hairsalonsatlas.com/stats/
+249,Bend,OR,Oregon,133,https://hairsalonsatlas.com/oregon/bend/,https://hairsalonsatlas.com/stats/
+250,Irvine,CA,California,133,https://hairsalonsatlas.com/california/irvine/,https://hairsalonsatlas.com/stats/

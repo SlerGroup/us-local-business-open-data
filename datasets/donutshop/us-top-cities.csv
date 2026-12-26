@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Los Angeles,CA,California,288,https://donutshopatlas.com/california/los-angeles/,https://donutshopatlas.com/stats/
+2,Houston,TX,Texas,267,https://donutshopatlas.com/texas/houston/,https://donutshopatlas.com/stats/
+3,New York,NY,New York,245,https://donutshopatlas.com/new-york/new-york/,https://donutshopatlas.com/stats/
+4,Dallas,TX,Texas,135,https://donutshopatlas.com/texas/dallas/,https://donutshopatlas.com/stats/
+5,Chicago,IL,Illinois,118,https://donutshopatlas.com/illinois/chicago/,https://donutshopatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,104,https://donutshopatlas.com/pennsylvania/philadelphia/,https://donutshopatlas.com/stats/
+7,Fort Worth,TX,Texas,102,https://donutshopatlas.com/texas/fort-worth/,https://donutshopatlas.com/stats/
+8,Brooklyn,NY,New York,100,https://donutshopatlas.com/new-york/brooklyn/,https://donutshopatlas.com/stats/
+9,San Antonio,TX,Texas,83,https://donutshopatlas.com/texas/san-antonio/,https://donutshopatlas.com/stats/
+10,Las Vegas,NV,Nevada,77,https://donutshopatlas.com/nevada/las-vegas/,https://donutshopatlas.com/stats/
+11,San Diego,CA,California,71,https://donutshopatlas.com/california/san-diego/,https://donutshopatlas.com/stats/
+12,Phoenix,AZ,Arizona,64,https://donutshopatlas.com/arizona/phoenix/,https://donutshopatlas.com/stats/
+13,Austin,TX,Texas,60,https://donutshopatlas.com/texas/austin/,https://donutshopatlas.com/stats/
+14,Boston,MA,Massachusetts,59,https://donutshopatlas.com/massachusetts/boston/,https://donutshopatlas.com/stats/
+15,Long Beach,CA,California,55,https://donutshopatlas.com/california/long-beach/,https://donutshopatlas.com/stats/
+16,Oklahoma City,OK,Oklahoma,50,https://donutshopatlas.com/oklahoma/oklahoma-city/,https://donutshopatlas.com/stats/
+17,Orlando,FL,Florida,50,https://donutshopatlas.com/florida/orlando/,https://donutshopatlas.com/stats/
+18,Sacramento,CA,California,49,https://donutshopatlas.com/california/sacramento/,https://donutshopatlas.com/stats/
+19,Arlington,TX,Texas,48,https://donutshopatlas.com/texas/arlington/,https://donutshopatlas.com/stats/
+20,Tulsa,OK,Oklahoma,48,https://donutshopatlas.com/oklahoma/tulsa/,https://donutshopatlas.com/stats/
+21,Jacksonville,FL,Florida,46,https://donutshopatlas.com/florida/jacksonville/,https://donutshopatlas.com/stats/
+22,Tampa,FL,Florida,45,https://donutshopatlas.com/florida/tampa/,https://donutshopatlas.com/stats/
+23,Fresno,CA,California,43,https://donutshopatlas.com/california/fresno/,https://donutshopatlas.com/stats/
+24,Katy,TX,Texas,40,https://donutshopatlas.com/texas/katy/,https://donutshopatlas.com/stats/
+25,San Francisco,CA,California,40,https://donutshopatlas.com/california/san-francisco/,https://donutshopatlas.com/stats/
+26,Seattle,WA,Washington,40,https://donutshopatlas.com/washington/seattle/,https://donutshopatlas.com/stats/
+27,Atlanta,GA,Georgia,39,https://donutshopatlas.com/georgia/atlanta/,https://donutshopatlas.com/stats/
+28,San Jose,CA,California,39,https://donutshopatlas.com/california/san-jose/,https://donutshopatlas.com/stats/
+29,Bronx,NY,New York,37,https://donutshopatlas.com/new-york/bronx/,https://donutshopatlas.com/stats/
+30,Miami,FL,Florida,37,https://donutshopatlas.com/florida/miami/,https://donutshopatlas.com/stats/
+31,Spring,TX,Texas,37,https://donutshopatlas.com/texas/spring/,https://donutshopatlas.com/stats/
+32,Baton Rouge,LA,Louisiana,35,https://donutshopatlas.com/louisiana/baton-rouge/,https://donutshopatlas.com/stats/
+33,Charlotte,NC,North Carolina,35,https://donutshopatlas.com/north-carolina/charlotte/,https://donutshopatlas.com/stats/
+34,Cincinnati,OH,Ohio,34,https://donutshopatlas.com/ohio/cincinnati/,https://donutshopatlas.com/stats/
+35,Portland,OR,Oregon,34,https://donutshopatlas.com/oregon/portland/,https://donutshopatlas.com/stats/
+36,Denver,CO,Colorado,33,https://donutshopatlas.com/colorado/denver/,https://donutshopatlas.com/stats/
+37,Riverside,CA,California,33,https://donutshopatlas.com/california/riverside/,https://donutshopatlas.com/stats/
+38,Anaheim,CA,California,32,https://donutshopatlas.com/california/anaheim/,https://donutshopatlas.com/stats/
+39,Columbus,OH,Ohio,32,https://donutshopatlas.com/ohio/columbus/,https://donutshopatlas.com/stats/
+40,Santa Ana,CA,California,32,https://donutshopatlas.com/california/santa-ana/,https://donutshopatlas.com/stats/
+41,El Paso,TX,Texas,31,https://donutshopatlas.com/texas/el-paso/,https://donutshopatlas.com/stats/
+42,Frisco,TX,Texas,31,https://donutshopatlas.com/texas/frisco/,https://donutshopatlas.com/stats/
+43,Louisville,KY,Kentucky,31,https://donutshopatlas.com/kentucky/louisville/,https://donutshopatlas.com/stats/
+44,Nashville,TN,Tennessee,31,https://donutshopatlas.com/tennessee/nashville/,https://donutshopatlas.com/stats/
+45,Plano,TX,Texas,30,https://donutshopatlas.com/texas/plano/,https://donutshopatlas.com/stats/
+46,Garland,TX,Texas,29,https://donutshopatlas.com/texas/garland/,https://donutshopatlas.com/stats/
+47,Lubbock,TX,Texas,29,https://donutshopatlas.com/texas/lubbock/,https://donutshopatlas.com/stats/
+48,Worcester,MA,Massachusetts,29,https://donutshopatlas.com/massachusetts/worcester/,https://donutshopatlas.com/stats/
+49,Tyler,TX,Texas,28,https://donutshopatlas.com/texas/tyler/,https://donutshopatlas.com/stats/
+50,Washington,DC,District of Columbia,28,https://donutshopatlas.com/district-of-columbia/washington/,https://donutshopatlas.com/stats/
+51,Wichita,KS,Kansas,28,https://donutshopatlas.com/kansas/wichita/,https://donutshopatlas.com/stats/
+52,Bakersfield,CA,California,27,https://donutshopatlas.com/california/bakersfield/,https://donutshopatlas.com/stats/
+53,Baltimore,MD,Maryland,27,https://donutshopatlas.com/maryland/baltimore/,https://donutshopatlas.com/stats/
+54,Irving,TX,Texas,27,https://donutshopatlas.com/texas/irving/,https://donutshopatlas.com/stats/
+55,Knoxville,TN,Tennessee,26,https://donutshopatlas.com/tennessee/knoxville/,https://donutshopatlas.com/stats/
+56,Indianapolis,IN,Indiana,25,https://donutshopatlas.com/indiana/indianapolis/,https://donutshopatlas.com/stats/
+57,Omaha,NE,Nebraska,25,https://donutshopatlas.com/nebraska/omaha/,https://donutshopatlas.com/stats/
+58,Providence,RI,Rhode Island,25,https://donutshopatlas.com/rhode-island/providence/,https://donutshopatlas.com/stats/
+59,Tucson,AZ,Arizona,25,https://donutshopatlas.com/arizona/tucson/,https://donutshopatlas.com/stats/
+60,Cleveland,OH,Ohio,24,https://donutshopatlas.com/ohio/cleveland/,https://donutshopatlas.com/stats/
+61,Colorado Springs,CO,Colorado,24,https://donutshopatlas.com/colorado/colorado-springs/,https://donutshopatlas.com/stats/
+62,Cypress,TX,Texas,24,https://donutshopatlas.com/texas/cypress/,https://donutshopatlas.com/stats/
+63,Oakland,CA,California,24,https://donutshopatlas.com/california/oakland/,https://donutshopatlas.com/stats/
+64,McKinney,TX,Texas,23,https://donutshopatlas.com/texas/mckinney/,https://donutshopatlas.com/stats/
+65,Newark,NJ,New Jersey,23,https://donutshopatlas.com/new-jersey/newark/,https://donutshopatlas.com/stats/
+66,Rochester,NY,New York,23,https://donutshopatlas.com/new-york/rochester/,https://donutshopatlas.com/stats/
+67,West Palm Beach,FL,Florida,23,https://donutshopatlas.com/florida/west-palm-beach/,https://donutshopatlas.com/stats/
+68,Albuquerque,NM,New Mexico,22,https://donutshopatlas.com/new-mexico/albuquerque/,https://donutshopatlas.com/stats/
+69,Baytown,TX,Texas,22,https://donutshopatlas.com/texas/baytown/,https://donutshopatlas.com/stats/
+70,Pittsburgh,PA,Pennsylvania,22,https://donutshopatlas.com/pennsylvania/pittsburgh/,https://donutshopatlas.com/stats/
+71,Shreveport,LA,Louisiana,22,https://donutshopatlas.com/louisiana/shreveport/,https://donutshopatlas.com/stats/
+72,Conroe,TX,Texas,21,https://donutshopatlas.com/texas/conroe/,https://donutshopatlas.com/stats/
+73,Humble,TX,Texas,21,https://donutshopatlas.com/texas/humble/,https://donutshopatlas.com/stats/
+74,Huntington Beach,CA,California,21,https://donutshopatlas.com/california/huntington-beach/,https://donutshopatlas.com/stats/
+75,Lewisville,TX,Texas,21,https://donutshopatlas.com/texas/lewisville/,https://donutshopatlas.com/stats/
+76,Pearland,TX,Texas,21,https://donutshopatlas.com/texas/pearland/,https://donutshopatlas.com/stats/
+77,Richmond,VA,Virginia,21,https://donutshopatlas.com/virginia/richmond/,https://donutshopatlas.com/stats/
+78,Sarasota,FL,Florida,21,https://donutshopatlas.com/florida/sarasota/,https://donutshopatlas.com/stats/
+79,Virginia Beach,VA,Virginia,21,https://donutshopatlas.com/virginia/virginia-beach/,https://donutshopatlas.com/stats/
+80,Beaumont,TX,Texas,20,https://donutshopatlas.com/texas/beaumont/,https://donutshopatlas.com/stats/
+81,Longview,TX,Texas,20,https://donutshopatlas.com/texas/longview/,https://donutshopatlas.com/stats/
+82,Mesa,AZ,Arizona,20,https://donutshopatlas.com/arizona/mesa/,https://donutshopatlas.com/stats/
+83,New Bedford,MA,Massachusetts,20,https://donutshopatlas.com/massachusetts/new-bedford/,https://donutshopatlas.com/stats/
+84,Pensacola,FL,Florida,20,https://donutshopatlas.com/florida/pensacola/,https://donutshopatlas.com/stats/
+85,San Bernardino,CA,California,20,https://donutshopatlas.com/california/san-bernardino/,https://donutshopatlas.com/stats/
+86,St Petersburg,FL,Florida,20,https://donutshopatlas.com/florida/st-petersburg/,https://donutshopatlas.com/stats/
+87,Tallahassee,FL,Florida,20,https://donutshopatlas.com/florida/tallahassee/,https://donutshopatlas.com/stats/
+88,Carrollton,TX,Texas,19,https://donutshopatlas.com/texas/carrollton/,https://donutshopatlas.com/stats/
+89,Chandler,AZ,Arizona,19,https://donutshopatlas.com/arizona/chandler/,https://donutshopatlas.com/stats/
+90,Grand Prairie,TX,Texas,19,https://donutshopatlas.com/texas/grand-prairie/,https://donutshopatlas.com/stats/
+91,Lake Charles,LA,Louisiana,19,https://donutshopatlas.com/louisiana/lake-charles/,https://donutshopatlas.com/stats/
+92,Ontario,CA,California,19,https://donutshopatlas.com/california/ontario/,https://donutshopatlas.com/stats/
+93,St Louis,MO,Missouri,19,https://donutshopatlas.com/missouri/st-louis/,https://donutshopatlas.com/stats/
+94,Stockton,CA,California,19,https://donutshopatlas.com/california/stockton/,https://donutshopatlas.com/stats/
+95,El Monte,CA,California,18,https://donutshopatlas.com/california/el-monte/,https://donutshopatlas.com/stats/
+96,Lowell,MA,Massachusetts,18,https://donutshopatlas.com/massachusetts/lowell/,https://donutshopatlas.com/stats/
+97,Mesquite,TX,Texas,18,https://donutshopatlas.com/texas/mesquite/,https://donutshopatlas.com/stats/
+98,Myrtle Beach,SC,South Carolina,18,https://donutshopatlas.com/south-carolina/myrtle-beach/,https://donutshopatlas.com/stats/
+99,Ocean City,MD,Maryland,18,https://donutshopatlas.com/maryland/ocean-city/,https://donutshopatlas.com/stats/
+100,Syracuse,NY,New York,18,https://donutshopatlas.com/new-york/syracuse/,https://donutshopatlas.com/stats/
+101,Denton,TX,Texas,17,https://donutshopatlas.com/texas/denton/,https://donutshopatlas.com/stats/
+102,Garden Grove,CA,California,17,https://donutshopatlas.com/california/garden-grove/,https://donutshopatlas.com/stats/
+103,Killeen,TX,Texas,17,https://donutshopatlas.com/texas/killeen/,https://donutshopatlas.com/stats/
+104,League City,TX,Texas,17,https://donutshopatlas.com/texas/league-city/,https://donutshopatlas.com/stats/
+105,Midland,TX,Texas,17,https://donutshopatlas.com/texas/midland/,https://donutshopatlas.com/stats/
+106,Springfield,MO,Missouri,17,https://donutshopatlas.com/missouri/springfield/,https://donutshopatlas.com/stats/
+107,Tempe,AZ,Arizona,17,https://donutshopatlas.com/arizona/tempe/,https://donutshopatlas.com/stats/
+108,Tomball,TX,Texas,17,https://donutshopatlas.com/texas/tomball/,https://donutshopatlas.com/stats/
+109,Warwick,RI,Rhode Island,17,https://donutshopatlas.com/rhode-island/warwick/,https://donutshopatlas.com/stats/
+110,Alexandria,VA,Virginia,16,https://donutshopatlas.com/virginia/alexandria/,https://donutshopatlas.com/stats/
+111,Amarillo,TX,Texas,16,https://donutshopatlas.com/texas/amarillo/,https://donutshopatlas.com/stats/
+112,Compton,CA,California,16,https://donutshopatlas.com/california/compton/,https://donutshopatlas.com/stats/
+113,Corona,CA,California,16,https://donutshopatlas.com/california/corona/,https://donutshopatlas.com/stats/
+114,Fayetteville,NC,North Carolina,16,https://donutshopatlas.com/north-carolina/fayetteville/,https://donutshopatlas.com/stats/
+115,Fort Myers,FL,Florida,16,https://donutshopatlas.com/florida/fort-myers/,https://donutshopatlas.com/stats/
+116,Fredericksburg,VA,Virginia,16,https://donutshopatlas.com/virginia/fredericksburg/,https://donutshopatlas.com/stats/
+117,Kansas City,MO,Missouri,16,https://donutshopatlas.com/missouri/kansas-city/,https://donutshopatlas.com/stats/
+118,Little Rock,AR,Arkansas,16,https://donutshopatlas.com/arkansas/little-rock/,https://donutshopatlas.com/stats/
+119,Marietta,GA,Georgia,16,https://donutshopatlas.com/georgia/marietta/,https://donutshopatlas.com/stats/
+120,Memphis,TN,Tennessee,16,https://donutshopatlas.com/tennessee/memphis/,https://donutshopatlas.com/stats/
+121,Nashua,NH,New Hampshire,16,https://donutshopatlas.com/new-hampshire/nashua/,https://donutshopatlas.com/stats/
+122,New Orleans,LA,Louisiana,16,https://donutshopatlas.com/louisiana/new-orleans/,https://donutshopatlas.com/stats/
+123,Odessa,TX,Texas,16,https://donutshopatlas.com/texas/odessa/,https://donutshopatlas.com/stats/
+124,Orange,CA,California,16,https://donutshopatlas.com/california/orange/,https://donutshopatlas.com/stats/
+125,Pasadena,CA,California,16,https://donutshopatlas.com/california/pasadena/,https://donutshopatlas.com/stats/
+126,Pasadena,TX,Texas,16,https://donutshopatlas.com/texas/pasadena/,https://donutshopatlas.com/stats/
+127,Raleigh,NC,North Carolina,16,https://donutshopatlas.com/north-carolina/raleigh/,https://donutshopatlas.com/stats/
+128,Staten Island,NY,New York,16,https://donutshopatlas.com/new-york/staten-island/,https://donutshopatlas.com/stats/
+129,Whittier,CA,California,16,https://donutshopatlas.com/california/whittier/,https://donutshopatlas.com/stats/
+130,Allen,TX,Texas,15,https://donutshopatlas.com/texas/allen/,https://donutshopatlas.com/stats/
+131,Aurora,CO,Colorado,15,https://donutshopatlas.com/colorado/aurora/,https://donutshopatlas.com/stats/
+132,Buffalo,NY,New York,15,https://donutshopatlas.com/new-york/buffalo/,https://donutshopatlas.com/stats/
+133,Clearwater,FL,Florida,15,https://donutshopatlas.com/florida/clearwater/,https://donutshopatlas.com/stats/
+134,Corpus Christi,TX,Texas,15,https://donutshopatlas.com/texas/corpus-christi/,https://donutshopatlas.com/stats/
+135,Edmond,OK,Oklahoma,15,https://donutshopatlas.com/oklahoma/edmond/,https://donutshopatlas.com/stats/
+136,Fontana,CA,California,15,https://donutshopatlas.com/california/fontana/,https://donutshopatlas.com/stats/
+137,Fort Lauderdale,FL,Florida,15,https://donutshopatlas.com/florida/fort-lauderdale/,https://donutshopatlas.com/stats/
+138,Fort Wayne,IN,Indiana,15,https://donutshopatlas.com/indiana/fort-wayne/,https://donutshopatlas.com/stats/
+139,Milwaukee,WI,Wisconsin,15,https://donutshopatlas.com/wisconsin/milwaukee/,https://donutshopatlas.com/stats/
+140,Modesto,CA,California,15,https://donutshopatlas.com/california/modesto/,https://donutshopatlas.com/stats/
+141,Moreno Valley,CA,California,15,https://donutshopatlas.com/california/moreno-valley/,https://donutshopatlas.com/stats/
+142,Naples,FL,Florida,15,https://donutshopatlas.com/florida/naples/,https://donutshopatlas.com/stats/
+143,Oceanside,CA,California,15,https://donutshopatlas.com/california/oceanside/,https://donutshopatlas.com/stats/
+144,Oxnard,CA,California,15,https://donutshopatlas.com/california/oxnard/,https://donutshopatlas.com/stats/
+145,Pomona,CA,California,15,https://donutshopatlas.com/california/pomona/,https://donutshopatlas.com/stats/
+146,Rancho Cucamonga,CA,California,15,https://donutshopatlas.com/california/rancho-cucamonga/,https://donutshopatlas.com/stats/
+147,Richardson,TX,Texas,15,https://donutshopatlas.com/texas/richardson/,https://donutshopatlas.com/stats/
+148,Round Rock,TX,Texas,15,https://donutshopatlas.com/texas/round-rock/,https://donutshopatlas.com/stats/
+149,Abilene,TX,Texas,14,https://donutshopatlas.com/texas/abilene/,https://donutshopatlas.com/stats/
+150,Allentown,PA,Pennsylvania,14,https://donutshopatlas.com/pennsylvania/allentown/,https://donutshopatlas.com/stats/
+151,Birmingham,AL,Alabama,14,https://donutshopatlas.com/alabama/birmingham/,https://donutshopatlas.com/stats/
+152,Broken Arrow,OK,Oklahoma,14,https://donutshopatlas.com/oklahoma/broken-arrow/,https://donutshopatlas.com/stats/
+153,Fall River,MA,Massachusetts,14,https://donutshopatlas.com/massachusetts/fall-river/,https://donutshopatlas.com/stats/
+154,Flower Mound,TX,Texas,14,https://donutshopatlas.com/texas/flower-mound/,https://donutshopatlas.com/stats/
+155,Fort Pierce,FL,Florida,14,https://donutshopatlas.com/florida/fort-pierce/,https://donutshopatlas.com/stats/
+156,Fullerton,CA,California,14,https://donutshopatlas.com/california/fullerton/,https://donutshopatlas.com/stats/
+157,Gainesville,FL,Florida,14,https://donutshopatlas.com/florida/gainesville/,https://donutshopatlas.com/stats/
+158,Gardena,CA,California,14,https://donutshopatlas.com/california/gardena/,https://donutshopatlas.com/stats/
+159,Jersey City,NJ,New Jersey,14,https://donutshopatlas.com/new-jersey/jersey-city/,https://donutshopatlas.com/stats/
+160,Kissimmee,FL,Florida,14,https://donutshopatlas.com/florida/kissimmee/,https://donutshopatlas.com/stats/
+161,Manchester,NH,New Hampshire,14,https://donutshopatlas.com/new-hampshire/manchester/,https://donutshopatlas.com/stats/
+162,Sugar Land,TX,Texas,14,https://donutshopatlas.com/texas/sugar-land/,https://donutshopatlas.com/stats/
+163,Tacoma,WA,Washington,14,https://donutshopatlas.com/washington/tacoma/,https://donutshopatlas.com/stats/
+164,Trenton,NJ,New Jersey,14,https://donutshopatlas.com/new-jersey/trenton/,https://donutshopatlas.com/stats/
+165,Wichita Falls,TX,Texas,14,https://donutshopatlas.com/texas/wichita-falls/,https://donutshopatlas.com/stats/
+166,Winston-Salem,NC,North Carolina,14,https://donutshopatlas.com/north-carolina/winston-salem/,https://donutshopatlas.com/stats/
+167,Attleboro,MA,Massachusetts,13,https://donutshopatlas.com/massachusetts/attleboro/,https://donutshopatlas.com/stats/
+168,Bellflower,CA,California,13,https://donutshopatlas.com/california/bellflower/,https://donutshopatlas.com/stats/
+169,Boca Raton,FL,Florida,13,https://donutshopatlas.com/florida/boca-raton/,https://donutshopatlas.com/stats/
+170,Carson,CA,California,13,https://donutshopatlas.com/california/carson/,https://donutshopatlas.com/stats/
+171,Chula Vista,CA,California,13,https://donutshopatlas.com/california/chula-vista/,https://donutshopatlas.com/stats/
+172,Clifton,NJ,New Jersey,13,https://donutshopatlas.com/new-jersey/clifton/,https://donutshopatlas.com/stats/
+173,Hayward,CA,California,13,https://donutshopatlas.com/california/hayward/,https://donutshopatlas.com/stats/
+174,Huntington Park,CA,California,13,https://donutshopatlas.com/california/huntington-park/,https://donutshopatlas.com/stats/
+175,Lancaster,CA,California,13,https://donutshopatlas.com/california/lancaster/,https://donutshopatlas.com/stats/
+176,Mansfield,TX,Texas,13,https://donutshopatlas.com/texas/mansfield/,https://donutshopatlas.com/stats/
+177,Missouri City,TX,Texas,13,https://donutshopatlas.com/texas/missouri-city/,https://donutshopatlas.com/stats/
+178,Mobile,AL,Alabama,13,https://donutshopatlas.com/alabama/mobile/,https://donutshopatlas.com/stats/
+179,Norwalk,CA,California,13,https://donutshopatlas.com/california/norwalk/,https://donutshopatlas.com/stats/
+180,San Angelo,TX,Texas,13,https://donutshopatlas.com/texas/san-angelo/,https://donutshopatlas.com/stats/
+181,Springfield,MA,Massachusetts,13,https://donutshopatlas.com/massachusetts/springfield/,https://donutshopatlas.com/stats/
+182,St Augustine,FL,Florida,13,https://donutshopatlas.com/florida/st-augustine/,https://donutshopatlas.com/stats/
+183,Taunton,MA,Massachusetts,13,https://donutshopatlas.com/massachusetts/taunton/,https://donutshopatlas.com/stats/
+184,Visalia,CA,California,13,https://donutshopatlas.com/california/visalia/,https://donutshopatlas.com/stats/
+185,Albany,NY,New York,12,https://donutshopatlas.com/new-york/albany/,https://donutshopatlas.com/stats/
+186,Arlington,VA,Virginia,12,https://donutshopatlas.com/virginia/arlington/,https://donutshopatlas.com/stats/
+187,Bedford,TX,Texas,12,https://donutshopatlas.com/texas/bedford/,https://donutshopatlas.com/stats/
+188,Bossier City,LA,Louisiana,12,https://donutshopatlas.com/louisiana/bossier-city/,https://donutshopatlas.com/stats/
+189,Bradenton,FL,Florida,12,https://donutshopatlas.com/florida/bradenton/,https://donutshopatlas.com/stats/
+190,Brockton,MA,Massachusetts,12,https://donutshopatlas.com/massachusetts/brockton/,https://donutshopatlas.com/stats/
+191,Chesapeake,VA,Virginia,12,https://donutshopatlas.com/virginia/chesapeake/,https://donutshopatlas.com/stats/
+192,Clarksville,TN,Tennessee,12,https://donutshopatlas.com/tennessee/clarksville/,https://donutshopatlas.com/stats/
+193,Costa Mesa,CA,California,12,https://donutshopatlas.com/california/costa-mesa/,https://donutshopatlas.com/stats/
+194,Cranston,RI,Rhode Island,12,https://donutshopatlas.com/rhode-island/cranston/,https://donutshopatlas.com/stats/
+195,Evansville,IN,Indiana,12,https://donutshopatlas.com/indiana/evansville/,https://donutshopatlas.com/stats/
+196,Glendale,AZ,Arizona,12,https://donutshopatlas.com/arizona/glendale/,https://donutshopatlas.com/stats/
+197,Grapevine,TX,Texas,12,https://donutshopatlas.com/texas/grapevine/,https://donutshopatlas.com/stats/
+198,Hemet,CA,California,12,https://donutshopatlas.com/california/hemet/,https://donutshopatlas.com/stats/
+199,Honolulu,HI,Hawaii,12,https://donutshopatlas.com/hawaii/honolulu/,https://donutshopatlas.com/stats/
+200,Moore,OK,Oklahoma,12,https://donutshopatlas.com/oklahoma/moore/,https://donutshopatlas.com/stats/
+201,Newark,DE,Delaware,12,https://donutshopatlas.com/delaware/newark/,https://donutshopatlas.com/stats/
+202,Norman,OK,Oklahoma,12,https://donutshopatlas.com/oklahoma/norman/,https://donutshopatlas.com/stats/
+203,Port St Lucie,FL,Florida,12,https://donutshopatlas.com/florida/port-st-lucie/,https://donutshopatlas.com/stats/
+204,Quincy,MA,Massachusetts,12,https://donutshopatlas.com/massachusetts/quincy/,https://donutshopatlas.com/stats/
+205,Richmond,TX,Texas,12,https://donutshopatlas.com/texas/richmond/,https://donutshopatlas.com/stats/
+206,Scottsdale,AZ,Arizona,12,https://donutshopatlas.com/arizona/scottsdale/,https://donutshopatlas.com/stats/
+207,Somerville,MA,Massachusetts,12,https://donutshopatlas.com/massachusetts/somerville/,https://donutshopatlas.com/stats/
+208,Ventura,CA,California,12,https://donutshopatlas.com/california/ventura/,https://donutshopatlas.com/stats/
+209,Cape Coral,FL,Florida,11,https://donutshopatlas.com/florida/cape-coral/,https://donutshopatlas.com/stats/
+210,Chattanooga,TN,Tennessee,11,https://donutshopatlas.com/tennessee/chattanooga/,https://donutshopatlas.com/stats/
+211,Chino,CA,California,11,https://donutshopatlas.com/california/chino/,https://donutshopatlas.com/stats/
+212,Clovis,CA,California,11,https://donutshopatlas.com/california/clovis/,https://donutshopatlas.com/stats/
+213,Columbia,SC,South Carolina,11,https://donutshopatlas.com/south-carolina/columbia/,https://donutshopatlas.com/stats/
+214,Dayton,OH,Ohio,11,https://donutshopatlas.com/ohio/dayton/,https://donutshopatlas.com/stats/
+215,Detroit,MI,Michigan,11,https://donutshopatlas.com/michigan/detroit/,https://donutshopatlas.com/stats/
+216,Downey,CA,California,11,https://donutshopatlas.com/california/downey/,https://donutshopatlas.com/stats/
+217,Edison,NJ,New Jersey,11,https://donutshopatlas.com/new-jersey/edison/,https://donutshopatlas.com/stats/
+218,Haltom City,TX,Texas,11,https://donutshopatlas.com/texas/haltom-city/,https://donutshopatlas.com/stats/
+219,Huntsville,AL,Alabama,11,https://donutshopatlas.com/alabama/huntsville/,https://donutshopatlas.com/stats/
+220,Inglewood,CA,California,11,https://donutshopatlas.com/california/inglewood/,https://donutshopatlas.com/stats/
+221,Jamaica,NY,New York,11,https://donutshopatlas.com/new-york/jamaica/,https://donutshopatlas.com/stats/
+222,La Porte,TX,Texas,11,https://donutshopatlas.com/texas/la-porte/,https://donutshopatlas.com/stats/
+223,Lafayette,LA,Louisiana,11,https://donutshopatlas.com/louisiana/lafayette/,https://donutshopatlas.com/stats/
+224,Lexington,KY,Kentucky,11,https://donutshopatlas.com/kentucky/lexington/,https://donutshopatlas.com/stats/
+225,Minneapolis,MN,Minnesota,11,https://donutshopatlas.com/minnesota/minneapolis/,https://donutshopatlas.com/stats/
+226,Murfreesboro,TN,Tennessee,11,https://donutshopatlas.com/tennessee/murfreesboro/,https://donutshopatlas.com/stats/
+227,New Haven,CT,Connecticut,11,https://donutshopatlas.com/connecticut/new-haven/,https://donutshopatlas.com/stats/
+228,Paramus,NJ,New Jersey,11,https://donutshopatlas.com/new-jersey/paramus/,https://donutshopatlas.com/stats/
+229,Pflugerville,TX,Texas,11,https://donutshopatlas.com/texas/pflugerville/,https://donutshopatlas.com/stats/
+230,Plymouth,MA,Massachusetts,11,https://donutshopatlas.com/massachusetts/plymouth/,https://donutshopatlas.com/stats/
+231,Redlands,CA,California,11,https://donutshopatlas.com/california/redlands/,https://donutshopatlas.com/stats/
+232,Rockwall,TX,Texas,11,https://donutshopatlas.com/texas/rockwall/,https://donutshopatlas.com/stats/
+233,Santa Clarita,CA,California,11,https://donutshopatlas.com/california/santa-clarita/,https://donutshopatlas.com/stats/
+234,Saugus,MA,Massachusetts,11,https://donutshopatlas.com/massachusetts/saugus/,https://donutshopatlas.com/stats/
+235,Sulphur,LA,Louisiana,11,https://donutshopatlas.com/louisiana/sulphur/,https://donutshopatlas.com/stats/
+236,Toms River,NJ,New Jersey,11,https://donutshopatlas.com/new-jersey/toms-river/,https://donutshopatlas.com/stats/
+237,Torrance,CA,California,11,https://donutshopatlas.com/california/torrance/,https://donutshopatlas.com/stats/
+238,Vancouver,WA,Washington,11,https://donutshopatlas.com/washington/vancouver/,https://donutshopatlas.com/stats/
+239,Waco,TX,Texas,11,https://donutshopatlas.com/texas/waco/,https://donutshopatlas.com/stats/
+240,Wilmington,NC,North Carolina,11,https://donutshopatlas.com/north-carolina/wilmington/,https://donutshopatlas.com/stats/
+241,Boise,ID,Idaho,10,https://donutshopatlas.com/idaho/boise/,https://donutshopatlas.com/stats/
+242,Bryan,TX,Texas,10,https://donutshopatlas.com/texas/bryan/,https://donutshopatlas.com/stats/
+243,Burbank,CA,California,10,https://donutshopatlas.com/california/burbank/,https://donutshopatlas.com/stats/
+244,Cambridge,MA,Massachusetts,10,https://donutshopatlas.com/massachusetts/cambridge/,https://donutshopatlas.com/stats/
+245,Daytona Beach,FL,Florida,10,https://donutshopatlas.com/florida/daytona-beach/,https://donutshopatlas.com/stats/
+246,Durham,NC,North Carolina,10,https://donutshopatlas.com/north-carolina/durham/,https://donutshopatlas.com/stats/
+247,Fayetteville,AR,Arkansas,10,https://donutshopatlas.com/arkansas/fayetteville/,https://donutshopatlas.com/stats/
+248,Flushing,NY,New York,10,https://donutshopatlas.com/new-york/flushing/,https://donutshopatlas.com/stats/
+249,Fort Smith,AR,Arkansas,10,https://donutshopatlas.com/arkansas/fort-smith/,https://donutshopatlas.com/stats/
+250,Frederick,MD,Maryland,10,https://donutshopatlas.com/maryland/frederick/,https://donutshopatlas.com/stats/

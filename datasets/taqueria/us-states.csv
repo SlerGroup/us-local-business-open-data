@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,8595,31290831,27.47,52.4,4.9,https://taqueriaatlas.com/stats/
+CA,California,7495,39431263,19.01,59.1,6.7,https://taqueriaatlas.com/stats/
+FL,Florida,2127,23372215,9.1,61.2,6.9,https://taqueriaatlas.com/stats/
+IL,Illinois,1512,12710158,11.9,64.0,5.8,https://taqueriaatlas.com/stats/
+NY,New York,1365,19867248,6.87,68.5,6.5,https://taqueriaatlas.com/stats/
+GA,Georgia,1109,11180878,9.92,65.4,6.5,https://taqueriaatlas.com/stats/
+AZ,Arizona,1082,7582384,14.27,62.7,5.8,https://taqueriaatlas.com/stats/
+WA,Washington,1075,7958180,13.51,65.2,6.9,https://taqueriaatlas.com/stats/
+NC,North Carolina,1054,11046024,9.54,56.1,6.7,https://taqueriaatlas.com/stats/
+OH,Ohio,940,11883304,7.91,74.6,5.7,https://taqueriaatlas.com/stats/
+CO,Colorado,927,5957493,15.56,60.4,6.6,https://taqueriaatlas.com/stats/
+TN,Tennessee,809,7227750,11.19,63.2,6.1,https://taqueriaatlas.com/stats/
+OR,Oregon,796,4272371,18.63,59.8,7.3,https://taqueriaatlas.com/stats/
+MI,Michigan,793,10140459,7.82,76.4,7.2,https://taqueriaatlas.com/stats/
+OK,Oklahoma,755,4095393,18.44,62.0,7.3,https://taqueriaatlas.com/stats/
+IN,Indiana,683,6924275,9.86,63.5,6.1,https://taqueriaatlas.com/stats/
+VA,Virginia,615,8811195,6.98,76.1,7.3,https://taqueriaatlas.com/stats/
+PA,Pennsylvania,594,13078751,4.54,72.1,4.4,https://taqueriaatlas.com/stats/
+NV,Nevada,588,3267467,18.0,66.3,4.4,https://taqueriaatlas.com/stats/
+MO,Missouri,583,6245466,9.33,76.8,7.7,https://taqueriaatlas.com/stats/
+NJ,New Jersey,512,9500851,5.39,74.0,7.4,https://taqueriaatlas.com/stats/
+WI,Wisconsin,507,5960975,8.51,68.4,6.3,https://taqueriaatlas.com/stats/
+AL,Alabama,490,5157699,9.5,67.1,7.6,https://taqueriaatlas.com/stats/
+MN,Minnesota,453,5793151,7.82,70.9,7.7,https://taqueriaatlas.com/stats/
+SC,South Carolina,451,5478831,8.23,62.3,7.8,https://taqueriaatlas.com/stats/
+LA,Louisiana,435,4597740,9.46,62.3,5.7,https://taqueriaatlas.com/stats/
+AR,Arkansas,433,3088354,14.02,57.5,5.5,https://taqueriaatlas.com/stats/
+KY,Kentucky,431,4588372,9.39,68.2,5.8,https://taqueriaatlas.com/stats/
+KS,Kansas,427,2970606,14.37,64.9,6.1,https://taqueriaatlas.com/stats/
+UT,Utah,422,3503613,12.04,67.8,8.8,https://taqueriaatlas.com/stats/
+MD,Maryland,340,6263220,5.43,71.5,5.6,https://taqueriaatlas.com/stats/
+MA,Massachusetts,320,7136171,4.48,83.4,6.6,https://taqueriaatlas.com/stats/
+NM,New Mexico,312,2130256,14.65,55.8,5.8,https://taqueriaatlas.com/stats/
+IA,Iowa,304,3241488,9.38,67.4,4.9,https://taqueriaatlas.com/stats/
+ID,Idaho,267,2001619,13.34,59.9,8.2,https://taqueriaatlas.com/stats/
+NE,Nebraska,258,2005465,12.86,64.3,4.7,https://taqueriaatlas.com/stats/
+MS,Mississippi,217,2943045,7.37,62.2,7.4,https://taqueriaatlas.com/stats/
+CT,Connecticut,206,3675069,5.61,69.9,4.9,https://taqueriaatlas.com/stats/
+MT,Montana,145,1137233,12.75,77.2,4.1,https://taqueriaatlas.com/stats/
+HI,Hawaii,142,1446146,9.82,70.4,4.9,https://taqueriaatlas.com/stats/
+WV,West Virginia,113,1769979,6.38,82.3,3.5,https://taqueriaatlas.com/stats/
+SD,South Dakota,91,924669,9.84,81.3,8.8,https://taqueriaatlas.com/stats/
+DE,Delaware,86,1051917,8.18,64.0,11.6,https://taqueriaatlas.com/stats/
+RI,Rhode Island,79,1112308,7.1,73.4,6.3,https://taqueriaatlas.com/stats/
+WY,Wyoming,78,587618,13.27,79.5,10.3,https://taqueriaatlas.com/stats/
+ND,North Dakota,77,796568,9.67,80.5,11.7,https://taqueriaatlas.com/stats/
+DC,District of Columbia,72,702250,10.25,76.4,6.9,https://taqueriaatlas.com/stats/
+AK,Alaska,60,740133,8.11,71.7,0.0,https://taqueriaatlas.com/stats/
+NH,New Hampshire,53,1409032,3.76,69.8,7.5,https://taqueriaatlas.com/stats/
+ME,Maine,45,1405012,3.2,73.3,2.2,https://taqueriaatlas.com/stats/
+VT,Vermont,26,648493,4.01,69.2,3.8,https://taqueriaatlas.com/stats/

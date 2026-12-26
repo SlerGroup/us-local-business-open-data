@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,4071,39431263,10.32,73.4,2.0,https://eyedoctoratlas.com/stats/
+TX,Texas,3330,31290831,10.64,77.5,1.2,https://eyedoctoratlas.com/stats/
+FL,Florida,2574,23372215,11.01,74.9,1.5,https://eyedoctoratlas.com/stats/
+NY,New York,2350,19867248,11.83,72.2,0.9,https://eyedoctoratlas.com/stats/
+PA,Pennsylvania,1605,13078751,12.27,78.3,1.2,https://eyedoctoratlas.com/stats/
+IL,Illinois,1489,12710158,11.72,78.0,2.2,https://eyedoctoratlas.com/stats/
+OH,Ohio,1341,11883304,11.28,75.7,1.3,https://eyedoctoratlas.com/stats/
+MI,Michigan,1139,10140459,11.23,81.9,1.1,https://eyedoctoratlas.com/stats/
+NJ,New Jersey,1110,9500851,11.68,77.0,1.8,https://eyedoctoratlas.com/stats/
+GA,Georgia,989,11180878,8.85,76.2,1.4,https://eyedoctoratlas.com/stats/
+NC,North Carolina,967,11046024,8.75,79.4,2.0,https://eyedoctoratlas.com/stats/
+VA,Virginia,963,8811195,10.93,77.8,1.8,https://eyedoctoratlas.com/stats/
+IN,Indiana,786,6924275,11.35,79.4,2.3,https://eyedoctoratlas.com/stats/
+WA,Washington,780,7958180,9.8,82.8,2.2,https://eyedoctoratlas.com/stats/
+TN,Tennessee,735,7227750,10.17,76.2,2.0,https://eyedoctoratlas.com/stats/
+MA,Massachusetts,713,7136171,9.99,73.1,1.1,https://eyedoctoratlas.com/stats/
+AZ,Arizona,681,7582384,8.98,83.0,1.6,https://eyedoctoratlas.com/stats/
+MO,Missouri,664,6245466,10.63,83.4,2.0,https://eyedoctoratlas.com/stats/
+CO,Colorado,653,5957493,10.96,82.4,1.1,https://eyedoctoratlas.com/stats/
+MD,Maryland,651,6263220,10.39,78.6,1.4,https://eyedoctoratlas.com/stats/
+MN,Minnesota,618,5793151,10.67,80.4,1.6,https://eyedoctoratlas.com/stats/
+WI,Wisconsin,552,5960975,9.26,83.5,2.0,https://eyedoctoratlas.com/stats/
+SC,South Carolina,538,5478831,9.82,76.8,1.7,https://eyedoctoratlas.com/stats/
+AL,Alabama,528,5157699,10.24,72.3,1.1,https://eyedoctoratlas.com/stats/
+CT,Connecticut,468,3675069,12.73,77.1,2.1,https://eyedoctoratlas.com/stats/
+KY,Kentucky,461,4588372,10.05,72.9,2.0,https://eyedoctoratlas.com/stats/
+OK,Oklahoma,440,4095393,10.74,73.2,1.1,https://eyedoctoratlas.com/stats/
+OR,Oregon,435,4272371,10.18,82.3,3.2,https://eyedoctoratlas.com/stats/
+KS,Kansas,412,2970606,13.87,75.7,2.4,https://eyedoctoratlas.com/stats/
+LA,Louisiana,404,4597740,8.79,72.8,3.2,https://eyedoctoratlas.com/stats/
+IA,Iowa,367,3241488,11.32,76.6,1.1,https://eyedoctoratlas.com/stats/
+NV,Nevada,325,3267467,9.95,72.3,1.8,https://eyedoctoratlas.com/stats/
+AR,Arkansas,321,3088354,10.39,76.9,0.3,https://eyedoctoratlas.com/stats/
+MS,Mississippi,311,2943045,10.57,69.8,0.3,https://eyedoctoratlas.com/stats/
+UT,Utah,307,3503613,8.76,80.8,1.0,https://eyedoctoratlas.com/stats/
+NE,Nebraska,245,2005465,12.22,87.3,3.3,https://eyedoctoratlas.com/stats/
+ID,Idaho,216,2001619,10.79,79.6,3.7,https://eyedoctoratlas.com/stats/
+WV,West Virginia,195,1769979,11.02,59.5,2.6,https://eyedoctoratlas.com/stats/
+ME,Maine,146,1405012,10.39,78.8,2.7,https://eyedoctoratlas.com/stats/
+HI,Hawaii,145,1446146,10.03,71.7,1.4,https://eyedoctoratlas.com/stats/
+NM,New Mexico,145,2130256,6.81,73.1,0.7,https://eyedoctoratlas.com/stats/
+NH,New Hampshire,143,1409032,10.15,79.0,2.1,https://eyedoctoratlas.com/stats/
+RI,Rhode Island,121,1112308,10.88,83.5,0.8,https://eyedoctoratlas.com/stats/
+SD,South Dakota,118,924669,12.76,81.4,0.8,https://eyedoctoratlas.com/stats/
+MT,Montana,114,1137233,10.02,72.8,1.8,https://eyedoctoratlas.com/stats/
+ND,North Dakota,104,796568,13.06,87.5,4.8,https://eyedoctoratlas.com/stats/
+DE,Delaware,94,1051917,8.94,81.9,2.1,https://eyedoctoratlas.com/stats/
+WY,Wyoming,81,587618,13.78,82.7,2.5,https://eyedoctoratlas.com/stats/
+AK,Alaska,71,740133,9.59,77.5,5.6,https://eyedoctoratlas.com/stats/
+VT,Vermont,56,648493,8.64,66.1,0.0,https://eyedoctoratlas.com/stats/
+DC,District of Columbia,52,702250,7.4,71.2,0.0,https://eyedoctoratlas.com/stats/

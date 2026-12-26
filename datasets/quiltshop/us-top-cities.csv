@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,701,https://quiltshopatlas.com/new-york/new-york/,https://quiltshopatlas.com/stats/
+2,Los Angeles,CA,California,691,https://quiltshopatlas.com/california/los-angeles/,https://quiltshopatlas.com/stats/
+3,Houston,TX,Texas,444,https://quiltshopatlas.com/texas/houston/,https://quiltshopatlas.com/stats/
+4,Chicago,IL,Illinois,284,https://quiltshopatlas.com/illinois/chicago/,https://quiltshopatlas.com/stats/
+5,Miami,FL,Florida,256,https://quiltshopatlas.com/florida/miami/,https://quiltshopatlas.com/stats/
+6,Dallas,TX,Texas,218,https://quiltshopatlas.com/texas/dallas/,https://quiltshopatlas.com/stats/
+7,Las Vegas,NV,Nevada,201,https://quiltshopatlas.com/nevada/las-vegas/,https://quiltshopatlas.com/stats/
+8,Phoenix,AZ,Arizona,190,https://quiltshopatlas.com/arizona/phoenix/,https://quiltshopatlas.com/stats/
+9,San Antonio,TX,Texas,187,https://quiltshopatlas.com/texas/san-antonio/,https://quiltshopatlas.com/stats/
+10,Brooklyn,NY,New York,175,https://quiltshopatlas.com/new-york/brooklyn/,https://quiltshopatlas.com/stats/
+11,San Diego,CA,California,175,https://quiltshopatlas.com/california/san-diego/,https://quiltshopatlas.com/stats/
+12,Austin,TX,Texas,159,https://quiltshopatlas.com/texas/austin/,https://quiltshopatlas.com/stats/
+13,Atlanta,GA,Georgia,150,https://quiltshopatlas.com/georgia/atlanta/,https://quiltshopatlas.com/stats/
+14,Orlando,FL,Florida,131,https://quiltshopatlas.com/florida/orlando/,https://quiltshopatlas.com/stats/
+15,Jacksonville,FL,Florida,130,https://quiltshopatlas.com/florida/jacksonville/,https://quiltshopatlas.com/stats/
+16,Denver,CO,Colorado,123,https://quiltshopatlas.com/colorado/denver/,https://quiltshopatlas.com/stats/
+17,Portland,OR,Oregon,118,https://quiltshopatlas.com/oregon/portland/,https://quiltshopatlas.com/stats/
+18,Charlotte,NC,North Carolina,117,https://quiltshopatlas.com/north-carolina/charlotte/,https://quiltshopatlas.com/stats/
+19,Indianapolis,IN,Indiana,116,https://quiltshopatlas.com/indiana/indianapolis/,https://quiltshopatlas.com/stats/
+20,Tampa,FL,Florida,110,https://quiltshopatlas.com/florida/tampa/,https://quiltshopatlas.com/stats/
+21,Naples,FL,Florida,105,https://quiltshopatlas.com/florida/naples/,https://quiltshopatlas.com/stats/
+22,Tucson,AZ,Arizona,105,https://quiltshopatlas.com/arizona/tucson/,https://quiltshopatlas.com/stats/
+23,Philadelphia,PA,Pennsylvania,102,https://quiltshopatlas.com/pennsylvania/philadelphia/,https://quiltshopatlas.com/stats/
+24,Seattle,WA,Washington,102,https://quiltshopatlas.com/washington/seattle/,https://quiltshopatlas.com/stats/
+25,San Francisco,CA,California,101,https://quiltshopatlas.com/california/san-francisco/,https://quiltshopatlas.com/stats/
+26,San Jose,CA,California,101,https://quiltshopatlas.com/california/san-jose/,https://quiltshopatlas.com/stats/
+27,Louisville,KY,Kentucky,93,https://quiltshopatlas.com/kentucky/louisville/,https://quiltshopatlas.com/stats/
+28,Raleigh,NC,North Carolina,93,https://quiltshopatlas.com/north-carolina/raleigh/,https://quiltshopatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,88,https://quiltshopatlas.com/oklahoma/oklahoma-city/,https://quiltshopatlas.com/stats/
+30,Albuquerque,NM,New Mexico,87,https://quiltshopatlas.com/new-mexico/albuquerque/,https://quiltshopatlas.com/stats/
+31,Sarasota,FL,Florida,84,https://quiltshopatlas.com/florida/sarasota/,https://quiltshopatlas.com/stats/
+32,Minneapolis,MN,Minnesota,75,https://quiltshopatlas.com/minnesota/minneapolis/,https://quiltshopatlas.com/stats/
+33,Scottsdale,AZ,Arizona,75,https://quiltshopatlas.com/arizona/scottsdale/,https://quiltshopatlas.com/stats/
+34,Cincinnati,OH,Ohio,74,https://quiltshopatlas.com/ohio/cincinnati/,https://quiltshopatlas.com/stats/
+35,Colorado Springs,CO,Colorado,72,https://quiltshopatlas.com/colorado/colorado-springs/,https://quiltshopatlas.com/stats/
+36,Fort Worth,TX,Texas,70,https://quiltshopatlas.com/texas/fort-worth/,https://quiltshopatlas.com/stats/
+37,Columbus,OH,Ohio,69,https://quiltshopatlas.com/ohio/columbus/,https://quiltshopatlas.com/stats/
+38,Hialeah,FL,Florida,69,https://quiltshopatlas.com/florida/hialeah/,https://quiltshopatlas.com/stats/
+39,Nashville,TN,Tennessee,69,https://quiltshopatlas.com/tennessee/nashville/,https://quiltshopatlas.com/stats/
+40,Tulsa,OK,Oklahoma,68,https://quiltshopatlas.com/oklahoma/tulsa/,https://quiltshopatlas.com/stats/
+41,Honolulu,HI,Hawaii,65,https://quiltshopatlas.com/hawaii/honolulu/,https://quiltshopatlas.com/stats/
+42,Sacramento,CA,California,64,https://quiltshopatlas.com/california/sacramento/,https://quiltshopatlas.com/stats/
+43,Santa Ana,CA,California,64,https://quiltshopatlas.com/california/santa-ana/,https://quiltshopatlas.com/stats/
+44,Omaha,NE,Nebraska,63,https://quiltshopatlas.com/nebraska/omaha/,https://quiltshopatlas.com/stats/
+45,Fort Lauderdale,FL,Florida,62,https://quiltshopatlas.com/florida/fort-lauderdale/,https://quiltshopatlas.com/stats/
+46,Bakersfield,CA,California,61,https://quiltshopatlas.com/california/bakersfield/,https://quiltshopatlas.com/stats/
+47,Boca Raton,FL,Florida,61,https://quiltshopatlas.com/florida/boca-raton/,https://quiltshopatlas.com/stats/
+48,Virginia Beach,VA,Virginia,61,https://quiltshopatlas.com/virginia/virginia-beach/,https://quiltshopatlas.com/stats/
+49,Wichita,KS,Kansas,61,https://quiltshopatlas.com/kansas/wichita/,https://quiltshopatlas.com/stats/
+50,Fort Myers,FL,Florida,60,https://quiltshopatlas.com/florida/fort-myers/,https://quiltshopatlas.com/stats/
+51,West Palm Beach,FL,Florida,60,https://quiltshopatlas.com/florida/west-palm-beach/,https://quiltshopatlas.com/stats/
+52,Mesa,AZ,Arizona,59,https://quiltshopatlas.com/arizona/mesa/,https://quiltshopatlas.com/stats/
+53,Rochester,NY,New York,59,https://quiltshopatlas.com/new-york/rochester/,https://quiltshopatlas.com/stats/
+54,Memphis,TN,Tennessee,58,https://quiltshopatlas.com/tennessee/memphis/,https://quiltshopatlas.com/stats/
+55,Pittsburgh,PA,Pennsylvania,58,https://quiltshopatlas.com/pennsylvania/pittsburgh/,https://quiltshopatlas.com/stats/
+56,Greensboro,NC,North Carolina,57,https://quiltshopatlas.com/north-carolina/greensboro/,https://quiltshopatlas.com/stats/
+57,Richmond,VA,Virginia,57,https://quiltshopatlas.com/virginia/richmond/,https://quiltshopatlas.com/stats/
+58,Baton Rouge,LA,Louisiana,56,https://quiltshopatlas.com/louisiana/baton-rouge/,https://quiltshopatlas.com/stats/
+59,Corpus Christi,TX,Texas,56,https://quiltshopatlas.com/texas/corpus-christi/,https://quiltshopatlas.com/stats/
+60,Fresno,CA,California,56,https://quiltshopatlas.com/california/fresno/,https://quiltshopatlas.com/stats/
+61,Marietta,GA,Georgia,52,https://quiltshopatlas.com/georgia/marietta/,https://quiltshopatlas.com/stats/
+62,Plano,TX,Texas,52,https://quiltshopatlas.com/texas/plano/,https://quiltshopatlas.com/stats/
+63,Boston,MA,Massachusetts,50,https://quiltshopatlas.com/massachusetts/boston/,https://quiltshopatlas.com/stats/
+64,Anaheim,CA,California,49,https://quiltshopatlas.com/california/anaheim/,https://quiltshopatlas.com/stats/
+65,Baltimore,MD,Maryland,49,https://quiltshopatlas.com/maryland/baltimore/,https://quiltshopatlas.com/stats/
+66,El Paso,TX,Texas,48,https://quiltshopatlas.com/texas/el-paso/,https://quiltshopatlas.com/stats/
+67,Greenville,SC,South Carolina,48,https://quiltshopatlas.com/south-carolina/greenville/,https://quiltshopatlas.com/stats/
+68,Knoxville,TN,Tennessee,48,https://quiltshopatlas.com/tennessee/knoxville/,https://quiltshopatlas.com/stats/
+69,Saint Louis,MO,Missouri,48,https://quiltshopatlas.com/missouri/saint-louis/,https://quiltshopatlas.com/stats/
+70,Salt Lake City,UT,Utah,48,https://quiltshopatlas.com/utah/salt-lake-city/,https://quiltshopatlas.com/stats/
+71,Vancouver,WA,Washington,48,https://quiltshopatlas.com/washington/vancouver/,https://quiltshopatlas.com/stats/
+72,Washington,DC,District of Columbia,48,https://quiltshopatlas.com/district-of-columbia/washington/,https://quiltshopatlas.com/stats/
+73,Hollywood,FL,Florida,45,https://quiltshopatlas.com/florida/hollywood/,https://quiltshopatlas.com/stats/
+74,Reno,NV,Nevada,45,https://quiltshopatlas.com/nevada/reno/,https://quiltshopatlas.com/stats/
+75,Alexandria,VA,Virginia,44,https://quiltshopatlas.com/virginia/alexandria/,https://quiltshopatlas.com/stats/
+76,Bronx,NY,New York,44,https://quiltshopatlas.com/new-york/bronx/,https://quiltshopatlas.com/stats/
+77,Lexington,KY,Kentucky,44,https://quiltshopatlas.com/kentucky/lexington/,https://quiltshopatlas.com/stats/
+78,Riverside,CA,California,44,https://quiltshopatlas.com/california/riverside/,https://quiltshopatlas.com/stats/
+79,Wilmington,NC,North Carolina,44,https://quiltshopatlas.com/north-carolina/wilmington/,https://quiltshopatlas.com/stats/
+80,Grand Rapids,MI,Michigan,43,https://quiltshopatlas.com/michigan/grand-rapids/,https://quiltshopatlas.com/stats/
+81,Katy,TX,Texas,43,https://quiltshopatlas.com/texas/katy/,https://quiltshopatlas.com/stats/
+82,Cleveland,OH,Ohio,42,https://quiltshopatlas.com/ohio/cleveland/,https://quiltshopatlas.com/stats/
+83,Kansas City,MO,Missouri,42,https://quiltshopatlas.com/missouri/kansas-city/,https://quiltshopatlas.com/stats/
+84,Pompano Beach,FL,Florida,42,https://quiltshopatlas.com/florida/pompano-beach/,https://quiltshopatlas.com/stats/
+85,Savannah,GA,Georgia,42,https://quiltshopatlas.com/georgia/savannah/,https://quiltshopatlas.com/stats/
+86,St Petersburg,FL,Florida,42,https://quiltshopatlas.com/florida/st-petersburg/,https://quiltshopatlas.com/stats/
+87,Tallahassee,FL,Florida,42,https://quiltshopatlas.com/florida/tallahassee/,https://quiltshopatlas.com/stats/
+88,Anchorage,AK,Alaska,41,https://quiltshopatlas.com/alaska/anchorage/,https://quiltshopatlas.com/stats/
+89,Costa Mesa,CA,California,41,https://quiltshopatlas.com/california/costa-mesa/,https://quiltshopatlas.com/stats/
+90,Chattanooga,TN,Tennessee,40,https://quiltshopatlas.com/tennessee/chattanooga/,https://quiltshopatlas.com/stats/
+91,Lincoln,NE,Nebraska,40,https://quiltshopatlas.com/nebraska/lincoln/,https://quiltshopatlas.com/stats/
+92,Birmingham,AL,Alabama,39,https://quiltshopatlas.com/alabama/birmingham/,https://quiltshopatlas.com/stats/
+93,New Orleans,LA,Louisiana,39,https://quiltshopatlas.com/louisiana/new-orleans/,https://quiltshopatlas.com/stats/
+94,Pensacola,FL,Florida,39,https://quiltshopatlas.com/florida/pensacola/,https://quiltshopatlas.com/stats/
+95,Spring,TX,Texas,39,https://quiltshopatlas.com/texas/spring/,https://quiltshopatlas.com/stats/
+96,St Louis,MO,Missouri,39,https://quiltshopatlas.com/missouri/st-louis/,https://quiltshopatlas.com/stats/
+97,Chula Vista,CA,California,38,https://quiltshopatlas.com/california/chula-vista/,https://quiltshopatlas.com/stats/
+98,High Point,NC,North Carolina,38,https://quiltshopatlas.com/north-carolina/high-point/,https://quiltshopatlas.com/stats/
+99,Milwaukee,WI,Wisconsin,38,https://quiltshopatlas.com/wisconsin/milwaukee/,https://quiltshopatlas.com/stats/
+100,Glendale,AZ,Arizona,37,https://quiltshopatlas.com/arizona/glendale/,https://quiltshopatlas.com/stats/
+101,Springfield,MO,Missouri,37,https://quiltshopatlas.com/missouri/springfield/,https://quiltshopatlas.com/stats/
+102,Arlington,TX,Texas,36,https://quiltshopatlas.com/texas/arlington/,https://quiltshopatlas.com/stats/
+103,Bellevue,WA,Washington,36,https://quiltshopatlas.com/washington/bellevue/,https://quiltshopatlas.com/stats/
+104,Boise,ID,Idaho,36,https://quiltshopatlas.com/idaho/boise/,https://quiltshopatlas.com/stats/
+105,Cape Coral,FL,Florida,36,https://quiltshopatlas.com/florida/cape-coral/,https://quiltshopatlas.com/stats/
+106,Columbia,SC,South Carolina,36,https://quiltshopatlas.com/south-carolina/columbia/,https://quiltshopatlas.com/stats/
+107,Des Moines,IA,Iowa,36,https://quiltshopatlas.com/iowa/des-moines/,https://quiltshopatlas.com/stats/
+108,McAllen,TX,Texas,36,https://quiltshopatlas.com/texas/mcallen/,https://quiltshopatlas.com/stats/
+109,Overland Park,KS,Kansas,36,https://quiltshopatlas.com/kansas/overland-park/,https://quiltshopatlas.com/stats/
+110,Winston-Salem,NC,North Carolina,36,https://quiltshopatlas.com/north-carolina/winston-salem/,https://quiltshopatlas.com/stats/
+111,Clearwater,FL,Florida,35,https://quiltshopatlas.com/florida/clearwater/,https://quiltshopatlas.com/stats/
+112,Huntsville,AL,Alabama,35,https://quiltshopatlas.com/alabama/huntsville/,https://quiltshopatlas.com/stats/
+113,Madison,WI,Wisconsin,35,https://quiltshopatlas.com/wisconsin/madison/,https://quiltshopatlas.com/stats/
+114,Oakland Park,FL,Florida,35,https://quiltshopatlas.com/florida/oakland-park/,https://quiltshopatlas.com/stats/
+115,Orange,CA,California,35,https://quiltshopatlas.com/california/orange/,https://quiltshopatlas.com/stats/
+116,Buffalo,NY,New York,34,https://quiltshopatlas.com/new-york/buffalo/,https://quiltshopatlas.com/stats/
+117,Fort Wayne,IN,Indiana,34,https://quiltshopatlas.com/indiana/fort-wayne/,https://quiltshopatlas.com/stats/
+118,Metairie,LA,Louisiana,34,https://quiltshopatlas.com/louisiana/metairie/,https://quiltshopatlas.com/stats/
+119,Tempe,AZ,Arizona,34,https://quiltshopatlas.com/arizona/tempe/,https://quiltshopatlas.com/stats/
+120,Vero Beach,FL,Florida,34,https://quiltshopatlas.com/florida/vero-beach/,https://quiltshopatlas.com/stats/
+121,Detroit,MI,Michigan,33,https://quiltshopatlas.com/michigan/detroit/,https://quiltshopatlas.com/stats/
+122,Fayetteville,NC,North Carolina,33,https://quiltshopatlas.com/north-carolina/fayetteville/,https://quiltshopatlas.com/stats/
+123,Little Rock,AR,Arkansas,33,https://quiltshopatlas.com/arkansas/little-rock/,https://quiltshopatlas.com/stats/
+124,Lubbock,TX,Texas,33,https://quiltshopatlas.com/texas/lubbock/,https://quiltshopatlas.com/stats/
+125,Mobile,AL,Alabama,33,https://quiltshopatlas.com/alabama/mobile/,https://quiltshopatlas.com/stats/
+126,Stuart,FL,Florida,33,https://quiltshopatlas.com/florida/stuart/,https://quiltshopatlas.com/stats/
+127,Billings,MT,Montana,32,https://quiltshopatlas.com/montana/billings/,https://quiltshopatlas.com/stats/
+128,Doral,FL,Florida,32,https://quiltshopatlas.com/florida/doral/,https://quiltshopatlas.com/stats/
+129,Irving,TX,Texas,32,https://quiltshopatlas.com/texas/irving/,https://quiltshopatlas.com/stats/
+130,Lakeland,FL,Florida,32,https://quiltshopatlas.com/florida/lakeland/,https://quiltshopatlas.com/stats/
+131,McKinney,TX,Texas,32,https://quiltshopatlas.com/texas/mckinney/,https://quiltshopatlas.com/stats/
+132,Melbourne,FL,Florida,32,https://quiltshopatlas.com/florida/melbourne/,https://quiltshopatlas.com/stats/
+133,Ocala,FL,Florida,32,https://quiltshopatlas.com/florida/ocala/,https://quiltshopatlas.com/stats/
+134,Spokane,WA,Washington,32,https://quiltshopatlas.com/washington/spokane/,https://quiltshopatlas.com/stats/
+135,Tyler,TX,Texas,32,https://quiltshopatlas.com/texas/tyler/,https://quiltshopatlas.com/stats/
+136,Asheville,NC,North Carolina,31,https://quiltshopatlas.com/north-carolina/asheville/,https://quiltshopatlas.com/stats/
+137,Augusta,GA,Georgia,31,https://quiltshopatlas.com/georgia/augusta/,https://quiltshopatlas.com/stats/
+138,Durham,NC,North Carolina,31,https://quiltshopatlas.com/north-carolina/durham/,https://quiltshopatlas.com/stats/
+139,Fairfax,VA,Virginia,31,https://quiltshopatlas.com/virginia/fairfax/,https://quiltshopatlas.com/stats/
+140,Palm Desert,CA,California,31,https://quiltshopatlas.com/california/palm-desert/,https://quiltshopatlas.com/stats/
+141,Bradenton,FL,Florida,30,https://quiltshopatlas.com/florida/bradenton/,https://quiltshopatlas.com/stats/
+142,Kissimmee,FL,Florida,30,https://quiltshopatlas.com/florida/kissimmee/,https://quiltshopatlas.com/stats/
+143,Long Beach,CA,California,30,https://quiltshopatlas.com/california/long-beach/,https://quiltshopatlas.com/stats/
+144,Roswell,GA,Georgia,30,https://quiltshopatlas.com/georgia/roswell/,https://quiltshopatlas.com/stats/
+145,Sioux Falls,SD,South Dakota,30,https://quiltshopatlas.com/south-dakota/sioux-falls/,https://quiltshopatlas.com/stats/
+146,Columbus,GA,Georgia,29,https://quiltshopatlas.com/georgia/columbus/,https://quiltshopatlas.com/stats/
+147,Fort Collins,CO,Colorado,29,https://quiltshopatlas.com/colorado/fort-collins/,https://quiltshopatlas.com/stats/
+148,Garland,TX,Texas,29,https://quiltshopatlas.com/texas/garland/,https://quiltshopatlas.com/stats/
+149,North Hollywood,CA,California,29,https://quiltshopatlas.com/california/north-hollywood/,https://quiltshopatlas.com/stats/
+150,Oakland,CA,California,29,https://quiltshopatlas.com/california/oakland/,https://quiltshopatlas.com/stats/
+151,St Paul,MN,Minnesota,29,https://quiltshopatlas.com/minnesota/st-paul/,https://quiltshopatlas.com/stats/
+152,Torrance,CA,California,29,https://quiltshopatlas.com/california/torrance/,https://quiltshopatlas.com/stats/
+153,Aurora,CO,Colorado,28,https://quiltshopatlas.com/colorado/aurora/,https://quiltshopatlas.com/stats/
+154,Chandler,AZ,Arizona,28,https://quiltshopatlas.com/arizona/chandler/,https://quiltshopatlas.com/stats/
+155,Huntington Beach,CA,California,28,https://quiltshopatlas.com/california/huntington-beach/,https://quiltshopatlas.com/stats/
+156,Rockville,MD,Maryland,28,https://quiltshopatlas.com/maryland/rockville/,https://quiltshopatlas.com/stats/
+157,Santa Fe,NM,New Mexico,28,https://quiltshopatlas.com/new-mexico/santa-fe/,https://quiltshopatlas.com/stats/
+158,Ventura,CA,California,28,https://quiltshopatlas.com/california/ventura/,https://quiltshopatlas.com/stats/
+159,Alpharetta,GA,Georgia,27,https://quiltshopatlas.com/georgia/alpharetta/,https://quiltshopatlas.com/stats/
+160,Charleston,SC,South Carolina,27,https://quiltshopatlas.com/south-carolina/charleston/,https://quiltshopatlas.com/stats/
+161,Erie,PA,Pennsylvania,27,https://quiltshopatlas.com/pennsylvania/erie/,https://quiltshopatlas.com/stats/
+162,Green Bay,WI,Wisconsin,27,https://quiltshopatlas.com/wisconsin/green-bay/,https://quiltshopatlas.com/stats/
+163,Henderson,NV,Nevada,27,https://quiltshopatlas.com/nevada/henderson/,https://quiltshopatlas.com/stats/
+164,Lafayette,LA,Louisiana,27,https://quiltshopatlas.com/louisiana/lafayette/,https://quiltshopatlas.com/stats/
+165,Long Island City,NY,New York,27,https://quiltshopatlas.com/new-york/long-island-city/,https://quiltshopatlas.com/stats/
+166,Loveland,CO,Colorado,27,https://quiltshopatlas.com/colorado/loveland/,https://quiltshopatlas.com/stats/
+167,Topeka,KS,Kansas,27,https://quiltshopatlas.com/kansas/topeka/,https://quiltshopatlas.com/stats/
+168,Bend,OR,Oregon,26,https://quiltshopatlas.com/oregon/bend/,https://quiltshopatlas.com/stats/
+169,Conroe,TX,Texas,26,https://quiltshopatlas.com/texas/conroe/,https://quiltshopatlas.com/stats/
+170,Fredericksburg,VA,Virginia,26,https://quiltshopatlas.com/virginia/fredericksburg/,https://quiltshopatlas.com/stats/
+171,Garden Grove,CA,California,26,https://quiltshopatlas.com/california/garden-grove/,https://quiltshopatlas.com/stats/
+172,Norwalk,CT,Connecticut,26,https://quiltshopatlas.com/connecticut/norwalk/,https://quiltshopatlas.com/stats/
+173,Simi Valley,CA,California,26,https://quiltshopatlas.com/california/simi-valley/,https://quiltshopatlas.com/stats/
+174,Carrollton,TX,Texas,25,https://quiltshopatlas.com/texas/carrollton/,https://quiltshopatlas.com/stats/
+175,Delray Beach,FL,Florida,25,https://quiltshopatlas.com/florida/delray-beach/,https://quiltshopatlas.com/stats/
+176,Littleton,CO,Colorado,25,https://quiltshopatlas.com/colorado/littleton/,https://quiltshopatlas.com/stats/
+177,Modesto,CA,California,25,https://quiltshopatlas.com/california/modesto/,https://quiltshopatlas.com/stats/
+178,Montgomery,AL,Alabama,25,https://quiltshopatlas.com/alabama/montgomery/,https://quiltshopatlas.com/stats/
+179,Myrtle Beach,SC,South Carolina,25,https://quiltshopatlas.com/south-carolina/myrtle-beach/,https://quiltshopatlas.com/stats/
+180,Norfolk,VA,Virginia,25,https://quiltshopatlas.com/virginia/norfolk/,https://quiltshopatlas.com/stats/
+181,Rochester,MN,Minnesota,25,https://quiltshopatlas.com/minnesota/rochester/,https://quiltshopatlas.com/stats/
+182,Tacoma,WA,Washington,25,https://quiltshopatlas.com/washington/tacoma/,https://quiltshopatlas.com/stats/
+183,Toledo,OH,Ohio,25,https://quiltshopatlas.com/ohio/toledo/,https://quiltshopatlas.com/stats/
+184,Chico,CA,California,24,https://quiltshopatlas.com/california/chico/,https://quiltshopatlas.com/stats/
+185,Cumming,GA,Georgia,24,https://quiltshopatlas.com/georgia/cumming/,https://quiltshopatlas.com/stats/
+186,Duluth,GA,Georgia,24,https://quiltshopatlas.com/georgia/duluth/,https://quiltshopatlas.com/stats/
+187,El Cajon,CA,California,24,https://quiltshopatlas.com/california/el-cajon/,https://quiltshopatlas.com/stats/
+188,Gaithersburg,MD,Maryland,24,https://quiltshopatlas.com/maryland/gaithersburg/,https://quiltshopatlas.com/stats/
+189,Henrico,VA,Virginia,24,https://quiltshopatlas.com/virginia/henrico/,https://quiltshopatlas.com/stats/
+190,Lansing,MI,Michigan,24,https://quiltshopatlas.com/michigan/lansing/,https://quiltshopatlas.com/stats/
+191,Olympia,WA,Washington,24,https://quiltshopatlas.com/washington/olympia/,https://quiltshopatlas.com/stats/
+192,Santa Barbara,CA,California,24,https://quiltshopatlas.com/california/santa-barbara/,https://quiltshopatlas.com/stats/
+193,Syracuse,NY,New York,24,https://quiltshopatlas.com/new-york/syracuse/,https://quiltshopatlas.com/stats/
+194,Englewood,CO,Colorado,23,https://quiltshopatlas.com/colorado/englewood/,https://quiltshopatlas.com/stats/
+195,Escondido,CA,California,23,https://quiltshopatlas.com/california/escondido/,https://quiltshopatlas.com/stats/
+196,Fargo,ND,North Dakota,23,https://quiltshopatlas.com/north-dakota/fargo/,https://quiltshopatlas.com/stats/
+197,Frisco,TX,Texas,23,https://quiltshopatlas.com/texas/frisco/,https://quiltshopatlas.com/stats/
+198,Gainesville,FL,Florida,23,https://quiltshopatlas.com/florida/gainesville/,https://quiltshopatlas.com/stats/
+199,Kalamazoo,MI,Michigan,23,https://quiltshopatlas.com/michigan/kalamazoo/,https://quiltshopatlas.com/stats/
+200,Kennesaw,GA,Georgia,23,https://quiltshopatlas.com/georgia/kennesaw/,https://quiltshopatlas.com/stats/
+201,Largo,FL,Florida,23,https://quiltshopatlas.com/florida/largo/,https://quiltshopatlas.com/stats/
+202,Orem,UT,Utah,23,https://quiltshopatlas.com/utah/orem/,https://quiltshopatlas.com/stats/
+203,Spartanburg,SC,South Carolina,23,https://quiltshopatlas.com/south-carolina/spartanburg/,https://quiltshopatlas.com/stats/
+204,Summerville,SC,South Carolina,23,https://quiltshopatlas.com/south-carolina/summerville/,https://quiltshopatlas.com/stats/
+205,Yuma,AZ,Arizona,23,https://quiltshopatlas.com/arizona/yuma/,https://quiltshopatlas.com/stats/
+206,Allentown,PA,Pennsylvania,22,https://quiltshopatlas.com/pennsylvania/allentown/,https://quiltshopatlas.com/stats/
+207,Carmel,IN,Indiana,22,https://quiltshopatlas.com/indiana/carmel/,https://quiltshopatlas.com/stats/
+208,Chesapeake,VA,Virginia,22,https://quiltshopatlas.com/virginia/chesapeake/,https://quiltshopatlas.com/stats/
+209,Corona,CA,California,22,https://quiltshopatlas.com/california/corona/,https://quiltshopatlas.com/stats/
+210,Eugene,OR,Oregon,22,https://quiltshopatlas.com/oregon/eugene/,https://quiltshopatlas.com/stats/
+211,Hayward,CA,California,22,https://quiltshopatlas.com/california/hayward/,https://quiltshopatlas.com/stats/
+212,Laredo,TX,Texas,22,https://quiltshopatlas.com/texas/laredo/,https://quiltshopatlas.com/stats/
+213,Lawrenceville,GA,Georgia,22,https://quiltshopatlas.com/georgia/lawrenceville/,https://quiltshopatlas.com/stats/
+214,New Braunfels,TX,Texas,22,https://quiltshopatlas.com/texas/new-braunfels/,https://quiltshopatlas.com/stats/
+215,Shreveport,LA,Louisiana,22,https://quiltshopatlas.com/louisiana/shreveport/,https://quiltshopatlas.com/stats/
+216,Temecula,CA,California,22,https://quiltshopatlas.com/california/temecula/,https://quiltshopatlas.com/stats/
+217,Tustin,CA,California,22,https://quiltshopatlas.com/california/tustin/,https://quiltshopatlas.com/stats/
+218,Amarillo,TX,Texas,21,https://quiltshopatlas.com/texas/amarillo/,https://quiltshopatlas.com/stats/
+219,Bellingham,WA,Washington,21,https://quiltshopatlas.com/washington/bellingham/,https://quiltshopatlas.com/stats/
+220,Beverly Hills,CA,California,21,https://quiltshopatlas.com/california/beverly-hills/,https://quiltshopatlas.com/stats/
+221,Bonita Springs,FL,Florida,21,https://quiltshopatlas.com/florida/bonita-springs/,https://quiltshopatlas.com/stats/
+222,Boynton Beach,FL,Florida,21,https://quiltshopatlas.com/florida/boynton-beach/,https://quiltshopatlas.com/stats/
+223,Bozeman,MT,Montana,21,https://quiltshopatlas.com/montana/bozeman/,https://quiltshopatlas.com/stats/
+224,Campbell,CA,California,21,https://quiltshopatlas.com/california/campbell/,https://quiltshopatlas.com/stats/
+225,Cypress,TX,Texas,21,https://quiltshopatlas.com/texas/cypress/,https://quiltshopatlas.com/stats/
+226,Greenwich,CT,Connecticut,21,https://quiltshopatlas.com/connecticut/greenwich/,https://quiltshopatlas.com/stats/
+227,Longmont,CO,Colorado,21,https://quiltshopatlas.com/colorado/longmont/,https://quiltshopatlas.com/stats/
+228,Medford,OR,Oregon,21,https://quiltshopatlas.com/oregon/medford/,https://quiltshopatlas.com/stats/
+229,Murfreesboro,TN,Tennessee,21,https://quiltshopatlas.com/tennessee/murfreesboro/,https://quiltshopatlas.com/stats/
+230,Port Charlotte,FL,Florida,21,https://quiltshopatlas.com/florida/port-charlotte/,https://quiltshopatlas.com/stats/
+231,Portland,ME,Maine,21,https://quiltshopatlas.com/maine/portland/,https://quiltshopatlas.com/stats/
+232,Roseville,CA,California,21,https://quiltshopatlas.com/california/roseville/,https://quiltshopatlas.com/stats/
+233,Round Rock,TX,Texas,21,https://quiltshopatlas.com/texas/round-rock/,https://quiltshopatlas.com/stats/
+234,Salem,OR,Oregon,21,https://quiltshopatlas.com/oregon/salem/,https://quiltshopatlas.com/stats/
+235,San Marcos,CA,California,21,https://quiltshopatlas.com/california/san-marcos/,https://quiltshopatlas.com/stats/
+236,Stockton,CA,California,21,https://quiltshopatlas.com/california/stockton/,https://quiltshopatlas.com/stats/
+237,Van Nuys,CA,California,21,https://quiltshopatlas.com/california/van-nuys/,https://quiltshopatlas.com/stats/
+238,Winter Park,FL,Florida,21,https://quiltshopatlas.com/florida/winter-park/,https://quiltshopatlas.com/stats/
+239,Abilene,TX,Texas,20,https://quiltshopatlas.com/texas/abilene/,https://quiltshopatlas.com/stats/
+240,Akron,OH,Ohio,20,https://quiltshopatlas.com/ohio/akron/,https://quiltshopatlas.com/stats/
+241,Beaverton,OR,Oregon,20,https://quiltshopatlas.com/oregon/beaverton/,https://quiltshopatlas.com/stats/
+242,Bloomington,IN,Indiana,20,https://quiltshopatlas.com/indiana/bloomington/,https://quiltshopatlas.com/stats/
+243,Burnsville,MN,Minnesota,20,https://quiltshopatlas.com/minnesota/burnsville/,https://quiltshopatlas.com/stats/
+244,Danbury,CT,Connecticut,20,https://quiltshopatlas.com/connecticut/danbury/,https://quiltshopatlas.com/stats/
+245,Fort Pierce,FL,Florida,20,https://quiltshopatlas.com/florida/fort-pierce/,https://quiltshopatlas.com/stats/
+246,Framingham,MA,Massachusetts,20,https://quiltshopatlas.com/massachusetts/framingham/,https://quiltshopatlas.com/stats/
+247,Gardena,CA,California,20,https://quiltshopatlas.com/california/gardena/,https://quiltshopatlas.com/stats/
+248,Hickory,NC,North Carolina,20,https://quiltshopatlas.com/north-carolina/hickory/,https://quiltshopatlas.com/stats/
+249,Hillsboro,OR,Oregon,20,https://quiltshopatlas.com/oregon/hillsboro/,https://quiltshopatlas.com/stats/
+250,Idaho Falls,ID,Idaho,20,https://quiltshopatlas.com/idaho/idaho-falls/,https://quiltshopatlas.com/stats/

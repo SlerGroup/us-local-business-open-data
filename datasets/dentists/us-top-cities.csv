@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,2031,https://dentistsatlas.com/new-york/new-york/,https://dentistsatlas.com/stats/
+2,Houston,TX,Texas,1302,https://dentistsatlas.com/texas/houston/,https://dentistsatlas.com/stats/
+3,Los Angeles,CA,California,1059,https://dentistsatlas.com/california/los-angeles/,https://dentistsatlas.com/stats/
+4,Chicago,IL,Illinois,955,https://dentistsatlas.com/illinois/chicago/,https://dentistsatlas.com/stats/
+5,Las Vegas,NV,Nevada,659,https://dentistsatlas.com/nevada/las-vegas/,https://dentistsatlas.com/stats/
+6,San Antonio,TX,Texas,647,https://dentistsatlas.com/texas/san-antonio/,https://dentistsatlas.com/stats/
+7,Dallas,TX,Texas,599,https://dentistsatlas.com/texas/dallas/,https://dentistsatlas.com/stats/
+8,San Diego,CA,California,599,https://dentistsatlas.com/california/san-diego/,https://dentistsatlas.com/stats/
+9,Phoenix,AZ,Arizona,577,https://dentistsatlas.com/arizona/phoenix/,https://dentistsatlas.com/stats/
+10,Miami,FL,Florida,571,https://dentistsatlas.com/florida/miami/,https://dentistsatlas.com/stats/
+11,San Jose,CA,California,516,https://dentistsatlas.com/california/san-jose/,https://dentistsatlas.com/stats/
+12,Brooklyn,NY,New York,504,https://dentistsatlas.com/new-york/brooklyn/,https://dentistsatlas.com/stats/
+13,Austin,TX,Texas,498,https://dentistsatlas.com/texas/austin/,https://dentistsatlas.com/stats/
+14,San Francisco,CA,California,433,https://dentistsatlas.com/california/san-francisco/,https://dentistsatlas.com/stats/
+15,Philadelphia,PA,Pennsylvania,389,https://dentistsatlas.com/pennsylvania/philadelphia/,https://dentistsatlas.com/stats/
+16,Charlotte,NC,North Carolina,368,https://dentistsatlas.com/north-carolina/charlotte/,https://dentistsatlas.com/stats/
+17,Portland,OR,Oregon,363,https://dentistsatlas.com/oregon/portland/,https://dentistsatlas.com/stats/
+18,Indianapolis,IN,Indiana,355,https://dentistsatlas.com/indiana/indianapolis/,https://dentistsatlas.com/stats/
+19,Atlanta,GA,Georgia,339,https://dentistsatlas.com/georgia/atlanta/,https://dentistsatlas.com/stats/
+20,Sacramento,CA,California,339,https://dentistsatlas.com/california/sacramento/,https://dentistsatlas.com/stats/
+21,Denver,CO,Colorado,331,https://dentistsatlas.com/colorado/denver/,https://dentistsatlas.com/stats/
+22,Fort Worth,TX,Texas,331,https://dentistsatlas.com/texas/fort-worth/,https://dentistsatlas.com/stats/
+23,Seattle,WA,Washington,322,https://dentistsatlas.com/washington/seattle/,https://dentistsatlas.com/stats/
+24,Tampa,FL,Florida,320,https://dentistsatlas.com/florida/tampa/,https://dentistsatlas.com/stats/
+25,Orlando,FL,Florida,301,https://dentistsatlas.com/florida/orlando/,https://dentistsatlas.com/stats/
+26,Louisville,KY,Kentucky,295,https://dentistsatlas.com/kentucky/louisville/,https://dentistsatlas.com/stats/
+27,Tucson,AZ,Arizona,284,https://dentistsatlas.com/arizona/tucson/,https://dentistsatlas.com/stats/
+28,Jacksonville,FL,Florida,279,https://dentistsatlas.com/florida/jacksonville/,https://dentistsatlas.com/stats/
+29,Washington,DC,District of Columbia,264,https://dentistsatlas.com/district-of-columbia/washington/,https://dentistsatlas.com/stats/
+30,Colorado Springs,CO,Colorado,255,https://dentistsatlas.com/colorado/colorado-springs/,https://dentistsatlas.com/stats/
+31,Scottsdale,AZ,Arizona,255,https://dentistsatlas.com/arizona/scottsdale/,https://dentistsatlas.com/stats/
+32,Oklahoma City,OK,Oklahoma,253,https://dentistsatlas.com/oklahoma/oklahoma-city/,https://dentistsatlas.com/stats/
+33,Pittsburgh,PA,Pennsylvania,247,https://dentistsatlas.com/pennsylvania/pittsburgh/,https://dentistsatlas.com/stats/
+34,Albuquerque,NM,New Mexico,243,https://dentistsatlas.com/new-mexico/albuquerque/,https://dentistsatlas.com/stats/
+35,Plano,TX,Texas,238,https://dentistsatlas.com/texas/plano/,https://dentistsatlas.com/stats/
+36,Columbus,OH,Ohio,236,https://dentistsatlas.com/ohio/columbus/,https://dentistsatlas.com/stats/
+37,Fresno,CA,California,223,https://dentistsatlas.com/california/fresno/,https://dentistsatlas.com/stats/
+38,Cincinnati,OH,Ohio,221,https://dentistsatlas.com/ohio/cincinnati/,https://dentistsatlas.com/stats/
+39,Nashville,TN,Tennessee,214,https://dentistsatlas.com/tennessee/nashville/,https://dentistsatlas.com/stats/
+40,Anaheim,CA,California,209,https://dentistsatlas.com/california/anaheim/,https://dentistsatlas.com/stats/
+41,Raleigh,NC,North Carolina,209,https://dentistsatlas.com/north-carolina/raleigh/,https://dentistsatlas.com/stats/
+42,Mesa,AZ,Arizona,205,https://dentistsatlas.com/arizona/mesa/,https://dentistsatlas.com/stats/
+43,Irvine,CA,California,201,https://dentistsatlas.com/california/irvine/,https://dentistsatlas.com/stats/
+44,Katy,TX,Texas,187,https://dentistsatlas.com/texas/katy/,https://dentistsatlas.com/stats/
+45,Tulsa,OK,Oklahoma,186,https://dentistsatlas.com/oklahoma/tulsa/,https://dentistsatlas.com/stats/
+46,El Paso,TX,Texas,185,https://dentistsatlas.com/texas/el-paso/,https://dentistsatlas.com/stats/
+47,Boston,MA,Massachusetts,183,https://dentistsatlas.com/massachusetts/boston/,https://dentistsatlas.com/stats/
+48,Honolulu,HI,Hawaii,183,https://dentistsatlas.com/hawaii/honolulu/,https://dentistsatlas.com/stats/
+49,Memphis,TN,Tennessee,180,https://dentistsatlas.com/tennessee/memphis/,https://dentistsatlas.com/stats/
+50,Bakersfield,CA,California,177,https://dentistsatlas.com/california/bakersfield/,https://dentistsatlas.com/stats/
+51,Santa Ana,CA,California,177,https://dentistsatlas.com/california/santa-ana/,https://dentistsatlas.com/stats/
+52,Boca Raton,FL,Florida,176,https://dentistsatlas.com/florida/boca-raton/,https://dentistsatlas.com/stats/
+53,Torrance,CA,California,175,https://dentistsatlas.com/california/torrance/,https://dentistsatlas.com/stats/
+54,Omaha,NE,Nebraska,171,https://dentistsatlas.com/nebraska/omaha/,https://dentistsatlas.com/stats/
+55,Marietta,GA,Georgia,161,https://dentistsatlas.com/georgia/marietta/,https://dentistsatlas.com/stats/
+56,Long Beach,CA,California,159,https://dentistsatlas.com/california/long-beach/,https://dentistsatlas.com/stats/
+57,Sarasota,FL,Florida,158,https://dentistsatlas.com/florida/sarasota/,https://dentistsatlas.com/stats/
+58,Virginia Beach,VA,Virginia,158,https://dentistsatlas.com/virginia/virginia-beach/,https://dentistsatlas.com/stats/
+59,Arlington,TX,Texas,156,https://dentistsatlas.com/texas/arlington/,https://dentistsatlas.com/stats/
+60,Naples,FL,Florida,156,https://dentistsatlas.com/florida/naples/,https://dentistsatlas.com/stats/
+61,Salt Lake City,UT,Utah,155,https://dentistsatlas.com/utah/salt-lake-city/,https://dentistsatlas.com/stats/
+62,Frisco,TX,Texas,154,https://dentistsatlas.com/texas/frisco/,https://dentistsatlas.com/stats/
+63,Beverly Hills,CA,California,153,https://dentistsatlas.com/california/beverly-hills/,https://dentistsatlas.com/stats/
+64,Reno,NV,Nevada,152,https://dentistsatlas.com/nevada/reno/,https://dentistsatlas.com/stats/
+65,Riverside,CA,California,152,https://dentistsatlas.com/california/riverside/,https://dentistsatlas.com/stats/
+66,Chandler,AZ,Arizona,149,https://dentistsatlas.com/arizona/chandler/,https://dentistsatlas.com/stats/
+67,Knoxville,TN,Tennessee,149,https://dentistsatlas.com/tennessee/knoxville/,https://dentistsatlas.com/stats/
+68,Vancouver,WA,Washington,149,https://dentistsatlas.com/washington/vancouver/,https://dentistsatlas.com/stats/
+69,Bellevue,WA,Washington,147,https://dentistsatlas.com/washington/bellevue/,https://dentistsatlas.com/stats/
+70,Alexandria,VA,Virginia,145,https://dentistsatlas.com/virginia/alexandria/,https://dentistsatlas.com/stats/
+71,Columbia,SC,South Carolina,143,https://dentistsatlas.com/south-carolina/columbia/,https://dentistsatlas.com/stats/
+72,Spring,TX,Texas,142,https://dentistsatlas.com/texas/spring/,https://dentistsatlas.com/stats/
+73,Spokane,WA,Washington,141,https://dentistsatlas.com/washington/spokane/,https://dentistsatlas.com/stats/
+74,Baltimore,MD,Maryland,139,https://dentistsatlas.com/maryland/baltimore/,https://dentistsatlas.com/stats/
+75,Henderson,NV,Nevada,138,https://dentistsatlas.com/nevada/henderson/,https://dentistsatlas.com/stats/
+76,Aurora,CO,Colorado,137,https://dentistsatlas.com/colorado/aurora/,https://dentistsatlas.com/stats/
+77,Fort Lauderdale,FL,Florida,136,https://dentistsatlas.com/florida/fort-lauderdale/,https://dentistsatlas.com/stats/
+78,Baton Rouge,LA,Louisiana,135,https://dentistsatlas.com/louisiana/baton-rouge/,https://dentistsatlas.com/stats/
+79,Richmond,VA,Virginia,135,https://dentistsatlas.com/virginia/richmond/,https://dentistsatlas.com/stats/
+80,Boise,ID,Idaho,134,https://dentistsatlas.com/idaho/boise/,https://dentistsatlas.com/stats/
+81,Gilbert,AZ,Arizona,134,https://dentistsatlas.com/arizona/gilbert/,https://dentistsatlas.com/stats/
+82,Irving,TX,Texas,134,https://dentistsatlas.com/texas/irving/,https://dentistsatlas.com/stats/
+83,Fremont,CA,California,133,https://dentistsatlas.com/california/fremont/,https://dentistsatlas.com/stats/
+84,Glendale,CA,California,133,https://dentistsatlas.com/california/glendale/,https://dentistsatlas.com/stats/
+85,Grand Rapids,MI,Michigan,132,https://dentistsatlas.com/michigan/grand-rapids/,https://dentistsatlas.com/stats/
+86,Kansas City,MO,Missouri,130,https://dentistsatlas.com/missouri/kansas-city/,https://dentistsatlas.com/stats/
+87,Bronx,NY,New York,129,https://dentistsatlas.com/new-york/bronx/,https://dentistsatlas.com/stats/
+88,Lexington,KY,Kentucky,127,https://dentistsatlas.com/kentucky/lexington/,https://dentistsatlas.com/stats/
+89,Glendale,AZ,Arizona,126,https://dentistsatlas.com/arizona/glendale/,https://dentistsatlas.com/stats/
+90,Sunnyvale,CA,California,126,https://dentistsatlas.com/california/sunnyvale/,https://dentistsatlas.com/stats/
+91,Huntington Beach,CA,California,124,https://dentistsatlas.com/california/huntington-beach/,https://dentistsatlas.com/stats/
+92,Rockville,MD,Maryland,124,https://dentistsatlas.com/maryland/rockville/,https://dentistsatlas.com/stats/
+93,Silver Spring,MD,Maryland,124,https://dentistsatlas.com/maryland/silver-spring/,https://dentistsatlas.com/stats/
+94,Modesto,CA,California,123,https://dentistsatlas.com/california/modesto/,https://dentistsatlas.com/stats/
+95,Chula Vista,CA,California,121,https://dentistsatlas.com/california/chula-vista/,https://dentistsatlas.com/stats/
+96,Fairfax,VA,Virginia,121,https://dentistsatlas.com/virginia/fairfax/,https://dentistsatlas.com/stats/
+97,Milwaukee,WI,Wisconsin,121,https://dentistsatlas.com/wisconsin/milwaukee/,https://dentistsatlas.com/stats/
+98,Rochester,NY,New York,121,https://dentistsatlas.com/new-york/rochester/,https://dentistsatlas.com/stats/
+99,Fort Myers,FL,Florida,120,https://dentistsatlas.com/florida/fort-myers/,https://dentistsatlas.com/stats/
+100,St Louis,MO,Missouri,120,https://dentistsatlas.com/missouri/st-louis/,https://dentistsatlas.com/stats/
+101,Wichita,KS,Kansas,120,https://dentistsatlas.com/kansas/wichita/,https://dentistsatlas.com/stats/
+102,Minneapolis,MN,Minnesota,118,https://dentistsatlas.com/minnesota/minneapolis/,https://dentistsatlas.com/stats/
+103,Staten Island,NY,New York,118,https://dentistsatlas.com/new-york/staten-island/,https://dentistsatlas.com/stats/
+104,Orange,CA,California,117,https://dentistsatlas.com/california/orange/,https://dentistsatlas.com/stats/
+105,Roseville,CA,California,117,https://dentistsatlas.com/california/roseville/,https://dentistsatlas.com/stats/
+106,Pasadena,CA,California,116,https://dentistsatlas.com/california/pasadena/,https://dentistsatlas.com/stats/
+107,Stockton,CA,California,116,https://dentistsatlas.com/california/stockton/,https://dentistsatlas.com/stats/
+108,Cleveland,OH,Ohio,115,https://dentistsatlas.com/ohio/cleveland/,https://dentistsatlas.com/stats/
+109,Littleton,CO,Colorado,115,https://dentistsatlas.com/colorado/littleton/,https://dentistsatlas.com/stats/
+110,Newport Beach,CA,California,115,https://dentistsatlas.com/california/newport-beach/,https://dentistsatlas.com/stats/
+111,Tacoma,WA,Washington,115,https://dentistsatlas.com/washington/tacoma/,https://dentistsatlas.com/stats/
+112,Hialeah,FL,Florida,114,https://dentistsatlas.com/florida/hialeah/,https://dentistsatlas.com/stats/
+113,Tustin,CA,California,114,https://dentistsatlas.com/california/tustin/,https://dentistsatlas.com/stats/
+114,Chattanooga,TN,Tennessee,113,https://dentistsatlas.com/tennessee/chattanooga/,https://dentistsatlas.com/stats/
+115,Greenville,SC,South Carolina,112,https://dentistsatlas.com/south-carolina/greenville/,https://dentistsatlas.com/stats/
+116,Santa Rosa,CA,California,112,https://dentistsatlas.com/california/santa-rosa/,https://dentistsatlas.com/stats/
+117,Bradenton,FL,Florida,111,https://dentistsatlas.com/florida/bradenton/,https://dentistsatlas.com/stats/
+118,New Orleans,LA,Louisiana,111,https://dentistsatlas.com/louisiana/new-orleans/,https://dentistsatlas.com/stats/
+119,Alpharetta,GA,Georgia,110,https://dentistsatlas.com/georgia/alpharetta/,https://dentistsatlas.com/stats/
+120,Charleston,SC,South Carolina,109,https://dentistsatlas.com/south-carolina/charleston/,https://dentistsatlas.com/stats/
+121,Pembroke Pines,FL,Florida,109,https://dentistsatlas.com/florida/pembroke-pines/,https://dentistsatlas.com/stats/
+122,Greensboro,NC,North Carolina,108,https://dentistsatlas.com/north-carolina/greensboro/,https://dentistsatlas.com/stats/
+123,Beaverton,OR,Oregon,107,https://dentistsatlas.com/oregon/beaverton/,https://dentistsatlas.com/stats/
+124,Corpus Christi,TX,Texas,105,https://dentistsatlas.com/texas/corpus-christi/,https://dentistsatlas.com/stats/
+125,Fort Wayne,IN,Indiana,105,https://dentistsatlas.com/indiana/fort-wayne/,https://dentistsatlas.com/stats/
+126,Lincoln,NE,Nebraska,105,https://dentistsatlas.com/nebraska/lincoln/,https://dentistsatlas.com/stats/
+127,Sugar Land,TX,Texas,104,https://dentistsatlas.com/texas/sugar-land/,https://dentistsatlas.com/stats/
+128,Birmingham,AL,Alabama,103,https://dentistsatlas.com/alabama/birmingham/,https://dentistsatlas.com/stats/
+129,Durham,NC,North Carolina,103,https://dentistsatlas.com/north-carolina/durham/,https://dentistsatlas.com/stats/
+130,Metairie,LA,Louisiana,103,https://dentistsatlas.com/louisiana/metairie/,https://dentistsatlas.com/stats/
+131,Anchorage,AK,Alaska,102,https://dentistsatlas.com/alaska/anchorage/,https://dentistsatlas.com/stats/
+132,Flushing,NY,New York,102,https://dentistsatlas.com/new-york/flushing/,https://dentistsatlas.com/stats/
+133,Arlington,VA,Virginia,101,https://dentistsatlas.com/virginia/arlington/,https://dentistsatlas.com/stats/
+134,Huntsville,AL,Alabama,101,https://dentistsatlas.com/alabama/huntsville/,https://dentistsatlas.com/stats/
+135,McKinney,TX,Texas,101,https://dentistsatlas.com/texas/mckinney/,https://dentistsatlas.com/stats/
+136,Fullerton,CA,California,100,https://dentistsatlas.com/california/fullerton/,https://dentistsatlas.com/stats/
+137,Cypress,TX,Texas,99,https://dentistsatlas.com/texas/cypress/,https://dentistsatlas.com/stats/
+138,Wilmington,NC,North Carolina,99,https://dentistsatlas.com/north-carolina/wilmington/,https://dentistsatlas.com/stats/
+139,Detroit,MI,Michigan,98,https://dentistsatlas.com/michigan/detroit/,https://dentistsatlas.com/stats/
+140,Garland,TX,Texas,98,https://dentistsatlas.com/texas/garland/,https://dentistsatlas.com/stats/
+141,Cary,NC,North Carolina,97,https://dentistsatlas.com/north-carolina/cary/,https://dentistsatlas.com/stats/
+142,Naperville,IL,Illinois,97,https://dentistsatlas.com/illinois/naperville/,https://dentistsatlas.com/stats/
+143,Lakewood,CO,Colorado,96,https://dentistsatlas.com/colorado/lakewood/,https://dentistsatlas.com/stats/
+144,Richardson,TX,Texas,96,https://dentistsatlas.com/texas/richardson/,https://dentistsatlas.com/stats/
+145,Ann Arbor,MI,Michigan,95,https://dentistsatlas.com/michigan/ann-arbor/,https://dentistsatlas.com/stats/
+146,Oakland,CA,California,94,https://dentistsatlas.com/california/oakland/,https://dentistsatlas.com/stats/
+147,Peoria,AZ,Arizona,94,https://dentistsatlas.com/arizona/peoria/,https://dentistsatlas.com/stats/
+148,Salem,OR,Oregon,94,https://dentistsatlas.com/oregon/salem/,https://dentistsatlas.com/stats/
+149,St Petersburg,FL,Florida,93,https://dentistsatlas.com/florida/st-petersburg/,https://dentistsatlas.com/stats/
+150,Corona,CA,California,92,https://dentistsatlas.com/california/corona/,https://dentistsatlas.com/stats/
+151,Oxnard,CA,California,92,https://dentistsatlas.com/california/oxnard/,https://dentistsatlas.com/stats/
+152,Elk Grove,CA,California,91,https://dentistsatlas.com/california/elk-grove/,https://dentistsatlas.com/stats/
+153,Garden Grove,CA,California,91,https://dentistsatlas.com/california/garden-grove/,https://dentistsatlas.com/stats/
+154,Rancho Cucamonga,CA,California,91,https://dentistsatlas.com/california/rancho-cucamonga/,https://dentistsatlas.com/stats/
+155,Burbank,CA,California,90,https://dentistsatlas.com/california/burbank/,https://dentistsatlas.com/stats/
+156,Escondido,CA,California,90,https://dentistsatlas.com/california/escondido/,https://dentistsatlas.com/stats/
+157,Fort Collins,CO,Colorado,90,https://dentistsatlas.com/colorado/fort-collins/,https://dentistsatlas.com/stats/
+158,Plantation,FL,Florida,90,https://dentistsatlas.com/florida/plantation/,https://dentistsatlas.com/stats/
+159,Coral Gables,FL,Florida,89,https://dentistsatlas.com/florida/coral-gables/,https://dentistsatlas.com/stats/
+160,Santa Clarita,CA,California,89,https://dentistsatlas.com/california/santa-clarita/,https://dentistsatlas.com/stats/
+161,Springfield,MO,Missouri,89,https://dentistsatlas.com/missouri/springfield/,https://dentistsatlas.com/stats/
+162,Tempe,AZ,Arizona,89,https://dentistsatlas.com/arizona/tempe/,https://dentistsatlas.com/stats/
+163,Buffalo,NY,New York,88,https://dentistsatlas.com/new-york/buffalo/,https://dentistsatlas.com/stats/
+164,Falls Church,VA,Virginia,88,https://dentistsatlas.com/virginia/falls-church/,https://dentistsatlas.com/stats/
+165,Ocala,FL,Florida,88,https://dentistsatlas.com/florida/ocala/,https://dentistsatlas.com/stats/
+166,Saint Louis,MO,Missouri,87,https://dentistsatlas.com/missouri/saint-louis/,https://dentistsatlas.com/stats/
+167,Wilmington,DE,Delaware,87,https://dentistsatlas.com/delaware/wilmington/,https://dentistsatlas.com/stats/
+168,Gaithersburg,MD,Maryland,86,https://dentistsatlas.com/maryland/gaithersburg/,https://dentistsatlas.com/stats/
+169,Lubbock,TX,Texas,86,https://dentistsatlas.com/texas/lubbock/,https://dentistsatlas.com/stats/
+170,Santa Monica,CA,California,86,https://dentistsatlas.com/california/santa-monica/,https://dentistsatlas.com/stats/
+171,West Palm Beach,FL,Florida,86,https://dentistsatlas.com/florida/west-palm-beach/,https://dentistsatlas.com/stats/
+172,Hollywood,FL,Florida,85,https://dentistsatlas.com/florida/hollywood/,https://dentistsatlas.com/stats/
+173,Little Rock,AR,Arkansas,85,https://dentistsatlas.com/arkansas/little-rock/,https://dentistsatlas.com/stats/
+174,Overland Park,KS,Kansas,85,https://dentistsatlas.com/kansas/overland-park/,https://dentistsatlas.com/stats/
+175,Clearwater,FL,Florida,84,https://dentistsatlas.com/florida/clearwater/,https://dentistsatlas.com/stats/
+176,Thousand Oaks,CA,California,84,https://dentistsatlas.com/california/thousand-oaks/,https://dentistsatlas.com/stats/
+177,Worcester,MA,Massachusetts,84,https://dentistsatlas.com/massachusetts/worcester/,https://dentistsatlas.com/stats/
+178,Boynton Beach,FL,Florida,83,https://dentistsatlas.com/florida/boynton-beach/,https://dentistsatlas.com/stats/
+179,Carrollton,TX,Texas,83,https://dentistsatlas.com/texas/carrollton/,https://dentistsatlas.com/stats/
+180,Santa Barbara,CA,California,83,https://dentistsatlas.com/california/santa-barbara/,https://dentistsatlas.com/stats/
+181,Woodbridge,VA,Virginia,83,https://dentistsatlas.com/virginia/woodbridge/,https://dentistsatlas.com/stats/
+182,Coral Springs,FL,Florida,82,https://dentistsatlas.com/florida/coral-springs/,https://dentistsatlas.com/stats/
+183,Temecula,CA,California,82,https://dentistsatlas.com/california/temecula/,https://dentistsatlas.com/stats/
+184,Milpitas,CA,California,81,https://dentistsatlas.com/california/milpitas/,https://dentistsatlas.com/stats/
+185,Mobile,AL,Alabama,81,https://dentistsatlas.com/alabama/mobile/,https://dentistsatlas.com/stats/
+186,Frederick,MD,Maryland,80,https://dentistsatlas.com/maryland/frederick/,https://dentistsatlas.com/stats/
+187,Shreveport,LA,Louisiana,80,https://dentistsatlas.com/louisiana/shreveport/,https://dentistsatlas.com/stats/
+188,Toledo,OH,Ohio,80,https://dentistsatlas.com/ohio/toledo/,https://dentistsatlas.com/stats/
+189,Centennial,CO,Colorado,79,https://dentistsatlas.com/colorado/centennial/,https://dentistsatlas.com/stats/
+190,Melbourne,FL,Florida,79,https://dentistsatlas.com/florida/melbourne/,https://dentistsatlas.com/stats/
+191,San Mateo,CA,California,79,https://dentistsatlas.com/california/san-mateo/,https://dentistsatlas.com/stats/
+192,Humble,TX,Texas,78,https://dentistsatlas.com/texas/humble/,https://dentistsatlas.com/stats/
+193,San Bernardino,CA,California,78,https://dentistsatlas.com/california/san-bernardino/,https://dentistsatlas.com/stats/
+194,Eugene,OR,Oregon,77,https://dentistsatlas.com/oregon/eugene/,https://dentistsatlas.com/stats/
+195,Gainesville,FL,Florida,77,https://dentistsatlas.com/florida/gainesville/,https://dentistsatlas.com/stats/
+196,Murfreesboro,TN,Tennessee,77,https://dentistsatlas.com/tennessee/murfreesboro/,https://dentistsatlas.com/stats/
+197,Tallahassee,FL,Florida,77,https://dentistsatlas.com/florida/tallahassee/,https://dentistsatlas.com/stats/
+198,Walnut Creek,CA,California,77,https://dentistsatlas.com/california/walnut-creek/,https://dentistsatlas.com/stats/
+199,Arlington Heights,IL,Illinois,76,https://dentistsatlas.com/illinois/arlington-heights/,https://dentistsatlas.com/stats/
+200,Livonia,MI,Michigan,76,https://dentistsatlas.com/michigan/livonia/,https://dentistsatlas.com/stats/
+201,Ventura,CA,California,76,https://dentistsatlas.com/california/ventura/,https://dentistsatlas.com/stats/
+202,Allen,TX,Texas,75,https://dentistsatlas.com/texas/allen/,https://dentistsatlas.com/stats/
+203,Ontario,CA,California,75,https://dentistsatlas.com/california/ontario/,https://dentistsatlas.com/stats/
+204,Jersey City,NJ,New Jersey,74,https://dentistsatlas.com/new-jersey/jersey-city/,https://dentistsatlas.com/stats/
+205,Lafayette,LA,Louisiana,74,https://dentistsatlas.com/louisiana/lafayette/,https://dentistsatlas.com/stats/
+206,Pensacola,FL,Florida,74,https://dentistsatlas.com/florida/pensacola/,https://dentistsatlas.com/stats/
+207,Pleasanton,CA,California,74,https://dentistsatlas.com/california/pleasanton/,https://dentistsatlas.com/stats/
+208,Lakeland,FL,Florida,73,https://dentistsatlas.com/florida/lakeland/,https://dentistsatlas.com/stats/
+209,Sterling Heights,MI,Michigan,73,https://dentistsatlas.com/michigan/sterling-heights/,https://dentistsatlas.com/stats/
+210,Whittier,CA,California,73,https://dentistsatlas.com/california/whittier/,https://dentistsatlas.com/stats/
+211,Concord,CA,California,72,https://dentistsatlas.com/california/concord/,https://dentistsatlas.com/stats/
+212,Hempstead,NY,New York,72,https://dentistsatlas.com/new-york/hempstead/,https://dentistsatlas.com/stats/
+213,Mission Viejo,CA,California,72,https://dentistsatlas.com/california/mission-viejo/,https://dentistsatlas.com/stats/
+214,Round Rock,TX,Texas,72,https://dentistsatlas.com/texas/round-rock/,https://dentistsatlas.com/stats/
+215,Stamford,CT,Connecticut,72,https://dentistsatlas.com/connecticut/stamford/,https://dentistsatlas.com/stats/
+216,Tyler,TX,Texas,72,https://dentistsatlas.com/texas/tyler/,https://dentistsatlas.com/stats/
+217,Allentown,PA,Pennsylvania,71,https://dentistsatlas.com/pennsylvania/allentown/,https://dentistsatlas.com/stats/
+218,Federal Way,WA,Washington,71,https://dentistsatlas.com/washington/federal-way/,https://dentistsatlas.com/stats/
+219,San Ramon,CA,California,71,https://dentistsatlas.com/california/san-ramon/,https://dentistsatlas.com/stats/
+220,Amarillo,TX,Texas,70,https://dentistsatlas.com/texas/amarillo/,https://dentistsatlas.com/stats/
+221,Chesapeake,VA,Virginia,70,https://dentistsatlas.com/virginia/chesapeake/,https://dentistsatlas.com/stats/
+222,Dayton,OH,Ohio,70,https://dentistsatlas.com/ohio/dayton/,https://dentistsatlas.com/stats/
+223,Everett,WA,Washington,70,https://dentistsatlas.com/washington/everett/,https://dentistsatlas.com/stats/
+224,Madison,WI,Wisconsin,70,https://dentistsatlas.com/wisconsin/madison/,https://dentistsatlas.com/stats/
+225,Richmond,TX,Texas,70,https://dentistsatlas.com/texas/richmond/,https://dentistsatlas.com/stats/
+226,Vienna,VA,Virginia,70,https://dentistsatlas.com/virginia/vienna/,https://dentistsatlas.com/stats/
+227,Boulder,CO,Colorado,69,https://dentistsatlas.com/colorado/boulder/,https://dentistsatlas.com/stats/
+228,Delray Beach,FL,Florida,69,https://dentistsatlas.com/florida/delray-beach/,https://dentistsatlas.com/stats/
+229,Pasadena,TX,Texas,69,https://dentistsatlas.com/texas/pasadena/,https://dentistsatlas.com/stats/
+230,Savannah,GA,Georgia,69,https://dentistsatlas.com/georgia/savannah/,https://dentistsatlas.com/stats/
+231,Augusta,GA,Georgia,68,https://dentistsatlas.com/georgia/augusta/,https://dentistsatlas.com/stats/
+232,Brandon,FL,Florida,68,https://dentistsatlas.com/florida/brandon/,https://dentistsatlas.com/stats/
+233,Encino,CA,California,68,https://dentistsatlas.com/california/encino/,https://dentistsatlas.com/stats/
+234,Fredericksburg,VA,Virginia,68,https://dentistsatlas.com/virginia/fredericksburg/,https://dentistsatlas.com/stats/
+235,La Mesa,CA,California,68,https://dentistsatlas.com/california/la-mesa/,https://dentistsatlas.com/stats/
+236,Pearland,TX,Texas,68,https://dentistsatlas.com/texas/pearland/,https://dentistsatlas.com/stats/
+237,Redlands,CA,California,68,https://dentistsatlas.com/california/redlands/,https://dentistsatlas.com/stats/
+238,Upland,CA,California,68,https://dentistsatlas.com/california/upland/,https://dentistsatlas.com/stats/
+239,Asheville,NC,North Carolina,67,https://dentistsatlas.com/north-carolina/asheville/,https://dentistsatlas.com/stats/
+240,Billings,MT,Montana,67,https://dentistsatlas.com/montana/billings/,https://dentistsatlas.com/stats/
+241,Columbus,GA,Georgia,67,https://dentistsatlas.com/georgia/columbus/,https://dentistsatlas.com/stats/
+242,Conroe,TX,Texas,67,https://dentistsatlas.com/texas/conroe/,https://dentistsatlas.com/stats/
+243,Duluth,GA,Georgia,67,https://dentistsatlas.com/georgia/duluth/,https://dentistsatlas.com/stats/
+244,Midlothian,VA,Virginia,67,https://dentistsatlas.com/virginia/midlothian/,https://dentistsatlas.com/stats/
+245,Olympia,WA,Washington,67,https://dentistsatlas.com/washington/olympia/,https://dentistsatlas.com/stats/
+246,Renton,WA,Washington,67,https://dentistsatlas.com/washington/renton/,https://dentistsatlas.com/stats/
+247,Winston-Salem,NC,North Carolina,67,https://dentistsatlas.com/north-carolina/winston-salem/,https://dentistsatlas.com/stats/
+248,Downey,CA,California,66,https://dentistsatlas.com/california/downey/,https://dentistsatlas.com/stats/
+249,Edmond,OK,Oklahoma,66,https://dentistsatlas.com/oklahoma/edmond/,https://dentistsatlas.com/stats/
+250,Skokie,IL,Illinois,66,https://dentistsatlas.com/illinois/skokie/,https://dentistsatlas.com/stats/

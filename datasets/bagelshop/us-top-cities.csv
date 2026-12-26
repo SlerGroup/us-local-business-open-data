@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,244,https://bagelshopatlas.com/new-york/new-york/,https://bagelshopatlas.com/stats/
+2,Brooklyn,NY,New York,141,https://bagelshopatlas.com/new-york/brooklyn/,https://bagelshopatlas.com/stats/
+3,Staten Island,NY,New York,51,https://bagelshopatlas.com/new-york/staten-island/,https://bagelshopatlas.com/stats/
+4,Chicago,IL,Illinois,50,https://bagelshopatlas.com/illinois/chicago/,https://bagelshopatlas.com/stats/
+5,Los Angeles,CA,California,45,https://bagelshopatlas.com/california/los-angeles/,https://bagelshopatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,44,https://bagelshopatlas.com/pennsylvania/philadelphia/,https://bagelshopatlas.com/stats/
+7,San Francisco,CA,California,37,https://bagelshopatlas.com/california/san-francisco/,https://bagelshopatlas.com/stats/
+8,Las Vegas,NV,Nevada,34,https://bagelshopatlas.com/nevada/las-vegas/,https://bagelshopatlas.com/stats/
+9,San Diego,CA,California,33,https://bagelshopatlas.com/california/san-diego/,https://bagelshopatlas.com/stats/
+10,Dallas,TX,Texas,31,https://bagelshopatlas.com/texas/dallas/,https://bagelshopatlas.com/stats/
+11,Houston,TX,Texas,31,https://bagelshopatlas.com/texas/houston/,https://bagelshopatlas.com/stats/
+12,Denver,CO,Colorado,30,https://bagelshopatlas.com/colorado/denver/,https://bagelshopatlas.com/stats/
+13,Portland,OR,Oregon,30,https://bagelshopatlas.com/oregon/portland/,https://bagelshopatlas.com/stats/
+14,Seattle,WA,Washington,28,https://bagelshopatlas.com/washington/seattle/,https://bagelshopatlas.com/stats/
+15,Charlotte,NC,North Carolina,26,https://bagelshopatlas.com/north-carolina/charlotte/,https://bagelshopatlas.com/stats/
+16,Miami,FL,Florida,25,https://bagelshopatlas.com/florida/miami/,https://bagelshopatlas.com/stats/
+17,Boca Raton,FL,Florida,24,https://bagelshopatlas.com/florida/boca-raton/,https://bagelshopatlas.com/stats/
+18,Washington,DC,District of Columbia,24,https://bagelshopatlas.com/district-of-columbia/washington/,https://bagelshopatlas.com/stats/
+19,Atlanta,GA,Georgia,23,https://bagelshopatlas.com/georgia/atlanta/,https://bagelshopatlas.com/stats/
+20,Austin,TX,Texas,23,https://bagelshopatlas.com/texas/austin/,https://bagelshopatlas.com/stats/
+21,Phoenix,AZ,Arizona,23,https://bagelshopatlas.com/arizona/phoenix/,https://bagelshopatlas.com/stats/
+22,Pittsburgh,PA,Pennsylvania,22,https://bagelshopatlas.com/pennsylvania/pittsburgh/,https://bagelshopatlas.com/stats/
+23,San Jose,CA,California,22,https://bagelshopatlas.com/california/san-jose/,https://bagelshopatlas.com/stats/
+24,Boston,MA,Massachusetts,21,https://bagelshopatlas.com/massachusetts/boston/,https://bagelshopatlas.com/stats/
+25,Tampa,FL,Florida,21,https://bagelshopatlas.com/florida/tampa/,https://bagelshopatlas.com/stats/
+26,Orlando,FL,Florida,20,https://bagelshopatlas.com/florida/orlando/,https://bagelshopatlas.com/stats/
+27,Brookhaven,NY,New York,19,https://bagelshopatlas.com/new-york/brookhaven/,https://bagelshopatlas.com/stats/
+28,Tucson,AZ,Arizona,19,https://bagelshopatlas.com/arizona/tucson/,https://bagelshopatlas.com/stats/
+29,Baltimore,MD,Maryland,18,https://bagelshopatlas.com/maryland/baltimore/,https://bagelshopatlas.com/stats/
+30,Cincinnati,OH,Ohio,18,https://bagelshopatlas.com/ohio/cincinnati/,https://bagelshopatlas.com/stats/
+31,Columbus,OH,Ohio,14,https://bagelshopatlas.com/ohio/columbus/,https://bagelshopatlas.com/stats/
+32,Fort Lauderdale,FL,Florida,14,https://bagelshopatlas.com/florida/fort-lauderdale/,https://bagelshopatlas.com/stats/
+33,Jacksonville,FL,Florida,14,https://bagelshopatlas.com/florida/jacksonville/,https://bagelshopatlas.com/stats/
+34,Albuquerque,NM,New Mexico,13,https://bagelshopatlas.com/new-mexico/albuquerque/,https://bagelshopatlas.com/stats/
+35,Raleigh,NC,North Carolina,13,https://bagelshopatlas.com/north-carolina/raleigh/,https://bagelshopatlas.com/stats/
+36,San Antonio,TX,Texas,13,https://bagelshopatlas.com/texas/san-antonio/,https://bagelshopatlas.com/stats/
+37,Toms River,NJ,New Jersey,13,https://bagelshopatlas.com/new-jersey/toms-river/,https://bagelshopatlas.com/stats/
+38,Wilmington,NC,North Carolina,13,https://bagelshopatlas.com/north-carolina/wilmington/,https://bagelshopatlas.com/stats/
+39,Fort Worth,TX,Texas,12,https://bagelshopatlas.com/texas/fort-worth/,https://bagelshopatlas.com/stats/
+40,Gainesville,FL,Florida,12,https://bagelshopatlas.com/florida/gainesville/,https://bagelshopatlas.com/stats/
+41,Scottsdale,AZ,Arizona,12,https://bagelshopatlas.com/arizona/scottsdale/,https://bagelshopatlas.com/stats/
+42,Berkeley,CA,California,11,https://bagelshopatlas.com/california/berkeley/,https://bagelshopatlas.com/stats/
+43,Colorado Springs,CO,Colorado,11,https://bagelshopatlas.com/colorado/colorado-springs/,https://bagelshopatlas.com/stats/
+44,Hempstead,NY,New York,11,https://bagelshopatlas.com/new-york/hempstead/,https://bagelshopatlas.com/stats/
+45,Huntington Beach,CA,California,11,https://bagelshopatlas.com/california/huntington-beach/,https://bagelshopatlas.com/stats/
+46,Louisville,KY,Kentucky,11,https://bagelshopatlas.com/kentucky/louisville/,https://bagelshopatlas.com/stats/
+47,Minneapolis,MN,Minnesota,11,https://bagelshopatlas.com/minnesota/minneapolis/,https://bagelshopatlas.com/stats/
+48,Nashville,TN,Tennessee,11,https://bagelshopatlas.com/tennessee/nashville/,https://bagelshopatlas.com/stats/
+49,Richmond,VA,Virginia,11,https://bagelshopatlas.com/virginia/richmond/,https://bagelshopatlas.com/stats/
+50,Tallahassee,FL,Florida,11,https://bagelshopatlas.com/florida/tallahassee/,https://bagelshopatlas.com/stats/
+51,Boulder,CO,Colorado,10,https://bagelshopatlas.com/colorado/boulder/,https://bagelshopatlas.com/stats/
+52,Bronx,NY,New York,10,https://bagelshopatlas.com/new-york/bronx/,https://bagelshopatlas.com/stats/
+53,Charleston,SC,South Carolina,10,https://bagelshopatlas.com/south-carolina/charleston/,https://bagelshopatlas.com/stats/
+54,Forest Hills,NY,New York,10,https://bagelshopatlas.com/new-york/forest-hills/,https://bagelshopatlas.com/stats/
+55,Huntington,NY,New York,10,https://bagelshopatlas.com/new-york/huntington/,https://bagelshopatlas.com/stats/
+56,Indianapolis,IN,Indiana,10,https://bagelshopatlas.com/indiana/indianapolis/,https://bagelshopatlas.com/stats/
+57,Oakland,CA,California,10,https://bagelshopatlas.com/california/oakland/,https://bagelshopatlas.com/stats/
+58,Rochester,NY,New York,10,https://bagelshopatlas.com/new-york/rochester/,https://bagelshopatlas.com/stats/
+59,Salt Lake City,UT,Utah,10,https://bagelshopatlas.com/utah/salt-lake-city/,https://bagelshopatlas.com/stats/
+60,Winter Park,FL,Florida,10,https://bagelshopatlas.com/florida/winter-park/,https://bagelshopatlas.com/stats/
+61,Astoria,NY,New York,9,https://bagelshopatlas.com/new-york/astoria/,https://bagelshopatlas.com/stats/
+62,Aurora,CO,Colorado,9,https://bagelshopatlas.com/colorado/aurora/,https://bagelshopatlas.com/stats/
+63,Coral Springs,FL,Florida,9,https://bagelshopatlas.com/florida/coral-springs/,https://bagelshopatlas.com/stats/
+64,Delray Beach,FL,Florida,9,https://bagelshopatlas.com/florida/delray-beach/,https://bagelshopatlas.com/stats/
+65,Freehold,NJ,New Jersey,9,https://bagelshopatlas.com/new-jersey/freehold/,https://bagelshopatlas.com/stats/
+66,Fresno,CA,California,9,https://bagelshopatlas.com/california/fresno/,https://bagelshopatlas.com/stats/
+67,Grand Rapids,MI,Michigan,9,https://bagelshopatlas.com/michigan/grand-rapids/,https://bagelshopatlas.com/stats/
+68,Greensboro,NC,North Carolina,9,https://bagelshopatlas.com/north-carolina/greensboro/,https://bagelshopatlas.com/stats/
+69,Knoxville,TN,Tennessee,9,https://bagelshopatlas.com/tennessee/knoxville/,https://bagelshopatlas.com/stats/
+70,Oceanside,NY,New York,9,https://bagelshopatlas.com/new-york/oceanside/,https://bagelshopatlas.com/stats/
+71,Santa Clara,CA,California,9,https://bagelshopatlas.com/california/santa-clara/,https://bagelshopatlas.com/stats/
+72,Smithtown,NY,New York,9,https://bagelshopatlas.com/new-york/smithtown/,https://bagelshopatlas.com/stats/
+73,Wayne,NJ,New Jersey,9,https://bagelshopatlas.com/new-jersey/wayne/,https://bagelshopatlas.com/stats/
+74,Boise,ID,Idaho,8,https://bagelshopatlas.com/idaho/boise/,https://bagelshopatlas.com/stats/
+75,Clermont,FL,Florida,8,https://bagelshopatlas.com/florida/clermont/,https://bagelshopatlas.com/stats/
+76,Clifton,NJ,New Jersey,8,https://bagelshopatlas.com/new-jersey/clifton/,https://bagelshopatlas.com/stats/
+77,Fort Myers,FL,Florida,8,https://bagelshopatlas.com/florida/fort-myers/,https://bagelshopatlas.com/stats/
+78,Jersey City,NJ,New Jersey,8,https://bagelshopatlas.com/new-jersey/jersey-city/,https://bagelshopatlas.com/stats/
+79,Kansas City,MO,Missouri,8,https://bagelshopatlas.com/missouri/kansas-city/,https://bagelshopatlas.com/stats/
+80,Norwalk,CT,Connecticut,8,https://bagelshopatlas.com/connecticut/norwalk/,https://bagelshopatlas.com/stats/
+81,Oklahoma City,OK,Oklahoma,8,https://bagelshopatlas.com/oklahoma/oklahoma-city/,https://bagelshopatlas.com/stats/
+82,Providence,RI,Rhode Island,8,https://bagelshopatlas.com/rhode-island/providence/,https://bagelshopatlas.com/stats/
+83,Sacramento,CA,California,8,https://bagelshopatlas.com/california/sacramento/,https://bagelshopatlas.com/stats/
+84,Spokane,WA,Washington,8,https://bagelshopatlas.com/washington/spokane/,https://bagelshopatlas.com/stats/
+85,St Petersburg,FL,Florida,8,https://bagelshopatlas.com/florida/st-petersburg/,https://bagelshopatlas.com/stats/
+86,Tempe,AZ,Arizona,8,https://bagelshopatlas.com/arizona/tempe/,https://bagelshopatlas.com/stats/
+87,Toledo,OH,Ohio,8,https://bagelshopatlas.com/ohio/toledo/,https://bagelshopatlas.com/stats/
+88,Tulsa,OK,Oklahoma,8,https://bagelshopatlas.com/oklahoma/tulsa/,https://bagelshopatlas.com/stats/
+89,West Palm Beach,FL,Florida,8,https://bagelshopatlas.com/florida/west-palm-beach/,https://bagelshopatlas.com/stats/
+90,Alexandria,VA,Virginia,7,https://bagelshopatlas.com/virginia/alexandria/,https://bagelshopatlas.com/stats/
+91,Allentown,PA,Pennsylvania,7,https://bagelshopatlas.com/pennsylvania/allentown/,https://bagelshopatlas.com/stats/
+92,Athens,GA,Georgia,7,https://bagelshopatlas.com/georgia/athens/,https://bagelshopatlas.com/stats/
+93,Bayonne,NJ,New Jersey,7,https://bagelshopatlas.com/new-jersey/bayonne/,https://bagelshopatlas.com/stats/
+94,Bethlehem,PA,Pennsylvania,7,https://bagelshopatlas.com/pennsylvania/bethlehem/,https://bagelshopatlas.com/stats/
+95,Bradenton,FL,Florida,7,https://bagelshopatlas.com/florida/bradenton/,https://bagelshopatlas.com/stats/
+96,Buffalo,NY,New York,7,https://bagelshopatlas.com/new-york/buffalo/,https://bagelshopatlas.com/stats/
+97,Carlsbad,CA,California,7,https://bagelshopatlas.com/california/carlsbad/,https://bagelshopatlas.com/stats/
+98,Cleveland,OH,Ohio,7,https://bagelshopatlas.com/ohio/cleveland/,https://bagelshopatlas.com/stats/
+99,Edison,NJ,New Jersey,7,https://bagelshopatlas.com/new-jersey/edison/,https://bagelshopatlas.com/stats/
+100,Fairfield,CT,Connecticut,7,https://bagelshopatlas.com/connecticut/fairfield/,https://bagelshopatlas.com/stats/
+101,Fort Collins,CO,Colorado,7,https://bagelshopatlas.com/colorado/fort-collins/,https://bagelshopatlas.com/stats/
+102,Irvine,CA,California,7,https://bagelshopatlas.com/california/irvine/,https://bagelshopatlas.com/stats/
+103,Islip,NY,New York,7,https://bagelshopatlas.com/new-york/islip/,https://bagelshopatlas.com/stats/
+104,Lexington,KY,Kentucky,7,https://bagelshopatlas.com/kentucky/lexington/,https://bagelshopatlas.com/stats/
+105,Madison,WI,Wisconsin,7,https://bagelshopatlas.com/wisconsin/madison/,https://bagelshopatlas.com/stats/
+106,Marietta,GA,Georgia,7,https://bagelshopatlas.com/georgia/marietta/,https://bagelshopatlas.com/stats/
+107,Matawan,NJ,New Jersey,7,https://bagelshopatlas.com/new-jersey/matawan/,https://bagelshopatlas.com/stats/
+108,Memphis,TN,Tennessee,7,https://bagelshopatlas.com/tennessee/memphis/,https://bagelshopatlas.com/stats/
+109,Montclair,NJ,New Jersey,7,https://bagelshopatlas.com/new-jersey/montclair/,https://bagelshopatlas.com/stats/
+110,New Orleans,LA,Louisiana,7,https://bagelshopatlas.com/louisiana/new-orleans/,https://bagelshopatlas.com/stats/
+111,New Rochelle,NY,New York,7,https://bagelshopatlas.com/new-york/new-rochelle/,https://bagelshopatlas.com/stats/
+112,Newark,DE,Delaware,7,https://bagelshopatlas.com/delaware/newark/,https://bagelshopatlas.com/stats/
+113,Pembroke Pines,FL,Florida,7,https://bagelshopatlas.com/florida/pembroke-pines/,https://bagelshopatlas.com/stats/
+114,Plano,TX,Texas,7,https://bagelshopatlas.com/texas/plano/,https://bagelshopatlas.com/stats/
+115,Portland,ME,Maine,7,https://bagelshopatlas.com/maine/portland/,https://bagelshopatlas.com/stats/
+116,Stuart,FL,Florida,7,https://bagelshopatlas.com/florida/stuart/,https://bagelshopatlas.com/stats/
+117,Teaneck,NJ,New Jersey,7,https://bagelshopatlas.com/new-jersey/teaneck/,https://bagelshopatlas.com/stats/
+118,Yonkers,NY,New York,7,https://bagelshopatlas.com/new-york/yonkers/,https://bagelshopatlas.com/stats/
+119,Alpharetta,GA,Georgia,6,https://bagelshopatlas.com/georgia/alpharetta/,https://bagelshopatlas.com/stats/
+120,Annapolis,MD,Maryland,6,https://bagelshopatlas.com/maryland/annapolis/,https://bagelshopatlas.com/stats/
+121,Arlington,VA,Virginia,6,https://bagelshopatlas.com/virginia/arlington/,https://bagelshopatlas.com/stats/
+122,Baton Rouge,LA,Louisiana,6,https://bagelshopatlas.com/louisiana/baton-rouge/,https://bagelshopatlas.com/stats/
+123,Burlington,VT,Vermont,6,https://bagelshopatlas.com/vermont/burlington/,https://bagelshopatlas.com/stats/
+124,Cambridge,MA,Massachusetts,6,https://bagelshopatlas.com/massachusetts/cambridge/,https://bagelshopatlas.com/stats/
+125,Chapel Hill,NC,North Carolina,6,https://bagelshopatlas.com/north-carolina/chapel-hill/,https://bagelshopatlas.com/stats/
+126,Cherry Hill,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/cherry-hill/,https://bagelshopatlas.com/stats/
+127,Clarkstown,NY,New York,6,https://bagelshopatlas.com/new-york/clarkstown/,https://bagelshopatlas.com/stats/
+128,Commack,NY,New York,6,https://bagelshopatlas.com/new-york/commack/,https://bagelshopatlas.com/stats/
+129,Durham,NC,North Carolina,6,https://bagelshopatlas.com/north-carolina/durham/,https://bagelshopatlas.com/stats/
+130,East Brunswick,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/east-brunswick/,https://bagelshopatlas.com/stats/
+131,Fair Lawn,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/fair-lawn/,https://bagelshopatlas.com/stats/
+132,Fairfax,VA,Virginia,6,https://bagelshopatlas.com/virginia/fairfax/,https://bagelshopatlas.com/stats/
+133,Flushing,NY,New York,6,https://bagelshopatlas.com/new-york/flushing/,https://bagelshopatlas.com/stats/
+134,Fort Lee,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/fort-lee/,https://bagelshopatlas.com/stats/
+135,Fort Wayne,IN,Indiana,6,https://bagelshopatlas.com/indiana/fort-wayne/,https://bagelshopatlas.com/stats/
+136,Franklin Square,NY,New York,6,https://bagelshopatlas.com/new-york/franklin-square/,https://bagelshopatlas.com/stats/
+137,Gilbert,AZ,Arizona,6,https://bagelshopatlas.com/arizona/gilbert/,https://bagelshopatlas.com/stats/
+138,Glendale,AZ,Arizona,6,https://bagelshopatlas.com/arizona/glendale/,https://bagelshopatlas.com/stats/
+139,Hackettstown,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/hackettstown/,https://bagelshopatlas.com/stats/
+140,Hoboken,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/hoboken/,https://bagelshopatlas.com/stats/
+141,Lakewood,CO,Colorado,6,https://bagelshopatlas.com/colorado/lakewood/,https://bagelshopatlas.com/stats/
+142,Littleton,CO,Colorado,6,https://bagelshopatlas.com/colorado/littleton/,https://bagelshopatlas.com/stats/
+143,Long Beach,CA,California,6,https://bagelshopatlas.com/california/long-beach/,https://bagelshopatlas.com/stats/
+144,Long Island City,NY,New York,6,https://bagelshopatlas.com/new-york/long-island-city/,https://bagelshopatlas.com/stats/
+145,Marlton,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/marlton/,https://bagelshopatlas.com/stats/
+146,Melbourne,FL,Florida,6,https://bagelshopatlas.com/florida/melbourne/,https://bagelshopatlas.com/stats/
+147,Merrick,NY,New York,6,https://bagelshopatlas.com/new-york/merrick/,https://bagelshopatlas.com/stats/
+148,Myrtle Beach,SC,South Carolina,6,https://bagelshopatlas.com/south-carolina/myrtle-beach/,https://bagelshopatlas.com/stats/
+149,Naples,FL,Florida,6,https://bagelshopatlas.com/florida/naples/,https://bagelshopatlas.com/stats/
+150,Ocean City,MD,Maryland,6,https://bagelshopatlas.com/maryland/ocean-city/,https://bagelshopatlas.com/stats/
+151,Oceanside,CA,California,6,https://bagelshopatlas.com/california/oceanside/,https://bagelshopatlas.com/stats/
+152,Omaha,NE,Nebraska,6,https://bagelshopatlas.com/nebraska/omaha/,https://bagelshopatlas.com/stats/
+153,Orange,CA,California,6,https://bagelshopatlas.com/california/orange/,https://bagelshopatlas.com/stats/
+154,Paramus,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/paramus/,https://bagelshopatlas.com/stats/
+155,Plantation,FL,Florida,6,https://bagelshopatlas.com/florida/plantation/,https://bagelshopatlas.com/stats/
+156,Port Washington,NY,New York,6,https://bagelshopatlas.com/new-york/port-washington/,https://bagelshopatlas.com/stats/
+157,Riverhead,NY,New York,6,https://bagelshopatlas.com/new-york/riverhead/,https://bagelshopatlas.com/stats/
+158,Rockville,MD,Maryland,6,https://bagelshopatlas.com/maryland/rockville/,https://bagelshopatlas.com/stats/
+159,Sandy,UT,Utah,6,https://bagelshopatlas.com/utah/sandy/,https://bagelshopatlas.com/stats/
+160,Santa Rosa,CA,California,6,https://bagelshopatlas.com/california/santa-rosa/,https://bagelshopatlas.com/stats/
+161,Sarasota,FL,Florida,6,https://bagelshopatlas.com/florida/sarasota/,https://bagelshopatlas.com/stats/
+162,Silver Spring,MD,Maryland,6,https://bagelshopatlas.com/maryland/silver-spring/,https://bagelshopatlas.com/stats/
+163,State College,PA,Pennsylvania,6,https://bagelshopatlas.com/pennsylvania/state-college/,https://bagelshopatlas.com/stats/
+164,Trenton,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/trenton/,https://bagelshopatlas.com/stats/
+165,Union,NJ,New Jersey,6,https://bagelshopatlas.com/new-jersey/union/,https://bagelshopatlas.com/stats/
+166,Vienna,VA,Virginia,6,https://bagelshopatlas.com/virginia/vienna/,https://bagelshopatlas.com/stats/
+167,Virginia Beach,VA,Virginia,6,https://bagelshopatlas.com/virginia/virginia-beach/,https://bagelshopatlas.com/stats/
+168,Wantagh,NY,New York,6,https://bagelshopatlas.com/new-york/wantagh/,https://bagelshopatlas.com/stats/
+169,West Hartford,CT,Connecticut,6,https://bagelshopatlas.com/connecticut/west-hartford/,https://bagelshopatlas.com/stats/
+170,Winston-Salem,NC,North Carolina,6,https://bagelshopatlas.com/north-carolina/winston-salem/,https://bagelshopatlas.com/stats/
+171,Akron,OH,Ohio,5,https://bagelshopatlas.com/ohio/akron/,https://bagelshopatlas.com/stats/
+172,Ann Arbor,MI,Michigan,5,https://bagelshopatlas.com/michigan/ann-arbor/,https://bagelshopatlas.com/stats/
+173,Bensalem,PA,Pennsylvania,5,https://bagelshopatlas.com/pennsylvania/bensalem/,https://bagelshopatlas.com/stats/
+174,Bloomington,IN,Indiana,5,https://bagelshopatlas.com/indiana/bloomington/,https://bagelshopatlas.com/stats/
+175,Brick,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/brick/,https://bagelshopatlas.com/stats/
+176,Cape Coral,FL,Florida,5,https://bagelshopatlas.com/florida/cape-coral/,https://bagelshopatlas.com/stats/
+177,Cary,NC,North Carolina,5,https://bagelshopatlas.com/north-carolina/cary/,https://bagelshopatlas.com/stats/
+178,Centennial,CO,Colorado,5,https://bagelshopatlas.com/colorado/centennial/,https://bagelshopatlas.com/stats/
+179,Charlottesville,VA,Virginia,5,https://bagelshopatlas.com/virginia/charlottesville/,https://bagelshopatlas.com/stats/
+180,Corona,CA,California,5,https://bagelshopatlas.com/california/corona/,https://bagelshopatlas.com/stats/
+181,Dearborn,MI,Michigan,5,https://bagelshopatlas.com/michigan/dearborn/,https://bagelshopatlas.com/stats/
+182,Detroit,MI,Michigan,5,https://bagelshopatlas.com/michigan/detroit/,https://bagelshopatlas.com/stats/
+183,El Paso,TX,Texas,5,https://bagelshopatlas.com/texas/el-paso/,https://bagelshopatlas.com/stats/
+184,Eugene,OR,Oregon,5,https://bagelshopatlas.com/oregon/eugene/,https://bagelshopatlas.com/stats/
+185,Fremont,CA,California,5,https://bagelshopatlas.com/california/fremont/,https://bagelshopatlas.com/stats/
+186,Great Neck,NY,New York,5,https://bagelshopatlas.com/new-york/great-neck/,https://bagelshopatlas.com/stats/
+187,Greenville,SC,South Carolina,5,https://bagelshopatlas.com/south-carolina/greenville/,https://bagelshopatlas.com/stats/
+188,Hackensack,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/hackensack/,https://bagelshopatlas.com/stats/
+189,Harrisonburg,VA,Virginia,5,https://bagelshopatlas.com/virginia/harrisonburg/,https://bagelshopatlas.com/stats/
+190,Hollywood,FL,Florida,5,https://bagelshopatlas.com/florida/hollywood/,https://bagelshopatlas.com/stats/
+191,Ithaca,NY,New York,5,https://bagelshopatlas.com/new-york/ithaca/,https://bagelshopatlas.com/stats/
+192,Jackson,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/jackson/,https://bagelshopatlas.com/stats/
+193,Jericho,NY,New York,5,https://bagelshopatlas.com/new-york/jericho/,https://bagelshopatlas.com/stats/
+194,Lake Mary,FL,Florida,5,https://bagelshopatlas.com/florida/lake-mary/,https://bagelshopatlas.com/stats/
+195,Las Cruces,NM,New Mexico,5,https://bagelshopatlas.com/new-mexico/las-cruces/,https://bagelshopatlas.com/stats/
+196,Lubbock,TX,Texas,5,https://bagelshopatlas.com/texas/lubbock/,https://bagelshopatlas.com/stats/
+197,Lynchburg,VA,Virginia,5,https://bagelshopatlas.com/virginia/lynchburg/,https://bagelshopatlas.com/stats/
+198,Massapequa,NY,New York,5,https://bagelshopatlas.com/new-york/massapequa/,https://bagelshopatlas.com/stats/
+199,McKinney,TX,Texas,5,https://bagelshopatlas.com/texas/mckinney/,https://bagelshopatlas.com/stats/
+200,Milwaukee,WI,Wisconsin,5,https://bagelshopatlas.com/wisconsin/milwaukee/,https://bagelshopatlas.com/stats/
+201,Missoula,MT,Montana,5,https://bagelshopatlas.com/montana/missoula/,https://bagelshopatlas.com/stats/
+202,Mountain View,CA,California,5,https://bagelshopatlas.com/california/mountain-view/,https://bagelshopatlas.com/stats/
+203,Mt Pleasant,SC,South Carolina,5,https://bagelshopatlas.com/south-carolina/mt-pleasant/,https://bagelshopatlas.com/stats/
+204,Naperville,IL,Illinois,5,https://bagelshopatlas.com/illinois/naperville/,https://bagelshopatlas.com/stats/
+205,New Hyde Park,NY,New York,5,https://bagelshopatlas.com/new-york/new-hyde-park/,https://bagelshopatlas.com/stats/
+206,Oyster Bay,NY,New York,5,https://bagelshopatlas.com/new-york/oyster-bay/,https://bagelshopatlas.com/stats/
+207,Palm Beach Gardens,FL,Florida,5,https://bagelshopatlas.com/florida/palm-beach-gardens/,https://bagelshopatlas.com/stats/
+208,Pensacola,FL,Florida,5,https://bagelshopatlas.com/florida/pensacola/,https://bagelshopatlas.com/stats/
+209,Pompano Beach,FL,Florida,5,https://bagelshopatlas.com/florida/pompano-beach/,https://bagelshopatlas.com/stats/
+210,Red Bank,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/red-bank/,https://bagelshopatlas.com/stats/
+211,Reno,NV,Nevada,5,https://bagelshopatlas.com/nevada/reno/,https://bagelshopatlas.com/stats/
+212,Salinas,CA,California,5,https://bagelshopatlas.com/california/salinas/,https://bagelshopatlas.com/stats/
+213,Sandy Springs,GA,Georgia,5,https://bagelshopatlas.com/georgia/sandy-springs/,https://bagelshopatlas.com/stats/
+214,Santa Monica,CA,California,5,https://bagelshopatlas.com/california/santa-monica/,https://bagelshopatlas.com/stats/
+215,Somerset,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/somerset/,https://bagelshopatlas.com/stats/
+216,Southfield,MI,Michigan,5,https://bagelshopatlas.com/michigan/southfield/,https://bagelshopatlas.com/stats/
+217,St Augustine,FL,Florida,5,https://bagelshopatlas.com/florida/st-augustine/,https://bagelshopatlas.com/stats/
+218,Stamford,CT,Connecticut,5,https://bagelshopatlas.com/connecticut/stamford/,https://bagelshopatlas.com/stats/
+219,Sunrise,FL,Florida,5,https://bagelshopatlas.com/florida/sunrise/,https://bagelshopatlas.com/stats/
+220,Totowa,NJ,New Jersey,5,https://bagelshopatlas.com/new-jersey/totowa/,https://bagelshopatlas.com/stats/
+221,Walnut Creek,CA,California,5,https://bagelshopatlas.com/california/walnut-creek/,https://bagelshopatlas.com/stats/
+222,West Babylon,NY,New York,5,https://bagelshopatlas.com/new-york/west-babylon/,https://bagelshopatlas.com/stats/
+223,Wilmington,DE,Delaware,5,https://bagelshopatlas.com/delaware/wilmington/,https://bagelshopatlas.com/stats/
+224,Woodland Hills,CA,California,5,https://bagelshopatlas.com/california/woodland-hills/,https://bagelshopatlas.com/stats/
+225,Alameda,CA,California,4,https://bagelshopatlas.com/california/alameda/,https://bagelshopatlas.com/stats/
+226,Albany,NY,New York,4,https://bagelshopatlas.com/new-york/albany/,https://bagelshopatlas.com/stats/
+227,Arlington,TX,Texas,4,https://bagelshopatlas.com/texas/arlington/,https://bagelshopatlas.com/stats/
+228,Asheville,NC,North Carolina,4,https://bagelshopatlas.com/north-carolina/asheville/,https://bagelshopatlas.com/stats/
+229,Barnegat,NJ,New Jersey,4,https://bagelshopatlas.com/new-jersey/barnegat/,https://bagelshopatlas.com/stats/
+230,Bend,OR,Oregon,4,https://bagelshopatlas.com/oregon/bend/,https://bagelshopatlas.com/stats/
+231,Bentonville,AR,Arkansas,4,https://bagelshopatlas.com/arkansas/bentonville/,https://bagelshopatlas.com/stats/
+232,Bethesda,MD,Maryland,4,https://bagelshopatlas.com/maryland/bethesda/,https://bagelshopatlas.com/stats/
+233,Birmingham,AL,Alabama,4,https://bagelshopatlas.com/alabama/birmingham/,https://bagelshopatlas.com/stats/
+234,Blacksburg,VA,Virginia,4,https://bagelshopatlas.com/virginia/blacksburg/,https://bagelshopatlas.com/stats/
+235,Bronxville,NY,New York,4,https://bagelshopatlas.com/new-york/bronxville/,https://bagelshopatlas.com/stats/
+236,Buena Park,CA,California,4,https://bagelshopatlas.com/california/buena-park/,https://bagelshopatlas.com/stats/
+237,Burbank,CA,California,4,https://bagelshopatlas.com/california/burbank/,https://bagelshopatlas.com/stats/
+238,Carmel,NY,New York,4,https://bagelshopatlas.com/new-york/carmel/,https://bagelshopatlas.com/stats/
+239,Chattanooga,TN,Tennessee,4,https://bagelshopatlas.com/tennessee/chattanooga/,https://bagelshopatlas.com/stats/
+240,Columbia,SC,South Carolina,4,https://bagelshopatlas.com/south-carolina/columbia/,https://bagelshopatlas.com/stats/
+241,Cypress,TX,Texas,4,https://bagelshopatlas.com/texas/cypress/,https://bagelshopatlas.com/stats/
+242,DeKalb,IL,Illinois,4,https://bagelshopatlas.com/illinois/dekalb/,https://bagelshopatlas.com/stats/
+243,Deer Park,NY,New York,4,https://bagelshopatlas.com/new-york/deer-park/,https://bagelshopatlas.com/stats/
+244,Duluth,GA,Georgia,4,https://bagelshopatlas.com/georgia/duluth/,https://bagelshopatlas.com/stats/
+245,East Hampton,NY,New York,4,https://bagelshopatlas.com/new-york/east-hampton/,https://bagelshopatlas.com/stats/
+246,East Hanover,NJ,New Jersey,4,https://bagelshopatlas.com/new-jersey/east-hanover/,https://bagelshopatlas.com/stats/
+247,East Meadow,NY,New York,4,https://bagelshopatlas.com/new-york/east-meadow/,https://bagelshopatlas.com/stats/
+248,Eastchester,NY,New York,4,https://bagelshopatlas.com/new-york/eastchester/,https://bagelshopatlas.com/stats/
+249,Edmond,OK,Oklahoma,4,https://bagelshopatlas.com/oklahoma/edmond/,https://bagelshopatlas.com/stats/
+250,Elmwood Park,NJ,New Jersey,4,https://bagelshopatlas.com/new-jersey/elmwood-park/,https://bagelshopatlas.com/stats/

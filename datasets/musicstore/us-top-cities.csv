@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,113,https://musicstoreatlas.com/new-york/new-york/,https://musicstoreatlas.com/stats/
+2,Los Angeles,CA,California,89,https://musicstoreatlas.com/california/los-angeles/,https://musicstoreatlas.com/stats/
+3,Nashville,TN,Tennessee,81,https://musicstoreatlas.com/tennessee/nashville/,https://musicstoreatlas.com/stats/
+4,Chicago,IL,Illinois,76,https://musicstoreatlas.com/illinois/chicago/,https://musicstoreatlas.com/stats/
+5,Houston,TX,Texas,60,https://musicstoreatlas.com/texas/houston/,https://musicstoreatlas.com/stats/
+6,Austin,TX,Texas,56,https://musicstoreatlas.com/texas/austin/,https://musicstoreatlas.com/stats/
+7,Portland,OR,Oregon,53,https://musicstoreatlas.com/oregon/portland/,https://musicstoreatlas.com/stats/
+8,San Antonio,TX,Texas,44,https://musicstoreatlas.com/texas/san-antonio/,https://musicstoreatlas.com/stats/
+9,Seattle,WA,Washington,40,https://musicstoreatlas.com/washington/seattle/,https://musicstoreatlas.com/stats/
+10,Denver,CO,Colorado,35,https://musicstoreatlas.com/colorado/denver/,https://musicstoreatlas.com/stats/
+11,Las Vegas,NV,Nevada,34,https://musicstoreatlas.com/nevada/las-vegas/,https://musicstoreatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,34,https://musicstoreatlas.com/pennsylvania/philadelphia/,https://musicstoreatlas.com/stats/
+13,San Diego,CA,California,33,https://musicstoreatlas.com/california/san-diego/,https://musicstoreatlas.com/stats/
+14,San Francisco,CA,California,32,https://musicstoreatlas.com/california/san-francisco/,https://musicstoreatlas.com/stats/
+15,Cincinnati,OH,Ohio,31,https://musicstoreatlas.com/ohio/cincinnati/,https://musicstoreatlas.com/stats/
+16,Tucson,AZ,Arizona,30,https://musicstoreatlas.com/arizona/tucson/,https://musicstoreatlas.com/stats/
+17,Dallas,TX,Texas,29,https://musicstoreatlas.com/texas/dallas/,https://musicstoreatlas.com/stats/
+18,Charlotte,NC,North Carolina,27,https://musicstoreatlas.com/north-carolina/charlotte/,https://musicstoreatlas.com/stats/
+19,Brooklyn,NY,New York,26,https://musicstoreatlas.com/new-york/brooklyn/,https://musicstoreatlas.com/stats/
+20,Miami,FL,Florida,26,https://musicstoreatlas.com/florida/miami/,https://musicstoreatlas.com/stats/
+21,Phoenix,AZ,Arizona,26,https://musicstoreatlas.com/arizona/phoenix/,https://musicstoreatlas.com/stats/
+22,Atlanta,GA,Georgia,23,https://musicstoreatlas.com/georgia/atlanta/,https://musicstoreatlas.com/stats/
+23,Omaha,NE,Nebraska,23,https://musicstoreatlas.com/nebraska/omaha/,https://musicstoreatlas.com/stats/
+24,Honolulu,HI,Hawaii,22,https://musicstoreatlas.com/hawaii/honolulu/,https://musicstoreatlas.com/stats/
+25,Louisville,KY,Kentucky,22,https://musicstoreatlas.com/kentucky/louisville/,https://musicstoreatlas.com/stats/
+26,Minneapolis,MN,Minnesota,22,https://musicstoreatlas.com/minnesota/minneapolis/,https://musicstoreatlas.com/stats/
+27,Albuquerque,NM,New Mexico,21,https://musicstoreatlas.com/new-mexico/albuquerque/,https://musicstoreatlas.com/stats/
+28,Colorado Springs,CO,Colorado,20,https://musicstoreatlas.com/colorado/colorado-springs/,https://musicstoreatlas.com/stats/
+29,Indianapolis,IN,Indiana,20,https://musicstoreatlas.com/indiana/indianapolis/,https://musicstoreatlas.com/stats/
+30,Pittsburgh,PA,Pennsylvania,20,https://musicstoreatlas.com/pennsylvania/pittsburgh/,https://musicstoreatlas.com/stats/
+31,San Jose,CA,California,20,https://musicstoreatlas.com/california/san-jose/,https://musicstoreatlas.com/stats/
+32,Tampa,FL,Florida,20,https://musicstoreatlas.com/florida/tampa/,https://musicstoreatlas.com/stats/
+33,Columbus,OH,Ohio,19,https://musicstoreatlas.com/ohio/columbus/,https://musicstoreatlas.com/stats/
+34,Jacksonville,FL,Florida,19,https://musicstoreatlas.com/florida/jacksonville/,https://musicstoreatlas.com/stats/
+35,Raleigh,NC,North Carolina,19,https://musicstoreatlas.com/north-carolina/raleigh/,https://musicstoreatlas.com/stats/
+36,St Louis,MO,Missouri,19,https://musicstoreatlas.com/missouri/st-louis/,https://musicstoreatlas.com/stats/
+37,Tulsa,OK,Oklahoma,19,https://musicstoreatlas.com/oklahoma/tulsa/,https://musicstoreatlas.com/stats/
+38,Orlando,FL,Florida,18,https://musicstoreatlas.com/florida/orlando/,https://musicstoreatlas.com/stats/
+39,Pasadena,CA,California,18,https://musicstoreatlas.com/california/pasadena/,https://musicstoreatlas.com/stats/
+40,Salt Lake City,UT,Utah,18,https://musicstoreatlas.com/utah/salt-lake-city/,https://musicstoreatlas.com/stats/
+41,Knoxville,TN,Tennessee,17,https://musicstoreatlas.com/tennessee/knoxville/,https://musicstoreatlas.com/stats/
+42,Marietta,GA,Georgia,17,https://musicstoreatlas.com/georgia/marietta/,https://musicstoreatlas.com/stats/
+43,Milwaukee,WI,Wisconsin,17,https://musicstoreatlas.com/wisconsin/milwaukee/,https://musicstoreatlas.com/stats/
+44,Spokane,WA,Washington,17,https://musicstoreatlas.com/washington/spokane/,https://musicstoreatlas.com/stats/
+45,Fort Worth,TX,Texas,16,https://musicstoreatlas.com/texas/fort-worth/,https://musicstoreatlas.com/stats/
+46,Fresno,CA,California,16,https://musicstoreatlas.com/california/fresno/,https://musicstoreatlas.com/stats/
+47,Huntsville,AL,Alabama,16,https://musicstoreatlas.com/alabama/huntsville/,https://musicstoreatlas.com/stats/
+48,Rochester,NY,New York,16,https://musicstoreatlas.com/new-york/rochester/,https://musicstoreatlas.com/stats/
+49,St Paul,MN,Minnesota,16,https://musicstoreatlas.com/minnesota/st-paul/,https://musicstoreatlas.com/stats/
+50,Columbia,SC,South Carolina,15,https://musicstoreatlas.com/south-carolina/columbia/,https://musicstoreatlas.com/stats/
+51,Kansas City,MO,Missouri,15,https://musicstoreatlas.com/missouri/kansas-city/,https://musicstoreatlas.com/stats/
+52,Oklahoma City,OK,Oklahoma,15,https://musicstoreatlas.com/oklahoma/oklahoma-city/,https://musicstoreatlas.com/stats/
+53,Reno,NV,Nevada,15,https://musicstoreatlas.com/nevada/reno/,https://musicstoreatlas.com/stats/
+54,Asheville,NC,North Carolina,14,https://musicstoreatlas.com/north-carolina/asheville/,https://musicstoreatlas.com/stats/
+55,Baton Rouge,LA,Louisiana,14,https://musicstoreatlas.com/louisiana/baton-rouge/,https://musicstoreatlas.com/stats/
+56,El Paso,TX,Texas,14,https://musicstoreatlas.com/texas/el-paso/,https://musicstoreatlas.com/stats/
+57,Lincoln,NE,Nebraska,14,https://musicstoreatlas.com/nebraska/lincoln/,https://musicstoreatlas.com/stats/
+58,Madison,WI,Wisconsin,14,https://musicstoreatlas.com/wisconsin/madison/,https://musicstoreatlas.com/stats/
+59,New Orleans,LA,Louisiana,14,https://musicstoreatlas.com/louisiana/new-orleans/,https://musicstoreatlas.com/stats/
+60,Scottsdale,AZ,Arizona,14,https://musicstoreatlas.com/arizona/scottsdale/,https://musicstoreatlas.com/stats/
+61,Baltimore,MD,Maryland,13,https://musicstoreatlas.com/maryland/baltimore/,https://musicstoreatlas.com/stats/
+62,Berkeley,CA,California,13,https://musicstoreatlas.com/california/berkeley/,https://musicstoreatlas.com/stats/
+63,Boulder,CO,Colorado,13,https://musicstoreatlas.com/colorado/boulder/,https://musicstoreatlas.com/stats/
+64,Fort Wayne,IN,Indiana,13,https://musicstoreatlas.com/indiana/fort-wayne/,https://musicstoreatlas.com/stats/
+65,Greensboro,NC,North Carolina,13,https://musicstoreatlas.com/north-carolina/greensboro/,https://musicstoreatlas.com/stats/
+66,Lexington,KY,Kentucky,13,https://musicstoreatlas.com/kentucky/lexington/,https://musicstoreatlas.com/stats/
+67,Oakland,CA,California,13,https://musicstoreatlas.com/california/oakland/,https://musicstoreatlas.com/stats/
+68,Sacramento,CA,California,13,https://musicstoreatlas.com/california/sacramento/,https://musicstoreatlas.com/stats/
+69,Santa Rosa,CA,California,13,https://musicstoreatlas.com/california/santa-rosa/,https://musicstoreatlas.com/stats/
+70,Sarasota,FL,Florida,13,https://musicstoreatlas.com/florida/sarasota/,https://musicstoreatlas.com/stats/
+71,Akron,OH,Ohio,12,https://musicstoreatlas.com/ohio/akron/,https://musicstoreatlas.com/stats/
+72,Boise,ID,Idaho,12,https://musicstoreatlas.com/idaho/boise/,https://musicstoreatlas.com/stats/
+73,Columbia,MO,Missouri,12,https://musicstoreatlas.com/missouri/columbia/,https://musicstoreatlas.com/stats/
+74,Denton,TX,Texas,12,https://musicstoreatlas.com/texas/denton/,https://musicstoreatlas.com/stats/
+75,Fort Myers,FL,Florida,12,https://musicstoreatlas.com/florida/fort-myers/,https://musicstoreatlas.com/stats/
+76,Grand Rapids,MI,Michigan,12,https://musicstoreatlas.com/michigan/grand-rapids/,https://musicstoreatlas.com/stats/
+77,Irvine,CA,California,12,https://musicstoreatlas.com/california/irvine/,https://musicstoreatlas.com/stats/
+78,Mesa,AZ,Arizona,12,https://musicstoreatlas.com/arizona/mesa/,https://musicstoreatlas.com/stats/
+79,Plano,TX,Texas,12,https://musicstoreatlas.com/texas/plano/,https://musicstoreatlas.com/stats/
+80,Santa Ana,CA,California,12,https://musicstoreatlas.com/california/santa-ana/,https://musicstoreatlas.com/stats/
+81,Springfield,MO,Missouri,12,https://musicstoreatlas.com/missouri/springfield/,https://musicstoreatlas.com/stats/
+82,West Palm Beach,FL,Florida,12,https://musicstoreatlas.com/florida/west-palm-beach/,https://musicstoreatlas.com/stats/
+83,Wichita,KS,Kansas,12,https://musicstoreatlas.com/kansas/wichita/,https://musicstoreatlas.com/stats/
+84,Wilmington,NC,North Carolina,12,https://musicstoreatlas.com/north-carolina/wilmington/,https://musicstoreatlas.com/stats/
+85,Bradenton,FL,Florida,11,https://musicstoreatlas.com/florida/bradenton/,https://musicstoreatlas.com/stats/
+86,Chattanooga,TN,Tennessee,11,https://musicstoreatlas.com/tennessee/chattanooga/,https://musicstoreatlas.com/stats/
+87,Clearwater,FL,Florida,11,https://musicstoreatlas.com/florida/clearwater/,https://musicstoreatlas.com/stats/
+88,Corpus Christi,TX,Texas,11,https://musicstoreatlas.com/texas/corpus-christi/,https://musicstoreatlas.com/stats/
+89,Elkhart,IN,Indiana,11,https://musicstoreatlas.com/indiana/elkhart/,https://musicstoreatlas.com/stats/
+90,Eugene,OR,Oregon,11,https://musicstoreatlas.com/oregon/eugene/,https://musicstoreatlas.com/stats/
+91,Memphis,TN,Tennessee,11,https://musicstoreatlas.com/tennessee/memphis/,https://musicstoreatlas.com/stats/
+92,Richmond,VA,Virginia,11,https://musicstoreatlas.com/virginia/richmond/,https://musicstoreatlas.com/stats/
+93,Rockville,MD,Maryland,11,https://musicstoreatlas.com/maryland/rockville/,https://musicstoreatlas.com/stats/
+94,Vancouver,WA,Washington,11,https://musicstoreatlas.com/washington/vancouver/,https://musicstoreatlas.com/stats/
+95,Virginia Beach,VA,Virginia,11,https://musicstoreatlas.com/virginia/virginia-beach/,https://musicstoreatlas.com/stats/
+96,Arlington,TX,Texas,10,https://musicstoreatlas.com/texas/arlington/,https://musicstoreatlas.com/stats/
+97,Bakersfield,CA,California,10,https://musicstoreatlas.com/california/bakersfield/,https://musicstoreatlas.com/stats/
+98,Bend,OR,Oregon,10,https://musicstoreatlas.com/oregon/bend/,https://musicstoreatlas.com/stats/
+99,Boston,MA,Massachusetts,10,https://musicstoreatlas.com/massachusetts/boston/,https://musicstoreatlas.com/stats/
+100,Burbank,CA,California,10,https://musicstoreatlas.com/california/burbank/,https://musicstoreatlas.com/stats/
+101,Duluth,MN,Minnesota,10,https://musicstoreatlas.com/minnesota/duluth/,https://musicstoreatlas.com/stats/
+102,Durham,NC,North Carolina,10,https://musicstoreatlas.com/north-carolina/durham/,https://musicstoreatlas.com/stats/
+103,Franklin,TN,Tennessee,10,https://musicstoreatlas.com/tennessee/franklin/,https://musicstoreatlas.com/stats/
+104,Lawrence,KS,Kansas,10,https://musicstoreatlas.com/kansas/lawrence/,https://musicstoreatlas.com/stats/
+105,McAllen,TX,Texas,10,https://musicstoreatlas.com/texas/mcallen/,https://musicstoreatlas.com/stats/
+106,Oxnard,CA,California,10,https://musicstoreatlas.com/california/oxnard/,https://musicstoreatlas.com/stats/
+107,Salem,OR,Oregon,10,https://musicstoreatlas.com/oregon/salem/,https://musicstoreatlas.com/stats/
+108,Anchorage,AK,Alaska,9,https://musicstoreatlas.com/alaska/anchorage/,https://musicstoreatlas.com/stats/
+109,Bellevue,WA,Washington,9,https://musicstoreatlas.com/washington/bellevue/,https://musicstoreatlas.com/stats/
+110,Bellingham,WA,Washington,9,https://musicstoreatlas.com/washington/bellingham/,https://musicstoreatlas.com/stats/
+111,Bloomington,IN,Indiana,9,https://musicstoreatlas.com/indiana/bloomington/,https://musicstoreatlas.com/stats/
+112,Buffalo,NY,New York,9,https://musicstoreatlas.com/new-york/buffalo/,https://musicstoreatlas.com/stats/
+113,Cedar Rapids,IA,Iowa,9,https://musicstoreatlas.com/iowa/cedar-rapids/,https://musicstoreatlas.com/stats/
+114,Cleveland,OH,Ohio,9,https://musicstoreatlas.com/ohio/cleveland/,https://musicstoreatlas.com/stats/
+115,Dayton,OH,Ohio,9,https://musicstoreatlas.com/ohio/dayton/,https://musicstoreatlas.com/stats/
+116,Des Moines,IA,Iowa,9,https://musicstoreatlas.com/iowa/des-moines/,https://musicstoreatlas.com/stats/
+117,Evanston,IL,Illinois,9,https://musicstoreatlas.com/illinois/evanston/,https://musicstoreatlas.com/stats/
+118,Fredericksburg,VA,Virginia,9,https://musicstoreatlas.com/virginia/fredericksburg/,https://musicstoreatlas.com/stats/
+119,Gilbert,AZ,Arizona,9,https://musicstoreatlas.com/arizona/gilbert/,https://musicstoreatlas.com/stats/
+120,Green Bay,WI,Wisconsin,9,https://musicstoreatlas.com/wisconsin/green-bay/,https://musicstoreatlas.com/stats/
+121,Kalamazoo,MI,Michigan,9,https://musicstoreatlas.com/michigan/kalamazoo/,https://musicstoreatlas.com/stats/
+122,Katy,TX,Texas,9,https://musicstoreatlas.com/texas/katy/,https://musicstoreatlas.com/stats/
+123,Lansing,MI,Michigan,9,https://musicstoreatlas.com/michigan/lansing/,https://musicstoreatlas.com/stats/
+124,Orem,UT,Utah,9,https://musicstoreatlas.com/utah/orem/,https://musicstoreatlas.com/stats/
+125,San Marcos,CA,California,9,https://musicstoreatlas.com/california/san-marcos/,https://musicstoreatlas.com/stats/
+126,Santa Clarita,CA,California,9,https://musicstoreatlas.com/california/santa-clarita/,https://musicstoreatlas.com/stats/
+127,Santa Cruz,CA,California,9,https://musicstoreatlas.com/california/santa-cruz/,https://musicstoreatlas.com/stats/
+128,Santa Monica,CA,California,9,https://musicstoreatlas.com/california/santa-monica/,https://musicstoreatlas.com/stats/
+129,Staten Island,NY,New York,9,https://musicstoreatlas.com/new-york/staten-island/,https://musicstoreatlas.com/stats/
+130,Toledo,OH,Ohio,9,https://musicstoreatlas.com/ohio/toledo/,https://musicstoreatlas.com/stats/
+131,Troy,MI,Michigan,9,https://musicstoreatlas.com/michigan/troy/,https://musicstoreatlas.com/stats/
+132,Alexandria,VA,Virginia,8,https://musicstoreatlas.com/virginia/alexandria/,https://musicstoreatlas.com/stats/
+133,Augusta,GA,Georgia,8,https://musicstoreatlas.com/georgia/augusta/,https://musicstoreatlas.com/stats/
+134,Birmingham,AL,Alabama,8,https://musicstoreatlas.com/alabama/birmingham/,https://musicstoreatlas.com/stats/
+135,Catonsville,MD,Maryland,8,https://musicstoreatlas.com/maryland/catonsville/,https://musicstoreatlas.com/stats/
+136,Frederick,MD,Maryland,8,https://musicstoreatlas.com/maryland/frederick/,https://musicstoreatlas.com/stats/
+137,Glendale,CA,California,8,https://musicstoreatlas.com/california/glendale/,https://musicstoreatlas.com/stats/
+138,Greenville,SC,South Carolina,8,https://musicstoreatlas.com/south-carolina/greenville/,https://musicstoreatlas.com/stats/
+139,Greenwich,CT,Connecticut,8,https://musicstoreatlas.com/connecticut/greenwich/,https://musicstoreatlas.com/stats/
+140,Hagerstown,MD,Maryland,8,https://musicstoreatlas.com/maryland/hagerstown/,https://musicstoreatlas.com/stats/
+141,Huntington Beach,CA,California,8,https://musicstoreatlas.com/california/huntington-beach/,https://musicstoreatlas.com/stats/
+142,Lafayette,IN,Indiana,8,https://musicstoreatlas.com/indiana/lafayette/,https://musicstoreatlas.com/stats/
+143,Lubbock,TX,Texas,8,https://musicstoreatlas.com/texas/lubbock/,https://musicstoreatlas.com/stats/
+144,Murfreesboro,TN,Tennessee,8,https://musicstoreatlas.com/tennessee/murfreesboro/,https://musicstoreatlas.com/stats/
+145,Naples,FL,Florida,8,https://musicstoreatlas.com/florida/naples/,https://musicstoreatlas.com/stats/
+146,Pensacola,FL,Florida,8,https://musicstoreatlas.com/florida/pensacola/,https://musicstoreatlas.com/stats/
+147,Peoria,IL,Illinois,8,https://musicstoreatlas.com/illinois/peoria/,https://musicstoreatlas.com/stats/
+148,Riverside,CA,California,8,https://musicstoreatlas.com/california/riverside/,https://musicstoreatlas.com/stats/
+149,Sandy,UT,Utah,8,https://musicstoreatlas.com/utah/sandy/,https://musicstoreatlas.com/stats/
+150,Savannah,GA,Georgia,8,https://musicstoreatlas.com/georgia/savannah/,https://musicstoreatlas.com/stats/
+151,St Petersburg,FL,Florida,8,https://musicstoreatlas.com/florida/st-petersburg/,https://musicstoreatlas.com/stats/
+152,Tacoma,WA,Washington,8,https://musicstoreatlas.com/washington/tacoma/,https://musicstoreatlas.com/stats/
+153,Tempe,AZ,Arizona,8,https://musicstoreatlas.com/arizona/tempe/,https://musicstoreatlas.com/stats/
+154,Ventura,CA,California,8,https://musicstoreatlas.com/california/ventura/,https://musicstoreatlas.com/stats/
+155,Beaverton,OR,Oregon,7,https://musicstoreatlas.com/oregon/beaverton/,https://musicstoreatlas.com/stats/
+156,Bethlehem,PA,Pennsylvania,7,https://musicstoreatlas.com/pennsylvania/bethlehem/,https://musicstoreatlas.com/stats/
+157,Canton,OH,Ohio,7,https://musicstoreatlas.com/ohio/canton/,https://musicstoreatlas.com/stats/
+158,Cary,NC,North Carolina,7,https://musicstoreatlas.com/north-carolina/cary/,https://musicstoreatlas.com/stats/
+159,Cherry Hill,NJ,New Jersey,7,https://musicstoreatlas.com/new-jersey/cherry-hill/,https://musicstoreatlas.com/stats/
+160,Cleveland,TN,Tennessee,7,https://musicstoreatlas.com/tennessee/cleveland/,https://musicstoreatlas.com/stats/
+161,Doral,FL,Florida,7,https://musicstoreatlas.com/florida/doral/,https://musicstoreatlas.com/stats/
+162,Dublin,CA,California,7,https://musicstoreatlas.com/california/dublin/,https://musicstoreatlas.com/stats/
+163,Eau Claire,WI,Wisconsin,7,https://musicstoreatlas.com/wisconsin/eau-claire/,https://musicstoreatlas.com/stats/
+164,Evansville,IN,Indiana,7,https://musicstoreatlas.com/indiana/evansville/,https://musicstoreatlas.com/stats/
+165,Fayetteville,NC,North Carolina,7,https://musicstoreatlas.com/north-carolina/fayetteville/,https://musicstoreatlas.com/stats/
+166,Fort Collins,CO,Colorado,7,https://musicstoreatlas.com/colorado/fort-collins/,https://musicstoreatlas.com/stats/
+167,Fort Lauderdale,FL,Florida,7,https://musicstoreatlas.com/florida/fort-lauderdale/,https://musicstoreatlas.com/stats/
+168,Fullerton,CA,California,7,https://musicstoreatlas.com/california/fullerton/,https://musicstoreatlas.com/stats/
+169,Gainesville,FL,Florida,7,https://musicstoreatlas.com/florida/gainesville/,https://musicstoreatlas.com/stats/
+170,Gaithersburg,MD,Maryland,7,https://musicstoreatlas.com/maryland/gaithersburg/,https://musicstoreatlas.com/stats/
+171,Garland,TX,Texas,7,https://musicstoreatlas.com/texas/garland/,https://musicstoreatlas.com/stats/
+172,Harrisonburg,VA,Virginia,7,https://musicstoreatlas.com/virginia/harrisonburg/,https://musicstoreatlas.com/stats/
+173,Hendersonville,TN,Tennessee,7,https://musicstoreatlas.com/tennessee/hendersonville/,https://musicstoreatlas.com/stats/
+174,La Crosse,WI,Wisconsin,7,https://musicstoreatlas.com/wisconsin/la-crosse/,https://musicstoreatlas.com/stats/
+175,Lawrenceville,GA,Georgia,7,https://musicstoreatlas.com/georgia/lawrenceville/,https://musicstoreatlas.com/stats/
+176,Little Rock,AR,Arkansas,7,https://musicstoreatlas.com/arkansas/little-rock/,https://musicstoreatlas.com/stats/
+177,Missoula,MT,Montana,7,https://musicstoreatlas.com/montana/missoula/,https://musicstoreatlas.com/stats/
+178,New Braunfels,TX,Texas,7,https://musicstoreatlas.com/texas/new-braunfels/,https://musicstoreatlas.com/stats/
+179,North Hollywood,CA,California,7,https://musicstoreatlas.com/california/north-hollywood/,https://musicstoreatlas.com/stats/
+180,Ontario,CA,California,7,https://musicstoreatlas.com/california/ontario/,https://musicstoreatlas.com/stats/
+181,Orange,CA,California,7,https://musicstoreatlas.com/california/orange/,https://musicstoreatlas.com/stats/
+182,Petaluma,CA,California,7,https://musicstoreatlas.com/california/petaluma/,https://musicstoreatlas.com/stats/
+183,Pomona,CA,California,7,https://musicstoreatlas.com/california/pomona/,https://musicstoreatlas.com/stats/
+184,Pueblo,CO,Colorado,7,https://musicstoreatlas.com/colorado/pueblo/,https://musicstoreatlas.com/stats/
+185,Rock Hill,SC,South Carolina,7,https://musicstoreatlas.com/south-carolina/rock-hill/,https://musicstoreatlas.com/stats/
+186,Royal Oak,MI,Michigan,7,https://musicstoreatlas.com/michigan/royal-oak/,https://musicstoreatlas.com/stats/
+187,Sugar Land,TX,Texas,7,https://musicstoreatlas.com/texas/sugar-land/,https://musicstoreatlas.com/stats/
+188,Tallahassee,FL,Florida,7,https://musicstoreatlas.com/florida/tallahassee/,https://musicstoreatlas.com/stats/
+189,Wilmington,DE,Delaware,7,https://musicstoreatlas.com/delaware/wilmington/,https://musicstoreatlas.com/stats/
+190,Winston-Salem,NC,North Carolina,7,https://musicstoreatlas.com/north-carolina/winston-salem/,https://musicstoreatlas.com/stats/
+191,Alpharetta,GA,Georgia,6,https://musicstoreatlas.com/georgia/alpharetta/,https://musicstoreatlas.com/stats/
+192,Ann Arbor,MI,Michigan,6,https://musicstoreatlas.com/michigan/ann-arbor/,https://musicstoreatlas.com/stats/
+193,Athens,GA,Georgia,6,https://musicstoreatlas.com/georgia/athens/,https://musicstoreatlas.com/stats/
+194,Billings,MT,Montana,6,https://musicstoreatlas.com/montana/billings/,https://musicstoreatlas.com/stats/
+195,Brookhaven,NY,New York,6,https://musicstoreatlas.com/new-york/brookhaven/,https://musicstoreatlas.com/stats/
+196,Cape Coral,FL,Florida,6,https://musicstoreatlas.com/florida/cape-coral/,https://musicstoreatlas.com/stats/
+197,Champaign,IL,Illinois,6,https://musicstoreatlas.com/illinois/champaign/,https://musicstoreatlas.com/stats/
+198,Chico,CA,California,6,https://musicstoreatlas.com/california/chico/,https://musicstoreatlas.com/stats/
+199,Coralville,IA,Iowa,6,https://musicstoreatlas.com/iowa/coralville/,https://musicstoreatlas.com/stats/
+200,Davenport,IA,Iowa,6,https://musicstoreatlas.com/iowa/davenport/,https://musicstoreatlas.com/stats/
+201,Effingham,IL,Illinois,6,https://musicstoreatlas.com/illinois/effingham/,https://musicstoreatlas.com/stats/
+202,Encinitas,CA,California,6,https://musicstoreatlas.com/california/encinitas/,https://musicstoreatlas.com/stats/
+203,Fallbrook,CA,California,6,https://musicstoreatlas.com/california/fallbrook/,https://musicstoreatlas.com/stats/
+204,Fayetteville,AR,Arkansas,6,https://musicstoreatlas.com/arkansas/fayetteville/,https://musicstoreatlas.com/stats/
+205,Frisco,TX,Texas,6,https://musicstoreatlas.com/texas/frisco/,https://musicstoreatlas.com/stats/
+206,Henderson,NV,Nevada,6,https://musicstoreatlas.com/nevada/henderson/,https://musicstoreatlas.com/stats/
+207,Huntington,NY,New York,6,https://musicstoreatlas.com/new-york/huntington/,https://musicstoreatlas.com/stats/
+208,Kingsport,TN,Tennessee,6,https://musicstoreatlas.com/tennessee/kingsport/,https://musicstoreatlas.com/stats/
+209,Lafayette,LA,Louisiana,6,https://musicstoreatlas.com/louisiana/lafayette/,https://musicstoreatlas.com/stats/
+210,Lakeland,FL,Florida,6,https://musicstoreatlas.com/florida/lakeland/,https://musicstoreatlas.com/stats/
+211,Lilburn,GA,Georgia,6,https://musicstoreatlas.com/georgia/lilburn/,https://musicstoreatlas.com/stats/
+212,Lynchburg,VA,Virginia,6,https://musicstoreatlas.com/virginia/lynchburg/,https://musicstoreatlas.com/stats/
+213,Manassas,VA,Virginia,6,https://musicstoreatlas.com/virginia/manassas/,https://musicstoreatlas.com/stats/
+214,Mankato,MN,Minnesota,6,https://musicstoreatlas.com/minnesota/mankato/,https://musicstoreatlas.com/stats/
+215,McKinney,TX,Texas,6,https://musicstoreatlas.com/texas/mckinney/,https://musicstoreatlas.com/stats/
+216,Melbourne,FL,Florida,6,https://musicstoreatlas.com/florida/melbourne/,https://musicstoreatlas.com/stats/
+217,Metairie,LA,Louisiana,6,https://musicstoreatlas.com/louisiana/metairie/,https://musicstoreatlas.com/stats/
+218,Midlothian,VA,Virginia,6,https://musicstoreatlas.com/virginia/midlothian/,https://musicstoreatlas.com/stats/
+219,Montgomery,AL,Alabama,6,https://musicstoreatlas.com/alabama/montgomery/,https://musicstoreatlas.com/stats/
+220,Myrtle Beach,SC,South Carolina,6,https://musicstoreatlas.com/south-carolina/myrtle-beach/,https://musicstoreatlas.com/stats/
+221,Naperville,IL,Illinois,6,https://musicstoreatlas.com/illinois/naperville/,https://musicstoreatlas.com/stats/
+222,Newnan,GA,Georgia,6,https://musicstoreatlas.com/georgia/newnan/,https://musicstoreatlas.com/stats/
+223,Oceanside,CA,California,6,https://musicstoreatlas.com/california/oceanside/,https://musicstoreatlas.com/stats/
+224,Olympia,WA,Washington,6,https://musicstoreatlas.com/washington/olympia/,https://musicstoreatlas.com/stats/
+225,Paducah,KY,Kentucky,6,https://musicstoreatlas.com/kentucky/paducah/,https://musicstoreatlas.com/stats/
+226,Palatine,IL,Illinois,6,https://musicstoreatlas.com/illinois/palatine/,https://musicstoreatlas.com/stats/
+227,Peoria,AZ,Arizona,6,https://musicstoreatlas.com/arizona/peoria/,https://musicstoreatlas.com/stats/
+228,Port Charlotte,FL,Florida,6,https://musicstoreatlas.com/florida/port-charlotte/,https://musicstoreatlas.com/stats/
+229,Portland,ME,Maine,6,https://musicstoreatlas.com/maine/portland/,https://musicstoreatlas.com/stats/
+230,Saint Paul,MN,Minnesota,6,https://musicstoreatlas.com/minnesota/saint-paul/,https://musicstoreatlas.com/stats/
+231,San Rafael,CA,California,6,https://musicstoreatlas.com/california/san-rafael/,https://musicstoreatlas.com/stats/
+232,Shreveport,LA,Louisiana,6,https://musicstoreatlas.com/louisiana/shreveport/,https://musicstoreatlas.com/stats/
+233,Sioux Falls,SD,South Dakota,6,https://musicstoreatlas.com/south-dakota/sioux-falls/,https://musicstoreatlas.com/stats/
+234,Springfield,IL,Illinois,6,https://musicstoreatlas.com/illinois/springfield/,https://musicstoreatlas.com/stats/
+235,St George,UT,Utah,6,https://musicstoreatlas.com/utah/st-george/,https://musicstoreatlas.com/stats/
+236,Suwanee,GA,Georgia,6,https://musicstoreatlas.com/georgia/suwanee/,https://musicstoreatlas.com/stats/
+237,Syracuse,NY,New York,6,https://musicstoreatlas.com/new-york/syracuse/,https://musicstoreatlas.com/stats/
+238,Temecula,CA,California,6,https://musicstoreatlas.com/california/temecula/,https://musicstoreatlas.com/stats/
+239,Topeka,KS,Kansas,6,https://musicstoreatlas.com/kansas/topeka/,https://musicstoreatlas.com/stats/
+240,Torrance,CA,California,6,https://musicstoreatlas.com/california/torrance/,https://musicstoreatlas.com/stats/
+241,Waco,TX,Texas,6,https://musicstoreatlas.com/texas/waco/,https://musicstoreatlas.com/stats/
+242,Waltham,MA,Massachusetts,6,https://musicstoreatlas.com/massachusetts/waltham/,https://musicstoreatlas.com/stats/
+243,Westminster,CO,Colorado,6,https://musicstoreatlas.com/colorado/westminster/,https://musicstoreatlas.com/stats/
+244,York,PA,Pennsylvania,6,https://musicstoreatlas.com/pennsylvania/york/,https://musicstoreatlas.com/stats/
+245,Abilene,TX,Texas,5,https://musicstoreatlas.com/texas/abilene/,https://musicstoreatlas.com/stats/
+246,Allen,TX,Texas,5,https://musicstoreatlas.com/texas/allen/,https://musicstoreatlas.com/stats/
+247,Amarillo,TX,Texas,5,https://musicstoreatlas.com/texas/amarillo/,https://musicstoreatlas.com/stats/
+248,Amherst,NY,New York,5,https://musicstoreatlas.com/new-york/amherst/,https://musicstoreatlas.com/stats/
+249,Appleton,WI,Wisconsin,5,https://musicstoreatlas.com/wisconsin/appleton/,https://musicstoreatlas.com/stats/
+250,Arcadia,CA,California,5,https://musicstoreatlas.com/california/arcadia/,https://musicstoreatlas.com/stats/

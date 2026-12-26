@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,261,https://vetclinicatlas.com/texas/houston/,https://vetclinicatlas.com/stats/
+2,New York,NY,New York,224,https://vetclinicatlas.com/new-york/new-york/,https://vetclinicatlas.com/stats/
+3,San Antonio,TX,Texas,175,https://vetclinicatlas.com/texas/san-antonio/,https://vetclinicatlas.com/stats/
+4,Chicago,IL,Illinois,171,https://vetclinicatlas.com/illinois/chicago/,https://vetclinicatlas.com/stats/
+5,Miami,FL,Florida,167,https://vetclinicatlas.com/florida/miami/,https://vetclinicatlas.com/stats/
+6,Austin,TX,Texas,163,https://vetclinicatlas.com/texas/austin/,https://vetclinicatlas.com/stats/
+7,Phoenix,AZ,Arizona,156,https://vetclinicatlas.com/arizona/phoenix/,https://vetclinicatlas.com/stats/
+8,Los Angeles,CA,California,146,https://vetclinicatlas.com/california/los-angeles/,https://vetclinicatlas.com/stats/
+9,San Diego,CA,California,139,https://vetclinicatlas.com/california/san-diego/,https://vetclinicatlas.com/stats/
+10,Jacksonville,FL,Florida,135,https://vetclinicatlas.com/florida/jacksonville/,https://vetclinicatlas.com/stats/
+11,Las Vegas,NV,Nevada,128,https://vetclinicatlas.com/nevada/las-vegas/,https://vetclinicatlas.com/stats/
+12,Dallas,TX,Texas,124,https://vetclinicatlas.com/texas/dallas/,https://vetclinicatlas.com/stats/
+13,Tucson,AZ,Arizona,110,https://vetclinicatlas.com/arizona/tucson/,https://vetclinicatlas.com/stats/
+14,Charlotte,NC,North Carolina,108,https://vetclinicatlas.com/north-carolina/charlotte/,https://vetclinicatlas.com/stats/
+15,Indianapolis,IN,Indiana,104,https://vetclinicatlas.com/indiana/indianapolis/,https://vetclinicatlas.com/stats/
+16,Louisville,KY,Kentucky,104,https://vetclinicatlas.com/kentucky/louisville/,https://vetclinicatlas.com/stats/
+17,Orlando,FL,Florida,99,https://vetclinicatlas.com/florida/orlando/,https://vetclinicatlas.com/stats/
+18,Portland,OR,Oregon,98,https://vetclinicatlas.com/oregon/portland/,https://vetclinicatlas.com/stats/
+19,Tampa,FL,Florida,96,https://vetclinicatlas.com/florida/tampa/,https://vetclinicatlas.com/stats/
+20,Colorado Springs,CO,Colorado,95,https://vetclinicatlas.com/colorado/colorado-springs/,https://vetclinicatlas.com/stats/
+21,Fort Worth,TX,Texas,91,https://vetclinicatlas.com/texas/fort-worth/,https://vetclinicatlas.com/stats/
+22,Denver,CO,Colorado,90,https://vetclinicatlas.com/colorado/denver/,https://vetclinicatlas.com/stats/
+23,Brooklyn,NY,New York,87,https://vetclinicatlas.com/new-york/brooklyn/,https://vetclinicatlas.com/stats/
+24,Seattle,WA,Washington,82,https://vetclinicatlas.com/washington/seattle/,https://vetclinicatlas.com/stats/
+25,Scottsdale,AZ,Arizona,79,https://vetclinicatlas.com/arizona/scottsdale/,https://vetclinicatlas.com/stats/
+26,Raleigh,NC,North Carolina,78,https://vetclinicatlas.com/north-carolina/raleigh/,https://vetclinicatlas.com/stats/
+27,Oklahoma City,OK,Oklahoma,77,https://vetclinicatlas.com/oklahoma/oklahoma-city/,https://vetclinicatlas.com/stats/
+28,Columbus,OH,Ohio,76,https://vetclinicatlas.com/ohio/columbus/,https://vetclinicatlas.com/stats/
+29,Knoxville,TN,Tennessee,75,https://vetclinicatlas.com/tennessee/knoxville/,https://vetclinicatlas.com/stats/
+30,Philadelphia,PA,Pennsylvania,74,https://vetclinicatlas.com/pennsylvania/philadelphia/,https://vetclinicatlas.com/stats/
+31,Albuquerque,NM,New Mexico,73,https://vetclinicatlas.com/new-mexico/albuquerque/,https://vetclinicatlas.com/stats/
+32,Cincinnati,OH,Ohio,73,https://vetclinicatlas.com/ohio/cincinnati/,https://vetclinicatlas.com/stats/
+33,Nashville,TN,Tennessee,71,https://vetclinicatlas.com/tennessee/nashville/,https://vetclinicatlas.com/stats/
+34,Omaha,NE,Nebraska,69,https://vetclinicatlas.com/nebraska/omaha/,https://vetclinicatlas.com/stats/
+35,Atlanta,GA,Georgia,68,https://vetclinicatlas.com/georgia/atlanta/,https://vetclinicatlas.com/stats/
+36,Virginia Beach,VA,Virginia,67,https://vetclinicatlas.com/virginia/virginia-beach/,https://vetclinicatlas.com/stats/
+37,Tulsa,OK,Oklahoma,65,https://vetclinicatlas.com/oklahoma/tulsa/,https://vetclinicatlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,63,https://vetclinicatlas.com/pennsylvania/pittsburgh/,https://vetclinicatlas.com/stats/
+39,Mesa,AZ,Arizona,61,https://vetclinicatlas.com/arizona/mesa/,https://vetclinicatlas.com/stats/
+40,Lexington,KY,Kentucky,57,https://vetclinicatlas.com/kentucky/lexington/,https://vetclinicatlas.com/stats/
+41,Sacramento,CA,California,57,https://vetclinicatlas.com/california/sacramento/,https://vetclinicatlas.com/stats/
+42,San Jose,CA,California,57,https://vetclinicatlas.com/california/san-jose/,https://vetclinicatlas.com/stats/
+43,Fort Collins,CO,Colorado,56,https://vetclinicatlas.com/colorado/fort-collins/,https://vetclinicatlas.com/stats/
+44,Marietta,GA,Georgia,54,https://vetclinicatlas.com/georgia/marietta/,https://vetclinicatlas.com/stats/
+45,Fort Myers,FL,Florida,53,https://vetclinicatlas.com/florida/fort-myers/,https://vetclinicatlas.com/stats/
+46,Sarasota,FL,Florida,53,https://vetclinicatlas.com/florida/sarasota/,https://vetclinicatlas.com/stats/
+47,Ocala,FL,Florida,52,https://vetclinicatlas.com/florida/ocala/,https://vetclinicatlas.com/stats/
+48,Wichita,KS,Kansas,52,https://vetclinicatlas.com/kansas/wichita/,https://vetclinicatlas.com/stats/
+49,Kansas City,MO,Missouri,51,https://vetclinicatlas.com/missouri/kansas-city/,https://vetclinicatlas.com/stats/
+50,Vancouver,WA,Washington,51,https://vetclinicatlas.com/washington/vancouver/,https://vetclinicatlas.com/stats/
+51,Memphis,TN,Tennessee,50,https://vetclinicatlas.com/tennessee/memphis/,https://vetclinicatlas.com/stats/
+52,Madison,WI,Wisconsin,49,https://vetclinicatlas.com/wisconsin/madison/,https://vetclinicatlas.com/stats/
+53,Reno,NV,Nevada,49,https://vetclinicatlas.com/nevada/reno/,https://vetclinicatlas.com/stats/
+54,Baton Rouge,LA,Louisiana,48,https://vetclinicatlas.com/louisiana/baton-rouge/,https://vetclinicatlas.com/stats/
+55,Naples,FL,Florida,48,https://vetclinicatlas.com/florida/naples/,https://vetclinicatlas.com/stats/
+56,Richmond,VA,Virginia,48,https://vetclinicatlas.com/virginia/richmond/,https://vetclinicatlas.com/stats/
+57,San Francisco,CA,California,48,https://vetclinicatlas.com/california/san-francisco/,https://vetclinicatlas.com/stats/
+58,Plano,TX,Texas,47,https://vetclinicatlas.com/texas/plano/,https://vetclinicatlas.com/stats/
+59,Durham,NC,North Carolina,46,https://vetclinicatlas.com/north-carolina/durham/,https://vetclinicatlas.com/stats/
+60,Greensboro,NC,North Carolina,46,https://vetclinicatlas.com/north-carolina/greensboro/,https://vetclinicatlas.com/stats/
+61,St Louis,MO,Missouri,45,https://vetclinicatlas.com/missouri/st-louis/,https://vetclinicatlas.com/stats/
+62,Fresno,CA,California,44,https://vetclinicatlas.com/california/fresno/,https://vetclinicatlas.com/stats/
+63,Frisco,TX,Texas,43,https://vetclinicatlas.com/texas/frisco/,https://vetclinicatlas.com/stats/
+64,Grand Rapids,MI,Michigan,43,https://vetclinicatlas.com/michigan/grand-rapids/,https://vetclinicatlas.com/stats/
+65,Littleton,CO,Colorado,42,https://vetclinicatlas.com/colorado/littleton/,https://vetclinicatlas.com/stats/
+66,Minneapolis,MN,Minnesota,42,https://vetclinicatlas.com/minnesota/minneapolis/,https://vetclinicatlas.com/stats/
+67,Spring,TX,Texas,42,https://vetclinicatlas.com/texas/spring/,https://vetclinicatlas.com/stats/
+68,Fort Lauderdale,FL,Florida,41,https://vetclinicatlas.com/florida/fort-lauderdale/,https://vetclinicatlas.com/stats/
+69,Mobile,AL,Alabama,41,https://vetclinicatlas.com/alabama/mobile/,https://vetclinicatlas.com/stats/
+70,Savannah,GA,Georgia,41,https://vetclinicatlas.com/georgia/savannah/,https://vetclinicatlas.com/stats/
+71,St Petersburg,FL,Florida,41,https://vetclinicatlas.com/florida/st-petersburg/,https://vetclinicatlas.com/stats/
+72,Washington,DC,District of Columbia,41,https://vetclinicatlas.com/district-of-columbia/washington/,https://vetclinicatlas.com/stats/
+73,Chandler,AZ,Arizona,40,https://vetclinicatlas.com/arizona/chandler/,https://vetclinicatlas.com/stats/
+74,Katy,TX,Texas,40,https://vetclinicatlas.com/texas/katy/,https://vetclinicatlas.com/stats/
+75,New Orleans,LA,Louisiana,40,https://vetclinicatlas.com/louisiana/new-orleans/,https://vetclinicatlas.com/stats/
+76,Cary,NC,North Carolina,39,https://vetclinicatlas.com/north-carolina/cary/,https://vetclinicatlas.com/stats/
+77,Gilbert,AZ,Arizona,39,https://vetclinicatlas.com/arizona/gilbert/,https://vetclinicatlas.com/stats/
+78,Pensacola,FL,Florida,38,https://vetclinicatlas.com/florida/pensacola/,https://vetclinicatlas.com/stats/
+79,Wilmington,NC,North Carolina,38,https://vetclinicatlas.com/north-carolina/wilmington/,https://vetclinicatlas.com/stats/
+80,Columbia,SC,South Carolina,37,https://vetclinicatlas.com/south-carolina/columbia/,https://vetclinicatlas.com/stats/
+81,Charleston,SC,South Carolina,36,https://vetclinicatlas.com/south-carolina/charleston/,https://vetclinicatlas.com/stats/
+82,Chattanooga,TN,Tennessee,36,https://vetclinicatlas.com/tennessee/chattanooga/,https://vetclinicatlas.com/stats/
+83,Glendale,AZ,Arizona,36,https://vetclinicatlas.com/arizona/glendale/,https://vetclinicatlas.com/stats/
+84,Bakersfield,CA,California,35,https://vetclinicatlas.com/california/bakersfield/,https://vetclinicatlas.com/stats/
+85,Birmingham,AL,Alabama,35,https://vetclinicatlas.com/alabama/birmingham/,https://vetclinicatlas.com/stats/
+86,Boca Raton,FL,Florida,35,https://vetclinicatlas.com/florida/boca-raton/,https://vetclinicatlas.com/stats/
+87,Greenville,SC,South Carolina,35,https://vetclinicatlas.com/south-carolina/greenville/,https://vetclinicatlas.com/stats/
+88,Long Beach,CA,California,35,https://vetclinicatlas.com/california/long-beach/,https://vetclinicatlas.com/stats/
+89,Springfield,MO,Missouri,35,https://vetclinicatlas.com/missouri/springfield/,https://vetclinicatlas.com/stats/
+90,Tallahassee,FL,Florida,35,https://vetclinicatlas.com/florida/tallahassee/,https://vetclinicatlas.com/stats/
+91,Bend,OR,Oregon,34,https://vetclinicatlas.com/oregon/bend/,https://vetclinicatlas.com/stats/
+92,Bradenton,FL,Florida,34,https://vetclinicatlas.com/florida/bradenton/,https://vetclinicatlas.com/stats/
+93,El Paso,TX,Texas,34,https://vetclinicatlas.com/texas/el-paso/,https://vetclinicatlas.com/stats/
+94,Lakeland,FL,Florida,34,https://vetclinicatlas.com/florida/lakeland/,https://vetclinicatlas.com/stats/
+95,Overland Park,KS,Kansas,34,https://vetclinicatlas.com/kansas/overland-park/,https://vetclinicatlas.com/stats/
+96,West Palm Beach,FL,Florida,34,https://vetclinicatlas.com/florida/west-palm-beach/,https://vetclinicatlas.com/stats/
+97,Aurora,CO,Colorado,33,https://vetclinicatlas.com/colorado/aurora/,https://vetclinicatlas.com/stats/
+98,Clearwater,FL,Florida,33,https://vetclinicatlas.com/florida/clearwater/,https://vetclinicatlas.com/stats/
+99,Edmond,OK,Oklahoma,33,https://vetclinicatlas.com/oklahoma/edmond/,https://vetclinicatlas.com/stats/
+100,Salt Lake City,UT,Utah,33,https://vetclinicatlas.com/utah/salt-lake-city/,https://vetclinicatlas.com/stats/
+101,Spokane,WA,Washington,33,https://vetclinicatlas.com/washington/spokane/,https://vetclinicatlas.com/stats/
+102,Boston,MA,Massachusetts,32,https://vetclinicatlas.com/massachusetts/boston/,https://vetclinicatlas.com/stats/
+103,Gainesville,FL,Florida,32,https://vetclinicatlas.com/florida/gainesville/,https://vetclinicatlas.com/stats/
+104,Leesburg,VA,Virginia,32,https://vetclinicatlas.com/virginia/leesburg/,https://vetclinicatlas.com/stats/
+105,Lincoln,NE,Nebraska,32,https://vetclinicatlas.com/nebraska/lincoln/,https://vetclinicatlas.com/stats/
+106,McKinney,TX,Texas,32,https://vetclinicatlas.com/texas/mckinney/,https://vetclinicatlas.com/stats/
+107,Summerville,SC,South Carolina,32,https://vetclinicatlas.com/south-carolina/summerville/,https://vetclinicatlas.com/stats/
+108,Arlington,TX,Texas,31,https://vetclinicatlas.com/texas/arlington/,https://vetclinicatlas.com/stats/
+109,Boynton Beach,FL,Florida,31,https://vetclinicatlas.com/florida/boynton-beach/,https://vetclinicatlas.com/stats/
+110,Chesapeake,VA,Virginia,31,https://vetclinicatlas.com/virginia/chesapeake/,https://vetclinicatlas.com/stats/
+111,Honolulu,HI,Hawaii,31,https://vetclinicatlas.com/hawaii/honolulu/,https://vetclinicatlas.com/stats/
+112,Little Rock,AR,Arkansas,31,https://vetclinicatlas.com/arkansas/little-rock/,https://vetclinicatlas.com/stats/
+113,Mt Pleasant,SC,South Carolina,31,https://vetclinicatlas.com/south-carolina/mt-pleasant/,https://vetclinicatlas.com/stats/
+114,Alexandria,VA,Virginia,30,https://vetclinicatlas.com/virginia/alexandria/,https://vetclinicatlas.com/stats/
+115,Baltimore,MD,Maryland,30,https://vetclinicatlas.com/maryland/baltimore/,https://vetclinicatlas.com/stats/
+116,Beaverton,OR,Oregon,30,https://vetclinicatlas.com/oregon/beaverton/,https://vetclinicatlas.com/stats/
+117,Cypress,TX,Texas,30,https://vetclinicatlas.com/texas/cypress/,https://vetclinicatlas.com/stats/
+118,Huntington Beach,CA,California,30,https://vetclinicatlas.com/california/huntington-beach/,https://vetclinicatlas.com/stats/
+119,Rochester,NY,New York,30,https://vetclinicatlas.com/new-york/rochester/,https://vetclinicatlas.com/stats/
+120,Salem,OR,Oregon,30,https://vetclinicatlas.com/oregon/salem/,https://vetclinicatlas.com/stats/
+121,Asheville,NC,North Carolina,29,https://vetclinicatlas.com/north-carolina/asheville/,https://vetclinicatlas.com/stats/
+122,Longmont,CO,Colorado,29,https://vetclinicatlas.com/colorado/longmont/,https://vetclinicatlas.com/stats/
+123,Murrieta,CA,California,29,https://vetclinicatlas.com/california/murrieta/,https://vetclinicatlas.com/stats/
+124,Olympia,WA,Washington,29,https://vetclinicatlas.com/washington/olympia/,https://vetclinicatlas.com/stats/
+125,Riverside,CA,California,29,https://vetclinicatlas.com/california/riverside/,https://vetclinicatlas.com/stats/
+126,Amarillo,TX,Texas,28,https://vetclinicatlas.com/texas/amarillo/,https://vetclinicatlas.com/stats/
+127,Frederick,MD,Maryland,28,https://vetclinicatlas.com/maryland/frederick/,https://vetclinicatlas.com/stats/
+128,Hialeah,FL,Florida,28,https://vetclinicatlas.com/florida/hialeah/,https://vetclinicatlas.com/stats/
+129,Loveland,CO,Colorado,28,https://vetclinicatlas.com/colorado/loveland/,https://vetclinicatlas.com/stats/
+130,Santa Rosa,CA,California,28,https://vetclinicatlas.com/california/santa-rosa/,https://vetclinicatlas.com/stats/
+131,St Augustine,FL,Florida,28,https://vetclinicatlas.com/florida/st-augustine/,https://vetclinicatlas.com/stats/
+132,Stuart,FL,Florida,28,https://vetclinicatlas.com/florida/stuart/,https://vetclinicatlas.com/stats/
+133,Torrance,CA,California,28,https://vetclinicatlas.com/california/torrance/,https://vetclinicatlas.com/stats/
+134,Tyler,TX,Texas,28,https://vetclinicatlas.com/texas/tyler/,https://vetclinicatlas.com/stats/
+135,Boise,ID,Idaho,27,https://vetclinicatlas.com/idaho/boise/,https://vetclinicatlas.com/stats/
+136,Columbia,MO,Missouri,27,https://vetclinicatlas.com/missouri/columbia/,https://vetclinicatlas.com/stats/
+137,Corpus Christi,TX,Texas,27,https://vetclinicatlas.com/texas/corpus-christi/,https://vetclinicatlas.com/stats/
+138,Irvine,CA,California,27,https://vetclinicatlas.com/california/irvine/,https://vetclinicatlas.com/stats/
+139,Lakewood,CO,Colorado,27,https://vetclinicatlas.com/colorado/lakewood/,https://vetclinicatlas.com/stats/
+140,Roswell,GA,Georgia,27,https://vetclinicatlas.com/georgia/roswell/,https://vetclinicatlas.com/stats/
+141,Round Rock,TX,Texas,27,https://vetclinicatlas.com/texas/round-rock/,https://vetclinicatlas.com/stats/
+142,Vero Beach,FL,Florida,27,https://vetclinicatlas.com/florida/vero-beach/,https://vetclinicatlas.com/stats/
+143,Alpharetta,GA,Georgia,26,https://vetclinicatlas.com/georgia/alpharetta/,https://vetclinicatlas.com/stats/
+144,Cumming,GA,Georgia,26,https://vetclinicatlas.com/georgia/cumming/,https://vetclinicatlas.com/stats/
+145,Fairfax,VA,Virginia,26,https://vetclinicatlas.com/virginia/fairfax/,https://vetclinicatlas.com/stats/
+146,Fayetteville,NC,North Carolina,26,https://vetclinicatlas.com/north-carolina/fayetteville/,https://vetclinicatlas.com/stats/
+147,Franklin,TN,Tennessee,26,https://vetclinicatlas.com/tennessee/franklin/,https://vetclinicatlas.com/stats/
+148,Huntsville,AL,Alabama,26,https://vetclinicatlas.com/alabama/huntsville/,https://vetclinicatlas.com/stats/
+149,Roanoke,VA,Virginia,26,https://vetclinicatlas.com/virginia/roanoke/,https://vetclinicatlas.com/stats/
+150,Weatherford,TX,Texas,26,https://vetclinicatlas.com/texas/weatherford/,https://vetclinicatlas.com/stats/
+151,Ann Arbor,MI,Michigan,25,https://vetclinicatlas.com/michigan/ann-arbor/,https://vetclinicatlas.com/stats/
+152,Cedar Park,TX,Texas,25,https://vetclinicatlas.com/texas/cedar-park/,https://vetclinicatlas.com/stats/
+153,Clarksville,TN,Tennessee,25,https://vetclinicatlas.com/tennessee/clarksville/,https://vetclinicatlas.com/stats/
+154,College Station,TX,Texas,25,https://vetclinicatlas.com/texas/college-station/,https://vetclinicatlas.com/stats/
+155,Henrico,VA,Virginia,25,https://vetclinicatlas.com/virginia/henrico/,https://vetclinicatlas.com/stats/
+156,Murfreesboro,TN,Tennessee,25,https://vetclinicatlas.com/tennessee/murfreesboro/,https://vetclinicatlas.com/stats/
+157,Wellington,FL,Florida,25,https://vetclinicatlas.com/florida/wellington/,https://vetclinicatlas.com/stats/
+158,Winston-Salem,NC,North Carolina,25,https://vetclinicatlas.com/north-carolina/winston-salem/,https://vetclinicatlas.com/stats/
+159,Anchorage,AK,Alaska,24,https://vetclinicatlas.com/alaska/anchorage/,https://vetclinicatlas.com/stats/
+160,Athens,GA,Georgia,24,https://vetclinicatlas.com/georgia/athens/,https://vetclinicatlas.com/stats/
+161,Davie,FL,Florida,24,https://vetclinicatlas.com/florida/davie/,https://vetclinicatlas.com/stats/
+162,Fredericksburg,VA,Virginia,24,https://vetclinicatlas.com/virginia/fredericksburg/,https://vetclinicatlas.com/stats/
+163,Gaithersburg,MD,Maryland,24,https://vetclinicatlas.com/maryland/gaithersburg/,https://vetclinicatlas.com/stats/
+164,Henderson,NV,Nevada,24,https://vetclinicatlas.com/nevada/henderson/,https://vetclinicatlas.com/stats/
+165,Metairie,LA,Louisiana,24,https://vetclinicatlas.com/louisiana/metairie/,https://vetclinicatlas.com/stats/
+166,Midlothian,VA,Virginia,24,https://vetclinicatlas.com/virginia/midlothian/,https://vetclinicatlas.com/stats/
+167,Modesto,CA,California,24,https://vetclinicatlas.com/california/modesto/,https://vetclinicatlas.com/stats/
+168,Orange,CA,California,24,https://vetclinicatlas.com/california/orange/,https://vetclinicatlas.com/stats/
+169,Peoria,AZ,Arizona,24,https://vetclinicatlas.com/arizona/peoria/,https://vetclinicatlas.com/stats/
+170,Santa Barbara,CA,California,24,https://vetclinicatlas.com/california/santa-barbara/,https://vetclinicatlas.com/stats/
+171,Santa Fe,NM,New Mexico,24,https://vetclinicatlas.com/new-mexico/santa-fe/,https://vetclinicatlas.com/stats/
+172,Shreveport,LA,Louisiana,24,https://vetclinicatlas.com/louisiana/shreveport/,https://vetclinicatlas.com/stats/
+173,Thousand Oaks,CA,California,24,https://vetclinicatlas.com/california/thousand-oaks/,https://vetclinicatlas.com/stats/
+174,Wheat Ridge,CO,Colorado,24,https://vetclinicatlas.com/colorado/wheat-ridge/,https://vetclinicatlas.com/stats/
+175,Akron,OH,Ohio,23,https://vetclinicatlas.com/ohio/akron/,https://vetclinicatlas.com/stats/
+176,Augusta,GA,Georgia,23,https://vetclinicatlas.com/georgia/augusta/,https://vetclinicatlas.com/stats/
+177,Boulder,CO,Colorado,23,https://vetclinicatlas.com/colorado/boulder/,https://vetclinicatlas.com/stats/
+178,Brandon,FL,Florida,23,https://vetclinicatlas.com/florida/brandon/,https://vetclinicatlas.com/stats/
+179,Canton,GA,Georgia,23,https://vetclinicatlas.com/georgia/canton/,https://vetclinicatlas.com/stats/
+180,Columbus,GA,Georgia,23,https://vetclinicatlas.com/georgia/columbus/,https://vetclinicatlas.com/stats/
+181,Concord,CA,California,23,https://vetclinicatlas.com/california/concord/,https://vetclinicatlas.com/stats/
+182,Conroe,TX,Texas,23,https://vetclinicatlas.com/texas/conroe/,https://vetclinicatlas.com/stats/
+183,Dayton,OH,Ohio,23,https://vetclinicatlas.com/ohio/dayton/,https://vetclinicatlas.com/stats/
+184,Eugene,OR,Oregon,23,https://vetclinicatlas.com/oregon/eugene/,https://vetclinicatlas.com/stats/
+185,Evansville,IN,Indiana,23,https://vetclinicatlas.com/indiana/evansville/,https://vetclinicatlas.com/stats/
+186,Fort Mill,SC,South Carolina,23,https://vetclinicatlas.com/south-carolina/fort-mill/,https://vetclinicatlas.com/stats/
+187,Montgomery,AL,Alabama,23,https://vetclinicatlas.com/alabama/montgomery/,https://vetclinicatlas.com/stats/
+188,Portland,ME,Maine,23,https://vetclinicatlas.com/maine/portland/,https://vetclinicatlas.com/stats/
+189,Staten Island,NY,New York,23,https://vetclinicatlas.com/new-york/staten-island/,https://vetclinicatlas.com/stats/
+190,Tustin,CA,California,23,https://vetclinicatlas.com/california/tustin/,https://vetclinicatlas.com/stats/
+191,Woodstock,GA,Georgia,23,https://vetclinicatlas.com/georgia/woodstock/,https://vetclinicatlas.com/stats/
+192,Beaumont,TX,Texas,22,https://vetclinicatlas.com/texas/beaumont/,https://vetclinicatlas.com/stats/
+193,Buffalo,NY,New York,22,https://vetclinicatlas.com/new-york/buffalo/,https://vetclinicatlas.com/stats/
+194,Charlottesville,VA,Virginia,22,https://vetclinicatlas.com/virginia/charlottesville/,https://vetclinicatlas.com/stats/
+195,Fort Wayne,IN,Indiana,22,https://vetclinicatlas.com/indiana/fort-wayne/,https://vetclinicatlas.com/stats/
+196,Green Bay,WI,Wisconsin,22,https://vetclinicatlas.com/wisconsin/green-bay/,https://vetclinicatlas.com/stats/
+197,Jupiter,FL,Florida,22,https://vetclinicatlas.com/florida/jupiter/,https://vetclinicatlas.com/stats/
+198,Kirkland,WA,Washington,22,https://vetclinicatlas.com/washington/kirkland/,https://vetclinicatlas.com/stats/
+199,Lafayette,LA,Louisiana,22,https://vetclinicatlas.com/louisiana/lafayette/,https://vetclinicatlas.com/stats/
+200,Largo,FL,Florida,22,https://vetclinicatlas.com/florida/largo/,https://vetclinicatlas.com/stats/
+201,Melbourne,FL,Florida,22,https://vetclinicatlas.com/florida/melbourne/,https://vetclinicatlas.com/stats/
+202,Naperville,IL,Illinois,22,https://vetclinicatlas.com/illinois/naperville/,https://vetclinicatlas.com/stats/
+203,Oakland,CA,California,22,https://vetclinicatlas.com/california/oakland/,https://vetclinicatlas.com/stats/
+204,Oceanside,CA,California,22,https://vetclinicatlas.com/california/oceanside/,https://vetclinicatlas.com/stats/
+205,Rockville,MD,Maryland,22,https://vetclinicatlas.com/maryland/rockville/,https://vetclinicatlas.com/stats/
+206,Roseville,CA,California,22,https://vetclinicatlas.com/california/roseville/,https://vetclinicatlas.com/stats/
+207,St Paul,MN,Minnesota,22,https://vetclinicatlas.com/minnesota/st-paul/,https://vetclinicatlas.com/stats/
+208,Westminster,CO,Colorado,22,https://vetclinicatlas.com/colorado/westminster/,https://vetclinicatlas.com/stats/
+209,Chula Vista,CA,California,21,https://vetclinicatlas.com/california/chula-vista/,https://vetclinicatlas.com/stats/
+210,Cleveland,OH,Ohio,21,https://vetclinicatlas.com/ohio/cleveland/,https://vetclinicatlas.com/stats/
+211,Decatur,GA,Georgia,21,https://vetclinicatlas.com/georgia/decatur/,https://vetclinicatlas.com/stats/
+212,Des Moines,IA,Iowa,21,https://vetclinicatlas.com/iowa/des-moines/,https://vetclinicatlas.com/stats/
+213,Hollywood,FL,Florida,21,https://vetclinicatlas.com/florida/hollywood/,https://vetclinicatlas.com/stats/
+214,Norman,OK,Oklahoma,21,https://vetclinicatlas.com/oklahoma/norman/,https://vetclinicatlas.com/stats/
+215,Parker,CO,Colorado,21,https://vetclinicatlas.com/colorado/parker/,https://vetclinicatlas.com/stats/
+216,Renton,WA,Washington,21,https://vetclinicatlas.com/washington/renton/,https://vetclinicatlas.com/stats/
+217,San Marcos,CA,California,21,https://vetclinicatlas.com/california/san-marcos/,https://vetclinicatlas.com/stats/
+218,Santa Clarita,CA,California,21,https://vetclinicatlas.com/california/santa-clarita/,https://vetclinicatlas.com/stats/
+219,Tacoma,WA,Washington,21,https://vetclinicatlas.com/washington/tacoma/,https://vetclinicatlas.com/stats/
+220,Topeka,KS,Kansas,21,https://vetclinicatlas.com/kansas/topeka/,https://vetclinicatlas.com/stats/
+221,Arvada,CO,Colorado,20,https://vetclinicatlas.com/colorado/arvada/,https://vetclinicatlas.com/stats/
+222,Bellevue,WA,Washington,20,https://vetclinicatlas.com/washington/bellevue/,https://vetclinicatlas.com/stats/
+223,Brooksville,FL,Florida,20,https://vetclinicatlas.com/florida/brooksville/,https://vetclinicatlas.com/stats/
+224,Carmel,IN,Indiana,20,https://vetclinicatlas.com/indiana/carmel/,https://vetclinicatlas.com/stats/
+225,Carrollton,TX,Texas,20,https://vetclinicatlas.com/texas/carrollton/,https://vetclinicatlas.com/stats/
+226,Meridian,ID,Idaho,20,https://vetclinicatlas.com/idaho/meridian/,https://vetclinicatlas.com/stats/
+227,Pearland,TX,Texas,20,https://vetclinicatlas.com/texas/pearland/,https://vetclinicatlas.com/stats/
+228,Port St Lucie,FL,Florida,20,https://vetclinicatlas.com/florida/port-st-lucie/,https://vetclinicatlas.com/stats/
+229,Spartanburg,SC,South Carolina,20,https://vetclinicatlas.com/south-carolina/spartanburg/,https://vetclinicatlas.com/stats/
+230,Tempe,AZ,Arizona,20,https://vetclinicatlas.com/arizona/tempe/,https://vetclinicatlas.com/stats/
+231,Aiken,SC,South Carolina,19,https://vetclinicatlas.com/south-carolina/aiken/,https://vetclinicatlas.com/stats/
+232,Bozeman,MT,Montana,19,https://vetclinicatlas.com/montana/bozeman/,https://vetclinicatlas.com/stats/
+233,Grand Junction,CO,Colorado,19,https://vetclinicatlas.com/colorado/grand-junction/,https://vetclinicatlas.com/stats/
+234,Kennesaw,GA,Georgia,19,https://vetclinicatlas.com/georgia/kennesaw/,https://vetclinicatlas.com/stats/
+235,Lansing,MI,Michigan,19,https://vetclinicatlas.com/michigan/lansing/,https://vetclinicatlas.com/stats/
+236,Lubbock,TX,Texas,19,https://vetclinicatlas.com/texas/lubbock/,https://vetclinicatlas.com/stats/
+237,Madison,AL,Alabama,19,https://vetclinicatlas.com/alabama/madison/,https://vetclinicatlas.com/stats/
+238,Medford,OR,Oregon,19,https://vetclinicatlas.com/oregon/medford/,https://vetclinicatlas.com/stats/
+239,Missoula,MT,Montana,19,https://vetclinicatlas.com/montana/missoula/,https://vetclinicatlas.com/stats/
+240,Temecula,CA,California,19,https://vetclinicatlas.com/california/temecula/,https://vetclinicatlas.com/stats/
+241,Allen,TX,Texas,18,https://vetclinicatlas.com/texas/allen/,https://vetclinicatlas.com/stats/
+242,Auburn,AL,Alabama,18,https://vetclinicatlas.com/alabama/auburn/,https://vetclinicatlas.com/stats/
+243,Billings,MT,Montana,18,https://vetclinicatlas.com/montana/billings/,https://vetclinicatlas.com/stats/
+244,Carlsbad,CA,California,18,https://vetclinicatlas.com/california/carlsbad/,https://vetclinicatlas.com/stats/
+245,Castle Rock,CO,Colorado,18,https://vetclinicatlas.com/colorado/castle-rock/,https://vetclinicatlas.com/stats/
+246,Clermont,FL,Florida,18,https://vetclinicatlas.com/florida/clermont/,https://vetclinicatlas.com/stats/
+247,Dublin,CA,California,18,https://vetclinicatlas.com/california/dublin/,https://vetclinicatlas.com/stats/
+248,Elk Grove,CA,California,18,https://vetclinicatlas.com/california/elk-grove/,https://vetclinicatlas.com/stats/
+249,Flower Mound,TX,Texas,18,https://vetclinicatlas.com/texas/flower-mound/,https://vetclinicatlas.com/stats/
+250,Fort Smith,AR,Arkansas,18,https://vetclinicatlas.com/arkansas/fort-smith/,https://vetclinicatlas.com/stats/

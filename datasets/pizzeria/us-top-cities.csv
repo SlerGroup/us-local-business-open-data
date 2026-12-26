@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1479,https://pizzeriaatlas.com/new-york/new-york/,https://pizzeriaatlas.com/stats/
+2,Chicago,IL,Illinois,813,https://pizzeriaatlas.com/illinois/chicago/,https://pizzeriaatlas.com/stats/
+3,Philadelphia,PA,Pennsylvania,734,https://pizzeriaatlas.com/pennsylvania/philadelphia/,https://pizzeriaatlas.com/stats/
+4,Houston,TX,Texas,727,https://pizzeriaatlas.com/texas/houston/,https://pizzeriaatlas.com/stats/
+5,Los Angeles,CA,California,673,https://pizzeriaatlas.com/california/los-angeles/,https://pizzeriaatlas.com/stats/
+6,Brooklyn,NY,New York,666,https://pizzeriaatlas.com/new-york/brooklyn/,https://pizzeriaatlas.com/stats/
+7,Las Vegas,NV,Nevada,601,https://pizzeriaatlas.com/nevada/las-vegas/,https://pizzeriaatlas.com/stats/
+8,San Antonio,TX,Texas,493,https://pizzeriaatlas.com/texas/san-antonio/,https://pizzeriaatlas.com/stats/
+9,Miami,FL,Florida,420,https://pizzeriaatlas.com/florida/miami/,https://pizzeriaatlas.com/stats/
+10,Austin,TX,Texas,416,https://pizzeriaatlas.com/texas/austin/,https://pizzeriaatlas.com/stats/
+11,Orlando,FL,Florida,401,https://pizzeriaatlas.com/florida/orlando/,https://pizzeriaatlas.com/stats/
+12,San Diego,CA,California,397,https://pizzeriaatlas.com/california/san-diego/,https://pizzeriaatlas.com/stats/
+13,Phoenix,AZ,Arizona,390,https://pizzeriaatlas.com/arizona/phoenix/,https://pizzeriaatlas.com/stats/
+14,Dallas,TX,Texas,385,https://pizzeriaatlas.com/texas/dallas/,https://pizzeriaatlas.com/stats/
+15,Columbus,OH,Ohio,373,https://pizzeriaatlas.com/ohio/columbus/,https://pizzeriaatlas.com/stats/
+16,Indianapolis,IN,Indiana,364,https://pizzeriaatlas.com/indiana/indianapolis/,https://pizzeriaatlas.com/stats/
+17,Pittsburgh,PA,Pennsylvania,358,https://pizzeriaatlas.com/pennsylvania/pittsburgh/,https://pizzeriaatlas.com/stats/
+18,Atlanta,GA,Georgia,332,https://pizzeriaatlas.com/georgia/atlanta/,https://pizzeriaatlas.com/stats/
+19,Bronx,NY,New York,320,https://pizzeriaatlas.com/new-york/bronx/,https://pizzeriaatlas.com/stats/
+20,Seattle,WA,Washington,314,https://pizzeriaatlas.com/washington/seattle/,https://pizzeriaatlas.com/stats/
+21,San Francisco,CA,California,312,https://pizzeriaatlas.com/california/san-francisco/,https://pizzeriaatlas.com/stats/
+22,Portland,OR,Oregon,298,https://pizzeriaatlas.com/oregon/portland/,https://pizzeriaatlas.com/stats/
+23,Jacksonville,FL,Florida,282,https://pizzeriaatlas.com/florida/jacksonville/,https://pizzeriaatlas.com/stats/
+24,Charlotte,NC,North Carolina,281,https://pizzeriaatlas.com/north-carolina/charlotte/,https://pizzeriaatlas.com/stats/
+25,Tampa,FL,Florida,279,https://pizzeriaatlas.com/florida/tampa/,https://pizzeriaatlas.com/stats/
+26,Denver,CO,Colorado,278,https://pizzeriaatlas.com/colorado/denver/,https://pizzeriaatlas.com/stats/
+27,Baltimore,MD,Maryland,275,https://pizzeriaatlas.com/maryland/baltimore/,https://pizzeriaatlas.com/stats/
+28,Louisville,KY,Kentucky,266,https://pizzeriaatlas.com/kentucky/louisville/,https://pizzeriaatlas.com/stats/
+29,Washington,DC,District of Columbia,259,https://pizzeriaatlas.com/district-of-columbia/washington/,https://pizzeriaatlas.com/stats/
+30,San Jose,CA,California,242,https://pizzeriaatlas.com/california/san-jose/,https://pizzeriaatlas.com/stats/
+31,Sacramento,CA,California,236,https://pizzeriaatlas.com/california/sacramento/,https://pizzeriaatlas.com/stats/
+32,Fort Worth,TX,Texas,226,https://pizzeriaatlas.com/texas/fort-worth/,https://pizzeriaatlas.com/stats/
+33,Cincinnati,OH,Ohio,225,https://pizzeriaatlas.com/ohio/cincinnati/,https://pizzeriaatlas.com/stats/
+34,Nashville,TN,Tennessee,223,https://pizzeriaatlas.com/tennessee/nashville/,https://pizzeriaatlas.com/stats/
+35,Tucson,AZ,Arizona,215,https://pizzeriaatlas.com/arizona/tucson/,https://pizzeriaatlas.com/stats/
+36,El Paso,TX,Texas,209,https://pizzeriaatlas.com/texas/el-paso/,https://pizzeriaatlas.com/stats/
+37,Rochester,NY,New York,200,https://pizzeriaatlas.com/new-york/rochester/,https://pizzeriaatlas.com/stats/
+38,Boston,MA,Massachusetts,198,https://pizzeriaatlas.com/massachusetts/boston/,https://pizzeriaatlas.com/stats/
+39,Albuquerque,NM,New Mexico,196,https://pizzeriaatlas.com/new-mexico/albuquerque/,https://pizzeriaatlas.com/stats/
+40,Oklahoma City,OK,Oklahoma,195,https://pizzeriaatlas.com/oklahoma/oklahoma-city/,https://pizzeriaatlas.com/stats/
+41,Virginia Beach,VA,Virginia,194,https://pizzeriaatlas.com/virginia/virginia-beach/,https://pizzeriaatlas.com/stats/
+42,Raleigh,NC,North Carolina,188,https://pizzeriaatlas.com/north-carolina/raleigh/,https://pizzeriaatlas.com/stats/
+43,Staten Island,NY,New York,178,https://pizzeriaatlas.com/new-york/staten-island/,https://pizzeriaatlas.com/stats/
+44,Cleveland,OH,Ohio,176,https://pizzeriaatlas.com/ohio/cleveland/,https://pizzeriaatlas.com/stats/
+45,Mesa,AZ,Arizona,171,https://pizzeriaatlas.com/arizona/mesa/,https://pizzeriaatlas.com/stats/
+46,Colorado Springs,CO,Colorado,170,https://pizzeriaatlas.com/colorado/colorado-springs/,https://pizzeriaatlas.com/stats/
+47,Omaha,NE,Nebraska,166,https://pizzeriaatlas.com/nebraska/omaha/,https://pizzeriaatlas.com/stats/
+48,Detroit,MI,Michigan,163,https://pizzeriaatlas.com/michigan/detroit/,https://pizzeriaatlas.com/stats/
+49,Fresno,CA,California,157,https://pizzeriaatlas.com/california/fresno/,https://pizzeriaatlas.com/stats/
+50,Milwaukee,WI,Wisconsin,157,https://pizzeriaatlas.com/wisconsin/milwaukee/,https://pizzeriaatlas.com/stats/
+51,Minneapolis,MN,Minnesota,157,https://pizzeriaatlas.com/minnesota/minneapolis/,https://pizzeriaatlas.com/stats/
+52,Richmond,VA,Virginia,151,https://pizzeriaatlas.com/virginia/richmond/,https://pizzeriaatlas.com/stats/
+53,Kansas City,MO,Missouri,147,https://pizzeriaatlas.com/missouri/kansas-city/,https://pizzeriaatlas.com/stats/
+54,Knoxville,TN,Tennessee,144,https://pizzeriaatlas.com/tennessee/knoxville/,https://pizzeriaatlas.com/stats/
+55,Tulsa,OK,Oklahoma,143,https://pizzeriaatlas.com/oklahoma/tulsa/,https://pizzeriaatlas.com/stats/
+56,Bakersfield,CA,California,142,https://pizzeriaatlas.com/california/bakersfield/,https://pizzeriaatlas.com/stats/
+57,Buffalo,NY,New York,140,https://pizzeriaatlas.com/new-york/buffalo/,https://pizzeriaatlas.com/stats/
+58,Memphis,TN,Tennessee,135,https://pizzeriaatlas.com/tennessee/memphis/,https://pizzeriaatlas.com/stats/
+59,New Orleans,LA,Louisiana,134,https://pizzeriaatlas.com/louisiana/new-orleans/,https://pizzeriaatlas.com/stats/
+60,Lexington,KY,Kentucky,132,https://pizzeriaatlas.com/kentucky/lexington/,https://pizzeriaatlas.com/stats/
+61,Long Beach,CA,California,131,https://pizzeriaatlas.com/california/long-beach/,https://pizzeriaatlas.com/stats/
+62,Naples,FL,Florida,129,https://pizzeriaatlas.com/florida/naples/,https://pizzeriaatlas.com/stats/
+63,Greensboro,NC,North Carolina,126,https://pizzeriaatlas.com/north-carolina/greensboro/,https://pizzeriaatlas.com/stats/
+64,St Louis,MO,Missouri,126,https://pizzeriaatlas.com/missouri/st-louis/,https://pizzeriaatlas.com/stats/
+65,Scottsdale,AZ,Arizona,125,https://pizzeriaatlas.com/arizona/scottsdale/,https://pizzeriaatlas.com/stats/
+66,Wichita,KS,Kansas,125,https://pizzeriaatlas.com/kansas/wichita/,https://pizzeriaatlas.com/stats/
+67,Kissimmee,FL,Florida,121,https://pizzeriaatlas.com/florida/kissimmee/,https://pizzeriaatlas.com/stats/
+68,Myrtle Beach,SC,South Carolina,119,https://pizzeriaatlas.com/south-carolina/myrtle-beach/,https://pizzeriaatlas.com/stats/
+69,Sarasota,FL,Florida,117,https://pizzeriaatlas.com/florida/sarasota/,https://pizzeriaatlas.com/stats/
+70,Fort Lauderdale,FL,Florida,116,https://pizzeriaatlas.com/florida/fort-lauderdale/,https://pizzeriaatlas.com/stats/
+71,Fort Wayne,IN,Indiana,116,https://pizzeriaatlas.com/indiana/fort-wayne/,https://pizzeriaatlas.com/stats/
+72,Riverside,CA,California,116,https://pizzeriaatlas.com/california/riverside/,https://pizzeriaatlas.com/stats/
+73,Toledo,OH,Ohio,116,https://pizzeriaatlas.com/ohio/toledo/,https://pizzeriaatlas.com/stats/
+74,Plano,TX,Texas,115,https://pizzeriaatlas.com/texas/plano/,https://pizzeriaatlas.com/stats/
+75,Katy,TX,Texas,113,https://pizzeriaatlas.com/texas/katy/,https://pizzeriaatlas.com/stats/
+76,Worcester,MA,Massachusetts,112,https://pizzeriaatlas.com/massachusetts/worcester/,https://pizzeriaatlas.com/stats/
+77,Fort Myers,FL,Florida,110,https://pizzeriaatlas.com/florida/fort-myers/,https://pizzeriaatlas.com/stats/
+78,Grand Rapids,MI,Michigan,110,https://pizzeriaatlas.com/michigan/grand-rapids/,https://pizzeriaatlas.com/stats/
+79,Saint Louis,MO,Missouri,110,https://pizzeriaatlas.com/missouri/saint-louis/,https://pizzeriaatlas.com/stats/
+80,Oakland,CA,California,108,https://pizzeriaatlas.com/california/oakland/,https://pizzeriaatlas.com/stats/
+81,Dayton,OH,Ohio,107,https://pizzeriaatlas.com/ohio/dayton/,https://pizzeriaatlas.com/stats/
+82,Akron,OH,Ohio,106,https://pizzeriaatlas.com/ohio/akron/,https://pizzeriaatlas.com/stats/
+83,Arlington,TX,Texas,106,https://pizzeriaatlas.com/texas/arlington/,https://pizzeriaatlas.com/stats/
+84,Baton Rouge,LA,Louisiana,104,https://pizzeriaatlas.com/louisiana/baton-rouge/,https://pizzeriaatlas.com/stats/
+85,Marietta,GA,Georgia,104,https://pizzeriaatlas.com/georgia/marietta/,https://pizzeriaatlas.com/stats/
+86,Jersey City,NJ,New Jersey,103,https://pizzeriaatlas.com/new-jersey/jersey-city/,https://pizzeriaatlas.com/stats/
+87,Chandler,AZ,Arizona,102,https://pizzeriaatlas.com/arizona/chandler/,https://pizzeriaatlas.com/stats/
+88,Evansville,IN,Indiana,102,https://pizzeriaatlas.com/indiana/evansville/,https://pizzeriaatlas.com/stats/
+89,Boise,ID,Idaho,101,https://pizzeriaatlas.com/idaho/boise/,https://pizzeriaatlas.com/stats/
+90,Henderson,NV,Nevada,101,https://pizzeriaatlas.com/nevada/henderson/,https://pizzeriaatlas.com/stats/
+91,Tallahassee,FL,Florida,101,https://pizzeriaatlas.com/florida/tallahassee/,https://pizzeriaatlas.com/stats/
+92,Boca Raton,FL,Florida,100,https://pizzeriaatlas.com/florida/boca-raton/,https://pizzeriaatlas.com/stats/
+93,Spokane,WA,Washington,97,https://pizzeriaatlas.com/washington/spokane/,https://pizzeriaatlas.com/stats/
+94,Vancouver,WA,Washington,97,https://pizzeriaatlas.com/washington/vancouver/,https://pizzeriaatlas.com/stats/
+95,Columbia,SC,South Carolina,95,https://pizzeriaatlas.com/south-carolina/columbia/,https://pizzeriaatlas.com/stats/
+96,Alexandria,VA,Virginia,94,https://pizzeriaatlas.com/virginia/alexandria/,https://pizzeriaatlas.com/stats/
+97,Reno,NV,Nevada,94,https://pizzeriaatlas.com/nevada/reno/,https://pizzeriaatlas.com/stats/
+98,Honolulu,HI,Hawaii,93,https://pizzeriaatlas.com/hawaii/honolulu/,https://pizzeriaatlas.com/stats/
+99,Bradenton,FL,Florida,92,https://pizzeriaatlas.com/florida/bradenton/,https://pizzeriaatlas.com/stats/
+100,Glendale,AZ,Arizona,92,https://pizzeriaatlas.com/arizona/glendale/,https://pizzeriaatlas.com/stats/
+101,Providence,RI,Rhode Island,92,https://pizzeriaatlas.com/rhode-island/providence/,https://pizzeriaatlas.com/stats/
+102,Syracuse,NY,New York,92,https://pizzeriaatlas.com/new-york/syracuse/,https://pizzeriaatlas.com/stats/
+103,Corpus Christi,TX,Texas,91,https://pizzeriaatlas.com/texas/corpus-christi/,https://pizzeriaatlas.com/stats/
+104,Greenville,SC,South Carolina,91,https://pizzeriaatlas.com/south-carolina/greenville/,https://pizzeriaatlas.com/stats/
+105,Savannah,GA,Georgia,91,https://pizzeriaatlas.com/georgia/savannah/,https://pizzeriaatlas.com/stats/
+106,Salt Lake City,UT,Utah,90,https://pizzeriaatlas.com/utah/salt-lake-city/,https://pizzeriaatlas.com/stats/
+107,Anaheim,CA,California,89,https://pizzeriaatlas.com/california/anaheim/,https://pizzeriaatlas.com/stats/
+108,Miami Beach,FL,Florida,89,https://pizzeriaatlas.com/florida/miami-beach/,https://pizzeriaatlas.com/stats/
+109,Spring,TX,Texas,89,https://pizzeriaatlas.com/texas/spring/,https://pizzeriaatlas.com/stats/
+110,Stockton,CA,California,89,https://pizzeriaatlas.com/california/stockton/,https://pizzeriaatlas.com/stats/
+111,Anchorage,AK,Alaska,88,https://pizzeriaatlas.com/alaska/anchorage/,https://pizzeriaatlas.com/stats/
+112,Aurora,CO,Colorado,88,https://pizzeriaatlas.com/colorado/aurora/,https://pizzeriaatlas.com/stats/
+113,Durham,NC,North Carolina,88,https://pizzeriaatlas.com/north-carolina/durham/,https://pizzeriaatlas.com/stats/
+114,Lubbock,TX,Texas,87,https://pizzeriaatlas.com/texas/lubbock/,https://pizzeriaatlas.com/stats/
+115,Wilmington,DE,Delaware,86,https://pizzeriaatlas.com/delaware/wilmington/,https://pizzeriaatlas.com/stats/
+116,Frisco,TX,Texas,85,https://pizzeriaatlas.com/texas/frisco/,https://pizzeriaatlas.com/stats/
+117,Springfield,MO,Missouri,85,https://pizzeriaatlas.com/missouri/springfield/,https://pizzeriaatlas.com/stats/
+118,Wilmington,NC,North Carolina,85,https://pizzeriaatlas.com/north-carolina/wilmington/,https://pizzeriaatlas.com/stats/
+119,Arlington,VA,Virginia,84,https://pizzeriaatlas.com/virginia/arlington/,https://pizzeriaatlas.com/stats/
+120,Gilbert,AZ,Arizona,84,https://pizzeriaatlas.com/arizona/gilbert/,https://pizzeriaatlas.com/stats/
+121,Irving,TX,Texas,84,https://pizzeriaatlas.com/texas/irving/,https://pizzeriaatlas.com/stats/
+122,Madison,WI,Wisconsin,84,https://pizzeriaatlas.com/wisconsin/madison/,https://pizzeriaatlas.com/stats/
+123,Ocala,FL,Florida,84,https://pizzeriaatlas.com/florida/ocala/,https://pizzeriaatlas.com/stats/
+124,West Palm Beach,FL,Florida,84,https://pizzeriaatlas.com/florida/west-palm-beach/,https://pizzeriaatlas.com/stats/
+125,Charleston,SC,South Carolina,82,https://pizzeriaatlas.com/south-carolina/charleston/,https://pizzeriaatlas.com/stats/
+126,Newark,NJ,New Jersey,82,https://pizzeriaatlas.com/new-jersey/newark/,https://pizzeriaatlas.com/stats/
+127,Allentown,PA,Pennsylvania,81,https://pizzeriaatlas.com/pennsylvania/allentown/,https://pizzeriaatlas.com/stats/
+128,Pensacola,FL,Florida,81,https://pizzeriaatlas.com/florida/pensacola/,https://pizzeriaatlas.com/stats/
+129,Birmingham,AL,Alabama,80,https://pizzeriaatlas.com/alabama/birmingham/,https://pizzeriaatlas.com/stats/
+130,Chesapeake,VA,Virginia,80,https://pizzeriaatlas.com/virginia/chesapeake/,https://pizzeriaatlas.com/stats/
+131,Lincoln,NE,Nebraska,80,https://pizzeriaatlas.com/nebraska/lincoln/,https://pizzeriaatlas.com/stats/
+132,Tacoma,WA,Washington,80,https://pizzeriaatlas.com/washington/tacoma/,https://pizzeriaatlas.com/stats/
+133,Albany,NY,New York,79,https://pizzeriaatlas.com/new-york/albany/,https://pizzeriaatlas.com/stats/
+134,Hialeah,FL,Florida,79,https://pizzeriaatlas.com/florida/hialeah/,https://pizzeriaatlas.com/stats/
+135,Tempe,AZ,Arizona,79,https://pizzeriaatlas.com/arizona/tempe/,https://pizzeriaatlas.com/stats/
+136,Huntington Beach,CA,California,78,https://pizzeriaatlas.com/california/huntington-beach/,https://pizzeriaatlas.com/stats/
+137,Huntsville,AL,Alabama,78,https://pizzeriaatlas.com/alabama/huntsville/,https://pizzeriaatlas.com/stats/
+138,Little Rock,AR,Arkansas,78,https://pizzeriaatlas.com/arkansas/little-rock/,https://pizzeriaatlas.com/stats/
+139,Chattanooga,TN,Tennessee,77,https://pizzeriaatlas.com/tennessee/chattanooga/,https://pizzeriaatlas.com/stats/
+140,Lancaster,PA,Pennsylvania,77,https://pizzeriaatlas.com/pennsylvania/lancaster/,https://pizzeriaatlas.com/stats/
+141,Cape Coral,FL,Florida,76,https://pizzeriaatlas.com/florida/cape-coral/,https://pizzeriaatlas.com/stats/
+142,Clearwater,FL,Florida,76,https://pizzeriaatlas.com/florida/clearwater/,https://pizzeriaatlas.com/stats/
+143,Harrisburg,PA,Pennsylvania,76,https://pizzeriaatlas.com/pennsylvania/harrisburg/,https://pizzeriaatlas.com/stats/
+144,Gainesville,FL,Florida,75,https://pizzeriaatlas.com/florida/gainesville/,https://pizzeriaatlas.com/stats/
+145,New Haven,CT,Connecticut,75,https://pizzeriaatlas.com/connecticut/new-haven/,https://pizzeriaatlas.com/stats/
+146,Norfolk,VA,Virginia,75,https://pizzeriaatlas.com/virginia/norfolk/,https://pizzeriaatlas.com/stats/
+147,York,PA,Pennsylvania,74,https://pizzeriaatlas.com/pennsylvania/york/,https://pizzeriaatlas.com/stats/
+148,Macon,GA,Georgia,72,https://pizzeriaatlas.com/georgia/macon/,https://pizzeriaatlas.com/stats/
+149,McKinney,TX,Texas,72,https://pizzeriaatlas.com/texas/mckinney/,https://pizzeriaatlas.com/stats/
+150,Mobile,AL,Alabama,72,https://pizzeriaatlas.com/alabama/mobile/,https://pizzeriaatlas.com/stats/
+151,Des Moines,IA,Iowa,71,https://pizzeriaatlas.com/iowa/des-moines/,https://pizzeriaatlas.com/stats/
+152,Murfreesboro,TN,Tennessee,71,https://pizzeriaatlas.com/tennessee/murfreesboro/,https://pizzeriaatlas.com/stats/
+153,Modesto,CA,California,70,https://pizzeriaatlas.com/california/modesto/,https://pizzeriaatlas.com/stats/
+154,Roseville,CA,California,70,https://pizzeriaatlas.com/california/roseville/,https://pizzeriaatlas.com/stats/
+155,Sioux Falls,SD,South Dakota,70,https://pizzeriaatlas.com/south-dakota/sioux-falls/,https://pizzeriaatlas.com/stats/
+156,Clarksville,TN,Tennessee,68,https://pizzeriaatlas.com/tennessee/clarksville/,https://pizzeriaatlas.com/stats/
+157,Lakeland,FL,Florida,68,https://pizzeriaatlas.com/florida/lakeland/,https://pizzeriaatlas.com/stats/
+158,Winston-Salem,NC,North Carolina,68,https://pizzeriaatlas.com/north-carolina/winston-salem/,https://pizzeriaatlas.com/stats/
+159,Yonkers,NY,New York,68,https://pizzeriaatlas.com/new-york/yonkers/,https://pizzeriaatlas.com/stats/
+160,Youngstown,OH,Ohio,68,https://pizzeriaatlas.com/ohio/youngstown/,https://pizzeriaatlas.com/stats/
+161,Asheville,NC,North Carolina,67,https://pizzeriaatlas.com/north-carolina/asheville/,https://pizzeriaatlas.com/stats/
+162,Eugene,OR,Oregon,67,https://pizzeriaatlas.com/oregon/eugene/,https://pizzeriaatlas.com/stats/
+163,Columbus,GA,Georgia,66,https://pizzeriaatlas.com/georgia/columbus/,https://pizzeriaatlas.com/stats/
+164,Erie,PA,Pennsylvania,66,https://pizzeriaatlas.com/pennsylvania/erie/,https://pizzeriaatlas.com/stats/
+165,Peoria,AZ,Arizona,66,https://pizzeriaatlas.com/arizona/peoria/,https://pizzeriaatlas.com/stats/
+166,Port St Lucie,FL,Florida,66,https://pizzeriaatlas.com/florida/port-st-lucie/,https://pizzeriaatlas.com/stats/
+167,Reading,PA,Pennsylvania,66,https://pizzeriaatlas.com/pennsylvania/reading/,https://pizzeriaatlas.com/stats/
+168,Springfield,MA,Massachusetts,66,https://pizzeriaatlas.com/massachusetts/springfield/,https://pizzeriaatlas.com/stats/
+169,Fort Collins,CO,Colorado,65,https://pizzeriaatlas.com/colorado/fort-collins/,https://pizzeriaatlas.com/stats/
+170,Scranton,PA,Pennsylvania,65,https://pizzeriaatlas.com/pennsylvania/scranton/,https://pizzeriaatlas.com/stats/
+171,Fayetteville,NC,North Carolina,64,https://pizzeriaatlas.com/north-carolina/fayetteville/,https://pizzeriaatlas.com/stats/
+172,Fredericksburg,VA,Virginia,64,https://pizzeriaatlas.com/virginia/fredericksburg/,https://pizzeriaatlas.com/stats/
+173,Laredo,TX,Texas,64,https://pizzeriaatlas.com/texas/laredo/,https://pizzeriaatlas.com/stats/
+174,Ann Arbor,MI,Michigan,63,https://pizzeriaatlas.com/michigan/ann-arbor/,https://pizzeriaatlas.com/stats/
+175,Aurora,IL,Illinois,63,https://pizzeriaatlas.com/illinois/aurora/,https://pizzeriaatlas.com/stats/
+176,Canton,OH,Ohio,63,https://pizzeriaatlas.com/ohio/canton/,https://pizzeriaatlas.com/stats/
+177,Melbourne,FL,Florida,63,https://pizzeriaatlas.com/florida/melbourne/,https://pizzeriaatlas.com/stats/
+178,Springfield,IL,Illinois,63,https://pizzeriaatlas.com/illinois/springfield/,https://pizzeriaatlas.com/stats/
+179,Alpharetta,GA,Georgia,62,https://pizzeriaatlas.com/georgia/alpharetta/,https://pizzeriaatlas.com/stats/
+180,Cypress,TX,Texas,62,https://pizzeriaatlas.com/texas/cypress/,https://pizzeriaatlas.com/stats/
+181,Daytona Beach,FL,Florida,62,https://pizzeriaatlas.com/florida/daytona-beach/,https://pizzeriaatlas.com/stats/
+182,Naperville,IL,Illinois,62,https://pizzeriaatlas.com/illinois/naperville/,https://pizzeriaatlas.com/stats/
+183,Overland Park,KS,Kansas,62,https://pizzeriaatlas.com/kansas/overland-park/,https://pizzeriaatlas.com/stats/
+184,Santa Ana,CA,California,61,https://pizzeriaatlas.com/california/santa-ana/,https://pizzeriaatlas.com/stats/
+185,Stamford,CT,Connecticut,61,https://pizzeriaatlas.com/connecticut/stamford/,https://pizzeriaatlas.com/stats/
+186,Toms River,NJ,New Jersey,61,https://pizzeriaatlas.com/new-jersey/toms-river/,https://pizzeriaatlas.com/stats/
+187,Bloomington,IN,Indiana,60,https://pizzeriaatlas.com/indiana/bloomington/,https://pizzeriaatlas.com/stats/
+188,Columbia,MO,Missouri,60,https://pizzeriaatlas.com/missouri/columbia/,https://pizzeriaatlas.com/stats/
+189,Kalamazoo,MI,Michigan,60,https://pizzeriaatlas.com/michigan/kalamazoo/,https://pizzeriaatlas.com/stats/
+190,Schenectady,NY,New York,60,https://pizzeriaatlas.com/new-york/schenectady/,https://pizzeriaatlas.com/stats/
+191,St Augustine,FL,Florida,60,https://pizzeriaatlas.com/florida/st-augustine/,https://pizzeriaatlas.com/stats/
+192,St Petersburg,FL,Florida,60,https://pizzeriaatlas.com/florida/st-petersburg/,https://pizzeriaatlas.com/stats/
+193,Athens,GA,Georgia,59,https://pizzeriaatlas.com/georgia/athens/,https://pizzeriaatlas.com/stats/
+194,Cary,NC,North Carolina,59,https://pizzeriaatlas.com/north-carolina/cary/,https://pizzeriaatlas.com/stats/
+195,Fontana,CA,California,59,https://pizzeriaatlas.com/california/fontana/,https://pizzeriaatlas.com/stats/
+196,Fremont,CA,California,59,https://pizzeriaatlas.com/california/fremont/,https://pizzeriaatlas.com/stats/
+197,Littleton,CO,Colorado,59,https://pizzeriaatlas.com/colorado/littleton/,https://pizzeriaatlas.com/stats/
+198,Manchester,NH,New Hampshire,59,https://pizzeriaatlas.com/new-hampshire/manchester/,https://pizzeriaatlas.com/stats/
+199,Rockford,IL,Illinois,59,https://pizzeriaatlas.com/illinois/rockford/,https://pizzeriaatlas.com/stats/
+200,Delray Beach,FL,Florida,58,https://pizzeriaatlas.com/florida/delray-beach/,https://pizzeriaatlas.com/stats/
+201,Fairfax,VA,Virginia,57,https://pizzeriaatlas.com/virginia/fairfax/,https://pizzeriaatlas.com/stats/
+202,Hollywood,FL,Florida,57,https://pizzeriaatlas.com/florida/hollywood/,https://pizzeriaatlas.com/stats/
+203,Frederick,MD,Maryland,56,https://pizzeriaatlas.com/maryland/frederick/,https://pizzeriaatlas.com/stats/
+204,Newport News,VA,Virginia,56,https://pizzeriaatlas.com/virginia/newport-news/,https://pizzeriaatlas.com/stats/
+205,Saint Paul,MN,Minnesota,56,https://pizzeriaatlas.com/minnesota/saint-paul/,https://pizzeriaatlas.com/stats/
+206,Shreveport,LA,Louisiana,56,https://pizzeriaatlas.com/louisiana/shreveport/,https://pizzeriaatlas.com/stats/
+207,Warren,MI,Michigan,56,https://pizzeriaatlas.com/michigan/warren/,https://pizzeriaatlas.com/stats/
+208,Billings,MT,Montana,55,https://pizzeriaatlas.com/montana/billings/,https://pizzeriaatlas.com/stats/
+209,Boulder,CO,Colorado,55,https://pizzeriaatlas.com/colorado/boulder/,https://pizzeriaatlas.com/stats/
+210,Cedar Rapids,IA,Iowa,55,https://pizzeriaatlas.com/iowa/cedar-rapids/,https://pizzeriaatlas.com/stats/
+211,Charlottesville,VA,Virginia,55,https://pizzeriaatlas.com/virginia/charlottesville/,https://pizzeriaatlas.com/stats/
+212,Lansing,MI,Michigan,55,https://pizzeriaatlas.com/michigan/lansing/,https://pizzeriaatlas.com/stats/
+213,Salem,OR,Oregon,55,https://pizzeriaatlas.com/oregon/salem/,https://pizzeriaatlas.com/stats/
+214,Costa Mesa,CA,California,54,https://pizzeriaatlas.com/california/costa-mesa/,https://pizzeriaatlas.com/stats/
+215,Hartford,CT,Connecticut,54,https://pizzeriaatlas.com/connecticut/hartford/,https://pizzeriaatlas.com/stats/
+216,Silver Spring,MD,Maryland,54,https://pizzeriaatlas.com/maryland/silver-spring/,https://pizzeriaatlas.com/stats/
+217,Amarillo,TX,Texas,53,https://pizzeriaatlas.com/texas/amarillo/,https://pizzeriaatlas.com/stats/
+218,Astoria,NY,New York,53,https://pizzeriaatlas.com/new-york/astoria/,https://pizzeriaatlas.com/stats/
+219,Augusta,GA,Georgia,53,https://pizzeriaatlas.com/georgia/augusta/,https://pizzeriaatlas.com/stats/
+220,Bridgeport,CT,Connecticut,53,https://pizzeriaatlas.com/connecticut/bridgeport/,https://pizzeriaatlas.com/stats/
+221,Edmond,OK,Oklahoma,53,https://pizzeriaatlas.com/oklahoma/edmond/,https://pizzeriaatlas.com/stats/
+222,Glendale,CA,California,53,https://pizzeriaatlas.com/california/glendale/,https://pizzeriaatlas.com/stats/
+223,Green Bay,WI,Wisconsin,53,https://pizzeriaatlas.com/wisconsin/green-bay/,https://pizzeriaatlas.com/stats/
+224,Lawrenceville,GA,Georgia,53,https://pizzeriaatlas.com/georgia/lawrenceville/,https://pizzeriaatlas.com/stats/
+225,Santa Rosa,CA,California,53,https://pizzeriaatlas.com/california/santa-rosa/,https://pizzeriaatlas.com/stats/
+226,Summerville,SC,South Carolina,53,https://pizzeriaatlas.com/south-carolina/summerville/,https://pizzeriaatlas.com/stats/
+227,Terre Haute,IN,Indiana,53,https://pizzeriaatlas.com/indiana/terre-haute/,https://pizzeriaatlas.com/stats/
+228,Visalia,CA,California,53,https://pizzeriaatlas.com/california/visalia/,https://pizzeriaatlas.com/stats/
+229,Edison,NJ,New Jersey,52,https://pizzeriaatlas.com/new-jersey/edison/,https://pizzeriaatlas.com/stats/
+230,Garland,TX,Texas,52,https://pizzeriaatlas.com/texas/garland/,https://pizzeriaatlas.com/stats/
+231,Lakewood,CO,Colorado,52,https://pizzeriaatlas.com/colorado/lakewood/,https://pizzeriaatlas.com/stats/
+232,Montgomery,AL,Alabama,52,https://pizzeriaatlas.com/alabama/montgomery/,https://pizzeriaatlas.com/stats/
+233,Morgantown,WV,West Virginia,52,https://pizzeriaatlas.com/west-virginia/morgantown/,https://pizzeriaatlas.com/stats/
+234,Pasadena,CA,California,52,https://pizzeriaatlas.com/california/pasadena/,https://pizzeriaatlas.com/stats/
+235,Poughkeepsie,NY,New York,52,https://pizzeriaatlas.com/new-york/poughkeepsie/,https://pizzeriaatlas.com/stats/
+236,Sugar Land,TX,Texas,52,https://pizzeriaatlas.com/texas/sugar-land/,https://pizzeriaatlas.com/stats/
+237,Coral Springs,FL,Florida,51,https://pizzeriaatlas.com/florida/coral-springs/,https://pizzeriaatlas.com/stats/
+238,Cumming,GA,Georgia,51,https://pizzeriaatlas.com/georgia/cumming/,https://pizzeriaatlas.com/stats/
+239,Dearborn,MI,Michigan,51,https://pizzeriaatlas.com/michigan/dearborn/,https://pizzeriaatlas.com/stats/
+240,Everett,WA,Washington,51,https://pizzeriaatlas.com/washington/everett/,https://pizzeriaatlas.com/stats/
+241,McAllen,TX,Texas,51,https://pizzeriaatlas.com/texas/mcallen/,https://pizzeriaatlas.com/stats/
+242,New Port Richey,FL,Florida,51,https://pizzeriaatlas.com/florida/new-port-richey/,https://pizzeriaatlas.com/stats/
+243,Roanoke,VA,Virginia,51,https://pizzeriaatlas.com/virginia/roanoke/,https://pizzeriaatlas.com/stats/
+244,Rockville,MD,Maryland,51,https://pizzeriaatlas.com/maryland/rockville/,https://pizzeriaatlas.com/stats/
+245,Round Rock,TX,Texas,51,https://pizzeriaatlas.com/texas/round-rock/,https://pizzeriaatlas.com/stats/
+246,Sterling,VA,Virginia,51,https://pizzeriaatlas.com/virginia/sterling/,https://pizzeriaatlas.com/stats/
+247,Topeka,KS,Kansas,51,https://pizzeriaatlas.com/kansas/topeka/,https://pizzeriaatlas.com/stats/
+248,Bellevue,WA,Washington,50,https://pizzeriaatlas.com/washington/bellevue/,https://pizzeriaatlas.com/stats/
+249,Bethlehem,PA,Pennsylvania,50,https://pizzeriaatlas.com/pennsylvania/bethlehem/,https://pizzeriaatlas.com/stats/
+250,Bowling Green,KY,Kentucky,50,https://pizzeriaatlas.com/kentucky/bowling-green/,https://pizzeriaatlas.com/stats/

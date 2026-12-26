@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,245,https://hairbraidingatlas.com/texas/houston/,https://hairbraidingatlas.com/stats/
+2,New York,NY,New York,201,https://hairbraidingatlas.com/new-york/new-york/,https://hairbraidingatlas.com/stats/
+3,Chicago,IL,Illinois,172,https://hairbraidingatlas.com/illinois/chicago/,https://hairbraidingatlas.com/stats/
+4,Philadelphia,PA,Pennsylvania,125,https://hairbraidingatlas.com/pennsylvania/philadelphia/,https://hairbraidingatlas.com/stats/
+5,Charlotte,NC,North Carolina,100,https://hairbraidingatlas.com/north-carolina/charlotte/,https://hairbraidingatlas.com/stats/
+6,Detroit,MI,Michigan,92,https://hairbraidingatlas.com/michigan/detroit/,https://hairbraidingatlas.com/stats/
+7,Dallas,TX,Texas,82,https://hairbraidingatlas.com/texas/dallas/,https://hairbraidingatlas.com/stats/
+8,Atlanta,GA,Georgia,76,https://hairbraidingatlas.com/georgia/atlanta/,https://hairbraidingatlas.com/stats/
+9,Baltimore,MD,Maryland,74,https://hairbraidingatlas.com/maryland/baltimore/,https://hairbraidingatlas.com/stats/
+10,Indianapolis,IN,Indiana,67,https://hairbraidingatlas.com/indiana/indianapolis/,https://hairbraidingatlas.com/stats/
+11,Arlington,TX,Texas,53,https://hairbraidingatlas.com/texas/arlington/,https://hairbraidingatlas.com/stats/
+12,Newark,NJ,New Jersey,50,https://hairbraidingatlas.com/new-jersey/newark/,https://hairbraidingatlas.com/stats/
+13,Tampa,FL,Florida,50,https://hairbraidingatlas.com/florida/tampa/,https://hairbraidingatlas.com/stats/
+14,Jacksonville,FL,Florida,48,https://hairbraidingatlas.com/florida/jacksonville/,https://hairbraidingatlas.com/stats/
+15,Brooklyn,NY,New York,47,https://hairbraidingatlas.com/new-york/brooklyn/,https://hairbraidingatlas.com/stats/
+16,Columbia,SC,South Carolina,47,https://hairbraidingatlas.com/south-carolina/columbia/,https://hairbraidingatlas.com/stats/
+17,Decatur,GA,Georgia,43,https://hairbraidingatlas.com/georgia/decatur/,https://hairbraidingatlas.com/stats/
+18,Columbus,OH,Ohio,42,https://hairbraidingatlas.com/ohio/columbus/,https://hairbraidingatlas.com/stats/
+19,Richmond,VA,Virginia,42,https://hairbraidingatlas.com/virginia/richmond/,https://hairbraidingatlas.com/stats/
+20,Memphis,TN,Tennessee,40,https://hairbraidingatlas.com/tennessee/memphis/,https://hairbraidingatlas.com/stats/
+21,Lawrenceville,GA,Georgia,39,https://hairbraidingatlas.com/georgia/lawrenceville/,https://hairbraidingatlas.com/stats/
+22,Birmingham,AL,Alabama,37,https://hairbraidingatlas.com/alabama/birmingham/,https://hairbraidingatlas.com/stats/
+23,Kansas City,MO,Missouri,36,https://hairbraidingatlas.com/missouri/kansas-city/,https://hairbraidingatlas.com/stats/
+24,Milwaukee,WI,Wisconsin,36,https://hairbraidingatlas.com/wisconsin/milwaukee/,https://hairbraidingatlas.com/stats/
+25,Greensboro,NC,North Carolina,35,https://hairbraidingatlas.com/north-carolina/greensboro/,https://hairbraidingatlas.com/stats/
+26,Austin,TX,Texas,34,https://hairbraidingatlas.com/texas/austin/,https://hairbraidingatlas.com/stats/
+27,Fort Worth,TX,Texas,32,https://hairbraidingatlas.com/texas/fort-worth/,https://hairbraidingatlas.com/stats/
+28,San Antonio,TX,Texas,32,https://hairbraidingatlas.com/texas/san-antonio/,https://hairbraidingatlas.com/stats/
+29,Orlando,FL,Florida,31,https://hairbraidingatlas.com/florida/orlando/,https://hairbraidingatlas.com/stats/
+30,Phoenix,AZ,Arizona,30,https://hairbraidingatlas.com/arizona/phoenix/,https://hairbraidingatlas.com/stats/
+31,Aurora,CO,Colorado,29,https://hairbraidingatlas.com/colorado/aurora/,https://hairbraidingatlas.com/stats/
+32,Los Angeles,CA,California,29,https://hairbraidingatlas.com/california/los-angeles/,https://hairbraidingatlas.com/stats/
+33,Raleigh,NC,North Carolina,29,https://hairbraidingatlas.com/north-carolina/raleigh/,https://hairbraidingatlas.com/stats/
+34,San Diego,CA,California,29,https://hairbraidingatlas.com/california/san-diego/,https://hairbraidingatlas.com/stats/
+35,Washington,DC,District of Columbia,29,https://hairbraidingatlas.com/district-of-columbia/washington/,https://hairbraidingatlas.com/stats/
+36,Bronx,NY,New York,28,https://hairbraidingatlas.com/new-york/bronx/,https://hairbraidingatlas.com/stats/
+37,Fayetteville,NC,North Carolina,27,https://hairbraidingatlas.com/north-carolina/fayetteville/,https://hairbraidingatlas.com/stats/
+38,Jonesboro,GA,Georgia,27,https://hairbraidingatlas.com/georgia/jonesboro/,https://hairbraidingatlas.com/stats/
+39,Lanham,MD,Maryland,27,https://hairbraidingatlas.com/maryland/lanham/,https://hairbraidingatlas.com/stats/
+40,Marietta,GA,Georgia,27,https://hairbraidingatlas.com/georgia/marietta/,https://hairbraidingatlas.com/stats/
+41,Norfolk,VA,Virginia,27,https://hairbraidingatlas.com/virginia/norfolk/,https://hairbraidingatlas.com/stats/
+42,Hyattsville,MD,Maryland,26,https://hairbraidingatlas.com/maryland/hyattsville/,https://hairbraidingatlas.com/stats/
+43,Killeen,TX,Texas,26,https://hairbraidingatlas.com/texas/killeen/,https://hairbraidingatlas.com/stats/
+44,Silver Spring,MD,Maryland,26,https://hairbraidingatlas.com/maryland/silver-spring/,https://hairbraidingatlas.com/stats/
+45,Las Vegas,NV,Nevada,25,https://hairbraidingatlas.com/nevada/las-vegas/,https://hairbraidingatlas.com/stats/
+46,Louisville,KY,Kentucky,25,https://hairbraidingatlas.com/kentucky/louisville/,https://hairbraidingatlas.com/stats/
+47,Stone Mountain,GA,Georgia,25,https://hairbraidingatlas.com/georgia/stone-mountain/,https://hairbraidingatlas.com/stats/
+48,Manassas,VA,Virginia,24,https://hairbraidingatlas.com/virginia/manassas/,https://hairbraidingatlas.com/stats/
+49,Omaha,NE,Nebraska,24,https://hairbraidingatlas.com/nebraska/omaha/,https://hairbraidingatlas.com/stats/
+50,Columbus,GA,Georgia,23,https://hairbraidingatlas.com/georgia/columbus/,https://hairbraidingatlas.com/stats/
+51,Minneapolis,MN,Minnesota,23,https://hairbraidingatlas.com/minnesota/minneapolis/,https://hairbraidingatlas.com/stats/
+52,Boston,MA,Massachusetts,22,https://hairbraidingatlas.com/massachusetts/boston/,https://hairbraidingatlas.com/stats/
+53,Huntsville,AL,Alabama,22,https://hairbraidingatlas.com/alabama/huntsville/,https://hairbraidingatlas.com/stats/
+54,Jackson,MS,Mississippi,22,https://hairbraidingatlas.com/mississippi/jackson/,https://hairbraidingatlas.com/stats/
+55,Newport News,VA,Virginia,21,https://hairbraidingatlas.com/virginia/newport-news/,https://hairbraidingatlas.com/stats/
+56,Oakland,CA,California,21,https://hairbraidingatlas.com/california/oakland/,https://hairbraidingatlas.com/stats/
+57,Baton Rouge,LA,Louisiana,20,https://hairbraidingatlas.com/louisiana/baton-rouge/,https://hairbraidingatlas.com/stats/
+58,Cincinnati,OH,Ohio,20,https://hairbraidingatlas.com/ohio/cincinnati/,https://hairbraidingatlas.com/stats/
+59,St Louis,MO,Missouri,20,https://hairbraidingatlas.com/missouri/st-louis/,https://hairbraidingatlas.com/stats/
+60,Virginia Beach,VA,Virginia,20,https://hairbraidingatlas.com/virginia/virginia-beach/,https://hairbraidingatlas.com/stats/
+61,Laurel,MD,Maryland,19,https://hairbraidingatlas.com/maryland/laurel/,https://hairbraidingatlas.com/stats/
+62,Montgomery,AL,Alabama,19,https://hairbraidingatlas.com/alabama/montgomery/,https://hairbraidingatlas.com/stats/
+63,Nashville,TN,Tennessee,19,https://hairbraidingatlas.com/tennessee/nashville/,https://hairbraidingatlas.com/stats/
+64,North Charleston,SC,South Carolina,19,https://hairbraidingatlas.com/south-carolina/north-charleston/,https://hairbraidingatlas.com/stats/
+65,Waldorf,MD,Maryland,19,https://hairbraidingatlas.com/maryland/waldorf/,https://hairbraidingatlas.com/stats/
+66,Jersey City,NJ,New Jersey,18,https://hairbraidingatlas.com/new-jersey/jersey-city/,https://hairbraidingatlas.com/stats/
+67,Garland,TX,Texas,17,https://hairbraidingatlas.com/texas/garland/,https://hairbraidingatlas.com/stats/
+68,Mableton,GA,Georgia,17,https://hairbraidingatlas.com/georgia/mableton/,https://hairbraidingatlas.com/stats/
+69,Warner Robins,GA,Georgia,17,https://hairbraidingatlas.com/georgia/warner-robins/,https://hairbraidingatlas.com/stats/
+70,Windsor Mill,MD,Maryland,17,https://hairbraidingatlas.com/maryland/windsor-mill/,https://hairbraidingatlas.com/stats/
+71,District Heights,MD,Maryland,16,https://hairbraidingatlas.com/maryland/district-heights/,https://hairbraidingatlas.com/stats/
+72,Gaithersburg,MD,Maryland,16,https://hairbraidingatlas.com/maryland/gaithersburg/,https://hairbraidingatlas.com/stats/
+73,Greenville,SC,South Carolina,16,https://hairbraidingatlas.com/south-carolina/greenville/,https://hairbraidingatlas.com/stats/
+74,Irvington,NJ,New Jersey,16,https://hairbraidingatlas.com/new-jersey/irvington/,https://hairbraidingatlas.com/stats/
+75,Little Rock,AR,Arkansas,16,https://hairbraidingatlas.com/arkansas/little-rock/,https://hairbraidingatlas.com/stats/
+76,Temple Hills,MD,Maryland,16,https://hairbraidingatlas.com/maryland/temple-hills/,https://hairbraidingatlas.com/stats/
+77,Woodbridge,VA,Virginia,16,https://hairbraidingatlas.com/virginia/woodbridge/,https://hairbraidingatlas.com/stats/
+78,Conyers,GA,Georgia,15,https://hairbraidingatlas.com/georgia/conyers/,https://hairbraidingatlas.com/stats/
+79,Katy,TX,Texas,15,https://hairbraidingatlas.com/texas/katy/,https://hairbraidingatlas.com/stats/
+80,Riverdale,GA,Georgia,15,https://hairbraidingatlas.com/georgia/riverdale/,https://hairbraidingatlas.com/stats/
+81,Rock Hill,SC,South Carolina,15,https://hairbraidingatlas.com/south-carolina/rock-hill/,https://hairbraidingatlas.com/stats/
+82,Albany,NY,New York,14,https://hairbraidingatlas.com/new-york/albany/,https://hairbraidingatlas.com/stats/
+83,Cleveland,OH,Ohio,14,https://hairbraidingatlas.com/ohio/cleveland/,https://hairbraidingatlas.com/stats/
+84,College Park,GA,Georgia,14,https://hairbraidingatlas.com/georgia/college-park/,https://hairbraidingatlas.com/stats/
+85,Durham,NC,North Carolina,14,https://hairbraidingatlas.com/north-carolina/durham/,https://hairbraidingatlas.com/stats/
+86,Lilburn,GA,Georgia,14,https://hairbraidingatlas.com/georgia/lilburn/,https://hairbraidingatlas.com/stats/
+87,Oklahoma City,OK,Oklahoma,14,https://hairbraidingatlas.com/oklahoma/oklahoma-city/,https://hairbraidingatlas.com/stats/
+88,Savannah,GA,Georgia,14,https://hairbraidingatlas.com/georgia/savannah/,https://hairbraidingatlas.com/stats/
+89,Smyrna,GA,Georgia,14,https://hairbraidingatlas.com/georgia/smyrna/,https://hairbraidingatlas.com/stats/
+90,Southfield,MI,Michigan,14,https://hairbraidingatlas.com/michigan/southfield/,https://hairbraidingatlas.com/stats/
+91,Waukegan,IL,Illinois,14,https://hairbraidingatlas.com/illinois/waukegan/,https://hairbraidingatlas.com/stats/
+92,Wichita,KS,Kansas,14,https://hairbraidingatlas.com/kansas/wichita/,https://hairbraidingatlas.com/stats/
+93,Dayton,OH,Ohio,13,https://hairbraidingatlas.com/ohio/dayton/,https://hairbraidingatlas.com/stats/
+94,Irving,TX,Texas,13,https://hairbraidingatlas.com/texas/irving/,https://hairbraidingatlas.com/stats/
+95,Lithonia,GA,Georgia,13,https://hairbraidingatlas.com/georgia/lithonia/,https://hairbraidingatlas.com/stats/
+96,Pittsburgh,PA,Pennsylvania,13,https://hairbraidingatlas.com/pennsylvania/pittsburgh/,https://hairbraidingatlas.com/stats/
+97,Sacramento,CA,California,13,https://hairbraidingatlas.com/california/sacramento/,https://hairbraidingatlas.com/stats/
+98,St Petersburg,FL,Florida,13,https://hairbraidingatlas.com/florida/st-petersburg/,https://hairbraidingatlas.com/stats/
+99,Upper Marlboro,MD,Maryland,13,https://hairbraidingatlas.com/maryland/upper-marlboro/,https://hairbraidingatlas.com/stats/
+100,Wilmington,DE,Delaware,13,https://hairbraidingatlas.com/delaware/wilmington/,https://hairbraidingatlas.com/stats/
+101,Bowie,MD,Maryland,12,https://hairbraidingatlas.com/maryland/bowie/,https://hairbraidingatlas.com/stats/
+102,Bridgeport,CT,Connecticut,12,https://hairbraidingatlas.com/connecticut/bridgeport/,https://hairbraidingatlas.com/stats/
+103,Capitol Heights,MD,Maryland,12,https://hairbraidingatlas.com/maryland/capitol-heights/,https://hairbraidingatlas.com/stats/
+104,Chesapeake,VA,Virginia,12,https://hairbraidingatlas.com/virginia/chesapeake/,https://hairbraidingatlas.com/stats/
+105,Fredericksburg,VA,Virginia,12,https://hairbraidingatlas.com/virginia/fredericksburg/,https://hairbraidingatlas.com/stats/
+106,Macon,GA,Georgia,12,https://hairbraidingatlas.com/georgia/macon/,https://hairbraidingatlas.com/stats/
+107,Morrow,GA,Georgia,12,https://hairbraidingatlas.com/georgia/morrow/,https://hairbraidingatlas.com/stats/
+108,New Orleans,LA,Louisiana,12,https://hairbraidingatlas.com/louisiana/new-orleans/,https://hairbraidingatlas.com/stats/
+109,Spartanburg,SC,South Carolina,12,https://hairbraidingatlas.com/south-carolina/spartanburg/,https://hairbraidingatlas.com/stats/
+110,Albany,GA,Georgia,11,https://hairbraidingatlas.com/georgia/albany/,https://hairbraidingatlas.com/stats/
+111,Alexandria,VA,Virginia,11,https://hairbraidingatlas.com/virginia/alexandria/,https://hairbraidingatlas.com/stats/
+112,Augusta,GA,Georgia,11,https://hairbraidingatlas.com/georgia/augusta/,https://hairbraidingatlas.com/stats/
+113,Colorado Springs,CO,Colorado,11,https://hairbraidingatlas.com/colorado/colorado-springs/,https://hairbraidingatlas.com/stats/
+114,Douglasville,GA,Georgia,11,https://hairbraidingatlas.com/georgia/douglasville/,https://hairbraidingatlas.com/stats/
+115,El Paso,TX,Texas,11,https://hairbraidingatlas.com/texas/el-paso/,https://hairbraidingatlas.com/stats/
+116,Fayetteville,GA,Georgia,11,https://hairbraidingatlas.com/georgia/fayetteville/,https://hairbraidingatlas.com/stats/
+117,Florence,SC,South Carolina,11,https://hairbraidingatlas.com/south-carolina/florence/,https://hairbraidingatlas.com/stats/
+118,Gwynn Oak,MD,Maryland,11,https://hairbraidingatlas.com/maryland/gwynn-oak/,https://hairbraidingatlas.com/stats/
+119,Norcross,GA,Georgia,11,https://hairbraidingatlas.com/georgia/norcross/,https://hairbraidingatlas.com/stats/
+120,Seattle,WA,Washington,11,https://hairbraidingatlas.com/washington/seattle/,https://hairbraidingatlas.com/stats/
+121,Spring,TX,Texas,11,https://hairbraidingatlas.com/texas/spring/,https://hairbraidingatlas.com/stats/
+122,St Paul,MN,Minnesota,11,https://hairbraidingatlas.com/minnesota/st-paul/,https://hairbraidingatlas.com/stats/
+123,Tallahassee,FL,Florida,11,https://hairbraidingatlas.com/florida/tallahassee/,https://hairbraidingatlas.com/stats/
+124,Winston-Salem,NC,North Carolina,11,https://hairbraidingatlas.com/north-carolina/winston-salem/,https://hairbraidingatlas.com/stats/
+125,Akron,OH,Ohio,10,https://hairbraidingatlas.com/ohio/akron/,https://hairbraidingatlas.com/stats/
+126,Beltsville,MD,Maryland,10,https://hairbraidingatlas.com/maryland/beltsville/,https://hairbraidingatlas.com/stats/
+127,Buffalo,NY,New York,10,https://hairbraidingatlas.com/new-york/buffalo/,https://hairbraidingatlas.com/stats/
+128,Duluth,GA,Georgia,10,https://hairbraidingatlas.com/georgia/duluth/,https://hairbraidingatlas.com/stats/
+129,Florissant,MO,Missouri,10,https://hairbraidingatlas.com/missouri/florissant/,https://hairbraidingatlas.com/stats/
+130,Grand Rapids,MI,Michigan,10,https://hairbraidingatlas.com/michigan/grand-rapids/,https://hairbraidingatlas.com/stats/
+131,Hampton,VA,Virginia,10,https://hairbraidingatlas.com/virginia/hampton/,https://hairbraidingatlas.com/stats/
+132,Humble,TX,Texas,10,https://hairbraidingatlas.com/texas/humble/,https://hairbraidingatlas.com/stats/
+133,Kansas City,KS,Kansas,10,https://hairbraidingatlas.com/kansas/kansas-city/,https://hairbraidingatlas.com/stats/
+134,Mobile,AL,Alabama,10,https://hairbraidingatlas.com/alabama/mobile/,https://hairbraidingatlas.com/stats/
+135,New Haven,CT,Connecticut,10,https://hairbraidingatlas.com/connecticut/new-haven/,https://hairbraidingatlas.com/stats/
+136,Paterson,NJ,New Jersey,10,https://hairbraidingatlas.com/new-jersey/paterson/,https://hairbraidingatlas.com/stats/
+137,Randallstown,MD,Maryland,10,https://hairbraidingatlas.com/maryland/randallstown/,https://hairbraidingatlas.com/stats/
+138,Rochester,NY,New York,10,https://hairbraidingatlas.com/new-york/rochester/,https://hairbraidingatlas.com/stats/
+139,Sandy Springs,GA,Georgia,10,https://hairbraidingatlas.com/georgia/sandy-springs/,https://hairbraidingatlas.com/stats/
+140,Stockbridge,GA,Georgia,10,https://hairbraidingatlas.com/georgia/stockbridge/,https://hairbraidingatlas.com/stats/
+141,Aurora,IL,Illinois,9,https://hairbraidingatlas.com/illinois/aurora/,https://hairbraidingatlas.com/stats/
+142,Austell,GA,Georgia,9,https://hairbraidingatlas.com/georgia/austell/,https://hairbraidingatlas.com/stats/
+143,Denver,CO,Colorado,9,https://hairbraidingatlas.com/colorado/denver/,https://hairbraidingatlas.com/stats/
+144,Desoto,TX,Texas,9,https://hairbraidingatlas.com/texas/desoto/,https://hairbraidingatlas.com/stats/
+145,Duncanville,TX,Texas,9,https://hairbraidingatlas.com/texas/duncanville/,https://hairbraidingatlas.com/stats/
+146,East Orange,NJ,New Jersey,9,https://hairbraidingatlas.com/new-jersey/east-orange/,https://hairbraidingatlas.com/stats/
+147,Greenville,NC,North Carolina,9,https://hairbraidingatlas.com/north-carolina/greenville/,https://hairbraidingatlas.com/stats/
+148,Harrisburg,PA,Pennsylvania,9,https://hairbraidingatlas.com/pennsylvania/harrisburg/,https://hairbraidingatlas.com/stats/
+149,Hattiesburg,MS,Mississippi,9,https://hairbraidingatlas.com/mississippi/hattiesburg/,https://hairbraidingatlas.com/stats/
+150,Henrico,VA,Virginia,9,https://hairbraidingatlas.com/virginia/henrico/,https://hairbraidingatlas.com/stats/
+151,High Point,NC,North Carolina,9,https://hairbraidingatlas.com/north-carolina/high-point/,https://hairbraidingatlas.com/stats/
+152,Jacksonville,NC,North Carolina,9,https://hairbraidingatlas.com/north-carolina/jacksonville/,https://hairbraidingatlas.com/stats/
+153,Jamaica,NY,New York,9,https://hairbraidingatlas.com/new-york/jamaica/,https://hairbraidingatlas.com/stats/
+154,Lakewood,WA,Washington,9,https://hairbraidingatlas.com/washington/lakewood/,https://hairbraidingatlas.com/stats/
+155,Lexington,KY,Kentucky,9,https://hairbraidingatlas.com/kentucky/lexington/,https://hairbraidingatlas.com/stats/
+156,Pflugerville,TX,Texas,9,https://hairbraidingatlas.com/texas/pflugerville/,https://hairbraidingatlas.com/stats/
+157,Snellville,GA,Georgia,9,https://hairbraidingatlas.com/georgia/snellville/,https://hairbraidingatlas.com/stats/
+158,Toledo,OH,Ohio,9,https://hairbraidingatlas.com/ohio/toledo/,https://hairbraidingatlas.com/stats/
+159,Ypsilanti,MI,Michigan,9,https://hairbraidingatlas.com/michigan/ypsilanti/,https://hairbraidingatlas.com/stats/
+160,Beaumont,TX,Texas,8,https://hairbraidingatlas.com/texas/beaumont/,https://hairbraidingatlas.com/stats/
+161,Grand Prairie,TX,Texas,8,https://hairbraidingatlas.com/texas/grand-prairie/,https://hairbraidingatlas.com/stats/
+162,Gulfport,MS,Mississippi,8,https://hairbraidingatlas.com/mississippi/gulfport/,https://hairbraidingatlas.com/stats/
+163,Hempstead,NY,New York,8,https://hairbraidingatlas.com/new-york/hempstead/,https://hairbraidingatlas.com/stats/
+164,Lynn,MA,Massachusetts,8,https://hairbraidingatlas.com/massachusetts/lynn/,https://hairbraidingatlas.com/stats/
+165,McDonough,GA,Georgia,8,https://hairbraidingatlas.com/georgia/mcdonough/,https://hairbraidingatlas.com/stats/
+166,Mt Vernon,NY,New York,8,https://hairbraidingatlas.com/new-york/mt-vernon/,https://hairbraidingatlas.com/stats/
+167,Oxon Hill,MD,Maryland,8,https://hairbraidingatlas.com/maryland/oxon-hill/,https://hairbraidingatlas.com/stats/
+168,Richmond,TX,Texas,8,https://hairbraidingatlas.com/texas/richmond/,https://hairbraidingatlas.com/stats/
+169,Round Rock,TX,Texas,8,https://hairbraidingatlas.com/texas/round-rock/,https://hairbraidingatlas.com/stats/
+170,Upper Darby,PA,Pennsylvania,8,https://hairbraidingatlas.com/pennsylvania/upper-darby/,https://hairbraidingatlas.com/stats/
+171,Calumet City,IL,Illinois,7,https://hairbraidingatlas.com/illinois/calumet-city/,https://hairbraidingatlas.com/stats/
+172,College Park,MD,Maryland,7,https://hairbraidingatlas.com/maryland/college-park/,https://hairbraidingatlas.com/stats/
+173,Covington,GA,Georgia,7,https://hairbraidingatlas.com/georgia/covington/,https://hairbraidingatlas.com/stats/
+174,Davenport,IA,Iowa,7,https://hairbraidingatlas.com/iowa/davenport/,https://hairbraidingatlas.com/stats/
+175,Flint,MI,Michigan,7,https://hairbraidingatlas.com/michigan/flint/,https://hairbraidingatlas.com/stats/
+176,Hamden,CT,Connecticut,7,https://hairbraidingatlas.com/connecticut/hamden/,https://hairbraidingatlas.com/stats/
+177,Kissimmee,FL,Florida,7,https://hairbraidingatlas.com/florida/kissimmee/,https://hairbraidingatlas.com/stats/
+178,Mesquite,TX,Texas,7,https://hairbraidingatlas.com/texas/mesquite/,https://hairbraidingatlas.com/stats/
+179,Miami,FL,Florida,7,https://hairbraidingatlas.com/florida/miami/,https://hairbraidingatlas.com/stats/
+180,Monroe,NC,North Carolina,7,https://hairbraidingatlas.com/north-carolina/monroe/,https://hairbraidingatlas.com/stats/
+181,Orange,NJ,New Jersey,7,https://hairbraidingatlas.com/new-jersey/orange/,https://hairbraidingatlas.com/stats/
+182,Pensacola,FL,Florida,7,https://hairbraidingatlas.com/florida/pensacola/,https://hairbraidingatlas.com/stats/
+183,Reynoldsburg,OH,Ohio,7,https://hairbraidingatlas.com/ohio/reynoldsburg/,https://hairbraidingatlas.com/stats/
+184,Roanoke,VA,Virginia,7,https://hairbraidingatlas.com/virginia/roanoke/,https://hairbraidingatlas.com/stats/
+185,Salisbury,MD,Maryland,7,https://hairbraidingatlas.com/maryland/salisbury/,https://hairbraidingatlas.com/stats/
+186,Suitland,MD,Maryland,7,https://hairbraidingatlas.com/maryland/suitland/,https://hairbraidingatlas.com/stats/
+187,Tacoma,WA,Washington,7,https://hairbraidingatlas.com/washington/tacoma/,https://hairbraidingatlas.com/stats/
+188,Warren,MI,Michigan,7,https://hairbraidingatlas.com/michigan/warren/,https://hairbraidingatlas.com/stats/
+189,Waterbury,CT,Connecticut,7,https://hairbraidingatlas.com/connecticut/waterbury/,https://hairbraidingatlas.com/stats/
+190,West Haven,CT,Connecticut,7,https://hairbraidingatlas.com/connecticut/west-haven/,https://hairbraidingatlas.com/stats/
+191,Wilmington,NC,North Carolina,7,https://hairbraidingatlas.com/north-carolina/wilmington/,https://hairbraidingatlas.com/stats/
+192,Burlington,NJ,New Jersey,6,https://hairbraidingatlas.com/new-jersey/burlington/,https://hairbraidingatlas.com/stats/
+193,Camden,NJ,New Jersey,6,https://hairbraidingatlas.com/new-jersey/camden/,https://hairbraidingatlas.com/stats/
+194,Catonsville,MD,Maryland,6,https://hairbraidingatlas.com/maryland/catonsville/,https://hairbraidingatlas.com/stats/
+195,Clarksville,TN,Tennessee,6,https://hairbraidingatlas.com/tennessee/clarksville/,https://hairbraidingatlas.com/stats/
+196,Clearwater,FL,Florida,6,https://hairbraidingatlas.com/florida/clearwater/,https://hairbraidingatlas.com/stats/
+197,Columbia,MD,Maryland,6,https://hairbraidingatlas.com/maryland/columbia/,https://hairbraidingatlas.com/stats/
+198,Dover,DE,Delaware,6,https://hairbraidingatlas.com/delaware/dover/,https://hairbraidingatlas.com/stats/
+199,Greenbelt,MD,Maryland,6,https://hairbraidingatlas.com/maryland/greenbelt/,https://hairbraidingatlas.com/stats/
+200,Iowa City,IA,Iowa,6,https://hairbraidingatlas.com/iowa/iowa-city/,https://hairbraidingatlas.com/stats/
+201,Joliet,IL,Illinois,6,https://hairbraidingatlas.com/illinois/joliet/,https://hairbraidingatlas.com/stats/
+202,Lakeland,FL,Florida,6,https://hairbraidingatlas.com/florida/lakeland/,https://hairbraidingatlas.com/stats/
+203,Lynnwood,WA,Washington,6,https://hairbraidingatlas.com/washington/lynnwood/,https://hairbraidingatlas.com/stats/
+204,Maple Heights,OH,Ohio,6,https://hairbraidingatlas.com/ohio/maple-heights/,https://hairbraidingatlas.com/stats/
+205,Merrillville,IN,Indiana,6,https://hairbraidingatlas.com/indiana/merrillville/,https://hairbraidingatlas.com/stats/
+206,Newnan,GA,Georgia,6,https://hairbraidingatlas.com/georgia/newnan/,https://hairbraidingatlas.com/stats/
+207,Oak Park,MI,Michigan,6,https://hairbraidingatlas.com/michigan/oak-park/,https://hairbraidingatlas.com/stats/
+208,Owings Mills,MD,Maryland,6,https://hairbraidingatlas.com/maryland/owings-mills/,https://hairbraidingatlas.com/stats/
+209,Pearland,TX,Texas,6,https://hairbraidingatlas.com/texas/pearland/,https://hairbraidingatlas.com/stats/
+210,Peoria,IL,Illinois,6,https://hairbraidingatlas.com/illinois/peoria/,https://hairbraidingatlas.com/stats/
+211,Petersburg,VA,Virginia,6,https://hairbraidingatlas.com/virginia/petersburg/,https://hairbraidingatlas.com/stats/
+212,Plainfield,NJ,New Jersey,6,https://hairbraidingatlas.com/new-jersey/plainfield/,https://hairbraidingatlas.com/stats/
+213,Plano,TX,Texas,6,https://hairbraidingatlas.com/texas/plano/,https://hairbraidingatlas.com/stats/
+214,Richardson,TX,Texas,6,https://hairbraidingatlas.com/texas/richardson/,https://hairbraidingatlas.com/stats/
+215,Ridgeland,MS,Mississippi,6,https://hairbraidingatlas.com/mississippi/ridgeland/,https://hairbraidingatlas.com/stats/
+216,Stafford,VA,Virginia,6,https://hairbraidingatlas.com/virginia/stafford/,https://hairbraidingatlas.com/stats/
+217,Summerville,SC,South Carolina,6,https://hairbraidingatlas.com/south-carolina/summerville/,https://hairbraidingatlas.com/stats/
+218,Syracuse,NY,New York,6,https://hairbraidingatlas.com/new-york/syracuse/,https://hairbraidingatlas.com/stats/
+219,Takoma Park,MD,Maryland,6,https://hairbraidingatlas.com/maryland/takoma-park/,https://hairbraidingatlas.com/stats/
+220,Tucson,AZ,Arizona,6,https://hairbraidingatlas.com/arizona/tucson/,https://hairbraidingatlas.com/stats/
+221,Tulsa,OK,Oklahoma,6,https://hairbraidingatlas.com/oklahoma/tulsa/,https://hairbraidingatlas.com/stats/
+222,Worcester,MA,Massachusetts,6,https://hairbraidingatlas.com/massachusetts/worcester/,https://hairbraidingatlas.com/stats/
+223,Anderson,SC,South Carolina,5,https://hairbraidingatlas.com/south-carolina/anderson/,https://hairbraidingatlas.com/stats/
+224,Antioch,CA,California,5,https://hairbraidingatlas.com/california/antioch/,https://hairbraidingatlas.com/stats/
+225,Ashburn,VA,Virginia,5,https://hairbraidingatlas.com/virginia/ashburn/,https://hairbraidingatlas.com/stats/
+226,Biloxi,MS,Mississippi,5,https://hairbraidingatlas.com/mississippi/biloxi/,https://hairbraidingatlas.com/stats/
+227,Bloomington,MN,Minnesota,5,https://hairbraidingatlas.com/minnesota/bloomington/,https://hairbraidingatlas.com/stats/
+228,Brockton,MA,Massachusetts,5,https://hairbraidingatlas.com/massachusetts/brockton/,https://hairbraidingatlas.com/stats/
+229,Brooklyn Center,MN,Minnesota,5,https://hairbraidingatlas.com/minnesota/brooklyn-center/,https://hairbraidingatlas.com/stats/
+230,Burnsville,MN,Minnesota,5,https://hairbraidingatlas.com/minnesota/burnsville/,https://hairbraidingatlas.com/stats/
+231,Cedar Hill,TX,Texas,5,https://hairbraidingatlas.com/texas/cedar-hill/,https://hairbraidingatlas.com/stats/
+232,Cedar Rapids,IA,Iowa,5,https://hairbraidingatlas.com/iowa/cedar-rapids/,https://hairbraidingatlas.com/stats/
+233,Charleston,SC,South Carolina,5,https://hairbraidingatlas.com/south-carolina/charleston/,https://hairbraidingatlas.com/stats/
+234,Cheverly,MD,Maryland,5,https://hairbraidingatlas.com/maryland/cheverly/,https://hairbraidingatlas.com/stats/
+235,Conroe,TX,Texas,5,https://hairbraidingatlas.com/texas/conroe/,https://hairbraidingatlas.com/stats/
+236,Eagan,MN,Minnesota,5,https://hairbraidingatlas.com/minnesota/eagan/,https://hairbraidingatlas.com/stats/
+237,East Point,GA,Georgia,5,https://hairbraidingatlas.com/georgia/east-point/,https://hairbraidingatlas.com/stats/
+238,Eastpointe,MI,Michigan,5,https://hairbraidingatlas.com/michigan/eastpointe/,https://hairbraidingatlas.com/stats/
+239,Elizabeth,NJ,New Jersey,5,https://hairbraidingatlas.com/new-jersey/elizabeth/,https://hairbraidingatlas.com/stats/
+240,Euless,TX,Texas,5,https://hairbraidingatlas.com/texas/euless/,https://hairbraidingatlas.com/stats/
+241,Fairview Heights,IL,Illinois,5,https://hairbraidingatlas.com/illinois/fairview-heights/,https://hairbraidingatlas.com/stats/
+242,Federal Way,WA,Washington,5,https://hairbraidingatlas.com/washington/federal-way/,https://hairbraidingatlas.com/stats/
+243,Forest Park,GA,Georgia,5,https://hairbraidingatlas.com/georgia/forest-park/,https://hairbraidingatlas.com/stats/
+244,Fort Wayne,IN,Indiana,5,https://hairbraidingatlas.com/indiana/fort-wayne/,https://hairbraidingatlas.com/stats/
+245,Frederick,MD,Maryland,5,https://hairbraidingatlas.com/maryland/frederick/,https://hairbraidingatlas.com/stats/
+246,Gary,IN,Indiana,5,https://hairbraidingatlas.com/indiana/gary/,https://hairbraidingatlas.com/stats/
+247,Gastonia,NC,North Carolina,5,https://hairbraidingatlas.com/north-carolina/gastonia/,https://hairbraidingatlas.com/stats/
+248,Glen Burnie,MD,Maryland,5,https://hairbraidingatlas.com/maryland/glen-burnie/,https://hairbraidingatlas.com/stats/
+249,Glendale,AZ,Arizona,5,https://hairbraidingatlas.com/arizona/glendale/,https://hairbraidingatlas.com/stats/
+250,Hartford,CT,Connecticut,5,https://hairbraidingatlas.com/connecticut/hartford/,https://hairbraidingatlas.com/stats/

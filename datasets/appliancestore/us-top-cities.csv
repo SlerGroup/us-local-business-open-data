@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,159,https://appliancestoreatlas.com/texas/houston/,https://appliancestoreatlas.com/stats/
+2,Phoenix,AZ,Arizona,74,https://appliancestoreatlas.com/arizona/phoenix/,https://appliancestoreatlas.com/stats/
+3,San Antonio,TX,Texas,70,https://appliancestoreatlas.com/texas/san-antonio/,https://appliancestoreatlas.com/stats/
+4,Los Angeles,CA,California,66,https://appliancestoreatlas.com/california/los-angeles/,https://appliancestoreatlas.com/stats/
+5,Miami,FL,Florida,65,https://appliancestoreatlas.com/florida/miami/,https://appliancestoreatlas.com/stats/
+6,Brooklyn,NY,New York,59,https://appliancestoreatlas.com/new-york/brooklyn/,https://appliancestoreatlas.com/stats/
+7,Chicago,IL,Illinois,59,https://appliancestoreatlas.com/illinois/chicago/,https://appliancestoreatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,58,https://appliancestoreatlas.com/pennsylvania/philadelphia/,https://appliancestoreatlas.com/stats/
+9,Dallas,TX,Texas,53,https://appliancestoreatlas.com/texas/dallas/,https://appliancestoreatlas.com/stats/
+10,Indianapolis,IN,Indiana,53,https://appliancestoreatlas.com/indiana/indianapolis/,https://appliancestoreatlas.com/stats/
+11,Jacksonville,FL,Florida,53,https://appliancestoreatlas.com/florida/jacksonville/,https://appliancestoreatlas.com/stats/
+12,Orlando,FL,Florida,53,https://appliancestoreatlas.com/florida/orlando/,https://appliancestoreatlas.com/stats/
+13,New York,NY,New York,50,https://appliancestoreatlas.com/new-york/new-york/,https://appliancestoreatlas.com/stats/
+14,Fort Worth,TX,Texas,48,https://appliancestoreatlas.com/texas/fort-worth/,https://appliancestoreatlas.com/stats/
+15,Austin,TX,Texas,46,https://appliancestoreatlas.com/texas/austin/,https://appliancestoreatlas.com/stats/
+16,Las Vegas,NV,Nevada,45,https://appliancestoreatlas.com/nevada/las-vegas/,https://appliancestoreatlas.com/stats/
+17,Portland,OR,Oregon,42,https://appliancestoreatlas.com/oregon/portland/,https://appliancestoreatlas.com/stats/
+18,Tampa,FL,Florida,42,https://appliancestoreatlas.com/florida/tampa/,https://appliancestoreatlas.com/stats/
+19,Charlotte,NC,North Carolina,40,https://appliancestoreatlas.com/north-carolina/charlotte/,https://appliancestoreatlas.com/stats/
+20,Denver,CO,Colorado,33,https://appliancestoreatlas.com/colorado/denver/,https://appliancestoreatlas.com/stats/
+21,San Diego,CA,California,33,https://appliancestoreatlas.com/california/san-diego/,https://appliancestoreatlas.com/stats/
+22,Louisville,KY,Kentucky,32,https://appliancestoreatlas.com/kentucky/louisville/,https://appliancestoreatlas.com/stats/
+23,San Francisco,CA,California,32,https://appliancestoreatlas.com/california/san-francisco/,https://appliancestoreatlas.com/stats/
+24,Oklahoma City,OK,Oklahoma,30,https://appliancestoreatlas.com/oklahoma/oklahoma-city/,https://appliancestoreatlas.com/stats/
+25,Tucson,AZ,Arizona,30,https://appliancestoreatlas.com/arizona/tucson/,https://appliancestoreatlas.com/stats/
+26,Atlanta,GA,Georgia,29,https://appliancestoreatlas.com/georgia/atlanta/,https://appliancestoreatlas.com/stats/
+27,Memphis,TN,Tennessee,29,https://appliancestoreatlas.com/tennessee/memphis/,https://appliancestoreatlas.com/stats/
+28,Tulsa,OK,Oklahoma,28,https://appliancestoreatlas.com/oklahoma/tulsa/,https://appliancestoreatlas.com/stats/
+29,Colorado Springs,CO,Colorado,27,https://appliancestoreatlas.com/colorado/colorado-springs/,https://appliancestoreatlas.com/stats/
+30,Pittsburgh,PA,Pennsylvania,27,https://appliancestoreatlas.com/pennsylvania/pittsburgh/,https://appliancestoreatlas.com/stats/
+31,Raleigh,NC,North Carolina,27,https://appliancestoreatlas.com/north-carolina/raleigh/,https://appliancestoreatlas.com/stats/
+32,Albuquerque,NM,New Mexico,26,https://appliancestoreatlas.com/new-mexico/albuquerque/,https://appliancestoreatlas.com/stats/
+33,Cleveland,OH,Ohio,26,https://appliancestoreatlas.com/ohio/cleveland/,https://appliancestoreatlas.com/stats/
+34,Fresno,CA,California,26,https://appliancestoreatlas.com/california/fresno/,https://appliancestoreatlas.com/stats/
+35,Mesa,AZ,Arizona,26,https://appliancestoreatlas.com/arizona/mesa/,https://appliancestoreatlas.com/stats/
+36,Nashville,TN,Tennessee,26,https://appliancestoreatlas.com/tennessee/nashville/,https://appliancestoreatlas.com/stats/
+37,Salt Lake City,UT,Utah,26,https://appliancestoreatlas.com/utah/salt-lake-city/,https://appliancestoreatlas.com/stats/
+38,Columbus,OH,Ohio,25,https://appliancestoreatlas.com/ohio/columbus/,https://appliancestoreatlas.com/stats/
+39,Rochester,NY,New York,25,https://appliancestoreatlas.com/new-york/rochester/,https://appliancestoreatlas.com/stats/
+40,Sacramento,CA,California,25,https://appliancestoreatlas.com/california/sacramento/,https://appliancestoreatlas.com/stats/
+41,Fort Myers,FL,Florida,24,https://appliancestoreatlas.com/florida/fort-myers/,https://appliancestoreatlas.com/stats/
+42,Greensboro,NC,North Carolina,24,https://appliancestoreatlas.com/north-carolina/greensboro/,https://appliancestoreatlas.com/stats/
+43,Knoxville,TN,Tennessee,24,https://appliancestoreatlas.com/tennessee/knoxville/,https://appliancestoreatlas.com/stats/
+44,Wichita,KS,Kansas,24,https://appliancestoreatlas.com/kansas/wichita/,https://appliancestoreatlas.com/stats/
+45,Honolulu,HI,Hawaii,23,https://appliancestoreatlas.com/hawaii/honolulu/,https://appliancestoreatlas.com/stats/
+46,El Paso,TX,Texas,22,https://appliancestoreatlas.com/texas/el-paso/,https://appliancestoreatlas.com/stats/
+47,Milwaukee,WI,Wisconsin,22,https://appliancestoreatlas.com/wisconsin/milwaukee/,https://appliancestoreatlas.com/stats/
+48,Naples,FL,Florida,22,https://appliancestoreatlas.com/florida/naples/,https://appliancestoreatlas.com/stats/
+49,Richmond,VA,Virginia,22,https://appliancestoreatlas.com/virginia/richmond/,https://appliancestoreatlas.com/stats/
+50,Baltimore,MD,Maryland,21,https://appliancestoreatlas.com/maryland/baltimore/,https://appliancestoreatlas.com/stats/
+51,Hialeah,FL,Florida,21,https://appliancestoreatlas.com/florida/hialeah/,https://appliancestoreatlas.com/stats/
+52,Huntsville,AL,Alabama,21,https://appliancestoreatlas.com/alabama/huntsville/,https://appliancestoreatlas.com/stats/
+53,Lexington,KY,Kentucky,20,https://appliancestoreatlas.com/kentucky/lexington/,https://appliancestoreatlas.com/stats/
+54,Sarasota,FL,Florida,20,https://appliancestoreatlas.com/florida/sarasota/,https://appliancestoreatlas.com/stats/
+55,Arlington,TX,Texas,19,https://appliancestoreatlas.com/texas/arlington/,https://appliancestoreatlas.com/stats/
+56,Birmingham,AL,Alabama,19,https://appliancestoreatlas.com/alabama/birmingham/,https://appliancestoreatlas.com/stats/
+57,Cincinnati,OH,Ohio,19,https://appliancestoreatlas.com/ohio/cincinnati/,https://appliancestoreatlas.com/stats/
+58,Mobile,AL,Alabama,19,https://appliancestoreatlas.com/alabama/mobile/,https://appliancestoreatlas.com/stats/
+59,Modesto,CA,California,19,https://appliancestoreatlas.com/california/modesto/,https://appliancestoreatlas.com/stats/
+60,Pompano Beach,FL,Florida,19,https://appliancestoreatlas.com/florida/pompano-beach/,https://appliancestoreatlas.com/stats/
+61,West Palm Beach,FL,Florida,19,https://appliancestoreatlas.com/florida/west-palm-beach/,https://appliancestoreatlas.com/stats/
+62,Baton Rouge,LA,Louisiana,18,https://appliancestoreatlas.com/louisiana/baton-rouge/,https://appliancestoreatlas.com/stats/
+63,Detroit,MI,Michigan,18,https://appliancestoreatlas.com/michigan/detroit/,https://appliancestoreatlas.com/stats/
+64,Greenville,SC,South Carolina,18,https://appliancestoreatlas.com/south-carolina/greenville/,https://appliancestoreatlas.com/stats/
+65,Ocala,FL,Florida,18,https://appliancestoreatlas.com/florida/ocala/,https://appliancestoreatlas.com/stats/
+66,San Jose,CA,California,18,https://appliancestoreatlas.com/california/san-jose/,https://appliancestoreatlas.com/stats/
+67,Seattle,WA,Washington,18,https://appliancestoreatlas.com/washington/seattle/,https://appliancestoreatlas.com/stats/
+68,Anchorage,AK,Alaska,17,https://appliancestoreatlas.com/alaska/anchorage/,https://appliancestoreatlas.com/stats/
+69,Bakersfield,CA,California,17,https://appliancestoreatlas.com/california/bakersfield/,https://appliancestoreatlas.com/stats/
+70,Lawrenceville,GA,Georgia,17,https://appliancestoreatlas.com/georgia/lawrenceville/,https://appliancestoreatlas.com/stats/
+71,Pensacola,FL,Florida,17,https://appliancestoreatlas.com/florida/pensacola/,https://appliancestoreatlas.com/stats/
+72,Riverside,CA,California,17,https://appliancestoreatlas.com/california/riverside/,https://appliancestoreatlas.com/stats/
+73,Tacoma,WA,Washington,17,https://appliancestoreatlas.com/washington/tacoma/,https://appliancestoreatlas.com/stats/
+74,Bradenton,FL,Florida,16,https://appliancestoreatlas.com/florida/bradenton/,https://appliancestoreatlas.com/stats/
+75,Clearwater,FL,Florida,16,https://appliancestoreatlas.com/florida/clearwater/,https://appliancestoreatlas.com/stats/
+76,Conroe,TX,Texas,16,https://appliancestoreatlas.com/texas/conroe/,https://appliancestoreatlas.com/stats/
+77,Doral,FL,Florida,16,https://appliancestoreatlas.com/florida/doral/,https://appliancestoreatlas.com/stats/
+78,Fayetteville,NC,North Carolina,16,https://appliancestoreatlas.com/north-carolina/fayetteville/,https://appliancestoreatlas.com/stats/
+79,Glendale,CA,California,16,https://appliancestoreatlas.com/california/glendale/,https://appliancestoreatlas.com/stats/
+80,Irvine,CA,California,16,https://appliancestoreatlas.com/california/irvine/,https://appliancestoreatlas.com/stats/
+81,Saint Louis,MO,Missouri,16,https://appliancestoreatlas.com/missouri/saint-louis/,https://appliancestoreatlas.com/stats/
+82,Santa Rosa,CA,California,16,https://appliancestoreatlas.com/california/santa-rosa/,https://appliancestoreatlas.com/stats/
+83,Akron,OH,Ohio,15,https://appliancestoreatlas.com/ohio/akron/,https://appliancestoreatlas.com/stats/
+84,Appleton,WI,Wisconsin,15,https://appliancestoreatlas.com/wisconsin/appleton/,https://appliancestoreatlas.com/stats/
+85,Aurora,CO,Colorado,15,https://appliancestoreatlas.com/colorado/aurora/,https://appliancestoreatlas.com/stats/
+86,Aurora,IL,Illinois,15,https://appliancestoreatlas.com/illinois/aurora/,https://appliancestoreatlas.com/stats/
+87,Chandler,AZ,Arizona,15,https://appliancestoreatlas.com/arizona/chandler/,https://appliancestoreatlas.com/stats/
+88,Clarksville,TN,Tennessee,15,https://appliancestoreatlas.com/tennessee/clarksville/,https://appliancestoreatlas.com/stats/
+89,Fort Collins,CO,Colorado,15,https://appliancestoreatlas.com/colorado/fort-collins/,https://appliancestoreatlas.com/stats/
+90,Lakeland,FL,Florida,15,https://appliancestoreatlas.com/florida/lakeland/,https://appliancestoreatlas.com/stats/
+91,Lansing,MI,Michigan,15,https://appliancestoreatlas.com/michigan/lansing/,https://appliancestoreatlas.com/stats/
+92,McAllen,TX,Texas,15,https://appliancestoreatlas.com/texas/mcallen/,https://appliancestoreatlas.com/stats/
+93,Omaha,NE,Nebraska,15,https://appliancestoreatlas.com/nebraska/omaha/,https://appliancestoreatlas.com/stats/
+94,Scottsdale,AZ,Arizona,15,https://appliancestoreatlas.com/arizona/scottsdale/,https://appliancestoreatlas.com/stats/
+95,Springfield,MO,Missouri,15,https://appliancestoreatlas.com/missouri/springfield/,https://appliancestoreatlas.com/stats/
+96,Anaheim,CA,California,14,https://appliancestoreatlas.com/california/anaheim/,https://appliancestoreatlas.com/stats/
+97,Augusta,GA,Georgia,14,https://appliancestoreatlas.com/georgia/augusta/,https://appliancestoreatlas.com/stats/
+98,Boca Raton,FL,Florida,14,https://appliancestoreatlas.com/florida/boca-raton/,https://appliancestoreatlas.com/stats/
+99,Bronx,NY,New York,14,https://appliancestoreatlas.com/new-york/bronx/,https://appliancestoreatlas.com/stats/
+100,Buffalo,NY,New York,14,https://appliancestoreatlas.com/new-york/buffalo/,https://appliancestoreatlas.com/stats/
+101,Chattanooga,TN,Tennessee,14,https://appliancestoreatlas.com/tennessee/chattanooga/,https://appliancestoreatlas.com/stats/
+102,Costa Mesa,CA,California,14,https://appliancestoreatlas.com/california/costa-mesa/,https://appliancestoreatlas.com/stats/
+103,Grand Prairie,TX,Texas,14,https://appliancestoreatlas.com/texas/grand-prairie/,https://appliancestoreatlas.com/stats/
+104,Long Beach,CA,California,14,https://appliancestoreatlas.com/california/long-beach/,https://appliancestoreatlas.com/stats/
+105,Montgomery,AL,Alabama,14,https://appliancestoreatlas.com/alabama/montgomery/,https://appliancestoreatlas.com/stats/
+106,Norcross,GA,Georgia,14,https://appliancestoreatlas.com/georgia/norcross/,https://appliancestoreatlas.com/stats/
+107,Ontario,CA,California,14,https://appliancestoreatlas.com/california/ontario/,https://appliancestoreatlas.com/stats/
+108,Plano,TX,Texas,14,https://appliancestoreatlas.com/texas/plano/,https://appliancestoreatlas.com/stats/
+109,Santa Ana,CA,California,14,https://appliancestoreatlas.com/california/santa-ana/,https://appliancestoreatlas.com/stats/
+110,Shreveport,LA,Louisiana,14,https://appliancestoreatlas.com/louisiana/shreveport/,https://appliancestoreatlas.com/stats/
+111,Spring,TX,Texas,14,https://appliancestoreatlas.com/texas/spring/,https://appliancestoreatlas.com/stats/
+112,St Louis,MO,Missouri,14,https://appliancestoreatlas.com/missouri/st-louis/,https://appliancestoreatlas.com/stats/
+113,Virginia Beach,VA,Virginia,14,https://appliancestoreatlas.com/virginia/virginia-beach/,https://appliancestoreatlas.com/stats/
+114,Cape Coral,FL,Florida,13,https://appliancestoreatlas.com/florida/cape-coral/,https://appliancestoreatlas.com/stats/
+115,Fort Lauderdale,FL,Florida,13,https://appliancestoreatlas.com/florida/fort-lauderdale/,https://appliancestoreatlas.com/stats/
+116,Glendale,AZ,Arizona,13,https://appliancestoreatlas.com/arizona/glendale/,https://appliancestoreatlas.com/stats/
+117,Grand Rapids,MI,Michigan,13,https://appliancestoreatlas.com/michigan/grand-rapids/,https://appliancestoreatlas.com/stats/
+118,Green Bay,WI,Wisconsin,13,https://appliancestoreatlas.com/wisconsin/green-bay/,https://appliancestoreatlas.com/stats/
+119,Lafayette,LA,Louisiana,13,https://appliancestoreatlas.com/louisiana/lafayette/,https://appliancestoreatlas.com/stats/
+120,Lancaster,PA,Pennsylvania,13,https://appliancestoreatlas.com/pennsylvania/lancaster/,https://appliancestoreatlas.com/stats/
+121,Marietta,GA,Georgia,13,https://appliancestoreatlas.com/georgia/marietta/,https://appliancestoreatlas.com/stats/
+122,Minneapolis,MN,Minnesota,13,https://appliancestoreatlas.com/minnesota/minneapolis/,https://appliancestoreatlas.com/stats/
+123,Oakland,CA,California,13,https://appliancestoreatlas.com/california/oakland/,https://appliancestoreatlas.com/stats/
+124,Roanoke,VA,Virginia,13,https://appliancestoreatlas.com/virginia/roanoke/,https://appliancestoreatlas.com/stats/
+125,Rockville,MD,Maryland,13,https://appliancestoreatlas.com/maryland/rockville/,https://appliancestoreatlas.com/stats/
+126,Stockton,CA,California,13,https://appliancestoreatlas.com/california/stockton/,https://appliancestoreatlas.com/stats/
+127,Syracuse,NY,New York,13,https://appliancestoreatlas.com/new-york/syracuse/,https://appliancestoreatlas.com/stats/
+128,Tallahassee,FL,Florida,13,https://appliancestoreatlas.com/florida/tallahassee/,https://appliancestoreatlas.com/stats/
+129,Wilmington,DE,Delaware,13,https://appliancestoreatlas.com/delaware/wilmington/,https://appliancestoreatlas.com/stats/
+130,Wilmington,NC,North Carolina,13,https://appliancestoreatlas.com/north-carolina/wilmington/,https://appliancestoreatlas.com/stats/
+131,Bellevue,WA,Washington,12,https://appliancestoreatlas.com/washington/bellevue/,https://appliancestoreatlas.com/stats/
+132,Canton,OH,Ohio,12,https://appliancestoreatlas.com/ohio/canton/,https://appliancestoreatlas.com/stats/
+133,Columbus,GA,Georgia,12,https://appliancestoreatlas.com/georgia/columbus/,https://appliancestoreatlas.com/stats/
+134,Everett,WA,Washington,12,https://appliancestoreatlas.com/washington/everett/,https://appliancestoreatlas.com/stats/
+135,Fargo,ND,North Dakota,12,https://appliancestoreatlas.com/north-dakota/fargo/,https://appliancestoreatlas.com/stats/
+136,Fort Smith,AR,Arkansas,12,https://appliancestoreatlas.com/arkansas/fort-smith/,https://appliancestoreatlas.com/stats/
+137,Hayward,CA,California,12,https://appliancestoreatlas.com/california/hayward/,https://appliancestoreatlas.com/stats/
+138,Hickory,NC,North Carolina,12,https://appliancestoreatlas.com/north-carolina/hickory/,https://appliancestoreatlas.com/stats/
+139,Kansas City,MO,Missouri,12,https://appliancestoreatlas.com/missouri/kansas-city/,https://appliancestoreatlas.com/stats/
+140,Kissimmee,FL,Florida,12,https://appliancestoreatlas.com/florida/kissimmee/,https://appliancestoreatlas.com/stats/
+141,Lincoln,NE,Nebraska,12,https://appliancestoreatlas.com/nebraska/lincoln/,https://appliancestoreatlas.com/stats/
+142,Little Rock,AR,Arkansas,12,https://appliancestoreatlas.com/arkansas/little-rock/,https://appliancestoreatlas.com/stats/
+143,Metairie,LA,Louisiana,12,https://appliancestoreatlas.com/louisiana/metairie/,https://appliancestoreatlas.com/stats/
+144,Sioux Falls,SD,South Dakota,12,https://appliancestoreatlas.com/south-dakota/sioux-falls/,https://appliancestoreatlas.com/stats/
+145,Stuart,FL,Florida,12,https://appliancestoreatlas.com/florida/stuart/,https://appliancestoreatlas.com/stats/
+146,Amarillo,TX,Texas,11,https://appliancestoreatlas.com/texas/amarillo/,https://appliancestoreatlas.com/stats/
+147,Boise,ID,Idaho,11,https://appliancestoreatlas.com/idaho/boise/,https://appliancestoreatlas.com/stats/
+148,Cedar Rapids,IA,Iowa,11,https://appliancestoreatlas.com/iowa/cedar-rapids/,https://appliancestoreatlas.com/stats/
+149,Daytona Beach,FL,Florida,11,https://appliancestoreatlas.com/florida/daytona-beach/,https://appliancestoreatlas.com/stats/
+150,Erie,PA,Pennsylvania,11,https://appliancestoreatlas.com/pennsylvania/erie/,https://appliancestoreatlas.com/stats/
+151,Escondido,CA,California,11,https://appliancestoreatlas.com/california/escondido/,https://appliancestoreatlas.com/stats/
+152,Eugene,OR,Oregon,11,https://appliancestoreatlas.com/oregon/eugene/,https://appliancestoreatlas.com/stats/
+153,Fredericksburg,VA,Virginia,11,https://appliancestoreatlas.com/virginia/fredericksburg/,https://appliancestoreatlas.com/stats/
+154,Gainesville,FL,Florida,11,https://appliancestoreatlas.com/florida/gainesville/,https://appliancestoreatlas.com/stats/
+155,Longview,TX,Texas,11,https://appliancestoreatlas.com/texas/longview/,https://appliancestoreatlas.com/stats/
+156,Melbourne,FL,Florida,11,https://appliancestoreatlas.com/florida/melbourne/,https://appliancestoreatlas.com/stats/
+157,Newport News,VA,Virginia,11,https://appliancestoreatlas.com/virginia/newport-news/,https://appliancestoreatlas.com/stats/
+158,North Hollywood,CA,California,11,https://appliancestoreatlas.com/california/north-hollywood/,https://appliancestoreatlas.com/stats/
+159,Pasadena,TX,Texas,11,https://appliancestoreatlas.com/texas/pasadena/,https://appliancestoreatlas.com/stats/
+160,Salem,OR,Oregon,11,https://appliancestoreatlas.com/oregon/salem/,https://appliancestoreatlas.com/stats/
+161,Sugar Land,TX,Texas,11,https://appliancestoreatlas.com/texas/sugar-land/,https://appliancestoreatlas.com/stats/
+162,Winston-Salem,NC,North Carolina,11,https://appliancestoreatlas.com/north-carolina/winston-salem/,https://appliancestoreatlas.com/stats/
+163,Woodbridge,VA,Virginia,11,https://appliancestoreatlas.com/virginia/woodbridge/,https://appliancestoreatlas.com/stats/
+164,Allentown,PA,Pennsylvania,10,https://appliancestoreatlas.com/pennsylvania/allentown/,https://appliancestoreatlas.com/stats/
+165,Athens,GA,Georgia,10,https://appliancestoreatlas.com/georgia/athens/,https://appliancestoreatlas.com/stats/
+166,Billings,MT,Montana,10,https://appliancestoreatlas.com/montana/billings/,https://appliancestoreatlas.com/stats/
+167,Carrollton,TX,Texas,10,https://appliancestoreatlas.com/texas/carrollton/,https://appliancestoreatlas.com/stats/
+168,Chico,CA,California,10,https://appliancestoreatlas.com/california/chico/,https://appliancestoreatlas.com/stats/
+169,Columbia,MO,Missouri,10,https://appliancestoreatlas.com/missouri/columbia/,https://appliancestoreatlas.com/stats/
+170,Corona,CA,California,10,https://appliancestoreatlas.com/california/corona/,https://appliancestoreatlas.com/stats/
+171,Corpus Christi,TX,Texas,10,https://appliancestoreatlas.com/texas/corpus-christi/,https://appliancestoreatlas.com/stats/
+172,Decatur,GA,Georgia,10,https://appliancestoreatlas.com/georgia/decatur/,https://appliancestoreatlas.com/stats/
+173,Des Moines,IA,Iowa,10,https://appliancestoreatlas.com/iowa/des-moines/,https://appliancestoreatlas.com/stats/
+174,Douglasville,GA,Georgia,10,https://appliancestoreatlas.com/georgia/douglasville/,https://appliancestoreatlas.com/stats/
+175,Flushing,NY,New York,10,https://appliancestoreatlas.com/new-york/flushing/,https://appliancestoreatlas.com/stats/
+176,Garland,TX,Texas,10,https://appliancestoreatlas.com/texas/garland/,https://appliancestoreatlas.com/stats/
+177,Glen Burnie,MD,Maryland,10,https://appliancestoreatlas.com/maryland/glen-burnie/,https://appliancestoreatlas.com/stats/
+178,Katy,TX,Texas,10,https://appliancestoreatlas.com/texas/katy/,https://appliancestoreatlas.com/stats/
+179,Littleton,CO,Colorado,10,https://appliancestoreatlas.com/colorado/littleton/,https://appliancestoreatlas.com/stats/
+180,Madison,WI,Wisconsin,10,https://appliancestoreatlas.com/wisconsin/madison/,https://appliancestoreatlas.com/stats/
+181,Murrieta,CA,California,10,https://appliancestoreatlas.com/california/murrieta/,https://appliancestoreatlas.com/stats/
+182,Nampa,ID,Idaho,10,https://appliancestoreatlas.com/idaho/nampa/,https://appliancestoreatlas.com/stats/
+183,Oshkosh,WI,Wisconsin,10,https://appliancestoreatlas.com/wisconsin/oshkosh/,https://appliancestoreatlas.com/stats/
+184,Providence,RI,Rhode Island,10,https://appliancestoreatlas.com/rhode-island/providence/,https://appliancestoreatlas.com/stats/
+185,Spokane,WA,Washington,10,https://appliancestoreatlas.com/washington/spokane/,https://appliancestoreatlas.com/stats/
+186,Spokane Valley,WA,Washington,10,https://appliancestoreatlas.com/washington/spokane-valley/,https://appliancestoreatlas.com/stats/
+187,Torrance,CA,California,10,https://appliancestoreatlas.com/california/torrance/,https://appliancestoreatlas.com/stats/
+188,Tuscaloosa,AL,Alabama,10,https://appliancestoreatlas.com/alabama/tuscaloosa/,https://appliancestoreatlas.com/stats/
+189,Van Nuys,CA,California,10,https://appliancestoreatlas.com/california/van-nuys/,https://appliancestoreatlas.com/stats/
+190,Winchester,VA,Virginia,10,https://appliancestoreatlas.com/virginia/winchester/,https://appliancestoreatlas.com/stats/
+191,York,PA,Pennsylvania,10,https://appliancestoreatlas.com/pennsylvania/york/,https://appliancestoreatlas.com/stats/
+192,Altamonte Springs,FL,Florida,9,https://appliancestoreatlas.com/florida/altamonte-springs/,https://appliancestoreatlas.com/stats/
+193,Arvada,CO,Colorado,9,https://appliancestoreatlas.com/colorado/arvada/,https://appliancestoreatlas.com/stats/
+194,Asheville,NC,North Carolina,9,https://appliancestoreatlas.com/north-carolina/asheville/,https://appliancestoreatlas.com/stats/
+195,Beaumont,TX,Texas,9,https://appliancestoreatlas.com/texas/beaumont/,https://appliancestoreatlas.com/stats/
+196,Bozeman,MT,Montana,9,https://appliancestoreatlas.com/montana/bozeman/,https://appliancestoreatlas.com/stats/
+197,Chesapeake,VA,Virginia,9,https://appliancestoreatlas.com/virginia/chesapeake/,https://appliancestoreatlas.com/stats/
+198,Columbia,SC,South Carolina,9,https://appliancestoreatlas.com/south-carolina/columbia/,https://appliancestoreatlas.com/stats/
+199,Concord,NC,North Carolina,9,https://appliancestoreatlas.com/north-carolina/concord/,https://appliancestoreatlas.com/stats/
+200,Cookeville,TN,Tennessee,9,https://appliancestoreatlas.com/tennessee/cookeville/,https://appliancestoreatlas.com/stats/
+201,El Cajon,CA,California,9,https://appliancestoreatlas.com/california/el-cajon/,https://appliancestoreatlas.com/stats/
+202,Evansville,IN,Indiana,9,https://appliancestoreatlas.com/indiana/evansville/,https://appliancestoreatlas.com/stats/
+203,Fenton,MO,Missouri,9,https://appliancestoreatlas.com/missouri/fenton/,https://appliancestoreatlas.com/stats/
+204,Frederick,MD,Maryland,9,https://appliancestoreatlas.com/maryland/frederick/,https://appliancestoreatlas.com/stats/
+205,Kennewick,WA,Washington,9,https://appliancestoreatlas.com/washington/kennewick/,https://appliancestoreatlas.com/stats/
+206,Lake Charles,LA,Louisiana,9,https://appliancestoreatlas.com/louisiana/lake-charles/,https://appliancestoreatlas.com/stats/
+207,Lubbock,TX,Texas,9,https://appliancestoreatlas.com/texas/lubbock/,https://appliancestoreatlas.com/stats/
+208,Lynnwood,WA,Washington,9,https://appliancestoreatlas.com/washington/lynnwood/,https://appliancestoreatlas.com/stats/
+209,Manchester,NH,New Hampshire,9,https://appliancestoreatlas.com/new-hampshire/manchester/,https://appliancestoreatlas.com/stats/
+210,Missoula,MT,Montana,9,https://appliancestoreatlas.com/montana/missoula/,https://appliancestoreatlas.com/stats/
+211,Myrtle Beach,SC,South Carolina,9,https://appliancestoreatlas.com/south-carolina/myrtle-beach/,https://appliancestoreatlas.com/stats/
+212,New Orleans,LA,Louisiana,9,https://appliancestoreatlas.com/louisiana/new-orleans/,https://appliancestoreatlas.com/stats/
+213,Newark,NJ,New Jersey,9,https://appliancestoreatlas.com/new-jersey/newark/,https://appliancestoreatlas.com/stats/
+214,Orem,UT,Utah,9,https://appliancestoreatlas.com/utah/orem/,https://appliancestoreatlas.com/stats/
+215,Rancho Cordova,CA,California,9,https://appliancestoreatlas.com/california/rancho-cordova/,https://appliancestoreatlas.com/stats/
+216,Savannah,GA,Georgia,9,https://appliancestoreatlas.com/georgia/savannah/,https://appliancestoreatlas.com/stats/
+217,Thornton,CO,Colorado,9,https://appliancestoreatlas.com/colorado/thornton/,https://appliancestoreatlas.com/stats/
+218,Tyler,TX,Texas,9,https://appliancestoreatlas.com/texas/tyler/,https://appliancestoreatlas.com/stats/
+219,Vancouver,WA,Washington,9,https://appliancestoreatlas.com/washington/vancouver/,https://appliancestoreatlas.com/stats/
+220,Venice,FL,Florida,9,https://appliancestoreatlas.com/florida/venice/,https://appliancestoreatlas.com/stats/
+221,Albany,NY,New York,8,https://appliancestoreatlas.com/new-york/albany/,https://appliancestoreatlas.com/stats/
+222,Annapolis,MD,Maryland,8,https://appliancestoreatlas.com/maryland/annapolis/,https://appliancestoreatlas.com/stats/
+223,Beaverton,OR,Oregon,8,https://appliancestoreatlas.com/oregon/beaverton/,https://appliancestoreatlas.com/stats/
+224,Burlington,NC,North Carolina,8,https://appliancestoreatlas.com/north-carolina/burlington/,https://appliancestoreatlas.com/stats/
+225,Chantilly,VA,Virginia,8,https://appliancestoreatlas.com/virginia/chantilly/,https://appliancestoreatlas.com/stats/
+226,Dayton,OH,Ohio,8,https://appliancestoreatlas.com/ohio/dayton/,https://appliancestoreatlas.com/stats/
+227,Dothan,AL,Alabama,8,https://appliancestoreatlas.com/alabama/dothan/,https://appliancestoreatlas.com/stats/
+228,Duluth,GA,Georgia,8,https://appliancestoreatlas.com/georgia/duluth/,https://appliancestoreatlas.com/stats/
+229,Florence,SC,South Carolina,8,https://appliancestoreatlas.com/south-carolina/florence/,https://appliancestoreatlas.com/stats/
+230,Fremont,CA,California,8,https://appliancestoreatlas.com/california/fremont/,https://appliancestoreatlas.com/stats/
+231,Gardena,CA,California,8,https://appliancestoreatlas.com/california/gardena/,https://appliancestoreatlas.com/stats/
+232,Gilbert,AZ,Arizona,8,https://appliancestoreatlas.com/arizona/gilbert/,https://appliancestoreatlas.com/stats/
+233,Great Falls,MT,Montana,8,https://appliancestoreatlas.com/montana/great-falls/,https://appliancestoreatlas.com/stats/
+234,Greenville,NC,North Carolina,8,https://appliancestoreatlas.com/north-carolina/greenville/,https://appliancestoreatlas.com/stats/
+235,Harrisburg,PA,Pennsylvania,8,https://appliancestoreatlas.com/pennsylvania/harrisburg/,https://appliancestoreatlas.com/stats/
+236,Henderson,NV,Nevada,8,https://appliancestoreatlas.com/nevada/henderson/,https://appliancestoreatlas.com/stats/
+237,Hendersonville,NC,North Carolina,8,https://appliancestoreatlas.com/north-carolina/hendersonville/,https://appliancestoreatlas.com/stats/
+238,Hesperia,CA,California,8,https://appliancestoreatlas.com/california/hesperia/,https://appliancestoreatlas.com/stats/
+239,Hollywood,FL,Florida,8,https://appliancestoreatlas.com/florida/hollywood/,https://appliancestoreatlas.com/stats/
+240,Huntington Beach,CA,California,8,https://appliancestoreatlas.com/california/huntington-beach/,https://appliancestoreatlas.com/stats/
+241,Hyannis,MA,Massachusetts,8,https://appliancestoreatlas.com/massachusetts/hyannis/,https://appliancestoreatlas.com/stats/
+242,Jonesboro,AR,Arkansas,8,https://appliancestoreatlas.com/arkansas/jonesboro/,https://appliancestoreatlas.com/stats/
+243,Kalamazoo,MI,Michigan,8,https://appliancestoreatlas.com/michigan/kalamazoo/,https://appliancestoreatlas.com/stats/
+244,Keene,NH,New Hampshire,8,https://appliancestoreatlas.com/new-hampshire/keene/,https://appliancestoreatlas.com/stats/
+245,Lafayette,IN,Indiana,8,https://appliancestoreatlas.com/indiana/lafayette/,https://appliancestoreatlas.com/stats/
+246,Largo,FL,Florida,8,https://appliancestoreatlas.com/florida/largo/,https://appliancestoreatlas.com/stats/
+247,Lewisville,TX,Texas,8,https://appliancestoreatlas.com/texas/lewisville/,https://appliancestoreatlas.com/stats/
+248,Longmont,CO,Colorado,8,https://appliancestoreatlas.com/colorado/longmont/,https://appliancestoreatlas.com/stats/
+249,Macon,GA,Georgia,8,https://appliancestoreatlas.com/georgia/macon/,https://appliancestoreatlas.com/stats/
+250,Mesquite,TX,Texas,8,https://appliancestoreatlas.com/texas/mesquite/,https://appliancestoreatlas.com/stats/

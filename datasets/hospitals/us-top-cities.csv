@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,276,https://hospitalsatlas.com/new-york/new-york/,https://hospitalsatlas.com/stats/
+2,Houston,TX,Texas,137,https://hospitalsatlas.com/texas/houston/,https://hospitalsatlas.com/stats/
+3,Chicago,IL,Illinois,126,https://hospitalsatlas.com/illinois/chicago/,https://hospitalsatlas.com/stats/
+4,Los Angeles,CA,California,117,https://hospitalsatlas.com/california/los-angeles/,https://hospitalsatlas.com/stats/
+5,San Antonio,TX,Texas,112,https://hospitalsatlas.com/texas/san-antonio/,https://hospitalsatlas.com/stats/
+6,Orlando,FL,Florida,92,https://hospitalsatlas.com/florida/orlando/,https://hospitalsatlas.com/stats/
+7,Boston,MA,Massachusetts,90,https://hospitalsatlas.com/massachusetts/boston/,https://hospitalsatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,83,https://hospitalsatlas.com/pennsylvania/philadelphia/,https://hospitalsatlas.com/stats/
+9,Dallas,TX,Texas,76,https://hospitalsatlas.com/texas/dallas/,https://hospitalsatlas.com/stats/
+10,Miami,FL,Florida,73,https://hospitalsatlas.com/florida/miami/,https://hospitalsatlas.com/stats/
+11,San Francisco,CA,California,70,https://hospitalsatlas.com/california/san-francisco/,https://hospitalsatlas.com/stats/
+12,El Paso,TX,Texas,65,https://hospitalsatlas.com/texas/el-paso/,https://hospitalsatlas.com/stats/
+13,Las Vegas,NV,Nevada,62,https://hospitalsatlas.com/nevada/las-vegas/,https://hospitalsatlas.com/stats/
+14,Cincinnati,OH,Ohio,60,https://hospitalsatlas.com/ohio/cincinnati/,https://hospitalsatlas.com/stats/
+15,Cleveland,OH,Ohio,58,https://hospitalsatlas.com/ohio/cleveland/,https://hospitalsatlas.com/stats/
+16,Indianapolis,IN,Indiana,56,https://hospitalsatlas.com/indiana/indianapolis/,https://hospitalsatlas.com/stats/
+17,Pittsburgh,PA,Pennsylvania,56,https://hospitalsatlas.com/pennsylvania/pittsburgh/,https://hospitalsatlas.com/stats/
+18,Charlotte,NC,North Carolina,55,https://hospitalsatlas.com/north-carolina/charlotte/,https://hospitalsatlas.com/stats/
+19,Tampa,FL,Florida,55,https://hospitalsatlas.com/florida/tampa/,https://hospitalsatlas.com/stats/
+20,Atlanta,GA,Georgia,52,https://hospitalsatlas.com/georgia/atlanta/,https://hospitalsatlas.com/stats/
+21,Washington,DC,District of Columbia,52,https://hospitalsatlas.com/district-of-columbia/washington/,https://hospitalsatlas.com/stats/
+22,Phoenix,AZ,Arizona,51,https://hospitalsatlas.com/arizona/phoenix/,https://hospitalsatlas.com/stats/
+23,Columbus,OH,Ohio,50,https://hospitalsatlas.com/ohio/columbus/,https://hospitalsatlas.com/stats/
+24,Baltimore,MD,Maryland,49,https://hospitalsatlas.com/maryland/baltimore/,https://hospitalsatlas.com/stats/
+25,Jacksonville,FL,Florida,49,https://hospitalsatlas.com/florida/jacksonville/,https://hospitalsatlas.com/stats/
+26,San Diego,CA,California,48,https://hospitalsatlas.com/california/san-diego/,https://hospitalsatlas.com/stats/
+27,St Louis,MO,Missouri,48,https://hospitalsatlas.com/missouri/st-louis/,https://hospitalsatlas.com/stats/
+28,Nashville,TN,Tennessee,47,https://hospitalsatlas.com/tennessee/nashville/,https://hospitalsatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,47,https://hospitalsatlas.com/oklahoma/oklahoma-city/,https://hospitalsatlas.com/stats/
+30,Austin,TX,Texas,43,https://hospitalsatlas.com/texas/austin/,https://hospitalsatlas.com/stats/
+31,New Orleans,LA,Louisiana,43,https://hospitalsatlas.com/louisiana/new-orleans/,https://hospitalsatlas.com/stats/
+32,Louisville,KY,Kentucky,40,https://hospitalsatlas.com/kentucky/louisville/,https://hospitalsatlas.com/stats/
+33,Sacramento,CA,California,40,https://hospitalsatlas.com/california/sacramento/,https://hospitalsatlas.com/stats/
+34,Baton Rouge,LA,Louisiana,38,https://hospitalsatlas.com/louisiana/baton-rouge/,https://hospitalsatlas.com/stats/
+35,Memphis,TN,Tennessee,38,https://hospitalsatlas.com/tennessee/memphis/,https://hospitalsatlas.com/stats/
+36,Birmingham,AL,Alabama,37,https://hospitalsatlas.com/alabama/birmingham/,https://hospitalsatlas.com/stats/
+37,Brooklyn,NY,New York,37,https://hospitalsatlas.com/new-york/brooklyn/,https://hospitalsatlas.com/stats/
+38,Allentown,PA,Pennsylvania,36,https://hospitalsatlas.com/pennsylvania/allentown/,https://hospitalsatlas.com/stats/
+39,Dayton,OH,Ohio,36,https://hospitalsatlas.com/ohio/dayton/,https://hospitalsatlas.com/stats/
+40,Milwaukee,WI,Wisconsin,35,https://hospitalsatlas.com/wisconsin/milwaukee/,https://hospitalsatlas.com/stats/
+41,Omaha,NE,Nebraska,35,https://hospitalsatlas.com/nebraska/omaha/,https://hospitalsatlas.com/stats/
+42,Portland,OR,Oregon,35,https://hospitalsatlas.com/oregon/portland/,https://hospitalsatlas.com/stats/
+43,Rochester,NY,New York,33,https://hospitalsatlas.com/new-york/rochester/,https://hospitalsatlas.com/stats/
+44,Richmond,VA,Virginia,32,https://hospitalsatlas.com/virginia/richmond/,https://hospitalsatlas.com/stats/
+45,Fort Worth,TX,Texas,31,https://hospitalsatlas.com/texas/fort-worth/,https://hospitalsatlas.com/stats/
+46,Detroit,MI,Michigan,30,https://hospitalsatlas.com/michigan/detroit/,https://hospitalsatlas.com/stats/
+47,Seattle,WA,Washington,30,https://hospitalsatlas.com/washington/seattle/,https://hospitalsatlas.com/stats/
+48,Albuquerque,NM,New Mexico,29,https://hospitalsatlas.com/new-mexico/albuquerque/,https://hospitalsatlas.com/stats/
+49,Augusta,GA,Georgia,29,https://hospitalsatlas.com/georgia/augusta/,https://hospitalsatlas.com/stats/
+50,Denver,CO,Colorado,29,https://hospitalsatlas.com/colorado/denver/,https://hospitalsatlas.com/stats/
+51,Tucson,AZ,Arizona,29,https://hospitalsatlas.com/arizona/tucson/,https://hospitalsatlas.com/stats/
+52,Durham,NC,North Carolina,27,https://hospitalsatlas.com/north-carolina/durham/,https://hospitalsatlas.com/stats/
+53,Fresno,CA,California,27,https://hospitalsatlas.com/california/fresno/,https://hospitalsatlas.com/stats/
+54,San Jose,CA,California,27,https://hospitalsatlas.com/california/san-jose/,https://hospitalsatlas.com/stats/
+55,Columbia,SC,South Carolina,26,https://hospitalsatlas.com/south-carolina/columbia/,https://hospitalsatlas.com/stats/
+56,Kansas City,MO,Missouri,26,https://hospitalsatlas.com/missouri/kansas-city/,https://hospitalsatlas.com/stats/
+57,Lafayette,LA,Louisiana,26,https://hospitalsatlas.com/louisiana/lafayette/,https://hospitalsatlas.com/stats/
+58,Winston-Salem,NC,North Carolina,26,https://hospitalsatlas.com/north-carolina/winston-salem/,https://hospitalsatlas.com/stats/
+59,Bethlehem,PA,Pennsylvania,25,https://hospitalsatlas.com/pennsylvania/bethlehem/,https://hospitalsatlas.com/stats/
+60,Kissimmee,FL,Florida,25,https://hospitalsatlas.com/florida/kissimmee/,https://hospitalsatlas.com/stats/
+61,Long Beach,CA,California,25,https://hospitalsatlas.com/california/long-beach/,https://hospitalsatlas.com/stats/
+62,Oakland,CA,California,25,https://hospitalsatlas.com/california/oakland/,https://hospitalsatlas.com/stats/
+63,St Petersburg,FL,Florida,25,https://hospitalsatlas.com/florida/st-petersburg/,https://hospitalsatlas.com/stats/
+64,Toledo,OH,Ohio,25,https://hospitalsatlas.com/ohio/toledo/,https://hospitalsatlas.com/stats/
+65,Ann Arbor,MI,Michigan,24,https://hospitalsatlas.com/michigan/ann-arbor/,https://hospitalsatlas.com/stats/
+66,Chattanooga,TN,Tennessee,24,https://hospitalsatlas.com/tennessee/chattanooga/,https://hospitalsatlas.com/stats/
+67,Minneapolis,MN,Minnesota,24,https://hospitalsatlas.com/minnesota/minneapolis/,https://hospitalsatlas.com/stats/
+68,Plano,TX,Texas,24,https://hospitalsatlas.com/texas/plano/,https://hospitalsatlas.com/stats/
+69,Providence,RI,Rhode Island,24,https://hospitalsatlas.com/rhode-island/providence/,https://hospitalsatlas.com/stats/
+70,Shreveport,LA,Louisiana,24,https://hospitalsatlas.com/louisiana/shreveport/,https://hospitalsatlas.com/stats/
+71,Tulsa,OK,Oklahoma,24,https://hospitalsatlas.com/oklahoma/tulsa/,https://hospitalsatlas.com/stats/
+72,Galveston,TX,Texas,23,https://hospitalsatlas.com/texas/galveston/,https://hospitalsatlas.com/stats/
+73,Honolulu,HI,Hawaii,23,https://hospitalsatlas.com/hawaii/honolulu/,https://hospitalsatlas.com/stats/
+74,Gainesville,FL,Florida,22,https://hospitalsatlas.com/florida/gainesville/,https://hospitalsatlas.com/stats/
+75,Greenville,SC,South Carolina,22,https://hospitalsatlas.com/south-carolina/greenville/,https://hospitalsatlas.com/stats/
+76,Knoxville,TN,Tennessee,22,https://hospitalsatlas.com/tennessee/knoxville/,https://hospitalsatlas.com/stats/
+77,Raleigh,NC,North Carolina,22,https://hospitalsatlas.com/north-carolina/raleigh/,https://hospitalsatlas.com/stats/
+78,Mesa,AZ,Arizona,21,https://hospitalsatlas.com/arizona/mesa/,https://hospitalsatlas.com/stats/
+79,Akron,OH,Ohio,20,https://hospitalsatlas.com/ohio/akron/,https://hospitalsatlas.com/stats/
+80,Colorado Springs,CO,Colorado,20,https://hospitalsatlas.com/colorado/colorado-springs/,https://hospitalsatlas.com/stats/
+81,Lubbock,TX,Texas,20,https://hospitalsatlas.com/texas/lubbock/,https://hospitalsatlas.com/stats/
+82,Torrance,CA,California,20,https://hospitalsatlas.com/california/torrance/,https://hospitalsatlas.com/stats/
+83,Bakersfield,CA,California,19,https://hospitalsatlas.com/california/bakersfield/,https://hospitalsatlas.com/stats/
+84,Charlottesville,VA,Virginia,19,https://hospitalsatlas.com/virginia/charlottesville/,https://hospitalsatlas.com/stats/
+85,Huntsville,AL,Alabama,19,https://hospitalsatlas.com/alabama/huntsville/,https://hospitalsatlas.com/stats/
+86,Lexington,KY,Kentucky,19,https://hospitalsatlas.com/kentucky/lexington/,https://hospitalsatlas.com/stats/
+87,McAllen,TX,Texas,19,https://hospitalsatlas.com/texas/mcallen/,https://hospitalsatlas.com/stats/
+88,Pensacola,FL,Florida,19,https://hospitalsatlas.com/florida/pensacola/,https://hospitalsatlas.com/stats/
+89,Bronx,NY,New York,18,https://hospitalsatlas.com/new-york/bronx/,https://hospitalsatlas.com/stats/
+90,Grand Rapids,MI,Michigan,18,https://hospitalsatlas.com/michigan/grand-rapids/,https://hospitalsatlas.com/stats/
+91,Little Rock,AR,Arkansas,18,https://hospitalsatlas.com/arkansas/little-rock/,https://hospitalsatlas.com/stats/
+92,Macon,GA,Georgia,18,https://hospitalsatlas.com/georgia/macon/,https://hospitalsatlas.com/stats/
+93,Ocala,FL,Florida,18,https://hospitalsatlas.com/florida/ocala/,https://hospitalsatlas.com/stats/
+94,Orange,CA,California,18,https://hospitalsatlas.com/california/orange/,https://hospitalsatlas.com/stats/
+95,Salem,OR,Oregon,18,https://hospitalsatlas.com/oregon/salem/,https://hospitalsatlas.com/stats/
+96,Santa Rosa,CA,California,18,https://hospitalsatlas.com/california/santa-rosa/,https://hospitalsatlas.com/stats/
+97,Sioux Falls,SD,South Dakota,18,https://hospitalsatlas.com/south-dakota/sioux-falls/,https://hospitalsatlas.com/stats/
+98,Spokane,WA,Washington,18,https://hospitalsatlas.com/washington/spokane/,https://hospitalsatlas.com/stats/
+99,Tacoma,WA,Washington,18,https://hospitalsatlas.com/washington/tacoma/,https://hospitalsatlas.com/stats/
+100,Boise,ID,Idaho,17,https://hospitalsatlas.com/idaho/boise/,https://hospitalsatlas.com/stats/
+101,Burlington,VT,Vermont,17,https://hospitalsatlas.com/vermont/burlington/,https://hospitalsatlas.com/stats/
+102,Erie,PA,Pennsylvania,17,https://hospitalsatlas.com/pennsylvania/erie/,https://hospitalsatlas.com/stats/
+103,Hialeah,FL,Florida,17,https://hospitalsatlas.com/florida/hialeah/,https://hospitalsatlas.com/stats/
+104,Anchorage,AK,Alaska,16,https://hospitalsatlas.com/alaska/anchorage/,https://hospitalsatlas.com/stats/
+105,Aurora,CO,Colorado,16,https://hospitalsatlas.com/colorado/aurora/,https://hospitalsatlas.com/stats/
+106,Buffalo,NY,New York,16,https://hospitalsatlas.com/new-york/buffalo/,https://hospitalsatlas.com/stats/
+107,Chapel Hill,NC,North Carolina,16,https://hospitalsatlas.com/north-carolina/chapel-hill/,https://hospitalsatlas.com/stats/
+108,Charleston,SC,South Carolina,16,https://hospitalsatlas.com/south-carolina/charleston/,https://hospitalsatlas.com/stats/
+109,Columbia,MO,Missouri,16,https://hospitalsatlas.com/missouri/columbia/,https://hospitalsatlas.com/stats/
+110,Edinburg,TX,Texas,16,https://hospitalsatlas.com/texas/edinburg/,https://hospitalsatlas.com/stats/
+111,Green Bay,WI,Wisconsin,16,https://hospitalsatlas.com/wisconsin/green-bay/,https://hospitalsatlas.com/stats/
+112,Mobile,AL,Alabama,16,https://hospitalsatlas.com/alabama/mobile/,https://hospitalsatlas.com/stats/
+113,West Palm Beach,FL,Florida,16,https://hospitalsatlas.com/florida/west-palm-beach/,https://hospitalsatlas.com/stats/
+114,Albany,NY,New York,15,https://hospitalsatlas.com/new-york/albany/,https://hospitalsatlas.com/stats/
+115,Arlington,TX,Texas,15,https://hospitalsatlas.com/texas/arlington/,https://hospitalsatlas.com/stats/
+116,Concord,NC,North Carolina,15,https://hospitalsatlas.com/north-carolina/concord/,https://hospitalsatlas.com/stats/
+117,Corpus Christi,TX,Texas,15,https://hospitalsatlas.com/texas/corpus-christi/,https://hospitalsatlas.com/stats/
+118,Easton,PA,Pennsylvania,15,https://hospitalsatlas.com/pennsylvania/easton/,https://hospitalsatlas.com/stats/
+119,Fort Wayne,IN,Indiana,15,https://hospitalsatlas.com/indiana/fort-wayne/,https://hospitalsatlas.com/stats/
+120,Jackson,MS,Mississippi,15,https://hospitalsatlas.com/mississippi/jackson/,https://hospitalsatlas.com/stats/
+121,Lawrenceville,GA,Georgia,15,https://hospitalsatlas.com/georgia/lawrenceville/,https://hospitalsatlas.com/stats/
+122,Peoria,IL,Illinois,15,https://hospitalsatlas.com/illinois/peoria/,https://hospitalsatlas.com/stats/
+123,Roseville,CA,California,15,https://hospitalsatlas.com/california/roseville/,https://hospitalsatlas.com/stats/
+124,Staten Island,NY,New York,15,https://hospitalsatlas.com/new-york/staten-island/,https://hospitalsatlas.com/stats/
+125,Wichita,KS,Kansas,15,https://hospitalsatlas.com/kansas/wichita/,https://hospitalsatlas.com/stats/
+126,Arlington,VA,Virginia,14,https://hospitalsatlas.com/virginia/arlington/,https://hospitalsatlas.com/stats/
+127,Bloomington,IN,Indiana,14,https://hospitalsatlas.com/indiana/bloomington/,https://hospitalsatlas.com/stats/
+128,Danville,PA,Pennsylvania,14,https://hospitalsatlas.com/pennsylvania/danville/,https://hospitalsatlas.com/stats/
+129,Des Moines,IA,Iowa,14,https://hospitalsatlas.com/iowa/des-moines/,https://hospitalsatlas.com/stats/
+130,Fort Lauderdale,FL,Florida,14,https://hospitalsatlas.com/florida/fort-lauderdale/,https://hospitalsatlas.com/stats/
+131,Fort Myers,FL,Florida,14,https://hospitalsatlas.com/florida/fort-myers/,https://hospitalsatlas.com/stats/
+132,Greensboro,NC,North Carolina,14,https://hospitalsatlas.com/north-carolina/greensboro/,https://hospitalsatlas.com/stats/
+133,Harrisburg,PA,Pennsylvania,14,https://hospitalsatlas.com/pennsylvania/harrisburg/,https://hospitalsatlas.com/stats/
+134,Hartford,CT,Connecticut,14,https://hospitalsatlas.com/connecticut/hartford/,https://hospitalsatlas.com/stats/
+135,Jackson,MI,Michigan,14,https://hospitalsatlas.com/michigan/jackson/,https://hospitalsatlas.com/stats/
+136,Madison,WI,Wisconsin,14,https://hospitalsatlas.com/wisconsin/madison/,https://hospitalsatlas.com/stats/
+137,Palo Alto,CA,California,14,https://hospitalsatlas.com/california/palo-alto/,https://hospitalsatlas.com/stats/
+138,Reading,PA,Pennsylvania,14,https://hospitalsatlas.com/pennsylvania/reading/,https://hospitalsatlas.com/stats/
+139,Southfield,MI,Michigan,14,https://hospitalsatlas.com/michigan/southfield/,https://hospitalsatlas.com/stats/
+140,Spartanburg,SC,South Carolina,14,https://hospitalsatlas.com/south-carolina/spartanburg/,https://hospitalsatlas.com/stats/
+141,Springfield,MA,Massachusetts,14,https://hospitalsatlas.com/massachusetts/springfield/,https://hospitalsatlas.com/stats/
+142,Biloxi,MS,Mississippi,13,https://hospitalsatlas.com/mississippi/biloxi/,https://hospitalsatlas.com/stats/
+143,Carmel,IN,Indiana,13,https://hospitalsatlas.com/indiana/carmel/,https://hospitalsatlas.com/stats/
+144,Denton,TX,Texas,13,https://hospitalsatlas.com/texas/denton/,https://hospitalsatlas.com/stats/
+145,Harrisonburg,VA,Virginia,13,https://hospitalsatlas.com/virginia/harrisonburg/,https://hospitalsatlas.com/stats/
+146,Hollywood,FL,Florida,13,https://hospitalsatlas.com/florida/hollywood/,https://hospitalsatlas.com/stats/
+147,Huntington,WV,West Virginia,13,https://hospitalsatlas.com/west-virginia/huntington/,https://hospitalsatlas.com/stats/
+148,Jackson,TN,Tennessee,13,https://hospitalsatlas.com/tennessee/jackson/,https://hospitalsatlas.com/stats/
+149,Lake Charles,LA,Louisiana,13,https://hospitalsatlas.com/louisiana/lake-charles/,https://hospitalsatlas.com/stats/
+150,Laredo,TX,Texas,13,https://hospitalsatlas.com/texas/laredo/,https://hospitalsatlas.com/stats/
+151,Modesto,CA,California,13,https://hospitalsatlas.com/california/modesto/,https://hospitalsatlas.com/stats/
+152,Overland Park,KS,Kansas,13,https://hospitalsatlas.com/kansas/overland-park/,https://hospitalsatlas.com/stats/
+153,Rochester,MN,Minnesota,13,https://hospitalsatlas.com/minnesota/rochester/,https://hospitalsatlas.com/stats/
+154,Scottsdale,AZ,Arizona,13,https://hospitalsatlas.com/arizona/scottsdale/,https://hospitalsatlas.com/stats/
+155,Silver Spring,MD,Maryland,13,https://hospitalsatlas.com/maryland/silver-spring/,https://hospitalsatlas.com/stats/
+156,Slidell,LA,Louisiana,13,https://hospitalsatlas.com/louisiana/slidell/,https://hospitalsatlas.com/stats/
+157,Webster,TX,Texas,13,https://hospitalsatlas.com/texas/webster/,https://hospitalsatlas.com/stats/
+158,Wilmington,DE,Delaware,13,https://hospitalsatlas.com/delaware/wilmington/,https://hospitalsatlas.com/stats/
+159,Amarillo,TX,Texas,12,https://hospitalsatlas.com/texas/amarillo/,https://hospitalsatlas.com/stats/
+160,Clermont,FL,Florida,12,https://hospitalsatlas.com/florida/clermont/,https://hospitalsatlas.com/stats/
+161,Columbus,GA,Georgia,12,https://hospitalsatlas.com/georgia/columbus/,https://hospitalsatlas.com/stats/
+162,Dothan,AL,Alabama,12,https://hospitalsatlas.com/alabama/dothan/,https://hospitalsatlas.com/stats/
+163,Kansas City,KS,Kansas,12,https://hospitalsatlas.com/kansas/kansas-city/,https://hospitalsatlas.com/stats/
+164,Lancaster,PA,Pennsylvania,12,https://hospitalsatlas.com/pennsylvania/lancaster/,https://hospitalsatlas.com/stats/
+165,Meridian,MS,Mississippi,12,https://hospitalsatlas.com/mississippi/meridian/,https://hospitalsatlas.com/stats/
+166,Merrillville,IN,Indiana,12,https://hospitalsatlas.com/indiana/merrillville/,https://hospitalsatlas.com/stats/
+167,New Haven,CT,Connecticut,12,https://hospitalsatlas.com/connecticut/new-haven/,https://hospitalsatlas.com/stats/
+168,Newport News,VA,Virginia,12,https://hospitalsatlas.com/virginia/newport-news/,https://hospitalsatlas.com/stats/
+169,Port St Lucie,FL,Florida,12,https://hospitalsatlas.com/florida/port-st-lucie/,https://hospitalsatlas.com/stats/
+170,Reno,NV,Nevada,12,https://hospitalsatlas.com/nevada/reno/,https://hospitalsatlas.com/stats/
+171,Salt Lake City,UT,Utah,12,https://hospitalsatlas.com/utah/salt-lake-city/,https://hospitalsatlas.com/stats/
+172,Stockton,CA,California,12,https://hospitalsatlas.com/california/stockton/,https://hospitalsatlas.com/stats/
+173,Tallahassee,FL,Florida,12,https://hospitalsatlas.com/florida/tallahassee/,https://hospitalsatlas.com/stats/
+174,Waco,TX,Texas,12,https://hospitalsatlas.com/texas/waco/,https://hospitalsatlas.com/stats/
+175,Washington,PA,Pennsylvania,12,https://hospitalsatlas.com/pennsylvania/washington/,https://hospitalsatlas.com/stats/
+176,Alexandria,LA,Louisiana,11,https://hospitalsatlas.com/louisiana/alexandria/,https://hospitalsatlas.com/stats/
+177,Anaheim,CA,California,11,https://hospitalsatlas.com/california/anaheim/,https://hospitalsatlas.com/stats/
+178,Beaumont,TX,Texas,11,https://hospitalsatlas.com/texas/beaumont/,https://hospitalsatlas.com/stats/
+179,Bridgeport,CT,Connecticut,11,https://hospitalsatlas.com/connecticut/bridgeport/,https://hospitalsatlas.com/stats/
+180,Charleston,WV,West Virginia,11,https://hospitalsatlas.com/west-virginia/charleston/,https://hospitalsatlas.com/stats/
+181,Covington,LA,Louisiana,11,https://hospitalsatlas.com/louisiana/covington/,https://hospitalsatlas.com/stats/
+182,Edmond,OK,Oklahoma,11,https://hospitalsatlas.com/oklahoma/edmond/,https://hospitalsatlas.com/stats/
+183,Greenville,NC,North Carolina,11,https://hospitalsatlas.com/north-carolina/greenville/,https://hospitalsatlas.com/stats/
+184,Henderson,NV,Nevada,11,https://hospitalsatlas.com/nevada/henderson/,https://hospitalsatlas.com/stats/
+185,Lafayette,IN,Indiana,11,https://hospitalsatlas.com/indiana/lafayette/,https://hospitalsatlas.com/stats/
+186,Lawton,OK,Oklahoma,11,https://hospitalsatlas.com/oklahoma/lawton/,https://hospitalsatlas.com/stats/
+187,Lincoln,NE,Nebraska,11,https://hospitalsatlas.com/nebraska/lincoln/,https://hospitalsatlas.com/stats/
+188,Metairie,LA,Louisiana,11,https://hospitalsatlas.com/louisiana/metairie/,https://hospitalsatlas.com/stats/
+189,Montgomery,AL,Alabama,11,https://hospitalsatlas.com/alabama/montgomery/,https://hospitalsatlas.com/stats/
+190,New Port Richey,FL,Florida,11,https://hospitalsatlas.com/florida/new-port-richey/,https://hospitalsatlas.com/stats/
+191,Round Rock,TX,Texas,11,https://hospitalsatlas.com/texas/round-rock/,https://hospitalsatlas.com/stats/
+192,Santa Ana,CA,California,11,https://hospitalsatlas.com/california/santa-ana/,https://hospitalsatlas.com/stats/
+193,Savannah,GA,Georgia,11,https://hospitalsatlas.com/georgia/savannah/,https://hospitalsatlas.com/stats/
+194,Springfield,MO,Missouri,11,https://hospitalsatlas.com/missouri/springfield/,https://hospitalsatlas.com/stats/
+195,Syracuse,NY,New York,11,https://hospitalsatlas.com/new-york/syracuse/,https://hospitalsatlas.com/stats/
+196,Wilkes-Barre,PA,Pennsylvania,11,https://hospitalsatlas.com/pennsylvania/wilkes-barre/,https://hospitalsatlas.com/stats/
+197,Bangor,ME,Maine,10,https://hospitalsatlas.com/maine/bangor/,https://hospitalsatlas.com/stats/
+198,Bowling Green,KY,Kentucky,10,https://hospitalsatlas.com/kentucky/bowling-green/,https://hospitalsatlas.com/stats/
+199,Brownsville,TX,Texas,10,https://hospitalsatlas.com/texas/brownsville/,https://hospitalsatlas.com/stats/
+200,Canton,OH,Ohio,10,https://hospitalsatlas.com/ohio/canton/,https://hospitalsatlas.com/stats/
+201,Chula Vista,CA,California,10,https://hospitalsatlas.com/california/chula-vista/,https://hospitalsatlas.com/stats/
+202,Eureka,CA,California,10,https://hospitalsatlas.com/california/eureka/,https://hospitalsatlas.com/stats/
+203,Fort Smith,AR,Arkansas,10,https://hospitalsatlas.com/arkansas/fort-smith/,https://hospitalsatlas.com/stats/
+204,Gulfport,MS,Mississippi,10,https://hospitalsatlas.com/mississippi/gulfport/,https://hospitalsatlas.com/stats/
+205,Harlingen,TX,Texas,10,https://hospitalsatlas.com/texas/harlingen/,https://hospitalsatlas.com/stats/
+206,Humble,TX,Texas,10,https://hospitalsatlas.com/texas/humble/,https://hospitalsatlas.com/stats/
+207,Iowa City,IA,Iowa,10,https://hospitalsatlas.com/iowa/iowa-city/,https://hospitalsatlas.com/stats/
+208,Jersey City,NJ,New Jersey,10,https://hospitalsatlas.com/new-jersey/jersey-city/,https://hospitalsatlas.com/stats/
+209,Johnson City,TN,Tennessee,10,https://hospitalsatlas.com/tennessee/johnson-city/,https://hospitalsatlas.com/stats/
+210,Marietta,GA,Georgia,10,https://hospitalsatlas.com/georgia/marietta/,https://hospitalsatlas.com/stats/
+211,Mishawaka,IN,Indiana,10,https://hospitalsatlas.com/indiana/mishawaka/,https://hospitalsatlas.com/stats/
+212,Monroe,LA,Louisiana,10,https://hospitalsatlas.com/louisiana/monroe/,https://hospitalsatlas.com/stats/
+213,Murray,UT,Utah,10,https://hospitalsatlas.com/utah/murray/,https://hospitalsatlas.com/stats/
+214,North Las Vegas,NV,Nevada,10,https://hospitalsatlas.com/nevada/north-las-vegas/,https://hospitalsatlas.com/stats/
+215,Paterson,NJ,New Jersey,10,https://hospitalsatlas.com/new-jersey/paterson/,https://hospitalsatlas.com/stats/
+216,Pontiac,MI,Michigan,10,https://hospitalsatlas.com/michigan/pontiac/,https://hospitalsatlas.com/stats/
+217,Riverside,CA,California,10,https://hospitalsatlas.com/california/riverside/,https://hospitalsatlas.com/stats/
+218,Royal Oak,MI,Michigan,10,https://hospitalsatlas.com/michigan/royal-oak/,https://hospitalsatlas.com/stats/
+219,San Bernardino,CA,California,10,https://hospitalsatlas.com/california/san-bernardino/,https://hospitalsatlas.com/stats/
+220,Springfield,IL,Illinois,10,https://hospitalsatlas.com/illinois/springfield/,https://hospitalsatlas.com/stats/
+221,St George,UT,Utah,10,https://hospitalsatlas.com/utah/st-george/,https://hospitalsatlas.com/stats/
+222,Tyler,TX,Texas,10,https://hospitalsatlas.com/texas/tyler/,https://hospitalsatlas.com/stats/
+223,Virginia Beach,VA,Virginia,10,https://hospitalsatlas.com/virginia/virginia-beach/,https://hospitalsatlas.com/stats/
+224,Walnut Creek,CA,California,10,https://hospitalsatlas.com/california/walnut-creek/,https://hospitalsatlas.com/stats/
+225,Williamsburg,VA,Virginia,10,https://hospitalsatlas.com/virginia/williamsburg/,https://hospitalsatlas.com/stats/
+226,Wilmington,NC,North Carolina,10,https://hospitalsatlas.com/north-carolina/wilmington/,https://hospitalsatlas.com/stats/
+227,Worcester,MA,Massachusetts,10,https://hospitalsatlas.com/massachusetts/worcester/,https://hospitalsatlas.com/stats/
+228,Asheville,NC,North Carolina,9,https://hospitalsatlas.com/north-carolina/asheville/,https://hospitalsatlas.com/stats/
+229,Boca Raton,FL,Florida,9,https://hospitalsatlas.com/florida/boca-raton/,https://hospitalsatlas.com/stats/
+230,Camden,NJ,New Jersey,9,https://hospitalsatlas.com/new-jersey/camden/,https://hospitalsatlas.com/stats/
+231,Cary,NC,North Carolina,9,https://hospitalsatlas.com/north-carolina/cary/,https://hospitalsatlas.com/stats/
+232,Clearwater,FL,Florida,9,https://hospitalsatlas.com/florida/clearwater/,https://hospitalsatlas.com/stats/
+233,Cumming,GA,Georgia,9,https://hospitalsatlas.com/georgia/cumming/,https://hospitalsatlas.com/stats/
+234,Daytona Beach,FL,Florida,9,https://hospitalsatlas.com/florida/daytona-beach/,https://hospitalsatlas.com/stats/
+235,Delray Beach,FL,Florida,9,https://hospitalsatlas.com/florida/delray-beach/,https://hospitalsatlas.com/stats/
+236,Eau Claire,WI,Wisconsin,9,https://hospitalsatlas.com/wisconsin/eau-claire/,https://hospitalsatlas.com/stats/
+237,Everett,WA,Washington,9,https://hospitalsatlas.com/washington/everett/,https://hospitalsatlas.com/stats/
+238,Falls Church,VA,Virginia,9,https://hospitalsatlas.com/virginia/falls-church/,https://hospitalsatlas.com/stats/
+239,Frisco,TX,Texas,9,https://hospitalsatlas.com/texas/frisco/,https://hospitalsatlas.com/stats/
+240,Grand Junction,CO,Colorado,9,https://hospitalsatlas.com/colorado/grand-junction/,https://hospitalsatlas.com/stats/
+241,Irvine,CA,California,9,https://hospitalsatlas.com/california/irvine/,https://hospitalsatlas.com/stats/
+242,Kenosha,WI,Wisconsin,9,https://hospitalsatlas.com/wisconsin/kenosha/,https://hospitalsatlas.com/stats/
+243,Littleton,CO,Colorado,9,https://hospitalsatlas.com/colorado/littleton/,https://hospitalsatlas.com/stats/
+244,Middletown,CT,Connecticut,9,https://hospitalsatlas.com/connecticut/middletown/,https://hospitalsatlas.com/stats/
+245,Midland,TX,Texas,9,https://hospitalsatlas.com/texas/midland/,https://hospitalsatlas.com/stats/
+246,Naperville,IL,Illinois,9,https://hospitalsatlas.com/illinois/naperville/,https://hospitalsatlas.com/stats/
+247,New Brunswick,NJ,New Jersey,9,https://hospitalsatlas.com/new-jersey/new-brunswick/,https://hospitalsatlas.com/stats/
+248,Norfolk,VA,Virginia,9,https://hospitalsatlas.com/virginia/norfolk/,https://hospitalsatlas.com/stats/
+249,Owensboro,KY,Kentucky,9,https://hospitalsatlas.com/kentucky/owensboro/,https://hospitalsatlas.com/stats/
+250,Pembroke Pines,FL,Florida,9,https://hospitalsatlas.com/florida/pembroke-pines/,https://hospitalsatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,39714,31290831,126.92,55.3,0.1,https://thechurchesatlas.com/stats/
+CA,California,29624,39431263,75.13,60.9,0.2,https://thechurchesatlas.com/stats/
+FL,Florida,25559,23372215,109.36,56.1,0.1,https://thechurchesatlas.com/stats/
+NC,North Carolina,24187,11046024,218.97,52.1,0.1,https://thechurchesatlas.com/stats/
+GA,Georgia,21691,11180878,194.0,50.2,0.1,https://thechurchesatlas.com/stats/
+OH,Ohio,16706,11883304,140.58,60.8,0.1,https://thechurchesatlas.com/stats/
+TN,Tennessee,16248,7227750,224.8,51.3,0.1,https://thechurchesatlas.com/stats/
+PA,Pennsylvania,16185,13078751,123.75,64.6,0.1,https://thechurchesatlas.com/stats/
+NY,New York,16095,19867248,81.01,59.2,0.1,https://thechurchesatlas.com/stats/
+AL,Alabama,14922,5157699,289.32,44.3,0.1,https://thechurchesatlas.com/stats/
+VA,Virginia,14525,8811195,164.85,58.2,0.1,https://thechurchesatlas.com/stats/
+IL,Illinois,14503,12710158,114.11,61.6,0.1,https://thechurchesatlas.com/stats/
+SC,South Carolina,12705,5478831,231.89,50.6,0.1,https://thechurchesatlas.com/stats/
+MI,Michigan,12120,10140459,119.52,66.1,0.1,https://thechurchesatlas.com/stats/
+IN,Indiana,10989,6924275,158.7,61.4,0.1,https://thechurchesatlas.com/stats/
+MO,Missouri,10300,6245466,164.92,58.5,0.2,https://thechurchesatlas.com/stats/
+MS,Mississippi,9989,2943045,339.41,39.6,0.1,https://thechurchesatlas.com/stats/
+KY,Kentucky,9869,4588372,215.09,47.1,0.0,https://thechurchesatlas.com/stats/
+LA,Louisiana,9549,4597740,207.69,47.6,0.1,https://thechurchesatlas.com/stats/
+AR,Arkansas,8630,3088354,279.44,45.7,0.1,https://thechurchesatlas.com/stats/
+MD,Maryland,8559,6263220,136.65,59.7,0.1,https://thechurchesatlas.com/stats/
+OK,Oklahoma,8120,4095393,198.27,55.7,0.1,https://thechurchesatlas.com/stats/
+NJ,New Jersey,7799,9500851,82.09,60.6,0.1,https://thechurchesatlas.com/stats/
+WA,Washington,6582,7958180,82.71,73.8,0.2,https://thechurchesatlas.com/stats/
+WI,Wisconsin,6049,5960975,101.48,71.2,0.2,https://thechurchesatlas.com/stats/
+MN,Minnesota,5996,5793151,103.5,72.7,0.2,https://thechurchesatlas.com/stats/
+AZ,Arizona,5462,7582384,72.04,64.9,0.2,https://thechurchesatlas.com/stats/
+MA,Massachusetts,5107,7136171,71.56,63.8,0.2,https://thechurchesatlas.com/stats/
+IA,Iowa,4917,3241488,151.69,69.1,0.1,https://thechurchesatlas.com/stats/
+KS,Kansas,4905,2970606,165.12,64.1,0.2,https://thechurchesatlas.com/stats/
+CO,Colorado,4816,5957493,80.84,70.2,0.2,https://thechurchesatlas.com/stats/
+WV,West Virginia,4139,1769979,233.84,45.7,0.1,https://thechurchesatlas.com/stats/
+OR,Oregon,3981,4272371,93.18,72.1,0.3,https://thechurchesatlas.com/stats/
+CT,Connecticut,3295,3675069,89.66,62.2,0.2,https://thechurchesatlas.com/stats/
+UT,Utah,3141,3503613,89.65,78.5,0.8,https://thechurchesatlas.com/stats/
+NE,Nebraska,2651,2005465,132.19,64.7,0.1,https://thechurchesatlas.com/stats/
+NM,New Mexico,2293,2130256,107.64,57.7,0.3,https://thechurchesatlas.com/stats/
+ID,Idaho,1963,2001619,98.07,75.3,0.6,https://thechurchesatlas.com/stats/
+NV,Nevada,1879,3267467,57.51,60.2,0.2,https://thechurchesatlas.com/stats/
+ME,Maine,1653,1405012,117.65,63.7,0.3,https://thechurchesatlas.com/stats/
+MT,Montana,1516,1137233,133.31,69.4,0.3,https://thechurchesatlas.com/stats/
+SD,South Dakota,1476,924669,159.62,69.0,0.1,https://thechurchesatlas.com/stats/
+DE,Delaware,1366,1051917,129.86,58.6,0.1,https://thechurchesatlas.com/stats/
+HI,Hawaii,1265,1446146,87.47,69.3,0.1,https://thechurchesatlas.com/stats/
+NH,New Hampshire,1149,1409032,81.55,71.9,0.2,https://thechurchesatlas.com/stats/
+ND,North Dakota,1083,796568,135.96,66.9,0.2,https://thechurchesatlas.com/stats/
+AK,Alaska,933,740133,126.06,68.4,0.1,https://thechurchesatlas.com/stats/
+DC,District of Columbia,875,702250,124.6,65.4,0.1,https://thechurchesatlas.com/stats/
+RI,Rhode Island,874,1112308,78.58,58.7,0.1,https://thechurchesatlas.com/stats/
+WY,Wyoming,832,587618,141.59,72.8,0.5,https://thechurchesatlas.com/stats/
+VT,Vermont,688,648493,106.09,69.8,0.3,https://thechurchesatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,432,19867248,2.17,48.4,8.6,https://mosquesatlas.com/stats/
+CA,California,366,39431263,0.93,62.8,10.9,https://mosquesatlas.com/stats/
+TX,Texas,287,31290831,0.92,65.9,10.5,https://mosquesatlas.com/stats/
+FL,Florida,177,23372215,0.76,54.2,8.5,https://mosquesatlas.com/stats/
+NJ,New Jersey,156,9500851,1.64,65.4,12.8,https://mosquesatlas.com/stats/
+PA,Pennsylvania,150,13078751,1.15,57.3,8.0,https://mosquesatlas.com/stats/
+IL,Illinois,149,12710158,1.17,67.1,6.0,https://mosquesatlas.com/stats/
+MI,Michigan,125,10140459,1.23,59.2,13.6,https://mosquesatlas.com/stats/
+GA,Georgia,109,11180878,0.97,58.7,11.9,https://mosquesatlas.com/stats/
+VA,Virginia,93,8811195,1.06,69.9,8.6,https://mosquesatlas.com/stats/
+OH,Ohio,88,11883304,0.74,58.0,14.8,https://mosquesatlas.com/stats/
+MD,Maryland,87,6263220,1.39,59.8,10.3,https://mosquesatlas.com/stats/
+MN,Minnesota,80,5793151,1.38,51.2,7.5,https://mosquesatlas.com/stats/
+NC,North Carolina,79,11046024,0.72,64.6,12.7,https://mosquesatlas.com/stats/
+MA,Massachusetts,68,7136171,0.95,76.5,11.8,https://mosquesatlas.com/stats/
+WA,Washington,66,7958180,0.83,63.6,12.1,https://mosquesatlas.com/stats/
+MO,Missouri,54,6245466,0.86,70.4,5.6,https://mosquesatlas.com/stats/
+CT,Connecticut,50,3675069,1.36,62.0,10.0,https://mosquesatlas.com/stats/
+IN,Indiana,38,6924275,0.55,65.8,7.9,https://mosquesatlas.com/stats/
+TN,Tennessee,38,7227750,0.53,50.0,2.6,https://mosquesatlas.com/stats/
+AZ,Arizona,36,7582384,0.47,72.2,13.9,https://mosquesatlas.com/stats/
+KY,Kentucky,33,4588372,0.72,54.5,6.1,https://mosquesatlas.com/stats/
+WI,Wisconsin,32,5960975,0.54,59.4,9.4,https://mosquesatlas.com/stats/
+LA,Louisiana,30,4597740,0.65,36.7,3.3,https://mosquesatlas.com/stats/
+CO,Colorado,28,5957493,0.47,67.9,14.3,https://mosquesatlas.com/stats/
+AL,Alabama,27,5157699,0.52,70.4,3.7,https://mosquesatlas.com/stats/
+IA,Iowa,24,3241488,0.74,54.2,12.5,https://mosquesatlas.com/stats/
+SC,South Carolina,21,5478831,0.38,71.4,19.0,https://mosquesatlas.com/stats/
+OR,Oregon,20,4272371,0.47,55.0,15.0,https://mosquesatlas.com/stats/
+DE,Delaware,15,1051917,1.43,66.7,6.7,https://mosquesatlas.com/stats/
+KS,Kansas,14,2970606,0.47,92.9,7.1,https://mosquesatlas.com/stats/
+MS,Mississippi,14,2943045,0.48,42.9,0.0,https://mosquesatlas.com/stats/
+NE,Nebraska,12,2005465,0.6,41.7,25.0,https://mosquesatlas.com/stats/
+UT,Utah,12,3503613,0.34,83.3,0.0,https://mosquesatlas.com/stats/
+AR,Arkansas,11,3088354,0.36,63.6,9.1,https://mosquesatlas.com/stats/
+DC,District of Columbia,11,702250,1.57,72.7,27.3,https://mosquesatlas.com/stats/
+NM,New Mexico,11,2130256,0.52,36.4,18.2,https://mosquesatlas.com/stats/
+OK,Oklahoma,10,4095393,0.24,70.0,10.0,https://mosquesatlas.com/stats/
+NV,Nevada,9,3267467,0.28,77.8,44.4,https://mosquesatlas.com/stats/
+ME,Maine,8,1405012,0.57,50.0,0.0,https://mosquesatlas.com/stats/
+ID,Idaho,7,2001619,0.35,28.6,0.0,https://mosquesatlas.com/stats/
+RI,Rhode Island,7,1112308,0.63,57.1,0.0,https://mosquesatlas.com/stats/
+NH,New Hampshire,6,1409032,0.43,83.3,0.0,https://mosquesatlas.com/stats/
+HI,Hawaii,5,1446146,0.35,80.0,20.0,https://mosquesatlas.com/stats/
+ND,North Dakota,5,796568,0.63,60.0,20.0,https://mosquesatlas.com/stats/
+WV,West Virginia,5,1769979,0.28,40.0,20.0,https://mosquesatlas.com/stats/
+MT,Montana,4,1137233,0.35,25.0,0.0,https://mosquesatlas.com/stats/
+SD,South Dakota,4,924669,0.43,75.0,0.0,https://mosquesatlas.com/stats/
+VT,Vermont,4,648493,0.62,50.0,25.0,https://mosquesatlas.com/stats/
+WY,Wyoming,4,587618,0.68,25.0,0.0,https://mosquesatlas.com/stats/
+AK,Alaska,2,740133,0.27,50.0,0.0,https://mosquesatlas.com/stats/

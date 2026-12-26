@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,582,https://massagespaatlas.com/texas/houston/,https://massagespaatlas.com/stats/
+2,New York,NY,New York,549,https://massagespaatlas.com/new-york/new-york/,https://massagespaatlas.com/stats/
+3,Portland,OR,Oregon,493,https://massagespaatlas.com/oregon/portland/,https://massagespaatlas.com/stats/
+4,San Diego,CA,California,460,https://massagespaatlas.com/california/san-diego/,https://massagespaatlas.com/stats/
+5,Seattle,WA,Washington,428,https://massagespaatlas.com/washington/seattle/,https://massagespaatlas.com/stats/
+6,Austin,TX,Texas,392,https://massagespaatlas.com/texas/austin/,https://massagespaatlas.com/stats/
+7,Denver,CO,Colorado,379,https://massagespaatlas.com/colorado/denver/,https://massagespaatlas.com/stats/
+8,Chicago,IL,Illinois,344,https://massagespaatlas.com/illinois/chicago/,https://massagespaatlas.com/stats/
+9,Los Angeles,CA,California,322,https://massagespaatlas.com/california/los-angeles/,https://massagespaatlas.com/stats/
+10,Las Vegas,NV,Nevada,319,https://massagespaatlas.com/nevada/las-vegas/,https://massagespaatlas.com/stats/
+11,Colorado Springs,CO,Colorado,297,https://massagespaatlas.com/colorado/colorado-springs/,https://massagespaatlas.com/stats/
+12,San Antonio,TX,Texas,270,https://massagespaatlas.com/texas/san-antonio/,https://massagespaatlas.com/stats/
+13,Dallas,TX,Texas,263,https://massagespaatlas.com/texas/dallas/,https://massagespaatlas.com/stats/
+14,Charlotte,NC,North Carolina,238,https://massagespaatlas.com/north-carolina/charlotte/,https://massagespaatlas.com/stats/
+15,Tampa,FL,Florida,228,https://massagespaatlas.com/florida/tampa/,https://massagespaatlas.com/stats/
+16,San Francisco,CA,California,225,https://massagespaatlas.com/california/san-francisco/,https://massagespaatlas.com/stats/
+17,Tucson,AZ,Arizona,214,https://massagespaatlas.com/arizona/tucson/,https://massagespaatlas.com/stats/
+18,Albuquerque,NM,New Mexico,212,https://massagespaatlas.com/new-mexico/albuquerque/,https://massagespaatlas.com/stats/
+19,Atlanta,GA,Georgia,211,https://massagespaatlas.com/georgia/atlanta/,https://massagespaatlas.com/stats/
+20,Miami,FL,Florida,211,https://massagespaatlas.com/florida/miami/,https://massagespaatlas.com/stats/
+21,Scottsdale,AZ,Arizona,201,https://massagespaatlas.com/arizona/scottsdale/,https://massagespaatlas.com/stats/
+22,Jacksonville,FL,Florida,199,https://massagespaatlas.com/florida/jacksonville/,https://massagespaatlas.com/stats/
+23,Phoenix,AZ,Arizona,198,https://massagespaatlas.com/arizona/phoenix/,https://massagespaatlas.com/stats/
+24,Honolulu,HI,Hawaii,197,https://massagespaatlas.com/hawaii/honolulu/,https://massagespaatlas.com/stats/
+25,Indianapolis,IN,Indiana,196,https://massagespaatlas.com/indiana/indianapolis/,https://massagespaatlas.com/stats/
+26,Orlando,FL,Florida,189,https://massagespaatlas.com/florida/orlando/,https://massagespaatlas.com/stats/
+27,Minneapolis,MN,Minnesota,187,https://massagespaatlas.com/minnesota/minneapolis/,https://massagespaatlas.com/stats/
+28,Raleigh,NC,North Carolina,180,https://massagespaatlas.com/north-carolina/raleigh/,https://massagespaatlas.com/stats/
+29,Columbus,OH,Ohio,179,https://massagespaatlas.com/ohio/columbus/,https://massagespaatlas.com/stats/
+30,Sacramento,CA,California,171,https://massagespaatlas.com/california/sacramento/,https://massagespaatlas.com/stats/
+31,Sarasota,FL,Florida,170,https://massagespaatlas.com/florida/sarasota/,https://massagespaatlas.com/stats/
+32,Virginia Beach,VA,Virginia,166,https://massagespaatlas.com/virginia/virginia-beach/,https://massagespaatlas.com/stats/
+33,Vancouver,WA,Washington,165,https://massagespaatlas.com/washington/vancouver/,https://massagespaatlas.com/stats/
+34,Philadelphia,PA,Pennsylvania,156,https://massagespaatlas.com/pennsylvania/philadelphia/,https://massagespaatlas.com/stats/
+35,Mesa,AZ,Arizona,147,https://massagespaatlas.com/arizona/mesa/,https://massagespaatlas.com/stats/
+36,Boulder,CO,Colorado,146,https://massagespaatlas.com/colorado/boulder/,https://massagespaatlas.com/stats/
+37,Oklahoma City,OK,Oklahoma,145,https://massagespaatlas.com/oklahoma/oklahoma-city/,https://massagespaatlas.com/stats/
+38,Omaha,NE,Nebraska,144,https://massagespaatlas.com/nebraska/omaha/,https://massagespaatlas.com/stats/
+39,Asheville,NC,North Carolina,138,https://massagespaatlas.com/north-carolina/asheville/,https://massagespaatlas.com/stats/
+40,Louisville,KY,Kentucky,137,https://massagespaatlas.com/kentucky/louisville/,https://massagespaatlas.com/stats/
+41,Fort Collins,CO,Colorado,133,https://massagespaatlas.com/colorado/fort-collins/,https://massagespaatlas.com/stats/
+42,Boise,ID,Idaho,131,https://massagespaatlas.com/idaho/boise/,https://massagespaatlas.com/stats/
+43,Fort Worth,TX,Texas,130,https://massagespaatlas.com/texas/fort-worth/,https://massagespaatlas.com/stats/
+44,Salt Lake City,UT,Utah,130,https://massagespaatlas.com/utah/salt-lake-city/,https://massagespaatlas.com/stats/
+45,San Jose,CA,California,125,https://massagespaatlas.com/california/san-jose/,https://massagespaatlas.com/stats/
+46,Kansas City,MO,Missouri,124,https://massagespaatlas.com/missouri/kansas-city/,https://massagespaatlas.com/stats/
+47,Oakland,CA,California,123,https://massagespaatlas.com/california/oakland/,https://massagespaatlas.com/stats/
+48,Spokane,WA,Washington,122,https://massagespaatlas.com/washington/spokane/,https://massagespaatlas.com/stats/
+49,Brooklyn,NY,New York,121,https://massagespaatlas.com/new-york/brooklyn/,https://massagespaatlas.com/stats/
+50,Tulsa,OK,Oklahoma,119,https://massagespaatlas.com/oklahoma/tulsa/,https://massagespaatlas.com/stats/
+51,Madison,WI,Wisconsin,117,https://massagespaatlas.com/wisconsin/madison/,https://massagespaatlas.com/stats/
+52,Reno,NV,Nevada,117,https://massagespaatlas.com/nevada/reno/,https://massagespaatlas.com/stats/
+53,Plano,TX,Texas,114,https://massagespaatlas.com/texas/plano/,https://massagespaatlas.com/stats/
+54,Cincinnati,OH,Ohio,111,https://massagespaatlas.com/ohio/cincinnati/,https://massagespaatlas.com/stats/
+55,Naples,FL,Florida,110,https://massagespaatlas.com/florida/naples/,https://massagespaatlas.com/stats/
+56,Nashville,TN,Tennessee,110,https://massagespaatlas.com/tennessee/nashville/,https://massagespaatlas.com/stats/
+57,Tacoma,WA,Washington,110,https://massagespaatlas.com/washington/tacoma/,https://massagespaatlas.com/stats/
+58,Richmond,VA,Virginia,108,https://massagespaatlas.com/virginia/richmond/,https://massagespaatlas.com/stats/
+59,Wichita,KS,Kansas,108,https://massagespaatlas.com/kansas/wichita/,https://massagespaatlas.com/stats/
+60,St Petersburg,FL,Florida,107,https://massagespaatlas.com/florida/st-petersburg/,https://massagespaatlas.com/stats/
+61,Fort Myers,FL,Florida,105,https://massagespaatlas.com/florida/fort-myers/,https://massagespaatlas.com/stats/
+62,Lakewood,CO,Colorado,103,https://massagespaatlas.com/colorado/lakewood/,https://massagespaatlas.com/stats/
+63,Greenville,SC,South Carolina,101,https://massagespaatlas.com/south-carolina/greenville/,https://massagespaatlas.com/stats/
+64,Knoxville,TN,Tennessee,101,https://massagespaatlas.com/tennessee/knoxville/,https://massagespaatlas.com/stats/
+65,Bend,OR,Oregon,100,https://massagespaatlas.com/oregon/bend/,https://massagespaatlas.com/stats/
+66,Boston,MA,Massachusetts,99,https://massagespaatlas.com/massachusetts/boston/,https://massagespaatlas.com/stats/
+67,Eugene,OR,Oregon,99,https://massagespaatlas.com/oregon/eugene/,https://massagespaatlas.com/stats/
+68,Baton Rouge,LA,Louisiana,97,https://massagespaatlas.com/louisiana/baton-rouge/,https://massagespaatlas.com/stats/
+69,Springfield,MO,Missouri,97,https://massagespaatlas.com/missouri/springfield/,https://massagespaatlas.com/stats/
+70,El Paso,TX,Texas,95,https://massagespaatlas.com/texas/el-paso/,https://massagespaatlas.com/stats/
+71,Pittsburgh,PA,Pennsylvania,95,https://massagespaatlas.com/pennsylvania/pittsburgh/,https://massagespaatlas.com/stats/
+72,Bellingham,WA,Washington,92,https://massagespaatlas.com/washington/bellingham/,https://massagespaatlas.com/stats/
+73,Fresno,CA,California,92,https://massagespaatlas.com/california/fresno/,https://massagespaatlas.com/stats/
+74,Alexandria,VA,Virginia,91,https://massagespaatlas.com/virginia/alexandria/,https://massagespaatlas.com/stats/
+75,Fort Lauderdale,FL,Florida,91,https://massagespaatlas.com/florida/fort-lauderdale/,https://massagespaatlas.com/stats/
+76,Columbia,SC,South Carolina,90,https://massagespaatlas.com/south-carolina/columbia/,https://massagespaatlas.com/stats/
+77,Grand Rapids,MI,Michigan,90,https://massagespaatlas.com/michigan/grand-rapids/,https://massagespaatlas.com/stats/
+78,Rochester,NY,New York,89,https://massagespaatlas.com/new-york/rochester/,https://massagespaatlas.com/stats/
+79,Chandler,AZ,Arizona,86,https://massagespaatlas.com/arizona/chandler/,https://massagespaatlas.com/stats/
+80,Lexington,KY,Kentucky,86,https://massagespaatlas.com/kentucky/lexington/,https://massagespaatlas.com/stats/
+81,Overland Park,KS,Kansas,83,https://massagespaatlas.com/kansas/overland-park/,https://massagespaatlas.com/stats/
+82,Marietta,GA,Georgia,82,https://massagespaatlas.com/georgia/marietta/,https://massagespaatlas.com/stats/
+83,Pensacola,FL,Florida,82,https://massagespaatlas.com/florida/pensacola/,https://massagespaatlas.com/stats/
+84,Washington,DC,District of Columbia,82,https://massagespaatlas.com/district-of-columbia/washington/,https://massagespaatlas.com/stats/
+85,Durham,NC,North Carolina,81,https://massagespaatlas.com/north-carolina/durham/,https://massagespaatlas.com/stats/
+86,Gainesville,FL,Florida,81,https://massagespaatlas.com/florida/gainesville/,https://massagespaatlas.com/stats/
+87,Littleton,CO,Colorado,81,https://massagespaatlas.com/colorado/littleton/,https://massagespaatlas.com/stats/
+88,Beaverton,OR,Oregon,80,https://massagespaatlas.com/oregon/beaverton/,https://massagespaatlas.com/stats/
+89,Bellevue,WA,Washington,79,https://massagespaatlas.com/washington/bellevue/,https://massagespaatlas.com/stats/
+90,Clearwater,FL,Florida,79,https://massagespaatlas.com/florida/clearwater/,https://massagespaatlas.com/stats/
+91,Lincoln,NE,Nebraska,79,https://massagespaatlas.com/nebraska/lincoln/,https://massagespaatlas.com/stats/
+92,Spring,TX,Texas,79,https://massagespaatlas.com/texas/spring/,https://massagespaatlas.com/stats/
+93,Aurora,CO,Colorado,77,https://massagespaatlas.com/colorado/aurora/,https://massagespaatlas.com/stats/
+94,Greensboro,NC,North Carolina,77,https://massagespaatlas.com/north-carolina/greensboro/,https://massagespaatlas.com/stats/
+95,Wilmington,NC,North Carolina,77,https://massagespaatlas.com/north-carolina/wilmington/,https://massagespaatlas.com/stats/
+96,Cary,NC,North Carolina,76,https://massagespaatlas.com/north-carolina/cary/,https://massagespaatlas.com/stats/
+97,Roswell,GA,Georgia,76,https://massagespaatlas.com/georgia/roswell/,https://massagespaatlas.com/stats/
+98,Winter Park,FL,Florida,76,https://massagespaatlas.com/florida/winter-park/,https://massagespaatlas.com/stats/
+99,Everett,WA,Washington,74,https://massagespaatlas.com/washington/everett/,https://massagespaatlas.com/stats/
+100,Salem,OR,Oregon,74,https://massagespaatlas.com/oregon/salem/,https://massagespaatlas.com/stats/
+101,Tallahassee,FL,Florida,73,https://massagespaatlas.com/florida/tallahassee/,https://massagespaatlas.com/stats/
+102,Anchorage,AK,Alaska,72,https://massagespaatlas.com/alaska/anchorage/,https://massagespaatlas.com/stats/
+103,Charleston,SC,South Carolina,72,https://massagespaatlas.com/south-carolina/charleston/,https://massagespaatlas.com/stats/
+104,Fargo,ND,North Dakota,72,https://massagespaatlas.com/north-dakota/fargo/,https://massagespaatlas.com/stats/
+105,Ocala,FL,Florida,72,https://massagespaatlas.com/florida/ocala/,https://massagespaatlas.com/stats/
+106,Sioux Falls,SD,South Dakota,71,https://massagespaatlas.com/south-dakota/sioux-falls/,https://massagespaatlas.com/stats/
+107,Tempe,AZ,Arizona,71,https://massagespaatlas.com/arizona/tempe/,https://massagespaatlas.com/stats/
+108,Winston-Salem,NC,North Carolina,71,https://massagespaatlas.com/north-carolina/winston-salem/,https://massagespaatlas.com/stats/
+109,Ann Arbor,MI,Michigan,70,https://massagespaatlas.com/michigan/ann-arbor/,https://massagespaatlas.com/stats/
+110,Appleton,WI,Wisconsin,70,https://massagespaatlas.com/wisconsin/appleton/,https://massagespaatlas.com/stats/
+111,Chattanooga,TN,Tennessee,70,https://massagespaatlas.com/tennessee/chattanooga/,https://massagespaatlas.com/stats/
+112,Longmont,CO,Colorado,70,https://massagespaatlas.com/colorado/longmont/,https://massagespaatlas.com/stats/
+113,New Orleans,LA,Louisiana,70,https://massagespaatlas.com/louisiana/new-orleans/,https://massagespaatlas.com/stats/
+114,Olympia,WA,Washington,69,https://massagespaatlas.com/washington/olympia/,https://massagespaatlas.com/stats/
+115,Baltimore,MD,Maryland,68,https://massagespaatlas.com/maryland/baltimore/,https://massagespaatlas.com/stats/
+116,Milwaukee,WI,Wisconsin,68,https://massagespaatlas.com/wisconsin/milwaukee/,https://massagespaatlas.com/stats/
+117,Frisco,TX,Texas,67,https://massagespaatlas.com/texas/frisco/,https://massagespaatlas.com/stats/
+118,Huntsville,AL,Alabama,67,https://massagespaatlas.com/alabama/huntsville/,https://massagespaatlas.com/stats/
+119,Melbourne,FL,Florida,67,https://massagespaatlas.com/florida/melbourne/,https://massagespaatlas.com/stats/
+120,Roseville,CA,California,67,https://massagespaatlas.com/california/roseville/,https://massagespaatlas.com/stats/
+121,Bakersfield,CA,California,66,https://massagespaatlas.com/california/bakersfield/,https://massagespaatlas.com/stats/
+122,Puyallup,WA,Washington,66,https://massagespaatlas.com/washington/puyallup/,https://massagespaatlas.com/stats/
+123,Katy,TX,Texas,65,https://massagespaatlas.com/texas/katy/,https://massagespaatlas.com/stats/
+124,Naperville,IL,Illinois,65,https://massagespaatlas.com/illinois/naperville/,https://massagespaatlas.com/stats/
+125,Santa Rosa,CA,California,65,https://massagespaatlas.com/california/santa-rosa/,https://massagespaatlas.com/stats/
+126,Arlington,TX,Texas,64,https://massagespaatlas.com/texas/arlington/,https://massagespaatlas.com/stats/
+127,Bozeman,MT,Montana,64,https://massagespaatlas.com/montana/bozeman/,https://massagespaatlas.com/stats/
+128,Fort Wayne,IN,Indiana,64,https://massagespaatlas.com/indiana/fort-wayne/,https://massagespaatlas.com/stats/
+129,Grand Junction,CO,Colorado,63,https://massagespaatlas.com/colorado/grand-junction/,https://massagespaatlas.com/stats/
+130,Boca Raton,FL,Florida,62,https://massagespaatlas.com/florida/boca-raton/,https://massagespaatlas.com/stats/
+131,Centennial,CO,Colorado,62,https://massagespaatlas.com/colorado/centennial/,https://massagespaatlas.com/stats/
+132,Gilbert,AZ,Arizona,62,https://massagespaatlas.com/arizona/gilbert/,https://massagespaatlas.com/stats/
+133,Memphis,TN,Tennessee,62,https://massagespaatlas.com/tennessee/memphis/,https://massagespaatlas.com/stats/
+134,Amarillo,TX,Texas,61,https://massagespaatlas.com/texas/amarillo/,https://massagespaatlas.com/stats/
+135,Dayton,OH,Ohio,61,https://massagespaatlas.com/ohio/dayton/,https://massagespaatlas.com/stats/
+136,Glendale,AZ,Arizona,61,https://massagespaatlas.com/arizona/glendale/,https://massagespaatlas.com/stats/
+137,St Louis,MO,Missouri,61,https://massagespaatlas.com/missouri/st-louis/,https://massagespaatlas.com/stats/
+138,Arvada,CO,Colorado,60,https://massagespaatlas.com/colorado/arvada/,https://massagespaatlas.com/stats/
+139,McKinney,TX,Texas,60,https://massagespaatlas.com/texas/mckinney/,https://massagespaatlas.com/stats/
+140,Missoula,MT,Montana,60,https://massagespaatlas.com/montana/missoula/,https://massagespaatlas.com/stats/
+141,Myrtle Beach,SC,South Carolina,60,https://massagespaatlas.com/south-carolina/myrtle-beach/,https://massagespaatlas.com/stats/
+142,Chico,CA,California,59,https://massagespaatlas.com/california/chico/,https://massagespaatlas.com/stats/
+143,Torrance,CA,California,59,https://massagespaatlas.com/california/torrance/,https://massagespaatlas.com/stats/
+144,Billings,MT,Montana,58,https://massagespaatlas.com/montana/billings/,https://massagespaatlas.com/stats/
+145,Decatur,GA,Georgia,58,https://massagespaatlas.com/georgia/decatur/,https://massagespaatlas.com/stats/
+146,Long Beach,CA,California,58,https://massagespaatlas.com/california/long-beach/,https://massagespaatlas.com/stats/
+147,Westminster,CO,Colorado,58,https://massagespaatlas.com/colorado/westminster/,https://massagespaatlas.com/stats/
+148,Kissimmee,FL,Florida,57,https://massagespaatlas.com/florida/kissimmee/,https://massagespaatlas.com/stats/
+149,Orem,UT,Utah,57,https://massagespaatlas.com/utah/orem/,https://massagespaatlas.com/stats/
+150,Birmingham,AL,Alabama,56,https://massagespaatlas.com/alabama/birmingham/,https://massagespaatlas.com/stats/
+151,Cape Coral,FL,Florida,56,https://massagespaatlas.com/florida/cape-coral/,https://massagespaatlas.com/stats/
+152,Flushing,NY,New York,56,https://massagespaatlas.com/new-york/flushing/,https://massagespaatlas.com/stats/
+153,Bradenton,FL,Florida,55,https://massagespaatlas.com/florida/bradenton/,https://massagespaatlas.com/stats/
+154,Loveland,CO,Colorado,55,https://massagespaatlas.com/colorado/loveland/,https://massagespaatlas.com/stats/
+155,Metairie,LA,Louisiana,55,https://massagespaatlas.com/louisiana/metairie/,https://massagespaatlas.com/stats/
+156,Rapid City,SD,South Dakota,55,https://massagespaatlas.com/south-dakota/rapid-city/,https://massagespaatlas.com/stats/
+157,Cedar Rapids,IA,Iowa,54,https://massagespaatlas.com/iowa/cedar-rapids/,https://massagespaatlas.com/stats/
+158,Fredericksburg,VA,Virginia,54,https://massagespaatlas.com/virginia/fredericksburg/,https://massagespaatlas.com/stats/
+159,Saint Louis,MO,Missouri,54,https://massagespaatlas.com/missouri/saint-louis/,https://massagespaatlas.com/stats/
+160,Des Moines,IA,Iowa,53,https://massagespaatlas.com/iowa/des-moines/,https://massagespaatlas.com/stats/
+161,Modesto,CA,California,53,https://massagespaatlas.com/california/modesto/,https://massagespaatlas.com/stats/
+162,Vienna,VA,Virginia,53,https://massagespaatlas.com/virginia/vienna/,https://massagespaatlas.com/stats/
+163,Wheat Ridge,CO,Colorado,53,https://massagespaatlas.com/colorado/wheat-ridge/,https://massagespaatlas.com/stats/
+164,Brandon,FL,Florida,52,https://massagespaatlas.com/florida/brandon/,https://massagespaatlas.com/stats/
+165,Columbia,MO,Missouri,52,https://massagespaatlas.com/missouri/columbia/,https://massagespaatlas.com/stats/
+166,Greeley,CO,Colorado,52,https://massagespaatlas.com/colorado/greeley/,https://massagespaatlas.com/stats/
+167,Portland,ME,Maine,52,https://massagespaatlas.com/maine/portland/,https://massagespaatlas.com/stats/
+168,Roanoke,VA,Virginia,52,https://massagespaatlas.com/virginia/roanoke/,https://massagespaatlas.com/stats/
+169,Round Rock,TX,Texas,52,https://massagespaatlas.com/texas/round-rock/,https://massagespaatlas.com/stats/
+170,Southfield,MI,Michigan,52,https://massagespaatlas.com/michigan/southfield/,https://massagespaatlas.com/stats/
+171,West Palm Beach,FL,Florida,52,https://massagespaatlas.com/florida/west-palm-beach/,https://massagespaatlas.com/stats/
+172,Kennewick,WA,Washington,51,https://massagespaatlas.com/washington/kennewick/,https://massagespaatlas.com/stats/
+173,Little Rock,AR,Arkansas,51,https://massagespaatlas.com/arkansas/little-rock/,https://massagespaatlas.com/stats/
+174,Murfreesboro,TN,Tennessee,51,https://massagespaatlas.com/tennessee/murfreesboro/,https://massagespaatlas.com/stats/
+175,Henderson,NV,Nevada,50,https://massagespaatlas.com/nevada/henderson/,https://massagespaatlas.com/stats/
+176,Lafayette,LA,Louisiana,50,https://massagespaatlas.com/louisiana/lafayette/,https://massagespaatlas.com/stats/
+177,Lubbock,TX,Texas,50,https://massagespaatlas.com/texas/lubbock/,https://massagespaatlas.com/stats/
+178,Santa Fe,NM,New Mexico,50,https://massagespaatlas.com/new-mexico/santa-fe/,https://massagespaatlas.com/stats/
+179,Wilmington,DE,Delaware,50,https://massagespaatlas.com/delaware/wilmington/,https://massagespaatlas.com/stats/
+180,Fairfax,VA,Virginia,49,https://massagespaatlas.com/virginia/fairfax/,https://massagespaatlas.com/stats/
+181,Lakeland,FL,Florida,49,https://massagespaatlas.com/florida/lakeland/,https://massagespaatlas.com/stats/
+182,Savannah,GA,Georgia,49,https://massagespaatlas.com/georgia/savannah/,https://massagespaatlas.com/stats/
+183,Federal Way,WA,Washington,48,https://massagespaatlas.com/washington/federal-way/,https://massagespaatlas.com/stats/
+184,Redding,CA,California,48,https://massagespaatlas.com/california/redding/,https://massagespaatlas.com/stats/
+185,Henrico,VA,Virginia,47,https://massagespaatlas.com/virginia/henrico/,https://massagespaatlas.com/stats/
+186,Kirkland,WA,Washington,47,https://massagespaatlas.com/washington/kirkland/,https://massagespaatlas.com/stats/
+187,Norman,OK,Oklahoma,47,https://massagespaatlas.com/oklahoma/norman/,https://massagespaatlas.com/stats/
+188,Richardson,TX,Texas,47,https://massagespaatlas.com/texas/richardson/,https://massagespaatlas.com/stats/
+189,Riverside,CA,California,47,https://massagespaatlas.com/california/riverside/,https://massagespaatlas.com/stats/
+190,Stockton,CA,California,47,https://massagespaatlas.com/california/stockton/,https://massagespaatlas.com/stats/
+191,Toledo,OH,Ohio,47,https://massagespaatlas.com/ohio/toledo/,https://massagespaatlas.com/stats/
+192,Carmel,IN,Indiana,46,https://massagespaatlas.com/indiana/carmel/,https://massagespaatlas.com/stats/
+193,Corpus Christi,TX,Texas,46,https://massagespaatlas.com/texas/corpus-christi/,https://massagespaatlas.com/stats/
+194,Flagstaff,AZ,Arizona,46,https://massagespaatlas.com/arizona/flagstaff/,https://massagespaatlas.com/stats/
+195,Prescott,AZ,Arizona,46,https://massagespaatlas.com/arizona/prescott/,https://massagespaatlas.com/stats/
+196,Carlsbad,CA,California,45,https://massagespaatlas.com/california/carlsbad/,https://massagespaatlas.com/stats/
+197,Costa Mesa,CA,California,45,https://massagespaatlas.com/california/costa-mesa/,https://massagespaatlas.com/stats/
+198,Delray Beach,FL,Florida,45,https://massagespaatlas.com/florida/delray-beach/,https://massagespaatlas.com/stats/
+199,Largo,FL,Florida,45,https://massagespaatlas.com/florida/largo/,https://massagespaatlas.com/stats/
+200,Lawrence,KS,Kansas,45,https://massagespaatlas.com/kansas/lawrence/,https://massagespaatlas.com/stats/
+201,Newport Beach,CA,California,45,https://massagespaatlas.com/california/newport-beach/,https://massagespaatlas.com/stats/
+202,Pasadena,CA,California,45,https://massagespaatlas.com/california/pasadena/,https://massagespaatlas.com/stats/
+203,San Rafael,CA,California,45,https://massagespaatlas.com/california/san-rafael/,https://massagespaatlas.com/stats/
+204,Springfield,IL,Illinois,45,https://massagespaatlas.com/illinois/springfield/,https://massagespaatlas.com/stats/
+205,Brookfield,WI,Wisconsin,44,https://massagespaatlas.com/wisconsin/brookfield/,https://massagespaatlas.com/stats/
+206,Fayetteville,NC,North Carolina,44,https://massagespaatlas.com/north-carolina/fayetteville/,https://massagespaatlas.com/stats/
+207,Spokane Valley,WA,Washington,44,https://massagespaatlas.com/washington/spokane-valley/,https://massagespaatlas.com/stats/
+208,Traverse City,MI,Michigan,44,https://massagespaatlas.com/michigan/traverse-city/,https://massagespaatlas.com/stats/
+209,Ventura,CA,California,44,https://massagespaatlas.com/california/ventura/,https://massagespaatlas.com/stats/
+210,Augusta,GA,Georgia,43,https://massagespaatlas.com/georgia/augusta/,https://massagespaatlas.com/stats/
+211,Charlottesville,VA,Virginia,43,https://massagespaatlas.com/virginia/charlottesville/,https://massagespaatlas.com/stats/
+212,Edmond,OK,Oklahoma,43,https://massagespaatlas.com/oklahoma/edmond/,https://massagespaatlas.com/stats/
+213,Huntington Beach,CA,California,43,https://massagespaatlas.com/california/huntington-beach/,https://massagespaatlas.com/stats/
+214,Medford,OR,Oregon,43,https://massagespaatlas.com/oregon/medford/,https://massagespaatlas.com/stats/
+215,Sandy,UT,Utah,43,https://massagespaatlas.com/utah/sandy/,https://massagespaatlas.com/stats/
+216,Cedar Park,TX,Texas,42,https://massagespaatlas.com/texas/cedar-park/,https://massagespaatlas.com/stats/
+217,McAllen,TX,Texas,42,https://massagespaatlas.com/texas/mcallen/,https://massagespaatlas.com/stats/
+218,Orange,CA,California,42,https://massagespaatlas.com/california/orange/,https://massagespaatlas.com/stats/
+219,Pueblo,CO,Colorado,42,https://massagespaatlas.com/colorado/pueblo/,https://massagespaatlas.com/stats/
+220,San Luis Obispo,CA,California,42,https://massagespaatlas.com/california/san-luis-obispo/,https://massagespaatlas.com/stats/
+221,Concord,NH,New Hampshire,41,https://massagespaatlas.com/new-hampshire/concord/,https://massagespaatlas.com/stats/
+222,Cumming,GA,Georgia,41,https://massagespaatlas.com/georgia/cumming/,https://massagespaatlas.com/stats/
+223,Falls Church,VA,Virginia,41,https://massagespaatlas.com/virginia/falls-church/,https://massagespaatlas.com/stats/
+224,Lynnwood,WA,Washington,41,https://massagespaatlas.com/washington/lynnwood/,https://massagespaatlas.com/stats/
+225,Newport News,VA,Virginia,41,https://massagespaatlas.com/virginia/newport-news/,https://massagespaatlas.com/stats/
+226,Santa Barbara,CA,California,41,https://massagespaatlas.com/california/santa-barbara/,https://massagespaatlas.com/stats/
+227,Visalia,CA,California,41,https://massagespaatlas.com/california/visalia/,https://massagespaatlas.com/stats/
+228,Arlington,VA,Virginia,40,https://massagespaatlas.com/virginia/arlington/,https://massagespaatlas.com/stats/
+229,Folsom,CA,California,40,https://massagespaatlas.com/california/folsom/,https://massagespaatlas.com/stats/
+230,Allen,TX,Texas,39,https://massagespaatlas.com/texas/allen/,https://massagespaatlas.com/stats/
+231,Burlington,VT,Vermont,39,https://massagespaatlas.com/vermont/burlington/,https://massagespaatlas.com/stats/
+232,Coeur D'Alene,ID,Idaho,39,https://massagespaatlas.com/idaho/coeur-d-alene/,https://massagespaatlas.com/stats/
+233,Columbus,GA,Georgia,39,https://massagespaatlas.com/georgia/columbus/,https://massagespaatlas.com/stats/
+234,Providence,RI,Rhode Island,39,https://massagespaatlas.com/rhode-island/providence/,https://massagespaatlas.com/stats/
+235,Renton,WA,Washington,39,https://massagespaatlas.com/washington/renton/,https://massagespaatlas.com/stats/
+236,Santa Cruz,CA,California,39,https://massagespaatlas.com/california/santa-cruz/,https://massagespaatlas.com/stats/
+237,St George,UT,Utah,39,https://massagespaatlas.com/utah/st-george/,https://massagespaatlas.com/stats/
+238,Stuart,FL,Florida,39,https://massagespaatlas.com/florida/stuart/,https://massagespaatlas.com/stats/
+239,Vero Beach,FL,Florida,39,https://massagespaatlas.com/florida/vero-beach/,https://massagespaatlas.com/stats/
+240,Bloomington,IN,Indiana,38,https://massagespaatlas.com/indiana/bloomington/,https://massagespaatlas.com/stats/
+241,Evansville,IN,Indiana,38,https://massagespaatlas.com/indiana/evansville/,https://massagespaatlas.com/stats/
+242,Idaho Falls,ID,Idaho,38,https://massagespaatlas.com/idaho/idaho-falls/,https://massagespaatlas.com/stats/
+243,Lancaster,PA,Pennsylvania,38,https://massagespaatlas.com/pennsylvania/lancaster/,https://massagespaatlas.com/stats/
+244,Millcreek,UT,Utah,38,https://massagespaatlas.com/utah/millcreek/,https://massagespaatlas.com/stats/
+245,Santa Clarita,CA,California,38,https://massagespaatlas.com/california/santa-clarita/,https://massagespaatlas.com/stats/
+246,Temecula,CA,California,38,https://massagespaatlas.com/california/temecula/,https://massagespaatlas.com/stats/
+247,Tyler,TX,Texas,38,https://massagespaatlas.com/texas/tyler/,https://massagespaatlas.com/stats/
+248,Akron,OH,Ohio,37,https://massagespaatlas.com/ohio/akron/,https://massagespaatlas.com/stats/
+249,Buffalo,NY,New York,37,https://massagespaatlas.com/new-york/buffalo/,https://massagespaatlas.com/stats/
+250,Frederick,MD,Maryland,37,https://massagespaatlas.com/maryland/frederick/,https://massagespaatlas.com/stats/

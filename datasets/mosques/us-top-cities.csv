@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,172,https://mosquesatlas.com/new-york/new-york/,https://mosquesatlas.com/stats/
+2,Houston,TX,Texas,65,https://mosquesatlas.com/texas/houston/,https://mosquesatlas.com/stats/
+3,Philadelphia,PA,Pennsylvania,60,https://mosquesatlas.com/pennsylvania/philadelphia/,https://mosquesatlas.com/stats/
+4,Brooklyn,NY,New York,55,https://mosquesatlas.com/new-york/brooklyn/,https://mosquesatlas.com/stats/
+5,Chicago,IL,Illinois,49,https://mosquesatlas.com/illinois/chicago/,https://mosquesatlas.com/stats/
+6,Detroit,MI,Michigan,29,https://mosquesatlas.com/michigan/detroit/,https://mosquesatlas.com/stats/
+7,Los Angeles,CA,California,24,https://mosquesatlas.com/california/los-angeles/,https://mosquesatlas.com/stats/
+8,Minneapolis,MN,Minnesota,24,https://mosquesatlas.com/minnesota/minneapolis/,https://mosquesatlas.com/stats/
+9,Buffalo,NY,New York,22,https://mosquesatlas.com/new-york/buffalo/,https://mosquesatlas.com/stats/
+10,Bronx,NY,New York,20,https://mosquesatlas.com/new-york/bronx/,https://mosquesatlas.com/stats/
+11,Newark,NJ,New Jersey,20,https://mosquesatlas.com/new-jersey/newark/,https://mosquesatlas.com/stats/
+12,Columbus,OH,Ohio,18,https://mosquesatlas.com/ohio/columbus/,https://mosquesatlas.com/stats/
+13,Atlanta,GA,Georgia,17,https://mosquesatlas.com/georgia/atlanta/,https://mosquesatlas.com/stats/
+14,Orlando,FL,Florida,16,https://mosquesatlas.com/florida/orlando/,https://mosquesatlas.com/stats/
+15,Sacramento,CA,California,16,https://mosquesatlas.com/california/sacramento/,https://mosquesatlas.com/stats/
+16,St Louis,MO,Missouri,16,https://mosquesatlas.com/missouri/st-louis/,https://mosquesatlas.com/stats/
+17,Cleveland,OH,Ohio,15,https://mosquesatlas.com/ohio/cleveland/,https://mosquesatlas.com/stats/
+18,Kansas City,MO,Missouri,15,https://mosquesatlas.com/missouri/kansas-city/,https://mosquesatlas.com/stats/
+19,Paterson,NJ,New Jersey,15,https://mosquesatlas.com/new-jersey/paterson/,https://mosquesatlas.com/stats/
+20,San Antonio,TX,Texas,14,https://mosquesatlas.com/texas/san-antonio/,https://mosquesatlas.com/stats/
+21,Seattle,WA,Washington,14,https://mosquesatlas.com/washington/seattle/,https://mosquesatlas.com/stats/
+22,Tampa,FL,Florida,14,https://mosquesatlas.com/florida/tampa/,https://mosquesatlas.com/stats/
+23,Baltimore,MD,Maryland,13,https://mosquesatlas.com/maryland/baltimore/,https://mosquesatlas.com/stats/
+24,Charlotte,NC,North Carolina,13,https://mosquesatlas.com/north-carolina/charlotte/,https://mosquesatlas.com/stats/
+25,Louisville,KY,Kentucky,13,https://mosquesatlas.com/kentucky/louisville/,https://mosquesatlas.com/stats/
+26,Oakland,CA,California,13,https://mosquesatlas.com/california/oakland/,https://mosquesatlas.com/stats/
+27,Boston,MA,Massachusetts,12,https://mosquesatlas.com/massachusetts/boston/,https://mosquesatlas.com/stats/
+28,Indianapolis,IN,Indiana,12,https://mosquesatlas.com/indiana/indianapolis/,https://mosquesatlas.com/stats/
+29,Nashville,TN,Tennessee,12,https://mosquesatlas.com/tennessee/nashville/,https://mosquesatlas.com/stats/
+30,San Diego,CA,California,12,https://mosquesatlas.com/california/san-diego/,https://mosquesatlas.com/stats/
+31,Irving,TX,Texas,11,https://mosquesatlas.com/texas/irving/,https://mosquesatlas.com/stats/
+32,Miami,FL,Florida,11,https://mosquesatlas.com/florida/miami/,https://mosquesatlas.com/stats/
+33,Washington,DC,District of Columbia,11,https://mosquesatlas.com/district-of-columbia/washington/,https://mosquesatlas.com/stats/
+34,Austin,TX,Texas,10,https://mosquesatlas.com/texas/austin/,https://mosquesatlas.com/stats/
+35,Dearborn,MI,Michigan,10,https://mosquesatlas.com/michigan/dearborn/,https://mosquesatlas.com/stats/
+36,Fort Worth,TX,Texas,10,https://mosquesatlas.com/texas/fort-worth/,https://mosquesatlas.com/stats/
+37,Jersey City,NJ,New Jersey,10,https://mosquesatlas.com/new-jersey/jersey-city/,https://mosquesatlas.com/stats/
+38,Portland,OR,Oregon,10,https://mosquesatlas.com/oregon/portland/,https://mosquesatlas.com/stats/
+39,San Jose,CA,California,10,https://mosquesatlas.com/california/san-jose/,https://mosquesatlas.com/stats/
+40,Aurora,CO,Colorado,9,https://mosquesatlas.com/colorado/aurora/,https://mosquesatlas.com/stats/
+41,Jacksonville,FL,Florida,9,https://mosquesatlas.com/florida/jacksonville/,https://mosquesatlas.com/stats/
+42,Kissimmee,FL,Florida,9,https://mosquesatlas.com/florida/kissimmee/,https://mosquesatlas.com/stats/
+43,Phoenix,AZ,Arizona,9,https://mosquesatlas.com/arizona/phoenix/,https://mosquesatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,9,https://mosquesatlas.com/pennsylvania/pittsburgh/,https://mosquesatlas.com/stats/
+45,Richmond,VA,Virginia,9,https://mosquesatlas.com/virginia/richmond/,https://mosquesatlas.com/stats/
+46,Dallas,TX,Texas,8,https://mosquesatlas.com/texas/dallas/,https://mosquesatlas.com/stats/
+47,Fresno,CA,California,8,https://mosquesatlas.com/california/fresno/,https://mosquesatlas.com/stats/
+48,Hamtramck,MI,Michigan,8,https://mosquesatlas.com/michigan/hamtramck/,https://mosquesatlas.com/stats/
+49,Hayward,CA,California,8,https://mosquesatlas.com/california/hayward/,https://mosquesatlas.com/stats/
+50,Las Vegas,NV,Nevada,8,https://mosquesatlas.com/nevada/las-vegas/,https://mosquesatlas.com/stats/
+51,Milwaukee,WI,Wisconsin,8,https://mosquesatlas.com/wisconsin/milwaukee/,https://mosquesatlas.com/stats/
+52,Plano,TX,Texas,8,https://mosquesatlas.com/texas/plano/,https://mosquesatlas.com/stats/
+53,Raleigh,NC,North Carolina,8,https://mosquesatlas.com/north-carolina/raleigh/,https://mosquesatlas.com/stats/
+54,Sugar Land,TX,Texas,8,https://mosquesatlas.com/texas/sugar-land/,https://mosquesatlas.com/stats/
+55,Baton Rouge,LA,Louisiana,7,https://mosquesatlas.com/louisiana/baton-rouge/,https://mosquesatlas.com/stats/
+56,Denver,CO,Colorado,7,https://mosquesatlas.com/colorado/denver/,https://mosquesatlas.com/stats/
+57,Durham,NC,North Carolina,7,https://mosquesatlas.com/north-carolina/durham/,https://mosquesatlas.com/stats/
+58,Fort Wayne,IN,Indiana,7,https://mosquesatlas.com/indiana/fort-wayne/,https://mosquesatlas.com/stats/
+59,Fremont,CA,California,7,https://mosquesatlas.com/california/fremont/,https://mosquesatlas.com/stats/
+60,Lilburn,GA,Georgia,7,https://mosquesatlas.com/georgia/lilburn/,https://mosquesatlas.com/stats/
+61,Memphis,TN,Tennessee,7,https://mosquesatlas.com/tennessee/memphis/,https://mosquesatlas.com/stats/
+62,Richardson,TX,Texas,7,https://mosquesatlas.com/texas/richardson/,https://mosquesatlas.com/stats/
+63,Rochester,NY,New York,7,https://mosquesatlas.com/new-york/rochester/,https://mosquesatlas.com/stats/
+64,San Francisco,CA,California,7,https://mosquesatlas.com/california/san-francisco/,https://mosquesatlas.com/stats/
+65,Santa Clara,CA,California,7,https://mosquesatlas.com/california/santa-clara/,https://mosquesatlas.com/stats/
+66,Spring,TX,Texas,7,https://mosquesatlas.com/texas/spring/,https://mosquesatlas.com/stats/
+67,St Paul,MN,Minnesota,7,https://mosquesatlas.com/minnesota/st-paul/,https://mosquesatlas.com/stats/
+68,Stockton,CA,California,7,https://mosquesatlas.com/california/stockton/,https://mosquesatlas.com/stats/
+69,Warren,MI,Michigan,7,https://mosquesatlas.com/michigan/warren/,https://mosquesatlas.com/stats/
+70,Arlington,TX,Texas,6,https://mosquesatlas.com/texas/arlington/,https://mosquesatlas.com/stats/
+71,Carrollton,TX,Texas,6,https://mosquesatlas.com/texas/carrollton/,https://mosquesatlas.com/stats/
+72,Chester,PA,Pennsylvania,6,https://mosquesatlas.com/pennsylvania/chester/,https://mosquesatlas.com/stats/
+73,Hempstead,NY,New York,6,https://mosquesatlas.com/new-york/hempstead/,https://mosquesatlas.com/stats/
+74,Jamaica,NY,New York,6,https://mosquesatlas.com/new-york/jamaica/,https://mosquesatlas.com/stats/
+75,Katy,TX,Texas,6,https://mosquesatlas.com/texas/katy/,https://mosquesatlas.com/stats/
+76,Manassas,VA,Virginia,6,https://mosquesatlas.com/virginia/manassas/,https://mosquesatlas.com/stats/
+77,Montgomery,AL,Alabama,6,https://mosquesatlas.com/alabama/montgomery/,https://mosquesatlas.com/stats/
+78,New Orleans,LA,Louisiana,6,https://mosquesatlas.com/louisiana/new-orleans/,https://mosquesatlas.com/stats/
+79,Omaha,NE,Nebraska,6,https://mosquesatlas.com/nebraska/omaha/,https://mosquesatlas.com/stats/
+80,Syracuse,NY,New York,6,https://mosquesatlas.com/new-york/syracuse/,https://mosquesatlas.com/stats/
+81,Toledo,OH,Ohio,6,https://mosquesatlas.com/ohio/toledo/,https://mosquesatlas.com/stats/
+82,Tucson,AZ,Arizona,6,https://mosquesatlas.com/arizona/tucson/,https://mosquesatlas.com/stats/
+83,Alexandria,VA,Virginia,5,https://mosquesatlas.com/virginia/alexandria/,https://mosquesatlas.com/stats/
+84,Anaheim,CA,California,5,https://mosquesatlas.com/california/anaheim/,https://mosquesatlas.com/stats/
+85,Augusta,GA,Georgia,5,https://mosquesatlas.com/georgia/augusta/,https://mosquesatlas.com/stats/
+86,Bolingbrook,IL,Illinois,5,https://mosquesatlas.com/illinois/bolingbrook/,https://mosquesatlas.com/stats/
+87,Canton,MI,Michigan,5,https://mosquesatlas.com/michigan/canton/,https://mosquesatlas.com/stats/
+88,Chantilly,VA,Virginia,5,https://mosquesatlas.com/virginia/chantilly/,https://mosquesatlas.com/stats/
+89,Cincinnati,OH,Ohio,5,https://mosquesatlas.com/ohio/cincinnati/,https://mosquesatlas.com/stats/
+90,Columbia,SC,South Carolina,5,https://mosquesatlas.com/south-carolina/columbia/,https://mosquesatlas.com/stats/
+91,Columbus,GA,Georgia,5,https://mosquesatlas.com/georgia/columbus/,https://mosquesatlas.com/stats/
+92,Dayton,OH,Ohio,5,https://mosquesatlas.com/ohio/dayton/,https://mosquesatlas.com/stats/
+93,Des Moines,IA,Iowa,5,https://mosquesatlas.com/iowa/des-moines/,https://mosquesatlas.com/stats/
+94,Grand Rapids,MI,Michigan,5,https://mosquesatlas.com/michigan/grand-rapids/,https://mosquesatlas.com/stats/
+95,Greensboro,NC,North Carolina,5,https://mosquesatlas.com/north-carolina/greensboro/,https://mosquesatlas.com/stats/
+96,Harrisburg,PA,Pennsylvania,5,https://mosquesatlas.com/pennsylvania/harrisburg/,https://mosquesatlas.com/stats/
+97,Kent,WA,Washington,5,https://mosquesatlas.com/washington/kent/,https://mosquesatlas.com/stats/
+98,Lynnwood,WA,Washington,5,https://mosquesatlas.com/washington/lynnwood/,https://mosquesatlas.com/stats/
+99,Madison,WI,Wisconsin,5,https://mosquesatlas.com/wisconsin/madison/,https://mosquesatlas.com/stats/
+100,Marietta,GA,Georgia,5,https://mosquesatlas.com/georgia/marietta/,https://mosquesatlas.com/stats/
+101,Mechanicsburg,PA,Pennsylvania,5,https://mosquesatlas.com/pennsylvania/mechanicsburg/,https://mosquesatlas.com/stats/
+102,Milpitas,CA,California,5,https://mosquesatlas.com/california/milpitas/,https://mosquesatlas.com/stats/
+103,Mobile,AL,Alabama,5,https://mosquesatlas.com/alabama/mobile/,https://mosquesatlas.com/stats/
+104,Naperville,IL,Illinois,5,https://mosquesatlas.com/illinois/naperville/,https://mosquesatlas.com/stats/
+105,Norfolk,VA,Virginia,5,https://mosquesatlas.com/virginia/norfolk/,https://mosquesatlas.com/stats/
+106,Pomona,CA,California,5,https://mosquesatlas.com/california/pomona/,https://mosquesatlas.com/stats/
+107,Rochester,MN,Minnesota,5,https://mosquesatlas.com/minnesota/rochester/,https://mosquesatlas.com/stats/
+108,Silver Spring,MD,Maryland,5,https://mosquesatlas.com/maryland/silver-spring/,https://mosquesatlas.com/stats/
+109,Springfield,VA,Virginia,5,https://mosquesatlas.com/virginia/springfield/,https://mosquesatlas.com/stats/
+110,Staten Island,NY,New York,5,https://mosquesatlas.com/new-york/staten-island/,https://mosquesatlas.com/stats/
+111,Stone Mountain,GA,Georgia,5,https://mosquesatlas.com/georgia/stone-mountain/,https://mosquesatlas.com/stats/
+112,Tallahassee,FL,Florida,5,https://mosquesatlas.com/florida/tallahassee/,https://mosquesatlas.com/stats/
+113,Wilmington,DE,Delaware,5,https://mosquesatlas.com/delaware/wilmington/,https://mosquesatlas.com/stats/
+114,Woodside,NY,New York,5,https://mosquesatlas.com/new-york/woodside/,https://mosquesatlas.com/stats/
+115,Albany,NY,New York,4,https://mosquesatlas.com/new-york/albany/,https://mosquesatlas.com/stats/
+116,Albuquerque,NM,New Mexico,4,https://mosquesatlas.com/new-mexico/albuquerque/,https://mosquesatlas.com/stats/
+117,Atlantic City,NJ,New Jersey,4,https://mosquesatlas.com/new-jersey/atlantic-city/,https://mosquesatlas.com/stats/
+118,Boca Raton,FL,Florida,4,https://mosquesatlas.com/florida/boca-raton/,https://mosquesatlas.com/stats/
+119,Boise,ID,Idaho,4,https://mosquesatlas.com/idaho/boise/,https://mosquesatlas.com/stats/
+120,Bowling Green,KY,Kentucky,4,https://mosquesatlas.com/kentucky/bowling-green/,https://mosquesatlas.com/stats/
+121,Bridgeport,CT,Connecticut,4,https://mosquesatlas.com/connecticut/bridgeport/,https://mosquesatlas.com/stats/
+122,Chandler,AZ,Arizona,4,https://mosquesatlas.com/arizona/chandler/,https://mosquesatlas.com/stats/
+123,Corona,CA,California,4,https://mosquesatlas.com/california/corona/,https://mosquesatlas.com/stats/
+124,El Paso,TX,Texas,4,https://mosquesatlas.com/texas/el-paso/,https://mosquesatlas.com/stats/
+125,Elgin,IL,Illinois,4,https://mosquesatlas.com/illinois/elgin/,https://mosquesatlas.com/stats/
+126,Euless,TX,Texas,4,https://mosquesatlas.com/texas/euless/,https://mosquesatlas.com/stats/
+127,Fairfax,VA,Virginia,4,https://mosquesatlas.com/virginia/fairfax/,https://mosquesatlas.com/stats/
+128,Fayetteville,NC,North Carolina,4,https://mosquesatlas.com/north-carolina/fayetteville/,https://mosquesatlas.com/stats/
+129,Flint,MI,Michigan,4,https://mosquesatlas.com/michigan/flint/,https://mosquesatlas.com/stats/
+130,Grand Prairie,TX,Texas,4,https://mosquesatlas.com/texas/grand-prairie/,https://mosquesatlas.com/stats/
+131,Gwynn Oak,MD,Maryland,4,https://mosquesatlas.com/maryland/gwynn-oak/,https://mosquesatlas.com/stats/
+132,Hartford,CT,Connecticut,4,https://mosquesatlas.com/connecticut/hartford/,https://mosquesatlas.com/stats/
+133,Harvey,IL,Illinois,4,https://mosquesatlas.com/illinois/harvey/,https://mosquesatlas.com/stats/
+134,High Point,NC,North Carolina,4,https://mosquesatlas.com/north-carolina/high-point/,https://mosquesatlas.com/stats/
+135,Irvine,CA,California,4,https://mosquesatlas.com/california/irvine/,https://mosquesatlas.com/stats/
+136,Lexington,KY,Kentucky,4,https://mosquesatlas.com/kentucky/lexington/,https://mosquesatlas.com/stats/
+137,Lombard,IL,Illinois,4,https://mosquesatlas.com/illinois/lombard/,https://mosquesatlas.com/stats/
+138,Macon,GA,Georgia,4,https://mosquesatlas.com/georgia/macon/,https://mosquesatlas.com/stats/
+139,New Haven,CT,Connecticut,4,https://mosquesatlas.com/connecticut/new-haven/,https://mosquesatlas.com/stats/
+140,Newark,DE,Delaware,4,https://mosquesatlas.com/delaware/newark/,https://mosquesatlas.com/stats/
+141,Niagara Falls,NY,New York,4,https://mosquesatlas.com/new-york/niagara-falls/,https://mosquesatlas.com/stats/
+142,Oklahoma City,OK,Oklahoma,4,https://mosquesatlas.com/oklahoma/oklahoma-city/,https://mosquesatlas.com/stats/
+143,Peoria,IL,Illinois,4,https://mosquesatlas.com/illinois/peoria/,https://mosquesatlas.com/stats/
+144,Portland,ME,Maine,4,https://mosquesatlas.com/maine/portland/,https://mosquesatlas.com/stats/
+145,Providence,RI,Rhode Island,4,https://mosquesatlas.com/rhode-island/providence/,https://mosquesatlas.com/stats/
+146,San Bernardino,CA,California,4,https://mosquesatlas.com/california/san-bernardino/,https://mosquesatlas.com/stats/
+147,Santa Clarita,CA,California,4,https://mosquesatlas.com/california/santa-clarita/,https://mosquesatlas.com/stats/
+148,Shreveport,LA,Louisiana,4,https://mosquesatlas.com/louisiana/shreveport/,https://mosquesatlas.com/stats/
+149,Skokie,IL,Illinois,4,https://mosquesatlas.com/illinois/skokie/,https://mosquesatlas.com/stats/
+150,St Cloud,MN,Minnesota,4,https://mosquesatlas.com/minnesota/st-cloud/,https://mosquesatlas.com/stats/
+151,St Petersburg,FL,Florida,4,https://mosquesatlas.com/florida/st-petersburg/,https://mosquesatlas.com/stats/
+152,Tracy,CA,California,4,https://mosquesatlas.com/california/tracy/,https://mosquesatlas.com/stats/
+153,Trenton,NJ,New Jersey,4,https://mosquesatlas.com/new-jersey/trenton/,https://mosquesatlas.com/stats/
+154,Wichita,KS,Kansas,4,https://mosquesatlas.com/kansas/wichita/,https://mosquesatlas.com/stats/
+155,Windsor Mill,MD,Maryland,4,https://mosquesatlas.com/maryland/windsor-mill/,https://mosquesatlas.com/stats/
+156,Allen,TX,Texas,3,https://mosquesatlas.com/texas/allen/,https://mosquesatlas.com/stats/
+157,Astoria,NY,New York,3,https://mosquesatlas.com/new-york/astoria/,https://mosquesatlas.com/stats/
+158,Bakersfield,CA,California,3,https://mosquesatlas.com/california/bakersfield/,https://mosquesatlas.com/stats/
+159,Beaumont,TX,Texas,3,https://mosquesatlas.com/texas/beaumont/,https://mosquesatlas.com/stats/
+160,Beaverton,OR,Oregon,3,https://mosquesatlas.com/oregon/beaverton/,https://mosquesatlas.com/stats/
+161,Bellevue,WA,Washington,3,https://mosquesatlas.com/washington/bellevue/,https://mosquesatlas.com/stats/
+162,Blacksburg,VA,Virginia,3,https://mosquesatlas.com/virginia/blacksburg/,https://mosquesatlas.com/stats/
+163,Bloomington,IL,Illinois,3,https://mosquesatlas.com/illinois/bloomington/,https://mosquesatlas.com/stats/
+164,Bloomington,MN,Minnesota,3,https://mosquesatlas.com/minnesota/bloomington/,https://mosquesatlas.com/stats/
+165,Boonton,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/boonton/,https://mosquesatlas.com/stats/
+166,Burnsville,MN,Minnesota,3,https://mosquesatlas.com/minnesota/burnsville/,https://mosquesatlas.com/stats/
+167,Cambridge,MA,Massachusetts,3,https://mosquesatlas.com/massachusetts/cambridge/,https://mosquesatlas.com/stats/
+168,Camden,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/camden/,https://mosquesatlas.com/stats/
+169,Carbondale,IL,Illinois,3,https://mosquesatlas.com/illinois/carbondale/,https://mosquesatlas.com/stats/
+170,Carmichael,CA,California,3,https://mosquesatlas.com/california/carmichael/,https://mosquesatlas.com/stats/
+171,Cedar Rapids,IA,Iowa,3,https://mosquesatlas.com/iowa/cedar-rapids/,https://mosquesatlas.com/stats/
+172,Cheektowaga,NY,New York,3,https://mosquesatlas.com/new-york/cheektowaga/,https://mosquesatlas.com/stats/
+173,Chino,CA,California,3,https://mosquesatlas.com/california/chino/,https://mosquesatlas.com/stats/
+174,Clermont,FL,Florida,3,https://mosquesatlas.com/florida/clermont/,https://mosquesatlas.com/stats/
+175,Clifton,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/clifton/,https://mosquesatlas.com/stats/
+176,Compton,CA,California,3,https://mosquesatlas.com/california/compton/,https://mosquesatlas.com/stats/
+177,Conroe,TX,Texas,3,https://mosquesatlas.com/texas/conroe/,https://mosquesatlas.com/stats/
+178,Des Plaines,IL,Illinois,3,https://mosquesatlas.com/illinois/des-plaines/,https://mosquesatlas.com/stats/
+179,East Orange,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/east-orange/,https://mosquesatlas.com/stats/
+180,Edison,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/edison/,https://mosquesatlas.com/stats/
+181,El Cajon,CA,California,3,https://mosquesatlas.com/california/el-cajon/,https://mosquesatlas.com/stats/
+182,Elizabeth,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/elizabeth/,https://mosquesatlas.com/stats/
+183,Everett,WA,Washington,3,https://mosquesatlas.com/washington/everett/,https://mosquesatlas.com/stats/
+184,Farmington Hills,MI,Michigan,3,https://mosquesatlas.com/michigan/farmington-hills/,https://mosquesatlas.com/stats/
+185,Folsom,CA,California,3,https://mosquesatlas.com/california/folsom/,https://mosquesatlas.com/stats/
+186,Fredericksburg,VA,Virginia,3,https://mosquesatlas.com/virginia/fredericksburg/,https://mosquesatlas.com/stats/
+187,Fridley,MN,Minnesota,3,https://mosquesatlas.com/minnesota/fridley/,https://mosquesatlas.com/stats/
+188,Frisco,TX,Texas,3,https://mosquesatlas.com/texas/frisco/,https://mosquesatlas.com/stats/
+189,Garden Grove,CA,California,3,https://mosquesatlas.com/california/garden-grove/,https://mosquesatlas.com/stats/
+190,Germantown,MD,Maryland,3,https://mosquesatlas.com/maryland/germantown/,https://mosquesatlas.com/stats/
+191,Goldsboro,NC,North Carolina,3,https://mosquesatlas.com/north-carolina/goldsboro/,https://mosquesatlas.com/stats/
+192,Hackensack,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/hackensack/,https://mosquesatlas.com/stats/
+193,Hagerstown,MD,Maryland,3,https://mosquesatlas.com/maryland/hagerstown/,https://mosquesatlas.com/stats/
+194,Halethorpe,MD,Maryland,3,https://mosquesatlas.com/maryland/halethorpe/,https://mosquesatlas.com/stats/
+195,Inglewood,CA,California,3,https://mosquesatlas.com/california/inglewood/,https://mosquesatlas.com/stats/
+196,Jackson,MS,Mississippi,3,https://mosquesatlas.com/mississippi/jackson/,https://mosquesatlas.com/stats/
+197,Kalamazoo,MI,Michigan,3,https://mosquesatlas.com/michigan/kalamazoo/,https://mosquesatlas.com/stats/
+198,Largo,FL,Florida,3,https://mosquesatlas.com/florida/largo/,https://mosquesatlas.com/stats/
+199,Lawrenceville,GA,Georgia,3,https://mosquesatlas.com/georgia/lawrenceville/,https://mosquesatlas.com/stats/
+200,Lincoln,NE,Nebraska,3,https://mosquesatlas.com/nebraska/lincoln/,https://mosquesatlas.com/stats/
+201,Little Rock,AR,Arkansas,3,https://mosquesatlas.com/arkansas/little-rock/,https://mosquesatlas.com/stats/
+202,Lodi,CA,California,3,https://mosquesatlas.com/california/lodi/,https://mosquesatlas.com/stats/
+203,Lynn,MA,Massachusetts,3,https://mosquesatlas.com/massachusetts/lynn/,https://mosquesatlas.com/stats/
+204,Mesquite,TX,Texas,3,https://mosquesatlas.com/texas/mesquite/,https://mosquesatlas.com/stats/
+205,Mt Vernon,NY,New York,3,https://mosquesatlas.com/new-york/mt-vernon/,https://mosquesatlas.com/stats/
+206,Norcross,GA,Georgia,3,https://mosquesatlas.com/georgia/norcross/,https://mosquesatlas.com/stats/
+207,North Miami,FL,Florida,3,https://mosquesatlas.com/florida/north-miami/,https://mosquesatlas.com/stats/
+208,Pembroke Pines,FL,Florida,3,https://mosquesatlas.com/florida/pembroke-pines/,https://mosquesatlas.com/stats/
+209,Plainfield,IL,Illinois,3,https://mosquesatlas.com/illinois/plainfield/,https://mosquesatlas.com/stats/
+210,Rocky Mount,NC,North Carolina,3,https://mosquesatlas.com/north-carolina/rocky-mount/,https://mosquesatlas.com/stats/
+211,Roxbury,MA,Massachusetts,3,https://mosquesatlas.com/massachusetts/roxbury/,https://mosquesatlas.com/stats/
+212,Saginaw,MI,Michigan,3,https://mosquesatlas.com/michigan/saginaw/,https://mosquesatlas.com/stats/
+213,Saint Louis,MO,Missouri,3,https://mosquesatlas.com/missouri/saint-louis/,https://mosquesatlas.com/stats/
+214,Saint Paul,MN,Minnesota,3,https://mosquesatlas.com/minnesota/saint-paul/,https://mosquesatlas.com/stats/
+215,Salt Lake City,UT,Utah,3,https://mosquesatlas.com/utah/salt-lake-city/,https://mosquesatlas.com/stats/
+216,Sanford,FL,Florida,3,https://mosquesatlas.com/florida/sanford/,https://mosquesatlas.com/stats/
+217,Santa Ana,CA,California,3,https://mosquesatlas.com/california/santa-ana/,https://mosquesatlas.com/stats/
+218,Schenectady,NY,New York,3,https://mosquesatlas.com/new-york/schenectady/,https://mosquesatlas.com/stats/
+219,Seatac,WA,Washington,3,https://mosquesatlas.com/washington/seatac/,https://mosquesatlas.com/stats/
+220,Simi Valley,CA,California,3,https://mosquesatlas.com/california/simi-valley/,https://mosquesatlas.com/stats/
+221,Sioux City,IA,Iowa,3,https://mosquesatlas.com/iowa/sioux-city/,https://mosquesatlas.com/stats/
+222,Southfield,MI,Michigan,3,https://mosquesatlas.com/michigan/southfield/,https://mosquesatlas.com/stats/
+223,Springfield,MA,Massachusetts,3,https://mosquesatlas.com/massachusetts/springfield/,https://mosquesatlas.com/stats/
+224,Springfield,MO,Missouri,3,https://mosquesatlas.com/missouri/springfield/,https://mosquesatlas.com/stats/
+225,Stafford,TX,Texas,3,https://mosquesatlas.com/texas/stafford/,https://mosquesatlas.com/stats/
+226,Suwanee,GA,Georgia,3,https://mosquesatlas.com/georgia/suwanee/,https://mosquesatlas.com/stats/
+227,Temecula,CA,California,3,https://mosquesatlas.com/california/temecula/,https://mosquesatlas.com/stats/
+228,Thonotosassa,FL,Florida,3,https://mosquesatlas.com/florida/thonotosassa/,https://mosquesatlas.com/stats/
+229,Upper Darby,PA,Pennsylvania,3,https://mosquesatlas.com/pennsylvania/upper-darby/,https://mosquesatlas.com/stats/
+230,Vallejo,CA,California,3,https://mosquesatlas.com/california/vallejo/,https://mosquesatlas.com/stats/
+231,Valley Stream,NY,New York,3,https://mosquesatlas.com/new-york/valley-stream/,https://mosquesatlas.com/stats/
+232,Waterloo,IA,Iowa,3,https://mosquesatlas.com/iowa/waterloo/,https://mosquesatlas.com/stats/
+233,West Haven,CT,Connecticut,3,https://mosquesatlas.com/connecticut/west-haven/,https://mosquesatlas.com/stats/
+234,Willingboro,NJ,New Jersey,3,https://mosquesatlas.com/new-jersey/willingboro/,https://mosquesatlas.com/stats/
+235,Woodbridge,VA,Virginia,3,https://mosquesatlas.com/virginia/woodbridge/,https://mosquesatlas.com/stats/
+236,Youngstown,OH,Ohio,3,https://mosquesatlas.com/ohio/youngstown/,https://mosquesatlas.com/stats/
+237,Ypsilanti,MI,Michigan,3,https://mosquesatlas.com/michigan/ypsilanti/,https://mosquesatlas.com/stats/
+238,Abingdon,MD,Maryland,2,https://mosquesatlas.com/maryland/abingdon/,https://mosquesatlas.com/stats/
+239,Acton,MA,Massachusetts,2,https://mosquesatlas.com/massachusetts/acton/,https://mosquesatlas.com/stats/
+240,Alameda,CA,California,2,https://mosquesatlas.com/california/alameda/,https://mosquesatlas.com/stats/
+241,Albany,GA,Georgia,2,https://mosquesatlas.com/georgia/albany/,https://mosquesatlas.com/stats/
+242,Alexandria,LA,Louisiana,2,https://mosquesatlas.com/louisiana/alexandria/,https://mosquesatlas.com/stats/
+243,Allentown,PA,Pennsylvania,2,https://mosquesatlas.com/pennsylvania/allentown/,https://mosquesatlas.com/stats/
+244,Altoona,PA,Pennsylvania,2,https://mosquesatlas.com/pennsylvania/altoona/,https://mosquesatlas.com/stats/
+245,Anchorage,AK,Alaska,2,https://mosquesatlas.com/alaska/anchorage/,https://mosquesatlas.com/stats/
+246,Ann Arbor,MI,Michigan,2,https://mosquesatlas.com/michigan/ann-arbor/,https://mosquesatlas.com/stats/
+247,Annandale,VA,Virginia,2,https://mosquesatlas.com/virginia/annandale/,https://mosquesatlas.com/stats/
+248,Antioch,CA,California,2,https://mosquesatlas.com/california/antioch/,https://mosquesatlas.com/stats/
+249,Athens,GA,Georgia,2,https://mosquesatlas.com/georgia/athens/,https://mosquesatlas.com/stats/
+250,Aurora,IL,Illinois,2,https://mosquesatlas.com/illinois/aurora/,https://mosquesatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,69,https://movietheateratlas.com/new-york/new-york/,https://movietheateratlas.com/stats/
+2,Los Angeles,CA,California,55,https://movietheateratlas.com/california/los-angeles/,https://movietheateratlas.com/stats/
+3,Houston,TX,Texas,30,https://movietheateratlas.com/texas/houston/,https://movietheateratlas.com/stats/
+4,San Antonio,TX,Texas,27,https://movietheateratlas.com/texas/san-antonio/,https://movietheateratlas.com/stats/
+5,Austin,TX,Texas,26,https://movietheateratlas.com/texas/austin/,https://movietheateratlas.com/stats/
+6,Chicago,IL,Illinois,23,https://movietheateratlas.com/illinois/chicago/,https://movietheateratlas.com/stats/
+7,San Francisco,CA,California,22,https://movietheateratlas.com/california/san-francisco/,https://movietheateratlas.com/stats/
+8,San Diego,CA,California,20,https://movietheateratlas.com/california/san-diego/,https://movietheateratlas.com/stats/
+9,Indianapolis,IN,Indiana,19,https://movietheateratlas.com/indiana/indianapolis/,https://movietheateratlas.com/stats/
+10,Las Vegas,NV,Nevada,19,https://movietheateratlas.com/nevada/las-vegas/,https://movietheateratlas.com/stats/
+11,Orlando,FL,Florida,18,https://movietheateratlas.com/florida/orlando/,https://movietheateratlas.com/stats/
+12,Portland,OR,Oregon,18,https://movietheateratlas.com/oregon/portland/,https://movietheateratlas.com/stats/
+13,Fort Worth,TX,Texas,17,https://movietheateratlas.com/texas/fort-worth/,https://movietheateratlas.com/stats/
+14,Miami,FL,Florida,17,https://movietheateratlas.com/florida/miami/,https://movietheateratlas.com/stats/
+15,Phoenix,AZ,Arizona,17,https://movietheateratlas.com/arizona/phoenix/,https://movietheateratlas.com/stats/
+16,Atlanta,GA,Georgia,16,https://movietheateratlas.com/georgia/atlanta/,https://movietheateratlas.com/stats/
+17,Knoxville,TN,Tennessee,16,https://movietheateratlas.com/tennessee/knoxville/,https://movietheateratlas.com/stats/
+18,San Jose,CA,California,16,https://movietheateratlas.com/california/san-jose/,https://movietheateratlas.com/stats/
+19,Dallas,TX,Texas,15,https://movietheateratlas.com/texas/dallas/,https://movietheateratlas.com/stats/
+20,El Paso,TX,Texas,15,https://movietheateratlas.com/texas/el-paso/,https://movietheateratlas.com/stats/
+21,Seattle,WA,Washington,15,https://movietheateratlas.com/washington/seattle/,https://movietheateratlas.com/stats/
+22,Tampa,FL,Florida,15,https://movietheateratlas.com/florida/tampa/,https://movietheateratlas.com/stats/
+23,Sacramento,CA,California,14,https://movietheateratlas.com/california/sacramento/,https://movietheateratlas.com/stats/
+24,Brooklyn,NY,New York,13,https://movietheateratlas.com/new-york/brooklyn/,https://movietheateratlas.com/stats/
+25,Philadelphia,PA,Pennsylvania,13,https://movietheateratlas.com/pennsylvania/philadelphia/,https://movietheateratlas.com/stats/
+26,Memphis,TN,Tennessee,12,https://movietheateratlas.com/tennessee/memphis/,https://movietheateratlas.com/stats/
+27,Albuquerque,NM,New Mexico,11,https://movietheateratlas.com/new-mexico/albuquerque/,https://movietheateratlas.com/stats/
+28,Columbus,OH,Ohio,11,https://movietheateratlas.com/ohio/columbus/,https://movietheateratlas.com/stats/
+29,Omaha,NE,Nebraska,11,https://movietheateratlas.com/nebraska/omaha/,https://movietheateratlas.com/stats/
+30,Nashville,TN,Tennessee,10,https://movietheateratlas.com/tennessee/nashville/,https://movietheateratlas.com/stats/
+31,Raleigh,NC,North Carolina,10,https://movietheateratlas.com/north-carolina/raleigh/,https://movietheateratlas.com/stats/
+32,St Louis,MO,Missouri,10,https://movietheateratlas.com/missouri/st-louis/,https://movietheateratlas.com/stats/
+33,Tucson,AZ,Arizona,10,https://movietheateratlas.com/arizona/tucson/,https://movietheateratlas.com/stats/
+34,Buffalo,NY,New York,9,https://movietheateratlas.com/new-york/buffalo/,https://movietheateratlas.com/stats/
+35,Charlotte,NC,North Carolina,9,https://movietheateratlas.com/north-carolina/charlotte/,https://movietheateratlas.com/stats/
+36,Columbia,SC,South Carolina,9,https://movietheateratlas.com/south-carolina/columbia/,https://movietheateratlas.com/stats/
+37,Denver,CO,Colorado,9,https://movietheateratlas.com/colorado/denver/,https://movietheateratlas.com/stats/
+38,Gainesville,FL,Florida,9,https://movietheateratlas.com/florida/gainesville/,https://movietheateratlas.com/stats/
+39,Glendale,CA,California,9,https://movietheateratlas.com/california/glendale/,https://movietheateratlas.com/stats/
+40,Jacksonville,FL,Florida,9,https://movietheateratlas.com/florida/jacksonville/,https://movietheateratlas.com/stats/
+41,Minneapolis,MN,Minnesota,9,https://movietheateratlas.com/minnesota/minneapolis/,https://movietheateratlas.com/stats/
+42,Richmond,VA,Virginia,9,https://movietheateratlas.com/virginia/richmond/,https://movietheateratlas.com/stats/
+43,Riverside,CA,California,9,https://movietheateratlas.com/california/riverside/,https://movietheateratlas.com/stats/
+44,Spokane,WA,Washington,9,https://movietheateratlas.com/washington/spokane/,https://movietheateratlas.com/stats/
+45,Tulsa,OK,Oklahoma,9,https://movietheateratlas.com/oklahoma/tulsa/,https://movietheateratlas.com/stats/
+46,Washington,DC,District of Columbia,9,https://movietheateratlas.com/district-of-columbia/washington/,https://movietheateratlas.com/stats/
+47,Wichita,KS,Kansas,9,https://movietheateratlas.com/kansas/wichita/,https://movietheateratlas.com/stats/
+48,Asheville,NC,North Carolina,8,https://movietheateratlas.com/north-carolina/asheville/,https://movietheateratlas.com/stats/
+49,Bakersfield,CA,California,8,https://movietheateratlas.com/california/bakersfield/,https://movietheateratlas.com/stats/
+50,Baltimore,MD,Maryland,8,https://movietheateratlas.com/maryland/baltimore/,https://movietheateratlas.com/stats/
+51,Cleveland,OH,Ohio,8,https://movietheateratlas.com/ohio/cleveland/,https://movietheateratlas.com/stats/
+52,Kissimmee,FL,Florida,8,https://movietheateratlas.com/florida/kissimmee/,https://movietheateratlas.com/stats/
+53,Long Beach,CA,California,8,https://movietheateratlas.com/california/long-beach/,https://movietheateratlas.com/stats/
+54,Oklahoma City,OK,Oklahoma,8,https://movietheateratlas.com/oklahoma/oklahoma-city/,https://movietheateratlas.com/stats/
+55,Boise,ID,Idaho,7,https://movietheateratlas.com/idaho/boise/,https://movietheateratlas.com/stats/
+56,Laredo,TX,Texas,7,https://movietheateratlas.com/texas/laredo/,https://movietheateratlas.com/stats/
+57,Ontario,CA,California,7,https://movietheateratlas.com/california/ontario/,https://movietheateratlas.com/stats/
+58,Rochester,NY,New York,7,https://movietheateratlas.com/new-york/rochester/,https://movietheateratlas.com/stats/
+59,Scottsdale,AZ,Arizona,7,https://movietheateratlas.com/arizona/scottsdale/,https://movietheateratlas.com/stats/
+60,Arlington,TX,Texas,6,https://movietheateratlas.com/texas/arlington/,https://movietheateratlas.com/stats/
+61,Cambridge,MA,Massachusetts,6,https://movietheateratlas.com/massachusetts/cambridge/,https://movietheateratlas.com/stats/
+62,Chesapeake,VA,Virginia,6,https://movietheateratlas.com/virginia/chesapeake/,https://movietheateratlas.com/stats/
+63,Decatur,GA,Georgia,6,https://movietheateratlas.com/georgia/decatur/,https://movietheateratlas.com/stats/
+64,Fairfax,VA,Virginia,6,https://movietheateratlas.com/virginia/fairfax/,https://movietheateratlas.com/stats/
+65,Henderson,NV,Nevada,6,https://movietheateratlas.com/nevada/henderson/,https://movietheateratlas.com/stats/
+66,Honolulu,HI,Hawaii,6,https://movietheateratlas.com/hawaii/honolulu/,https://movietheateratlas.com/stats/
+67,Kansas City,MO,Missouri,6,https://movietheateratlas.com/missouri/kansas-city/,https://movietheateratlas.com/stats/
+68,Lakeland,FL,Florida,6,https://movietheateratlas.com/florida/lakeland/,https://movietheateratlas.com/stats/
+69,Lincoln,NE,Nebraska,6,https://movietheateratlas.com/nebraska/lincoln/,https://movietheateratlas.com/stats/
+70,Louisville,KY,Kentucky,6,https://movietheateratlas.com/kentucky/louisville/,https://movietheateratlas.com/stats/
+71,Middletown,NY,New York,6,https://movietheateratlas.com/new-york/middletown/,https://movietheateratlas.com/stats/
+72,Mobile,AL,Alabama,6,https://movietheateratlas.com/alabama/mobile/,https://movietheateratlas.com/stats/
+73,Norwalk,CT,Connecticut,6,https://movietheateratlas.com/connecticut/norwalk/,https://movietheateratlas.com/stats/
+74,Palm Springs,CA,California,6,https://movietheateratlas.com/california/palm-springs/,https://movietheateratlas.com/stats/
+75,Pittsburgh,PA,Pennsylvania,6,https://movietheateratlas.com/pennsylvania/pittsburgh/,https://movietheateratlas.com/stats/
+76,Providence,RI,Rhode Island,6,https://movietheateratlas.com/rhode-island/providence/,https://movietheateratlas.com/stats/
+77,Santa Monica,CA,California,6,https://movietheateratlas.com/california/santa-monica/,https://movietheateratlas.com/stats/
+78,Scottsbluff,NE,Nebraska,6,https://movietheateratlas.com/nebraska/scottsbluff/,https://movietheateratlas.com/stats/
+79,St Petersburg,FL,Florida,6,https://movietheateratlas.com/florida/st-petersburg/,https://movietheateratlas.com/stats/
+80,Vancouver,WA,Washington,6,https://movietheateratlas.com/washington/vancouver/,https://movietheateratlas.com/stats/
+81,Virginia Beach,VA,Virginia,6,https://movietheateratlas.com/virginia/virginia-beach/,https://movietheateratlas.com/stats/
+82,Akron,OH,Ohio,5,https://movietheateratlas.com/ohio/akron/,https://movietheateratlas.com/stats/
+83,Anaheim,CA,California,5,https://movietheateratlas.com/california/anaheim/,https://movietheateratlas.com/stats/
+84,Annapolis,MD,Maryland,5,https://movietheateratlas.com/maryland/annapolis/,https://movietheateratlas.com/stats/
+85,Arlington,VA,Virginia,5,https://movietheateratlas.com/virginia/arlington/,https://movietheateratlas.com/stats/
+86,Boca Raton,FL,Florida,5,https://movietheateratlas.com/florida/boca-raton/,https://movietheateratlas.com/stats/
+87,Burbank,CA,California,5,https://movietheateratlas.com/california/burbank/,https://movietheateratlas.com/stats/
+88,Chandler,AZ,Arizona,5,https://movietheateratlas.com/arizona/chandler/,https://movietheateratlas.com/stats/
+89,Chattanooga,TN,Tennessee,5,https://movietheateratlas.com/tennessee/chattanooga/,https://movietheateratlas.com/stats/
+90,Cincinnati,OH,Ohio,5,https://movietheateratlas.com/ohio/cincinnati/,https://movietheateratlas.com/stats/
+91,Colorado Springs,CO,Colorado,5,https://movietheateratlas.com/colorado/colorado-springs/,https://movietheateratlas.com/stats/
+92,Corpus Christi,TX,Texas,5,https://movietheateratlas.com/texas/corpus-christi/,https://movietheateratlas.com/stats/
+93,Denton,TX,Texas,5,https://movietheateratlas.com/texas/denton/,https://movietheateratlas.com/stats/
+94,Fayetteville,NC,North Carolina,5,https://movietheateratlas.com/north-carolina/fayetteville/,https://movietheateratlas.com/stats/
+95,Florence,SC,South Carolina,5,https://movietheateratlas.com/south-carolina/florence/,https://movietheateratlas.com/stats/
+96,Fort Collins,CO,Colorado,5,https://movietheateratlas.com/colorado/fort-collins/,https://movietheateratlas.com/stats/
+97,Fort Lauderdale,FL,Florida,5,https://movietheateratlas.com/florida/fort-lauderdale/,https://movietheateratlas.com/stats/
+98,Fort Wayne,IN,Indiana,5,https://movietheateratlas.com/indiana/fort-wayne/,https://movietheateratlas.com/stats/
+99,Garland,TX,Texas,5,https://movietheateratlas.com/texas/garland/,https://movietheateratlas.com/stats/
+100,Gilbert,AZ,Arizona,5,https://movietheateratlas.com/arizona/gilbert/,https://movietheateratlas.com/stats/
+101,Grand Rapids,MI,Michigan,5,https://movietheateratlas.com/michigan/grand-rapids/,https://movietheateratlas.com/stats/
+102,Harrisburg,PA,Pennsylvania,5,https://movietheateratlas.com/pennsylvania/harrisburg/,https://movietheateratlas.com/stats/
+103,Humble,TX,Texas,5,https://movietheateratlas.com/texas/humble/,https://movietheateratlas.com/stats/
+104,Irvine,CA,California,5,https://movietheateratlas.com/california/irvine/,https://movietheateratlas.com/stats/
+105,Jacksonville,NC,North Carolina,5,https://movietheateratlas.com/north-carolina/jacksonville/,https://movietheateratlas.com/stats/
+106,Kalamazoo,MI,Michigan,5,https://movietheateratlas.com/michigan/kalamazoo/,https://movietheateratlas.com/stats/
+107,Katy,TX,Texas,5,https://movietheateratlas.com/texas/katy/,https://movietheateratlas.com/stats/
+108,Largo,FL,Florida,5,https://movietheateratlas.com/florida/largo/,https://movietheateratlas.com/stats/
+109,Lexington,KY,Kentucky,5,https://movietheateratlas.com/kentucky/lexington/,https://movietheateratlas.com/stats/
+110,Lubbock,TX,Texas,5,https://movietheateratlas.com/texas/lubbock/,https://movietheateratlas.com/stats/
+111,Madison,WI,Wisconsin,5,https://movietheateratlas.com/wisconsin/madison/,https://movietheateratlas.com/stats/
+112,Milwaukee,WI,Wisconsin,5,https://movietheateratlas.com/wisconsin/milwaukee/,https://movietheateratlas.com/stats/
+113,Naples,FL,Florida,5,https://movietheateratlas.com/florida/naples/,https://movietheateratlas.com/stats/
+114,New Braunfels,TX,Texas,5,https://movietheateratlas.com/texas/new-braunfels/,https://movietheateratlas.com/stats/
+115,Norfolk,VA,Virginia,5,https://movietheateratlas.com/virginia/norfolk/,https://movietheateratlas.com/stats/
+116,Pasadena,CA,California,5,https://movietheateratlas.com/california/pasadena/,https://movietheateratlas.com/stats/
+117,Plano,TX,Texas,5,https://movietheateratlas.com/texas/plano/,https://movietheateratlas.com/stats/
+118,Princeton,NJ,New Jersey,5,https://movietheateratlas.com/new-jersey/princeton/,https://movietheateratlas.com/stats/
+119,Redmond,WA,Washington,5,https://movietheateratlas.com/washington/redmond/,https://movietheateratlas.com/stats/
+120,Reno,NV,Nevada,5,https://movietheateratlas.com/nevada/reno/,https://movietheateratlas.com/stats/
+121,Rogers,AR,Arkansas,5,https://movietheateratlas.com/arkansas/rogers/,https://movietheateratlas.com/stats/
+122,Santa Barbara,CA,California,5,https://movietheateratlas.com/california/santa-barbara/,https://movietheateratlas.com/stats/
+123,Saratoga Springs,NY,New York,5,https://movietheateratlas.com/new-york/saratoga-springs/,https://movietheateratlas.com/stats/
+124,Springfield,MO,Missouri,5,https://movietheateratlas.com/missouri/springfield/,https://movietheateratlas.com/stats/
+125,Tallahassee,FL,Florida,5,https://movietheateratlas.com/florida/tallahassee/,https://movietheateratlas.com/stats/
+126,Thousand Oaks,CA,California,5,https://movietheateratlas.com/california/thousand-oaks/,https://movietheateratlas.com/stats/
+127,Vineland,NJ,New Jersey,5,https://movietheateratlas.com/new-jersey/vineland/,https://movietheateratlas.com/stats/
+128,York,PA,Pennsylvania,5,https://movietheateratlas.com/pennsylvania/york/,https://movietheateratlas.com/stats/
+129,Youngstown,OH,Ohio,5,https://movietheateratlas.com/ohio/youngstown/,https://movietheateratlas.com/stats/
+130,Aiken,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/aiken/,https://movietheateratlas.com/stats/
+131,Albany,NY,New York,4,https://movietheateratlas.com/new-york/albany/,https://movietheateratlas.com/stats/
+132,Alexandria,VA,Virginia,4,https://movietheateratlas.com/virginia/alexandria/,https://movietheateratlas.com/stats/
+133,Allentown,PA,Pennsylvania,4,https://movietheateratlas.com/pennsylvania/allentown/,https://movietheateratlas.com/stats/
+134,Alpharetta,GA,Georgia,4,https://movietheateratlas.com/georgia/alpharetta/,https://movietheateratlas.com/stats/
+135,Anchorage,AK,Alaska,4,https://movietheateratlas.com/alaska/anchorage/,https://movietheateratlas.com/stats/
+136,Athens,GA,Georgia,4,https://movietheateratlas.com/georgia/athens/,https://movietheateratlas.com/stats/
+137,Aurora,CO,Colorado,4,https://movietheateratlas.com/colorado/aurora/,https://movietheateratlas.com/stats/
+138,Bellevue,WA,Washington,4,https://movietheateratlas.com/washington/bellevue/,https://movietheateratlas.com/stats/
+139,Billings,MT,Montana,4,https://movietheateratlas.com/montana/billings/,https://movietheateratlas.com/stats/
+140,Birmingham,AL,Alabama,4,https://movietheateratlas.com/alabama/birmingham/,https://movietheateratlas.com/stats/
+141,Bloomington,IN,Indiana,4,https://movietheateratlas.com/indiana/bloomington/,https://movietheateratlas.com/stats/
+142,Bowling Green,KY,Kentucky,4,https://movietheateratlas.com/kentucky/bowling-green/,https://movietheateratlas.com/stats/
+143,Bradenton,FL,Florida,4,https://movietheateratlas.com/florida/bradenton/,https://movietheateratlas.com/stats/
+144,Bremerton,WA,Washington,4,https://movietheateratlas.com/washington/bremerton/,https://movietheateratlas.com/stats/
+145,Broken Arrow,OK,Oklahoma,4,https://movietheateratlas.com/oklahoma/broken-arrow/,https://movietheateratlas.com/stats/
+146,Bronx,NY,New York,4,https://movietheateratlas.com/new-york/bronx/,https://movietheateratlas.com/stats/
+147,Brownsville,TX,Texas,4,https://movietheateratlas.com/texas/brownsville/,https://movietheateratlas.com/stats/
+148,Canton,GA,Georgia,4,https://movietheateratlas.com/georgia/canton/,https://movietheateratlas.com/stats/
+149,Chula Vista,CA,California,4,https://movietheateratlas.com/california/chula-vista/,https://movietheateratlas.com/stats/
+150,Clearwater,FL,Florida,4,https://movietheateratlas.com/florida/clearwater/,https://movietheateratlas.com/stats/
+151,Columbia,MD,Maryland,4,https://movietheateratlas.com/maryland/columbia/,https://movietheateratlas.com/stats/
+152,Creve Coeur,MO,Missouri,4,https://movietheateratlas.com/missouri/creve-coeur/,https://movietheateratlas.com/stats/
+153,Culver City,CA,California,4,https://movietheateratlas.com/california/culver-city/,https://movietheateratlas.com/stats/
+154,Davie,FL,Florida,4,https://movietheateratlas.com/florida/davie/,https://movietheateratlas.com/stats/
+155,Deer Park,NY,New York,4,https://movietheateratlas.com/new-york/deer-park/,https://movietheateratlas.com/stats/
+156,Detroit Lakes,MN,Minnesota,4,https://movietheateratlas.com/minnesota/detroit-lakes/,https://movietheateratlas.com/stats/
+157,Dothan,AL,Alabama,4,https://movietheateratlas.com/alabama/dothan/,https://movietheateratlas.com/stats/
+158,East Brunswick,NJ,New Jersey,4,https://movietheateratlas.com/new-jersey/east-brunswick/,https://movietheateratlas.com/stats/
+159,Edison,NJ,New Jersey,4,https://movietheateratlas.com/new-jersey/edison/,https://movietheateratlas.com/stats/
+160,Enterprise,AL,Alabama,4,https://movietheateratlas.com/alabama/enterprise/,https://movietheateratlas.com/stats/
+161,Evansville,IN,Indiana,4,https://movietheateratlas.com/indiana/evansville/,https://movietheateratlas.com/stats/
+162,Fayetteville,AR,Arkansas,4,https://movietheateratlas.com/arkansas/fayetteville/,https://movietheateratlas.com/stats/
+163,Fort Smith,AR,Arkansas,4,https://movietheateratlas.com/arkansas/fort-smith/,https://movietheateratlas.com/stats/
+164,Frederick,MD,Maryland,4,https://movietheateratlas.com/maryland/frederick/,https://movietheateratlas.com/stats/
+165,Fredericksburg,VA,Virginia,4,https://movietheateratlas.com/virginia/fredericksburg/,https://movietheateratlas.com/stats/
+166,Fresno,CA,California,4,https://movietheateratlas.com/california/fresno/,https://movietheateratlas.com/stats/
+167,Glendale,AZ,Arizona,4,https://movietheateratlas.com/arizona/glendale/,https://movietheateratlas.com/stats/
+168,Greensboro,NC,North Carolina,4,https://movietheateratlas.com/north-carolina/greensboro/,https://movietheateratlas.com/stats/
+169,Greenville,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/greenville/,https://movietheateratlas.com/stats/
+170,Greenwood,IN,Indiana,4,https://movietheateratlas.com/indiana/greenwood/,https://movietheateratlas.com/stats/
+171,Griffin,GA,Georgia,4,https://movietheateratlas.com/georgia/griffin/,https://movietheateratlas.com/stats/
+172,Hagerstown,MD,Maryland,4,https://movietheateratlas.com/maryland/hagerstown/,https://movietheateratlas.com/stats/
+173,Hanford,CA,California,4,https://movietheateratlas.com/california/hanford/,https://movietheateratlas.com/stats/
+174,Hilton Head Island,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/hilton-head-island/,https://movietheateratlas.com/stats/
+175,Hot Springs,AR,Arkansas,4,https://movietheateratlas.com/arkansas/hot-springs/,https://movietheateratlas.com/stats/
+176,Hudson,NY,New York,4,https://movietheateratlas.com/new-york/hudson/,https://movietheateratlas.com/stats/
+177,Ithaca,NY,New York,4,https://movietheateratlas.com/new-york/ithaca/,https://movietheateratlas.com/stats/
+178,Jackson,TN,Tennessee,4,https://movietheateratlas.com/tennessee/jackson/,https://movietheateratlas.com/stats/
+179,Killeen,TX,Texas,4,https://movietheateratlas.com/texas/killeen/,https://movietheateratlas.com/stats/
+180,Lake City,FL,Florida,4,https://movietheateratlas.com/florida/lake-city/,https://movietheateratlas.com/stats/
+181,Lakewood,WA,Washington,4,https://movietheateratlas.com/washington/lakewood/,https://movietheateratlas.com/stats/
+182,Lewiston,ID,Idaho,4,https://movietheateratlas.com/idaho/lewiston/,https://movietheateratlas.com/stats/
+183,Lombard,IL,Illinois,4,https://movietheateratlas.com/illinois/lombard/,https://movietheateratlas.com/stats/
+184,Lufkin,TX,Texas,4,https://movietheateratlas.com/texas/lufkin/,https://movietheateratlas.com/stats/
+185,Lynchburg,VA,Virginia,4,https://movietheateratlas.com/virginia/lynchburg/,https://movietheateratlas.com/stats/
+186,Marietta,GA,Georgia,4,https://movietheateratlas.com/georgia/marietta/,https://movietheateratlas.com/stats/
+187,Mesa,AZ,Arizona,4,https://movietheateratlas.com/arizona/mesa/,https://movietheateratlas.com/stats/
+188,Moorestown,NJ,New Jersey,4,https://movietheateratlas.com/new-jersey/moorestown/,https://movietheateratlas.com/stats/
+189,Myrtle Beach,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/myrtle-beach/,https://movietheateratlas.com/stats/
+190,New Orleans,LA,Louisiana,4,https://movietheateratlas.com/louisiana/new-orleans/,https://movietheateratlas.com/stats/
+191,Newark,DE,Delaware,4,https://movietheateratlas.com/delaware/newark/,https://movietheateratlas.com/stats/
+192,Newark,NJ,New Jersey,4,https://movietheateratlas.com/new-jersey/newark/,https://movietheateratlas.com/stats/
+193,Oakland,CA,California,4,https://movietheateratlas.com/california/oakland/,https://movietheateratlas.com/stats/
+194,Ogden,UT,Utah,4,https://movietheateratlas.com/utah/ogden/,https://movietheateratlas.com/stats/
+195,Palm Beach Gardens,FL,Florida,4,https://movietheateratlas.com/florida/palm-beach-gardens/,https://movietheateratlas.com/stats/
+196,Pembroke Pines,FL,Florida,4,https://movietheateratlas.com/florida/pembroke-pines/,https://movietheateratlas.com/stats/
+197,Pleasant Hill,CA,California,4,https://movietheateratlas.com/california/pleasant-hill/,https://movietheateratlas.com/stats/
+198,Rockford,IL,Illinois,4,https://movietheateratlas.com/illinois/rockford/,https://movietheateratlas.com/stats/
+199,Roosevelt,UT,Utah,4,https://movietheateratlas.com/utah/roosevelt/,https://movietheateratlas.com/stats/
+200,Round Rock,TX,Texas,4,https://movietheateratlas.com/texas/round-rock/,https://movietheateratlas.com/stats/
+201,Salina,KS,Kansas,4,https://movietheateratlas.com/kansas/salina/,https://movietheateratlas.com/stats/
+202,San Angelo,TX,Texas,4,https://movietheateratlas.com/texas/san-angelo/,https://movietheateratlas.com/stats/
+203,Santa Fe,NM,New Mexico,4,https://movietheateratlas.com/new-mexico/santa-fe/,https://movietheateratlas.com/stats/
+204,Santa Rosa,CA,California,4,https://movietheateratlas.com/california/santa-rosa/,https://movietheateratlas.com/stats/
+205,Sarasota,FL,Florida,4,https://movietheateratlas.com/florida/sarasota/,https://movietheateratlas.com/stats/
+206,Schaumburg,IL,Illinois,4,https://movietheateratlas.com/illinois/schaumburg/,https://movietheateratlas.com/stats/
+207,Silver Spring,MD,Maryland,4,https://movietheateratlas.com/maryland/silver-spring/,https://movietheateratlas.com/stats/
+208,Skokie,IL,Illinois,4,https://movietheateratlas.com/illinois/skokie/,https://movietheateratlas.com/stats/
+209,Snellville,GA,Georgia,4,https://movietheateratlas.com/georgia/snellville/,https://movietheateratlas.com/stats/
+210,Spartanburg,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/spartanburg/,https://movietheateratlas.com/stats/
+211,Springfield,IL,Illinois,4,https://movietheateratlas.com/illinois/springfield/,https://movietheateratlas.com/stats/
+212,Springfield,MA,Massachusetts,4,https://movietheateratlas.com/massachusetts/springfield/,https://movietheateratlas.com/stats/
+213,Springfield,OR,Oregon,4,https://movietheateratlas.com/oregon/springfield/,https://movietheateratlas.com/stats/
+214,Staten Island,NY,New York,4,https://movietheateratlas.com/new-york/staten-island/,https://movietheateratlas.com/stats/
+215,Summerville,SC,South Carolina,4,https://movietheateratlas.com/south-carolina/summerville/,https://movietheateratlas.com/stats/
+216,Sunrise,FL,Florida,4,https://movietheateratlas.com/florida/sunrise/,https://movietheateratlas.com/stats/
+217,Tempe,AZ,Arizona,4,https://movietheateratlas.com/arizona/tempe/,https://movietheateratlas.com/stats/
+218,Temple,TX,Texas,4,https://movietheateratlas.com/texas/temple/,https://movietheateratlas.com/stats/
+219,Toledo,OH,Ohio,4,https://movietheateratlas.com/ohio/toledo/,https://movietheateratlas.com/stats/
+220,Twin Falls,ID,Idaho,4,https://movietheateratlas.com/idaho/twin-falls/,https://movietheateratlas.com/stats/
+221,Vernon Hills,IL,Illinois,4,https://movietheateratlas.com/illinois/vernon-hills/,https://movietheateratlas.com/stats/
+222,Visalia,CA,California,4,https://movietheateratlas.com/california/visalia/,https://movietheateratlas.com/stats/
+223,Wilmington,DE,Delaware,4,https://movietheateratlas.com/delaware/wilmington/,https://movietheateratlas.com/stats/
+224,Wilmington,NC,North Carolina,4,https://movietheateratlas.com/north-carolina/wilmington/,https://movietheateratlas.com/stats/
+225,Yonkers,NY,New York,4,https://movietheateratlas.com/new-york/yonkers/,https://movietheateratlas.com/stats/
+226,Altoona,PA,Pennsylvania,3,https://movietheateratlas.com/pennsylvania/altoona/,https://movietheateratlas.com/stats/
+227,Amarillo,TX,Texas,3,https://movietheateratlas.com/texas/amarillo/,https://movietheateratlas.com/stats/
+228,Ankeny,IA,Iowa,3,https://movietheateratlas.com/iowa/ankeny/,https://movietheateratlas.com/stats/
+229,Appleton,WI,Wisconsin,3,https://movietheateratlas.com/wisconsin/appleton/,https://movietheateratlas.com/stats/
+230,Ashburn,VA,Virginia,3,https://movietheateratlas.com/virginia/ashburn/,https://movietheateratlas.com/stats/
+231,Ashtabula,OH,Ohio,3,https://movietheateratlas.com/ohio/ashtabula/,https://movietheateratlas.com/stats/
+232,Auburn,NY,New York,3,https://movietheateratlas.com/new-york/auburn/,https://movietheateratlas.com/stats/
+233,Auburn,WA,Washington,3,https://movietheateratlas.com/washington/auburn/,https://movietheateratlas.com/stats/
+234,Bangor,ME,Maine,3,https://movietheateratlas.com/maine/bangor/,https://movietheateratlas.com/stats/
+235,Bartlesville,OK,Oklahoma,3,https://movietheateratlas.com/oklahoma/bartlesville/,https://movietheateratlas.com/stats/
+236,Battle Creek,MI,Michigan,3,https://movietheateratlas.com/michigan/battle-creek/,https://movietheateratlas.com/stats/
+237,Beaverton,OR,Oregon,3,https://movietheateratlas.com/oregon/beaverton/,https://movietheateratlas.com/stats/
+238,Berkeley,CA,California,3,https://movietheateratlas.com/california/berkeley/,https://movietheateratlas.com/stats/
+239,Big Spring,TX,Texas,3,https://movietheateratlas.com/texas/big-spring/,https://movietheateratlas.com/stats/
+240,Bluefield,WV,West Virginia,3,https://movietheateratlas.com/west-virginia/bluefield/,https://movietheateratlas.com/stats/
+241,Boone,NC,North Carolina,3,https://movietheateratlas.com/north-carolina/boone/,https://movietheateratlas.com/stats/
+242,Boston,MA,Massachusetts,3,https://movietheateratlas.com/massachusetts/boston/,https://movietheateratlas.com/stats/
+243,Boynton Beach,FL,Florida,3,https://movietheateratlas.com/florida/boynton-beach/,https://movietheateratlas.com/stats/
+244,Branson,MO,Missouri,3,https://movietheateratlas.com/missouri/branson/,https://movietheateratlas.com/stats/
+245,Brea,CA,California,3,https://movietheateratlas.com/california/brea/,https://movietheateratlas.com/stats/
+246,Brentwood,CA,California,3,https://movietheateratlas.com/california/brentwood/,https://movietheateratlas.com/stats/
+247,Buena Park,CA,California,3,https://movietheateratlas.com/california/buena-park/,https://movietheateratlas.com/stats/
+248,Buford,GA,Georgia,3,https://movietheateratlas.com/georgia/buford/,https://movietheateratlas.com/stats/
+249,Camarillo,CA,California,3,https://movietheateratlas.com/california/camarillo/,https://movietheateratlas.com/stats/
+250,Campbell,CA,California,3,https://movietheateratlas.com/california/campbell/,https://movietheateratlas.com/stats/

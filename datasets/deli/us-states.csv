@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,7228,39431263,18.33,83.9,2.0,https://deliatlas.com/stats/
+NY,New York,5939,19867248,29.89,56.6,1.2,https://deliatlas.com/stats/
+TX,Texas,5709,31290831,18.24,85.0,1.6,https://deliatlas.com/stats/
+FL,Florida,4656,23372215,19.92,80.3,1.4,https://deliatlas.com/stats/
+IL,Illinois,2990,12710158,23.52,84.2,1.1,https://deliatlas.com/stats/
+PA,Pennsylvania,2956,13078751,22.6,75.3,1.8,https://deliatlas.com/stats/
+OH,Ohio,2755,11883304,23.18,86.5,1.6,https://deliatlas.com/stats/
+GA,Georgia,2345,11180878,20.97,83.3,1.5,https://deliatlas.com/stats/
+MI,Michigan,2321,10140459,22.89,86.0,1.4,https://deliatlas.com/stats/
+NC,North Carolina,2189,11046024,19.82,83.8,1.8,https://deliatlas.com/stats/
+NJ,New Jersey,2178,9500851,22.92,68.9,1.6,https://deliatlas.com/stats/
+VA,Virginia,1820,8811195,20.66,82.7,1.7,https://deliatlas.com/stats/
+TN,Tennessee,1572,7227750,21.75,80.9,1.7,https://deliatlas.com/stats/
+IN,Indiana,1410,6924275,20.36,86.8,1.4,https://deliatlas.com/stats/
+WA,Washington,1392,7958180,17.49,84.9,1.4,https://deliatlas.com/stats/
+WI,Wisconsin,1375,5960975,23.07,88.1,1.3,https://deliatlas.com/stats/
+CO,Colorado,1347,5957493,22.61,87.9,1.4,https://deliatlas.com/stats/
+MD,Maryland,1326,6263220,21.17,80.8,1.4,https://deliatlas.com/stats/
+AZ,Arizona,1310,7582384,17.28,87.2,1.5,https://deliatlas.com/stats/
+MO,Missouri,1272,6245466,20.37,86.0,1.5,https://deliatlas.com/stats/
+MA,Massachusetts,1228,7136171,17.21,83.4,1.3,https://deliatlas.com/stats/
+SC,South Carolina,1202,5478831,21.94,82.1,1.8,https://deliatlas.com/stats/
+MN,Minnesota,1095,5793151,18.9,88.9,1.6,https://deliatlas.com/stats/
+LA,Louisiana,1029,4597740,22.38,82.0,2.2,https://deliatlas.com/stats/
+CT,Connecticut,1022,3675069,27.81,75.0,2.2,https://deliatlas.com/stats/
+AL,Alabama,1010,5157699,19.58,83.8,2.1,https://deliatlas.com/stats/
+KY,Kentucky,875,4588372,19.07,86.7,1.3,https://deliatlas.com/stats/
+OR,Oregon,860,4272371,20.13,78.6,2.2,https://deliatlas.com/stats/
+OK,Oklahoma,810,4095393,19.78,82.5,2.8,https://deliatlas.com/stats/
+NV,Nevada,708,3267467,21.67,89.0,2.5,https://deliatlas.com/stats/
+IA,Iowa,705,3241488,21.75,90.1,1.7,https://deliatlas.com/stats/
+MS,Mississippi,643,2943045,21.85,79.2,1.2,https://deliatlas.com/stats/
+UT,Utah,605,3503613,17.27,87.9,2.8,https://deliatlas.com/stats/
+KS,Kansas,578,2970606,19.46,88.9,2.4,https://deliatlas.com/stats/
+AR,Arkansas,552,3088354,17.87,85.5,2.4,https://deliatlas.com/stats/
+NE,Nebraska,469,2005465,23.39,90.2,2.1,https://deliatlas.com/stats/
+WV,West Virginia,350,1769979,19.77,83.4,1.1,https://deliatlas.com/stats/
+ID,Idaho,346,2001619,17.29,86.7,1.4,https://deliatlas.com/stats/
+NM,New Mexico,342,2130256,16.05,87.4,1.5,https://deliatlas.com/stats/
+ME,Maine,309,1405012,21.99,79.9,2.6,https://deliatlas.com/stats/
+NH,New Hampshire,297,1409032,21.08,82.2,1.3,https://deliatlas.com/stats/
+DC,District of Columbia,292,702250,41.58,76.4,2.1,https://deliatlas.com/stats/
+HI,Hawaii,258,1446146,17.84,81.4,1.6,https://deliatlas.com/stats/
+RI,Rhode Island,241,1112308,21.67,82.2,0.0,https://deliatlas.com/stats/
+MT,Montana,229,1137233,20.14,83.8,3.5,https://deliatlas.com/stats/
+DE,Delaware,214,1051917,20.34,75.2,1.4,https://deliatlas.com/stats/
+SD,South Dakota,182,924669,19.68,89.6,1.6,https://deliatlas.com/stats/
+ND,North Dakota,170,796568,21.34,83.5,2.4,https://deliatlas.com/stats/
+VT,Vermont,148,648493,22.82,78.4,0.7,https://deliatlas.com/stats/
+AK,Alaska,138,740133,18.65,85.5,0.7,https://deliatlas.com/stats/
+WY,Wyoming,138,587618,23.48,87.0,0.7,https://deliatlas.com/stats/

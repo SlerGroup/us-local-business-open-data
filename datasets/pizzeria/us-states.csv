@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,10341,39431263,26.23,76.5,1.7,https://pizzeriaatlas.com/stats/
+TX,Texas,8084,31290831,25.84,81.0,1.0,https://pizzeriaatlas.com/stats/
+NY,New York,7890,19867248,39.71,64.7,0.9,https://pizzeriaatlas.com/stats/
+FL,Florida,7283,23372215,31.16,73.0,1.3,https://pizzeriaatlas.com/stats/
+PA,Pennsylvania,6124,13078751,46.82,70.3,1.3,https://pizzeriaatlas.com/stats/
+OH,Ohio,4987,11883304,41.97,80.1,1.3,https://pizzeriaatlas.com/stats/
+IL,Illinois,4422,12710158,34.79,77.4,1.3,https://pizzeriaatlas.com/stats/
+NJ,New Jersey,4128,9500851,43.45,66.7,1.5,https://pizzeriaatlas.com/stats/
+GA,Georgia,3875,11180878,34.66,85.5,1.3,https://pizzeriaatlas.com/stats/
+MI,Michigan,3671,10140459,36.2,80.8,1.3,https://pizzeriaatlas.com/stats/
+NC,North Carolina,3482,11046024,31.52,83.8,1.5,https://pizzeriaatlas.com/stats/
+MA,Massachusetts,3098,7136171,43.41,75.4,2.1,https://pizzeriaatlas.com/stats/
+IN,Indiana,2911,6924275,42.04,80.8,1.0,https://pizzeriaatlas.com/stats/
+VA,Virginia,2865,8811195,32.52,80.9,1.8,https://pizzeriaatlas.com/stats/
+MO,Missouri,2267,6245466,36.3,82.0,0.8,https://pizzeriaatlas.com/stats/
+TN,Tennessee,2167,7227750,29.98,81.0,1.5,https://pizzeriaatlas.com/stats/
+WA,Washington,2099,7958180,26.38,80.6,1.5,https://pizzeriaatlas.com/stats/
+AZ,Arizona,1965,7582384,25.92,82.2,1.2,https://pizzeriaatlas.com/stats/
+MD,Maryland,1932,6263220,30.85,79.5,1.2,https://pizzeriaatlas.com/stats/
+KY,Kentucky,1914,4588372,41.71,81.6,1.0,https://pizzeriaatlas.com/stats/
+WI,Wisconsin,1810,5960975,30.36,79.3,1.0,https://pizzeriaatlas.com/stats/
+CO,Colorado,1787,5957493,30.0,79.3,1.5,https://pizzeriaatlas.com/stats/
+SC,South Carolina,1777,5478831,32.43,82.1,0.8,https://pizzeriaatlas.com/stats/
+CT,Connecticut,1737,3675069,47.26,68.4,2.6,https://pizzeriaatlas.com/stats/
+MN,Minnesota,1673,5793151,28.88,78.7,2.1,https://pizzeriaatlas.com/stats/
+OK,Oklahoma,1316,4095393,32.13,70.5,1.3,https://pizzeriaatlas.com/stats/
+AL,Alabama,1268,5157699,24.58,83.0,1.3,https://pizzeriaatlas.com/stats/
+OR,Oregon,1267,4272371,29.66,82.2,1.0,https://pizzeriaatlas.com/stats/
+LA,Louisiana,1062,4597740,23.1,81.2,0.6,https://pizzeriaatlas.com/stats/
+NV,Nevada,1029,3267467,31.49,74.8,1.1,https://pizzeriaatlas.com/stats/
+IA,Iowa,1023,3241488,31.56,68.9,1.5,https://pizzeriaatlas.com/stats/
+KS,Kansas,1019,2970606,34.3,80.8,1.8,https://pizzeriaatlas.com/stats/
+AR,Arkansas,956,3088354,30.96,78.5,0.4,https://pizzeriaatlas.com/stats/
+UT,Utah,890,3503613,25.4,81.6,1.8,https://pizzeriaatlas.com/stats/
+WV,West Virginia,828,1769979,46.78,78.3,2.1,https://pizzeriaatlas.com/stats/
+MS,Mississippi,697,2943045,23.68,81.1,1.0,https://pizzeriaatlas.com/stats/
+NH,New Hampshire,638,1409032,45.28,76.6,1.4,https://pizzeriaatlas.com/stats/
+ID,Idaho,580,2001619,28.98,79.5,1.6,https://pizzeriaatlas.com/stats/
+NE,Nebraska,578,2005465,28.82,69.4,0.9,https://pizzeriaatlas.com/stats/
+NM,New Mexico,545,2130256,25.58,81.7,1.7,https://pizzeriaatlas.com/stats/
+RI,Rhode Island,520,1112308,46.75,68.1,1.7,https://pizzeriaatlas.com/stats/
+ME,Maine,458,1405012,32.6,73.4,1.3,https://pizzeriaatlas.com/stats/
+DE,Delaware,385,1051917,36.6,80.3,2.9,https://pizzeriaatlas.com/stats/
+MT,Montana,369,1137233,32.45,73.7,1.9,https://pizzeriaatlas.com/stats/
+SD,South Dakota,362,924669,39.15,65.7,1.4,https://pizzeriaatlas.com/stats/
+HI,Hawaii,316,1446146,21.85,79.1,1.9,https://pizzeriaatlas.com/stats/
+ND,North Dakota,307,796568,38.54,68.1,2.3,https://pizzeriaatlas.com/stats/
+DC,District of Columbia,261,702250,37.17,71.3,0.4,https://pizzeriaatlas.com/stats/
+AK,Alaska,221,740133,29.86,74.7,0.5,https://pizzeriaatlas.com/stats/
+VT,Vermont,209,648493,32.23,77.5,0.5,https://pizzeriaatlas.com/stats/
+WY,Wyoming,182,587618,30.97,77.5,1.1,https://pizzeriaatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,5836,31290831,18.65,80.4,2.1,https://burgerjointatlas.com/stats/
+CA,California,5563,39431263,14.11,78.2,2.4,https://burgerjointatlas.com/stats/
+FL,Florida,2737,23372215,11.71,77.3,1.3,https://burgerjointatlas.com/stats/
+NY,New York,2169,19867248,10.92,74.7,1.3,https://burgerjointatlas.com/stats/
+IL,Illinois,1668,12710158,13.12,78.8,1.4,https://burgerjointatlas.com/stats/
+GA,Georgia,1435,11180878,12.83,80.8,1.0,https://burgerjointatlas.com/stats/
+NC,North Carolina,1380,11046024,12.49,81.0,2.2,https://burgerjointatlas.com/stats/
+OH,Ohio,1260,11883304,10.6,83.2,1.7,https://burgerjointatlas.com/stats/
+MI,Michigan,1250,10140459,12.33,80.2,2.5,https://burgerjointatlas.com/stats/
+PA,Pennsylvania,1149,13078751,8.79,80.0,1.5,https://burgerjointatlas.com/stats/
+AZ,Arizona,1131,7582384,14.92,78.0,1.4,https://burgerjointatlas.com/stats/
+TN,Tennessee,1096,7227750,15.16,82.8,1.6,https://burgerjointatlas.com/stats/
+NJ,New Jersey,995,9500851,10.47,77.8,1.3,https://burgerjointatlas.com/stats/
+WA,Washington,921,7958180,11.57,76.4,1.6,https://burgerjointatlas.com/stats/
+VA,Virginia,917,8811195,10.41,85.4,2.2,https://burgerjointatlas.com/stats/
+MO,Missouri,877,6245466,14.04,82.7,1.0,https://burgerjointatlas.com/stats/
+OK,Oklahoma,852,4095393,20.8,81.3,1.3,https://burgerjointatlas.com/stats/
+AL,Alabama,821,5157699,15.92,82.1,1.0,https://burgerjointatlas.com/stats/
+CO,Colorado,811,5957493,13.61,84.1,1.1,https://burgerjointatlas.com/stats/
+IN,Indiana,759,6924275,10.96,83.3,2.0,https://burgerjointatlas.com/stats/
+LA,Louisiana,745,4597740,16.2,82.8,1.1,https://burgerjointatlas.com/stats/
+SC,South Carolina,734,5478831,13.4,79.8,1.1,https://burgerjointatlas.com/stats/
+WI,Wisconsin,657,5960975,11.02,80.8,1.1,https://burgerjointatlas.com/stats/
+OR,Oregon,631,4272371,14.77,76.7,2.1,https://burgerjointatlas.com/stats/
+AR,Arkansas,594,3088354,19.23,82.5,1.3,https://burgerjointatlas.com/stats/
+MA,Massachusetts,571,7136171,8.0,75.8,1.9,https://burgerjointatlas.com/stats/
+KY,Kentucky,536,4588372,11.68,79.1,1.1,https://burgerjointatlas.com/stats/
+KS,Kansas,517,2970606,17.4,84.9,3.1,https://burgerjointatlas.com/stats/
+MN,Minnesota,506,5793151,8.73,84.2,1.8,https://burgerjointatlas.com/stats/
+MD,Maryland,503,6263220,8.03,84.3,1.6,https://burgerjointatlas.com/stats/
+MS,Mississippi,502,2943045,17.06,78.5,2.0,https://burgerjointatlas.com/stats/
+UT,Utah,500,3503613,14.27,86.8,1.0,https://burgerjointatlas.com/stats/
+NV,Nevada,475,3267467,14.54,81.1,2.1,https://burgerjointatlas.com/stats/
+NM,New Mexico,434,2130256,20.37,77.0,1.8,https://burgerjointatlas.com/stats/
+CT,Connecticut,378,3675069,10.29,78.0,1.6,https://burgerjointatlas.com/stats/
+ID,Idaho,308,2001619,15.39,76.6,2.6,https://burgerjointatlas.com/stats/
+IA,Iowa,307,3241488,9.47,83.4,1.0,https://burgerjointatlas.com/stats/
+NE,Nebraska,231,2005465,11.52,83.5,2.6,https://burgerjointatlas.com/stats/
+WV,West Virginia,205,1769979,11.58,78.0,1.5,https://burgerjointatlas.com/stats/
+HI,Hawaii,170,1446146,11.76,72.4,2.4,https://burgerjointatlas.com/stats/
+MT,Montana,127,1137233,11.17,68.5,2.4,https://burgerjointatlas.com/stats/
+ME,Maine,115,1405012,8.18,72.2,0.0,https://burgerjointatlas.com/stats/
+SD,South Dakota,110,924669,11.9,80.0,0.0,https://burgerjointatlas.com/stats/
+NH,New Hampshire,109,1409032,7.74,78.0,1.8,https://burgerjointatlas.com/stats/
+RI,Rhode Island,103,1112308,9.26,76.7,1.9,https://burgerjointatlas.com/stats/
+ND,North Dakota,95,796568,11.93,80.0,3.2,https://burgerjointatlas.com/stats/
+DE,Delaware,92,1051917,8.75,82.6,0.0,https://burgerjointatlas.com/stats/
+AK,Alaska,90,740133,12.16,65.6,1.1,https://burgerjointatlas.com/stats/
+DC,District of Columbia,85,702250,12.1,82.4,2.4,https://burgerjointatlas.com/stats/
+WY,Wyoming,77,587618,13.1,67.5,0.0,https://burgerjointatlas.com/stats/
+VT,Vermont,48,648493,7.4,72.9,2.1,https://burgerjointatlas.com/stats/

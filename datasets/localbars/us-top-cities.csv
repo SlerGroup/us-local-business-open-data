@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1514,https://localbarsatlas.com/new-york/new-york/,https://localbarsatlas.com/stats/
+2,Houston,TX,Texas,949,https://localbarsatlas.com/texas/houston/,https://localbarsatlas.com/stats/
+3,Chicago,IL,Illinois,927,https://localbarsatlas.com/illinois/chicago/,https://localbarsatlas.com/stats/
+4,Los Angeles,CA,California,574,https://localbarsatlas.com/california/los-angeles/,https://localbarsatlas.com/stats/
+5,Las Vegas,NV,Nevada,538,https://localbarsatlas.com/nevada/las-vegas/,https://localbarsatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,513,https://localbarsatlas.com/pennsylvania/philadelphia/,https://localbarsatlas.com/stats/
+7,Brooklyn,NY,New York,500,https://localbarsatlas.com/new-york/brooklyn/,https://localbarsatlas.com/stats/
+8,San Antonio,TX,Texas,476,https://localbarsatlas.com/texas/san-antonio/,https://localbarsatlas.com/stats/
+9,San Francisco,CA,California,441,https://localbarsatlas.com/california/san-francisco/,https://localbarsatlas.com/stats/
+10,Austin,TX,Texas,401,https://localbarsatlas.com/texas/austin/,https://localbarsatlas.com/stats/
+11,New Orleans,LA,Louisiana,369,https://localbarsatlas.com/louisiana/new-orleans/,https://localbarsatlas.com/stats/
+12,Portland,OR,Oregon,369,https://localbarsatlas.com/oregon/portland/,https://localbarsatlas.com/stats/
+13,Dallas,TX,Texas,365,https://localbarsatlas.com/texas/dallas/,https://localbarsatlas.com/stats/
+14,Atlanta,GA,Georgia,354,https://localbarsatlas.com/georgia/atlanta/,https://localbarsatlas.com/stats/
+15,Seattle,WA,Washington,346,https://localbarsatlas.com/washington/seattle/,https://localbarsatlas.com/stats/
+16,Denver,CO,Colorado,337,https://localbarsatlas.com/colorado/denver/,https://localbarsatlas.com/stats/
+17,Milwaukee,WI,Wisconsin,335,https://localbarsatlas.com/wisconsin/milwaukee/,https://localbarsatlas.com/stats/
+18,Orlando,FL,Florida,334,https://localbarsatlas.com/florida/orlando/,https://localbarsatlas.com/stats/
+19,Miami,FL,Florida,332,https://localbarsatlas.com/florida/miami/,https://localbarsatlas.com/stats/
+20,Washington,DC,District of Columbia,328,https://localbarsatlas.com/district-of-columbia/washington/,https://localbarsatlas.com/stats/
+21,San Diego,CA,California,294,https://localbarsatlas.com/california/san-diego/,https://localbarsatlas.com/stats/
+22,Baltimore,MD,Maryland,286,https://localbarsatlas.com/maryland/baltimore/,https://localbarsatlas.com/stats/
+23,Columbus,OH,Ohio,281,https://localbarsatlas.com/ohio/columbus/,https://localbarsatlas.com/stats/
+24,Pittsburgh,PA,Pennsylvania,278,https://localbarsatlas.com/pennsylvania/pittsburgh/,https://localbarsatlas.com/stats/
+25,Detroit,MI,Michigan,261,https://localbarsatlas.com/michigan/detroit/,https://localbarsatlas.com/stats/
+26,Nashville,TN,Tennessee,248,https://localbarsatlas.com/tennessee/nashville/,https://localbarsatlas.com/stats/
+27,Cincinnati,OH,Ohio,239,https://localbarsatlas.com/ohio/cincinnati/,https://localbarsatlas.com/stats/
+28,Tampa,FL,Florida,239,https://localbarsatlas.com/florida/tampa/,https://localbarsatlas.com/stats/
+29,Cleveland,OH,Ohio,238,https://localbarsatlas.com/ohio/cleveland/,https://localbarsatlas.com/stats/
+30,Charlotte,NC,North Carolina,235,https://localbarsatlas.com/north-carolina/charlotte/,https://localbarsatlas.com/stats/
+31,Phoenix,AZ,Arizona,222,https://localbarsatlas.com/arizona/phoenix/,https://localbarsatlas.com/stats/
+32,El Paso,TX,Texas,202,https://localbarsatlas.com/texas/el-paso/,https://localbarsatlas.com/stats/
+33,Fort Worth,TX,Texas,191,https://localbarsatlas.com/texas/fort-worth/,https://localbarsatlas.com/stats/
+34,St Louis,MO,Missouri,188,https://localbarsatlas.com/missouri/st-louis/,https://localbarsatlas.com/stats/
+35,Indianapolis,IN,Indiana,185,https://localbarsatlas.com/indiana/indianapolis/,https://localbarsatlas.com/stats/
+36,Kansas City,MO,Missouri,177,https://localbarsatlas.com/missouri/kansas-city/,https://localbarsatlas.com/stats/
+37,Oklahoma City,OK,Oklahoma,175,https://localbarsatlas.com/oklahoma/oklahoma-city/,https://localbarsatlas.com/stats/
+38,Boston,MA,Massachusetts,172,https://localbarsatlas.com/massachusetts/boston/,https://localbarsatlas.com/stats/
+39,Louisville,KY,Kentucky,168,https://localbarsatlas.com/kentucky/louisville/,https://localbarsatlas.com/stats/
+40,Omaha,NE,Nebraska,161,https://localbarsatlas.com/nebraska/omaha/,https://localbarsatlas.com/stats/
+41,Memphis,TN,Tennessee,158,https://localbarsatlas.com/tennessee/memphis/,https://localbarsatlas.com/stats/
+42,Honolulu,HI,Hawaii,156,https://localbarsatlas.com/hawaii/honolulu/,https://localbarsatlas.com/stats/
+43,Jacksonville,FL,Florida,155,https://localbarsatlas.com/florida/jacksonville/,https://localbarsatlas.com/stats/
+44,Buffalo,NY,New York,148,https://localbarsatlas.com/new-york/buffalo/,https://localbarsatlas.com/stats/
+45,Miami Beach,FL,Florida,145,https://localbarsatlas.com/florida/miami-beach/,https://localbarsatlas.com/stats/
+46,Minneapolis,MN,Minnesota,141,https://localbarsatlas.com/minnesota/minneapolis/,https://localbarsatlas.com/stats/
+47,Tulsa,OK,Oklahoma,138,https://localbarsatlas.com/oklahoma/tulsa/,https://localbarsatlas.com/stats/
+48,Raleigh,NC,North Carolina,136,https://localbarsatlas.com/north-carolina/raleigh/,https://localbarsatlas.com/stats/
+49,Fort Lauderdale,FL,Florida,135,https://localbarsatlas.com/florida/fort-lauderdale/,https://localbarsatlas.com/stats/
+50,Sacramento,CA,California,134,https://localbarsatlas.com/california/sacramento/,https://localbarsatlas.com/stats/
+51,Birmingham,AL,Alabama,123,https://localbarsatlas.com/alabama/birmingham/,https://localbarsatlas.com/stats/
+52,San Jose,CA,California,121,https://localbarsatlas.com/california/san-jose/,https://localbarsatlas.com/stats/
+53,Tucson,AZ,Arizona,120,https://localbarsatlas.com/arizona/tucson/,https://localbarsatlas.com/stats/
+54,Oakland,CA,California,111,https://localbarsatlas.com/california/oakland/,https://localbarsatlas.com/stats/
+55,Colorado Springs,CO,Colorado,109,https://localbarsatlas.com/colorado/colorado-springs/,https://localbarsatlas.com/stats/
+56,Corpus Christi,TX,Texas,109,https://localbarsatlas.com/texas/corpus-christi/,https://localbarsatlas.com/stats/
+57,Long Beach,CA,California,109,https://localbarsatlas.com/california/long-beach/,https://localbarsatlas.com/stats/
+58,Rochester,NY,New York,101,https://localbarsatlas.com/new-york/rochester/,https://localbarsatlas.com/stats/
+59,Des Moines,IA,Iowa,99,https://localbarsatlas.com/iowa/des-moines/,https://localbarsatlas.com/stats/
+60,St Petersburg,FL,Florida,99,https://localbarsatlas.com/florida/st-petersburg/,https://localbarsatlas.com/stats/
+61,Newark,NJ,New Jersey,95,https://localbarsatlas.com/new-jersey/newark/,https://localbarsatlas.com/stats/
+62,Reno,NV,Nevada,95,https://localbarsatlas.com/nevada/reno/,https://localbarsatlas.com/stats/
+63,Baton Rouge,LA,Louisiana,94,https://localbarsatlas.com/louisiana/baton-rouge/,https://localbarsatlas.com/stats/
+64,Providence,RI,Rhode Island,94,https://localbarsatlas.com/rhode-island/providence/,https://localbarsatlas.com/stats/
+65,Toledo,OH,Ohio,93,https://localbarsatlas.com/ohio/toledo/,https://localbarsatlas.com/stats/
+66,Bronx,NY,New York,92,https://localbarsatlas.com/new-york/bronx/,https://localbarsatlas.com/stats/
+67,Dayton,OH,Ohio,89,https://localbarsatlas.com/ohio/dayton/,https://localbarsatlas.com/stats/
+68,Akron,OH,Ohio,88,https://localbarsatlas.com/ohio/akron/,https://localbarsatlas.com/stats/
+69,Green Bay,WI,Wisconsin,88,https://localbarsatlas.com/wisconsin/green-bay/,https://localbarsatlas.com/stats/
+70,Richmond,VA,Virginia,85,https://localbarsatlas.com/virginia/richmond/,https://localbarsatlas.com/stats/
+71,Scottsdale,AZ,Arizona,85,https://localbarsatlas.com/arizona/scottsdale/,https://localbarsatlas.com/stats/
+72,Key West,FL,Florida,82,https://localbarsatlas.com/florida/key-west/,https://localbarsatlas.com/stats/
+73,Virginia Beach,VA,Virginia,82,https://localbarsatlas.com/virginia/virginia-beach/,https://localbarsatlas.com/stats/
+74,Myrtle Beach,SC,South Carolina,81,https://localbarsatlas.com/south-carolina/myrtle-beach/,https://localbarsatlas.com/stats/
+75,Savannah,GA,Georgia,81,https://localbarsatlas.com/georgia/savannah/,https://localbarsatlas.com/stats/
+76,Wichita,KS,Kansas,79,https://localbarsatlas.com/kansas/wichita/,https://localbarsatlas.com/stats/
+77,Madison,WI,Wisconsin,78,https://localbarsatlas.com/wisconsin/madison/,https://localbarsatlas.com/stats/
+78,Saint Louis,MO,Missouri,78,https://localbarsatlas.com/missouri/saint-louis/,https://localbarsatlas.com/stats/
+79,Wilmington,NC,North Carolina,78,https://localbarsatlas.com/north-carolina/wilmington/,https://localbarsatlas.com/stats/
+80,Grand Rapids,MI,Michigan,77,https://localbarsatlas.com/michigan/grand-rapids/,https://localbarsatlas.com/stats/
+81,Lexington,KY,Kentucky,77,https://localbarsatlas.com/kentucky/lexington/,https://localbarsatlas.com/stats/
+82,Galveston,TX,Texas,76,https://localbarsatlas.com/texas/galveston/,https://localbarsatlas.com/stats/
+83,West Palm Beach,FL,Florida,76,https://localbarsatlas.com/florida/west-palm-beach/,https://localbarsatlas.com/stats/
+84,Arlington,TX,Texas,74,https://localbarsatlas.com/texas/arlington/,https://localbarsatlas.com/stats/
+85,Columbia,SC,South Carolina,73,https://localbarsatlas.com/south-carolina/columbia/,https://localbarsatlas.com/stats/
+86,Greensboro,NC,North Carolina,72,https://localbarsatlas.com/north-carolina/greensboro/,https://localbarsatlas.com/stats/
+87,Knoxville,TN,Tennessee,71,https://localbarsatlas.com/tennessee/knoxville/,https://localbarsatlas.com/stats/
+88,Charleston,SC,South Carolina,70,https://localbarsatlas.com/south-carolina/charleston/,https://localbarsatlas.com/stats/
+89,Hollywood,FL,Florida,69,https://localbarsatlas.com/florida/hollywood/,https://localbarsatlas.com/stats/
+90,Mobile,AL,Alabama,69,https://localbarsatlas.com/alabama/mobile/,https://localbarsatlas.com/stats/
+91,Chattanooga,TN,Tennessee,68,https://localbarsatlas.com/tennessee/chattanooga/,https://localbarsatlas.com/stats/
+92,McAllen,TX,Texas,68,https://localbarsatlas.com/texas/mcallen/,https://localbarsatlas.com/stats/
+93,Pensacola,FL,Florida,68,https://localbarsatlas.com/florida/pensacola/,https://localbarsatlas.com/stats/
+94,Salt Lake City,UT,Utah,68,https://localbarsatlas.com/utah/salt-lake-city/,https://localbarsatlas.com/stats/
+95,Albuquerque,NM,New Mexico,67,https://localbarsatlas.com/new-mexico/albuquerque/,https://localbarsatlas.com/stats/
+96,Laredo,TX,Texas,67,https://localbarsatlas.com/texas/laredo/,https://localbarsatlas.com/stats/
+97,Lubbock,TX,Texas,65,https://localbarsatlas.com/texas/lubbock/,https://localbarsatlas.com/stats/
+98,Sarasota,FL,Florida,65,https://localbarsatlas.com/florida/sarasota/,https://localbarsatlas.com/stats/
+99,Fresno,CA,California,64,https://localbarsatlas.com/california/fresno/,https://localbarsatlas.com/stats/
+100,Astoria,NY,New York,61,https://localbarsatlas.com/new-york/astoria/,https://localbarsatlas.com/stats/
+101,Jackson,MS,Mississippi,61,https://localbarsatlas.com/mississippi/jackson/,https://localbarsatlas.com/stats/
+102,Naples,FL,Florida,61,https://localbarsatlas.com/florida/naples/,https://localbarsatlas.com/stats/
+103,Tacoma,WA,Washington,61,https://localbarsatlas.com/washington/tacoma/,https://localbarsatlas.com/stats/
+104,Tempe,AZ,Arizona,61,https://localbarsatlas.com/arizona/tempe/,https://localbarsatlas.com/stats/
+105,Amarillo,TX,Texas,59,https://localbarsatlas.com/texas/amarillo/,https://localbarsatlas.com/stats/
+106,Lincoln,NE,Nebraska,59,https://localbarsatlas.com/nebraska/lincoln/,https://localbarsatlas.com/stats/
+107,Shreveport,LA,Louisiana,59,https://localbarsatlas.com/louisiana/shreveport/,https://localbarsatlas.com/stats/
+108,Springfield,IL,Illinois,58,https://localbarsatlas.com/illinois/springfield/,https://localbarsatlas.com/stats/
+109,Brownsville,TX,Texas,57,https://localbarsatlas.com/texas/brownsville/,https://localbarsatlas.com/stats/
+110,Durham,NC,North Carolina,57,https://localbarsatlas.com/north-carolina/durham/,https://localbarsatlas.com/stats/
+111,Spokane,WA,Washington,57,https://localbarsatlas.com/washington/spokane/,https://localbarsatlas.com/stats/
+112,Atlantic City,NJ,New Jersey,56,https://localbarsatlas.com/new-jersey/atlantic-city/,https://localbarsatlas.com/stats/
+113,Houma,LA,Louisiana,56,https://localbarsatlas.com/louisiana/houma/,https://localbarsatlas.com/stats/
+114,Asheville,NC,North Carolina,55,https://localbarsatlas.com/north-carolina/asheville/,https://localbarsatlas.com/stats/
+115,Worcester,MA,Massachusetts,55,https://localbarsatlas.com/massachusetts/worcester/,https://localbarsatlas.com/stats/
+116,Daytona Beach,FL,Florida,54,https://localbarsatlas.com/florida/daytona-beach/,https://localbarsatlas.com/stats/
+117,Kissimmee,FL,Florida,54,https://localbarsatlas.com/florida/kissimmee/,https://localbarsatlas.com/stats/
+118,Lafayette,LA,Louisiana,54,https://localbarsatlas.com/louisiana/lafayette/,https://localbarsatlas.com/stats/
+119,Flushing,NY,New York,53,https://localbarsatlas.com/new-york/flushing/,https://localbarsatlas.com/stats/
+120,Greenville,SC,South Carolina,53,https://localbarsatlas.com/south-carolina/greenville/,https://localbarsatlas.com/stats/
+121,Marietta,GA,Georgia,53,https://localbarsatlas.com/georgia/marietta/,https://localbarsatlas.com/stats/
+122,Syracuse,NY,New York,52,https://localbarsatlas.com/new-york/syracuse/,https://localbarsatlas.com/stats/
+123,Bakersfield,CA,California,51,https://localbarsatlas.com/california/bakersfield/,https://localbarsatlas.com/stats/
+124,Jersey City,NJ,New Jersey,51,https://localbarsatlas.com/new-jersey/jersey-city/,https://localbarsatlas.com/stats/
+125,Albany,NY,New York,50,https://localbarsatlas.com/new-york/albany/,https://localbarsatlas.com/stats/
+126,Huntsville,AL,Alabama,50,https://localbarsatlas.com/alabama/huntsville/,https://localbarsatlas.com/stats/
+127,Anaheim,CA,California,49,https://localbarsatlas.com/california/anaheim/,https://localbarsatlas.com/stats/
+128,Athens,GA,Georgia,49,https://localbarsatlas.com/georgia/athens/,https://localbarsatlas.com/stats/
+129,Augusta,GA,Georgia,49,https://localbarsatlas.com/georgia/augusta/,https://localbarsatlas.com/stats/
+130,Peoria,IL,Illinois,49,https://localbarsatlas.com/illinois/peoria/,https://localbarsatlas.com/stats/
+131,Boise,ID,Idaho,48,https://localbarsatlas.com/idaho/boise/,https://localbarsatlas.com/stats/
+132,Fort Myers,FL,Florida,48,https://localbarsatlas.com/florida/fort-myers/,https://localbarsatlas.com/stats/
+133,Fort Wayne,IN,Indiana,48,https://localbarsatlas.com/indiana/fort-wayne/,https://localbarsatlas.com/stats/
+134,Rockford,IL,Illinois,48,https://localbarsatlas.com/illinois/rockford/,https://localbarsatlas.com/stats/
+135,West Allis,WI,Wisconsin,48,https://localbarsatlas.com/wisconsin/west-allis/,https://localbarsatlas.com/stats/
+136,Aurora,CO,Colorado,47,https://localbarsatlas.com/colorado/aurora/,https://localbarsatlas.com/stats/
+137,Scranton,PA,Pennsylvania,47,https://localbarsatlas.com/pennsylvania/scranton/,https://localbarsatlas.com/stats/
+138,Winston-Salem,NC,North Carolina,47,https://localbarsatlas.com/north-carolina/winston-salem/,https://localbarsatlas.com/stats/
+139,Mesa,AZ,Arizona,45,https://localbarsatlas.com/arizona/mesa/,https://localbarsatlas.com/stats/
+140,Norfolk,VA,Virginia,45,https://localbarsatlas.com/virginia/norfolk/,https://localbarsatlas.com/stats/
+141,Trenton,NJ,New Jersey,45,https://localbarsatlas.com/new-jersey/trenton/,https://localbarsatlas.com/stats/
+142,Kenosha,WI,Wisconsin,44,https://localbarsatlas.com/wisconsin/kenosha/,https://localbarsatlas.com/stats/
+143,Erie,PA,Pennsylvania,43,https://localbarsatlas.com/pennsylvania/erie/,https://localbarsatlas.com/stats/
+144,Hartford,CT,Connecticut,43,https://localbarsatlas.com/connecticut/hartford/,https://localbarsatlas.com/stats/
+145,Huntington Beach,CA,California,43,https://localbarsatlas.com/california/huntington-beach/,https://localbarsatlas.com/stats/
+146,Melbourne,FL,Florida,43,https://localbarsatlas.com/florida/melbourne/,https://localbarsatlas.com/stats/
+147,Montgomery,AL,Alabama,43,https://localbarsatlas.com/alabama/montgomery/,https://localbarsatlas.com/stats/
+148,Youngstown,OH,Ohio,43,https://localbarsatlas.com/ohio/youngstown/,https://localbarsatlas.com/stats/
+149,Boca Raton,FL,Florida,42,https://localbarsatlas.com/florida/boca-raton/,https://localbarsatlas.com/stats/
+150,Dubuque,IA,Iowa,42,https://localbarsatlas.com/iowa/dubuque/,https://localbarsatlas.com/stats/
+151,Fayetteville,NC,North Carolina,42,https://localbarsatlas.com/north-carolina/fayetteville/,https://localbarsatlas.com/stats/
+152,Lakeland,FL,Florida,42,https://localbarsatlas.com/florida/lakeland/,https://localbarsatlas.com/stats/
+153,Palm Springs,CA,California,42,https://localbarsatlas.com/california/palm-springs/,https://localbarsatlas.com/stats/
+154,Springfield,MO,Missouri,42,https://localbarsatlas.com/missouri/springfield/,https://localbarsatlas.com/stats/
+155,St Paul,MN,Minnesota,42,https://localbarsatlas.com/minnesota/st-paul/,https://localbarsatlas.com/stats/
+156,Tallahassee,FL,Florida,41,https://localbarsatlas.com/florida/tallahassee/,https://localbarsatlas.com/stats/
+157,Waterbury,CT,Connecticut,41,https://localbarsatlas.com/connecticut/waterbury/,https://localbarsatlas.com/stats/
+158,West Hollywood,CA,California,41,https://localbarsatlas.com/california/west-hollywood/,https://localbarsatlas.com/stats/
+159,Appleton,WI,Wisconsin,40,https://localbarsatlas.com/wisconsin/appleton/,https://localbarsatlas.com/stats/
+160,Metairie,LA,Louisiana,40,https://localbarsatlas.com/louisiana/metairie/,https://localbarsatlas.com/stats/
+161,Oshkosh,WI,Wisconsin,40,https://localbarsatlas.com/wisconsin/oshkosh/,https://localbarsatlas.com/stats/
+162,Sioux Falls,SD,South Dakota,40,https://localbarsatlas.com/south-dakota/sioux-falls/,https://localbarsatlas.com/stats/
+163,Anchorage,AK,Alaska,39,https://localbarsatlas.com/alaska/anchorage/,https://localbarsatlas.com/stats/
+164,Canton,OH,Ohio,39,https://localbarsatlas.com/ohio/canton/,https://localbarsatlas.com/stats/
+165,Davenport,IA,Iowa,39,https://localbarsatlas.com/iowa/davenport/,https://localbarsatlas.com/stats/
+166,Eugene,OR,Oregon,39,https://localbarsatlas.com/oregon/eugene/,https://localbarsatlas.com/stats/
+167,Glendale,AZ,Arizona,39,https://localbarsatlas.com/arizona/glendale/,https://localbarsatlas.com/stats/
+168,Harrisburg,PA,Pennsylvania,39,https://localbarsatlas.com/pennsylvania/harrisburg/,https://localbarsatlas.com/stats/
+169,La Crosse,WI,Wisconsin,39,https://localbarsatlas.com/wisconsin/la-crosse/,https://localbarsatlas.com/stats/
+170,Lake Charles,LA,Louisiana,39,https://localbarsatlas.com/louisiana/lake-charles/,https://localbarsatlas.com/stats/
+171,Lancaster,PA,Pennsylvania,39,https://localbarsatlas.com/pennsylvania/lancaster/,https://localbarsatlas.com/stats/
+172,Racine,WI,Wisconsin,39,https://localbarsatlas.com/wisconsin/racine/,https://localbarsatlas.com/stats/
+173,Sioux City,IA,Iowa,39,https://localbarsatlas.com/iowa/sioux-city/,https://localbarsatlas.com/stats/
+174,Vancouver,WA,Washington,39,https://localbarsatlas.com/washington/vancouver/,https://localbarsatlas.com/stats/
+175,Arlington,VA,Virginia,38,https://localbarsatlas.com/virginia/arlington/,https://localbarsatlas.com/stats/
+176,Clearwater,FL,Florida,38,https://localbarsatlas.com/florida/clearwater/,https://localbarsatlas.com/stats/
+177,Joliet,IL,Illinois,38,https://localbarsatlas.com/illinois/joliet/,https://localbarsatlas.com/stats/
+178,Santa Ana,CA,California,38,https://localbarsatlas.com/california/santa-ana/,https://localbarsatlas.com/stats/
+179,Staten Island,NY,New York,38,https://localbarsatlas.com/new-york/staten-island/,https://localbarsatlas.com/stats/
+180,Stockton,CA,California,38,https://localbarsatlas.com/california/stockton/,https://localbarsatlas.com/stats/
+181,Covington,KY,Kentucky,37,https://localbarsatlas.com/kentucky/covington/,https://localbarsatlas.com/stats/
+182,Delray Beach,FL,Florida,37,https://localbarsatlas.com/florida/delray-beach/,https://localbarsatlas.com/stats/
+183,Paterson,NJ,New Jersey,37,https://localbarsatlas.com/new-jersey/paterson/,https://localbarsatlas.com/stats/
+184,Allentown,PA,Pennsylvania,36,https://localbarsatlas.com/pennsylvania/allentown/,https://localbarsatlas.com/stats/
+185,Bradenton,FL,Florida,36,https://localbarsatlas.com/florida/bradenton/,https://localbarsatlas.com/stats/
+186,Gainesville,FL,Florida,36,https://localbarsatlas.com/florida/gainesville/,https://localbarsatlas.com/stats/
+187,Hamilton,OH,Ohio,36,https://localbarsatlas.com/ohio/hamilton/,https://localbarsatlas.com/stats/
+188,Katy,TX,Texas,36,https://localbarsatlas.com/texas/katy/,https://localbarsatlas.com/stats/
+189,Sheboygan,WI,Wisconsin,36,https://localbarsatlas.com/wisconsin/sheboygan/,https://localbarsatlas.com/stats/
+190,Waco,TX,Texas,36,https://localbarsatlas.com/texas/waco/,https://localbarsatlas.com/stats/
+191,Wilkes-Barre,PA,Pennsylvania,36,https://localbarsatlas.com/pennsylvania/wilkes-barre/,https://localbarsatlas.com/stats/
+192,Wilmington,DE,Delaware,36,https://localbarsatlas.com/delaware/wilmington/,https://localbarsatlas.com/stats/
+193,Bridgeport,CT,Connecticut,35,https://localbarsatlas.com/connecticut/bridgeport/,https://localbarsatlas.com/stats/
+194,Cedar Rapids,IA,Iowa,35,https://localbarsatlas.com/iowa/cedar-rapids/,https://localbarsatlas.com/stats/
+195,Fayetteville,AR,Arkansas,35,https://localbarsatlas.com/arkansas/fayetteville/,https://localbarsatlas.com/stats/
+196,New Braunfels,TX,Texas,35,https://localbarsatlas.com/texas/new-braunfels/,https://localbarsatlas.com/stats/
+197,Pompano Beach,FL,Florida,35,https://localbarsatlas.com/florida/pompano-beach/,https://localbarsatlas.com/stats/
+198,Portland,ME,Maine,35,https://localbarsatlas.com/maine/portland/,https://localbarsatlas.com/stats/
+199,San Angelo,TX,Texas,35,https://localbarsatlas.com/texas/san-angelo/,https://localbarsatlas.com/stats/
+200,Santa Monica,CA,California,35,https://localbarsatlas.com/california/santa-monica/,https://localbarsatlas.com/stats/
+201,Cambridge,MA,Massachusetts,34,https://localbarsatlas.com/massachusetts/cambridge/,https://localbarsatlas.com/stats/
+202,Cape Coral,FL,Florida,34,https://localbarsatlas.com/florida/cape-coral/,https://localbarsatlas.com/stats/
+203,Chandler,AZ,Arizona,34,https://localbarsatlas.com/arizona/chandler/,https://localbarsatlas.com/stats/
+204,Clarksville,TN,Tennessee,34,https://localbarsatlas.com/tennessee/clarksville/,https://localbarsatlas.com/stats/
+205,Duluth,GA,Georgia,34,https://localbarsatlas.com/georgia/duluth/,https://localbarsatlas.com/stats/
+206,Hattiesburg,MS,Mississippi,34,https://localbarsatlas.com/mississippi/hattiesburg/,https://localbarsatlas.com/stats/
+207,Hilton Head Island,SC,South Carolina,34,https://localbarsatlas.com/south-carolina/hilton-head-island/,https://localbarsatlas.com/stats/
+208,Macon,GA,Georgia,34,https://localbarsatlas.com/georgia/macon/,https://localbarsatlas.com/stats/
+209,Ocean City,MD,Maryland,34,https://localbarsatlas.com/maryland/ocean-city/,https://localbarsatlas.com/stats/
+210,Odessa,TX,Texas,34,https://localbarsatlas.com/texas/odessa/,https://localbarsatlas.com/stats/
+211,Reading,PA,Pennsylvania,34,https://localbarsatlas.com/pennsylvania/reading/,https://localbarsatlas.com/stats/
+212,Columbus,GA,Georgia,33,https://localbarsatlas.com/georgia/columbus/,https://localbarsatlas.com/stats/
+213,Flint,MI,Michigan,33,https://localbarsatlas.com/michigan/flint/,https://localbarsatlas.com/stats/
+214,Gulfport,MS,Mississippi,33,https://localbarsatlas.com/mississippi/gulfport/,https://localbarsatlas.com/stats/
+215,Manchester,NH,New Hampshire,33,https://localbarsatlas.com/new-hampshire/manchester/,https://localbarsatlas.com/stats/
+216,Saint Paul,MN,Minnesota,33,https://localbarsatlas.com/minnesota/saint-paul/,https://localbarsatlas.com/stats/
+217,Salem,OR,Oregon,33,https://localbarsatlas.com/oregon/salem/,https://localbarsatlas.com/stats/
+218,Duluth,MN,Minnesota,32,https://localbarsatlas.com/minnesota/duluth/,https://localbarsatlas.com/stats/
+219,Henderson,NV,Nevada,32,https://localbarsatlas.com/nevada/henderson/,https://localbarsatlas.com/stats/
+220,Midland,TX,Texas,32,https://localbarsatlas.com/texas/midland/,https://localbarsatlas.com/stats/
+221,Pueblo,CO,Colorado,32,https://localbarsatlas.com/colorado/pueblo/,https://localbarsatlas.com/stats/
+222,Quincy,IL,Illinois,32,https://localbarsatlas.com/illinois/quincy/,https://localbarsatlas.com/stats/
+223,Spartanburg,SC,South Carolina,32,https://localbarsatlas.com/south-carolina/spartanburg/,https://localbarsatlas.com/stats/
+224,Champaign,IL,Illinois,31,https://localbarsatlas.com/illinois/champaign/,https://localbarsatlas.com/stats/
+225,Costa Mesa,CA,California,31,https://localbarsatlas.com/california/costa-mesa/,https://localbarsatlas.com/stats/
+226,Eau Claire,WI,Wisconsin,31,https://localbarsatlas.com/wisconsin/eau-claire/,https://localbarsatlas.com/stats/
+227,Little Rock,AR,Arkansas,31,https://localbarsatlas.com/arkansas/little-rock/,https://localbarsatlas.com/stats/
+228,Modesto,CA,California,31,https://localbarsatlas.com/california/modesto/,https://localbarsatlas.com/stats/
+229,St Augustine,FL,Florida,31,https://localbarsatlas.com/florida/st-augustine/,https://localbarsatlas.com/stats/
+230,Tuscaloosa,AL,Alabama,31,https://localbarsatlas.com/alabama/tuscaloosa/,https://localbarsatlas.com/stats/
+231,York,PA,Pennsylvania,31,https://localbarsatlas.com/pennsylvania/york/,https://localbarsatlas.com/stats/
+232,Albany,GA,Georgia,30,https://localbarsatlas.com/georgia/albany/,https://localbarsatlas.com/stats/
+233,Berwyn,IL,Illinois,30,https://localbarsatlas.com/illinois/berwyn/,https://localbarsatlas.com/stats/
+234,Irving,TX,Texas,30,https://localbarsatlas.com/texas/irving/,https://localbarsatlas.com/stats/
+235,Kansas City,KS,Kansas,30,https://localbarsatlas.com/kansas/kansas-city/,https://localbarsatlas.com/stats/
+236,Lansing,MI,Michigan,30,https://localbarsatlas.com/michigan/lansing/,https://localbarsatlas.com/stats/
+237,Pasadena,CA,California,30,https://localbarsatlas.com/california/pasadena/,https://localbarsatlas.com/stats/
+238,Topeka,KS,Kansas,30,https://localbarsatlas.com/kansas/topeka/,https://localbarsatlas.com/stats/
+239,Waterloo,IA,Iowa,30,https://localbarsatlas.com/iowa/waterloo/,https://localbarsatlas.com/stats/
+240,Ann Arbor,MI,Michigan,29,https://localbarsatlas.com/michigan/ann-arbor/,https://localbarsatlas.com/stats/
+241,Decatur,GA,Georgia,29,https://localbarsatlas.com/georgia/decatur/,https://localbarsatlas.com/stats/
+242,Johnstown,PA,Pennsylvania,29,https://localbarsatlas.com/pennsylvania/johnstown/,https://localbarsatlas.com/stats/
+243,Kalamazoo,MI,Michigan,29,https://localbarsatlas.com/michigan/kalamazoo/,https://localbarsatlas.com/stats/
+244,Largo,FL,Florida,29,https://localbarsatlas.com/florida/largo/,https://localbarsatlas.com/stats/
+245,Lawrence,KS,Kansas,29,https://localbarsatlas.com/kansas/lawrence/,https://localbarsatlas.com/stats/
+246,North Charleston,SC,South Carolina,29,https://localbarsatlas.com/south-carolina/north-charleston/,https://localbarsatlas.com/stats/
+247,Panama City Beach,FL,Florida,29,https://localbarsatlas.com/florida/panama-city-beach/,https://localbarsatlas.com/stats/
+248,Charleston,WV,West Virginia,28,https://localbarsatlas.com/west-virginia/charleston/,https://localbarsatlas.com/stats/
+249,Denton,TX,Texas,28,https://localbarsatlas.com/texas/denton/,https://localbarsatlas.com/stats/
+250,Fort Collins,CO,Colorado,28,https://localbarsatlas.com/colorado/fort-collins/,https://localbarsatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,561,https://flowershopatlas.com/new-york/new-york/,https://flowershopatlas.com/stats/
+2,Los Angeles,CA,California,508,https://flowershopatlas.com/california/los-angeles/,https://flowershopatlas.com/stats/
+3,Miami,FL,Florida,331,https://flowershopatlas.com/florida/miami/,https://flowershopatlas.com/stats/
+4,Chicago,IL,Illinois,321,https://flowershopatlas.com/illinois/chicago/,https://flowershopatlas.com/stats/
+5,Houston,TX,Texas,288,https://flowershopatlas.com/texas/houston/,https://flowershopatlas.com/stats/
+6,Brooklyn,NY,New York,224,https://flowershopatlas.com/new-york/brooklyn/,https://flowershopatlas.com/stats/
+7,San Francisco,CA,California,163,https://flowershopatlas.com/california/san-francisco/,https://flowershopatlas.com/stats/
+8,San Diego,CA,California,159,https://flowershopatlas.com/california/san-diego/,https://flowershopatlas.com/stats/
+9,San Antonio,TX,Texas,152,https://flowershopatlas.com/texas/san-antonio/,https://flowershopatlas.com/stats/
+10,Las Vegas,NV,Nevada,150,https://flowershopatlas.com/nevada/las-vegas/,https://flowershopatlas.com/stats/
+11,Dallas,TX,Texas,149,https://flowershopatlas.com/texas/dallas/,https://flowershopatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,127,https://flowershopatlas.com/pennsylvania/philadelphia/,https://flowershopatlas.com/stats/
+13,Orlando,FL,Florida,113,https://flowershopatlas.com/florida/orlando/,https://flowershopatlas.com/stats/
+14,Phoenix,AZ,Arizona,111,https://flowershopatlas.com/arizona/phoenix/,https://flowershopatlas.com/stats/
+15,San Jose,CA,California,109,https://flowershopatlas.com/california/san-jose/,https://flowershopatlas.com/stats/
+16,Denver,CO,Colorado,107,https://flowershopatlas.com/colorado/denver/,https://flowershopatlas.com/stats/
+17,Atlanta,GA,Georgia,104,https://flowershopatlas.com/georgia/atlanta/,https://flowershopatlas.com/stats/
+18,Portland,OR,Oregon,99,https://flowershopatlas.com/oregon/portland/,https://flowershopatlas.com/stats/
+19,Seattle,WA,Washington,94,https://flowershopatlas.com/washington/seattle/,https://flowershopatlas.com/stats/
+20,Austin,TX,Texas,90,https://flowershopatlas.com/texas/austin/,https://flowershopatlas.com/stats/
+21,Doral,FL,Florida,90,https://flowershopatlas.com/florida/doral/,https://flowershopatlas.com/stats/
+22,Tampa,FL,Florida,88,https://flowershopatlas.com/florida/tampa/,https://flowershopatlas.com/stats/
+23,El Paso,TX,Texas,85,https://flowershopatlas.com/texas/el-paso/,https://flowershopatlas.com/stats/
+24,Indianapolis,IN,Indiana,79,https://flowershopatlas.com/indiana/indianapolis/,https://flowershopatlas.com/stats/
+25,Nashville,TN,Tennessee,79,https://flowershopatlas.com/tennessee/nashville/,https://flowershopatlas.com/stats/
+26,Charlotte,NC,North Carolina,76,https://flowershopatlas.com/north-carolina/charlotte/,https://flowershopatlas.com/stats/
+27,Columbus,OH,Ohio,76,https://flowershopatlas.com/ohio/columbus/,https://flowershopatlas.com/stats/
+28,Boston,MA,Massachusetts,72,https://flowershopatlas.com/massachusetts/boston/,https://flowershopatlas.com/stats/
+29,Honolulu,HI,Hawaii,71,https://flowershopatlas.com/hawaii/honolulu/,https://flowershopatlas.com/stats/
+30,Washington,DC,District of Columbia,70,https://flowershopatlas.com/district-of-columbia/washington/,https://flowershopatlas.com/stats/
+31,Glendale,CA,California,68,https://flowershopatlas.com/california/glendale/,https://flowershopatlas.com/stats/
+32,Pittsburgh,PA,Pennsylvania,68,https://flowershopatlas.com/pennsylvania/pittsburgh/,https://flowershopatlas.com/stats/
+33,Bronx,NY,New York,66,https://flowershopatlas.com/new-york/bronx/,https://flowershopatlas.com/stats/
+34,Minneapolis,MN,Minnesota,62,https://flowershopatlas.com/minnesota/minneapolis/,https://flowershopatlas.com/stats/
+35,Fort Lauderdale,FL,Florida,61,https://flowershopatlas.com/florida/fort-lauderdale/,https://flowershopatlas.com/stats/
+36,Fort Worth,TX,Texas,61,https://flowershopatlas.com/texas/fort-worth/,https://flowershopatlas.com/stats/
+37,Sacramento,CA,California,61,https://flowershopatlas.com/california/sacramento/,https://flowershopatlas.com/stats/
+38,Tucson,AZ,Arizona,61,https://flowershopatlas.com/arizona/tucson/,https://flowershopatlas.com/stats/
+39,Santa Ana,CA,California,60,https://flowershopatlas.com/california/santa-ana/,https://flowershopatlas.com/stats/
+40,Hialeah,FL,Florida,57,https://flowershopatlas.com/florida/hialeah/,https://flowershopatlas.com/stats/
+41,Jacksonville,FL,Florida,57,https://flowershopatlas.com/florida/jacksonville/,https://flowershopatlas.com/stats/
+42,Louisville,KY,Kentucky,57,https://flowershopatlas.com/kentucky/louisville/,https://flowershopatlas.com/stats/
+43,Raleigh,NC,North Carolina,56,https://flowershopatlas.com/north-carolina/raleigh/,https://flowershopatlas.com/stats/
+44,Naples,FL,Florida,55,https://flowershopatlas.com/florida/naples/,https://flowershopatlas.com/stats/
+45,Baltimore,MD,Maryland,54,https://flowershopatlas.com/maryland/baltimore/,https://flowershopatlas.com/stats/
+46,Cincinnati,OH,Ohio,54,https://flowershopatlas.com/ohio/cincinnati/,https://flowershopatlas.com/stats/
+47,Albuquerque,NM,New Mexico,53,https://flowershopatlas.com/new-mexico/albuquerque/,https://flowershopatlas.com/stats/
+48,Detroit,MI,Michigan,52,https://flowershopatlas.com/michigan/detroit/,https://flowershopatlas.com/stats/
+49,Tulsa,OK,Oklahoma,52,https://flowershopatlas.com/oklahoma/tulsa/,https://flowershopatlas.com/stats/
+50,Fresno,CA,California,51,https://flowershopatlas.com/california/fresno/,https://flowershopatlas.com/stats/
+51,Oakland,CA,California,51,https://flowershopatlas.com/california/oakland/,https://flowershopatlas.com/stats/
+52,Oklahoma City,OK,Oklahoma,51,https://flowershopatlas.com/oklahoma/oklahoma-city/,https://flowershopatlas.com/stats/
+53,Carlsbad,CA,California,49,https://flowershopatlas.com/california/carlsbad/,https://flowershopatlas.com/stats/
+54,Cleveland,OH,Ohio,49,https://flowershopatlas.com/ohio/cleveland/,https://flowershopatlas.com/stats/
+55,Long Beach,CA,California,49,https://flowershopatlas.com/california/long-beach/,https://flowershopatlas.com/stats/
+56,Milwaukee,WI,Wisconsin,48,https://flowershopatlas.com/wisconsin/milwaukee/,https://flowershopatlas.com/stats/
+57,Memphis,TN,Tennessee,46,https://flowershopatlas.com/tennessee/memphis/,https://flowershopatlas.com/stats/
+58,Colorado Springs,CO,Colorado,45,https://flowershopatlas.com/colorado/colorado-springs/,https://flowershopatlas.com/stats/
+59,West Palm Beach,FL,Florida,44,https://flowershopatlas.com/florida/west-palm-beach/,https://flowershopatlas.com/stats/
+60,Kansas City,MO,Missouri,43,https://flowershopatlas.com/missouri/kansas-city/,https://flowershopatlas.com/stats/
+61,Birmingham,AL,Alabama,41,https://flowershopatlas.com/alabama/birmingham/,https://flowershopatlas.com/stats/
+62,Saint Louis,MO,Missouri,41,https://flowershopatlas.com/missouri/saint-louis/,https://flowershopatlas.com/stats/
+63,Sarasota,FL,Florida,41,https://flowershopatlas.com/florida/sarasota/,https://flowershopatlas.com/stats/
+64,Boca Raton,FL,Florida,40,https://flowershopatlas.com/florida/boca-raton/,https://flowershopatlas.com/stats/
+65,Virginia Beach,VA,Virginia,40,https://flowershopatlas.com/virginia/virginia-beach/,https://flowershopatlas.com/stats/
+66,Knoxville,TN,Tennessee,39,https://flowershopatlas.com/tennessee/knoxville/,https://flowershopatlas.com/stats/
+67,Bakersfield,CA,California,38,https://flowershopatlas.com/california/bakersfield/,https://flowershopatlas.com/stats/
+68,Scottsdale,AZ,Arizona,38,https://flowershopatlas.com/arizona/scottsdale/,https://flowershopatlas.com/stats/
+69,Laredo,TX,Texas,37,https://flowershopatlas.com/texas/laredo/,https://flowershopatlas.com/stats/
+70,Corpus Christi,TX,Texas,36,https://flowershopatlas.com/texas/corpus-christi/,https://flowershopatlas.com/stats/
+71,Oxnard,CA,California,36,https://flowershopatlas.com/california/oxnard/,https://flowershopatlas.com/stats/
+72,Riverside,CA,California,36,https://flowershopatlas.com/california/riverside/,https://flowershopatlas.com/stats/
+73,Alexandria,VA,Virginia,35,https://flowershopatlas.com/virginia/alexandria/,https://flowershopatlas.com/stats/
+74,Mesa,AZ,Arizona,35,https://flowershopatlas.com/arizona/mesa/,https://flowershopatlas.com/stats/
+75,Modesto,CA,California,35,https://flowershopatlas.com/california/modesto/,https://flowershopatlas.com/stats/
+76,Omaha,NE,Nebraska,35,https://flowershopatlas.com/nebraska/omaha/,https://flowershopatlas.com/stats/
+77,Salt Lake City,UT,Utah,35,https://flowershopatlas.com/utah/salt-lake-city/,https://flowershopatlas.com/stats/
+78,St Louis,MO,Missouri,34,https://flowershopatlas.com/missouri/st-louis/,https://flowershopatlas.com/stats/
+79,Lexington,KY,Kentucky,33,https://flowershopatlas.com/kentucky/lexington/,https://flowershopatlas.com/stats/
+80,McAllen,TX,Texas,33,https://flowershopatlas.com/texas/mcallen/,https://flowershopatlas.com/stats/
+81,Staten Island,NY,New York,33,https://flowershopatlas.com/new-york/staten-island/,https://flowershopatlas.com/stats/
+82,Buffalo,NY,New York,32,https://flowershopatlas.com/new-york/buffalo/,https://flowershopatlas.com/stats/
+83,Charleston,SC,South Carolina,32,https://flowershopatlas.com/south-carolina/charleston/,https://flowershopatlas.com/stats/
+84,New Orleans,LA,Louisiana,32,https://flowershopatlas.com/louisiana/new-orleans/,https://flowershopatlas.com/stats/
+85,San Bernardino,CA,California,32,https://flowershopatlas.com/california/san-bernardino/,https://flowershopatlas.com/stats/
+86,Asheville,NC,North Carolina,31,https://flowershopatlas.com/north-carolina/asheville/,https://flowershopatlas.com/stats/
+87,Clearwater,FL,Florida,31,https://flowershopatlas.com/florida/clearwater/,https://flowershopatlas.com/stats/
+88,Durham,NC,North Carolina,31,https://flowershopatlas.com/north-carolina/durham/,https://flowershopatlas.com/stats/
+89,Fort Myers,FL,Florida,31,https://flowershopatlas.com/florida/fort-myers/,https://flowershopatlas.com/stats/
+90,Rochester,NY,New York,31,https://flowershopatlas.com/new-york/rochester/,https://flowershopatlas.com/stats/
+91,Torrance,CA,California,31,https://flowershopatlas.com/california/torrance/,https://flowershopatlas.com/stats/
+92,Brownsville,TX,Texas,30,https://flowershopatlas.com/texas/brownsville/,https://flowershopatlas.com/stats/
+93,Greenville,SC,South Carolina,30,https://flowershopatlas.com/south-carolina/greenville/,https://flowershopatlas.com/stats/
+94,Ocala,FL,Florida,30,https://flowershopatlas.com/florida/ocala/,https://flowershopatlas.com/stats/
+95,Pensacola,FL,Florida,30,https://flowershopatlas.com/florida/pensacola/,https://flowershopatlas.com/stats/
+96,Grand Rapids,MI,Michigan,29,https://flowershopatlas.com/michigan/grand-rapids/,https://flowershopatlas.com/stats/
+97,Hollywood,FL,Florida,29,https://flowershopatlas.com/florida/hollywood/,https://flowershopatlas.com/stats/
+98,Chula Vista,CA,California,28,https://flowershopatlas.com/california/chula-vista/,https://flowershopatlas.com/stats/
+99,Costa Mesa,CA,California,28,https://flowershopatlas.com/california/costa-mesa/,https://flowershopatlas.com/stats/
+100,Greensboro,NC,North Carolina,28,https://flowershopatlas.com/north-carolina/greensboro/,https://flowershopatlas.com/stats/
+101,Newport Beach,CA,California,28,https://flowershopatlas.com/california/newport-beach/,https://flowershopatlas.com/stats/
+102,Springfield,MO,Missouri,28,https://flowershopatlas.com/missouri/springfield/,https://flowershopatlas.com/stats/
+103,Tallahassee,FL,Florida,28,https://flowershopatlas.com/florida/tallahassee/,https://flowershopatlas.com/stats/
+104,Vista,CA,California,28,https://flowershopatlas.com/california/vista/,https://flowershopatlas.com/stats/
+105,Mobile,AL,Alabama,27,https://flowershopatlas.com/alabama/mobile/,https://flowershopatlas.com/stats/
+106,Baton Rouge,LA,Louisiana,26,https://flowershopatlas.com/louisiana/baton-rouge/,https://flowershopatlas.com/stats/
+107,Columbia,SC,South Carolina,26,https://flowershopatlas.com/south-carolina/columbia/,https://flowershopatlas.com/stats/
+108,Gaithersburg,MD,Maryland,26,https://flowershopatlas.com/maryland/gaithersburg/,https://flowershopatlas.com/stats/
+109,Lincoln,NE,Nebraska,26,https://flowershopatlas.com/nebraska/lincoln/,https://flowershopatlas.com/stats/
+110,Richmond,VA,Virginia,26,https://flowershopatlas.com/virginia/richmond/,https://flowershopatlas.com/stats/
+111,Spokane,WA,Washington,26,https://flowershopatlas.com/washington/spokane/,https://flowershopatlas.com/stats/
+112,Stockton,CA,California,26,https://flowershopatlas.com/california/stockton/,https://flowershopatlas.com/stats/
+113,Beverly Hills,CA,California,25,https://flowershopatlas.com/california/beverly-hills/,https://flowershopatlas.com/stats/
+114,Chattanooga,TN,Tennessee,25,https://flowershopatlas.com/tennessee/chattanooga/,https://flowershopatlas.com/stats/
+115,Melbourne,FL,Florida,25,https://flowershopatlas.com/florida/melbourne/,https://flowershopatlas.com/stats/
+116,Savannah,GA,Georgia,25,https://flowershopatlas.com/georgia/savannah/,https://flowershopatlas.com/stats/
+117,St Petersburg,FL,Florida,25,https://flowershopatlas.com/florida/st-petersburg/,https://flowershopatlas.com/stats/
+118,Anchorage,AK,Alaska,24,https://flowershopatlas.com/alaska/anchorage/,https://flowershopatlas.com/stats/
+119,Huntsville,AL,Alabama,24,https://flowershopatlas.com/alabama/huntsville/,https://flowershopatlas.com/stats/
+120,Odessa,TX,Texas,24,https://flowershopatlas.com/texas/odessa/,https://flowershopatlas.com/stats/
+121,Reno,NV,Nevada,24,https://flowershopatlas.com/nevada/reno/,https://flowershopatlas.com/stats/
+122,Rockville,MD,Maryland,24,https://flowershopatlas.com/maryland/rockville/,https://flowershopatlas.com/stats/
+123,Spring,TX,Texas,24,https://flowershopatlas.com/texas/spring/,https://flowershopatlas.com/stats/
+124,Tyler,TX,Texas,24,https://flowershopatlas.com/texas/tyler/,https://flowershopatlas.com/stats/
+125,Vancouver,WA,Washington,24,https://flowershopatlas.com/washington/vancouver/,https://flowershopatlas.com/stats/
+126,Anaheim,CA,California,23,https://flowershopatlas.com/california/anaheim/,https://flowershopatlas.com/stats/
+127,Burbank,CA,California,23,https://flowershopatlas.com/california/burbank/,https://flowershopatlas.com/stats/
+128,Flushing,NY,New York,23,https://flowershopatlas.com/new-york/flushing/,https://flowershopatlas.com/stats/
+129,Naperville,IL,Illinois,23,https://flowershopatlas.com/illinois/naperville/,https://flowershopatlas.com/stats/
+130,North Hollywood,CA,California,23,https://flowershopatlas.com/california/north-hollywood/,https://flowershopatlas.com/stats/
+131,Santa Rosa,CA,California,23,https://flowershopatlas.com/california/santa-rosa/,https://flowershopatlas.com/stats/
+132,Yonkers,NY,New York,23,https://flowershopatlas.com/new-york/yonkers/,https://flowershopatlas.com/stats/
+133,Akron,OH,Ohio,22,https://flowershopatlas.com/ohio/akron/,https://flowershopatlas.com/stats/
+134,Boise,ID,Idaho,22,https://flowershopatlas.com/idaho/boise/,https://flowershopatlas.com/stats/
+135,Huntington Beach,CA,California,22,https://flowershopatlas.com/california/huntington-beach/,https://flowershopatlas.com/stats/
+136,Jersey City,NJ,New Jersey,22,https://flowershopatlas.com/new-jersey/jersey-city/,https://flowershopatlas.com/stats/
+137,Pasadena,CA,California,22,https://flowershopatlas.com/california/pasadena/,https://flowershopatlas.com/stats/
+138,Santa Monica,CA,California,22,https://flowershopatlas.com/california/santa-monica/,https://flowershopatlas.com/stats/
+139,Tacoma,WA,Washington,22,https://flowershopatlas.com/washington/tacoma/,https://flowershopatlas.com/stats/
+140,Wichita,KS,Kansas,22,https://flowershopatlas.com/kansas/wichita/,https://flowershopatlas.com/stats/
+141,Fayetteville,NC,North Carolina,21,https://flowershopatlas.com/north-carolina/fayetteville/,https://flowershopatlas.com/stats/
+142,Irvine,CA,California,21,https://flowershopatlas.com/california/irvine/,https://flowershopatlas.com/stats/
+143,Marietta,GA,Georgia,21,https://flowershopatlas.com/georgia/marietta/,https://flowershopatlas.com/stats/
+144,Orange,CA,California,21,https://flowershopatlas.com/california/orange/,https://flowershopatlas.com/stats/
+145,Plano,TX,Texas,21,https://flowershopatlas.com/texas/plano/,https://flowershopatlas.com/stats/
+146,Pompano Beach,FL,Florida,21,https://flowershopatlas.com/florida/pompano-beach/,https://flowershopatlas.com/stats/
+147,Allentown,PA,Pennsylvania,20,https://flowershopatlas.com/pennsylvania/allentown/,https://flowershopatlas.com/stats/
+148,Astoria,NY,New York,20,https://flowershopatlas.com/new-york/astoria/,https://flowershopatlas.com/stats/
+149,Augusta,GA,Georgia,20,https://flowershopatlas.com/georgia/augusta/,https://flowershopatlas.com/stats/
+150,Aurora,CO,Colorado,20,https://flowershopatlas.com/colorado/aurora/,https://flowershopatlas.com/stats/
+151,Berkeley,CA,California,20,https://flowershopatlas.com/california/berkeley/,https://flowershopatlas.com/stats/
+152,Bradenton,FL,Florida,20,https://flowershopatlas.com/florida/bradenton/,https://flowershopatlas.com/stats/
+153,Edinburg,TX,Texas,20,https://flowershopatlas.com/texas/edinburg/,https://flowershopatlas.com/stats/
+154,Gainesville,GA,Georgia,20,https://flowershopatlas.com/georgia/gainesville/,https://flowershopatlas.com/stats/
+155,Irving,TX,Texas,20,https://flowershopatlas.com/texas/irving/,https://flowershopatlas.com/stats/
+156,Littleton,CO,Colorado,20,https://flowershopatlas.com/colorado/littleton/,https://flowershopatlas.com/stats/
+157,Lubbock,TX,Texas,20,https://flowershopatlas.com/texas/lubbock/,https://flowershopatlas.com/stats/
+158,Rockford,IL,Illinois,20,https://flowershopatlas.com/illinois/rockford/,https://flowershopatlas.com/stats/
+159,Salinas,CA,California,20,https://flowershopatlas.com/california/salinas/,https://flowershopatlas.com/stats/
+160,Shreveport,LA,Louisiana,20,https://flowershopatlas.com/louisiana/shreveport/,https://flowershopatlas.com/stats/
+161,Silver Spring,MD,Maryland,20,https://flowershopatlas.com/maryland/silver-spring/,https://flowershopatlas.com/stats/
+162,Tustin,CA,California,20,https://flowershopatlas.com/california/tustin/,https://flowershopatlas.com/stats/
+163,Waco,TX,Texas,20,https://flowershopatlas.com/texas/waco/,https://flowershopatlas.com/stats/
+164,Amarillo,TX,Texas,19,https://flowershopatlas.com/texas/amarillo/,https://flowershopatlas.com/stats/
+165,Erie,PA,Pennsylvania,19,https://flowershopatlas.com/pennsylvania/erie/,https://flowershopatlas.com/stats/
+166,Green Bay,WI,Wisconsin,19,https://flowershopatlas.com/wisconsin/green-bay/,https://flowershopatlas.com/stats/
+167,Katy,TX,Texas,19,https://flowershopatlas.com/texas/katy/,https://flowershopatlas.com/stats/
+168,Lancaster,PA,Pennsylvania,19,https://flowershopatlas.com/pennsylvania/lancaster/,https://flowershopatlas.com/stats/
+169,Madison,WI,Wisconsin,19,https://flowershopatlas.com/wisconsin/madison/,https://flowershopatlas.com/stats/
+170,Norfolk,VA,Virginia,19,https://flowershopatlas.com/virginia/norfolk/,https://flowershopatlas.com/stats/
+171,Pomona,CA,California,19,https://flowershopatlas.com/california/pomona/,https://flowershopatlas.com/stats/
+172,Wilmington,NC,North Carolina,19,https://flowershopatlas.com/north-carolina/wilmington/,https://flowershopatlas.com/stats/
+173,Winston-Salem,NC,North Carolina,19,https://flowershopatlas.com/north-carolina/winston-salem/,https://flowershopatlas.com/stats/
+174,Arlington,VA,Virginia,18,https://flowershopatlas.com/virginia/arlington/,https://flowershopatlas.com/stats/
+175,Chandler,AZ,Arizona,18,https://flowershopatlas.com/arizona/chandler/,https://flowershopatlas.com/stats/
+176,Chesapeake,VA,Virginia,18,https://flowershopatlas.com/virginia/chesapeake/,https://flowershopatlas.com/stats/
+177,Dayton,OH,Ohio,18,https://flowershopatlas.com/ohio/dayton/,https://flowershopatlas.com/stats/
+178,El Cajon,CA,California,18,https://flowershopatlas.com/california/el-cajon/,https://flowershopatlas.com/stats/
+179,Encinitas,CA,California,18,https://flowershopatlas.com/california/encinitas/,https://flowershopatlas.com/stats/
+180,Fairfax,VA,Virginia,18,https://flowershopatlas.com/virginia/fairfax/,https://flowershopatlas.com/stats/
+181,Fontana,CA,California,18,https://flowershopatlas.com/california/fontana/,https://flowershopatlas.com/stats/
+182,Fort Wayne,IN,Indiana,18,https://flowershopatlas.com/indiana/fort-wayne/,https://flowershopatlas.com/stats/
+183,Garden Grove,CA,California,18,https://flowershopatlas.com/california/garden-grove/,https://flowershopatlas.com/stats/
+184,Glendale,AZ,Arizona,18,https://flowershopatlas.com/arizona/glendale/,https://flowershopatlas.com/stats/
+185,Henderson,NV,Nevada,18,https://flowershopatlas.com/nevada/henderson/,https://flowershopatlas.com/stats/
+186,Miami Beach,FL,Florida,18,https://flowershopatlas.com/florida/miami-beach/,https://flowershopatlas.com/stats/
+187,Midland,TX,Texas,18,https://flowershopatlas.com/texas/midland/,https://flowershopatlas.com/stats/
+188,Sioux Falls,SD,South Dakota,18,https://flowershopatlas.com/south-dakota/sioux-falls/,https://flowershopatlas.com/stats/
+189,Springfield,IL,Illinois,18,https://flowershopatlas.com/illinois/springfield/,https://flowershopatlas.com/stats/
+190,Arlington,TX,Texas,17,https://flowershopatlas.com/texas/arlington/,https://flowershopatlas.com/stats/
+191,Bend,OR,Oregon,17,https://flowershopatlas.com/oregon/bend/,https://flowershopatlas.com/stats/
+192,Canton,OH,Ohio,17,https://flowershopatlas.com/ohio/canton/,https://flowershopatlas.com/stats/
+193,Corona,CA,California,17,https://flowershopatlas.com/california/corona/,https://flowershopatlas.com/stats/
+194,Elizabeth,NJ,New Jersey,17,https://flowershopatlas.com/new-jersey/elizabeth/,https://flowershopatlas.com/stats/
+195,Eugene,OR,Oregon,17,https://flowershopatlas.com/oregon/eugene/,https://flowershopatlas.com/stats/
+196,Fullerton,CA,California,17,https://flowershopatlas.com/california/fullerton/,https://flowershopatlas.com/stats/
+197,Jackson,MS,Mississippi,17,https://flowershopatlas.com/mississippi/jackson/,https://flowershopatlas.com/stats/
+198,Lakeland,FL,Florida,17,https://flowershopatlas.com/florida/lakeland/,https://flowershopatlas.com/stats/
+199,Long Island City,NY,New York,17,https://flowershopatlas.com/new-york/long-island-city/,https://flowershopatlas.com/stats/
+200,New Port Richey,FL,Florida,17,https://flowershopatlas.com/florida/new-port-richey/,https://flowershopatlas.com/stats/
+201,Newark,NJ,New Jersey,17,https://flowershopatlas.com/new-jersey/newark/,https://flowershopatlas.com/stats/
+202,Oceanside,CA,California,17,https://flowershopatlas.com/california/oceanside/,https://flowershopatlas.com/stats/
+203,Toledo,OH,Ohio,17,https://flowershopatlas.com/ohio/toledo/,https://flowershopatlas.com/stats/
+204,Van Nuys,CA,California,17,https://flowershopatlas.com/california/van-nuys/,https://flowershopatlas.com/stats/
+205,Westminster,CA,California,17,https://flowershopatlas.com/california/westminster/,https://flowershopatlas.com/stats/
+206,Abilene,TX,Texas,16,https://flowershopatlas.com/texas/abilene/,https://flowershopatlas.com/stats/
+207,Albany,NY,New York,16,https://flowershopatlas.com/new-york/albany/,https://flowershopatlas.com/stats/
+208,Aurora,IL,Illinois,16,https://flowershopatlas.com/illinois/aurora/,https://flowershopatlas.com/stats/
+209,Bellevue,WA,Washington,16,https://flowershopatlas.com/washington/bellevue/,https://flowershopatlas.com/stats/
+210,Coral Springs,FL,Florida,16,https://flowershopatlas.com/florida/coral-springs/,https://flowershopatlas.com/stats/
+211,Des Moines,IA,Iowa,16,https://flowershopatlas.com/iowa/des-moines/,https://flowershopatlas.com/stats/
+212,Fredericksburg,VA,Virginia,16,https://flowershopatlas.com/virginia/fredericksburg/,https://flowershopatlas.com/stats/
+213,Kennewick,WA,Washington,16,https://flowershopatlas.com/washington/kennewick/,https://flowershopatlas.com/stats/
+214,Little Rock,AR,Arkansas,16,https://flowershopatlas.com/arkansas/little-rock/,https://flowershopatlas.com/stats/
+215,McKinney,TX,Texas,16,https://flowershopatlas.com/texas/mckinney/,https://flowershopatlas.com/stats/
+216,Norcross,GA,Georgia,16,https://flowershopatlas.com/georgia/norcross/,https://flowershopatlas.com/stats/
+217,Ogden,UT,Utah,16,https://flowershopatlas.com/utah/ogden/,https://flowershopatlas.com/stats/
+218,Salem,OR,Oregon,16,https://flowershopatlas.com/oregon/salem/,https://flowershopatlas.com/stats/
+219,St Paul,MN,Minnesota,16,https://flowershopatlas.com/minnesota/st-paul/,https://flowershopatlas.com/stats/
+220,Sunrise,FL,Florida,16,https://flowershopatlas.com/florida/sunrise/,https://flowershopatlas.com/stats/
+221,Vero Beach,FL,Florida,16,https://flowershopatlas.com/florida/vero-beach/,https://flowershopatlas.com/stats/
+222,Whittier,CA,California,16,https://flowershopatlas.com/california/whittier/,https://flowershopatlas.com/stats/
+223,Wilmington,DE,Delaware,16,https://flowershopatlas.com/delaware/wilmington/,https://flowershopatlas.com/stats/
+224,Bellingham,WA,Washington,15,https://flowershopatlas.com/washington/bellingham/,https://flowershopatlas.com/stats/
+225,Charlottesville,VA,Virginia,15,https://flowershopatlas.com/virginia/charlottesville/,https://flowershopatlas.com/stats/
+226,Dothan,AL,Alabama,15,https://flowershopatlas.com/alabama/dothan/,https://flowershopatlas.com/stats/
+227,Duluth,GA,Georgia,15,https://flowershopatlas.com/georgia/duluth/,https://flowershopatlas.com/stats/
+228,Duluth,MN,Minnesota,15,https://flowershopatlas.com/minnesota/duluth/,https://flowershopatlas.com/stats/
+229,Fort Collins,CO,Colorado,15,https://flowershopatlas.com/colorado/fort-collins/,https://flowershopatlas.com/stats/
+230,Huntington Park,CA,California,15,https://flowershopatlas.com/california/huntington-park/,https://flowershopatlas.com/stats/
+231,Lafayette,LA,Louisiana,15,https://flowershopatlas.com/louisiana/lafayette/,https://flowershopatlas.com/stats/
+232,Macon,GA,Georgia,15,https://flowershopatlas.com/georgia/macon/,https://flowershopatlas.com/stats/
+233,Metairie,LA,Louisiana,15,https://flowershopatlas.com/louisiana/metairie/,https://flowershopatlas.com/stats/
+234,Montgomery,AL,Alabama,15,https://flowershopatlas.com/alabama/montgomery/,https://flowershopatlas.com/stats/
+235,New Bedford,MA,Massachusetts,15,https://flowershopatlas.com/massachusetts/new-bedford/,https://flowershopatlas.com/stats/
+236,Passaic,NJ,New Jersey,15,https://flowershopatlas.com/new-jersey/passaic/,https://flowershopatlas.com/stats/
+237,Port Charlotte,FL,Florida,15,https://flowershopatlas.com/florida/port-charlotte/,https://flowershopatlas.com/stats/
+238,Saint Paul,MN,Minnesota,15,https://flowershopatlas.com/minnesota/saint-paul/,https://flowershopatlas.com/stats/
+239,San Marcos,CA,California,15,https://flowershopatlas.com/california/san-marcos/,https://flowershopatlas.com/stats/
+240,Santa Cruz,CA,California,15,https://flowershopatlas.com/california/santa-cruz/,https://flowershopatlas.com/stats/
+241,Syracuse,NY,New York,15,https://flowershopatlas.com/new-york/syracuse/,https://flowershopatlas.com/stats/
+242,Visalia,CA,California,15,https://flowershopatlas.com/california/visalia/,https://flowershopatlas.com/stats/
+243,Youngstown,OH,Ohio,15,https://flowershopatlas.com/ohio/youngstown/,https://flowershopatlas.com/stats/
+244,Annapolis,MD,Maryland,14,https://flowershopatlas.com/maryland/annapolis/,https://flowershopatlas.com/stats/
+245,Beaumont,TX,Texas,14,https://flowershopatlas.com/texas/beaumont/,https://flowershopatlas.com/stats/
+246,Boynton Beach,FL,Florida,14,https://flowershopatlas.com/florida/boynton-beach/,https://flowershopatlas.com/stats/
+247,Cedar Rapids,IA,Iowa,14,https://flowershopatlas.com/iowa/cedar-rapids/,https://flowershopatlas.com/stats/
+248,Columbus,GA,Georgia,14,https://flowershopatlas.com/georgia/columbus/,https://flowershopatlas.com/stats/
+249,Culver City,CA,California,14,https://flowershopatlas.com/california/culver-city/,https://flowershopatlas.com/stats/
+250,Cumming,GA,Georgia,14,https://flowershopatlas.com/georgia/cumming/,https://flowershopatlas.com/stats/

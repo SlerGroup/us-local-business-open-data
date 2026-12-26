@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,456,https://smokeshopsatlas.com/texas/houston/,https://smokeshopsatlas.com/stats/
+2,Miami,FL,Florida,338,https://smokeshopsatlas.com/florida/miami/,https://smokeshopsatlas.com/stats/
+3,Las Vegas,NV,Nevada,322,https://smokeshopsatlas.com/nevada/las-vegas/,https://smokeshopsatlas.com/stats/
+4,Los Angeles,CA,California,312,https://smokeshopsatlas.com/california/los-angeles/,https://smokeshopsatlas.com/stats/
+5,New York,NY,New York,244,https://smokeshopsatlas.com/new-york/new-york/,https://smokeshopsatlas.com/stats/
+6,San Antonio,TX,Texas,220,https://smokeshopsatlas.com/texas/san-antonio/,https://smokeshopsatlas.com/stats/
+7,Tampa,FL,Florida,202,https://smokeshopsatlas.com/florida/tampa/,https://smokeshopsatlas.com/stats/
+8,Phoenix,AZ,Arizona,201,https://smokeshopsatlas.com/arizona/phoenix/,https://smokeshopsatlas.com/stats/
+9,Orlando,FL,Florida,183,https://smokeshopsatlas.com/florida/orlando/,https://smokeshopsatlas.com/stats/
+10,Jacksonville,FL,Florida,179,https://smokeshopsatlas.com/florida/jacksonville/,https://smokeshopsatlas.com/stats/
+11,Chicago,IL,Illinois,171,https://smokeshopsatlas.com/illinois/chicago/,https://smokeshopsatlas.com/stats/
+12,San Diego,CA,California,155,https://smokeshopsatlas.com/california/san-diego/,https://smokeshopsatlas.com/stats/
+13,Dallas,TX,Texas,153,https://smokeshopsatlas.com/texas/dallas/,https://smokeshopsatlas.com/stats/
+14,Austin,TX,Texas,147,https://smokeshopsatlas.com/texas/austin/,https://smokeshopsatlas.com/stats/
+15,Tucson,AZ,Arizona,133,https://smokeshopsatlas.com/arizona/tucson/,https://smokeshopsatlas.com/stats/
+16,Fort Worth,TX,Texas,129,https://smokeshopsatlas.com/texas/fort-worth/,https://smokeshopsatlas.com/stats/
+17,Indianapolis,IN,Indiana,127,https://smokeshopsatlas.com/indiana/indianapolis/,https://smokeshopsatlas.com/stats/
+18,Louisville,KY,Kentucky,118,https://smokeshopsatlas.com/kentucky/louisville/,https://smokeshopsatlas.com/stats/
+19,Charlotte,NC,North Carolina,112,https://smokeshopsatlas.com/north-carolina/charlotte/,https://smokeshopsatlas.com/stats/
+20,El Paso,TX,Texas,110,https://smokeshopsatlas.com/texas/el-paso/,https://smokeshopsatlas.com/stats/
+21,Nashville,TN,Tennessee,108,https://smokeshopsatlas.com/tennessee/nashville/,https://smokeshopsatlas.com/stats/
+22,Atlanta,GA,Georgia,105,https://smokeshopsatlas.com/georgia/atlanta/,https://smokeshopsatlas.com/stats/
+23,Oklahoma City,OK,Oklahoma,103,https://smokeshopsatlas.com/oklahoma/oklahoma-city/,https://smokeshopsatlas.com/stats/
+24,Mesa,AZ,Arizona,101,https://smokeshopsatlas.com/arizona/mesa/,https://smokeshopsatlas.com/stats/
+25,Denver,CO,Colorado,97,https://smokeshopsatlas.com/colorado/denver/,https://smokeshopsatlas.com/stats/
+26,Brooklyn,NY,New York,96,https://smokeshopsatlas.com/new-york/brooklyn/,https://smokeshopsatlas.com/stats/
+27,Columbus,OH,Ohio,94,https://smokeshopsatlas.com/ohio/columbus/,https://smokeshopsatlas.com/stats/
+28,Wichita,KS,Kansas,94,https://smokeshopsatlas.com/kansas/wichita/,https://smokeshopsatlas.com/stats/
+29,Memphis,TN,Tennessee,90,https://smokeshopsatlas.com/tennessee/memphis/,https://smokeshopsatlas.com/stats/
+30,Colorado Springs,CO,Colorado,88,https://smokeshopsatlas.com/colorado/colorado-springs/,https://smokeshopsatlas.com/stats/
+31,Albuquerque,NM,New Mexico,85,https://smokeshopsatlas.com/new-mexico/albuquerque/,https://smokeshopsatlas.com/stats/
+32,Cincinnati,OH,Ohio,85,https://smokeshopsatlas.com/ohio/cincinnati/,https://smokeshopsatlas.com/stats/
+33,Tulsa,OK,Oklahoma,84,https://smokeshopsatlas.com/oklahoma/tulsa/,https://smokeshopsatlas.com/stats/
+34,Philadelphia,PA,Pennsylvania,82,https://smokeshopsatlas.com/pennsylvania/philadelphia/,https://smokeshopsatlas.com/stats/
+35,Fort Lauderdale,FL,Florida,80,https://smokeshopsatlas.com/florida/fort-lauderdale/,https://smokeshopsatlas.com/stats/
+36,Pittsburgh,PA,Pennsylvania,78,https://smokeshopsatlas.com/pennsylvania/pittsburgh/,https://smokeshopsatlas.com/stats/
+37,Milwaukee,WI,Wisconsin,77,https://smokeshopsatlas.com/wisconsin/milwaukee/,https://smokeshopsatlas.com/stats/
+38,Fresno,CA,California,76,https://smokeshopsatlas.com/california/fresno/,https://smokeshopsatlas.com/stats/
+39,Kansas City,MO,Missouri,75,https://smokeshopsatlas.com/missouri/kansas-city/,https://smokeshopsatlas.com/stats/
+40,Raleigh,NC,North Carolina,75,https://smokeshopsatlas.com/north-carolina/raleigh/,https://smokeshopsatlas.com/stats/
+41,Arlington,TX,Texas,72,https://smokeshopsatlas.com/texas/arlington/,https://smokeshopsatlas.com/stats/
+42,Virginia Beach,VA,Virginia,71,https://smokeshopsatlas.com/virginia/virginia-beach/,https://smokeshopsatlas.com/stats/
+43,Omaha,NE,Nebraska,70,https://smokeshopsatlas.com/nebraska/omaha/,https://smokeshopsatlas.com/stats/
+44,Sacramento,CA,California,69,https://smokeshopsatlas.com/california/sacramento/,https://smokeshopsatlas.com/stats/
+45,Glendale,AZ,Arizona,68,https://smokeshopsatlas.com/arizona/glendale/,https://smokeshopsatlas.com/stats/
+46,San Francisco,CA,California,68,https://smokeshopsatlas.com/california/san-francisco/,https://smokeshopsatlas.com/stats/
+47,Portland,OR,Oregon,67,https://smokeshopsatlas.com/oregon/portland/,https://smokeshopsatlas.com/stats/
+48,Seattle,WA,Washington,67,https://smokeshopsatlas.com/washington/seattle/,https://smokeshopsatlas.com/stats/
+49,Bakersfield,CA,California,66,https://smokeshopsatlas.com/california/bakersfield/,https://smokeshopsatlas.com/stats/
+50,Fayetteville,NC,North Carolina,64,https://smokeshopsatlas.com/north-carolina/fayetteville/,https://smokeshopsatlas.com/stats/
+51,Knoxville,TN,Tennessee,62,https://smokeshopsatlas.com/tennessee/knoxville/,https://smokeshopsatlas.com/stats/
+52,Greensboro,NC,North Carolina,60,https://smokeshopsatlas.com/north-carolina/greensboro/,https://smokeshopsatlas.com/stats/
+53,Hialeah,FL,Florida,60,https://smokeshopsatlas.com/florida/hialeah/,https://smokeshopsatlas.com/stats/
+54,Long Beach,CA,California,60,https://smokeshopsatlas.com/california/long-beach/,https://smokeshopsatlas.com/stats/
+55,Baltimore,MD,Maryland,59,https://smokeshopsatlas.com/maryland/baltimore/,https://smokeshopsatlas.com/stats/
+56,San Jose,CA,California,59,https://smokeshopsatlas.com/california/san-jose/,https://smokeshopsatlas.com/stats/
+57,Scottsdale,AZ,Arizona,57,https://smokeshopsatlas.com/arizona/scottsdale/,https://smokeshopsatlas.com/stats/
+58,Wilmington,NC,North Carolina,57,https://smokeshopsatlas.com/north-carolina/wilmington/,https://smokeshopsatlas.com/stats/
+59,Detroit,MI,Michigan,56,https://smokeshopsatlas.com/michigan/detroit/,https://smokeshopsatlas.com/stats/
+60,Columbia,SC,South Carolina,55,https://smokeshopsatlas.com/south-carolina/columbia/,https://smokeshopsatlas.com/stats/
+61,Anaheim,CA,California,54,https://smokeshopsatlas.com/california/anaheim/,https://smokeshopsatlas.com/stats/
+62,Rochester,NY,New York,54,https://smokeshopsatlas.com/new-york/rochester/,https://smokeshopsatlas.com/stats/
+63,St Petersburg,FL,Florida,54,https://smokeshopsatlas.com/florida/st-petersburg/,https://smokeshopsatlas.com/stats/
+64,Tallahassee,FL,Florida,54,https://smokeshopsatlas.com/florida/tallahassee/,https://smokeshopsatlas.com/stats/
+65,Boise,ID,Idaho,53,https://smokeshopsatlas.com/idaho/boise/,https://smokeshopsatlas.com/stats/
+66,Pensacola,FL,Florida,53,https://smokeshopsatlas.com/florida/pensacola/,https://smokeshopsatlas.com/stats/
+67,Aurora,CO,Colorado,52,https://smokeshopsatlas.com/colorado/aurora/,https://smokeshopsatlas.com/stats/
+68,Lincoln,NE,Nebraska,52,https://smokeshopsatlas.com/nebraska/lincoln/,https://smokeshopsatlas.com/stats/
+69,Richmond,VA,Virginia,52,https://smokeshopsatlas.com/virginia/richmond/,https://smokeshopsatlas.com/stats/
+70,Katy,TX,Texas,51,https://smokeshopsatlas.com/texas/katy/,https://smokeshopsatlas.com/stats/
+71,Kissimmee,FL,Florida,51,https://smokeshopsatlas.com/florida/kissimmee/,https://smokeshopsatlas.com/stats/
+72,Sarasota,FL,Florida,51,https://smokeshopsatlas.com/florida/sarasota/,https://smokeshopsatlas.com/stats/
+73,Spring,TX,Texas,51,https://smokeshopsatlas.com/texas/spring/,https://smokeshopsatlas.com/stats/
+74,Clearwater,FL,Florida,50,https://smokeshopsatlas.com/florida/clearwater/,https://smokeshopsatlas.com/stats/
+75,New Orleans,LA,Louisiana,50,https://smokeshopsatlas.com/louisiana/new-orleans/,https://smokeshopsatlas.com/stats/
+76,Corpus Christi,TX,Texas,48,https://smokeshopsatlas.com/texas/corpus-christi/,https://smokeshopsatlas.com/stats/
+77,Jacksonville,NC,North Carolina,48,https://smokeshopsatlas.com/north-carolina/jacksonville/,https://smokeshopsatlas.com/stats/
+78,Killeen,TX,Texas,48,https://smokeshopsatlas.com/texas/killeen/,https://smokeshopsatlas.com/stats/
+79,Plano,TX,Texas,48,https://smokeshopsatlas.com/texas/plano/,https://smokeshopsatlas.com/stats/
+80,Reno,NV,Nevada,48,https://smokeshopsatlas.com/nevada/reno/,https://smokeshopsatlas.com/stats/
+81,Buffalo,NY,New York,47,https://smokeshopsatlas.com/new-york/buffalo/,https://smokeshopsatlas.com/stats/
+82,Chattanooga,TN,Tennessee,47,https://smokeshopsatlas.com/tennessee/chattanooga/,https://smokeshopsatlas.com/stats/
+83,Fort Myers,FL,Florida,47,https://smokeshopsatlas.com/florida/fort-myers/,https://smokeshopsatlas.com/stats/
+84,Hollywood,FL,Florida,47,https://smokeshopsatlas.com/florida/hollywood/,https://smokeshopsatlas.com/stats/
+85,Riverside,CA,California,47,https://smokeshopsatlas.com/california/riverside/,https://smokeshopsatlas.com/stats/
+86,Greenville,SC,South Carolina,46,https://smokeshopsatlas.com/south-carolina/greenville/,https://smokeshopsatlas.com/stats/
+87,Springfield,MO,Missouri,46,https://smokeshopsatlas.com/missouri/springfield/,https://smokeshopsatlas.com/stats/
+88,Toledo,OH,Ohio,46,https://smokeshopsatlas.com/ohio/toledo/,https://smokeshopsatlas.com/stats/
+89,Washington,DC,District of Columbia,45,https://smokeshopsatlas.com/district-of-columbia/washington/,https://smokeshopsatlas.com/stats/
+90,Lakeland,FL,Florida,44,https://smokeshopsatlas.com/florida/lakeland/,https://smokeshopsatlas.com/stats/
+91,Winston-Salem,NC,North Carolina,44,https://smokeshopsatlas.com/north-carolina/winston-salem/,https://smokeshopsatlas.com/stats/
+92,Lexington,KY,Kentucky,43,https://smokeshopsatlas.com/kentucky/lexington/,https://smokeshopsatlas.com/stats/
+93,Mobile,AL,Alabama,43,https://smokeshopsatlas.com/alabama/mobile/,https://smokeshopsatlas.com/stats/
+94,Cleveland,OH,Ohio,42,https://smokeshopsatlas.com/ohio/cleveland/,https://smokeshopsatlas.com/stats/
+95,Durham,NC,North Carolina,42,https://smokeshopsatlas.com/north-carolina/durham/,https://smokeshopsatlas.com/stats/
+96,Minneapolis,MN,Minnesota,42,https://smokeshopsatlas.com/minnesota/minneapolis/,https://smokeshopsatlas.com/stats/
+97,Modesto,CA,California,42,https://smokeshopsatlas.com/california/modesto/,https://smokeshopsatlas.com/stats/
+98,Birmingham,AL,Alabama,41,https://smokeshopsatlas.com/alabama/birmingham/,https://smokeshopsatlas.com/stats/
+99,Grand Rapids,MI,Michigan,41,https://smokeshopsatlas.com/michigan/grand-rapids/,https://smokeshopsatlas.com/stats/
+100,Lubbock,TX,Texas,41,https://smokeshopsatlas.com/texas/lubbock/,https://smokeshopsatlas.com/stats/
+101,Marietta,GA,Georgia,41,https://smokeshopsatlas.com/georgia/marietta/,https://smokeshopsatlas.com/stats/
+102,Tempe,AZ,Arizona,41,https://smokeshopsatlas.com/arizona/tempe/,https://smokeshopsatlas.com/stats/
+103,West Palm Beach,FL,Florida,41,https://smokeshopsatlas.com/florida/west-palm-beach/,https://smokeshopsatlas.com/stats/
+104,Boca Raton,FL,Florida,40,https://smokeshopsatlas.com/florida/boca-raton/,https://smokeshopsatlas.com/stats/
+105,Chandler,AZ,Arizona,40,https://smokeshopsatlas.com/arizona/chandler/,https://smokeshopsatlas.com/stats/
+106,Clarksville,TN,Tennessee,40,https://smokeshopsatlas.com/tennessee/clarksville/,https://smokeshopsatlas.com/stats/
+107,Des Moines,IA,Iowa,40,https://smokeshopsatlas.com/iowa/des-moines/,https://smokeshopsatlas.com/stats/
+108,Ocala,FL,Florida,40,https://smokeshopsatlas.com/florida/ocala/,https://smokeshopsatlas.com/stats/
+109,Salt Lake City,UT,Utah,40,https://smokeshopsatlas.com/utah/salt-lake-city/,https://smokeshopsatlas.com/stats/
+110,St Louis,MO,Missouri,40,https://smokeshopsatlas.com/missouri/st-louis/,https://smokeshopsatlas.com/stats/
+111,Fredericksburg,VA,Virginia,39,https://smokeshopsatlas.com/virginia/fredericksburg/,https://smokeshopsatlas.com/stats/
+112,Boston,MA,Massachusetts,38,https://smokeshopsatlas.com/massachusetts/boston/,https://smokeshopsatlas.com/stats/
+113,Garland,TX,Texas,38,https://smokeshopsatlas.com/texas/garland/,https://smokeshopsatlas.com/stats/
+114,McAllen,TX,Texas,38,https://smokeshopsatlas.com/texas/mcallen/,https://smokeshopsatlas.com/stats/
+115,New Port Richey,FL,Florida,38,https://smokeshopsatlas.com/florida/new-port-richey/,https://smokeshopsatlas.com/stats/
+116,Roanoke,VA,Virginia,38,https://smokeshopsatlas.com/virginia/roanoke/,https://smokeshopsatlas.com/stats/
+117,Spring Hill,FL,Florida,38,https://smokeshopsatlas.com/florida/spring-hill/,https://smokeshopsatlas.com/stats/
+118,Baton Rouge,LA,Louisiana,37,https://smokeshopsatlas.com/louisiana/baton-rouge/,https://smokeshopsatlas.com/stats/
+119,Bronx,NY,New York,37,https://smokeshopsatlas.com/new-york/bronx/,https://smokeshopsatlas.com/stats/
+120,Dayton,OH,Ohio,37,https://smokeshopsatlas.com/ohio/dayton/,https://smokeshopsatlas.com/stats/
+121,Fort Wayne,IN,Indiana,37,https://smokeshopsatlas.com/indiana/fort-wayne/,https://smokeshopsatlas.com/stats/
+122,Honolulu,HI,Hawaii,37,https://smokeshopsatlas.com/hawaii/honolulu/,https://smokeshopsatlas.com/stats/
+123,Largo,FL,Florida,37,https://smokeshopsatlas.com/florida/largo/,https://smokeshopsatlas.com/stats/
+124,Tyler,TX,Texas,37,https://smokeshopsatlas.com/texas/tyler/,https://smokeshopsatlas.com/stats/
+125,Akron,OH,Ohio,36,https://smokeshopsatlas.com/ohio/akron/,https://smokeshopsatlas.com/stats/
+126,Huntsville,AL,Alabama,36,https://smokeshopsatlas.com/alabama/huntsville/,https://smokeshopsatlas.com/stats/
+127,Murfreesboro,TN,Tennessee,36,https://smokeshopsatlas.com/tennessee/murfreesboro/,https://smokeshopsatlas.com/stats/
+128,Staten Island,NY,New York,36,https://smokeshopsatlas.com/new-york/staten-island/,https://smokeshopsatlas.com/stats/
+129,Asheville,NC,North Carolina,35,https://smokeshopsatlas.com/north-carolina/asheville/,https://smokeshopsatlas.com/stats/
+130,Chesapeake,VA,Virginia,35,https://smokeshopsatlas.com/virginia/chesapeake/,https://smokeshopsatlas.com/stats/
+131,Dearborn,MI,Michigan,35,https://smokeshopsatlas.com/michigan/dearborn/,https://smokeshopsatlas.com/stats/
+132,Miami Beach,FL,Florida,35,https://smokeshopsatlas.com/florida/miami-beach/,https://smokeshopsatlas.com/stats/
+133,Vancouver,WA,Washington,35,https://smokeshopsatlas.com/washington/vancouver/,https://smokeshopsatlas.com/stats/
+134,Bradenton,FL,Florida,34,https://smokeshopsatlas.com/florida/bradenton/,https://smokeshopsatlas.com/stats/
+135,Evansville,IN,Indiana,34,https://smokeshopsatlas.com/indiana/evansville/,https://smokeshopsatlas.com/stats/
+136,Little Rock,AR,Arkansas,34,https://smokeshopsatlas.com/arkansas/little-rock/,https://smokeshopsatlas.com/stats/
+137,Anchorage,AK,Alaska,33,https://smokeshopsatlas.com/alaska/anchorage/,https://smokeshopsatlas.com/stats/
+138,Charleston,SC,South Carolina,33,https://smokeshopsatlas.com/south-carolina/charleston/,https://smokeshopsatlas.com/stats/
+139,Huntington Beach,CA,California,33,https://smokeshopsatlas.com/california/huntington-beach/,https://smokeshopsatlas.com/stats/
+140,Lafayette,LA,Louisiana,33,https://smokeshopsatlas.com/louisiana/lafayette/,https://smokeshopsatlas.com/stats/
+141,Lewisville,TX,Texas,33,https://smokeshopsatlas.com/texas/lewisville/,https://smokeshopsatlas.com/stats/
+142,McKinney,TX,Texas,33,https://smokeshopsatlas.com/texas/mckinney/,https://smokeshopsatlas.com/stats/
+143,Melbourne,FL,Florida,33,https://smokeshopsatlas.com/florida/melbourne/,https://smokeshopsatlas.com/stats/
+144,Myrtle Beach,SC,South Carolina,33,https://smokeshopsatlas.com/south-carolina/myrtle-beach/,https://smokeshopsatlas.com/stats/
+145,Saint Louis,MO,Missouri,33,https://smokeshopsatlas.com/missouri/saint-louis/,https://smokeshopsatlas.com/stats/
+146,Alexandria,VA,Virginia,32,https://smokeshopsatlas.com/virginia/alexandria/,https://smokeshopsatlas.com/stats/
+147,Peoria,AZ,Arizona,32,https://smokeshopsatlas.com/arizona/peoria/,https://smokeshopsatlas.com/stats/
+148,Stockton,CA,California,32,https://smokeshopsatlas.com/california/stockton/,https://smokeshopsatlas.com/stats/
+149,Tacoma,WA,Washington,32,https://smokeshopsatlas.com/washington/tacoma/,https://smokeshopsatlas.com/stats/
+150,Cape Coral,FL,Florida,31,https://smokeshopsatlas.com/florida/cape-coral/,https://smokeshopsatlas.com/stats/
+151,Davenport,IA,Iowa,31,https://smokeshopsatlas.com/iowa/davenport/,https://smokeshopsatlas.com/stats/
+152,Glendale,CA,California,31,https://smokeshopsatlas.com/california/glendale/,https://smokeshopsatlas.com/stats/
+153,Lawrenceville,GA,Georgia,31,https://smokeshopsatlas.com/georgia/lawrenceville/,https://smokeshopsatlas.com/stats/
+154,Newport News,VA,Virginia,31,https://smokeshopsatlas.com/virginia/newport-news/,https://smokeshopsatlas.com/stats/
+155,Norfolk,VA,Virginia,31,https://smokeshopsatlas.com/virginia/norfolk/,https://smokeshopsatlas.com/stats/
+156,Pompano Beach,FL,Florida,31,https://smokeshopsatlas.com/florida/pompano-beach/,https://smokeshopsatlas.com/stats/
+157,Santa Ana,CA,California,31,https://smokeshopsatlas.com/california/santa-ana/,https://smokeshopsatlas.com/stats/
+158,Sioux Falls,SD,South Dakota,31,https://smokeshopsatlas.com/south-dakota/sioux-falls/,https://smokeshopsatlas.com/stats/
+159,Billings,MT,Montana,30,https://smokeshopsatlas.com/montana/billings/,https://smokeshopsatlas.com/stats/
+160,Denton,TX,Texas,30,https://smokeshopsatlas.com/texas/denton/,https://smokeshopsatlas.com/stats/
+161,Lakewood,CO,Colorado,30,https://smokeshopsatlas.com/colorado/lakewood/,https://smokeshopsatlas.com/stats/
+162,Mesquite,TX,Texas,30,https://smokeshopsatlas.com/texas/mesquite/,https://smokeshopsatlas.com/stats/
+163,Providence,RI,Rhode Island,30,https://smokeshopsatlas.com/rhode-island/providence/,https://smokeshopsatlas.com/stats/
+164,Savannah,GA,Georgia,30,https://smokeshopsatlas.com/georgia/savannah/,https://smokeshopsatlas.com/stats/
+165,Shreveport,LA,Louisiana,30,https://smokeshopsatlas.com/louisiana/shreveport/,https://smokeshopsatlas.com/stats/
+166,Augusta,GA,Georgia,29,https://smokeshopsatlas.com/georgia/augusta/,https://smokeshopsatlas.com/stats/
+167,Henderson,NV,Nevada,29,https://smokeshopsatlas.com/nevada/henderson/,https://smokeshopsatlas.com/stats/
+168,Grand Prairie,TX,Texas,28,https://smokeshopsatlas.com/texas/grand-prairie/,https://smokeshopsatlas.com/stats/
+169,Irving,TX,Texas,28,https://smokeshopsatlas.com/texas/irving/,https://smokeshopsatlas.com/stats/
+170,Lansing,MI,Michigan,28,https://smokeshopsatlas.com/michigan/lansing/,https://smokeshopsatlas.com/stats/
+171,Spokane,WA,Washington,28,https://smokeshopsatlas.com/washington/spokane/,https://smokeshopsatlas.com/stats/
+172,Boynton Beach,FL,Florida,27,https://smokeshopsatlas.com/florida/boynton-beach/,https://smokeshopsatlas.com/stats/
+173,Columbia,MO,Missouri,27,https://smokeshopsatlas.com/missouri/columbia/,https://smokeshopsatlas.com/stats/
+174,Columbus,GA,Georgia,27,https://smokeshopsatlas.com/georgia/columbus/,https://smokeshopsatlas.com/stats/
+175,Costa Mesa,CA,California,27,https://smokeshopsatlas.com/california/costa-mesa/,https://smokeshopsatlas.com/stats/
+176,Daytona Beach,FL,Florida,27,https://smokeshopsatlas.com/florida/daytona-beach/,https://smokeshopsatlas.com/stats/
+177,Hallandale Beach,FL,Florida,27,https://smokeshopsatlas.com/florida/hallandale-beach/,https://smokeshopsatlas.com/stats/
+178,North Hollywood,CA,California,27,https://smokeshopsatlas.com/california/north-hollywood/,https://smokeshopsatlas.com/stats/
+179,North Las Vegas,NV,Nevada,27,https://smokeshopsatlas.com/nevada/north-las-vegas/,https://smokeshopsatlas.com/stats/
+180,Orange,CA,California,27,https://smokeshopsatlas.com/california/orange/,https://smokeshopsatlas.com/stats/
+181,Torrance,CA,California,27,https://smokeshopsatlas.com/california/torrance/,https://smokeshopsatlas.com/stats/
+182,Waco,TX,Texas,27,https://smokeshopsatlas.com/texas/waco/,https://smokeshopsatlas.com/stats/
+183,Carrollton,TX,Texas,26,https://smokeshopsatlas.com/texas/carrollton/,https://smokeshopsatlas.com/stats/
+184,Humble,TX,Texas,26,https://smokeshopsatlas.com/texas/humble/,https://smokeshopsatlas.com/stats/
+185,Lancaster,CA,California,26,https://smokeshopsatlas.com/california/lancaster/,https://smokeshopsatlas.com/stats/
+186,Longview,TX,Texas,26,https://smokeshopsatlas.com/texas/longview/,https://smokeshopsatlas.com/stats/
+187,Naples,FL,Florida,26,https://smokeshopsatlas.com/florida/naples/,https://smokeshopsatlas.com/stats/
+188,Pinellas Park,FL,Florida,26,https://smokeshopsatlas.com/florida/pinellas-park/,https://smokeshopsatlas.com/stats/
+189,Rockford,IL,Illinois,26,https://smokeshopsatlas.com/illinois/rockford/,https://smokeshopsatlas.com/stats/
+190,Woodbridge,VA,Virginia,26,https://smokeshopsatlas.com/virginia/woodbridge/,https://smokeshopsatlas.com/stats/
+191,Doral,FL,Florida,25,https://smokeshopsatlas.com/florida/doral/,https://smokeshopsatlas.com/stats/
+192,Duluth,GA,Georgia,25,https://smokeshopsatlas.com/georgia/duluth/,https://smokeshopsatlas.com/stats/
+193,Frisco,TX,Texas,25,https://smokeshopsatlas.com/texas/frisco/,https://smokeshopsatlas.com/stats/
+194,Green Bay,WI,Wisconsin,25,https://smokeshopsatlas.com/wisconsin/green-bay/,https://smokeshopsatlas.com/stats/
+195,Hattiesburg,MS,Mississippi,25,https://smokeshopsatlas.com/mississippi/hattiesburg/,https://smokeshopsatlas.com/stats/
+196,Henrico,VA,Virginia,25,https://smokeshopsatlas.com/virginia/henrico/,https://smokeshopsatlas.com/stats/
+197,High Point,NC,North Carolina,25,https://smokeshopsatlas.com/north-carolina/high-point/,https://smokeshopsatlas.com/stats/
+198,Kalamazoo,MI,Michigan,25,https://smokeshopsatlas.com/michigan/kalamazoo/,https://smokeshopsatlas.com/stats/
+199,Key West,FL,Florida,25,https://smokeshopsatlas.com/florida/key-west/,https://smokeshopsatlas.com/stats/
+200,North Charleston,SC,South Carolina,25,https://smokeshopsatlas.com/south-carolina/north-charleston/,https://smokeshopsatlas.com/stats/
+201,Owensboro,KY,Kentucky,25,https://smokeshopsatlas.com/kentucky/owensboro/,https://smokeshopsatlas.com/stats/
+202,Sparks,NV,Nevada,25,https://smokeshopsatlas.com/nevada/sparks/,https://smokeshopsatlas.com/stats/
+203,Topeka,KS,Kansas,25,https://smokeshopsatlas.com/kansas/topeka/,https://smokeshopsatlas.com/stats/
+204,Warner Robins,GA,Georgia,25,https://smokeshopsatlas.com/georgia/warner-robins/,https://smokeshopsatlas.com/stats/
+205,Brookhaven,NY,New York,24,https://smokeshopsatlas.com/new-york/brookhaven/,https://smokeshopsatlas.com/stats/
+206,Canton,OH,Ohio,24,https://smokeshopsatlas.com/ohio/canton/,https://smokeshopsatlas.com/stats/
+207,Davie,FL,Florida,24,https://smokeshopsatlas.com/florida/davie/,https://smokeshopsatlas.com/stats/
+208,Everett,WA,Washington,24,https://smokeshopsatlas.com/washington/everett/,https://smokeshopsatlas.com/stats/
+209,McDonough,GA,Georgia,24,https://smokeshopsatlas.com/georgia/mcdonough/,https://smokeshopsatlas.com/stats/
+210,Mission,TX,Texas,24,https://smokeshopsatlas.com/texas/mission/,https://smokeshopsatlas.com/stats/
+211,Odessa,TX,Texas,24,https://smokeshopsatlas.com/texas/odessa/,https://smokeshopsatlas.com/stats/
+212,Overland Park,KS,Kansas,24,https://smokeshopsatlas.com/kansas/overland-park/,https://smokeshopsatlas.com/stats/
+213,Sterling Heights,MI,Michigan,24,https://smokeshopsatlas.com/michigan/sterling-heights/,https://smokeshopsatlas.com/stats/
+214,Syracuse,NY,New York,24,https://smokeshopsatlas.com/new-york/syracuse/,https://smokeshopsatlas.com/stats/
+215,Tustin,CA,California,24,https://smokeshopsatlas.com/california/tustin/,https://smokeshopsatlas.com/stats/
+216,Allentown,PA,Pennsylvania,23,https://smokeshopsatlas.com/pennsylvania/allentown/,https://smokeshopsatlas.com/stats/
+217,Amarillo,TX,Texas,23,https://smokeshopsatlas.com/texas/amarillo/,https://smokeshopsatlas.com/stats/
+218,Florence,SC,South Carolina,23,https://smokeshopsatlas.com/south-carolina/florence/,https://smokeshopsatlas.com/stats/
+219,Gainesville,FL,Florida,23,https://smokeshopsatlas.com/florida/gainesville/,https://smokeshopsatlas.com/stats/
+220,Garden Grove,CA,California,23,https://smokeshopsatlas.com/california/garden-grove/,https://smokeshopsatlas.com/stats/
+221,Johnson City,TN,Tennessee,23,https://smokeshopsatlas.com/tennessee/johnson-city/,https://smokeshopsatlas.com/stats/
+222,Littleton,CO,Colorado,23,https://smokeshopsatlas.com/colorado/littleton/,https://smokeshopsatlas.com/stats/
+223,Lynchburg,VA,Virginia,23,https://smokeshopsatlas.com/virginia/lynchburg/,https://smokeshopsatlas.com/stats/
+224,Ontario,CA,California,23,https://smokeshopsatlas.com/california/ontario/,https://smokeshopsatlas.com/stats/
+225,Richardson,TX,Texas,23,https://smokeshopsatlas.com/texas/richardson/,https://smokeshopsatlas.com/stats/
+226,St Augustine,FL,Florida,23,https://smokeshopsatlas.com/florida/st-augustine/,https://smokeshopsatlas.com/stats/
+227,Sunrise,FL,Florida,23,https://smokeshopsatlas.com/florida/sunrise/,https://smokeshopsatlas.com/stats/
+228,Worcester,MA,Massachusetts,23,https://smokeshopsatlas.com/massachusetts/worcester/,https://smokeshopsatlas.com/stats/
+229,Allen,TX,Texas,22,https://smokeshopsatlas.com/texas/allen/,https://smokeshopsatlas.com/stats/
+230,Arlington,VA,Virginia,22,https://smokeshopsatlas.com/virginia/arlington/,https://smokeshopsatlas.com/stats/
+231,Baytown,TX,Texas,22,https://smokeshopsatlas.com/texas/baytown/,https://smokeshopsatlas.com/stats/
+232,Burlington,NC,North Carolina,22,https://smokeshopsatlas.com/north-carolina/burlington/,https://smokeshopsatlas.com/stats/
+233,Cary,NC,North Carolina,22,https://smokeshopsatlas.com/north-carolina/cary/,https://smokeshopsatlas.com/stats/
+234,Cedar Rapids,IA,Iowa,22,https://smokeshopsatlas.com/iowa/cedar-rapids/,https://smokeshopsatlas.com/stats/
+235,Conroe,TX,Texas,22,https://smokeshopsatlas.com/texas/conroe/,https://smokeshopsatlas.com/stats/
+236,Erie,PA,Pennsylvania,22,https://smokeshopsatlas.com/pennsylvania/erie/,https://smokeshopsatlas.com/stats/
+237,Gulfport,MS,Mississippi,22,https://smokeshopsatlas.com/mississippi/gulfport/,https://smokeshopsatlas.com/stats/
+238,Lake Charles,LA,Louisiana,22,https://smokeshopsatlas.com/louisiana/lake-charles/,https://smokeshopsatlas.com/stats/
+239,Moreno Valley,CA,California,22,https://smokeshopsatlas.com/california/moreno-valley/,https://smokeshopsatlas.com/stats/
+240,Paterson,NJ,New Jersey,22,https://smokeshopsatlas.com/new-jersey/paterson/,https://smokeshopsatlas.com/stats/
+241,Salem,NH,New Hampshire,22,https://smokeshopsatlas.com/new-hampshire/salem/,https://smokeshopsatlas.com/stats/
+242,San Marcos,TX,Texas,22,https://smokeshopsatlas.com/texas/san-marcos/,https://smokeshopsatlas.com/stats/
+243,Sugar Land,TX,Texas,22,https://smokeshopsatlas.com/texas/sugar-land/,https://smokeshopsatlas.com/stats/
+244,Abilene,TX,Texas,21,https://smokeshopsatlas.com/texas/abilene/,https://smokeshopsatlas.com/stats/
+245,Anderson,SC,South Carolina,21,https://smokeshopsatlas.com/south-carolina/anderson/,https://smokeshopsatlas.com/stats/
+246,Aurora,IL,Illinois,21,https://smokeshopsatlas.com/illinois/aurora/,https://smokeshopsatlas.com/stats/
+247,Bloomington,IN,Indiana,21,https://smokeshopsatlas.com/indiana/bloomington/,https://smokeshopsatlas.com/stats/
+248,College Station,TX,Texas,21,https://smokeshopsatlas.com/texas/college-station/,https://smokeshopsatlas.com/stats/
+249,Columbia,TN,Tennessee,21,https://smokeshopsatlas.com/tennessee/columbia/,https://smokeshopsatlas.com/stats/
+250,Fort Collins,CO,Colorado,21,https://smokeshopsatlas.com/colorado/fort-collins/,https://smokeshopsatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2755,39431263,6.99,67.1,16.6,https://thriftshopatlas.com/stats/
+TX,Texas,2556,31290831,8.17,54.1,11.5,https://thriftshopatlas.com/stats/
+FL,Florida,2390,23372215,10.23,60.3,13.9,https://thriftshopatlas.com/stats/
+NC,North Carolina,1638,11046024,14.83,55.1,17.6,https://thriftshopatlas.com/stats/
+PA,Pennsylvania,1442,13078751,11.03,63.0,15.3,https://thriftshopatlas.com/stats/
+GA,Georgia,1307,11180878,11.69,54.0,10.7,https://thriftshopatlas.com/stats/
+OH,Ohio,1262,11883304,10.62,63.5,14.6,https://thriftshopatlas.com/stats/
+NY,New York,1231,19867248,6.2,58.1,14.1,https://thriftshopatlas.com/stats/
+IL,Illinois,1175,12710158,9.24,55.7,15.2,https://thriftshopatlas.com/stats/
+MI,Michigan,1097,10140459,10.82,60.3,16.5,https://thriftshopatlas.com/stats/
+VA,Virginia,1044,8811195,11.85,62.4,16.8,https://thriftshopatlas.com/stats/
+TN,Tennessee,908,7227750,12.56,52.5,14.3,https://thriftshopatlas.com/stats/
+IN,Indiana,848,6924275,12.25,61.1,11.0,https://thriftshopatlas.com/stats/
+MO,Missouri,782,6245466,12.52,52.2,13.2,https://thriftshopatlas.com/stats/
+WI,Wisconsin,779,5960975,13.07,59.1,17.8,https://thriftshopatlas.com/stats/
+SC,South Carolina,754,5478831,13.76,57.0,16.7,https://thriftshopatlas.com/stats/
+WA,Washington,751,7958180,9.44,65.5,21.3,https://thriftshopatlas.com/stats/
+AZ,Arizona,734,7582384,9.68,67.3,26.6,https://thriftshopatlas.com/stats/
+AL,Alabama,726,5157699,14.08,50.0,8.8,https://thriftshopatlas.com/stats/
+MN,Minnesota,672,5793151,11.6,59.8,17.1,https://thriftshopatlas.com/stats/
+KY,Kentucky,644,4588372,14.04,48.4,11.6,https://thriftshopatlas.com/stats/
+MA,Massachusetts,593,7136171,8.31,63.9,19.4,https://thriftshopatlas.com/stats/
+OR,Oregon,588,4272371,13.76,66.3,18.0,https://thriftshopatlas.com/stats/
+NJ,New Jersey,580,9500851,6.1,58.1,14.1,https://thriftshopatlas.com/stats/
+OK,Oklahoma,565,4095393,13.8,50.6,10.3,https://thriftshopatlas.com/stats/
+CO,Colorado,559,5957493,9.38,64.4,27.2,https://thriftshopatlas.com/stats/
+IA,Iowa,515,3241488,15.89,55.9,11.5,https://thriftshopatlas.com/stats/
+LA,Louisiana,503,4597740,10.94,50.1,12.5,https://thriftshopatlas.com/stats/
+MD,Maryland,479,6263220,7.65,64.7,20.9,https://thriftshopatlas.com/stats/
+AR,Arkansas,474,3088354,15.35,44.9,8.4,https://thriftshopatlas.com/stats/
+MS,Mississippi,411,2943045,13.97,43.3,8.3,https://thriftshopatlas.com/stats/
+KS,Kansas,372,2970606,12.52,46.2,14.2,https://thriftshopatlas.com/stats/
+CT,Connecticut,345,3675069,9.39,64.9,15.4,https://thriftshopatlas.com/stats/
+NE,Nebraska,277,2005465,13.81,54.5,18.1,https://thriftshopatlas.com/stats/
+NV,Nevada,267,3267467,8.17,67.8,26.2,https://thriftshopatlas.com/stats/
+ID,Idaho,262,2001619,13.09,62.6,22.9,https://thriftshopatlas.com/stats/
+WV,West Virginia,256,1769979,14.46,45.3,6.2,https://thriftshopatlas.com/stats/
+NM,New Mexico,246,2130256,11.55,54.9,19.9,https://thriftshopatlas.com/stats/
+ME,Maine,239,1405012,17.01,53.6,15.1,https://thriftshopatlas.com/stats/
+UT,Utah,223,3503613,6.36,60.5,22.9,https://thriftshopatlas.com/stats/
+NH,New Hampshire,190,1409032,13.48,56.3,17.9,https://thriftshopatlas.com/stats/
+MT,Montana,176,1137233,15.48,58.0,22.2,https://thriftshopatlas.com/stats/
+VT,Vermont,131,648493,20.2,51.1,15.3,https://thriftshopatlas.com/stats/
+HI,Hawaii,122,1446146,8.44,68.0,15.6,https://thriftshopatlas.com/stats/
+SD,South Dakota,120,924669,12.98,48.3,23.3,https://thriftshopatlas.com/stats/
+ND,North Dakota,116,796568,14.56,55.2,15.5,https://thriftshopatlas.com/stats/
+WY,Wyoming,110,587618,18.72,48.2,16.4,https://thriftshopatlas.com/stats/
+AK,Alaska,103,740133,13.92,75.7,19.4,https://thriftshopatlas.com/stats/
+RI,Rhode Island,97,1112308,8.72,57.7,17.5,https://thriftshopatlas.com/stats/
+DE,Delaware,86,1051917,8.18,60.5,11.6,https://thriftshopatlas.com/stats/
+DC,District of Columbia,21,702250,2.99,42.9,23.8,https://thriftshopatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,746,https://autobodyatlas.com/texas/houston/,https://autobodyatlas.com/stats/
+2,Los Angeles,CA,California,659,https://autobodyatlas.com/california/los-angeles/,https://autobodyatlas.com/stats/
+3,San Antonio,TX,Texas,329,https://autobodyatlas.com/texas/san-antonio/,https://autobodyatlas.com/stats/
+4,Chicago,IL,Illinois,321,https://autobodyatlas.com/illinois/chicago/,https://autobodyatlas.com/stats/
+5,New York,NY,New York,317,https://autobodyatlas.com/new-york/new-york/,https://autobodyatlas.com/stats/
+6,Miami,FL,Florida,315,https://autobodyatlas.com/florida/miami/,https://autobodyatlas.com/stats/
+7,Dallas,TX,Texas,285,https://autobodyatlas.com/texas/dallas/,https://autobodyatlas.com/stats/
+8,Phoenix,AZ,Arizona,281,https://autobodyatlas.com/arizona/phoenix/,https://autobodyatlas.com/stats/
+9,Las Vegas,NV,Nevada,247,https://autobodyatlas.com/nevada/las-vegas/,https://autobodyatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,236,https://autobodyatlas.com/pennsylvania/philadelphia/,https://autobodyatlas.com/stats/
+11,Austin,TX,Texas,230,https://autobodyatlas.com/texas/austin/,https://autobodyatlas.com/stats/
+12,Brooklyn,NY,New York,215,https://autobodyatlas.com/new-york/brooklyn/,https://autobodyatlas.com/stats/
+13,El Paso,TX,Texas,215,https://autobodyatlas.com/texas/el-paso/,https://autobodyatlas.com/stats/
+14,Orlando,FL,Florida,202,https://autobodyatlas.com/florida/orlando/,https://autobodyatlas.com/stats/
+15,Tampa,FL,Florida,188,https://autobodyatlas.com/florida/tampa/,https://autobodyatlas.com/stats/
+16,San Diego,CA,California,187,https://autobodyatlas.com/california/san-diego/,https://autobodyatlas.com/stats/
+17,Sacramento,CA,California,184,https://autobodyatlas.com/california/sacramento/,https://autobodyatlas.com/stats/
+18,Fort Worth,TX,Texas,183,https://autobodyatlas.com/texas/fort-worth/,https://autobodyatlas.com/stats/
+19,Denver,CO,Colorado,178,https://autobodyatlas.com/colorado/denver/,https://autobodyatlas.com/stats/
+20,Oklahoma City,OK,Oklahoma,169,https://autobodyatlas.com/oklahoma/oklahoma-city/,https://autobodyatlas.com/stats/
+21,San Jose,CA,California,163,https://autobodyatlas.com/california/san-jose/,https://autobodyatlas.com/stats/
+22,Columbus,OH,Ohio,152,https://autobodyatlas.com/ohio/columbus/,https://autobodyatlas.com/stats/
+23,Charlotte,NC,North Carolina,149,https://autobodyatlas.com/north-carolina/charlotte/,https://autobodyatlas.com/stats/
+24,Jacksonville,FL,Florida,143,https://autobodyatlas.com/florida/jacksonville/,https://autobodyatlas.com/stats/
+25,Colorado Springs,CO,Colorado,139,https://autobodyatlas.com/colorado/colorado-springs/,https://autobodyatlas.com/stats/
+26,Indianapolis,IN,Indiana,135,https://autobodyatlas.com/indiana/indianapolis/,https://autobodyatlas.com/stats/
+27,Tucson,AZ,Arizona,131,https://autobodyatlas.com/arizona/tucson/,https://autobodyatlas.com/stats/
+28,Portland,OR,Oregon,129,https://autobodyatlas.com/oregon/portland/,https://autobodyatlas.com/stats/
+29,Baltimore,MD,Maryland,116,https://autobodyatlas.com/maryland/baltimore/,https://autobodyatlas.com/stats/
+30,San Francisco,CA,California,115,https://autobodyatlas.com/california/san-francisco/,https://autobodyatlas.com/stats/
+31,Memphis,TN,Tennessee,111,https://autobodyatlas.com/tennessee/memphis/,https://autobodyatlas.com/stats/
+32,Omaha,NE,Nebraska,110,https://autobodyatlas.com/nebraska/omaha/,https://autobodyatlas.com/stats/
+33,Bronx,NY,New York,109,https://autobodyatlas.com/new-york/bronx/,https://autobodyatlas.com/stats/
+34,Detroit,MI,Michigan,109,https://autobodyatlas.com/michigan/detroit/,https://autobodyatlas.com/stats/
+35,Louisville,KY,Kentucky,109,https://autobodyatlas.com/kentucky/louisville/,https://autobodyatlas.com/stats/
+36,Albuquerque,NM,New Mexico,108,https://autobodyatlas.com/new-mexico/albuquerque/,https://autobodyatlas.com/stats/
+37,Garland,TX,Texas,108,https://autobodyatlas.com/texas/garland/,https://autobodyatlas.com/stats/
+38,North Hollywood,CA,California,106,https://autobodyatlas.com/california/north-hollywood/,https://autobodyatlas.com/stats/
+39,Van Nuys,CA,California,103,https://autobodyatlas.com/california/van-nuys/,https://autobodyatlas.com/stats/
+40,Arlington,TX,Texas,102,https://autobodyatlas.com/texas/arlington/,https://autobodyatlas.com/stats/
+41,Lubbock,TX,Texas,102,https://autobodyatlas.com/texas/lubbock/,https://autobodyatlas.com/stats/
+42,Tulsa,OK,Oklahoma,102,https://autobodyatlas.com/oklahoma/tulsa/,https://autobodyatlas.com/stats/
+43,Bakersfield,CA,California,97,https://autobodyatlas.com/california/bakersfield/,https://autobodyatlas.com/stats/
+44,Cincinnati,OH,Ohio,94,https://autobodyatlas.com/ohio/cincinnati/,https://autobodyatlas.com/stats/
+45,Oakland,CA,California,92,https://autobodyatlas.com/california/oakland/,https://autobodyatlas.com/stats/
+46,Fresno,CA,California,91,https://autobodyatlas.com/california/fresno/,https://autobodyatlas.com/stats/
+47,Hialeah,FL,Florida,91,https://autobodyatlas.com/florida/hialeah/,https://autobodyatlas.com/stats/
+48,Mesa,AZ,Arizona,91,https://autobodyatlas.com/arizona/mesa/,https://autobodyatlas.com/stats/
+49,Santa Ana,CA,California,88,https://autobodyatlas.com/california/santa-ana/,https://autobodyatlas.com/stats/
+50,Atlanta,GA,Georgia,87,https://autobodyatlas.com/georgia/atlanta/,https://autobodyatlas.com/stats/
+51,Nashville,TN,Tennessee,86,https://autobodyatlas.com/tennessee/nashville/,https://autobodyatlas.com/stats/
+52,Pittsburgh,PA,Pennsylvania,86,https://autobodyatlas.com/pennsylvania/pittsburgh/,https://autobodyatlas.com/stats/
+53,Amarillo,TX,Texas,85,https://autobodyatlas.com/texas/amarillo/,https://autobodyatlas.com/stats/
+54,Raleigh,NC,North Carolina,84,https://autobodyatlas.com/north-carolina/raleigh/,https://autobodyatlas.com/stats/
+55,Milwaukee,WI,Wisconsin,82,https://autobodyatlas.com/wisconsin/milwaukee/,https://autobodyatlas.com/stats/
+56,Cleveland,OH,Ohio,79,https://autobodyatlas.com/ohio/cleveland/,https://autobodyatlas.com/stats/
+57,Glendale,AZ,Arizona,76,https://autobodyatlas.com/arizona/glendale/,https://autobodyatlas.com/stats/
+58,Marietta,GA,Georgia,74,https://autobodyatlas.com/georgia/marietta/,https://autobodyatlas.com/stats/
+59,Hayward,CA,California,73,https://autobodyatlas.com/california/hayward/,https://autobodyatlas.com/stats/
+60,Pompano Beach,FL,Florida,72,https://autobodyatlas.com/florida/pompano-beach/,https://autobodyatlas.com/stats/
+61,Baton Rouge,LA,Louisiana,71,https://autobodyatlas.com/louisiana/baton-rouge/,https://autobodyatlas.com/stats/
+62,Fort Myers,FL,Florida,71,https://autobodyatlas.com/florida/fort-myers/,https://autobodyatlas.com/stats/
+63,Hollywood,FL,Florida,71,https://autobodyatlas.com/florida/hollywood/,https://autobodyatlas.com/stats/
+64,Aurora,CO,Colorado,70,https://autobodyatlas.com/colorado/aurora/,https://autobodyatlas.com/stats/
+65,Wichita,KS,Kansas,70,https://autobodyatlas.com/kansas/wichita/,https://autobodyatlas.com/stats/
+66,Rochester,NY,New York,69,https://autobodyatlas.com/new-york/rochester/,https://autobodyatlas.com/stats/
+67,West Palm Beach,FL,Florida,68,https://autobodyatlas.com/florida/west-palm-beach/,https://autobodyatlas.com/stats/
+68,Seattle,WA,Washington,67,https://autobodyatlas.com/washington/seattle/,https://autobodyatlas.com/stats/
+69,Glendale,CA,California,66,https://autobodyatlas.com/california/glendale/,https://autobodyatlas.com/stats/
+70,Honolulu,HI,Hawaii,65,https://autobodyatlas.com/hawaii/honolulu/,https://autobodyatlas.com/stats/
+71,Englewood,CO,Colorado,64,https://autobodyatlas.com/colorado/englewood/,https://autobodyatlas.com/stats/
+72,Riverside,CA,California,64,https://autobodyatlas.com/california/riverside/,https://autobodyatlas.com/stats/
+73,Worcester,MA,Massachusetts,64,https://autobodyatlas.com/massachusetts/worcester/,https://autobodyatlas.com/stats/
+74,Corpus Christi,TX,Texas,63,https://autobodyatlas.com/texas/corpus-christi/,https://autobodyatlas.com/stats/
+75,Modesto,CA,California,62,https://autobodyatlas.com/california/modesto/,https://autobodyatlas.com/stats/
+76,Birmingham,AL,Alabama,61,https://autobodyatlas.com/alabama/birmingham/,https://autobodyatlas.com/stats/
+77,Kissimmee,FL,Florida,61,https://autobodyatlas.com/florida/kissimmee/,https://autobodyatlas.com/stats/
+78,Long Beach,CA,California,61,https://autobodyatlas.com/california/long-beach/,https://autobodyatlas.com/stats/
+79,San Bernardino,CA,California,61,https://autobodyatlas.com/california/san-bernardino/,https://autobodyatlas.com/stats/
+80,St Louis,MO,Missouri,61,https://autobodyatlas.com/missouri/st-louis/,https://autobodyatlas.com/stats/
+81,Plano,TX,Texas,59,https://autobodyatlas.com/texas/plano/,https://autobodyatlas.com/stats/
+82,Fort Lauderdale,FL,Florida,58,https://autobodyatlas.com/florida/fort-lauderdale/,https://autobodyatlas.com/stats/
+83,Tacoma,WA,Washington,58,https://autobodyatlas.com/washington/tacoma/,https://autobodyatlas.com/stats/
+84,Newark,NJ,New Jersey,56,https://autobodyatlas.com/new-jersey/newark/,https://autobodyatlas.com/stats/
+85,Tyler,TX,Texas,56,https://autobodyatlas.com/texas/tyler/,https://autobodyatlas.com/stats/
+86,Gardena,CA,California,55,https://autobodyatlas.com/california/gardena/,https://autobodyatlas.com/stats/
+87,Irving,TX,Texas,55,https://autobodyatlas.com/texas/irving/,https://autobodyatlas.com/stats/
+88,Kansas City,MO,Missouri,55,https://autobodyatlas.com/missouri/kansas-city/,https://autobodyatlas.com/stats/
+89,Rockville,MD,Maryland,55,https://autobodyatlas.com/maryland/rockville/,https://autobodyatlas.com/stats/
+90,Stockton,CA,California,55,https://autobodyatlas.com/california/stockton/,https://autobodyatlas.com/stats/
+91,Clearwater,FL,Florida,54,https://autobodyatlas.com/florida/clearwater/,https://autobodyatlas.com/stats/
+92,Richmond,VA,Virginia,53,https://autobodyatlas.com/virginia/richmond/,https://autobodyatlas.com/stats/
+93,Sun Valley,CA,California,53,https://autobodyatlas.com/california/sun-valley/,https://autobodyatlas.com/stats/
+94,Tempe,AZ,Arizona,53,https://autobodyatlas.com/arizona/tempe/,https://autobodyatlas.com/stats/
+95,Costa Mesa,CA,California,52,https://autobodyatlas.com/california/costa-mesa/,https://autobodyatlas.com/stats/
+96,Oxnard,CA,California,52,https://autobodyatlas.com/california/oxnard/,https://autobodyatlas.com/stats/
+97,Columbus,GA,Georgia,51,https://autobodyatlas.com/georgia/columbus/,https://autobodyatlas.com/stats/
+98,Killeen,TX,Texas,51,https://autobodyatlas.com/texas/killeen/,https://autobodyatlas.com/stats/
+99,Knoxville,TN,Tennessee,51,https://autobodyatlas.com/tennessee/knoxville/,https://autobodyatlas.com/stats/
+100,Mobile,AL,Alabama,51,https://autobodyatlas.com/alabama/mobile/,https://autobodyatlas.com/stats/
+101,Sarasota,FL,Florida,51,https://autobodyatlas.com/florida/sarasota/,https://autobodyatlas.com/stats/
+102,Spring,TX,Texas,51,https://autobodyatlas.com/texas/spring/,https://autobodyatlas.com/stats/
+103,Fredericksburg,VA,Virginia,50,https://autobodyatlas.com/virginia/fredericksburg/,https://autobodyatlas.com/stats/
+104,Greensboro,NC,North Carolina,50,https://autobodyatlas.com/north-carolina/greensboro/,https://autobodyatlas.com/stats/
+105,Laredo,TX,Texas,50,https://autobodyatlas.com/texas/laredo/,https://autobodyatlas.com/stats/
+106,Lincoln,NE,Nebraska,50,https://autobodyatlas.com/nebraska/lincoln/,https://autobodyatlas.com/stats/
+107,Naples,FL,Florida,50,https://autobodyatlas.com/florida/naples/,https://autobodyatlas.com/stats/
+108,Pensacola,FL,Florida,50,https://autobodyatlas.com/florida/pensacola/,https://autobodyatlas.com/stats/
+109,Ontario,CA,California,49,https://autobodyatlas.com/california/ontario/,https://autobodyatlas.com/stats/
+110,South San Francisco,CA,California,49,https://autobodyatlas.com/california/south-san-francisco/,https://autobodyatlas.com/stats/
+111,Fullerton,CA,California,48,https://autobodyatlas.com/california/fullerton/,https://autobodyatlas.com/stats/
+112,Grand Prairie,TX,Texas,48,https://autobodyatlas.com/texas/grand-prairie/,https://autobodyatlas.com/stats/
+113,Minneapolis,MN,Minnesota,48,https://autobodyatlas.com/minnesota/minneapolis/,https://autobodyatlas.com/stats/
+114,Akron,OH,Ohio,47,https://autobodyatlas.com/ohio/akron/,https://autobodyatlas.com/stats/
+115,Fontana,CA,California,47,https://autobodyatlas.com/california/fontana/,https://autobodyatlas.com/stats/
+116,Billings,MT,Montana,46,https://autobodyatlas.com/montana/billings/,https://autobodyatlas.com/stats/
+117,Boston,MA,Massachusetts,46,https://autobodyatlas.com/massachusetts/boston/,https://autobodyatlas.com/stats/
+118,Lexington,KY,Kentucky,46,https://autobodyatlas.com/kentucky/lexington/,https://autobodyatlas.com/stats/
+119,Salt Lake City,UT,Utah,46,https://autobodyatlas.com/utah/salt-lake-city/,https://autobodyatlas.com/stats/
+120,Buffalo,NY,New York,45,https://autobodyatlas.com/new-york/buffalo/,https://autobodyatlas.com/stats/
+121,Concord,CA,California,45,https://autobodyatlas.com/california/concord/,https://autobodyatlas.com/stats/
+122,Escondido,CA,California,45,https://autobodyatlas.com/california/escondido/,https://autobodyatlas.com/stats/
+123,Greenville,SC,South Carolina,45,https://autobodyatlas.com/south-carolina/greenville/,https://autobodyatlas.com/stats/
+124,Henderson,NV,Nevada,45,https://autobodyatlas.com/nevada/henderson/,https://autobodyatlas.com/stats/
+125,Odessa,TX,Texas,45,https://autobodyatlas.com/texas/odessa/,https://autobodyatlas.com/stats/
+126,Pasadena,CA,California,45,https://autobodyatlas.com/california/pasadena/,https://autobodyatlas.com/stats/
+127,Staten Island,NY,New York,45,https://autobodyatlas.com/new-york/staten-island/,https://autobodyatlas.com/stats/
+128,Columbia,SC,South Carolina,44,https://autobodyatlas.com/south-carolina/columbia/,https://autobodyatlas.com/stats/
+129,Midland,TX,Texas,44,https://autobodyatlas.com/texas/midland/,https://autobodyatlas.com/stats/
+130,Scottsdale,AZ,Arizona,44,https://autobodyatlas.com/arizona/scottsdale/,https://autobodyatlas.com/stats/
+131,Durham,NC,North Carolina,43,https://autobodyatlas.com/north-carolina/durham/,https://autobodyatlas.com/stats/
+132,Fort Wayne,IN,Indiana,43,https://autobodyatlas.com/indiana/fort-wayne/,https://autobodyatlas.com/stats/
+133,Ocala,FL,Florida,43,https://autobodyatlas.com/florida/ocala/,https://autobodyatlas.com/stats/
+134,Paterson,NJ,New Jersey,43,https://autobodyatlas.com/new-jersey/paterson/,https://autobodyatlas.com/stats/
+135,Toledo,OH,Ohio,43,https://autobodyatlas.com/ohio/toledo/,https://autobodyatlas.com/stats/
+136,Hempstead,NY,New York,42,https://autobodyatlas.com/new-york/hempstead/,https://autobodyatlas.com/stats/
+137,Tallahassee,FL,Florida,42,https://autobodyatlas.com/florida/tallahassee/,https://autobodyatlas.com/stats/
+138,Warren,MI,Michigan,42,https://autobodyatlas.com/michigan/warren/,https://autobodyatlas.com/stats/
+139,Winston-Salem,NC,North Carolina,42,https://autobodyatlas.com/north-carolina/winston-salem/,https://autobodyatlas.com/stats/
+140,Anaheim,CA,California,41,https://autobodyatlas.com/california/anaheim/,https://autobodyatlas.com/stats/
+141,Bradenton,FL,Florida,41,https://autobodyatlas.com/florida/bradenton/,https://autobodyatlas.com/stats/
+142,Dayton,OH,Ohio,41,https://autobodyatlas.com/ohio/dayton/,https://autobodyatlas.com/stats/
+143,Evansville,IN,Indiana,41,https://autobodyatlas.com/indiana/evansville/,https://autobodyatlas.com/stats/
+144,Jamaica,NY,New York,41,https://autobodyatlas.com/new-york/jamaica/,https://autobodyatlas.com/stats/
+145,Lewisville,TX,Texas,41,https://autobodyatlas.com/texas/lewisville/,https://autobodyatlas.com/stats/
+146,Little Rock,AR,Arkansas,41,https://autobodyatlas.com/arkansas/little-rock/,https://autobodyatlas.com/stats/
+147,Littleton,CO,Colorado,41,https://autobodyatlas.com/colorado/littleton/,https://autobodyatlas.com/stats/
+148,Salinas,CA,California,41,https://autobodyatlas.com/california/salinas/,https://autobodyatlas.com/stats/
+149,Santa Clarita,CA,California,41,https://autobodyatlas.com/california/santa-clarita/,https://autobodyatlas.com/stats/
+150,Shreveport,LA,Louisiana,41,https://autobodyatlas.com/louisiana/shreveport/,https://autobodyatlas.com/stats/
+151,Virginia Beach,VA,Virginia,41,https://autobodyatlas.com/virginia/virginia-beach/,https://autobodyatlas.com/stats/
+152,Abilene,TX,Texas,40,https://autobodyatlas.com/texas/abilene/,https://autobodyatlas.com/stats/
+153,Fayetteville,NC,North Carolina,40,https://autobodyatlas.com/north-carolina/fayetteville/,https://autobodyatlas.com/stats/
+154,Indio,CA,California,40,https://autobodyatlas.com/california/indio/,https://autobodyatlas.com/stats/
+155,Santa Rosa,CA,California,40,https://autobodyatlas.com/california/santa-rosa/,https://autobodyatlas.com/stats/
+156,Wilmington,NC,North Carolina,40,https://autobodyatlas.com/north-carolina/wilmington/,https://autobodyatlas.com/stats/
+157,Allentown,PA,Pennsylvania,39,https://autobodyatlas.com/pennsylvania/allentown/,https://autobodyatlas.com/stats/
+158,Des Moines,IA,Iowa,39,https://autobodyatlas.com/iowa/des-moines/,https://autobodyatlas.com/stats/
+159,Garden Grove,CA,California,39,https://autobodyatlas.com/california/garden-grove/,https://autobodyatlas.com/stats/
+160,Hesperia,CA,California,39,https://autobodyatlas.com/california/hesperia/,https://autobodyatlas.com/stats/
+161,Pueblo,CO,Colorado,39,https://autobodyatlas.com/colorado/pueblo/,https://autobodyatlas.com/stats/
+162,Rapid City,SD,South Dakota,39,https://autobodyatlas.com/south-dakota/rapid-city/,https://autobodyatlas.com/stats/
+163,Santa Clara,CA,California,39,https://autobodyatlas.com/california/santa-clara/,https://autobodyatlas.com/stats/
+164,Springfield,MO,Missouri,39,https://autobodyatlas.com/missouri/springfield/,https://autobodyatlas.com/stats/
+165,Alexandria,VA,Virginia,38,https://autobodyatlas.com/virginia/alexandria/,https://autobodyatlas.com/stats/
+166,Lakeland,FL,Florida,38,https://autobodyatlas.com/florida/lakeland/,https://autobodyatlas.com/stats/
+167,McKinney,TX,Texas,38,https://autobodyatlas.com/texas/mckinney/,https://autobodyatlas.com/stats/
+168,Montgomery,AL,Alabama,38,https://autobodyatlas.com/alabama/montgomery/,https://autobodyatlas.com/stats/
+169,New Orleans,LA,Louisiana,38,https://autobodyatlas.com/louisiana/new-orleans/,https://autobodyatlas.com/stats/
+170,Northridge,CA,California,38,https://autobodyatlas.com/california/northridge/,https://autobodyatlas.com/stats/
+171,Spartanburg,SC,South Carolina,38,https://autobodyatlas.com/south-carolina/spartanburg/,https://autobodyatlas.com/stats/
+172,Sterling,VA,Virginia,38,https://autobodyatlas.com/virginia/sterling/,https://autobodyatlas.com/stats/
+173,Fremont,CA,California,37,https://autobodyatlas.com/california/fremont/,https://autobodyatlas.com/stats/
+174,Lafayette,LA,Louisiana,37,https://autobodyatlas.com/louisiana/lafayette/,https://autobodyatlas.com/stats/
+175,Madison,WI,Wisconsin,37,https://autobodyatlas.com/wisconsin/madison/,https://autobodyatlas.com/stats/
+176,Oakland Park,FL,Florida,37,https://autobodyatlas.com/florida/oakland-park/,https://autobodyatlas.com/stats/
+177,Syracuse,NY,New York,37,https://autobodyatlas.com/new-york/syracuse/,https://autobodyatlas.com/stats/
+178,Bellflower,CA,California,36,https://autobodyatlas.com/california/bellflower/,https://autobodyatlas.com/stats/
+179,Carrollton,TX,Texas,36,https://autobodyatlas.com/texas/carrollton/,https://autobodyatlas.com/stats/
+180,Conroe,TX,Texas,36,https://autobodyatlas.com/texas/conroe/,https://autobodyatlas.com/stats/
+181,Huntington Beach,CA,California,36,https://autobodyatlas.com/california/huntington-beach/,https://autobodyatlas.com/stats/
+182,San Angelo,TX,Texas,36,https://autobodyatlas.com/texas/san-angelo/,https://autobodyatlas.com/stats/
+183,Savannah,GA,Georgia,36,https://autobodyatlas.com/georgia/savannah/,https://autobodyatlas.com/stats/
+184,Fort Collins,CO,Colorado,35,https://autobodyatlas.com/colorado/fort-collins/,https://autobodyatlas.com/stats/
+185,Grand Rapids,MI,Michigan,35,https://autobodyatlas.com/michigan/grand-rapids/,https://autobodyatlas.com/stats/
+186,Metairie,LA,Louisiana,35,https://autobodyatlas.com/louisiana/metairie/,https://autobodyatlas.com/stats/
+187,Opa-Locka,FL,Florida,35,https://autobodyatlas.com/florida/opa-locka/,https://autobodyatlas.com/stats/
+188,Reno,NV,Nevada,35,https://autobodyatlas.com/nevada/reno/,https://autobodyatlas.com/stats/
+189,Wilmington,DE,Delaware,35,https://autobodyatlas.com/delaware/wilmington/,https://autobodyatlas.com/stats/
+190,Yonkers,NY,New York,35,https://autobodyatlas.com/new-york/yonkers/,https://autobodyatlas.com/stats/
+191,El Monte,CA,California,34,https://autobodyatlas.com/california/el-monte/,https://autobodyatlas.com/stats/
+192,Greeley,CO,Colorado,34,https://autobodyatlas.com/colorado/greeley/,https://autobodyatlas.com/stats/
+193,Hawthorne,CA,California,34,https://autobodyatlas.com/california/hawthorne/,https://autobodyatlas.com/stats/
+194,Hialeah Gardens,FL,Florida,34,https://autobodyatlas.com/florida/hialeah-gardens/,https://autobodyatlas.com/stats/
+195,Longview,TX,Texas,34,https://autobodyatlas.com/texas/longview/,https://autobodyatlas.com/stats/
+196,Rockford,IL,Illinois,34,https://autobodyatlas.com/illinois/rockford/,https://autobodyatlas.com/stats/
+197,Springfield,VA,Virginia,34,https://autobodyatlas.com/virginia/springfield/,https://autobodyatlas.com/stats/
+198,Burbank,CA,California,33,https://autobodyatlas.com/california/burbank/,https://autobodyatlas.com/stats/
+199,Denton,TX,Texas,33,https://autobodyatlas.com/texas/denton/,https://autobodyatlas.com/stats/
+200,Huntsville,AL,Alabama,33,https://autobodyatlas.com/alabama/huntsville/,https://autobodyatlas.com/stats/
+201,Kenner,LA,Louisiana,33,https://autobodyatlas.com/louisiana/kenner/,https://autobodyatlas.com/stats/
+202,Lawrenceville,GA,Georgia,33,https://autobodyatlas.com/georgia/lawrenceville/,https://autobodyatlas.com/stats/
+203,Orange,CA,California,33,https://autobodyatlas.com/california/orange/,https://autobodyatlas.com/stats/
+204,Schaumburg,IL,Illinois,33,https://autobodyatlas.com/illinois/schaumburg/,https://autobodyatlas.com/stats/
+205,Springfield,IL,Illinois,33,https://autobodyatlas.com/illinois/springfield/,https://autobodyatlas.com/stats/
+206,Augusta,GA,Georgia,32,https://autobodyatlas.com/georgia/augusta/,https://autobodyatlas.com/stats/
+207,Fort Smith,AR,Arkansas,32,https://autobodyatlas.com/arkansas/fort-smith/,https://autobodyatlas.com/stats/
+208,Lakewood,CO,Colorado,32,https://autobodyatlas.com/colorado/lakewood/,https://autobodyatlas.com/stats/
+209,Providence,RI,Rhode Island,32,https://autobodyatlas.com/rhode-island/providence/,https://autobodyatlas.com/stats/
+210,Redwood City,CA,California,32,https://autobodyatlas.com/california/redwood-city/,https://autobodyatlas.com/stats/
+211,Waco,TX,Texas,32,https://autobodyatlas.com/texas/waco/,https://autobodyatlas.com/stats/
+212,Addison,IL,Illinois,31,https://autobodyatlas.com/illinois/addison/,https://autobodyatlas.com/stats/
+213,Anchorage,AK,Alaska,31,https://autobodyatlas.com/alaska/anchorage/,https://autobodyatlas.com/stats/
+214,Compton,CA,California,31,https://autobodyatlas.com/california/compton/,https://autobodyatlas.com/stats/
+215,Hickory,NC,North Carolina,31,https://autobodyatlas.com/north-carolina/hickory/,https://autobodyatlas.com/stats/
+216,San Rafael,CA,California,31,https://autobodyatlas.com/california/san-rafael/,https://autobodyatlas.com/stats/
+217,Torrance,CA,California,31,https://autobodyatlas.com/california/torrance/,https://autobodyatlas.com/stats/
+218,Victorville,CA,California,31,https://autobodyatlas.com/california/victorville/,https://autobodyatlas.com/stats/
+219,Chandler,AZ,Arizona,30,https://autobodyatlas.com/arizona/chandler/,https://autobodyatlas.com/stats/
+220,Chattanooga,TN,Tennessee,30,https://autobodyatlas.com/tennessee/chattanooga/,https://autobodyatlas.com/stats/
+221,Conway,AR,Arkansas,30,https://autobodyatlas.com/arkansas/conway/,https://autobodyatlas.com/stats/
+222,Conyers,GA,Georgia,30,https://autobodyatlas.com/georgia/conyers/,https://autobodyatlas.com/stats/
+223,Deer Park,NY,New York,30,https://autobodyatlas.com/new-york/deer-park/,https://autobodyatlas.com/stats/
+224,Edmond,OK,Oklahoma,30,https://autobodyatlas.com/oklahoma/edmond/,https://autobodyatlas.com/stats/
+225,Lafayette,IN,Indiana,30,https://autobodyatlas.com/indiana/lafayette/,https://autobodyatlas.com/stats/
+226,Lancaster,CA,California,30,https://autobodyatlas.com/california/lancaster/,https://autobodyatlas.com/stats/
+227,Long Island City,NY,New York,30,https://autobodyatlas.com/new-york/long-island-city/,https://autobodyatlas.com/stats/
+228,Lynn,MA,Massachusetts,30,https://autobodyatlas.com/massachusetts/lynn/,https://autobodyatlas.com/stats/
+229,Pomona,CA,California,30,https://autobodyatlas.com/california/pomona/,https://autobodyatlas.com/stats/
+230,Saint Louis,MO,Missouri,30,https://autobodyatlas.com/missouri/saint-louis/,https://autobodyatlas.com/stats/
+231,Spokane,WA,Washington,30,https://autobodyatlas.com/washington/spokane/,https://autobodyatlas.com/stats/
+232,St Petersburg,FL,Florida,30,https://autobodyatlas.com/florida/st-petersburg/,https://autobodyatlas.com/stats/
+233,Summerville,SC,South Carolina,30,https://autobodyatlas.com/south-carolina/summerville/,https://autobodyatlas.com/stats/
+234,Vancouver,WA,Washington,30,https://autobodyatlas.com/washington/vancouver/,https://autobodyatlas.com/stats/
+235,Bryan,TX,Texas,29,https://autobodyatlas.com/texas/bryan/,https://autobodyatlas.com/stats/
+236,Clinton,MD,Maryland,29,https://autobodyatlas.com/maryland/clinton/,https://autobodyatlas.com/stats/
+237,Des Plaines,IL,Illinois,29,https://autobodyatlas.com/illinois/des-plaines/,https://autobodyatlas.com/stats/
+238,Eugene,OR,Oregon,29,https://autobodyatlas.com/oregon/eugene/,https://autobodyatlas.com/stats/
+239,Gainesville,FL,Florida,29,https://autobodyatlas.com/florida/gainesville/,https://autobodyatlas.com/stats/
+240,Green Bay,WI,Wisconsin,29,https://autobodyatlas.com/wisconsin/green-bay/,https://autobodyatlas.com/stats/
+241,Loveland,CO,Colorado,29,https://autobodyatlas.com/colorado/loveland/,https://autobodyatlas.com/stats/
+242,Manassas,VA,Virginia,29,https://autobodyatlas.com/virginia/manassas/,https://autobodyatlas.com/stats/
+243,Rancho Cordova,CA,California,29,https://autobodyatlas.com/california/rancho-cordova/,https://autobodyatlas.com/stats/
+244,Ronkonkoma,NY,New York,29,https://autobodyatlas.com/new-york/ronkonkoma/,https://autobodyatlas.com/stats/
+245,Roswell,GA,Georgia,29,https://autobodyatlas.com/georgia/roswell/,https://autobodyatlas.com/stats/
+246,Ventura,CA,California,29,https://autobodyatlas.com/california/ventura/,https://autobodyatlas.com/stats/
+247,Wichita Falls,TX,Texas,29,https://autobodyatlas.com/texas/wichita-falls/,https://autobodyatlas.com/stats/
+248,Concord,NC,North Carolina,28,https://autobodyatlas.com/north-carolina/concord/,https://autobodyatlas.com/stats/
+249,Davie,FL,Florida,28,https://autobodyatlas.com/florida/davie/,https://autobodyatlas.com/stats/
+250,El Cajon,CA,California,28,https://autobodyatlas.com/california/el-cajon/,https://autobodyatlas.com/stats/

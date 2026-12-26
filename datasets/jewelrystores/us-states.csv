@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,7453,39431263,18.9,58.8,17.4,https://jewelrystoresatlas.com/stats/
+NY,New York,5839,19867248,29.39,55.7,13.4,https://jewelrystoresatlas.com/stats/
+FL,Florida,4889,23372215,20.92,57.5,17.1,https://jewelrystoresatlas.com/stats/
+TX,Texas,4581,31290831,14.64,59.0,21.0,https://jewelrystoresatlas.com/stats/
+IL,Illinois,1906,12710158,15.0,57.3,18.4,https://jewelrystoresatlas.com/stats/
+PA,Pennsylvania,1855,13078751,14.18,62.2,22.7,https://jewelrystoresatlas.com/stats/
+NJ,New Jersey,1609,9500851,16.94,60.5,19.2,https://jewelrystoresatlas.com/stats/
+GA,Georgia,1539,11180878,13.76,56.5,19.4,https://jewelrystoresatlas.com/stats/
+NC,North Carolina,1349,11046024,12.21,61.3,22.0,https://jewelrystoresatlas.com/stats/
+MA,Massachusetts,1296,7136171,18.16,65.4,20.4,https://jewelrystoresatlas.com/stats/
+OH,Ohio,1288,11883304,10.84,63.8,25.8,https://jewelrystoresatlas.com/stats/
+MI,Michigan,1269,10140459,12.51,61.5,23.8,https://jewelrystoresatlas.com/stats/
+AZ,Arizona,1069,7582384,14.1,61.8,18.8,https://jewelrystoresatlas.com/stats/
+VA,Virginia,1045,8811195,11.86,64.4,20.1,https://jewelrystoresatlas.com/stats/
+CO,Colorado,918,5957493,15.41,63.0,21.8,https://jewelrystoresatlas.com/stats/
+WA,Washington,883,7958180,11.1,61.3,22.0,https://jewelrystoresatlas.com/stats/
+TN,Tennessee,824,7227750,11.4,57.5,19.2,https://jewelrystoresatlas.com/stats/
+MD,Maryland,814,6263220,13.0,58.5,18.9,https://jewelrystoresatlas.com/stats/
+MO,Missouri,716,6245466,11.46,61.9,25.4,https://jewelrystoresatlas.com/stats/
+IN,Indiana,693,6924275,10.01,59.9,24.2,https://jewelrystoresatlas.com/stats/
+MN,Minnesota,666,5793151,11.5,65.0,24.9,https://jewelrystoresatlas.com/stats/
+WI,Wisconsin,654,5960975,10.97,65.1,26.8,https://jewelrystoresatlas.com/stats/
+SC,South Carolina,651,5478831,11.88,58.5,21.4,https://jewelrystoresatlas.com/stats/
+NV,Nevada,625,3267467,19.13,55.8,17.6,https://jewelrystoresatlas.com/stats/
+LA,Louisiana,621,4597740,13.51,61.7,17.1,https://jewelrystoresatlas.com/stats/
+CT,Connecticut,600,3675069,16.33,69.0,24.5,https://jewelrystoresatlas.com/stats/
+OR,Oregon,557,4272371,13.04,64.5,24.6,https://jewelrystoresatlas.com/stats/
+AL,Alabama,518,5157699,10.04,60.6,20.7,https://jewelrystoresatlas.com/stats/
+HI,Hawaii,515,1446146,35.61,59.8,12.8,https://jewelrystoresatlas.com/stats/
+KY,Kentucky,451,4588372,9.83,63.6,21.1,https://jewelrystoresatlas.com/stats/
+NM,New Mexico,446,2130256,20.94,54.9,15.7,https://jewelrystoresatlas.com/stats/
+OK,Oklahoma,411,4095393,10.04,60.1,19.7,https://jewelrystoresatlas.com/stats/
+UT,Utah,400,3503613,11.42,63.0,22.0,https://jewelrystoresatlas.com/stats/
+IA,Iowa,347,3241488,10.7,71.8,24.8,https://jewelrystoresatlas.com/stats/
+KS,Kansas,317,2970606,10.67,66.6,26.2,https://jewelrystoresatlas.com/stats/
+AR,Arkansas,300,3088354,9.71,59.7,22.7,https://jewelrystoresatlas.com/stats/
+MS,Mississippi,274,2943045,9.31,52.9,19.3,https://jewelrystoresatlas.com/stats/
+RI,Rhode Island,267,1112308,24.0,59.9,17.2,https://jewelrystoresatlas.com/stats/
+NH,New Hampshire,254,1409032,18.03,72.4,28.0,https://jewelrystoresatlas.com/stats/
+ME,Maine,214,1405012,15.23,71.0,23.8,https://jewelrystoresatlas.com/stats/
+ID,Idaho,212,2001619,10.59,67.5,21.7,https://jewelrystoresatlas.com/stats/
+NE,Nebraska,210,2005465,10.47,68.6,24.3,https://jewelrystoresatlas.com/stats/
+MT,Montana,185,1137233,16.27,65.9,17.8,https://jewelrystoresatlas.com/stats/
+DE,Delaware,178,1051917,16.92,62.9,16.9,https://jewelrystoresatlas.com/stats/
+AK,Alaska,145,740133,19.59,54.5,12.4,https://jewelrystoresatlas.com/stats/
+WV,West Virginia,137,1769979,7.74,66.4,27.0,https://jewelrystoresatlas.com/stats/
+VT,Vermont,123,648493,18.97,68.3,19.5,https://jewelrystoresatlas.com/stats/
+WY,Wyoming,118,587618,20.08,61.9,19.5,https://jewelrystoresatlas.com/stats/
+SD,South Dakota,109,924669,11.79,65.1,28.4,https://jewelrystoresatlas.com/stats/
+ND,North Dakota,78,796568,9.79,76.9,35.9,https://jewelrystoresatlas.com/stats/
+DC,District of Columbia,76,702250,10.82,61.8,22.4,https://jewelrystoresatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Las Vegas,NV,Nevada,50,https://shootingrangeatlas.com/nevada/las-vegas/,https://shootingrangeatlas.com/stats/
+2,San Antonio,TX,Texas,36,https://shootingrangeatlas.com/texas/san-antonio/,https://shootingrangeatlas.com/stats/
+3,Houston,TX,Texas,32,https://shootingrangeatlas.com/texas/houston/,https://shootingrangeatlas.com/stats/
+4,Chicago,IL,Illinois,25,https://shootingrangeatlas.com/illinois/chicago/,https://shootingrangeatlas.com/stats/
+5,Miami,FL,Florida,25,https://shootingrangeatlas.com/florida/miami/,https://shootingrangeatlas.com/stats/
+6,Dallas,TX,Texas,23,https://shootingrangeatlas.com/texas/dallas/,https://shootingrangeatlas.com/stats/
+7,Phoenix,AZ,Arizona,23,https://shootingrangeatlas.com/arizona/phoenix/,https://shootingrangeatlas.com/stats/
+8,Colorado Springs,CO,Colorado,20,https://shootingrangeatlas.com/colorado/colorado-springs/,https://shootingrangeatlas.com/stats/
+9,Orlando,FL,Florida,20,https://shootingrangeatlas.com/florida/orlando/,https://shootingrangeatlas.com/stats/
+10,Tucson,AZ,Arizona,20,https://shootingrangeatlas.com/arizona/tucson/,https://shootingrangeatlas.com/stats/
+11,Fort Worth,TX,Texas,18,https://shootingrangeatlas.com/texas/fort-worth/,https://shootingrangeatlas.com/stats/
+12,Mesa,AZ,Arizona,17,https://shootingrangeatlas.com/arizona/mesa/,https://shootingrangeatlas.com/stats/
+13,Indianapolis,IN,Indiana,15,https://shootingrangeatlas.com/indiana/indianapolis/,https://shootingrangeatlas.com/stats/
+14,Charlotte,NC,North Carolina,14,https://shootingrangeatlas.com/north-carolina/charlotte/,https://shootingrangeatlas.com/stats/
+15,Conroe,TX,Texas,14,https://shootingrangeatlas.com/texas/conroe/,https://shootingrangeatlas.com/stats/
+16,Jacksonville,FL,Florida,14,https://shootingrangeatlas.com/florida/jacksonville/,https://shootingrangeatlas.com/stats/
+17,Reno,NV,Nevada,13,https://shootingrangeatlas.com/nevada/reno/,https://shootingrangeatlas.com/stats/
+18,Fort Lauderdale,FL,Florida,12,https://shootingrangeatlas.com/florida/fort-lauderdale/,https://shootingrangeatlas.com/stats/
+19,Tampa,FL,Florida,12,https://shootingrangeatlas.com/florida/tampa/,https://shootingrangeatlas.com/stats/
+20,Amarillo,TX,Texas,11,https://shootingrangeatlas.com/texas/amarillo/,https://shootingrangeatlas.com/stats/
+21,Aurora,CO,Colorado,11,https://shootingrangeatlas.com/colorado/aurora/,https://shootingrangeatlas.com/stats/
+22,Denver,CO,Colorado,11,https://shootingrangeatlas.com/colorado/denver/,https://shootingrangeatlas.com/stats/
+23,Honolulu,HI,Hawaii,11,https://shootingrangeatlas.com/hawaii/honolulu/,https://shootingrangeatlas.com/stats/
+24,Pompano Beach,FL,Florida,11,https://shootingrangeatlas.com/florida/pompano-beach/,https://shootingrangeatlas.com/stats/
+25,Scottsdale,AZ,Arizona,11,https://shootingrangeatlas.com/arizona/scottsdale/,https://shootingrangeatlas.com/stats/
+26,Tulsa,OK,Oklahoma,11,https://shootingrangeatlas.com/oklahoma/tulsa/,https://shootingrangeatlas.com/stats/
+27,Atlanta,GA,Georgia,10,https://shootingrangeatlas.com/georgia/atlanta/,https://shootingrangeatlas.com/stats/
+28,Fredericksburg,VA,Virginia,10,https://shootingrangeatlas.com/virginia/fredericksburg/,https://shootingrangeatlas.com/stats/
+29,Midland,TX,Texas,10,https://shootingrangeatlas.com/texas/midland/,https://shootingrangeatlas.com/stats/
+30,Nashville,TN,Tennessee,10,https://shootingrangeatlas.com/tennessee/nashville/,https://shootingrangeatlas.com/stats/
+31,Virginia Beach,VA,Virginia,10,https://shootingrangeatlas.com/virginia/virginia-beach/,https://shootingrangeatlas.com/stats/
+32,Albuquerque,NM,New Mexico,9,https://shootingrangeatlas.com/new-mexico/albuquerque/,https://shootingrangeatlas.com/stats/
+33,Brownsville,TX,Texas,9,https://shootingrangeatlas.com/texas/brownsville/,https://shootingrangeatlas.com/stats/
+34,Cleveland,OH,Ohio,9,https://shootingrangeatlas.com/ohio/cleveland/,https://shootingrangeatlas.com/stats/
+35,Columbus,OH,Ohio,9,https://shootingrangeatlas.com/ohio/columbus/,https://shootingrangeatlas.com/stats/
+36,Los Angeles,CA,California,9,https://shootingrangeatlas.com/california/los-angeles/,https://shootingrangeatlas.com/stats/
+37,Lubbock,TX,Texas,9,https://shootingrangeatlas.com/texas/lubbock/,https://shootingrangeatlas.com/stats/
+38,New York,NY,New York,9,https://shootingrangeatlas.com/new-york/new-york/,https://shootingrangeatlas.com/stats/
+39,Sacramento,CA,California,9,https://shootingrangeatlas.com/california/sacramento/,https://shootingrangeatlas.com/stats/
+40,San Diego,CA,California,9,https://shootingrangeatlas.com/california/san-diego/,https://shootingrangeatlas.com/stats/
+41,Austin,TX,Texas,8,https://shootingrangeatlas.com/texas/austin/,https://shootingrangeatlas.com/stats/
+42,Hialeah,FL,Florida,8,https://shootingrangeatlas.com/florida/hialeah/,https://shootingrangeatlas.com/stats/
+43,Lakeland,FL,Florida,8,https://shootingrangeatlas.com/florida/lakeland/,https://shootingrangeatlas.com/stats/
+44,Lexington,KY,Kentucky,8,https://shootingrangeatlas.com/kentucky/lexington/,https://shootingrangeatlas.com/stats/
+45,Livonia,MI,Michigan,8,https://shootingrangeatlas.com/michigan/livonia/,https://shootingrangeatlas.com/stats/
+46,Okeechobee,FL,Florida,8,https://shootingrangeatlas.com/florida/okeechobee/,https://shootingrangeatlas.com/stats/
+47,Oklahoma City,OK,Oklahoma,8,https://shootingrangeatlas.com/oklahoma/oklahoma-city/,https://shootingrangeatlas.com/stats/
+48,Omaha,NE,Nebraska,8,https://shootingrangeatlas.com/nebraska/omaha/,https://shootingrangeatlas.com/stats/
+49,Redding,CA,California,8,https://shootingrangeatlas.com/california/redding/,https://shootingrangeatlas.com/stats/
+50,San Angelo,TX,Texas,8,https://shootingrangeatlas.com/texas/san-angelo/,https://shootingrangeatlas.com/stats/
+51,St Augustine,FL,Florida,8,https://shootingrangeatlas.com/florida/st-augustine/,https://shootingrangeatlas.com/stats/
+52,Upper Marlboro,MD,Maryland,8,https://shootingrangeatlas.com/maryland/upper-marlboro/,https://shootingrangeatlas.com/stats/
+53,Abilene,TX,Texas,7,https://shootingrangeatlas.com/texas/abilene/,https://shootingrangeatlas.com/stats/
+54,Arvada,CO,Colorado,7,https://shootingrangeatlas.com/colorado/arvada/,https://shootingrangeatlas.com/stats/
+55,Bakersfield,CA,California,7,https://shootingrangeatlas.com/california/bakersfield/,https://shootingrangeatlas.com/stats/
+56,Boise,ID,Idaho,7,https://shootingrangeatlas.com/idaho/boise/,https://shootingrangeatlas.com/stats/
+57,Brooksville,FL,Florida,7,https://shootingrangeatlas.com/florida/brooksville/,https://shootingrangeatlas.com/stats/
+58,Cheyenne,WY,Wyoming,7,https://shootingrangeatlas.com/wyoming/cheyenne/,https://shootingrangeatlas.com/stats/
+59,Corpus Christi,TX,Texas,7,https://shootingrangeatlas.com/texas/corpus-christi/,https://shootingrangeatlas.com/stats/
+60,Covington,GA,Georgia,7,https://shootingrangeatlas.com/georgia/covington/,https://shootingrangeatlas.com/stats/
+61,Louisville,KY,Kentucky,7,https://shootingrangeatlas.com/kentucky/louisville/,https://shootingrangeatlas.com/stats/
+62,Millville,NJ,New Jersey,7,https://shootingrangeatlas.com/new-jersey/millville/,https://shootingrangeatlas.com/stats/
+63,North Little Rock,AR,Arkansas,7,https://shootingrangeatlas.com/arkansas/north-little-rock/,https://shootingrangeatlas.com/stats/
+64,Ocala,FL,Florida,7,https://shootingrangeatlas.com/florida/ocala/,https://shootingrangeatlas.com/stats/
+65,Sylmar,CA,California,7,https://shootingrangeatlas.com/california/sylmar/,https://shootingrangeatlas.com/stats/
+66,West Monroe,LA,Louisiana,7,https://shootingrangeatlas.com/louisiana/west-monroe/,https://shootingrangeatlas.com/stats/
+67,Azusa,CA,California,6,https://shootingrangeatlas.com/california/azusa/,https://shootingrangeatlas.com/stats/
+68,Baton Rouge,LA,Louisiana,6,https://shootingrangeatlas.com/louisiana/baton-rouge/,https://shootingrangeatlas.com/stats/
+69,Bismarck,ND,North Dakota,6,https://shootingrangeatlas.com/north-dakota/bismarck/,https://shootingrangeatlas.com/stats/
+70,Clermont,FL,Florida,6,https://shootingrangeatlas.com/florida/clermont/,https://shootingrangeatlas.com/stats/
+71,Cody,WY,Wyoming,6,https://shootingrangeatlas.com/wyoming/cody/,https://shootingrangeatlas.com/stats/
+72,Decatur,TX,Texas,6,https://shootingrangeatlas.com/texas/decatur/,https://shootingrangeatlas.com/stats/
+73,El Paso,TX,Texas,6,https://shootingrangeatlas.com/texas/el-paso/,https://shootingrangeatlas.com/stats/
+74,Gatesville,TX,Texas,6,https://shootingrangeatlas.com/texas/gatesville/,https://shootingrangeatlas.com/stats/
+75,Greenville,NC,North Carolina,6,https://shootingrangeatlas.com/north-carolina/greenville/,https://shootingrangeatlas.com/stats/
+76,Huntsville,AL,Alabama,6,https://shootingrangeatlas.com/alabama/huntsville/,https://shootingrangeatlas.com/stats/
+77,Hurricane,UT,Utah,6,https://shootingrangeatlas.com/utah/hurricane/,https://shootingrangeatlas.com/stats/
+78,Independence,MO,Missouri,6,https://shootingrangeatlas.com/missouri/independence/,https://shootingrangeatlas.com/stats/
+79,Kansas City,MO,Missouri,6,https://shootingrangeatlas.com/missouri/kansas-city/,https://shootingrangeatlas.com/stats/
+80,Killeen,TX,Texas,6,https://shootingrangeatlas.com/texas/killeen/,https://shootingrangeatlas.com/stats/
+81,Lafayette,LA,Louisiana,6,https://shootingrangeatlas.com/louisiana/lafayette/,https://shootingrangeatlas.com/stats/
+82,Lake Charles,LA,Louisiana,6,https://shootingrangeatlas.com/louisiana/lake-charles/,https://shootingrangeatlas.com/stats/
+83,Lincoln,NE,Nebraska,6,https://shootingrangeatlas.com/nebraska/lincoln/,https://shootingrangeatlas.com/stats/
+84,Macon,GA,Georgia,6,https://shootingrangeatlas.com/georgia/macon/,https://shootingrangeatlas.com/stats/
+85,Marriottsville,MD,Maryland,6,https://shootingrangeatlas.com/maryland/marriottsville/,https://shootingrangeatlas.com/stats/
+86,Medina,OH,Ohio,6,https://shootingrangeatlas.com/ohio/medina/,https://shootingrangeatlas.com/stats/
+87,Memphis,TN,Tennessee,6,https://shootingrangeatlas.com/tennessee/memphis/,https://shootingrangeatlas.com/stats/
+88,Nampa,ID,Idaho,6,https://shootingrangeatlas.com/idaho/nampa/,https://shootingrangeatlas.com/stats/
+89,Naples,FL,Florida,6,https://shootingrangeatlas.com/florida/naples/,https://shootingrangeatlas.com/stats/
+90,Nokomis,FL,Florida,6,https://shootingrangeatlas.com/florida/nokomis/,https://shootingrangeatlas.com/stats/
+91,Pahrump,NV,Nevada,6,https://shootingrangeatlas.com/nevada/pahrump/,https://shootingrangeatlas.com/stats/
+92,Peoria,AZ,Arizona,6,https://shootingrangeatlas.com/arizona/peoria/,https://shootingrangeatlas.com/stats/
+93,Philadelphia,PA,Pennsylvania,6,https://shootingrangeatlas.com/pennsylvania/philadelphia/,https://shootingrangeatlas.com/stats/
+94,Portland,OR,Oregon,6,https://shootingrangeatlas.com/oregon/portland/,https://shootingrangeatlas.com/stats/
+95,Raleigh,NC,North Carolina,6,https://shootingrangeatlas.com/north-carolina/raleigh/,https://shootingrangeatlas.com/stats/
+96,Riverside,CA,California,6,https://shootingrangeatlas.com/california/riverside/,https://shootingrangeatlas.com/stats/
+97,Rocky Mount,NC,North Carolina,6,https://shootingrangeatlas.com/north-carolina/rocky-mount/,https://shootingrangeatlas.com/stats/
+98,Rogers,AR,Arkansas,6,https://shootingrangeatlas.com/arkansas/rogers/,https://shootingrangeatlas.com/stats/
+99,Sarasota,FL,Florida,6,https://shootingrangeatlas.com/florida/sarasota/,https://shootingrangeatlas.com/stats/
+100,Savannah,GA,Georgia,6,https://shootingrangeatlas.com/georgia/savannah/,https://shootingrangeatlas.com/stats/
+101,Tyler,TX,Texas,6,https://shootingrangeatlas.com/texas/tyler/,https://shootingrangeatlas.com/stats/
+102,Uvalde,TX,Texas,6,https://shootingrangeatlas.com/texas/uvalde/,https://shootingrangeatlas.com/stats/
+103,Vancouver,WA,Washington,6,https://shootingrangeatlas.com/washington/vancouver/,https://shootingrangeatlas.com/stats/
+104,Waxahachie,TX,Texas,6,https://shootingrangeatlas.com/texas/waxahachie/,https://shootingrangeatlas.com/stats/
+105,Wichita,KS,Kansas,6,https://shootingrangeatlas.com/kansas/wichita/,https://shootingrangeatlas.com/stats/
+106,Yuba City,CA,California,6,https://shootingrangeatlas.com/california/yuba-city/,https://shootingrangeatlas.com/stats/
+107,Arlington,TX,Texas,5,https://shootingrangeatlas.com/texas/arlington/,https://shootingrangeatlas.com/stats/
+108,Battle Creek,MI,Michigan,5,https://shootingrangeatlas.com/michigan/battle-creek/,https://shootingrangeatlas.com/stats/
+109,Bedford,IN,Indiana,5,https://shootingrangeatlas.com/indiana/bedford/,https://shootingrangeatlas.com/stats/
+110,Bellevue,MI,Michigan,5,https://shootingrangeatlas.com/michigan/bellevue/,https://shootingrangeatlas.com/stats/
+111,Breckenridge,TX,Texas,5,https://shootingrangeatlas.com/texas/breckenridge/,https://shootingrangeatlas.com/stats/
+112,Burlington,NC,North Carolina,5,https://shootingrangeatlas.com/north-carolina/burlington/,https://shootingrangeatlas.com/stats/
+113,Casa Grande,AZ,Arizona,5,https://shootingrangeatlas.com/arizona/casa-grande/,https://shootingrangeatlas.com/stats/
+114,Clarksville,TN,Tennessee,5,https://shootingrangeatlas.com/tennessee/clarksville/,https://shootingrangeatlas.com/stats/
+115,Columbia,SC,South Carolina,5,https://shootingrangeatlas.com/south-carolina/columbia/,https://shootingrangeatlas.com/stats/
+116,Conway,AR,Arkansas,5,https://shootingrangeatlas.com/arkansas/conway/,https://shootingrangeatlas.com/stats/
+117,Corona,CA,California,5,https://shootingrangeatlas.com/california/corona/,https://shootingrangeatlas.com/stats/
+118,Evansville,IN,Indiana,5,https://shootingrangeatlas.com/indiana/evansville/,https://shootingrangeatlas.com/stats/
+119,Fayetteville,TN,Tennessee,5,https://shootingrangeatlas.com/tennessee/fayetteville/,https://shootingrangeatlas.com/stats/
+120,Florence,TX,Texas,5,https://shootingrangeatlas.com/texas/florence/,https://shootingrangeatlas.com/stats/
+121,Fort Myers,FL,Florida,5,https://shootingrangeatlas.com/florida/fort-myers/,https://shootingrangeatlas.com/stats/
+122,Glasgow,KY,Kentucky,5,https://shootingrangeatlas.com/kentucky/glasgow/,https://shootingrangeatlas.com/stats/
+123,Grand Junction,CO,Colorado,5,https://shootingrangeatlas.com/colorado/grand-junction/,https://shootingrangeatlas.com/stats/
+124,Grand Rapids,MI,Michigan,5,https://shootingrangeatlas.com/michigan/grand-rapids/,https://shootingrangeatlas.com/stats/
+125,Henderson,NV,Nevada,5,https://shootingrangeatlas.com/nevada/henderson/,https://shootingrangeatlas.com/stats/
+126,Huntington Beach,CA,California,5,https://shootingrangeatlas.com/california/huntington-beach/,https://shootingrangeatlas.com/stats/
+127,Jacksonville,NC,North Carolina,5,https://shootingrangeatlas.com/north-carolina/jacksonville/,https://shootingrangeatlas.com/stats/
+128,Katy,TX,Texas,5,https://shootingrangeatlas.com/texas/katy/,https://shootingrangeatlas.com/stats/
+129,Kinston,NC,North Carolina,5,https://shootingrangeatlas.com/north-carolina/kinston/,https://shootingrangeatlas.com/stats/
+130,Knoxville,TN,Tennessee,5,https://shootingrangeatlas.com/tennessee/knoxville/,https://shootingrangeatlas.com/stats/
+131,Lake Havasu City,AZ,Arizona,5,https://shootingrangeatlas.com/arizona/lake-havasu-city/,https://shootingrangeatlas.com/stats/
+132,Lakewood,CO,Colorado,5,https://shootingrangeatlas.com/colorado/lakewood/,https://shootingrangeatlas.com/stats/
+133,Las Cruces,NM,New Mexico,5,https://shootingrangeatlas.com/new-mexico/las-cruces/,https://shootingrangeatlas.com/stats/
+134,League City,TX,Texas,5,https://shootingrangeatlas.com/texas/league-city/,https://shootingrangeatlas.com/stats/
+135,Lincoln,CA,California,5,https://shootingrangeatlas.com/california/lincoln/,https://shootingrangeatlas.com/stats/
+136,Longview,TX,Texas,5,https://shootingrangeatlas.com/texas/longview/,https://shootingrangeatlas.com/stats/
+137,Lynchburg,VA,Virginia,5,https://shootingrangeatlas.com/virginia/lynchburg/,https://shootingrangeatlas.com/stats/
+138,Manassas,VA,Virginia,5,https://shootingrangeatlas.com/virginia/manassas/,https://shootingrangeatlas.com/stats/
+139,Mason,MI,Michigan,5,https://shootingrangeatlas.com/michigan/mason/,https://shootingrangeatlas.com/stats/
+140,Melbourne,FL,Florida,5,https://shootingrangeatlas.com/florida/melbourne/,https://shootingrangeatlas.com/stats/
+141,Meridian,ID,Idaho,5,https://shootingrangeatlas.com/idaho/meridian/,https://shootingrangeatlas.com/stats/
+142,Missoula,MT,Montana,5,https://shootingrangeatlas.com/montana/missoula/,https://shootingrangeatlas.com/stats/
+143,Modesto,CA,California,5,https://shootingrangeatlas.com/california/modesto/,https://shootingrangeatlas.com/stats/
+144,Mokena,IL,Illinois,5,https://shootingrangeatlas.com/illinois/mokena/,https://shootingrangeatlas.com/stats/
+145,Montgomery,AL,Alabama,5,https://shootingrangeatlas.com/alabama/montgomery/,https://shootingrangeatlas.com/stats/
+146,Naperville,IL,Illinois,5,https://shootingrangeatlas.com/illinois/naperville/,https://shootingrangeatlas.com/stats/
+147,New Tripoli,PA,Pennsylvania,5,https://shootingrangeatlas.com/pennsylvania/new-tripoli/,https://shootingrangeatlas.com/stats/
+148,Orange,CA,California,5,https://shootingrangeatlas.com/california/orange/,https://shootingrangeatlas.com/stats/
+149,Palm Bay,FL,Florida,5,https://shootingrangeatlas.com/florida/palm-bay/,https://shootingrangeatlas.com/stats/
+150,Pinellas Park,FL,Florida,5,https://shootingrangeatlas.com/florida/pinellas-park/,https://shootingrangeatlas.com/stats/
+151,Port St Lucie,FL,Florida,5,https://shootingrangeatlas.com/florida/port-st-lucie/,https://shootingrangeatlas.com/stats/
+152,Pueblo,CO,Colorado,5,https://shootingrangeatlas.com/colorado/pueblo/,https://shootingrangeatlas.com/stats/
+153,Puyallup,WA,Washington,5,https://shootingrangeatlas.com/washington/puyallup/,https://shootingrangeatlas.com/stats/
+154,Rifle,CO,Colorado,5,https://shootingrangeatlas.com/colorado/rifle/,https://shootingrangeatlas.com/stats/
+155,Rockford,IL,Illinois,5,https://shootingrangeatlas.com/illinois/rockford/,https://shootingrangeatlas.com/stats/
+156,Saginaw,MI,Michigan,5,https://shootingrangeatlas.com/michigan/saginaw/,https://shootingrangeatlas.com/stats/
+157,Salem,OR,Oregon,5,https://shootingrangeatlas.com/oregon/salem/,https://shootingrangeatlas.com/stats/
+158,San Luis Obispo,CA,California,5,https://shootingrangeatlas.com/california/san-luis-obispo/,https://shootingrangeatlas.com/stats/
+159,Sevierville,TN,Tennessee,5,https://shootingrangeatlas.com/tennessee/sevierville/,https://shootingrangeatlas.com/stats/
+160,Sioux Falls,SD,South Dakota,5,https://shootingrangeatlas.com/south-dakota/sioux-falls/,https://shootingrangeatlas.com/stats/
+161,Sloughhouse,CA,California,5,https://shootingrangeatlas.com/california/sloughhouse/,https://shootingrangeatlas.com/stats/
+162,Sonora,TX,Texas,5,https://shootingrangeatlas.com/texas/sonora/,https://shootingrangeatlas.com/stats/
+163,South Kingstown,RI,Rhode Island,5,https://shootingrangeatlas.com/rhode-island/south-kingstown/,https://shootingrangeatlas.com/stats/
+164,Spokane,WA,Washington,5,https://shootingrangeatlas.com/washington/spokane/,https://shootingrangeatlas.com/stats/
+165,Springfield,IL,Illinois,5,https://shootingrangeatlas.com/illinois/springfield/,https://shootingrangeatlas.com/stats/
+166,Sykesville,MD,Maryland,5,https://shootingrangeatlas.com/maryland/sykesville/,https://shootingrangeatlas.com/stats/
+167,Tempe,AZ,Arizona,5,https://shootingrangeatlas.com/arizona/tempe/,https://shootingrangeatlas.com/stats/
+168,Terrell,TX,Texas,5,https://shootingrangeatlas.com/texas/terrell/,https://shootingrangeatlas.com/stats/
+169,Topeka,KS,Kansas,5,https://shootingrangeatlas.com/kansas/topeka/,https://shootingrangeatlas.com/stats/
+170,Wampum,PA,Pennsylvania,5,https://shootingrangeatlas.com/pennsylvania/wampum/,https://shootingrangeatlas.com/stats/
+171,Washington,DC,District of Columbia,5,https://shootingrangeatlas.com/district-of-columbia/washington/,https://shootingrangeatlas.com/stats/
+172,Westminster,MD,Maryland,5,https://shootingrangeatlas.com/maryland/westminster/,https://shootingrangeatlas.com/stats/
+173,Wichita Falls,TX,Texas,5,https://shootingrangeatlas.com/texas/wichita-falls/,https://shootingrangeatlas.com/stats/
+174,Winter Haven,FL,Florida,5,https://shootingrangeatlas.com/florida/winter-haven/,https://shootingrangeatlas.com/stats/
+175,Alden,NY,New York,4,https://shootingrangeatlas.com/new-york/alden/,https://shootingrangeatlas.com/stats/
+176,Alexandria,MN,Minnesota,4,https://shootingrangeatlas.com/minnesota/alexandria/,https://shootingrangeatlas.com/stats/
+177,Anchorage,AK,Alaska,4,https://shootingrangeatlas.com/alaska/anchorage/,https://shootingrangeatlas.com/stats/
+178,Anniston,AL,Alabama,4,https://shootingrangeatlas.com/alabama/anniston/,https://shootingrangeatlas.com/stats/
+179,Athens,GA,Georgia,4,https://shootingrangeatlas.com/georgia/athens/,https://shootingrangeatlas.com/stats/
+180,Augusta,KS,Kansas,4,https://shootingrangeatlas.com/kansas/augusta/,https://shootingrangeatlas.com/stats/
+181,Baltimore,MD,Maryland,4,https://shootingrangeatlas.com/maryland/baltimore/,https://shootingrangeatlas.com/stats/
+182,Bend,OR,Oregon,4,https://shootingrangeatlas.com/oregon/bend/,https://shootingrangeatlas.com/stats/
+183,Billings,MT,Montana,4,https://shootingrangeatlas.com/montana/billings/,https://shootingrangeatlas.com/stats/
+184,Birmingham,AL,Alabama,4,https://shootingrangeatlas.com/alabama/birmingham/,https://shootingrangeatlas.com/stats/
+185,Boca Raton,FL,Florida,4,https://shootingrangeatlas.com/florida/boca-raton/,https://shootingrangeatlas.com/stats/
+186,Bolivia,NC,North Carolina,4,https://shootingrangeatlas.com/north-carolina/bolivia/,https://shootingrangeatlas.com/stats/
+187,Bradenton,FL,Florida,4,https://shootingrangeatlas.com/florida/bradenton/,https://shootingrangeatlas.com/stats/
+188,Bristol,WI,Wisconsin,4,https://shootingrangeatlas.com/wisconsin/bristol/,https://shootingrangeatlas.com/stats/
+189,Brownwood,TX,Texas,4,https://shootingrangeatlas.com/texas/brownwood/,https://shootingrangeatlas.com/stats/
+190,Buffalo,NY,New York,4,https://shootingrangeatlas.com/new-york/buffalo/,https://shootingrangeatlas.com/stats/
+191,Buford,GA,Georgia,4,https://shootingrangeatlas.com/georgia/buford/,https://shootingrangeatlas.com/stats/
+192,Campbellsport,WI,Wisconsin,4,https://shootingrangeatlas.com/wisconsin/campbellsport/,https://shootingrangeatlas.com/stats/
+193,Carlisle,PA,Pennsylvania,4,https://shootingrangeatlas.com/pennsylvania/carlisle/,https://shootingrangeatlas.com/stats/
+194,Carson City,NV,Nevada,4,https://shootingrangeatlas.com/nevada/carson-city/,https://shootingrangeatlas.com/stats/
+195,Casper,WY,Wyoming,4,https://shootingrangeatlas.com/wyoming/casper/,https://shootingrangeatlas.com/stats/
+196,Castle Rock,CO,Colorado,4,https://shootingrangeatlas.com/colorado/castle-rock/,https://shootingrangeatlas.com/stats/
+197,Cedar Rapids,IA,Iowa,4,https://shootingrangeatlas.com/iowa/cedar-rapids/,https://shootingrangeatlas.com/stats/
+198,Centerville,TX,Texas,4,https://shootingrangeatlas.com/texas/centerville/,https://shootingrangeatlas.com/stats/
+199,Chambersburg,PA,Pennsylvania,4,https://shootingrangeatlas.com/pennsylvania/chambersburg/,https://shootingrangeatlas.com/stats/
+200,Chandler,AZ,Arizona,4,https://shootingrangeatlas.com/arizona/chandler/,https://shootingrangeatlas.com/stats/
+201,Chico,CA,California,4,https://shootingrangeatlas.com/california/chico/,https://shootingrangeatlas.com/stats/
+202,Chino,CA,California,4,https://shootingrangeatlas.com/california/chino/,https://shootingrangeatlas.com/stats/
+203,Cincinnati,OH,Ohio,4,https://shootingrangeatlas.com/ohio/cincinnati/,https://shootingrangeatlas.com/stats/
+204,Clearwater,FL,Florida,4,https://shootingrangeatlas.com/florida/clearwater/,https://shootingrangeatlas.com/stats/
+205,Columbia,MO,Missouri,4,https://shootingrangeatlas.com/missouri/columbia/,https://shootingrangeatlas.com/stats/
+206,Comfort,TX,Texas,4,https://shootingrangeatlas.com/texas/comfort/,https://shootingrangeatlas.com/stats/
+207,Concord,NC,North Carolina,4,https://shootingrangeatlas.com/north-carolina/concord/,https://shootingrangeatlas.com/stats/
+208,Crossville,TN,Tennessee,4,https://shootingrangeatlas.com/tennessee/crossville/,https://shootingrangeatlas.com/stats/
+209,Cushing,OK,Oklahoma,4,https://shootingrangeatlas.com/oklahoma/cushing/,https://shootingrangeatlas.com/stats/
+210,Danbury,CT,Connecticut,4,https://shootingrangeatlas.com/connecticut/danbury/,https://shootingrangeatlas.com/stats/
+211,Danville,IN,Indiana,4,https://shootingrangeatlas.com/indiana/danville/,https://shootingrangeatlas.com/stats/
+212,Davie,FL,Florida,4,https://shootingrangeatlas.com/florida/davie/,https://shootingrangeatlas.com/stats/
+213,Dayton,OH,Ohio,4,https://shootingrangeatlas.com/ohio/dayton/,https://shootingrangeatlas.com/stats/
+214,Defiance,MO,Missouri,4,https://shootingrangeatlas.com/missouri/defiance/,https://shootingrangeatlas.com/stats/
+215,Del Rio,TX,Texas,4,https://shootingrangeatlas.com/texas/del-rio/,https://shootingrangeatlas.com/stats/
+216,Doral,FL,Florida,4,https://shootingrangeatlas.com/florida/doral/,https://shootingrangeatlas.com/stats/
+217,Duluth,MN,Minnesota,4,https://shootingrangeatlas.com/minnesota/duluth/,https://shootingrangeatlas.com/stats/
+218,Encinal,TX,Texas,4,https://shootingrangeatlas.com/texas/encinal/,https://shootingrangeatlas.com/stats/
+219,Exeter,RI,Rhode Island,4,https://shootingrangeatlas.com/rhode-island/exeter/,https://shootingrangeatlas.com/stats/
+220,Fairbanks,AK,Alaska,4,https://shootingrangeatlas.com/alaska/fairbanks/,https://shootingrangeatlas.com/stats/
+221,Fayetteville,NC,North Carolina,4,https://shootingrangeatlas.com/north-carolina/fayetteville/,https://shootingrangeatlas.com/stats/
+222,Findlay,OH,Ohio,4,https://shootingrangeatlas.com/ohio/findlay/,https://shootingrangeatlas.com/stats/
+223,Florence,SC,South Carolina,4,https://shootingrangeatlas.com/south-carolina/florence/,https://shootingrangeatlas.com/stats/
+224,Frederick,MD,Maryland,4,https://shootingrangeatlas.com/maryland/frederick/,https://shootingrangeatlas.com/stats/
+225,Fulshear,TX,Texas,4,https://shootingrangeatlas.com/texas/fulshear/,https://shootingrangeatlas.com/stats/
+226,Gainesville,FL,Florida,4,https://shootingrangeatlas.com/florida/gainesville/,https://shootingrangeatlas.com/stats/
+227,Gaithersburg,MD,Maryland,4,https://shootingrangeatlas.com/maryland/gaithersburg/,https://shootingrangeatlas.com/stats/
+228,Garrettsville,OH,Ohio,4,https://shootingrangeatlas.com/ohio/garrettsville/,https://shootingrangeatlas.com/stats/
+229,Georgetown,TX,Texas,4,https://shootingrangeatlas.com/texas/georgetown/,https://shootingrangeatlas.com/stats/
+230,Granby,MA,Massachusetts,4,https://shootingrangeatlas.com/massachusetts/granby/,https://shootingrangeatlas.com/stats/
+231,Greensboro,NC,North Carolina,4,https://shootingrangeatlas.com/north-carolina/greensboro/,https://shootingrangeatlas.com/stats/
+232,Greenville,SC,South Carolina,4,https://shootingrangeatlas.com/south-carolina/greenville/,https://shootingrangeatlas.com/stats/
+233,Guilford,CT,Connecticut,4,https://shootingrangeatlas.com/connecticut/guilford/,https://shootingrangeatlas.com/stats/
+234,Hamburg,PA,Pennsylvania,4,https://shootingrangeatlas.com/pennsylvania/hamburg/,https://shootingrangeatlas.com/stats/
+235,Haverhill,MA,Massachusetts,4,https://shootingrangeatlas.com/massachusetts/haverhill/,https://shootingrangeatlas.com/stats/
+236,Hedgesville,WV,West Virginia,4,https://shootingrangeatlas.com/west-virginia/hedgesville/,https://shootingrangeatlas.com/stats/
+237,High Point,NC,North Carolina,4,https://shootingrangeatlas.com/north-carolina/high-point/,https://shootingrangeatlas.com/stats/
+238,Holland,MI,Michigan,4,https://shootingrangeatlas.com/michigan/holland/,https://shootingrangeatlas.com/stats/
+239,Homestead,FL,Florida,4,https://shootingrangeatlas.com/florida/homestead/,https://shootingrangeatlas.com/stats/
+240,Hudson,WI,Wisconsin,4,https://shootingrangeatlas.com/wisconsin/hudson/,https://shootingrangeatlas.com/stats/
+241,Jackson,MI,Michigan,4,https://shootingrangeatlas.com/michigan/jackson/,https://shootingrangeatlas.com/stats/
+242,Jackson,TN,Tennessee,4,https://shootingrangeatlas.com/tennessee/jackson/,https://shootingrangeatlas.com/stats/
+243,Janesville,WI,Wisconsin,4,https://shootingrangeatlas.com/wisconsin/janesville/,https://shootingrangeatlas.com/stats/
+244,Kankakee,IL,Illinois,4,https://shootingrangeatlas.com/illinois/kankakee/,https://shootingrangeatlas.com/stats/
+245,Kenosha,WI,Wisconsin,4,https://shootingrangeatlas.com/wisconsin/kenosha/,https://shootingrangeatlas.com/stats/
+246,Key Largo,FL,Florida,4,https://shootingrangeatlas.com/florida/key-largo/,https://shootingrangeatlas.com/stats/
+247,Kingsport,TN,Tennessee,4,https://shootingrangeatlas.com/tennessee/kingsport/,https://shootingrangeatlas.com/stats/
+248,Lagrange,GA,Georgia,4,https://shootingrangeatlas.com/georgia/lagrange/,https://shootingrangeatlas.com/stats/
+249,Lampasas,TX,Texas,4,https://shootingrangeatlas.com/texas/lampasas/,https://shootingrangeatlas.com/stats/
+250,Lansing,MI,Michigan,4,https://shootingrangeatlas.com/michigan/lansing/,https://shootingrangeatlas.com/stats/

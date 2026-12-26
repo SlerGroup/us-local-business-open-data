@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,11615,39431263,29.46,71.7,6.7,https://printservicesatlas.com/stats/
+NY,New York,7715,19867248,38.83,73.9,14.6,https://printservicesatlas.com/stats/
+TX,Texas,7186,31290831,22.97,68.0,10.3,https://printservicesatlas.com/stats/
+FL,Florida,6086,23372215,26.04,67.3,7.7,https://printservicesatlas.com/stats/
+IL,Illinois,5213,12710158,41.01,60.3,0.7,https://printservicesatlas.com/stats/
+PA,Pennsylvania,4616,13078751,35.29,76.6,2.4,https://printservicesatlas.com/stats/
+OH,Ohio,3340,11883304,28.11,69.7,0.7,https://printservicesatlas.com/stats/
+NJ,New Jersey,3031,9500851,31.9,76.1,10.4,https://printservicesatlas.com/stats/
+MI,Michigan,2783,10140459,27.44,70.3,4.8,https://printservicesatlas.com/stats/
+GA,Georgia,2667,11180878,23.85,69.0,3.9,https://printservicesatlas.com/stats/
+MA,Massachusetts,2631,7136171,36.87,74.6,29.3,https://printservicesatlas.com/stats/
+NC,North Carolina,2616,11046024,23.68,67.7,0.8,https://printservicesatlas.com/stats/
+MN,Minnesota,2466,5793151,42.57,72.4,0.7,https://printservicesatlas.com/stats/
+MO,Missouri,2359,6245466,37.77,75.1,1.9,https://printservicesatlas.com/stats/
+VA,Virginia,2032,8811195,23.06,70.8,1.7,https://printservicesatlas.com/stats/
+WA,Washington,2013,7958180,25.29,74.1,6.2,https://printservicesatlas.com/stats/
+IA,Iowa,1846,3241488,56.95,80.6,2.9,https://printservicesatlas.com/stats/
+KS,Kansas,1840,2970606,61.94,65.2,0.7,https://printservicesatlas.com/stats/
+WI,Wisconsin,1806,5960975,30.3,73.8,5.2,https://printservicesatlas.com/stats/
+IN,Indiana,1788,6924275,25.82,70.0,0.5,https://printservicesatlas.com/stats/
+AZ,Arizona,1787,7582384,23.57,72.0,13.3,https://printservicesatlas.com/stats/
+CO,Colorado,1743,5957493,29.26,73.8,0.8,https://printservicesatlas.com/stats/
+TN,Tennessee,1737,7227750,24.03,67.0,2.9,https://printservicesatlas.com/stats/
+OK,Oklahoma,1589,4095393,38.8,49.5,1.9,https://printservicesatlas.com/stats/
+MD,Maryland,1396,6263220,22.29,69.7,7.1,https://printservicesatlas.com/stats/
+OR,Oregon,1374,4272371,32.16,74.3,0.7,https://printservicesatlas.com/stats/
+NE,Nebraska,1299,2005465,64.77,64.0,2.6,https://printservicesatlas.com/stats/
+AL,Alabama,1274,5157699,24.7,64.8,3.2,https://printservicesatlas.com/stats/
+CT,Connecticut,1271,3675069,34.58,73.7,26.7,https://printservicesatlas.com/stats/
+LA,Louisiana,1270,4597740,27.62,68.7,4.5,https://printservicesatlas.com/stats/
+KY,Kentucky,1247,4588372,27.18,60.6,2.1,https://printservicesatlas.com/stats/
+SC,South Carolina,1224,5478831,22.34,68.1,4.6,https://printservicesatlas.com/stats/
+UT,Utah,881,3503613,25.15,74.0,5.3,https://printservicesatlas.com/stats/
+ME,Maine,868,1405012,61.78,80.9,48.2,https://printservicesatlas.com/stats/
+NV,Nevada,844,3267467,25.83,72.5,3.1,https://printservicesatlas.com/stats/
+AR,Arkansas,841,3088354,27.23,64.2,1.4,https://printservicesatlas.com/stats/
+MS,Mississippi,797,2943045,27.08,66.2,3.4,https://printservicesatlas.com/stats/
+NM,New Mexico,712,2130256,33.42,77.9,4.9,https://printservicesatlas.com/stats/
+NH,New Hampshire,710,1409032,50.39,81.4,38.6,https://printservicesatlas.com/stats/
+MT,Montana,673,1137233,59.18,74.4,3.4,https://printservicesatlas.com/stats/
+ID,Idaho,656,2001619,32.77,75.8,4.6,https://printservicesatlas.com/stats/
+VT,Vermont,560,648493,86.35,85.2,52.7,https://printservicesatlas.com/stats/
+ND,North Dakota,533,796568,66.91,75.6,2.6,https://printservicesatlas.com/stats/
+SD,South Dakota,507,924669,54.83,83.4,0.4,https://printservicesatlas.com/stats/
+WV,West Virginia,479,1769979,27.06,68.7,0.6,https://printservicesatlas.com/stats/
+RI,Rhode Island,385,1112308,34.61,70.6,22.1,https://printservicesatlas.com/stats/
+HI,Hawaii,370,1446146,25.59,72.2,7.0,https://printservicesatlas.com/stats/
+AK,Alaska,344,740133,46.48,69.2,2.0,https://printservicesatlas.com/stats/
+WY,Wyoming,318,587618,54.12,73.3,1.3,https://printservicesatlas.com/stats/
+DC,District of Columbia,295,702250,42.01,65.1,1.0,https://printservicesatlas.com/stats/
+DE,Delaware,253,1051917,24.05,66.8,3.6,https://printservicesatlas.com/stats/

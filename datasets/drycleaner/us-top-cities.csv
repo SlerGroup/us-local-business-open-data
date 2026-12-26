@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,549,https://drycleaneratlas.com/new-york/new-york/,https://drycleaneratlas.com/stats/
+2,Houston,TX,Texas,304,https://drycleaneratlas.com/texas/houston/,https://drycleaneratlas.com/stats/
+3,Chicago,IL,Illinois,265,https://drycleaneratlas.com/illinois/chicago/,https://drycleaneratlas.com/stats/
+4,Los Angeles,CA,California,237,https://drycleaneratlas.com/california/los-angeles/,https://drycleaneratlas.com/stats/
+5,Brooklyn,NY,New York,187,https://drycleaneratlas.com/new-york/brooklyn/,https://drycleaneratlas.com/stats/
+6,Dallas,TX,Texas,134,https://drycleaneratlas.com/texas/dallas/,https://drycleaneratlas.com/stats/
+7,Miami,FL,Florida,132,https://drycleaneratlas.com/florida/miami/,https://drycleaneratlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,112,https://drycleaneratlas.com/pennsylvania/philadelphia/,https://drycleaneratlas.com/stats/
+9,San Francisco,CA,California,112,https://drycleaneratlas.com/california/san-francisco/,https://drycleaneratlas.com/stats/
+10,Atlanta,GA,Georgia,110,https://drycleaneratlas.com/georgia/atlanta/,https://drycleaneratlas.com/stats/
+11,San Antonio,TX,Texas,103,https://drycleaneratlas.com/texas/san-antonio/,https://drycleaneratlas.com/stats/
+12,Las Vegas,NV,Nevada,97,https://drycleaneratlas.com/nevada/las-vegas/,https://drycleaneratlas.com/stats/
+13,Charlotte,NC,North Carolina,95,https://drycleaneratlas.com/north-carolina/charlotte/,https://drycleaneratlas.com/stats/
+14,Washington,DC,District of Columbia,95,https://drycleaneratlas.com/district-of-columbia/washington/,https://drycleaneratlas.com/stats/
+15,Austin,TX,Texas,88,https://drycleaneratlas.com/texas/austin/,https://drycleaneratlas.com/stats/
+16,Orlando,FL,Florida,82,https://drycleaneratlas.com/florida/orlando/,https://drycleaneratlas.com/stats/
+17,Jacksonville,FL,Florida,76,https://drycleaneratlas.com/florida/jacksonville/,https://drycleaneratlas.com/stats/
+18,San Diego,CA,California,75,https://drycleaneratlas.com/california/san-diego/,https://drycleaneratlas.com/stats/
+19,Denver,CO,Colorado,74,https://drycleaneratlas.com/colorado/denver/,https://drycleaneratlas.com/stats/
+20,Seattle,WA,Washington,74,https://drycleaneratlas.com/washington/seattle/,https://drycleaneratlas.com/stats/
+21,Tampa,FL,Florida,74,https://drycleaneratlas.com/florida/tampa/,https://drycleaneratlas.com/stats/
+22,Phoenix,AZ,Arizona,68,https://drycleaneratlas.com/arizona/phoenix/,https://drycleaneratlas.com/stats/
+23,Boston,MA,Massachusetts,60,https://drycleaneratlas.com/massachusetts/boston/,https://drycleaneratlas.com/stats/
+24,San Jose,CA,California,59,https://drycleaneratlas.com/california/san-jose/,https://drycleaneratlas.com/stats/
+25,Bronx,NY,New York,57,https://drycleaneratlas.com/new-york/bronx/,https://drycleaneratlas.com/stats/
+26,Fort Worth,TX,Texas,54,https://drycleaneratlas.com/texas/fort-worth/,https://drycleaneratlas.com/stats/
+27,Indianapolis,IN,Indiana,53,https://drycleaneratlas.com/indiana/indianapolis/,https://drycleaneratlas.com/stats/
+28,Memphis,TN,Tennessee,49,https://drycleaneratlas.com/tennessee/memphis/,https://drycleaneratlas.com/stats/
+29,Portland,OR,Oregon,49,https://drycleaneratlas.com/oregon/portland/,https://drycleaneratlas.com/stats/
+30,Detroit,MI,Michigan,48,https://drycleaneratlas.com/michigan/detroit/,https://drycleaneratlas.com/stats/
+31,Nashville,TN,Tennessee,48,https://drycleaneratlas.com/tennessee/nashville/,https://drycleaneratlas.com/stats/
+32,Omaha,NE,Nebraska,48,https://drycleaneratlas.com/nebraska/omaha/,https://drycleaneratlas.com/stats/
+33,Scottsdale,AZ,Arizona,47,https://drycleaneratlas.com/arizona/scottsdale/,https://drycleaneratlas.com/stats/
+34,Boca Raton,FL,Florida,46,https://drycleaneratlas.com/florida/boca-raton/,https://drycleaneratlas.com/stats/
+35,Raleigh,NC,North Carolina,46,https://drycleaneratlas.com/north-carolina/raleigh/,https://drycleaneratlas.com/stats/
+36,Albuquerque,NM,New Mexico,45,https://drycleaneratlas.com/new-mexico/albuquerque/,https://drycleaneratlas.com/stats/
+37,Cincinnati,OH,Ohio,45,https://drycleaneratlas.com/ohio/cincinnati/,https://drycleaneratlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,45,https://drycleaneratlas.com/oklahoma/oklahoma-city/,https://drycleaneratlas.com/stats/
+39,Katy,TX,Texas,43,https://drycleaneratlas.com/texas/katy/,https://drycleaneratlas.com/stats/
+40,Alexandria,VA,Virginia,42,https://drycleaneratlas.com/virginia/alexandria/,https://drycleaneratlas.com/stats/
+41,Marietta,GA,Georgia,40,https://drycleaneratlas.com/georgia/marietta/,https://drycleaneratlas.com/stats/
+42,Sacramento,CA,California,40,https://drycleaneratlas.com/california/sacramento/,https://drycleaneratlas.com/stats/
+43,Baltimore,MD,Maryland,39,https://drycleaneratlas.com/maryland/baltimore/,https://drycleaneratlas.com/stats/
+44,Columbus,OH,Ohio,38,https://drycleaneratlas.com/ohio/columbus/,https://drycleaneratlas.com/stats/
+45,Saint Louis,MO,Missouri,38,https://drycleaneratlas.com/missouri/saint-louis/,https://drycleaneratlas.com/stats/
+46,Baton Rouge,LA,Louisiana,37,https://drycleaneratlas.com/louisiana/baton-rouge/,https://drycleaneratlas.com/stats/
+47,Louisville,KY,Kentucky,37,https://drycleaneratlas.com/kentucky/louisville/,https://drycleaneratlas.com/stats/
+48,Spring,TX,Texas,36,https://drycleaneratlas.com/texas/spring/,https://drycleaneratlas.com/stats/
+49,Staten Island,NY,New York,34,https://drycleaneratlas.com/new-york/staten-island/,https://drycleaneratlas.com/stats/
+50,Naples,FL,Florida,33,https://drycleaneratlas.com/florida/naples/,https://drycleaneratlas.com/stats/
+51,Arlington,TX,Texas,32,https://drycleaneratlas.com/texas/arlington/,https://drycleaneratlas.com/stats/
+52,Plano,TX,Texas,31,https://drycleaneratlas.com/texas/plano/,https://drycleaneratlas.com/stats/
+53,Bakersfield,CA,California,30,https://drycleaneratlas.com/california/bakersfield/,https://drycleaneratlas.com/stats/
+54,Richmond,VA,Virginia,30,https://drycleaneratlas.com/virginia/richmond/,https://drycleaneratlas.com/stats/
+55,Wichita,KS,Kansas,30,https://drycleaneratlas.com/kansas/wichita/,https://drycleaneratlas.com/stats/
+56,Fort Lauderdale,FL,Florida,29,https://drycleaneratlas.com/florida/fort-lauderdale/,https://drycleaneratlas.com/stats/
+57,Knoxville,TN,Tennessee,29,https://drycleaneratlas.com/tennessee/knoxville/,https://drycleaneratlas.com/stats/
+58,Long Beach,CA,California,29,https://drycleaneratlas.com/california/long-beach/,https://drycleaneratlas.com/stats/
+59,Milwaukee,WI,Wisconsin,29,https://drycleaneratlas.com/wisconsin/milwaukee/,https://drycleaneratlas.com/stats/
+60,Oakland,CA,California,29,https://drycleaneratlas.com/california/oakland/,https://drycleaneratlas.com/stats/
+61,Pittsburgh,PA,Pennsylvania,29,https://drycleaneratlas.com/pennsylvania/pittsburgh/,https://drycleaneratlas.com/stats/
+62,Tucson,AZ,Arizona,29,https://drycleaneratlas.com/arizona/tucson/,https://drycleaneratlas.com/stats/
+63,Virginia Beach,VA,Virginia,29,https://drycleaneratlas.com/virginia/virginia-beach/,https://drycleaneratlas.com/stats/
+64,Arlington,VA,Virginia,28,https://drycleaneratlas.com/virginia/arlington/,https://drycleaneratlas.com/stats/
+65,Huntington Beach,CA,California,28,https://drycleaneratlas.com/california/huntington-beach/,https://drycleaneratlas.com/stats/
+66,Little Rock,AR,Arkansas,28,https://drycleaneratlas.com/arkansas/little-rock/,https://drycleaneratlas.com/stats/
+67,Colorado Springs,CO,Colorado,27,https://drycleaneratlas.com/colorado/colorado-springs/,https://drycleaneratlas.com/stats/
+68,Hialeah,FL,Florida,27,https://drycleaneratlas.com/florida/hialeah/,https://drycleaneratlas.com/stats/
+69,Kansas City,MO,Missouri,27,https://drycleaneratlas.com/missouri/kansas-city/,https://drycleaneratlas.com/stats/
+70,Anaheim,CA,California,26,https://drycleaneratlas.com/california/anaheim/,https://drycleaneratlas.com/stats/
+71,Cleveland,OH,Ohio,26,https://drycleaneratlas.com/ohio/cleveland/,https://drycleaneratlas.com/stats/
+72,Columbia,SC,South Carolina,26,https://drycleaneratlas.com/south-carolina/columbia/,https://drycleaneratlas.com/stats/
+73,Glendale,CA,California,26,https://drycleaneratlas.com/california/glendale/,https://drycleaneratlas.com/stats/
+74,Overland Park,KS,Kansas,25,https://drycleaneratlas.com/kansas/overland-park/,https://drycleaneratlas.com/stats/
+75,Tulsa,OK,Oklahoma,25,https://drycleaneratlas.com/oklahoma/tulsa/,https://drycleaneratlas.com/stats/
+76,Aurora,CO,Colorado,24,https://drycleaneratlas.com/colorado/aurora/,https://drycleaneratlas.com/stats/
+77,Sugar Land,TX,Texas,24,https://drycleaneratlas.com/texas/sugar-land/,https://drycleaneratlas.com/stats/
+78,Alpharetta,GA,Georgia,23,https://drycleaneratlas.com/georgia/alpharetta/,https://drycleaneratlas.com/stats/
+79,Grand Rapids,MI,Michigan,23,https://drycleaneratlas.com/michigan/grand-rapids/,https://drycleaneratlas.com/stats/
+80,Greenville,SC,South Carolina,23,https://drycleaneratlas.com/south-carolina/greenville/,https://drycleaneratlas.com/stats/
+81,Salt Lake City,UT,Utah,23,https://drycleaneratlas.com/utah/salt-lake-city/,https://drycleaneratlas.com/stats/
+82,Sarasota,FL,Florida,23,https://drycleaneratlas.com/florida/sarasota/,https://drycleaneratlas.com/stats/
+83,Pasadena,CA,California,22,https://drycleaneratlas.com/california/pasadena/,https://drycleaneratlas.com/stats/
+84,Reno,NV,Nevada,22,https://drycleaneratlas.com/nevada/reno/,https://drycleaneratlas.com/stats/
+85,Frisco,TX,Texas,21,https://drycleaneratlas.com/texas/frisco/,https://drycleaneratlas.com/stats/
+86,Honolulu,HI,Hawaii,21,https://drycleaneratlas.com/hawaii/honolulu/,https://drycleaneratlas.com/stats/
+87,Riverside,CA,California,21,https://drycleaneratlas.com/california/riverside/,https://drycleaneratlas.com/stats/
+88,Silver Spring,MD,Maryland,21,https://drycleaneratlas.com/maryland/silver-spring/,https://drycleaneratlas.com/stats/
+89,St Petersburg,FL,Florida,21,https://drycleaneratlas.com/florida/st-petersburg/,https://drycleaneratlas.com/stats/
+90,Greensboro,NC,North Carolina,20,https://drycleaneratlas.com/north-carolina/greensboro/,https://drycleaneratlas.com/stats/
+91,Henderson,NV,Nevada,20,https://drycleaneratlas.com/nevada/henderson/,https://drycleaneratlas.com/stats/
+92,Lexington,KY,Kentucky,20,https://drycleaneratlas.com/kentucky/lexington/,https://drycleaneratlas.com/stats/
+93,Mesa,AZ,Arizona,20,https://drycleaneratlas.com/arizona/mesa/,https://drycleaneratlas.com/stats/
+94,Minneapolis,MN,Minnesota,20,https://drycleaneratlas.com/minnesota/minneapolis/,https://drycleaneratlas.com/stats/
+95,New Orleans,LA,Louisiana,20,https://drycleaneratlas.com/louisiana/new-orleans/,https://drycleaneratlas.com/stats/
+96,Carrollton,TX,Texas,19,https://drycleaneratlas.com/texas/carrollton/,https://drycleaneratlas.com/stats/
+97,Cary,NC,North Carolina,19,https://drycleaneratlas.com/north-carolina/cary/,https://drycleaneratlas.com/stats/
+98,Columbus,GA,Georgia,19,https://drycleaneratlas.com/georgia/columbus/,https://drycleaneratlas.com/stats/
+99,Irvine,CA,California,19,https://drycleaneratlas.com/california/irvine/,https://drycleaneratlas.com/stats/
+100,Lafayette,LA,Louisiana,19,https://drycleaneratlas.com/louisiana/lafayette/,https://drycleaneratlas.com/stats/
+101,Pearland,TX,Texas,19,https://drycleaneratlas.com/texas/pearland/,https://drycleaneratlas.com/stats/
+102,St Louis,MO,Missouri,19,https://drycleaneratlas.com/missouri/st-louis/,https://drycleaneratlas.com/stats/
+103,Stamford,CT,Connecticut,19,https://drycleaneratlas.com/connecticut/stamford/,https://drycleaneratlas.com/stats/
+104,Tallahassee,FL,Florida,19,https://drycleaneratlas.com/florida/tallahassee/,https://drycleaneratlas.com/stats/
+105,Bellevue,WA,Washington,18,https://drycleaneratlas.com/washington/bellevue/,https://drycleaneratlas.com/stats/
+106,Carmel,IN,Indiana,18,https://drycleaneratlas.com/indiana/carmel/,https://drycleaneratlas.com/stats/
+107,Corpus Christi,TX,Texas,18,https://drycleaneratlas.com/texas/corpus-christi/,https://drycleaneratlas.com/stats/
+108,Cumming,GA,Georgia,18,https://drycleaneratlas.com/georgia/cumming/,https://drycleaneratlas.com/stats/
+109,Fresno,CA,California,18,https://drycleaneratlas.com/california/fresno/,https://drycleaneratlas.com/stats/
+110,Gilbert,AZ,Arizona,18,https://drycleaneratlas.com/arizona/gilbert/,https://drycleaneratlas.com/stats/
+111,Jersey City,NJ,New Jersey,18,https://drycleaneratlas.com/new-jersey/jersey-city/,https://drycleaneratlas.com/stats/
+112,Kirkland,WA,Washington,18,https://drycleaneratlas.com/washington/kirkland/,https://drycleaneratlas.com/stats/
+113,Lawrenceville,GA,Georgia,18,https://drycleaneratlas.com/georgia/lawrenceville/,https://drycleaneratlas.com/stats/
+114,Mobile,AL,Alabama,18,https://drycleaneratlas.com/alabama/mobile/,https://drycleaneratlas.com/stats/
+115,Pembroke Pines,FL,Florida,18,https://drycleaneratlas.com/florida/pembroke-pines/,https://drycleaneratlas.com/stats/
+116,Rockville,MD,Maryland,18,https://drycleaneratlas.com/maryland/rockville/,https://drycleaneratlas.com/stats/
+117,San Mateo,CA,California,18,https://drycleaneratlas.com/california/san-mateo/,https://drycleaneratlas.com/stats/
+118,Shreveport,LA,Louisiana,18,https://drycleaneratlas.com/louisiana/shreveport/,https://drycleaneratlas.com/stats/
+119,Tempe,AZ,Arizona,18,https://drycleaneratlas.com/arizona/tempe/,https://drycleaneratlas.com/stats/
+120,Torrance,CA,California,18,https://drycleaneratlas.com/california/torrance/,https://drycleaneratlas.com/stats/
+121,Wilmington,DE,Delaware,18,https://drycleaneratlas.com/delaware/wilmington/,https://drycleaneratlas.com/stats/
+122,Boynton Beach,FL,Florida,17,https://drycleaneratlas.com/florida/boynton-beach/,https://drycleaneratlas.com/stats/
+123,Chandler,AZ,Arizona,17,https://drycleaneratlas.com/arizona/chandler/,https://drycleaneratlas.com/stats/
+124,Costa Mesa,CA,California,17,https://drycleaneratlas.com/california/costa-mesa/,https://drycleaneratlas.com/stats/
+125,Delray Beach,FL,Florida,17,https://drycleaneratlas.com/florida/delray-beach/,https://drycleaneratlas.com/stats/
+126,Fort Wayne,IN,Indiana,17,https://drycleaneratlas.com/indiana/fort-wayne/,https://drycleaneratlas.com/stats/
+127,Franklin,TN,Tennessee,17,https://drycleaneratlas.com/tennessee/franklin/,https://drycleaneratlas.com/stats/
+128,Lubbock,TX,Texas,17,https://drycleaneratlas.com/texas/lubbock/,https://drycleaneratlas.com/stats/
+129,Naperville,IL,Illinois,17,https://drycleaneratlas.com/illinois/naperville/,https://drycleaneratlas.com/stats/
+130,Orange,CA,California,17,https://drycleaneratlas.com/california/orange/,https://drycleaneratlas.com/stats/
+131,Santa Monica,CA,California,17,https://drycleaneratlas.com/california/santa-monica/,https://drycleaneratlas.com/stats/
+132,Savannah,GA,Georgia,17,https://drycleaneratlas.com/georgia/savannah/,https://drycleaneratlas.com/stats/
+133,Tyler,TX,Texas,17,https://drycleaneratlas.com/texas/tyler/,https://drycleaneratlas.com/stats/
+134,Birmingham,AL,Alabama,16,https://drycleaneratlas.com/alabama/birmingham/,https://drycleaneratlas.com/stats/
+135,Boise,ID,Idaho,16,https://drycleaneratlas.com/idaho/boise/,https://drycleaneratlas.com/stats/
+136,Buffalo,NY,New York,16,https://drycleaneratlas.com/new-york/buffalo/,https://drycleaneratlas.com/stats/
+137,El Paso,TX,Texas,16,https://drycleaneratlas.com/texas/el-paso/,https://drycleaneratlas.com/stats/
+138,Flushing,NY,New York,16,https://drycleaneratlas.com/new-york/flushing/,https://drycleaneratlas.com/stats/
+139,McKinney,TX,Texas,16,https://drycleaneratlas.com/texas/mckinney/,https://drycleaneratlas.com/stats/
+140,Metairie,LA,Louisiana,16,https://drycleaneratlas.com/louisiana/metairie/,https://drycleaneratlas.com/stats/
+141,Miami Beach,FL,Florida,16,https://drycleaneratlas.com/florida/miami-beach/,https://drycleaneratlas.com/stats/
+142,Montgomery,AL,Alabama,16,https://drycleaneratlas.com/alabama/montgomery/,https://drycleaneratlas.com/stats/
+143,Rochester,NY,New York,16,https://drycleaneratlas.com/new-york/rochester/,https://drycleaneratlas.com/stats/
+144,Saint Paul,MN,Minnesota,16,https://drycleaneratlas.com/minnesota/saint-paul/,https://drycleaneratlas.com/stats/
+145,Smyrna,GA,Georgia,16,https://drycleaneratlas.com/georgia/smyrna/,https://drycleaneratlas.com/stats/
+146,Wilmington,NC,North Carolina,16,https://drycleaneratlas.com/north-carolina/wilmington/,https://drycleaneratlas.com/stats/
+147,Amarillo,TX,Texas,15,https://drycleaneratlas.com/texas/amarillo/,https://drycleaneratlas.com/stats/
+148,Ann Arbor,MI,Michigan,15,https://drycleaneratlas.com/michigan/ann-arbor/,https://drycleaneratlas.com/stats/
+149,Chattanooga,TN,Tennessee,15,https://drycleaneratlas.com/tennessee/chattanooga/,https://drycleaneratlas.com/stats/
+150,Coral Springs,FL,Florida,15,https://drycleaneratlas.com/florida/coral-springs/,https://drycleaneratlas.com/stats/
+151,Corona,CA,California,15,https://drycleaneratlas.com/california/corona/,https://drycleaneratlas.com/stats/
+152,Cypress,TX,Texas,15,https://drycleaneratlas.com/texas/cypress/,https://drycleaneratlas.com/stats/
+153,Dayton,OH,Ohio,15,https://drycleaneratlas.com/ohio/dayton/,https://drycleaneratlas.com/stats/
+154,Forest Hills,NY,New York,15,https://drycleaneratlas.com/new-york/forest-hills/,https://drycleaneratlas.com/stats/
+155,Fort Myers,FL,Florida,15,https://drycleaneratlas.com/florida/fort-myers/,https://drycleaneratlas.com/stats/
+156,Hoboken,NJ,New Jersey,15,https://drycleaneratlas.com/new-jersey/hoboken/,https://drycleaneratlas.com/stats/
+157,Littleton,CO,Colorado,15,https://drycleaneratlas.com/colorado/littleton/,https://drycleaneratlas.com/stats/
+158,Roswell,GA,Georgia,15,https://drycleaneratlas.com/georgia/roswell/,https://drycleaneratlas.com/stats/
+159,Round Rock,TX,Texas,15,https://drycleaneratlas.com/texas/round-rock/,https://drycleaneratlas.com/stats/
+160,Santa Ana,CA,California,15,https://drycleaneratlas.com/california/santa-ana/,https://drycleaneratlas.com/stats/
+161,Santa Clara,CA,California,15,https://drycleaneratlas.com/california/santa-clara/,https://drycleaneratlas.com/stats/
+162,West Palm Beach,FL,Florida,15,https://drycleaneratlas.com/florida/west-palm-beach/,https://drycleaneratlas.com/stats/
+163,Aurora,IL,Illinois,14,https://drycleaneratlas.com/illinois/aurora/,https://drycleaneratlas.com/stats/
+164,Bradenton,FL,Florida,14,https://drycleaneratlas.com/florida/bradenton/,https://drycleaneratlas.com/stats/
+165,Burbank,CA,California,14,https://drycleaneratlas.com/california/burbank/,https://drycleaneratlas.com/stats/
+166,Chapel Hill,NC,North Carolina,14,https://drycleaneratlas.com/north-carolina/chapel-hill/,https://drycleaneratlas.com/stats/
+167,Coral Gables,FL,Florida,14,https://drycleaneratlas.com/florida/coral-gables/,https://drycleaneratlas.com/stats/
+168,Decatur,GA,Georgia,14,https://drycleaneratlas.com/georgia/decatur/,https://drycleaneratlas.com/stats/
+169,Duluth,GA,Georgia,14,https://drycleaneratlas.com/georgia/duluth/,https://drycleaneratlas.com/stats/
+170,Fairfax,VA,Virginia,14,https://drycleaneratlas.com/virginia/fairfax/,https://drycleaneratlas.com/stats/
+171,Fayetteville,NC,North Carolina,14,https://drycleaneratlas.com/north-carolina/fayetteville/,https://drycleaneratlas.com/stats/
+172,Fredericksburg,VA,Virginia,14,https://drycleaneratlas.com/virginia/fredericksburg/,https://drycleaneratlas.com/stats/
+173,Gainesville,FL,Florida,14,https://drycleaneratlas.com/florida/gainesville/,https://drycleaneratlas.com/stats/
+174,Garland,TX,Texas,14,https://drycleaneratlas.com/texas/garland/,https://drycleaneratlas.com/stats/
+175,Huntington,NY,New York,14,https://drycleaneratlas.com/new-york/huntington/,https://drycleaneratlas.com/stats/
+176,Irving,TX,Texas,14,https://drycleaneratlas.com/texas/irving/,https://drycleaneratlas.com/stats/
+177,Madison,WI,Wisconsin,14,https://drycleaneratlas.com/wisconsin/madison/,https://drycleaneratlas.com/stats/
+178,Manassas,VA,Virginia,14,https://drycleaneratlas.com/virginia/manassas/,https://drycleaneratlas.com/stats/
+179,Odessa,TX,Texas,14,https://drycleaneratlas.com/texas/odessa/,https://drycleaneratlas.com/stats/
+180,Pensacola,FL,Florida,14,https://drycleaneratlas.com/florida/pensacola/,https://drycleaneratlas.com/stats/
+181,Vancouver,WA,Washington,14,https://drycleaneratlas.com/washington/vancouver/,https://drycleaneratlas.com/stats/
+182,Woodland Hills,CA,California,14,https://drycleaneratlas.com/california/woodland-hills/,https://drycleaneratlas.com/stats/
+183,Akron,OH,Ohio,13,https://drycleaneratlas.com/ohio/akron/,https://drycleaneratlas.com/stats/
+184,Chesapeake,VA,Virginia,13,https://drycleaneratlas.com/virginia/chesapeake/,https://drycleaneratlas.com/stats/
+185,Chula Vista,CA,California,13,https://drycleaneratlas.com/california/chula-vista/,https://drycleaneratlas.com/stats/
+186,Clearwater,FL,Florida,13,https://drycleaneratlas.com/florida/clearwater/,https://drycleaneratlas.com/stats/
+187,Davie,FL,Florida,13,https://drycleaneratlas.com/florida/davie/,https://drycleaneratlas.com/stats/
+188,Doral,FL,Florida,13,https://drycleaneratlas.com/florida/doral/,https://drycleaneratlas.com/stats/
+189,Fountain Valley,CA,California,13,https://drycleaneratlas.com/california/fountain-valley/,https://drycleaneratlas.com/stats/
+190,Humble,TX,Texas,13,https://drycleaneratlas.com/texas/humble/,https://drycleaneratlas.com/stats/
+191,Kissimmee,FL,Florida,13,https://drycleaneratlas.com/florida/kissimmee/,https://drycleaneratlas.com/stats/
+192,Lancaster,PA,Pennsylvania,13,https://drycleaneratlas.com/pennsylvania/lancaster/,https://drycleaneratlas.com/stats/
+193,Palo Alto,CA,California,13,https://drycleaneratlas.com/california/palo-alto/,https://drycleaneratlas.com/stats/
+194,Redondo Beach,CA,California,13,https://drycleaneratlas.com/california/redondo-beach/,https://drycleaneratlas.com/stats/
+195,Roseville,CA,California,13,https://drycleaneratlas.com/california/roseville/,https://drycleaneratlas.com/stats/
+196,Springfield,MO,Missouri,13,https://drycleaneratlas.com/missouri/springfield/,https://drycleaneratlas.com/stats/
+197,Woodbridge,VA,Virginia,13,https://drycleaneratlas.com/virginia/woodbridge/,https://drycleaneratlas.com/stats/
+198,Youngstown,OH,Ohio,13,https://drycleaneratlas.com/ohio/youngstown/,https://drycleaneratlas.com/stats/
+199,Astoria,NY,New York,12,https://drycleaneratlas.com/new-york/astoria/,https://drycleaneratlas.com/stats/
+200,Brentwood,TN,Tennessee,12,https://drycleaneratlas.com/tennessee/brentwood/,https://drycleaneratlas.com/stats/
+201,Charleston,SC,South Carolina,12,https://drycleaneratlas.com/south-carolina/charleston/,https://drycleaneratlas.com/stats/
+202,Conroe,TX,Texas,12,https://drycleaneratlas.com/texas/conroe/,https://drycleaneratlas.com/stats/
+203,Cranston,RI,Rhode Island,12,https://drycleaneratlas.com/rhode-island/cranston/,https://drycleaneratlas.com/stats/
+204,Des Moines,IA,Iowa,12,https://drycleaneratlas.com/iowa/des-moines/,https://drycleaneratlas.com/stats/
+205,Edmond,OK,Oklahoma,12,https://drycleaneratlas.com/oklahoma/edmond/,https://drycleaneratlas.com/stats/
+206,Falls Church,VA,Virginia,12,https://drycleaneratlas.com/virginia/falls-church/,https://drycleaneratlas.com/stats/
+207,Flower Mound,TX,Texas,12,https://drycleaneratlas.com/texas/flower-mound/,https://drycleaneratlas.com/stats/
+208,Glendale,AZ,Arizona,12,https://drycleaneratlas.com/arizona/glendale/,https://drycleaneratlas.com/stats/
+209,Jackson,MS,Mississippi,12,https://drycleaneratlas.com/mississippi/jackson/,https://drycleaneratlas.com/stats/
+210,Jamaica,NY,New York,12,https://drycleaneratlas.com/new-york/jamaica/,https://drycleaneratlas.com/stats/
+211,Manhattan Beach,CA,California,12,https://drycleaneratlas.com/california/manhattan-beach/,https://drycleaneratlas.com/stats/
+212,Mansfield,TX,Texas,12,https://drycleaneratlas.com/texas/mansfield/,https://drycleaneratlas.com/stats/
+213,Mission Viejo,CA,California,12,https://drycleaneratlas.com/california/mission-viejo/,https://drycleaneratlas.com/stats/
+214,Murfreesboro,TN,Tennessee,12,https://drycleaneratlas.com/tennessee/murfreesboro/,https://drycleaneratlas.com/stats/
+215,North Little Rock,AR,Arkansas,12,https://drycleaneratlas.com/arkansas/north-little-rock/,https://drycleaneratlas.com/stats/
+216,Sherman Oaks,CA,California,12,https://drycleaneratlas.com/california/sherman-oaks/,https://drycleaneratlas.com/stats/
+217,Toledo,OH,Ohio,12,https://drycleaneratlas.com/ohio/toledo/,https://drycleaneratlas.com/stats/
+218,Tomball,TX,Texas,12,https://drycleaneratlas.com/texas/tomball/,https://drycleaneratlas.com/stats/
+219,Tustin,CA,California,12,https://drycleaneratlas.com/california/tustin/,https://drycleaneratlas.com/stats/
+220,Winston Salem,NC,North Carolina,12,https://drycleaneratlas.com/north-carolina/winston-salem/,https://drycleaneratlas.com/stats/
+221,Allen,TX,Texas,11,https://drycleaneratlas.com/texas/allen/,https://drycleaneratlas.com/stats/
+222,Beaumont,TX,Texas,11,https://drycleaneratlas.com/texas/beaumont/,https://drycleaneratlas.com/stats/
+223,Berkeley,CA,California,11,https://drycleaneratlas.com/california/berkeley/,https://drycleaneratlas.com/stats/
+224,Boulder,CO,Colorado,11,https://drycleaneratlas.com/colorado/boulder/,https://drycleaneratlas.com/stats/
+225,Cambridge,MA,Massachusetts,11,https://drycleaneratlas.com/massachusetts/cambridge/,https://drycleaneratlas.com/stats/
+226,Cedar Park,TX,Texas,11,https://drycleaneratlas.com/texas/cedar-park/,https://drycleaneratlas.com/stats/
+227,Durham,NC,North Carolina,11,https://drycleaneratlas.com/north-carolina/durham/,https://drycleaneratlas.com/stats/
+228,Elk Grove,CA,California,11,https://drycleaneratlas.com/california/elk-grove/,https://drycleaneratlas.com/stats/
+229,Florence,SC,South Carolina,11,https://drycleaneratlas.com/south-carolina/florence/,https://drycleaneratlas.com/stats/
+230,Fort Mill,SC,South Carolina,11,https://drycleaneratlas.com/south-carolina/fort-mill/,https://drycleaneratlas.com/stats/
+231,Garden Grove,CA,California,11,https://drycleaneratlas.com/california/garden-grove/,https://drycleaneratlas.com/stats/
+232,Hollywood,FL,Florida,11,https://drycleaneratlas.com/florida/hollywood/,https://drycleaneratlas.com/stats/
+233,Huntersville,NC,North Carolina,11,https://drycleaneratlas.com/north-carolina/huntersville/,https://drycleaneratlas.com/stats/
+234,Huntsville,AL,Alabama,11,https://drycleaneratlas.com/alabama/huntsville/,https://drycleaneratlas.com/stats/
+235,Lakewood,CO,Colorado,11,https://drycleaneratlas.com/colorado/lakewood/,https://drycleaneratlas.com/stats/
+236,Lewisville,TX,Texas,11,https://drycleaneratlas.com/texas/lewisville/,https://drycleaneratlas.com/stats/
+237,Long Island City,NY,New York,11,https://drycleaneratlas.com/new-york/long-island-city/,https://drycleaneratlas.com/stats/
+238,Longview,TX,Texas,11,https://drycleaneratlas.com/texas/longview/,https://drycleaneratlas.com/stats/
+239,Melbourne,FL,Florida,11,https://drycleaneratlas.com/florida/melbourne/,https://drycleaneratlas.com/stats/
+240,Midland,TX,Texas,11,https://drycleaneratlas.com/texas/midland/,https://drycleaneratlas.com/stats/
+241,New Haven,CT,Connecticut,11,https://drycleaneratlas.com/connecticut/new-haven/,https://drycleaneratlas.com/stats/
+242,Newport Beach,CA,California,11,https://drycleaneratlas.com/california/newport-beach/,https://drycleaneratlas.com/stats/
+243,Northbrook,IL,Illinois,11,https://drycleaneratlas.com/illinois/northbrook/,https://drycleaneratlas.com/stats/
+244,Parker,CO,Colorado,11,https://drycleaneratlas.com/colorado/parker/,https://drycleaneratlas.com/stats/
+245,Pompano Beach,FL,Florida,11,https://drycleaneratlas.com/florida/pompano-beach/,https://drycleaneratlas.com/stats/
+246,Redwood City,CA,California,11,https://drycleaneratlas.com/california/redwood-city/,https://drycleaneratlas.com/stats/
+247,Richardson,TX,Texas,11,https://drycleaneratlas.com/texas/richardson/,https://drycleaneratlas.com/stats/
+248,San Angelo,TX,Texas,11,https://drycleaneratlas.com/texas/san-angelo/,https://drycleaneratlas.com/stats/
+249,San Leandro,CA,California,11,https://drycleaneratlas.com/california/san-leandro/,https://drycleaneratlas.com/stats/
+250,Santa Clarita,CA,California,11,https://drycleaneratlas.com/california/santa-clarita/,https://drycleaneratlas.com/stats/

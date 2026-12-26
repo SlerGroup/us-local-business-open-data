@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,1983,https://cardealershipatlas.com/texas/houston/,https://cardealershipatlas.com/stats/
+2,Orlando,FL,Florida,950,https://cardealershipatlas.com/florida/orlando/,https://cardealershipatlas.com/stats/
+3,San Antonio,TX,Texas,913,https://cardealershipatlas.com/texas/san-antonio/,https://cardealershipatlas.com/stats/
+4,Miami,FL,Florida,911,https://cardealershipatlas.com/florida/miami/,https://cardealershipatlas.com/stats/
+5,Dallas,TX,Texas,879,https://cardealershipatlas.com/texas/dallas/,https://cardealershipatlas.com/stats/
+6,Phoenix,AZ,Arizona,722,https://cardealershipatlas.com/arizona/phoenix/,https://cardealershipatlas.com/stats/
+7,Tampa,FL,Florida,664,https://cardealershipatlas.com/florida/tampa/,https://cardealershipatlas.com/stats/
+8,Jacksonville,FL,Florida,608,https://cardealershipatlas.com/florida/jacksonville/,https://cardealershipatlas.com/stats/
+9,Los Angeles,CA,California,555,https://cardealershipatlas.com/california/los-angeles/,https://cardealershipatlas.com/stats/
+10,Sacramento,CA,California,515,https://cardealershipatlas.com/california/sacramento/,https://cardealershipatlas.com/stats/
+11,Las Vegas,NV,Nevada,508,https://cardealershipatlas.com/nevada/las-vegas/,https://cardealershipatlas.com/stats/
+12,Columbus,OH,Ohio,501,https://cardealershipatlas.com/ohio/columbus/,https://cardealershipatlas.com/stats/
+13,Indianapolis,IN,Indiana,485,https://cardealershipatlas.com/indiana/indianapolis/,https://cardealershipatlas.com/stats/
+14,Marietta,GA,Georgia,468,https://cardealershipatlas.com/georgia/marietta/,https://cardealershipatlas.com/stats/
+15,El Paso,TX,Texas,452,https://cardealershipatlas.com/texas/el-paso/,https://cardealershipatlas.com/stats/
+16,Austin,TX,Texas,449,https://cardealershipatlas.com/texas/austin/,https://cardealershipatlas.com/stats/
+17,San Diego,CA,California,437,https://cardealershipatlas.com/california/san-diego/,https://cardealershipatlas.com/stats/
+18,Fort Worth,TX,Texas,434,https://cardealershipatlas.com/texas/fort-worth/,https://cardealershipatlas.com/stats/
+19,Oklahoma City,OK,Oklahoma,420,https://cardealershipatlas.com/oklahoma/oklahoma-city/,https://cardealershipatlas.com/stats/
+20,Portland,OR,Oregon,407,https://cardealershipatlas.com/oregon/portland/,https://cardealershipatlas.com/stats/
+21,Chicago,IL,Illinois,367,https://cardealershipatlas.com/illinois/chicago/,https://cardealershipatlas.com/stats/
+22,Charlotte,NC,North Carolina,349,https://cardealershipatlas.com/north-carolina/charlotte/,https://cardealershipatlas.com/stats/
+23,New York,NY,New York,330,https://cardealershipatlas.com/new-york/new-york/,https://cardealershipatlas.com/stats/
+24,Tulsa,OK,Oklahoma,324,https://cardealershipatlas.com/oklahoma/tulsa/,https://cardealershipatlas.com/stats/
+25,Denver,CO,Colorado,318,https://cardealershipatlas.com/colorado/denver/,https://cardealershipatlas.com/stats/
+26,Albuquerque,NM,New Mexico,309,https://cardealershipatlas.com/new-mexico/albuquerque/,https://cardealershipatlas.com/stats/
+27,Hollywood,FL,Florida,307,https://cardealershipatlas.com/florida/hollywood/,https://cardealershipatlas.com/stats/
+28,Nashville,TN,Tennessee,301,https://cardealershipatlas.com/tennessee/nashville/,https://cardealershipatlas.com/stats/
+29,Detroit,MI,Michigan,295,https://cardealershipatlas.com/michigan/detroit/,https://cardealershipatlas.com/stats/
+30,Arlington,TX,Texas,292,https://cardealershipatlas.com/texas/arlington/,https://cardealershipatlas.com/stats/
+31,Kansas City,MO,Missouri,290,https://cardealershipatlas.com/missouri/kansas-city/,https://cardealershipatlas.com/stats/
+32,Memphis,TN,Tennessee,283,https://cardealershipatlas.com/tennessee/memphis/,https://cardealershipatlas.com/stats/
+33,Cleveland,OH,Ohio,278,https://cardealershipatlas.com/ohio/cleveland/,https://cardealershipatlas.com/stats/
+34,Philadelphia,PA,Pennsylvania,273,https://cardealershipatlas.com/pennsylvania/philadelphia/,https://cardealershipatlas.com/stats/
+35,Louisville,KY,Kentucky,269,https://cardealershipatlas.com/kentucky/louisville/,https://cardealershipatlas.com/stats/
+36,Fort Myers,FL,Florida,243,https://cardealershipatlas.com/florida/fort-myers/,https://cardealershipatlas.com/stats/
+37,Wichita,KS,Kansas,242,https://cardealershipatlas.com/kansas/wichita/,https://cardealershipatlas.com/stats/
+38,Atlanta,GA,Georgia,241,https://cardealershipatlas.com/georgia/atlanta/,https://cardealershipatlas.com/stats/
+39,Tucson,AZ,Arizona,240,https://cardealershipatlas.com/arizona/tucson/,https://cardealershipatlas.com/stats/
+40,Raleigh,NC,North Carolina,224,https://cardealershipatlas.com/north-carolina/raleigh/,https://cardealershipatlas.com/stats/
+41,Cincinnati,OH,Ohio,223,https://cardealershipatlas.com/ohio/cincinnati/,https://cardealershipatlas.com/stats/
+42,Baton Rouge,LA,Louisiana,222,https://cardealershipatlas.com/louisiana/baton-rouge/,https://cardealershipatlas.com/stats/
+43,Omaha,NE,Nebraska,221,https://cardealershipatlas.com/nebraska/omaha/,https://cardealershipatlas.com/stats/
+44,Knoxville,TN,Tennessee,220,https://cardealershipatlas.com/tennessee/knoxville/,https://cardealershipatlas.com/stats/
+45,Mesa,AZ,Arizona,219,https://cardealershipatlas.com/arizona/mesa/,https://cardealershipatlas.com/stats/
+46,Pompano Beach,FL,Florida,216,https://cardealershipatlas.com/florida/pompano-beach/,https://cardealershipatlas.com/stats/
+47,Greensboro,NC,North Carolina,209,https://cardealershipatlas.com/north-carolina/greensboro/,https://cardealershipatlas.com/stats/
+48,Fredericksburg,VA,Virginia,208,https://cardealershipatlas.com/virginia/fredericksburg/,https://cardealershipatlas.com/stats/
+49,Richmond,VA,Virginia,208,https://cardealershipatlas.com/virginia/richmond/,https://cardealershipatlas.com/stats/
+50,Brooklyn,NY,New York,204,https://cardealershipatlas.com/new-york/brooklyn/,https://cardealershipatlas.com/stats/
+51,Fort Wayne,IN,Indiana,194,https://cardealershipatlas.com/indiana/fort-wayne/,https://cardealershipatlas.com/stats/
+52,Fresno,CA,California,192,https://cardealershipatlas.com/california/fresno/,https://cardealershipatlas.com/stats/
+53,St Louis,MO,Missouri,191,https://cardealershipatlas.com/missouri/st-louis/,https://cardealershipatlas.com/stats/
+54,Garland,TX,Texas,189,https://cardealershipatlas.com/texas/garland/,https://cardealershipatlas.com/stats/
+55,West Palm Beach,FL,Florida,189,https://cardealershipatlas.com/florida/west-palm-beach/,https://cardealershipatlas.com/stats/
+56,San Jose,CA,California,188,https://cardealershipatlas.com/california/san-jose/,https://cardealershipatlas.com/stats/
+57,Riverside,CA,California,187,https://cardealershipatlas.com/california/riverside/,https://cardealershipatlas.com/stats/
+58,Baltimore,MD,Maryland,185,https://cardealershipatlas.com/maryland/baltimore/,https://cardealershipatlas.com/stats/
+59,Milwaukee,WI,Wisconsin,185,https://cardealershipatlas.com/wisconsin/milwaukee/,https://cardealershipatlas.com/stats/
+60,Springfield,MO,Missouri,182,https://cardealershipatlas.com/missouri/springfield/,https://cardealershipatlas.com/stats/
+61,Lubbock,TX,Texas,177,https://cardealershipatlas.com/texas/lubbock/,https://cardealershipatlas.com/stats/
+62,Rochester,NY,New York,177,https://cardealershipatlas.com/new-york/rochester/,https://cardealershipatlas.com/stats/
+63,Scottsdale,AZ,Arizona,176,https://cardealershipatlas.com/arizona/scottsdale/,https://cardealershipatlas.com/stats/
+64,Amarillo,TX,Texas,174,https://cardealershipatlas.com/texas/amarillo/,https://cardealershipatlas.com/stats/
+65,Fort Lauderdale,FL,Florida,174,https://cardealershipatlas.com/florida/fort-lauderdale/,https://cardealershipatlas.com/stats/
+66,Colorado Springs,CO,Colorado,172,https://cardealershipatlas.com/colorado/colorado-springs/,https://cardealershipatlas.com/stats/
+67,Birmingham,AL,Alabama,169,https://cardealershipatlas.com/alabama/birmingham/,https://cardealershipatlas.com/stats/
+68,Mobile,AL,Alabama,169,https://cardealershipatlas.com/alabama/mobile/,https://cardealershipatlas.com/stats/
+69,Sarasota,FL,Florida,169,https://cardealershipatlas.com/florida/sarasota/,https://cardealershipatlas.com/stats/
+70,Greenville,SC,South Carolina,167,https://cardealershipatlas.com/south-carolina/greenville/,https://cardealershipatlas.com/stats/
+71,Laredo,TX,Texas,167,https://cardealershipatlas.com/texas/laredo/,https://cardealershipatlas.com/stats/
+72,Tacoma,WA,Washington,166,https://cardealershipatlas.com/washington/tacoma/,https://cardealershipatlas.com/stats/
+73,Virginia Beach,VA,Virginia,160,https://cardealershipatlas.com/virginia/virginia-beach/,https://cardealershipatlas.com/stats/
+74,Akron,OH,Ohio,158,https://cardealershipatlas.com/ohio/akron/,https://cardealershipatlas.com/stats/
+75,Brownsville,TX,Texas,150,https://cardealershipatlas.com/texas/brownsville/,https://cardealershipatlas.com/stats/
+76,Columbia,SC,South Carolina,148,https://cardealershipatlas.com/south-carolina/columbia/,https://cardealershipatlas.com/stats/
+77,Costa Mesa,CA,California,147,https://cardealershipatlas.com/california/costa-mesa/,https://cardealershipatlas.com/stats/
+78,Corpus Christi,TX,Texas,146,https://cardealershipatlas.com/texas/corpus-christi/,https://cardealershipatlas.com/stats/
+79,Hialeah,FL,Florida,145,https://cardealershipatlas.com/florida/hialeah/,https://cardealershipatlas.com/stats/
+80,McAllen,TX,Texas,145,https://cardealershipatlas.com/texas/mcallen/,https://cardealershipatlas.com/stats/
+81,Salt Lake City,UT,Utah,144,https://cardealershipatlas.com/utah/salt-lake-city/,https://cardealershipatlas.com/stats/
+82,Bakersfield,CA,California,143,https://cardealershipatlas.com/california/bakersfield/,https://cardealershipatlas.com/stats/
+83,Pensacola,FL,Florida,143,https://cardealershipatlas.com/florida/pensacola/,https://cardealershipatlas.com/stats/
+84,Lincoln,NE,Nebraska,142,https://cardealershipatlas.com/nebraska/lincoln/,https://cardealershipatlas.com/stats/
+85,Ocala,FL,Florida,141,https://cardealershipatlas.com/florida/ocala/,https://cardealershipatlas.com/stats/
+86,Little Rock,AR,Arkansas,139,https://cardealershipatlas.com/arkansas/little-rock/,https://cardealershipatlas.com/stats/
+87,Macon,GA,Georgia,136,https://cardealershipatlas.com/georgia/macon/,https://cardealershipatlas.com/stats/
+88,Modesto,CA,California,134,https://cardealershipatlas.com/california/modesto/,https://cardealershipatlas.com/stats/
+89,Seattle,WA,Washington,133,https://cardealershipatlas.com/washington/seattle/,https://cardealershipatlas.com/stats/
+90,Augusta,GA,Georgia,132,https://cardealershipatlas.com/georgia/augusta/,https://cardealershipatlas.com/stats/
+91,Grand Prairie,TX,Texas,132,https://cardealershipatlas.com/texas/grand-prairie/,https://cardealershipatlas.com/stats/
+92,Lakeland,FL,Florida,131,https://cardealershipatlas.com/florida/lakeland/,https://cardealershipatlas.com/stats/
+93,Kissimmee,FL,Florida,130,https://cardealershipatlas.com/florida/kissimmee/,https://cardealershipatlas.com/stats/
+94,Montgomery,AL,Alabama,130,https://cardealershipatlas.com/alabama/montgomery/,https://cardealershipatlas.com/stats/
+95,Pittsburgh,PA,Pennsylvania,130,https://cardealershipatlas.com/pennsylvania/pittsburgh/,https://cardealershipatlas.com/stats/
+96,Lafayette,LA,Louisiana,129,https://cardealershipatlas.com/louisiana/lafayette/,https://cardealershipatlas.com/stats/
+97,Lawrenceville,GA,Georgia,129,https://cardealershipatlas.com/georgia/lawrenceville/,https://cardealershipatlas.com/stats/
+98,Dayton,OH,Ohio,128,https://cardealershipatlas.com/ohio/dayton/,https://cardealershipatlas.com/stats/
+99,Des Moines,IA,Iowa,128,https://cardealershipatlas.com/iowa/des-moines/,https://cardealershipatlas.com/stats/
+100,Tallahassee,FL,Florida,128,https://cardealershipatlas.com/florida/tallahassee/,https://cardealershipatlas.com/stats/
+101,Boise,ID,Idaho,126,https://cardealershipatlas.com/idaho/boise/,https://cardealershipatlas.com/stats/
+102,Toledo,OH,Ohio,126,https://cardealershipatlas.com/ohio/toledo/,https://cardealershipatlas.com/stats/
+103,Chattanooga,TN,Tennessee,124,https://cardealershipatlas.com/tennessee/chattanooga/,https://cardealershipatlas.com/stats/
+104,Wilmington,NC,North Carolina,124,https://cardealershipatlas.com/north-carolina/wilmington/,https://cardealershipatlas.com/stats/
+105,Englewood,CO,Colorado,122,https://cardealershipatlas.com/colorado/englewood/,https://cardealershipatlas.com/stats/
+106,Fayetteville,NC,North Carolina,121,https://cardealershipatlas.com/north-carolina/fayetteville/,https://cardealershipatlas.com/stats/
+107,Bradenton,FL,Florida,120,https://cardealershipatlas.com/florida/bradenton/,https://cardealershipatlas.com/stats/
+108,Van Nuys,CA,California,119,https://cardealershipatlas.com/california/van-nuys/,https://cardealershipatlas.com/stats/
+109,Gainesville,GA,Georgia,118,https://cardealershipatlas.com/georgia/gainesville/,https://cardealershipatlas.com/stats/
+110,Clearwater,FL,Florida,117,https://cardealershipatlas.com/florida/clearwater/,https://cardealershipatlas.com/stats/
+111,Huntsville,AL,Alabama,117,https://cardealershipatlas.com/alabama/huntsville/,https://cardealershipatlas.com/stats/
+112,San Bernardino,CA,California,117,https://cardealershipatlas.com/california/san-bernardino/,https://cardealershipatlas.com/stats/
+113,Reno,NV,Nevada,116,https://cardealershipatlas.com/nevada/reno/,https://cardealershipatlas.com/stats/
+114,Youngstown,OH,Ohio,116,https://cardealershipatlas.com/ohio/youngstown/,https://cardealershipatlas.com/stats/
+115,Buffalo,NY,New York,115,https://cardealershipatlas.com/new-york/buffalo/,https://cardealershipatlas.com/stats/
+116,Durham,NC,North Carolina,115,https://cardealershipatlas.com/north-carolina/durham/,https://cardealershipatlas.com/stats/
+117,Newark,NJ,New Jersey,115,https://cardealershipatlas.com/new-jersey/newark/,https://cardealershipatlas.com/stats/
+118,Irving,TX,Texas,114,https://cardealershipatlas.com/texas/irving/,https://cardealershipatlas.com/stats/
+119,Bronx,NY,New York,113,https://cardealershipatlas.com/new-york/bronx/,https://cardealershipatlas.com/stats/
+120,Lansing,MI,Michigan,112,https://cardealershipatlas.com/michigan/lansing/,https://cardealershipatlas.com/stats/
+121,Worcester,MA,Massachusetts,111,https://cardealershipatlas.com/massachusetts/worcester/,https://cardealershipatlas.com/stats/
+122,Salem,OR,Oregon,110,https://cardealershipatlas.com/oregon/salem/,https://cardealershipatlas.com/stats/
+123,Waco,TX,Texas,110,https://cardealershipatlas.com/texas/waco/,https://cardealershipatlas.com/stats/
+124,Winston-Salem,NC,North Carolina,110,https://cardealershipatlas.com/north-carolina/winston-salem/,https://cardealershipatlas.com/stats/
+125,Norcross,GA,Georgia,109,https://cardealershipatlas.com/georgia/norcross/,https://cardealershipatlas.com/stats/
+126,Honolulu,HI,Hawaii,107,https://cardealershipatlas.com/hawaii/honolulu/,https://cardealershipatlas.com/stats/
+127,Lexington,KY,Kentucky,107,https://cardealershipatlas.com/kentucky/lexington/,https://cardealershipatlas.com/stats/
+128,Roswell,GA,Georgia,107,https://cardealershipatlas.com/georgia/roswell/,https://cardealershipatlas.com/stats/
+129,Sioux Falls,SD,South Dakota,107,https://cardealershipatlas.com/south-dakota/sioux-falls/,https://cardealershipatlas.com/stats/
+130,Tyler,TX,Texas,107,https://cardealershipatlas.com/texas/tyler/,https://cardealershipatlas.com/stats/
+131,North Little Rock,AR,Arkansas,106,https://cardealershipatlas.com/arkansas/north-little-rock/,https://cardealershipatlas.com/stats/
+132,Plano,TX,Texas,106,https://cardealershipatlas.com/texas/plano/,https://cardealershipatlas.com/stats/
+133,Savannah,GA,Georgia,106,https://cardealershipatlas.com/georgia/savannah/,https://cardealershipatlas.com/stats/
+134,Tempe,AZ,Arizona,104,https://cardealershipatlas.com/arizona/tempe/,https://cardealershipatlas.com/stats/
+135,Santa Ana,CA,California,103,https://cardealershipatlas.com/california/santa-ana/,https://cardealershipatlas.com/stats/
+136,Fremont,CA,California,102,https://cardealershipatlas.com/california/fremont/,https://cardealershipatlas.com/stats/
+137,Kansas City,KS,Kansas,102,https://cardealershipatlas.com/kansas/kansas-city/,https://cardealershipatlas.com/stats/
+138,Lewisville,TX,Texas,102,https://cardealershipatlas.com/texas/lewisville/,https://cardealershipatlas.com/stats/
+139,Melbourne,FL,Florida,102,https://cardealershipatlas.com/florida/melbourne/,https://cardealershipatlas.com/stats/
+140,Ontario,CA,California,102,https://cardealershipatlas.com/california/ontario/,https://cardealershipatlas.com/stats/
+141,Spokane,WA,Washington,101,https://cardealershipatlas.com/washington/spokane/,https://cardealershipatlas.com/stats/
+142,Daytona Beach,FL,Florida,99,https://cardealershipatlas.com/florida/daytona-beach/,https://cardealershipatlas.com/stats/
+143,Fort Smith,AR,Arkansas,99,https://cardealershipatlas.com/arkansas/fort-smith/,https://cardealershipatlas.com/stats/
+144,Grand Rapids,MI,Michigan,99,https://cardealershipatlas.com/michigan/grand-rapids/,https://cardealershipatlas.com/stats/
+145,Carrollton,TX,Texas,98,https://cardealershipatlas.com/texas/carrollton/,https://cardealershipatlas.com/stats/
+146,Fort Pierce,FL,Florida,98,https://cardealershipatlas.com/florida/fort-pierce/,https://cardealershipatlas.com/stats/
+147,Naples,FL,Florida,98,https://cardealershipatlas.com/florida/naples/,https://cardealershipatlas.com/stats/
+148,Davie,FL,Florida,97,https://cardealershipatlas.com/florida/davie/,https://cardealershipatlas.com/stats/
+149,Glendale,CA,California,97,https://cardealershipatlas.com/california/glendale/,https://cardealershipatlas.com/stats/
+150,Hayward,CA,California,97,https://cardealershipatlas.com/california/hayward/,https://cardealershipatlas.com/stats/
+151,Murfreesboro,TN,Tennessee,97,https://cardealershipatlas.com/tennessee/murfreesboro/,https://cardealershipatlas.com/stats/
+152,Orem,UT,Utah,97,https://cardealershipatlas.com/utah/orem/,https://cardealershipatlas.com/stats/
+153,York,PA,Pennsylvania,97,https://cardealershipatlas.com/pennsylvania/york/,https://cardealershipatlas.com/stats/
+154,Norfolk,VA,Virginia,96,https://cardealershipatlas.com/virginia/norfolk/,https://cardealershipatlas.com/stats/
+155,Anaheim,CA,California,95,https://cardealershipatlas.com/california/anaheim/,https://cardealershipatlas.com/stats/
+156,Decatur,GA,Georgia,94,https://cardealershipatlas.com/georgia/decatur/,https://cardealershipatlas.com/stats/
+157,Stockton,CA,California,94,https://cardealershipatlas.com/california/stockton/,https://cardealershipatlas.com/stats/
+158,Roanoke,VA,Virginia,92,https://cardealershipatlas.com/virginia/roanoke/,https://cardealershipatlas.com/stats/
+159,Topeka,KS,Kansas,92,https://cardealershipatlas.com/kansas/topeka/,https://cardealershipatlas.com/stats/
+160,Alpharetta,GA,Georgia,91,https://cardealershipatlas.com/georgia/alpharetta/,https://cardealershipatlas.com/stats/
+161,Haltom City,TX,Texas,91,https://cardealershipatlas.com/texas/haltom-city/,https://cardealershipatlas.com/stats/
+162,Orange,CA,California,91,https://cardealershipatlas.com/california/orange/,https://cardealershipatlas.com/stats/
+163,Spartanburg,SC,South Carolina,91,https://cardealershipatlas.com/south-carolina/spartanburg/,https://cardealershipatlas.com/stats/
+164,Billings,MT,Montana,90,https://cardealershipatlas.com/montana/billings/,https://cardealershipatlas.com/stats/
+165,Duluth,GA,Georgia,90,https://cardealershipatlas.com/georgia/duluth/,https://cardealershipatlas.com/stats/
+166,Gainesville,FL,Florida,90,https://cardealershipatlas.com/florida/gainesville/,https://cardealershipatlas.com/stats/
+167,Lafayette,IN,Indiana,90,https://cardealershipatlas.com/indiana/lafayette/,https://cardealershipatlas.com/stats/
+168,Manassas,VA,Virginia,90,https://cardealershipatlas.com/virginia/manassas/,https://cardealershipatlas.com/stats/
+169,Springdale,AR,Arkansas,90,https://cardealershipatlas.com/arkansas/springdale/,https://cardealershipatlas.com/stats/
+170,Syracuse,NY,New York,90,https://cardealershipatlas.com/new-york/syracuse/,https://cardealershipatlas.com/stats/
+171,Shreveport,LA,Louisiana,89,https://cardealershipatlas.com/louisiana/shreveport/,https://cardealershipatlas.com/stats/
+172,Abilene,TX,Texas,88,https://cardealershipatlas.com/texas/abilene/,https://cardealershipatlas.com/stats/
+173,Fontana,CA,California,88,https://cardealershipatlas.com/california/fontana/,https://cardealershipatlas.com/stats/
+174,Lynnwood,WA,Washington,88,https://cardealershipatlas.com/washington/lynnwood/,https://cardealershipatlas.com/stats/
+175,Madison,WI,Wisconsin,88,https://cardealershipatlas.com/wisconsin/madison/,https://cardealershipatlas.com/stats/
+176,Anchorage,AK,Alaska,87,https://cardealershipatlas.com/alaska/anchorage/,https://cardealershipatlas.com/stats/
+177,Hickory,NC,North Carolina,87,https://cardealershipatlas.com/north-carolina/hickory/,https://cardealershipatlas.com/stats/
+178,Irvine,CA,California,87,https://cardealershipatlas.com/california/irvine/,https://cardealershipatlas.com/stats/
+179,Paterson,NJ,New Jersey,87,https://cardealershipatlas.com/new-jersey/paterson/,https://cardealershipatlas.com/stats/
+180,Snellville,GA,Georgia,86,https://cardealershipatlas.com/georgia/snellville/,https://cardealershipatlas.com/stats/
+181,Chantilly,VA,Virginia,85,https://cardealershipatlas.com/virginia/chantilly/,https://cardealershipatlas.com/stats/
+182,Killeen,TX,Texas,84,https://cardealershipatlas.com/texas/killeen/,https://cardealershipatlas.com/stats/
+183,St Petersburg,FL,Florida,84,https://cardealershipatlas.com/florida/st-petersburg/,https://cardealershipatlas.com/stats/
+184,Chesapeake,VA,Virginia,82,https://cardealershipatlas.com/virginia/chesapeake/,https://cardealershipatlas.com/stats/
+185,Conyers,GA,Georgia,82,https://cardealershipatlas.com/georgia/conyers/,https://cardealershipatlas.com/stats/
+186,Elkhart,IN,Indiana,82,https://cardealershipatlas.com/indiana/elkhart/,https://cardealershipatlas.com/stats/
+187,Fayetteville,GA,Georgia,82,https://cardealershipatlas.com/georgia/fayetteville/,https://cardealershipatlas.com/stats/
+188,Joplin,MO,Missouri,82,https://cardealershipatlas.com/missouri/joplin/,https://cardealershipatlas.com/stats/
+189,Metairie,LA,Louisiana,82,https://cardealershipatlas.com/louisiana/metairie/,https://cardealershipatlas.com/stats/
+190,Allentown,PA,Pennsylvania,81,https://cardealershipatlas.com/pennsylvania/allentown/,https://cardealershipatlas.com/stats/
+191,Conroe,TX,Texas,81,https://cardealershipatlas.com/texas/conroe/,https://cardealershipatlas.com/stats/
+192,Nampa,ID,Idaho,81,https://cardealershipatlas.com/idaho/nampa/,https://cardealershipatlas.com/stats/
+193,Evansville,IN,Indiana,80,https://cardealershipatlas.com/indiana/evansville/,https://cardealershipatlas.com/stats/
+194,Harrisburg,PA,Pennsylvania,80,https://cardealershipatlas.com/pennsylvania/harrisburg/,https://cardealershipatlas.com/stats/
+195,Jackson,MS,Mississippi,80,https://cardealershipatlas.com/mississippi/jackson/,https://cardealershipatlas.com/stats/
+196,Lakewood,NJ,New Jersey,80,https://cardealershipatlas.com/new-jersey/lakewood/,https://cardealershipatlas.com/stats/
+197,Longview,TX,Texas,80,https://cardealershipatlas.com/texas/longview/,https://cardealershipatlas.com/stats/
+198,Albany,GA,Georgia,79,https://cardealershipatlas.com/georgia/albany/,https://cardealershipatlas.com/stats/
+199,Longwood,FL,Florida,79,https://cardealershipatlas.com/florida/longwood/,https://cardealershipatlas.com/stats/
+200,Corona,CA,California,78,https://cardealershipatlas.com/california/corona/,https://cardealershipatlas.com/stats/
+201,Escondido,CA,California,78,https://cardealershipatlas.com/california/escondido/,https://cardealershipatlas.com/stats/
+202,Jonesboro,GA,Georgia,78,https://cardealershipatlas.com/georgia/jonesboro/,https://cardealershipatlas.com/stats/
+203,Mission,TX,Texas,78,https://cardealershipatlas.com/texas/mission/,https://cardealershipatlas.com/stats/
+204,Rock Hill,SC,South Carolina,78,https://cardealershipatlas.com/south-carolina/rock-hill/,https://cardealershipatlas.com/stats/
+205,North Charleston,SC,South Carolina,77,https://cardealershipatlas.com/south-carolina/north-charleston/,https://cardealershipatlas.com/stats/
+206,Spring,TX,Texas,77,https://cardealershipatlas.com/texas/spring/,https://cardealershipatlas.com/stats/
+207,Anderson,SC,South Carolina,76,https://cardealershipatlas.com/south-carolina/anderson/,https://cardealershipatlas.com/stats/
+208,Bowling Green,KY,Kentucky,76,https://cardealershipatlas.com/kentucky/bowling-green/,https://cardealershipatlas.com/stats/
+209,Springfield,IL,Illinois,76,https://cardealershipatlas.com/illinois/springfield/,https://cardealershipatlas.com/stats/
+210,Aurora,CO,Colorado,75,https://cardealershipatlas.com/colorado/aurora/,https://cardealershipatlas.com/stats/
+211,Jonesboro,AR,Arkansas,75,https://cardealershipatlas.com/arkansas/jonesboro/,https://cardealershipatlas.com/stats/
+212,Largo,FL,Florida,75,https://cardealershipatlas.com/florida/largo/,https://cardealershipatlas.com/stats/
+213,Myrtle Beach,SC,South Carolina,75,https://cardealershipatlas.com/south-carolina/myrtle-beach/,https://cardealershipatlas.com/stats/
+214,Cumming,GA,Georgia,74,https://cardealershipatlas.com/georgia/cumming/,https://cardealershipatlas.com/stats/
+215,Pharr,TX,Texas,74,https://cardealershipatlas.com/texas/pharr/,https://cardealershipatlas.com/stats/
+216,Pinellas Park,FL,Florida,74,https://cardealershipatlas.com/florida/pinellas-park/,https://cardealershipatlas.com/stats/
+217,Greenville,NC,North Carolina,73,https://cardealershipatlas.com/north-carolina/greenville/,https://cardealershipatlas.com/stats/
+218,Lakewood,CO,Colorado,73,https://cardealershipatlas.com/colorado/lakewood/,https://cardealershipatlas.com/stats/
+219,Murray,UT,Utah,73,https://cardealershipatlas.com/utah/murray/,https://cardealershipatlas.com/stats/
+220,Peachtree Corners,GA,Georgia,73,https://cardealershipatlas.com/georgia/peachtree-corners/,https://cardealershipatlas.com/stats/
+221,Puyallup,WA,Washington,73,https://cardealershipatlas.com/washington/puyallup/,https://cardealershipatlas.com/stats/
+222,Buford,GA,Georgia,72,https://cardealershipatlas.com/georgia/buford/,https://cardealershipatlas.com/stats/
+223,Chandler,AZ,Arizona,72,https://cardealershipatlas.com/arizona/chandler/,https://cardealershipatlas.com/stats/
+224,Concord,NC,North Carolina,72,https://cardealershipatlas.com/north-carolina/concord/,https://cardealershipatlas.com/stats/
+225,Eugene,OR,Oregon,72,https://cardealershipatlas.com/oregon/eugene/,https://cardealershipatlas.com/stats/
+226,Idaho Falls,ID,Idaho,72,https://cardealershipatlas.com/idaho/idaho-falls/,https://cardealershipatlas.com/stats/
+227,Rockford,IL,Illinois,72,https://cardealershipatlas.com/illinois/rockford/,https://cardealershipatlas.com/stats/
+228,Sanford,FL,Florida,72,https://cardealershipatlas.com/florida/sanford/,https://cardealershipatlas.com/stats/
+229,Burlington,NC,North Carolina,71,https://cardealershipatlas.com/north-carolina/burlington/,https://cardealershipatlas.com/stats/
+230,Long Beach,CA,California,71,https://cardealershipatlas.com/california/long-beach/,https://cardealershipatlas.com/stats/
+231,Roseville,CA,California,71,https://cardealershipatlas.com/california/roseville/,https://cardealershipatlas.com/stats/
+232,Wichita Falls,TX,Texas,71,https://cardealershipatlas.com/texas/wichita-falls/,https://cardealershipatlas.com/stats/
+233,Winchester,VA,Virginia,71,https://cardealershipatlas.com/virginia/winchester/,https://cardealershipatlas.com/stats/
+234,Doral,FL,Florida,70,https://cardealershipatlas.com/florida/doral/,https://cardealershipatlas.com/stats/
+235,Katy,TX,Texas,70,https://cardealershipatlas.com/texas/katy/,https://cardealershipatlas.com/stats/
+236,Oakland Park,FL,Florida,70,https://cardealershipatlas.com/florida/oakland-park/,https://cardealershipatlas.com/stats/
+237,Valdosta,GA,Georgia,70,https://cardealershipatlas.com/georgia/valdosta/,https://cardealershipatlas.com/stats/
+238,Canton,OH,Ohio,69,https://cardealershipatlas.com/ohio/canton/,https://cardealershipatlas.com/stats/
+239,Flint,MI,Michigan,69,https://cardealershipatlas.com/michigan/flint/,https://cardealershipatlas.com/stats/
+240,Hattiesburg,MS,Mississippi,69,https://cardealershipatlas.com/mississippi/hattiesburg/,https://cardealershipatlas.com/stats/
+241,Auburn,WA,Washington,68,https://cardealershipatlas.com/washington/auburn/,https://cardealershipatlas.com/stats/
+242,Dothan,AL,Alabama,68,https://cardealershipatlas.com/alabama/dothan/,https://cardealershipatlas.com/stats/
+243,El Cajon,CA,California,68,https://cardealershipatlas.com/california/el-cajon/,https://cardealershipatlas.com/stats/
+244,North Hollywood,CA,California,68,https://cardealershipatlas.com/california/north-hollywood/,https://cardealershipatlas.com/stats/
+245,Opa-Locka,FL,Florida,68,https://cardealershipatlas.com/florida/opa-locka/,https://cardealershipatlas.com/stats/
+246,Rapid City,SD,South Dakota,68,https://cardealershipatlas.com/south-dakota/rapid-city/,https://cardealershipatlas.com/stats/
+247,Saint Louis,MO,Missouri,68,https://cardealershipatlas.com/missouri/saint-louis/,https://cardealershipatlas.com/stats/
+248,Cleveland,TN,Tennessee,67,https://cardealershipatlas.com/tennessee/cleveland/,https://cardealershipatlas.com/stats/
+249,Huntington Beach,CA,California,67,https://cardealershipatlas.com/california/huntington-beach/,https://cardealershipatlas.com/stats/
+250,Johnson City,TN,Tennessee,67,https://cardealershipatlas.com/tennessee/johnson-city/,https://cardealershipatlas.com/stats/

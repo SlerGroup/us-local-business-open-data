@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,483,https://chiropractoratlas.com/texas/houston/,https://chiropractoratlas.com/stats/
+2,New York,NY,New York,471,https://chiropractoratlas.com/new-york/new-york/,https://chiropractoratlas.com/stats/
+3,Los Angeles,CA,California,414,https://chiropractoratlas.com/california/los-angeles/,https://chiropractoratlas.com/stats/
+4,San Diego,CA,California,347,https://chiropractoratlas.com/california/san-diego/,https://chiropractoratlas.com/stats/
+5,Phoenix,AZ,Arizona,317,https://chiropractoratlas.com/arizona/phoenix/,https://chiropractoratlas.com/stats/
+6,Chicago,IL,Illinois,307,https://chiropractoratlas.com/illinois/chicago/,https://chiropractoratlas.com/stats/
+7,Austin,TX,Texas,295,https://chiropractoratlas.com/texas/austin/,https://chiropractoratlas.com/stats/
+8,Portland,OR,Oregon,276,https://chiropractoratlas.com/oregon/portland/,https://chiropractoratlas.com/stats/
+9,Dallas,TX,Texas,271,https://chiropractoratlas.com/texas/dallas/,https://chiropractoratlas.com/stats/
+10,Las Vegas,NV,Nevada,244,https://chiropractoratlas.com/nevada/las-vegas/,https://chiropractoratlas.com/stats/
+11,Orlando,FL,Florida,214,https://chiropractoratlas.com/florida/orlando/,https://chiropractoratlas.com/stats/
+12,Atlanta,GA,Georgia,212,https://chiropractoratlas.com/georgia/atlanta/,https://chiropractoratlas.com/stats/
+13,Tampa,FL,Florida,208,https://chiropractoratlas.com/florida/tampa/,https://chiropractoratlas.com/stats/
+14,Colorado Springs,CO,Colorado,205,https://chiropractoratlas.com/colorado/colorado-springs/,https://chiropractoratlas.com/stats/
+15,Charlotte,NC,North Carolina,190,https://chiropractoratlas.com/north-carolina/charlotte/,https://chiropractoratlas.com/stats/
+16,Denver,CO,Colorado,190,https://chiropractoratlas.com/colorado/denver/,https://chiropractoratlas.com/stats/
+17,San Antonio,TX,Texas,188,https://chiropractoratlas.com/texas/san-antonio/,https://chiropractoratlas.com/stats/
+18,San Jose,CA,California,184,https://chiropractoratlas.com/california/san-jose/,https://chiropractoratlas.com/stats/
+19,Marietta,GA,Georgia,181,https://chiropractoratlas.com/georgia/marietta/,https://chiropractoratlas.com/stats/
+20,Scottsdale,AZ,Arizona,178,https://chiropractoratlas.com/arizona/scottsdale/,https://chiropractoratlas.com/stats/
+21,San Francisco,CA,California,175,https://chiropractoratlas.com/california/san-francisco/,https://chiropractoratlas.com/stats/
+22,Seattle,WA,Washington,172,https://chiropractoratlas.com/washington/seattle/,https://chiropractoratlas.com/stats/
+23,Miami,FL,Florida,169,https://chiropractoratlas.com/florida/miami/,https://chiropractoratlas.com/stats/
+24,Omaha,NE,Nebraska,168,https://chiropractoratlas.com/nebraska/omaha/,https://chiropractoratlas.com/stats/
+25,Minneapolis,MN,Minnesota,161,https://chiropractoratlas.com/minnesota/minneapolis/,https://chiropractoratlas.com/stats/
+26,Jacksonville,FL,Florida,158,https://chiropractoratlas.com/florida/jacksonville/,https://chiropractoratlas.com/stats/
+27,Philadelphia,PA,Pennsylvania,156,https://chiropractoratlas.com/pennsylvania/philadelphia/,https://chiropractoratlas.com/stats/
+28,Louisville,KY,Kentucky,153,https://chiropractoratlas.com/kentucky/louisville/,https://chiropractoratlas.com/stats/
+29,Mesa,AZ,Arizona,135,https://chiropractoratlas.com/arizona/mesa/,https://chiropractoratlas.com/stats/
+30,Tucson,AZ,Arizona,133,https://chiropractoratlas.com/arizona/tucson/,https://chiropractoratlas.com/stats/
+31,Tulsa,OK,Oklahoma,128,https://chiropractoratlas.com/oklahoma/tulsa/,https://chiropractoratlas.com/stats/
+32,Kansas City,MO,Missouri,120,https://chiropractoratlas.com/missouri/kansas-city/,https://chiropractoratlas.com/stats/
+33,Overland Park,KS,Kansas,120,https://chiropractoratlas.com/kansas/overland-park/,https://chiropractoratlas.com/stats/
+34,Sarasota,FL,Florida,117,https://chiropractoratlas.com/florida/sarasota/,https://chiropractoratlas.com/stats/
+35,Fort Worth,TX,Texas,116,https://chiropractoratlas.com/texas/fort-worth/,https://chiropractoratlas.com/stats/
+36,Albuquerque,NM,New Mexico,114,https://chiropractoratlas.com/new-mexico/albuquerque/,https://chiropractoratlas.com/stats/
+37,Pittsburgh,PA,Pennsylvania,113,https://chiropractoratlas.com/pennsylvania/pittsburgh/,https://chiropractoratlas.com/stats/
+38,Sacramento,CA,California,113,https://chiropractoratlas.com/california/sacramento/,https://chiropractoratlas.com/stats/
+39,Raleigh,NC,North Carolina,108,https://chiropractoratlas.com/north-carolina/raleigh/,https://chiropractoratlas.com/stats/
+40,Columbus,OH,Ohio,107,https://chiropractoratlas.com/ohio/columbus/,https://chiropractoratlas.com/stats/
+41,St Louis,MO,Missouri,107,https://chiropractoratlas.com/missouri/st-louis/,https://chiropractoratlas.com/stats/
+42,Nashville,TN,Tennessee,105,https://chiropractoratlas.com/tennessee/nashville/,https://chiropractoratlas.com/stats/
+43,Oklahoma City,OK,Oklahoma,105,https://chiropractoratlas.com/oklahoma/oklahoma-city/,https://chiropractoratlas.com/stats/
+44,Vancouver,WA,Washington,105,https://chiropractoratlas.com/washington/vancouver/,https://chiropractoratlas.com/stats/
+45,Wichita,KS,Kansas,105,https://chiropractoratlas.com/kansas/wichita/,https://chiropractoratlas.com/stats/
+46,Greenville,SC,South Carolina,101,https://chiropractoratlas.com/south-carolina/greenville/,https://chiropractoratlas.com/stats/
+47,Fort Myers,FL,Florida,97,https://chiropractoratlas.com/florida/fort-myers/,https://chiropractoratlas.com/stats/
+48,Frisco,TX,Texas,97,https://chiropractoratlas.com/texas/frisco/,https://chiropractoratlas.com/stats/
+49,Lincoln,NE,Nebraska,94,https://chiropractoratlas.com/nebraska/lincoln/,https://chiropractoratlas.com/stats/
+50,Plano,TX,Texas,92,https://chiropractoratlas.com/texas/plano/,https://chiropractoratlas.com/stats/
+51,Sioux Falls,SD,South Dakota,92,https://chiropractoratlas.com/south-dakota/sioux-falls/,https://chiropractoratlas.com/stats/
+52,Arlington,TX,Texas,91,https://chiropractoratlas.com/texas/arlington/,https://chiropractoratlas.com/stats/
+53,Oakland,CA,California,91,https://chiropractoratlas.com/california/oakland/,https://chiropractoratlas.com/stats/
+54,Roswell,GA,Georgia,88,https://chiropractoratlas.com/georgia/roswell/,https://chiropractoratlas.com/stats/
+55,Cincinnati,OH,Ohio,87,https://chiropractoratlas.com/ohio/cincinnati/,https://chiropractoratlas.com/stats/
+56,Indianapolis,IN,Indiana,87,https://chiropractoratlas.com/indiana/indianapolis/,https://chiropractoratlas.com/stats/
+57,Naperville,IL,Illinois,87,https://chiropractoratlas.com/illinois/naperville/,https://chiropractoratlas.com/stats/
+58,Virginia Beach,VA,Virginia,87,https://chiropractoratlas.com/virginia/virginia-beach/,https://chiropractoratlas.com/stats/
+59,Fort Collins,CO,Colorado,85,https://chiropractoratlas.com/colorado/fort-collins/,https://chiropractoratlas.com/stats/
+60,Gilbert,AZ,Arizona,85,https://chiropractoratlas.com/arizona/gilbert/,https://chiropractoratlas.com/stats/
+61,Boca Raton,FL,Florida,84,https://chiropractoratlas.com/florida/boca-raton/,https://chiropractoratlas.com/stats/
+62,Boise,ID,Idaho,84,https://chiropractoratlas.com/idaho/boise/,https://chiropractoratlas.com/stats/
+63,Naples,FL,Florida,83,https://chiropractoratlas.com/florida/naples/,https://chiropractoratlas.com/stats/
+64,Anchorage,AK,Alaska,82,https://chiropractoratlas.com/alaska/anchorage/,https://chiropractoratlas.com/stats/
+65,Boulder,CO,Colorado,80,https://chiropractoratlas.com/colorado/boulder/,https://chiropractoratlas.com/stats/
+66,Fargo,ND,North Dakota,80,https://chiropractoratlas.com/north-dakota/fargo/,https://chiropractoratlas.com/stats/
+67,Fort Lauderdale,FL,Florida,79,https://chiropractoratlas.com/florida/fort-lauderdale/,https://chiropractoratlas.com/stats/
+68,Reno,NV,Nevada,79,https://chiropractoratlas.com/nevada/reno/,https://chiropractoratlas.com/stats/
+69,Bend,OR,Oregon,74,https://chiropractoratlas.com/oregon/bend/,https://chiropractoratlas.com/stats/
+70,Chandler,AZ,Arizona,74,https://chiropractoratlas.com/arizona/chandler/,https://chiropractoratlas.com/stats/
+71,Grand Rapids,MI,Michigan,74,https://chiropractoratlas.com/michigan/grand-rapids/,https://chiropractoratlas.com/stats/
+72,St Petersburg,FL,Florida,74,https://chiropractoratlas.com/florida/st-petersburg/,https://chiropractoratlas.com/stats/
+73,Brooklyn,NY,New York,73,https://chiropractoratlas.com/new-york/brooklyn/,https://chiropractoratlas.com/stats/
+74,Franklin,TN,Tennessee,73,https://chiropractoratlas.com/tennessee/franklin/,https://chiropractoratlas.com/stats/
+75,Littleton,CO,Colorado,73,https://chiropractoratlas.com/colorado/littleton/,https://chiropractoratlas.com/stats/
+76,Bellevue,WA,Washington,71,https://chiropractoratlas.com/washington/bellevue/,https://chiropractoratlas.com/stats/
+77,El Paso,TX,Texas,71,https://chiropractoratlas.com/texas/el-paso/,https://chiropractoratlas.com/stats/
+78,Saint Paul,MN,Minnesota,71,https://chiropractoratlas.com/minnesota/saint-paul/,https://chiropractoratlas.com/stats/
+79,Alpharetta,GA,Georgia,69,https://chiropractoratlas.com/georgia/alpharetta/,https://chiropractoratlas.com/stats/
+80,Honolulu,HI,Hawaii,69,https://chiropractoratlas.com/hawaii/honolulu/,https://chiropractoratlas.com/stats/
+81,Long Beach,CA,California,68,https://chiropractoratlas.com/california/long-beach/,https://chiropractoratlas.com/stats/
+82,Rochester,NY,New York,68,https://chiropractoratlas.com/new-york/rochester/,https://chiropractoratlas.com/stats/
+83,Irvine,CA,California,67,https://chiropractoratlas.com/california/irvine/,https://chiropractoratlas.com/stats/
+84,Irving,TX,Texas,67,https://chiropractoratlas.com/texas/irving/,https://chiropractoratlas.com/stats/
+85,Newport Beach,CA,California,67,https://chiropractoratlas.com/california/newport-beach/,https://chiropractoratlas.com/stats/
+86,Pasadena,CA,California,67,https://chiropractoratlas.com/california/pasadena/,https://chiropractoratlas.com/stats/
+87,Charleston,SC,South Carolina,66,https://chiropractoratlas.com/south-carolina/charleston/,https://chiropractoratlas.com/stats/
+88,Chattanooga,TN,Tennessee,66,https://chiropractoratlas.com/tennessee/chattanooga/,https://chiropractoratlas.com/stats/
+89,Fort Wayne,IN,Indiana,66,https://chiropractoratlas.com/indiana/fort-wayne/,https://chiropractoratlas.com/stats/
+90,Knoxville,TN,Tennessee,66,https://chiropractoratlas.com/tennessee/knoxville/,https://chiropractoratlas.com/stats/
+91,Lakewood,CO,Colorado,66,https://chiropractoratlas.com/colorado/lakewood/,https://chiropractoratlas.com/stats/
+92,Wilmington,DE,Delaware,66,https://chiropractoratlas.com/delaware/wilmington/,https://chiropractoratlas.com/stats/
+93,Bradenton,FL,Florida,65,https://chiropractoratlas.com/florida/bradenton/,https://chiropractoratlas.com/stats/
+94,Huntington Beach,CA,California,65,https://chiropractoratlas.com/california/huntington-beach/,https://chiropractoratlas.com/stats/
+95,Tempe,AZ,Arizona,65,https://chiropractoratlas.com/arizona/tempe/,https://chiropractoratlas.com/stats/
+96,Wilmington,NC,North Carolina,65,https://chiropractoratlas.com/north-carolina/wilmington/,https://chiropractoratlas.com/stats/
+97,St Paul,MN,Minnesota,64,https://chiropractoratlas.com/minnesota/st-paul/,https://chiropractoratlas.com/stats/
+98,Davenport,IA,Iowa,63,https://chiropractoratlas.com/iowa/davenport/,https://chiropractoratlas.com/stats/
+99,Fresno,CA,California,63,https://chiropractoratlas.com/california/fresno/,https://chiropractoratlas.com/stats/
+100,Katy,TX,Texas,63,https://chiropractoratlas.com/texas/katy/,https://chiropractoratlas.com/stats/
+101,McKinney,TX,Texas,63,https://chiropractoratlas.com/texas/mckinney/,https://chiropractoratlas.com/stats/
+102,Salem,OR,Oregon,63,https://chiropractoratlas.com/oregon/salem/,https://chiropractoratlas.com/stats/
+103,Aurora,CO,Colorado,62,https://chiropractoratlas.com/colorado/aurora/,https://chiropractoratlas.com/stats/
+104,Beaverton,OR,Oregon,62,https://chiropractoratlas.com/oregon/beaverton/,https://chiropractoratlas.com/stats/
+105,Columbia,SC,South Carolina,62,https://chiropractoratlas.com/south-carolina/columbia/,https://chiropractoratlas.com/stats/
+106,Kissimmee,FL,Florida,62,https://chiropractoratlas.com/florida/kissimmee/,https://chiropractoratlas.com/stats/
+107,Madison,WI,Wisconsin,62,https://chiropractoratlas.com/wisconsin/madison/,https://chiropractoratlas.com/stats/
+108,Cary,NC,North Carolina,61,https://chiropractoratlas.com/north-carolina/cary/,https://chiropractoratlas.com/stats/
+109,Asheville,NC,North Carolina,60,https://chiropractoratlas.com/north-carolina/asheville/,https://chiropractoratlas.com/stats/
+110,Lexington,KY,Kentucky,60,https://chiropractoratlas.com/kentucky/lexington/,https://chiropractoratlas.com/stats/
+111,West Palm Beach,FL,Florida,60,https://chiropractoratlas.com/florida/west-palm-beach/,https://chiropractoratlas.com/stats/
+112,Centennial,CO,Colorado,59,https://chiropractoratlas.com/colorado/centennial/,https://chiropractoratlas.com/stats/
+113,Fairfax,VA,Virginia,59,https://chiropractoratlas.com/virginia/fairfax/,https://chiropractoratlas.com/stats/
+114,Spokane,WA,Washington,59,https://chiropractoratlas.com/washington/spokane/,https://chiropractoratlas.com/stats/
+115,Woodstock,GA,Georgia,58,https://chiropractoratlas.com/georgia/woodstock/,https://chiropractoratlas.com/stats/
+116,Boston,MA,Massachusetts,57,https://chiropractoratlas.com/massachusetts/boston/,https://chiropractoratlas.com/stats/
+117,Santa Barbara,CA,California,57,https://chiropractoratlas.com/california/santa-barbara/,https://chiropractoratlas.com/stats/
+118,Anaheim,CA,California,56,https://chiropractoratlas.com/california/anaheim/,https://chiropractoratlas.com/stats/
+119,Baltimore,MD,Maryland,56,https://chiropractoratlas.com/maryland/baltimore/,https://chiropractoratlas.com/stats/
+120,Buffalo,NY,New York,56,https://chiropractoratlas.com/new-york/buffalo/,https://chiropractoratlas.com/stats/
+121,Costa Mesa,CA,California,56,https://chiropractoratlas.com/california/costa-mesa/,https://chiropractoratlas.com/stats/
+122,Thousand Oaks,CA,California,56,https://chiropractoratlas.com/california/thousand-oaks/,https://chiropractoratlas.com/stats/
+123,Bakersfield,CA,California,55,https://chiropractoratlas.com/california/bakersfield/,https://chiropractoratlas.com/stats/
+124,Clearwater,FL,Florida,55,https://chiropractoratlas.com/florida/clearwater/,https://chiropractoratlas.com/stats/
+125,Encinitas,CA,California,55,https://chiropractoratlas.com/california/encinitas/,https://chiropractoratlas.com/stats/
+126,Kennesaw,GA,Georgia,55,https://chiropractoratlas.com/georgia/kennesaw/,https://chiropractoratlas.com/stats/
+127,Alexandria,VA,Virginia,54,https://chiropractoratlas.com/virginia/alexandria/,https://chiropractoratlas.com/stats/
+128,Delray Beach,FL,Florida,54,https://chiropractoratlas.com/florida/delray-beach/,https://chiropractoratlas.com/stats/
+129,Edmond,OK,Oklahoma,54,https://chiropractoratlas.com/oklahoma/edmond/,https://chiropractoratlas.com/stats/
+130,Glendale,AZ,Arizona,54,https://chiropractoratlas.com/arizona/glendale/,https://chiropractoratlas.com/stats/
+131,Glendale,CA,California,54,https://chiropractoratlas.com/california/glendale/,https://chiropractoratlas.com/stats/
+132,Ocala,FL,Florida,54,https://chiropractoratlas.com/florida/ocala/,https://chiropractoratlas.com/stats/
+133,Tustin,CA,California,54,https://chiropractoratlas.com/california/tustin/,https://chiropractoratlas.com/stats/
+134,Decatur,GA,Georgia,53,https://chiropractoratlas.com/georgia/decatur/,https://chiropractoratlas.com/stats/
+135,Huntsville,AL,Alabama,53,https://chiropractoratlas.com/alabama/huntsville/,https://chiropractoratlas.com/stats/
+136,Longmont,CO,Colorado,53,https://chiropractoratlas.com/colorado/longmont/,https://chiropractoratlas.com/stats/
+137,Meridian,ID,Idaho,53,https://chiropractoratlas.com/idaho/meridian/,https://chiropractoratlas.com/stats/
+138,Mt Pleasant,SC,South Carolina,53,https://chiropractoratlas.com/south-carolina/mt-pleasant/,https://chiropractoratlas.com/stats/
+139,Springfield,MO,Missouri,53,https://chiropractoratlas.com/missouri/springfield/,https://chiropractoratlas.com/stats/
+140,Torrance,CA,California,53,https://chiropractoratlas.com/california/torrance/,https://chiropractoratlas.com/stats/
+141,Amarillo,TX,Texas,52,https://chiropractoratlas.com/texas/amarillo/,https://chiropractoratlas.com/stats/
+142,Spartanburg,SC,South Carolina,52,https://chiropractoratlas.com/south-carolina/spartanburg/,https://chiropractoratlas.com/stats/
+143,Washington,DC,District of Columbia,52,https://chiropractoratlas.com/district-of-columbia/washington/,https://chiropractoratlas.com/stats/
+144,Beverly Hills,CA,California,51,https://chiropractoratlas.com/california/beverly-hills/,https://chiropractoratlas.com/stats/
+145,Port St Lucie,FL,Florida,51,https://chiropractoratlas.com/florida/port-st-lucie/,https://chiropractoratlas.com/stats/
+146,Tacoma,WA,Washington,51,https://chiropractoratlas.com/washington/tacoma/,https://chiropractoratlas.com/stats/
+147,Traverse City,MI,Michigan,51,https://chiropractoratlas.com/michigan/traverse-city/,https://chiropractoratlas.com/stats/
+148,Tyler,TX,Texas,51,https://chiropractoratlas.com/texas/tyler/,https://chiropractoratlas.com/stats/
+149,Bellingham,WA,Washington,50,https://chiropractoratlas.com/washington/bellingham/,https://chiropractoratlas.com/stats/
+150,Green Bay,WI,Wisconsin,50,https://chiropractoratlas.com/wisconsin/green-bay/,https://chiropractoratlas.com/stats/
+151,Henderson,NV,Nevada,50,https://chiropractoratlas.com/nevada/henderson/,https://chiropractoratlas.com/stats/
+152,Saint Louis,MO,Missouri,50,https://chiropractoratlas.com/missouri/saint-louis/,https://chiropractoratlas.com/stats/
+153,Stuart,FL,Florida,50,https://chiropractoratlas.com/florida/stuart/,https://chiropractoratlas.com/stats/
+154,Walnut Creek,CA,California,50,https://chiropractoratlas.com/california/walnut-creek/,https://chiropractoratlas.com/stats/
+155,Carrollton,TX,Texas,49,https://chiropractoratlas.com/texas/carrollton/,https://chiropractoratlas.com/stats/
+156,Gainesville,FL,Florida,49,https://chiropractoratlas.com/florida/gainesville/,https://chiropractoratlas.com/stats/
+157,Palm Beach Gardens,FL,Florida,49,https://chiropractoratlas.com/florida/palm-beach-gardens/,https://chiropractoratlas.com/stats/
+158,Murfreesboro,TN,Tennessee,48,https://chiropractoratlas.com/tennessee/murfreesboro/,https://chiropractoratlas.com/stats/
+159,Plantation,FL,Florida,48,https://chiropractoratlas.com/florida/plantation/,https://chiropractoratlas.com/stats/
+160,Santa Ana,CA,California,47,https://chiropractoratlas.com/california/santa-ana/,https://chiropractoratlas.com/stats/
+161,Edina,MN,Minnesota,46,https://chiropractoratlas.com/minnesota/edina/,https://chiropractoratlas.com/stats/
+162,Memphis,TN,Tennessee,46,https://chiropractoratlas.com/tennessee/memphis/,https://chiropractoratlas.com/stats/
+163,Missoula,MT,Montana,46,https://chiropractoratlas.com/montana/missoula/,https://chiropractoratlas.com/stats/
+164,Richardson,TX,Texas,46,https://chiropractoratlas.com/texas/richardson/,https://chiropractoratlas.com/stats/
+165,Santa Monica,CA,California,46,https://chiropractoratlas.com/california/santa-monica/,https://chiropractoratlas.com/stats/
+166,West Des Moines,IA,Iowa,46,https://chiropractoratlas.com/iowa/west-des-moines/,https://chiropractoratlas.com/stats/
+167,Lakeland,FL,Florida,45,https://chiropractoratlas.com/florida/lakeland/,https://chiropractoratlas.com/stats/
+168,Lubbock,TX,Texas,45,https://chiropractoratlas.com/texas/lubbock/,https://chiropractoratlas.com/stats/
+169,Roseville,CA,California,45,https://chiropractoratlas.com/california/roseville/,https://chiropractoratlas.com/stats/
+170,Santa Rosa,CA,California,45,https://chiropractoratlas.com/california/santa-rosa/,https://chiropractoratlas.com/stats/
+171,Toledo,OH,Ohio,45,https://chiropractoratlas.com/ohio/toledo/,https://chiropractoratlas.com/stats/
+172,Corpus Christi,TX,Texas,44,https://chiropractoratlas.com/texas/corpus-christi/,https://chiropractoratlas.com/stats/
+173,Eugene,OR,Oregon,44,https://chiropractoratlas.com/oregon/eugene/,https://chiropractoratlas.com/stats/
+174,Milwaukee,WI,Wisconsin,44,https://chiropractoratlas.com/wisconsin/milwaukee/,https://chiropractoratlas.com/stats/
+175,Pleasanton,CA,California,44,https://chiropractoratlas.com/california/pleasanton/,https://chiropractoratlas.com/stats/
+176,Salt Lake City,UT,Utah,44,https://chiropractoratlas.com/utah/salt-lake-city/,https://chiropractoratlas.com/stats/
+177,Summerville,SC,South Carolina,44,https://chiropractoratlas.com/south-carolina/summerville/,https://chiropractoratlas.com/stats/
+178,Westminster,CO,Colorado,44,https://chiropractoratlas.com/colorado/westminster/,https://chiropractoratlas.com/stats/
+179,Ankeny,IA,Iowa,43,https://chiropractoratlas.com/iowa/ankeny/,https://chiropractoratlas.com/stats/
+180,Bettendorf,IA,Iowa,43,https://chiropractoratlas.com/iowa/bettendorf/,https://chiropractoratlas.com/stats/
+181,Billings,MT,Montana,43,https://chiropractoratlas.com/montana/billings/,https://chiropractoratlas.com/stats/
+182,Bismarck,ND,North Dakota,43,https://chiropractoratlas.com/north-dakota/bismarck/,https://chiropractoratlas.com/stats/
+183,Boynton Beach,FL,Florida,43,https://chiropractoratlas.com/florida/boynton-beach/,https://chiropractoratlas.com/stats/
+184,Burbank,CA,California,43,https://chiropractoratlas.com/california/burbank/,https://chiropractoratlas.com/stats/
+185,Coral Springs,FL,Florida,43,https://chiropractoratlas.com/florida/coral-springs/,https://chiropractoratlas.com/stats/
+186,Lafayette,LA,Louisiana,43,https://chiropractoratlas.com/louisiana/lafayette/,https://chiropractoratlas.com/stats/
+187,Melbourne,FL,Florida,43,https://chiropractoratlas.com/florida/melbourne/,https://chiropractoratlas.com/stats/
+188,Riverside,CA,California,43,https://chiropractoratlas.com/california/riverside/,https://chiropractoratlas.com/stats/
+189,St George,UT,Utah,43,https://chiropractoratlas.com/utah/st-george/,https://chiropractoratlas.com/stats/
+190,Toms River,NJ,New Jersey,43,https://chiropractoratlas.com/new-jersey/toms-river/,https://chiropractoratlas.com/stats/
+191,Cedar Rapids,IA,Iowa,42,https://chiropractoratlas.com/iowa/cedar-rapids/,https://chiropractoratlas.com/stats/
+192,Denton,TX,Texas,42,https://chiropractoratlas.com/texas/denton/,https://chiropractoratlas.com/stats/
+193,Olympia,WA,Washington,42,https://chiropractoratlas.com/washington/olympia/,https://chiropractoratlas.com/stats/
+194,Round Rock,TX,Texas,42,https://chiropractoratlas.com/texas/round-rock/,https://chiropractoratlas.com/stats/
+195,Appleton,WI,Wisconsin,41,https://chiropractoratlas.com/wisconsin/appleton/,https://chiropractoratlas.com/stats/
+196,Baton Rouge,LA,Louisiana,41,https://chiropractoratlas.com/louisiana/baton-rouge/,https://chiropractoratlas.com/stats/
+197,Cumming,GA,Georgia,41,https://chiropractoratlas.com/georgia/cumming/,https://chiropractoratlas.com/stats/
+198,Orange,CA,California,41,https://chiropractoratlas.com/california/orange/,https://chiropractoratlas.com/stats/
+199,Sandy Springs,GA,Georgia,41,https://chiropractoratlas.com/georgia/sandy-springs/,https://chiropractoratlas.com/stats/
+200,Woodbury,MN,Minnesota,41,https://chiropractoratlas.com/minnesota/woodbury/,https://chiropractoratlas.com/stats/
+201,Greensboro,NC,North Carolina,40,https://chiropractoratlas.com/north-carolina/greensboro/,https://chiropractoratlas.com/stats/
+202,Lynnwood,WA,Washington,40,https://chiropractoratlas.com/washington/lynnwood/,https://chiropractoratlas.com/stats/
+203,Pensacola,FL,Florida,40,https://chiropractoratlas.com/florida/pensacola/,https://chiropractoratlas.com/stats/
+204,Rockville,MD,Maryland,40,https://chiropractoratlas.com/maryland/rockville/,https://chiropractoratlas.com/stats/
+205,Staten Island,NY,New York,40,https://chiropractoratlas.com/new-york/staten-island/,https://chiropractoratlas.com/stats/
+206,Tallahassee,FL,Florida,40,https://chiropractoratlas.com/florida/tallahassee/,https://chiropractoratlas.com/stats/
+207,Allen,TX,Texas,39,https://chiropractoratlas.com/texas/allen/,https://chiropractoratlas.com/stats/
+208,Coeur D'Alene,ID,Idaho,39,https://chiropractoratlas.com/idaho/coeur-d-alene/,https://chiropractoratlas.com/stats/
+209,Columbia,MO,Missouri,39,https://chiropractoratlas.com/missouri/columbia/,https://chiropractoratlas.com/stats/
+210,Dubuque,IA,Iowa,39,https://chiropractoratlas.com/iowa/dubuque/,https://chiropractoratlas.com/stats/
+211,Fremont,CA,California,39,https://chiropractoratlas.com/california/fremont/,https://chiropractoratlas.com/stats/
+212,Hollywood,FL,Florida,39,https://chiropractoratlas.com/florida/hollywood/,https://chiropractoratlas.com/stats/
+213,Pompano Beach,FL,Florida,39,https://chiropractoratlas.com/florida/pompano-beach/,https://chiropractoratlas.com/stats/
+214,Brandon,FL,Florida,38,https://chiropractoratlas.com/florida/brandon/,https://chiropractoratlas.com/stats/
+215,Duluth,GA,Georgia,38,https://chiropractoratlas.com/georgia/duluth/,https://chiropractoratlas.com/stats/
+216,Erie,PA,Pennsylvania,38,https://chiropractoratlas.com/pennsylvania/erie/,https://chiropractoratlas.com/stats/
+217,Jupiter,FL,Florida,38,https://chiropractoratlas.com/florida/jupiter/,https://chiropractoratlas.com/stats/
+218,Lawrenceville,GA,Georgia,38,https://chiropractoratlas.com/georgia/lawrenceville/,https://chiropractoratlas.com/stats/
+219,Pearland,TX,Texas,38,https://chiropractoratlas.com/texas/pearland/,https://chiropractoratlas.com/stats/
+220,Peoria,AZ,Arizona,38,https://chiropractoratlas.com/arizona/peoria/,https://chiropractoratlas.com/stats/
+221,Rancho Cucamonga,CA,California,38,https://chiropractoratlas.com/california/rancho-cucamonga/,https://chiropractoratlas.com/stats/
+222,Redding,CA,California,38,https://chiropractoratlas.com/california/redding/,https://chiropractoratlas.com/stats/
+223,Rochester,MN,Minnesota,38,https://chiropractoratlas.com/minnesota/rochester/,https://chiropractoratlas.com/stats/
+224,Altamonte Springs,FL,Florida,37,https://chiropractoratlas.com/florida/altamonte-springs/,https://chiropractoratlas.com/stats/
+225,Lawrence,KS,Kansas,37,https://chiropractoratlas.com/kansas/lawrence/,https://chiropractoratlas.com/stats/
+226,Little Rock,AR,Arkansas,37,https://chiropractoratlas.com/arkansas/little-rock/,https://chiropractoratlas.com/stats/
+227,Rapid City,SD,South Dakota,37,https://chiropractoratlas.com/south-dakota/rapid-city/,https://chiropractoratlas.com/stats/
+228,Santa Fe,NM,New Mexico,37,https://chiropractoratlas.com/new-mexico/santa-fe/,https://chiropractoratlas.com/stats/
+229,Spring,TX,Texas,37,https://chiropractoratlas.com/texas/spring/,https://chiropractoratlas.com/stats/
+230,Wheaton,IL,Illinois,37,https://chiropractoratlas.com/illinois/wheaton/,https://chiropractoratlas.com/stats/
+231,Durham,NC,North Carolina,36,https://chiropractoratlas.com/north-carolina/durham/,https://chiropractoratlas.com/stats/
+232,Eden Prairie,MN,Minnesota,36,https://chiropractoratlas.com/minnesota/eden-prairie/,https://chiropractoratlas.com/stats/
+233,Georgetown,TX,Texas,36,https://chiropractoratlas.com/texas/georgetown/,https://chiropractoratlas.com/stats/
+234,Modesto,CA,California,36,https://chiropractoratlas.com/california/modesto/,https://chiropractoratlas.com/stats/
+235,Myrtle Beach,SC,South Carolina,36,https://chiropractoratlas.com/south-carolina/myrtle-beach/,https://chiropractoratlas.com/stats/
+236,Renton,WA,Washington,36,https://chiropractoratlas.com/washington/renton/,https://chiropractoratlas.com/stats/
+237,Smyrna,GA,Georgia,36,https://chiropractoratlas.com/georgia/smyrna/,https://chiropractoratlas.com/stats/
+238,Sugar Land,TX,Texas,36,https://chiropractoratlas.com/texas/sugar-land/,https://chiropractoratlas.com/stats/
+239,Winter Park,FL,Florida,36,https://chiropractoratlas.com/florida/winter-park/,https://chiropractoratlas.com/stats/
+240,Arvada,CO,Colorado,35,https://chiropractoratlas.com/colorado/arvada/,https://chiropractoratlas.com/stats/
+241,Birmingham,AL,Alabama,35,https://chiropractoratlas.com/alabama/birmingham/,https://chiropractoratlas.com/stats/
+242,Dayton,OH,Ohio,35,https://chiropractoratlas.com/ohio/dayton/,https://chiropractoratlas.com/stats/
+243,Federal Way,WA,Washington,35,https://chiropractoratlas.com/washington/federal-way/,https://chiropractoratlas.com/stats/
+244,Fountain Valley,CA,California,35,https://chiropractoratlas.com/california/fountain-valley/,https://chiropractoratlas.com/stats/
+245,Grand Junction,CO,Colorado,35,https://chiropractoratlas.com/colorado/grand-junction/,https://chiropractoratlas.com/stats/
+246,Grapevine,TX,Texas,35,https://chiropractoratlas.com/texas/grapevine/,https://chiropractoratlas.com/stats/
+247,Moline,IL,Illinois,35,https://chiropractoratlas.com/illinois/moline/,https://chiropractoratlas.com/stats/
+248,Olathe,KS,Kansas,35,https://chiropractoratlas.com/kansas/olathe/,https://chiropractoratlas.com/stats/
+249,St Charles,MO,Missouri,35,https://chiropractoratlas.com/missouri/st-charles/,https://chiropractoratlas.com/stats/
+250,Stockton,CA,California,35,https://chiropractoratlas.com/california/stockton/,https://chiropractoratlas.com/stats/

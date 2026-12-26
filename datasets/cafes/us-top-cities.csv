@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,923,https://cafesatlas.com/new-york/new-york/,https://cafesatlas.com/stats/
+2,Los Angeles,CA,California,469,https://cafesatlas.com/california/los-angeles/,https://cafesatlas.com/stats/
+3,Chicago,IL,Illinois,402,https://cafesatlas.com/illinois/chicago/,https://cafesatlas.com/stats/
+4,San Francisco,CA,California,365,https://cafesatlas.com/california/san-francisco/,https://cafesatlas.com/stats/
+5,Brooklyn,NY,New York,349,https://cafesatlas.com/new-york/brooklyn/,https://cafesatlas.com/stats/
+6,Houston,TX,Texas,271,https://cafesatlas.com/texas/houston/,https://cafesatlas.com/stats/
+7,Seattle,WA,Washington,246,https://cafesatlas.com/washington/seattle/,https://cafesatlas.com/stats/
+8,San Diego,CA,California,244,https://cafesatlas.com/california/san-diego/,https://cafesatlas.com/stats/
+9,Philadelphia,PA,Pennsylvania,242,https://cafesatlas.com/pennsylvania/philadelphia/,https://cafesatlas.com/stats/
+10,Miami,FL,Florida,220,https://cafesatlas.com/florida/miami/,https://cafesatlas.com/stats/
+11,Portland,OR,Oregon,214,https://cafesatlas.com/oregon/portland/,https://cafesatlas.com/stats/
+12,Washington,DC,District of Columbia,184,https://cafesatlas.com/district-of-columbia/washington/,https://cafesatlas.com/stats/
+13,Las Vegas,NV,Nevada,181,https://cafesatlas.com/nevada/las-vegas/,https://cafesatlas.com/stats/
+14,Atlanta,GA,Georgia,169,https://cafesatlas.com/georgia/atlanta/,https://cafesatlas.com/stats/
+15,Austin,TX,Texas,153,https://cafesatlas.com/texas/austin/,https://cafesatlas.com/stats/
+16,Dallas,TX,Texas,147,https://cafesatlas.com/texas/dallas/,https://cafesatlas.com/stats/
+17,Honolulu,HI,Hawaii,136,https://cafesatlas.com/hawaii/honolulu/,https://cafesatlas.com/stats/
+18,San Antonio,TX,Texas,136,https://cafesatlas.com/texas/san-antonio/,https://cafesatlas.com/stats/
+19,Tampa,FL,Florida,133,https://cafesatlas.com/florida/tampa/,https://cafesatlas.com/stats/
+20,Boston,MA,Massachusetts,118,https://cafesatlas.com/massachusetts/boston/,https://cafesatlas.com/stats/
+21,Denver,CO,Colorado,117,https://cafesatlas.com/colorado/denver/,https://cafesatlas.com/stats/
+22,Orlando,FL,Florida,117,https://cafesatlas.com/florida/orlando/,https://cafesatlas.com/stats/
+23,Phoenix,AZ,Arizona,114,https://cafesatlas.com/arizona/phoenix/,https://cafesatlas.com/stats/
+24,New Orleans,LA,Louisiana,108,https://cafesatlas.com/louisiana/new-orleans/,https://cafesatlas.com/stats/
+25,Baltimore,MD,Maryland,103,https://cafesatlas.com/maryland/baltimore/,https://cafesatlas.com/stats/
+26,Sacramento,CA,California,100,https://cafesatlas.com/california/sacramento/,https://cafesatlas.com/stats/
+27,Nashville,TN,Tennessee,93,https://cafesatlas.com/tennessee/nashville/,https://cafesatlas.com/stats/
+28,San Jose,CA,California,93,https://cafesatlas.com/california/san-jose/,https://cafesatlas.com/stats/
+29,Oakland,CA,California,89,https://cafesatlas.com/california/oakland/,https://cafesatlas.com/stats/
+30,Columbus,OH,Ohio,88,https://cafesatlas.com/ohio/columbus/,https://cafesatlas.com/stats/
+31,Albuquerque,NM,New Mexico,85,https://cafesatlas.com/new-mexico/albuquerque/,https://cafesatlas.com/stats/
+32,Pittsburgh,PA,Pennsylvania,85,https://cafesatlas.com/pennsylvania/pittsburgh/,https://cafesatlas.com/stats/
+33,Minneapolis,MN,Minnesota,84,https://cafesatlas.com/minnesota/minneapolis/,https://cafesatlas.com/stats/
+34,Indianapolis,IN,Indiana,81,https://cafesatlas.com/indiana/indianapolis/,https://cafesatlas.com/stats/
+35,Jacksonville,FL,Florida,80,https://cafesatlas.com/florida/jacksonville/,https://cafesatlas.com/stats/
+36,Milwaukee,WI,Wisconsin,78,https://cafesatlas.com/wisconsin/milwaukee/,https://cafesatlas.com/stats/
+37,Cleveland,OH,Ohio,74,https://cafesatlas.com/ohio/cleveland/,https://cafesatlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,71,https://cafesatlas.com/oklahoma/oklahoma-city/,https://cafesatlas.com/stats/
+39,El Paso,TX,Texas,69,https://cafesatlas.com/texas/el-paso/,https://cafesatlas.com/stats/
+40,Fort Lauderdale,FL,Florida,69,https://cafesatlas.com/florida/fort-lauderdale/,https://cafesatlas.com/stats/
+41,Berkeley,CA,California,67,https://cafesatlas.com/california/berkeley/,https://cafesatlas.com/stats/
+42,Kansas City,MO,Missouri,67,https://cafesatlas.com/missouri/kansas-city/,https://cafesatlas.com/stats/
+43,Charlotte,NC,North Carolina,65,https://cafesatlas.com/north-carolina/charlotte/,https://cafesatlas.com/stats/
+44,Richmond,VA,Virginia,64,https://cafesatlas.com/virginia/richmond/,https://cafesatlas.com/stats/
+45,Cincinnati,OH,Ohio,63,https://cafesatlas.com/ohio/cincinnati/,https://cafesatlas.com/stats/
+46,Detroit,MI,Michigan,61,https://cafesatlas.com/michigan/detroit/,https://cafesatlas.com/stats/
+47,Louisville,KY,Kentucky,61,https://cafesatlas.com/kentucky/louisville/,https://cafesatlas.com/stats/
+48,Tucson,AZ,Arizona,61,https://cafesatlas.com/arizona/tucson/,https://cafesatlas.com/stats/
+49,St Louis,MO,Missouri,58,https://cafesatlas.com/missouri/st-louis/,https://cafesatlas.com/stats/
+50,Salt Lake City,UT,Utah,57,https://cafesatlas.com/utah/salt-lake-city/,https://cafesatlas.com/stats/
+51,Fort Worth,TX,Texas,55,https://cafesatlas.com/texas/fort-worth/,https://cafesatlas.com/stats/
+52,Miami Beach,FL,Florida,55,https://cafesatlas.com/florida/miami-beach/,https://cafesatlas.com/stats/
+53,Tacoma,WA,Washington,55,https://cafesatlas.com/washington/tacoma/,https://cafesatlas.com/stats/
+54,Buffalo,NY,New York,54,https://cafesatlas.com/new-york/buffalo/,https://cafesatlas.com/stats/
+55,Cambridge,MA,Massachusetts,54,https://cafesatlas.com/massachusetts/cambridge/,https://cafesatlas.com/stats/
+56,Colorado Springs,CO,Colorado,53,https://cafesatlas.com/colorado/colorado-springs/,https://cafesatlas.com/stats/
+57,Rochester,NY,New York,53,https://cafesatlas.com/new-york/rochester/,https://cafesatlas.com/stats/
+58,Sarasota,FL,Florida,52,https://cafesatlas.com/florida/sarasota/,https://cafesatlas.com/stats/
+59,Scottsdale,AZ,Arizona,52,https://cafesatlas.com/arizona/scottsdale/,https://cafesatlas.com/stats/
+60,Tulsa,OK,Oklahoma,51,https://cafesatlas.com/oklahoma/tulsa/,https://cafesatlas.com/stats/
+61,Irvine,CA,California,50,https://cafesatlas.com/california/irvine/,https://cafesatlas.com/stats/
+62,Providence,RI,Rhode Island,50,https://cafesatlas.com/rhode-island/providence/,https://cafesatlas.com/stats/
+63,Raleigh,NC,North Carolina,50,https://cafesatlas.com/north-carolina/raleigh/,https://cafesatlas.com/stats/
+64,Savannah,GA,Georgia,49,https://cafesatlas.com/georgia/savannah/,https://cafesatlas.com/stats/
+65,Bronx,NY,New York,48,https://cafesatlas.com/new-york/bronx/,https://cafesatlas.com/stats/
+66,Boca Raton,FL,Florida,47,https://cafesatlas.com/florida/boca-raton/,https://cafesatlas.com/stats/
+67,Jersey City,NJ,New Jersey,47,https://cafesatlas.com/new-jersey/jersey-city/,https://cafesatlas.com/stats/
+68,Memphis,TN,Tennessee,47,https://cafesatlas.com/tennessee/memphis/,https://cafesatlas.com/stats/
+69,Naples,FL,Florida,47,https://cafesatlas.com/florida/naples/,https://cafesatlas.com/stats/
+70,Santa Monica,CA,California,47,https://cafesatlas.com/california/santa-monica/,https://cafesatlas.com/stats/
+71,Madison,WI,Wisconsin,46,https://cafesatlas.com/wisconsin/madison/,https://cafesatlas.com/stats/
+72,Long Beach,CA,California,45,https://cafesatlas.com/california/long-beach/,https://cafesatlas.com/stats/
+73,Pasadena,CA,California,45,https://cafesatlas.com/california/pasadena/,https://cafesatlas.com/stats/
+74,West Palm Beach,FL,Florida,45,https://cafesatlas.com/florida/west-palm-beach/,https://cafesatlas.com/stats/
+75,Grand Rapids,MI,Michigan,44,https://cafesatlas.com/michigan/grand-rapids/,https://cafesatlas.com/stats/
+76,Omaha,NE,Nebraska,44,https://cafesatlas.com/nebraska/omaha/,https://cafesatlas.com/stats/
+77,Virginia Beach,VA,Virginia,44,https://cafesatlas.com/virginia/virginia-beach/,https://cafesatlas.com/stats/
+78,Charleston,SC,South Carolina,41,https://cafesatlas.com/south-carolina/charleston/,https://cafesatlas.com/stats/
+79,Anchorage,AK,Alaska,39,https://cafesatlas.com/alaska/anchorage/,https://cafesatlas.com/stats/
+80,Baton Rouge,LA,Louisiana,39,https://cafesatlas.com/louisiana/baton-rouge/,https://cafesatlas.com/stats/
+81,Albany,NY,New York,38,https://cafesatlas.com/new-york/albany/,https://cafesatlas.com/stats/
+82,Birmingham,AL,Alabama,38,https://cafesatlas.com/alabama/birmingham/,https://cafesatlas.com/stats/
+83,Saint Louis,MO,Missouri,38,https://cafesatlas.com/missouri/saint-louis/,https://cafesatlas.com/stats/
+84,St Petersburg,FL,Florida,38,https://cafesatlas.com/florida/st-petersburg/,https://cafesatlas.com/stats/
+85,Ann Arbor,MI,Michigan,37,https://cafesatlas.com/michigan/ann-arbor/,https://cafesatlas.com/stats/
+86,Asheville,NC,North Carolina,37,https://cafesatlas.com/north-carolina/asheville/,https://cafesatlas.com/stats/
+87,Lexington,KY,Kentucky,36,https://cafesatlas.com/kentucky/lexington/,https://cafesatlas.com/stats/
+88,Fresno,CA,California,35,https://cafesatlas.com/california/fresno/,https://cafesatlas.com/stats/
+89,Bellingham,WA,Washington,34,https://cafesatlas.com/washington/bellingham/,https://cafesatlas.com/stats/
+90,Glendale,CA,California,34,https://cafesatlas.com/california/glendale/,https://cafesatlas.com/stats/
+91,Norfolk,VA,Virginia,34,https://cafesatlas.com/virginia/norfolk/,https://cafesatlas.com/stats/
+92,Spokane,WA,Washington,34,https://cafesatlas.com/washington/spokane/,https://cafesatlas.com/stats/
+93,St Paul,MN,Minnesota,34,https://cafesatlas.com/minnesota/st-paul/,https://cafesatlas.com/stats/
+94,Tempe,AZ,Arizona,34,https://cafesatlas.com/arizona/tempe/,https://cafesatlas.com/stats/
+95,Arlington,VA,Virginia,33,https://cafesatlas.com/virginia/arlington/,https://cafesatlas.com/stats/
+96,Clearwater,FL,Florida,33,https://cafesatlas.com/florida/clearwater/,https://cafesatlas.com/stats/
+97,Newark,NJ,New Jersey,33,https://cafesatlas.com/new-jersey/newark/,https://cafesatlas.com/stats/
+98,Plano,TX,Texas,33,https://cafesatlas.com/texas/plano/,https://cafesatlas.com/stats/
+99,Reno,NV,Nevada,33,https://cafesatlas.com/nevada/reno/,https://cafesatlas.com/stats/
+100,Springfield,MO,Missouri,33,https://cafesatlas.com/missouri/springfield/,https://cafesatlas.com/stats/
+101,Beverly Hills,CA,California,32,https://cafesatlas.com/california/beverly-hills/,https://cafesatlas.com/stats/
+102,Chattanooga,TN,Tennessee,32,https://cafesatlas.com/tennessee/chattanooga/,https://cafesatlas.com/stats/
+103,Durham,NC,North Carolina,32,https://cafesatlas.com/north-carolina/durham/,https://cafesatlas.com/stats/
+104,Fort Myers,FL,Florida,32,https://cafesatlas.com/florida/fort-myers/,https://cafesatlas.com/stats/
+105,Greensboro,NC,North Carolina,32,https://cafesatlas.com/north-carolina/greensboro/,https://cafesatlas.com/stats/
+106,Key West,FL,Florida,32,https://cafesatlas.com/florida/key-west/,https://cafesatlas.com/stats/
+107,Bakersfield,CA,California,31,https://cafesatlas.com/california/bakersfield/,https://cafesatlas.com/stats/
+108,Boulder,CO,Colorado,31,https://cafesatlas.com/colorado/boulder/,https://cafesatlas.com/stats/
+109,Lancaster,PA,Pennsylvania,31,https://cafesatlas.com/pennsylvania/lancaster/,https://cafesatlas.com/stats/
+110,Torrance,CA,California,31,https://cafesatlas.com/california/torrance/,https://cafesatlas.com/stats/
+111,Bellevue,WA,Washington,30,https://cafesatlas.com/washington/bellevue/,https://cafesatlas.com/stats/
+112,Fremont,CA,California,30,https://cafesatlas.com/california/fremont/,https://cafesatlas.com/stats/
+113,Corpus Christi,TX,Texas,29,https://cafesatlas.com/texas/corpus-christi/,https://cafesatlas.com/stats/
+114,Greenville,SC,South Carolina,29,https://cafesatlas.com/south-carolina/greenville/,https://cafesatlas.com/stats/
+115,Hollywood,FL,Florida,29,https://cafesatlas.com/florida/hollywood/,https://cafesatlas.com/stats/
+116,Knoxville,TN,Tennessee,29,https://cafesatlas.com/tennessee/knoxville/,https://cafesatlas.com/stats/
+117,Portland,ME,Maine,29,https://cafesatlas.com/maine/portland/,https://cafesatlas.com/stats/
+118,Wilmington,NC,North Carolina,29,https://cafesatlas.com/north-carolina/wilmington/,https://cafesatlas.com/stats/
+119,Columbia,SC,South Carolina,28,https://cafesatlas.com/south-carolina/columbia/,https://cafesatlas.com/stats/
+120,Eugene,OR,Oregon,28,https://cafesatlas.com/oregon/eugene/,https://cafesatlas.com/stats/
+121,Myrtle Beach,SC,South Carolina,28,https://cafesatlas.com/south-carolina/myrtle-beach/,https://cafesatlas.com/stats/
+122,Santa Fe,NM,New Mexico,28,https://cafesatlas.com/new-mexico/santa-fe/,https://cafesatlas.com/stats/
+123,Santa Rosa,CA,California,28,https://cafesatlas.com/california/santa-rosa/,https://cafesatlas.com/stats/
+124,Syracuse,NY,New York,28,https://cafesatlas.com/new-york/syracuse/,https://cafesatlas.com/stats/
+125,Vancouver,WA,Washington,28,https://cafesatlas.com/washington/vancouver/,https://cafesatlas.com/stats/
+126,Huntsville,AL,Alabama,27,https://cafesatlas.com/alabama/huntsville/,https://cafesatlas.com/stats/
+127,Ithaca,NY,New York,27,https://cafesatlas.com/new-york/ithaca/,https://cafesatlas.com/stats/
+128,Marietta,GA,Georgia,27,https://cafesatlas.com/georgia/marietta/,https://cafesatlas.com/stats/
+129,New Haven,CT,Connecticut,27,https://cafesatlas.com/connecticut/new-haven/,https://cafesatlas.com/stats/
+130,Santa Ana,CA,California,27,https://cafesatlas.com/california/santa-ana/,https://cafesatlas.com/stats/
+131,Tallahassee,FL,Florida,27,https://cafesatlas.com/florida/tallahassee/,https://cafesatlas.com/stats/
+132,Amarillo,TX,Texas,26,https://cafesatlas.com/texas/amarillo/,https://cafesatlas.com/stats/
+133,Anaheim,CA,California,26,https://cafesatlas.com/california/anaheim/,https://cafesatlas.com/stats/
+134,Des Moines,IA,Iowa,26,https://cafesatlas.com/iowa/des-moines/,https://cafesatlas.com/stats/
+135,Garden Grove,CA,California,26,https://cafesatlas.com/california/garden-grove/,https://cafesatlas.com/stats/
+136,Mesa,AZ,Arizona,26,https://cafesatlas.com/arizona/mesa/,https://cafesatlas.com/stats/
+137,Palo Alto,CA,California,26,https://cafesatlas.com/california/palo-alto/,https://cafesatlas.com/stats/
+138,Worcester,MA,Massachusetts,26,https://cafesatlas.com/massachusetts/worcester/,https://cafesatlas.com/stats/
+139,Arlington,TX,Texas,25,https://cafesatlas.com/texas/arlington/,https://cafesatlas.com/stats/
+140,Coral Gables,FL,Florida,25,https://cafesatlas.com/florida/coral-gables/,https://cafesatlas.com/stats/
+141,Costa Mesa,CA,California,25,https://cafesatlas.com/california/costa-mesa/,https://cafesatlas.com/stats/
+142,Gainesville,FL,Florida,25,https://cafesatlas.com/florida/gainesville/,https://cafesatlas.com/stats/
+143,Pensacola,FL,Florida,25,https://cafesatlas.com/florida/pensacola/,https://cafesatlas.com/stats/
+144,St Augustine,FL,Florida,25,https://cafesatlas.com/florida/st-augustine/,https://cafesatlas.com/stats/
+145,Arcadia,CA,California,24,https://cafesatlas.com/california/arcadia/,https://cafesatlas.com/stats/
+146,Katy,TX,Texas,24,https://cafesatlas.com/texas/katy/,https://cafesatlas.com/stats/
+147,Santa Clara,CA,California,24,https://cafesatlas.com/california/santa-clara/,https://cafesatlas.com/stats/
+148,Spring,TX,Texas,24,https://cafesatlas.com/texas/spring/,https://cafesatlas.com/stats/
+149,West Hollywood,CA,California,24,https://cafesatlas.com/california/west-hollywood/,https://cafesatlas.com/stats/
+150,Wichita,KS,Kansas,24,https://cafesatlas.com/kansas/wichita/,https://cafesatlas.com/stats/
+151,Aurora,CO,Colorado,23,https://cafesatlas.com/colorado/aurora/,https://cafesatlas.com/stats/
+152,Bend,OR,Oregon,23,https://cafesatlas.com/oregon/bend/,https://cafesatlas.com/stats/
+153,Chandler,AZ,Arizona,23,https://cafesatlas.com/arizona/chandler/,https://cafesatlas.com/stats/
+154,Flagstaff,AZ,Arizona,23,https://cafesatlas.com/arizona/flagstaff/,https://cafesatlas.com/stats/
+155,Flushing,NY,New York,23,https://cafesatlas.com/new-york/flushing/,https://cafesatlas.com/stats/
+156,Lubbock,TX,Texas,23,https://cafesatlas.com/texas/lubbock/,https://cafesatlas.com/stats/
+157,Midland,TX,Texas,23,https://cafesatlas.com/texas/midland/,https://cafesatlas.com/stats/
+158,Modesto,CA,California,23,https://cafesatlas.com/california/modesto/,https://cafesatlas.com/stats/
+159,Somerville,MA,Massachusetts,23,https://cafesatlas.com/massachusetts/somerville/,https://cafesatlas.com/stats/
+160,Springfield,IL,Illinois,23,https://cafesatlas.com/illinois/springfield/,https://cafesatlas.com/stats/
+161,Stamford,CT,Connecticut,23,https://cafesatlas.com/connecticut/stamford/,https://cafesatlas.com/stats/
+162,Alexandria,VA,Virginia,22,https://cafesatlas.com/virginia/alexandria/,https://cafesatlas.com/stats/
+163,Boise,ID,Idaho,22,https://cafesatlas.com/idaho/boise/,https://cafesatlas.com/stats/
+164,Manchester,NH,New Hampshire,22,https://cafesatlas.com/new-hampshire/manchester/,https://cafesatlas.com/stats/
+165,Salem,OR,Oregon,22,https://cafesatlas.com/oregon/salem/,https://cafesatlas.com/stats/
+166,San Gabriel,CA,California,22,https://cafesatlas.com/california/san-gabriel/,https://cafesatlas.com/stats/
+167,Augusta,GA,Georgia,21,https://cafesatlas.com/georgia/augusta/,https://cafesatlas.com/stats/
+168,Brownsville,TX,Texas,21,https://cafesatlas.com/texas/brownsville/,https://cafesatlas.com/stats/
+169,Burlington,VT,Vermont,21,https://cafesatlas.com/vermont/burlington/,https://cafesatlas.com/stats/
+170,Fort Wayne,IN,Indiana,21,https://cafesatlas.com/indiana/fort-wayne/,https://cafesatlas.com/stats/
+171,Glendale,AZ,Arizona,21,https://cafesatlas.com/arizona/glendale/,https://cafesatlas.com/stats/
+172,Hartford,CT,Connecticut,21,https://cafesatlas.com/connecticut/hartford/,https://cafesatlas.com/stats/
+173,Henderson,NV,Nevada,21,https://cafesatlas.com/nevada/henderson/,https://cafesatlas.com/stats/
+174,Hialeah,FL,Florida,21,https://cafesatlas.com/florida/hialeah/,https://cafesatlas.com/stats/
+175,Kailua Kona,HI,Hawaii,21,https://cafesatlas.com/hawaii/kailua-kona/,https://cafesatlas.com/stats/
+176,Metairie,LA,Louisiana,21,https://cafesatlas.com/louisiana/metairie/,https://cafesatlas.com/stats/
+177,Newport Beach,CA,California,21,https://cafesatlas.com/california/newport-beach/,https://cafesatlas.com/stats/
+178,Orange,CA,California,21,https://cafesatlas.com/california/orange/,https://cafesatlas.com/stats/
+179,Poughkeepsie,NY,New York,21,https://cafesatlas.com/new-york/poughkeepsie/,https://cafesatlas.com/stats/
+180,Richardson,TX,Texas,21,https://cafesatlas.com/texas/richardson/,https://cafesatlas.com/stats/
+181,Stockton,CA,California,21,https://cafesatlas.com/california/stockton/,https://cafesatlas.com/stats/
+182,Troy,MI,Michigan,21,https://cafesatlas.com/michigan/troy/,https://cafesatlas.com/stats/
+183,Wilmington,DE,Delaware,21,https://cafesatlas.com/delaware/wilmington/,https://cafesatlas.com/stats/
+184,Evanston,IL,Illinois,20,https://cafesatlas.com/illinois/evanston/,https://cafesatlas.com/stats/
+185,Frisco,TX,Texas,20,https://cafesatlas.com/texas/frisco/,https://cafesatlas.com/stats/
+186,Fullerton,CA,California,20,https://cafesatlas.com/california/fullerton/,https://cafesatlas.com/stats/
+187,Irving,TX,Texas,20,https://cafesatlas.com/texas/irving/,https://cafesatlas.com/stats/
+188,Lincoln,NE,Nebraska,20,https://cafesatlas.com/nebraska/lincoln/,https://cafesatlas.com/stats/
+189,Melbourne,FL,Florida,20,https://cafesatlas.com/florida/melbourne/,https://cafesatlas.com/stats/
+190,Montclair,NJ,New Jersey,20,https://cafesatlas.com/new-jersey/montclair/,https://cafesatlas.com/stats/
+191,Bethlehem,PA,Pennsylvania,19,https://cafesatlas.com/pennsylvania/bethlehem/,https://cafesatlas.com/stats/
+192,Bozeman,MT,Montana,19,https://cafesatlas.com/montana/bozeman/,https://cafesatlas.com/stats/
+193,Bradenton,FL,Florida,19,https://cafesatlas.com/florida/bradenton/,https://cafesatlas.com/stats/
+194,Burbank,CA,California,19,https://cafesatlas.com/california/burbank/,https://cafesatlas.com/stats/
+195,Chula Vista,CA,California,19,https://cafesatlas.com/california/chula-vista/,https://cafesatlas.com/stats/
+196,Delray Beach,FL,Florida,19,https://cafesatlas.com/florida/delray-beach/,https://cafesatlas.com/stats/
+197,Dunedin,FL,Florida,19,https://cafesatlas.com/florida/dunedin/,https://cafesatlas.com/stats/
+198,Everett,WA,Washington,19,https://cafesatlas.com/washington/everett/,https://cafesatlas.com/stats/
+199,Hilo,HI,Hawaii,19,https://cafesatlas.com/hawaii/hilo/,https://cafesatlas.com/stats/
+200,Long Island City,NY,New York,19,https://cafesatlas.com/new-york/long-island-city/,https://cafesatlas.com/stats/
+201,Missoula,MT,Montana,19,https://cafesatlas.com/montana/missoula/,https://cafesatlas.com/stats/
+202,Port St Lucie,FL,Florida,19,https://cafesatlas.com/florida/port-st-lucie/,https://cafesatlas.com/stats/
+203,Saint Paul,MN,Minnesota,19,https://cafesatlas.com/minnesota/saint-paul/,https://cafesatlas.com/stats/
+204,Santa Cruz,CA,California,19,https://cafesatlas.com/california/santa-cruz/,https://cafesatlas.com/stats/
+205,Staten Island,NY,New York,19,https://cafesatlas.com/new-york/staten-island/,https://cafesatlas.com/stats/
+206,Walnut Creek,CA,California,19,https://cafesatlas.com/california/walnut-creek/,https://cafesatlas.com/stats/
+207,Cary,NC,North Carolina,18,https://cafesatlas.com/north-carolina/cary/,https://cafesatlas.com/stats/
+208,El Cajon,CA,California,18,https://cafesatlas.com/california/el-cajon/,https://cafesatlas.com/stats/
+209,Erie,PA,Pennsylvania,18,https://cafesatlas.com/pennsylvania/erie/,https://cafesatlas.com/stats/
+210,Fairbanks,AK,Alaska,18,https://cafesatlas.com/alaska/fairbanks/,https://cafesatlas.com/stats/
+211,Falls Church,VA,Virginia,18,https://cafesatlas.com/virginia/falls-church/,https://cafesatlas.com/stats/
+212,Fort Collins,CO,Colorado,18,https://cafesatlas.com/colorado/fort-collins/,https://cafesatlas.com/stats/
+213,Green Bay,WI,Wisconsin,18,https://cafesatlas.com/wisconsin/green-bay/,https://cafesatlas.com/stats/
+214,Hattiesburg,MS,Mississippi,18,https://cafesatlas.com/mississippi/hattiesburg/,https://cafesatlas.com/stats/
+215,Hilton Head Island,SC,South Carolina,18,https://cafesatlas.com/south-carolina/hilton-head-island/,https://cafesatlas.com/stats/
+216,Kalamazoo,MI,Michigan,18,https://cafesatlas.com/michigan/kalamazoo/,https://cafesatlas.com/stats/
+217,La Jolla,CA,California,18,https://cafesatlas.com/california/la-jolla/,https://cafesatlas.com/stats/
+218,Ocala,FL,Florida,18,https://cafesatlas.com/florida/ocala/,https://cafesatlas.com/stats/
+219,Overland Park,KS,Kansas,18,https://cafesatlas.com/kansas/overland-park/,https://cafesatlas.com/stats/
+220,Palm Springs,CA,California,18,https://cafesatlas.com/california/palm-springs/,https://cafesatlas.com/stats/
+221,Park City,UT,Utah,18,https://cafesatlas.com/utah/park-city/,https://cafesatlas.com/stats/
+222,Petaluma,CA,California,18,https://cafesatlas.com/california/petaluma/,https://cafesatlas.com/stats/
+223,Redwood City,CA,California,18,https://cafesatlas.com/california/redwood-city/,https://cafesatlas.com/stats/
+224,State College,PA,Pennsylvania,18,https://cafesatlas.com/pennsylvania/state-college/,https://cafesatlas.com/stats/
+225,Stuart,FL,Florida,18,https://cafesatlas.com/florida/stuart/,https://cafesatlas.com/stats/
+226,Toledo,OH,Ohio,18,https://cafesatlas.com/ohio/toledo/,https://cafesatlas.com/stats/
+227,Winston-Salem,NC,North Carolina,18,https://cafesatlas.com/north-carolina/winston-salem/,https://cafesatlas.com/stats/
+228,Alhambra,CA,California,17,https://cafesatlas.com/california/alhambra/,https://cafesatlas.com/stats/
+229,Beaverton,OR,Oregon,17,https://cafesatlas.com/oregon/beaverton/,https://cafesatlas.com/stats/
+230,Carlsbad,CA,California,17,https://cafesatlas.com/california/carlsbad/,https://cafesatlas.com/stats/
+231,Culver City,CA,California,17,https://cafesatlas.com/california/culver-city/,https://cafesatlas.com/stats/
+232,Duluth,GA,Georgia,17,https://cafesatlas.com/georgia/duluth/,https://cafesatlas.com/stats/
+233,Harrisburg,PA,Pennsylvania,17,https://cafesatlas.com/pennsylvania/harrisburg/,https://cafesatlas.com/stats/
+234,Huntington Beach,CA,California,17,https://cafesatlas.com/california/huntington-beach/,https://cafesatlas.com/stats/
+235,Lakeland,FL,Florida,17,https://cafesatlas.com/florida/lakeland/,https://cafesatlas.com/stats/
+236,Las Cruces,NM,New Mexico,17,https://cafesatlas.com/new-mexico/las-cruces/,https://cafesatlas.com/stats/
+237,Littleton,CO,Colorado,17,https://cafesatlas.com/colorado/littleton/,https://cafesatlas.com/stats/
+238,McLean,VA,Virginia,17,https://cafesatlas.com/virginia/mclean/,https://cafesatlas.com/stats/
+239,Naperville,IL,Illinois,17,https://cafesatlas.com/illinois/naperville/,https://cafesatlas.com/stats/
+240,Newark,DE,Delaware,17,https://cafesatlas.com/delaware/newark/,https://cafesatlas.com/stats/
+241,Pleasanton,CA,California,17,https://cafesatlas.com/california/pleasanton/,https://cafesatlas.com/stats/
+242,Princeton,NJ,New Jersey,17,https://cafesatlas.com/new-jersey/princeton/,https://cafesatlas.com/stats/
+243,Reading,PA,Pennsylvania,17,https://cafesatlas.com/pennsylvania/reading/,https://cafesatlas.com/stats/
+244,Westminster,CA,California,17,https://cafesatlas.com/california/westminster/,https://cafesatlas.com/stats/
+245,Annapolis,MD,Maryland,16,https://cafesatlas.com/maryland/annapolis/,https://cafesatlas.com/stats/
+246,Athens,GA,Georgia,16,https://cafesatlas.com/georgia/athens/,https://cafesatlas.com/stats/
+247,Burlingame,CA,California,16,https://cafesatlas.com/california/burlingame/,https://cafesatlas.com/stats/
+248,Dayton,OH,Ohio,16,https://cafesatlas.com/ohio/dayton/,https://cafesatlas.com/stats/
+249,Kenosha,WI,Wisconsin,16,https://cafesatlas.com/wisconsin/kenosha/,https://cafesatlas.com/stats/
+250,Lafayette,LA,Louisiana,16,https://cafesatlas.com/louisiana/lafayette/,https://cafesatlas.com/stats/

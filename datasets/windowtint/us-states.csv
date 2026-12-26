@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1616,39431263,4.1,55.9,13.9,https://windowtintatlas.com/stats/
+FL,Florida,1257,23372215,5.38,57.5,12.2,https://windowtintatlas.com/stats/
+TX,Texas,1149,31290831,3.67,53.4,10.0,https://windowtintatlas.com/stats/
+GA,Georgia,418,11180878,3.74,51.0,9.6,https://windowtintatlas.com/stats/
+AZ,Arizona,389,7582384,5.13,62.2,9.8,https://windowtintatlas.com/stats/
+NC,North Carolina,382,11046024,3.46,56.0,13.9,https://windowtintatlas.com/stats/
+IL,Illinois,309,12710158,2.43,54.4,7.4,https://windowtintatlas.com/stats/
+CO,Colorado,286,5957493,4.8,65.0,15.7,https://windowtintatlas.com/stats/
+OH,Ohio,267,11883304,2.25,53.6,8.6,https://windowtintatlas.com/stats/
+PA,Pennsylvania,258,13078751,1.97,51.9,5.0,https://windowtintatlas.com/stats/
+TN,Tennessee,250,7227750,3.46,54.0,14.4,https://windowtintatlas.com/stats/
+MD,Maryland,229,6263220,3.66,56.3,9.6,https://windowtintatlas.com/stats/
+NY,New York,225,19867248,1.13,59.1,10.2,https://windowtintatlas.com/stats/
+MO,Missouri,222,6245466,3.55,61.3,9.9,https://windowtintatlas.com/stats/
+VA,Virginia,216,8811195,2.45,60.6,20.8,https://windowtintatlas.com/stats/
+SC,South Carolina,214,5478831,3.91,57.9,14.5,https://windowtintatlas.com/stats/
+WA,Washington,209,7958180,2.63,67.0,14.8,https://windowtintatlas.com/stats/
+IN,Indiana,208,6924275,3.0,53.4,11.5,https://windowtintatlas.com/stats/
+LA,Louisiana,188,4597740,4.09,53.7,9.0,https://windowtintatlas.com/stats/
+AL,Alabama,186,5157699,3.61,47.3,10.8,https://windowtintatlas.com/stats/
+MI,Michigan,181,10140459,1.78,61.9,11.6,https://windowtintatlas.com/stats/
+NJ,New Jersey,168,9500851,1.77,56.5,7.1,https://windowtintatlas.com/stats/
+NV,Nevada,165,3267467,5.05,58.2,9.1,https://windowtintatlas.com/stats/
+KY,Kentucky,164,4588372,3.57,48.2,11.6,https://windowtintatlas.com/stats/
+OK,Oklahoma,156,4095393,3.81,47.4,7.1,https://windowtintatlas.com/stats/
+WI,Wisconsin,125,5960975,2.1,60.0,12.0,https://windowtintatlas.com/stats/
+UT,Utah,122,3503613,3.48,63.9,13.9,https://windowtintatlas.com/stats/
+OR,Oregon,117,4272371,2.74,59.8,12.0,https://windowtintatlas.com/stats/
+MS,Mississippi,114,2943045,3.87,35.1,7.0,https://windowtintatlas.com/stats/
+NM,New Mexico,105,2130256,4.93,41.9,6.7,https://windowtintatlas.com/stats/
+AR,Arkansas,102,3088354,3.3,43.1,10.8,https://windowtintatlas.com/stats/
+MA,Massachusetts,97,7136171,1.36,72.2,8.2,https://windowtintatlas.com/stats/
+CT,Connecticut,93,3675069,2.53,52.7,6.5,https://windowtintatlas.com/stats/
+MN,Minnesota,85,5793151,1.47,74.1,10.6,https://windowtintatlas.com/stats/
+HI,Hawaii,76,1446146,5.26,61.8,13.2,https://windowtintatlas.com/stats/
+ID,Idaho,76,2001619,3.8,53.9,14.5,https://windowtintatlas.com/stats/
+KS,Kansas,76,2970606,2.56,63.2,15.8,https://windowtintatlas.com/stats/
+NE,Nebraska,64,2005465,3.19,50.0,7.8,https://windowtintatlas.com/stats/
+IA,Iowa,53,3241488,1.64,52.8,7.5,https://windowtintatlas.com/stats/
+WV,West Virginia,52,1769979,2.94,50.0,1.9,https://windowtintatlas.com/stats/
+SD,South Dakota,33,924669,3.57,66.7,21.2,https://windowtintatlas.com/stats/
+ME,Maine,32,1405012,2.28,50.0,3.1,https://windowtintatlas.com/stats/
+MT,Montana,32,1137233,2.81,65.6,25.0,https://windowtintatlas.com/stats/
+DE,Delaware,31,1051917,2.95,61.3,3.2,https://windowtintatlas.com/stats/
+RI,Rhode Island,22,1112308,1.98,45.5,4.5,https://windowtintatlas.com/stats/
+NH,New Hampshire,19,1409032,1.35,84.2,5.3,https://windowtintatlas.com/stats/
+ND,North Dakota,19,796568,2.39,57.9,5.3,https://windowtintatlas.com/stats/
+WY,Wyoming,17,587618,2.89,70.6,11.8,https://windowtintatlas.com/stats/
+VT,Vermont,9,648493,1.39,77.8,0.0,https://windowtintatlas.com/stats/
+AK,Alaska,7,740133,0.95,14.3,14.3,https://windowtintatlas.com/stats/
+DC,District of Columbia,2,702250,0.28,100.0,50.0,https://windowtintatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Austin,TX,Texas,19,https://dogwashatlas.com/texas/austin/,https://dogwashatlas.com/stats/
+2,Dallas,TX,Texas,19,https://dogwashatlas.com/texas/dallas/,https://dogwashatlas.com/stats/
+3,Charlotte,NC,North Carolina,12,https://dogwashatlas.com/north-carolina/charlotte/,https://dogwashatlas.com/stats/
+4,Houston,TX,Texas,12,https://dogwashatlas.com/texas/houston/,https://dogwashatlas.com/stats/
+5,San Antonio,TX,Texas,11,https://dogwashatlas.com/texas/san-antonio/,https://dogwashatlas.com/stats/
+6,Colorado Springs,CO,Colorado,10,https://dogwashatlas.com/colorado/colorado-springs/,https://dogwashatlas.com/stats/
+7,Fort Worth,TX,Texas,10,https://dogwashatlas.com/texas/fort-worth/,https://dogwashatlas.com/stats/
+8,Chicago,IL,Illinois,9,https://dogwashatlas.com/illinois/chicago/,https://dogwashatlas.com/stats/
+9,Detroit,MI,Michigan,9,https://dogwashatlas.com/michigan/detroit/,https://dogwashatlas.com/stats/
+10,Eugene,OR,Oregon,9,https://dogwashatlas.com/oregon/eugene/,https://dogwashatlas.com/stats/
+11,Phoenix,AZ,Arizona,9,https://dogwashatlas.com/arizona/phoenix/,https://dogwashatlas.com/stats/
+12,Columbus,OH,Ohio,8,https://dogwashatlas.com/ohio/columbus/,https://dogwashatlas.com/stats/
+13,Livonia,MI,Michigan,8,https://dogwashatlas.com/michigan/livonia/,https://dogwashatlas.com/stats/
+14,Los Angeles,CA,California,8,https://dogwashatlas.com/california/los-angeles/,https://dogwashatlas.com/stats/
+15,Omaha,NE,Nebraska,8,https://dogwashatlas.com/nebraska/omaha/,https://dogwashatlas.com/stats/
+16,Portland,OR,Oregon,8,https://dogwashatlas.com/oregon/portland/,https://dogwashatlas.com/stats/
+17,San Diego,CA,California,8,https://dogwashatlas.com/california/san-diego/,https://dogwashatlas.com/stats/
+18,Tampa,FL,Florida,8,https://dogwashatlas.com/florida/tampa/,https://dogwashatlas.com/stats/
+19,Katy,TX,Texas,7,https://dogwashatlas.com/texas/katy/,https://dogwashatlas.com/stats/
+20,Knoxville,TN,Tennessee,7,https://dogwashatlas.com/tennessee/knoxville/,https://dogwashatlas.com/stats/
+21,Nashville,TN,Tennessee,7,https://dogwashatlas.com/tennessee/nashville/,https://dogwashatlas.com/stats/
+22,Pittsburgh,PA,Pennsylvania,7,https://dogwashatlas.com/pennsylvania/pittsburgh/,https://dogwashatlas.com/stats/
+23,Reno,NV,Nevada,7,https://dogwashatlas.com/nevada/reno/,https://dogwashatlas.com/stats/
+24,Rochester,NY,New York,7,https://dogwashatlas.com/new-york/rochester/,https://dogwashatlas.com/stats/
+25,Sacramento,CA,California,7,https://dogwashatlas.com/california/sacramento/,https://dogwashatlas.com/stats/
+26,Ann Arbor,MI,Michigan,6,https://dogwashatlas.com/michigan/ann-arbor/,https://dogwashatlas.com/stats/
+27,Charleston,SC,South Carolina,6,https://dogwashatlas.com/south-carolina/charleston/,https://dogwashatlas.com/stats/
+28,Frisco,TX,Texas,6,https://dogwashatlas.com/texas/frisco/,https://dogwashatlas.com/stats/
+29,Indianapolis,IN,Indiana,6,https://dogwashatlas.com/indiana/indianapolis/,https://dogwashatlas.com/stats/
+30,Memphis,TN,Tennessee,6,https://dogwashatlas.com/tennessee/memphis/,https://dogwashatlas.com/stats/
+31,Springfield,MO,Missouri,6,https://dogwashatlas.com/missouri/springfield/,https://dogwashatlas.com/stats/
+32,Akron,OH,Ohio,5,https://dogwashatlas.com/ohio/akron/,https://dogwashatlas.com/stats/
+33,Atlanta,GA,Georgia,5,https://dogwashatlas.com/georgia/atlanta/,https://dogwashatlas.com/stats/
+34,Cincinnati,OH,Ohio,5,https://dogwashatlas.com/ohio/cincinnati/,https://dogwashatlas.com/stats/
+35,Cypress,TX,Texas,5,https://dogwashatlas.com/texas/cypress/,https://dogwashatlas.com/stats/
+36,Denver,CO,Colorado,5,https://dogwashatlas.com/colorado/denver/,https://dogwashatlas.com/stats/
+37,Fort Collins,CO,Colorado,5,https://dogwashatlas.com/colorado/fort-collins/,https://dogwashatlas.com/stats/
+38,Las Vegas,NV,Nevada,5,https://dogwashatlas.com/nevada/las-vegas/,https://dogwashatlas.com/stats/
+39,Littleton,CO,Colorado,5,https://dogwashatlas.com/colorado/littleton/,https://dogwashatlas.com/stats/
+40,Marietta,GA,Georgia,5,https://dogwashatlas.com/georgia/marietta/,https://dogwashatlas.com/stats/
+41,Philadelphia,PA,Pennsylvania,5,https://dogwashatlas.com/pennsylvania/philadelphia/,https://dogwashatlas.com/stats/
+42,Raleigh,NC,North Carolina,5,https://dogwashatlas.com/north-carolina/raleigh/,https://dogwashatlas.com/stats/
+43,Seattle,WA,Washington,5,https://dogwashatlas.com/washington/seattle/,https://dogwashatlas.com/stats/
+44,Sugar Land,TX,Texas,5,https://dogwashatlas.com/texas/sugar-land/,https://dogwashatlas.com/stats/
+45,Toledo,OH,Ohio,5,https://dogwashatlas.com/ohio/toledo/,https://dogwashatlas.com/stats/
+46,Wichita,KS,Kansas,5,https://dogwashatlas.com/kansas/wichita/,https://dogwashatlas.com/stats/
+47,Wilmington,NC,North Carolina,5,https://dogwashatlas.com/north-carolina/wilmington/,https://dogwashatlas.com/stats/
+48,Amherst,NY,New York,4,https://dogwashatlas.com/new-york/amherst/,https://dogwashatlas.com/stats/
+49,Boise,ID,Idaho,4,https://dogwashatlas.com/idaho/boise/,https://dogwashatlas.com/stats/
+50,Bradenton,FL,Florida,4,https://dogwashatlas.com/florida/bradenton/,https://dogwashatlas.com/stats/
+51,Buffalo,NY,New York,4,https://dogwashatlas.com/new-york/buffalo/,https://dogwashatlas.com/stats/
+52,Charlottesville,VA,Virginia,4,https://dogwashatlas.com/virginia/charlottesville/,https://dogwashatlas.com/stats/
+53,Cranston,RI,Rhode Island,4,https://dogwashatlas.com/rhode-island/cranston/,https://dogwashatlas.com/stats/
+54,Cumming,GA,Georgia,4,https://dogwashatlas.com/georgia/cumming/,https://dogwashatlas.com/stats/
+55,Edmond,OK,Oklahoma,4,https://dogwashatlas.com/oklahoma/edmond/,https://dogwashatlas.com/stats/
+56,Grand Rapids,MI,Michigan,4,https://dogwashatlas.com/michigan/grand-rapids/,https://dogwashatlas.com/stats/
+57,Greenville,SC,South Carolina,4,https://dogwashatlas.com/south-carolina/greenville/,https://dogwashatlas.com/stats/
+58,McKinney,TX,Texas,4,https://dogwashatlas.com/texas/mckinney/,https://dogwashatlas.com/stats/
+59,Oklahoma City,OK,Oklahoma,4,https://dogwashatlas.com/oklahoma/oklahoma-city/,https://dogwashatlas.com/stats/
+60,Plano,TX,Texas,4,https://dogwashatlas.com/texas/plano/,https://dogwashatlas.com/stats/
+61,Prosper,TX,Texas,4,https://dogwashatlas.com/texas/prosper/,https://dogwashatlas.com/stats/
+62,Richmond,VA,Virginia,4,https://dogwashatlas.com/virginia/richmond/,https://dogwashatlas.com/stats/
+63,Rochester Hills,MI,Michigan,4,https://dogwashatlas.com/michigan/rochester-hills/,https://dogwashatlas.com/stats/
+64,Roseville,CA,California,4,https://dogwashatlas.com/california/roseville/,https://dogwashatlas.com/stats/
+65,San Francisco,CA,California,4,https://dogwashatlas.com/california/san-francisco/,https://dogwashatlas.com/stats/
+66,Scottsdale,AZ,Arizona,4,https://dogwashatlas.com/arizona/scottsdale/,https://dogwashatlas.com/stats/
+67,Shawnee,KS,Kansas,4,https://dogwashatlas.com/kansas/shawnee/,https://dogwashatlas.com/stats/
+68,Albuquerque,NM,New Mexico,3,https://dogwashatlas.com/new-mexico/albuquerque/,https://dogwashatlas.com/stats/
+69,Allen,TX,Texas,3,https://dogwashatlas.com/texas/allen/,https://dogwashatlas.com/stats/
+70,Amarillo,TX,Texas,3,https://dogwashatlas.com/texas/amarillo/,https://dogwashatlas.com/stats/
+71,Arlington Heights,IL,Illinois,3,https://dogwashatlas.com/illinois/arlington-heights/,https://dogwashatlas.com/stats/
+72,Asheville,NC,North Carolina,3,https://dogwashatlas.com/north-carolina/asheville/,https://dogwashatlas.com/stats/
+73,Aurora,IL,Illinois,3,https://dogwashatlas.com/illinois/aurora/,https://dogwashatlas.com/stats/
+74,Bend,OR,Oregon,3,https://dogwashatlas.com/oregon/bend/,https://dogwashatlas.com/stats/
+75,Canton,OH,Ohio,3,https://dogwashatlas.com/ohio/canton/,https://dogwashatlas.com/stats/
+76,Carmel,IN,Indiana,3,https://dogwashatlas.com/indiana/carmel/,https://dogwashatlas.com/stats/
+77,Cary,NC,North Carolina,3,https://dogwashatlas.com/north-carolina/cary/,https://dogwashatlas.com/stats/
+78,Centerville,OH,Ohio,3,https://dogwashatlas.com/ohio/centerville/,https://dogwashatlas.com/stats/
+79,Conroe,TX,Texas,3,https://dogwashatlas.com/texas/conroe/,https://dogwashatlas.com/stats/
+80,Corpus Christi,TX,Texas,3,https://dogwashatlas.com/texas/corpus-christi/,https://dogwashatlas.com/stats/
+81,Cuyahoga Falls,OH,Ohio,3,https://dogwashatlas.com/ohio/cuyahoga-falls/,https://dogwashatlas.com/stats/
+82,Delaware,OH,Ohio,3,https://dogwashatlas.com/ohio/delaware/,https://dogwashatlas.com/stats/
+83,Des Moines,IA,Iowa,3,https://dogwashatlas.com/iowa/des-moines/,https://dogwashatlas.com/stats/
+84,Elk Grove,CA,California,3,https://dogwashatlas.com/california/elk-grove/,https://dogwashatlas.com/stats/
+85,Evanston,IL,Illinois,3,https://dogwashatlas.com/illinois/evanston/,https://dogwashatlas.com/stats/
+86,Fishers,IN,Indiana,3,https://dogwashatlas.com/indiana/fishers/,https://dogwashatlas.com/stats/
+87,Flower Mound,TX,Texas,3,https://dogwashatlas.com/texas/flower-mound/,https://dogwashatlas.com/stats/
+88,Fort Wayne,IN,Indiana,3,https://dogwashatlas.com/indiana/fort-wayne/,https://dogwashatlas.com/stats/
+89,Fresno,CA,California,3,https://dogwashatlas.com/california/fresno/,https://dogwashatlas.com/stats/
+90,Garland,TX,Texas,3,https://dogwashatlas.com/texas/garland/,https://dogwashatlas.com/stats/
+91,Gilbert,AZ,Arizona,3,https://dogwashatlas.com/arizona/gilbert/,https://dogwashatlas.com/stats/
+92,Greensboro,NC,North Carolina,3,https://dogwashatlas.com/north-carolina/greensboro/,https://dogwashatlas.com/stats/
+93,Hickory,NC,North Carolina,3,https://dogwashatlas.com/north-carolina/hickory/,https://dogwashatlas.com/stats/
+94,Hillsboro,MO,Missouri,3,https://dogwashatlas.com/missouri/hillsboro/,https://dogwashatlas.com/stats/
+95,Huntsville,AL,Alabama,3,https://dogwashatlas.com/alabama/huntsville/,https://dogwashatlas.com/stats/
+96,Keller,TX,Texas,3,https://dogwashatlas.com/texas/keller/,https://dogwashatlas.com/stats/
+97,Kent,WA,Washington,3,https://dogwashatlas.com/washington/kent/,https://dogwashatlas.com/stats/
+98,Lexington,KY,Kentucky,3,https://dogwashatlas.com/kentucky/lexington/,https://dogwashatlas.com/stats/
+99,Loveland,CO,Colorado,3,https://dogwashatlas.com/colorado/loveland/,https://dogwashatlas.com/stats/
+100,Milford,OH,Ohio,3,https://dogwashatlas.com/ohio/milford/,https://dogwashatlas.com/stats/
+101,Mobile,AL,Alabama,3,https://dogwashatlas.com/alabama/mobile/,https://dogwashatlas.com/stats/
+102,Naperville,IL,Illinois,3,https://dogwashatlas.com/illinois/naperville/,https://dogwashatlas.com/stats/
+103,New York,NY,New York,3,https://dogwashatlas.com/new-york/new-york/,https://dogwashatlas.com/stats/
+104,North Richland Hills,TX,Texas,3,https://dogwashatlas.com/texas/north-richland-hills/,https://dogwashatlas.com/stats/
+105,Parrish,FL,Florida,3,https://dogwashatlas.com/florida/parrish/,https://dogwashatlas.com/stats/
+106,Peachtree City,GA,Georgia,3,https://dogwashatlas.com/georgia/peachtree-city/,https://dogwashatlas.com/stats/
+107,Richardson,TX,Texas,3,https://dogwashatlas.com/texas/richardson/,https://dogwashatlas.com/stats/
+108,Santa Rosa,CA,California,3,https://dogwashatlas.com/california/santa-rosa/,https://dogwashatlas.com/stats/
+109,Sarasota,FL,Florida,3,https://dogwashatlas.com/florida/sarasota/,https://dogwashatlas.com/stats/
+110,Sioux Falls,SD,South Dakota,3,https://dogwashatlas.com/south-dakota/sioux-falls/,https://dogwashatlas.com/stats/
+111,South Lake Tahoe,CA,California,3,https://dogwashatlas.com/california/south-lake-tahoe/,https://dogwashatlas.com/stats/
+112,St Louis,MO,Missouri,3,https://dogwashatlas.com/missouri/st-louis/,https://dogwashatlas.com/stats/
+113,Tucson,AZ,Arizona,3,https://dogwashatlas.com/arizona/tucson/,https://dogwashatlas.com/stats/
+114,Tulsa,OK,Oklahoma,3,https://dogwashatlas.com/oklahoma/tulsa/,https://dogwashatlas.com/stats/
+115,Vancouver,WA,Washington,3,https://dogwashatlas.com/washington/vancouver/,https://dogwashatlas.com/stats/
+116,Victor,NY,New York,3,https://dogwashatlas.com/new-york/victor/,https://dogwashatlas.com/stats/
+117,Virginia Beach,VA,Virginia,3,https://dogwashatlas.com/virginia/virginia-beach/,https://dogwashatlas.com/stats/
+118,Waterford,MI,Michigan,3,https://dogwashatlas.com/michigan/waterford/,https://dogwashatlas.com/stats/
+119,Wayne,PA,Pennsylvania,3,https://dogwashatlas.com/pennsylvania/wayne/,https://dogwashatlas.com/stats/
+120,Webster,NY,New York,3,https://dogwashatlas.com/new-york/webster/,https://dogwashatlas.com/stats/
+121,Winston-Salem,NC,North Carolina,3,https://dogwashatlas.com/north-carolina/winston-salem/,https://dogwashatlas.com/stats/
+122,Abilene,TX,Texas,2,https://dogwashatlas.com/texas/abilene/,https://dogwashatlas.com/stats/
+123,Acton,MA,Massachusetts,2,https://dogwashatlas.com/massachusetts/acton/,https://dogwashatlas.com/stats/
+124,Albany,NY,New York,2,https://dogwashatlas.com/new-york/albany/,https://dogwashatlas.com/stats/
+125,Alexandria,VA,Virginia,2,https://dogwashatlas.com/virginia/alexandria/,https://dogwashatlas.com/stats/
+126,Alpharetta,GA,Georgia,2,https://dogwashatlas.com/georgia/alpharetta/,https://dogwashatlas.com/stats/
+127,American Fork,UT,Utah,2,https://dogwashatlas.com/utah/american-fork/,https://dogwashatlas.com/stats/
+128,Ankeny,IA,Iowa,2,https://dogwashatlas.com/iowa/ankeny/,https://dogwashatlas.com/stats/
+129,Argyle,TX,Texas,2,https://dogwashatlas.com/texas/argyle/,https://dogwashatlas.com/stats/
+130,Arlington,TX,Texas,2,https://dogwashatlas.com/texas/arlington/,https://dogwashatlas.com/stats/
+131,Arroyo Grande,CA,California,2,https://dogwashatlas.com/california/arroyo-grande/,https://dogwashatlas.com/stats/
+132,Arvada,CO,Colorado,2,https://dogwashatlas.com/colorado/arvada/,https://dogwashatlas.com/stats/
+133,Attleboro,MA,Massachusetts,2,https://dogwashatlas.com/massachusetts/attleboro/,https://dogwashatlas.com/stats/
+134,Auburn,CA,California,2,https://dogwashatlas.com/california/auburn/,https://dogwashatlas.com/stats/
+135,Aurora,CO,Colorado,2,https://dogwashatlas.com/colorado/aurora/,https://dogwashatlas.com/stats/
+136,Austin,MN,Minnesota,2,https://dogwashatlas.com/minnesota/austin/,https://dogwashatlas.com/stats/
+137,Avon,CT,Connecticut,2,https://dogwashatlas.com/connecticut/avon/,https://dogwashatlas.com/stats/
+138,Avon,IN,Indiana,2,https://dogwashatlas.com/indiana/avon/,https://dogwashatlas.com/stats/
+139,Bakersfield,CA,California,2,https://dogwashatlas.com/california/bakersfield/,https://dogwashatlas.com/stats/
+140,Baton Rouge,LA,Louisiana,2,https://dogwashatlas.com/louisiana/baton-rouge/,https://dogwashatlas.com/stats/
+141,Baytown,TX,Texas,2,https://dogwashatlas.com/texas/baytown/,https://dogwashatlas.com/stats/
+142,Beavercreek,OH,Ohio,2,https://dogwashatlas.com/ohio/beavercreek/,https://dogwashatlas.com/stats/
+143,Bedford,NH,New Hampshire,2,https://dogwashatlas.com/new-hampshire/bedford/,https://dogwashatlas.com/stats/
+144,Bel Air,MD,Maryland,2,https://dogwashatlas.com/maryland/bel-air/,https://dogwashatlas.com/stats/
+145,Bellevue,WA,Washington,2,https://dogwashatlas.com/washington/bellevue/,https://dogwashatlas.com/stats/
+146,Bellingham,WA,Washington,2,https://dogwashatlas.com/washington/bellingham/,https://dogwashatlas.com/stats/
+147,Berwyn,IL,Illinois,2,https://dogwashatlas.com/illinois/berwyn/,https://dogwashatlas.com/stats/
+148,Birmingham,AL,Alabama,2,https://dogwashatlas.com/alabama/birmingham/,https://dogwashatlas.com/stats/
+149,Blaine,MN,Minnesota,2,https://dogwashatlas.com/minnesota/blaine/,https://dogwashatlas.com/stats/
+150,Bloomfield Hills,MI,Michigan,2,https://dogwashatlas.com/michigan/bloomfield-hills/,https://dogwashatlas.com/stats/
+151,Boca Raton,FL,Florida,2,https://dogwashatlas.com/florida/boca-raton/,https://dogwashatlas.com/stats/
+152,Bolingbrook,IL,Illinois,2,https://dogwashatlas.com/illinois/bolingbrook/,https://dogwashatlas.com/stats/
+153,Boone,NC,North Carolina,2,https://dogwashatlas.com/north-carolina/boone/,https://dogwashatlas.com/stats/
+154,Brentwood,TN,Tennessee,2,https://dogwashatlas.com/tennessee/brentwood/,https://dogwashatlas.com/stats/
+155,Brighton,MI,Michigan,2,https://dogwashatlas.com/michigan/brighton/,https://dogwashatlas.com/stats/
+156,Brookings,OR,Oregon,2,https://dogwashatlas.com/oregon/brookings/,https://dogwashatlas.com/stats/
+157,Brooklyn,NY,New York,2,https://dogwashatlas.com/new-york/brooklyn/,https://dogwashatlas.com/stats/
+158,Buda,TX,Texas,2,https://dogwashatlas.com/texas/buda/,https://dogwashatlas.com/stats/
+159,Campbell,CA,California,2,https://dogwashatlas.com/california/campbell/,https://dogwashatlas.com/stats/
+160,Canton,MI,Michigan,2,https://dogwashatlas.com/michigan/canton/,https://dogwashatlas.com/stats/
+161,Cape Girardeau,MO,Missouri,2,https://dogwashatlas.com/missouri/cape-girardeau/,https://dogwashatlas.com/stats/
+162,Carson City,NV,Nevada,2,https://dogwashatlas.com/nevada/carson-city/,https://dogwashatlas.com/stats/
+163,Cedar Hill,TX,Texas,2,https://dogwashatlas.com/texas/cedar-hill/,https://dogwashatlas.com/stats/
+164,Cedar Park,TX,Texas,2,https://dogwashatlas.com/texas/cedar-park/,https://dogwashatlas.com/stats/
+165,Chandler,AZ,Arizona,2,https://dogwashatlas.com/arizona/chandler/,https://dogwashatlas.com/stats/
+166,Chapel Hill,NC,North Carolina,2,https://dogwashatlas.com/north-carolina/chapel-hill/,https://dogwashatlas.com/stats/
+167,Chattanooga,TN,Tennessee,2,https://dogwashatlas.com/tennessee/chattanooga/,https://dogwashatlas.com/stats/
+168,Chesapeake,VA,Virginia,2,https://dogwashatlas.com/virginia/chesapeake/,https://dogwashatlas.com/stats/
+169,Chesterfield Twp,MI,Michigan,2,https://dogwashatlas.com/michigan/chesterfield-twp/,https://dogwashatlas.com/stats/
+170,Chula Vista,CA,California,2,https://dogwashatlas.com/california/chula-vista/,https://dogwashatlas.com/stats/
+171,Clearwater,FL,Florida,2,https://dogwashatlas.com/florida/clearwater/,https://dogwashatlas.com/stats/
+172,Cloverdale,CA,California,2,https://dogwashatlas.com/california/cloverdale/,https://dogwashatlas.com/stats/
+173,Coconut Creek,FL,Florida,2,https://dogwashatlas.com/florida/coconut-creek/,https://dogwashatlas.com/stats/
+174,Coeur D'Alene,ID,Idaho,2,https://dogwashatlas.com/idaho/coeur-d-alene/,https://dogwashatlas.com/stats/
+175,Columbia,SC,South Carolina,2,https://dogwashatlas.com/south-carolina/columbia/,https://dogwashatlas.com/stats/
+176,Concord,NC,North Carolina,2,https://dogwashatlas.com/north-carolina/concord/,https://dogwashatlas.com/stats/
+177,Coppell,TX,Texas,2,https://dogwashatlas.com/texas/coppell/,https://dogwashatlas.com/stats/
+178,Cottonwood Heights,UT,Utah,2,https://dogwashatlas.com/utah/cottonwood-heights/,https://dogwashatlas.com/stats/
+179,Dayton,OH,Ohio,2,https://dogwashatlas.com/ohio/dayton/,https://dogwashatlas.com/stats/
+180,Deer Park,NY,New York,2,https://dogwashatlas.com/new-york/deer-park/,https://dogwashatlas.com/stats/
+181,Deerfield,IL,Illinois,2,https://dogwashatlas.com/illinois/deerfield/,https://dogwashatlas.com/stats/
+182,Des Plaines,IL,Illinois,2,https://dogwashatlas.com/illinois/des-plaines/,https://dogwashatlas.com/stats/
+183,Dripping Springs,TX,Texas,2,https://dogwashatlas.com/texas/dripping-springs/,https://dogwashatlas.com/stats/
+184,Dublin,OH,Ohio,2,https://dogwashatlas.com/ohio/dublin/,https://dogwashatlas.com/stats/
+185,Dunwoody,GA,Georgia,2,https://dogwashatlas.com/georgia/dunwoody/,https://dogwashatlas.com/stats/
+186,Eden Prairie,MN,Minnesota,2,https://dogwashatlas.com/minnesota/eden-prairie/,https://dogwashatlas.com/stats/
+187,Elkhorn,NE,Nebraska,2,https://dogwashatlas.com/nebraska/elkhorn/,https://dogwashatlas.com/stats/
+188,Erie,PA,Pennsylvania,2,https://dogwashatlas.com/pennsylvania/erie/,https://dogwashatlas.com/stats/
+189,Fairfax,VA,Virginia,2,https://dogwashatlas.com/virginia/fairfax/,https://dogwashatlas.com/stats/
+190,Farragut,TN,Tennessee,2,https://dogwashatlas.com/tennessee/farragut/,https://dogwashatlas.com/stats/
+191,Federal Way,WA,Washington,2,https://dogwashatlas.com/washington/federal-way/,https://dogwashatlas.com/stats/
+192,Fernley,NV,Nevada,2,https://dogwashatlas.com/nevada/fernley/,https://dogwashatlas.com/stats/
+193,Folsom,CA,California,2,https://dogwashatlas.com/california/folsom/,https://dogwashatlas.com/stats/
+194,Forney,TX,Texas,2,https://dogwashatlas.com/texas/forney/,https://dogwashatlas.com/stats/
+195,Fort Lauderdale,FL,Florida,2,https://dogwashatlas.com/florida/fort-lauderdale/,https://dogwashatlas.com/stats/
+196,Fort Mill,SC,South Carolina,2,https://dogwashatlas.com/south-carolina/fort-mill/,https://dogwashatlas.com/stats/
+197,Fort Myers,FL,Florida,2,https://dogwashatlas.com/florida/fort-myers/,https://dogwashatlas.com/stats/
+198,Franklin,MA,Massachusetts,2,https://dogwashatlas.com/massachusetts/franklin/,https://dogwashatlas.com/stats/
+199,Fredericksburg,VA,Virginia,2,https://dogwashatlas.com/virginia/fredericksburg/,https://dogwashatlas.com/stats/
+200,Friendswood,TX,Texas,2,https://dogwashatlas.com/texas/friendswood/,https://dogwashatlas.com/stats/
+201,Gardnerville,NV,Nevada,2,https://dogwashatlas.com/nevada/gardnerville/,https://dogwashatlas.com/stats/
+202,Garfield Heights,OH,Ohio,2,https://dogwashatlas.com/ohio/garfield-heights/,https://dogwashatlas.com/stats/
+203,Garwood,NJ,New Jersey,2,https://dogwashatlas.com/new-jersey/garwood/,https://dogwashatlas.com/stats/
+204,Goodyear,AZ,Arizona,2,https://dogwashatlas.com/arizona/goodyear/,https://dogwashatlas.com/stats/
+205,Grand Island,NY,New York,2,https://dogwashatlas.com/new-york/grand-island/,https://dogwashatlas.com/stats/
+206,Granite Bay,CA,California,2,https://dogwashatlas.com/california/granite-bay/,https://dogwashatlas.com/stats/
+207,Grants Pass,OR,Oregon,2,https://dogwashatlas.com/oregon/grants-pass/,https://dogwashatlas.com/stats/
+208,Grapevine,TX,Texas,2,https://dogwashatlas.com/texas/grapevine/,https://dogwashatlas.com/stats/
+209,Greer,SC,South Carolina,2,https://dogwashatlas.com/south-carolina/greer/,https://dogwashatlas.com/stats/
+210,Henderson,NV,Nevada,2,https://dogwashatlas.com/nevada/henderson/,https://dogwashatlas.com/stats/
+211,Holladay,UT,Utah,2,https://dogwashatlas.com/utah/holladay/,https://dogwashatlas.com/stats/
+212,Holland,MI,Michigan,2,https://dogwashatlas.com/michigan/holland/,https://dogwashatlas.com/stats/
+213,Houma,LA,Louisiana,2,https://dogwashatlas.com/louisiana/houma/,https://dogwashatlas.com/stats/
+214,Hudson,WI,Wisconsin,2,https://dogwashatlas.com/wisconsin/hudson/,https://dogwashatlas.com/stats/
+215,Independence,KY,Kentucky,2,https://dogwashatlas.com/kentucky/independence/,https://dogwashatlas.com/stats/
+216,Irving,TX,Texas,2,https://dogwashatlas.com/texas/irving/,https://dogwashatlas.com/stats/
+217,Jackson,MS,Mississippi,2,https://dogwashatlas.com/mississippi/jackson/,https://dogwashatlas.com/stats/
+218,Jackson,WY,Wyoming,2,https://dogwashatlas.com/wyoming/jackson/,https://dogwashatlas.com/stats/
+219,Kankakee,IL,Illinois,2,https://dogwashatlas.com/illinois/kankakee/,https://dogwashatlas.com/stats/
+220,Kenosha,WI,Wisconsin,2,https://dogwashatlas.com/wisconsin/kenosha/,https://dogwashatlas.com/stats/
+221,Kissimmee,FL,Florida,2,https://dogwashatlas.com/florida/kissimmee/,https://dogwashatlas.com/stats/
+222,Kokomo,IN,Indiana,2,https://dogwashatlas.com/indiana/kokomo/,https://dogwashatlas.com/stats/
+223,La Habra,CA,California,2,https://dogwashatlas.com/california/la-habra/,https://dogwashatlas.com/stats/
+224,La Mesa,CA,California,2,https://dogwashatlas.com/california/la-mesa/,https://dogwashatlas.com/stats/
+225,Lake Havasu City,AZ,Arizona,2,https://dogwashatlas.com/arizona/lake-havasu-city/,https://dogwashatlas.com/stats/
+226,Lakewood,CA,California,2,https://dogwashatlas.com/california/lakewood/,https://dogwashatlas.com/stats/
+227,Lakewood,CO,Colorado,2,https://dogwashatlas.com/colorado/lakewood/,https://dogwashatlas.com/stats/
+228,Largo,FL,Florida,2,https://dogwashatlas.com/florida/largo/,https://dogwashatlas.com/stats/
+229,League City,TX,Texas,2,https://dogwashatlas.com/texas/league-city/,https://dogwashatlas.com/stats/
+230,Lee's Summit,MO,Missouri,2,https://dogwashatlas.com/missouri/lee-s-summit/,https://dogwashatlas.com/stats/
+231,Leesburg,VA,Virginia,2,https://dogwashatlas.com/virginia/leesburg/,https://dogwashatlas.com/stats/
+232,Lenexa,KS,Kansas,2,https://dogwashatlas.com/kansas/lenexa/,https://dogwashatlas.com/stats/
+233,Lilburn,GA,Georgia,2,https://dogwashatlas.com/georgia/lilburn/,https://dogwashatlas.com/stats/
+234,Lima,OH,Ohio,2,https://dogwashatlas.com/ohio/lima/,https://dogwashatlas.com/stats/
+235,Lincoln,NE,Nebraska,2,https://dogwashatlas.com/nebraska/lincoln/,https://dogwashatlas.com/stats/
+236,Lincoln City,OR,Oregon,2,https://dogwashatlas.com/oregon/lincoln-city/,https://dogwashatlas.com/stats/
+237,Little Rock,AR,Arkansas,2,https://dogwashatlas.com/arkansas/little-rock/,https://dogwashatlas.com/stats/
+238,Lodi,CA,California,2,https://dogwashatlas.com/california/lodi/,https://dogwashatlas.com/stats/
+239,Long Beach,CA,California,2,https://dogwashatlas.com/california/long-beach/,https://dogwashatlas.com/stats/
+240,Louisville,KY,Kentucky,2,https://dogwashatlas.com/kentucky/louisville/,https://dogwashatlas.com/stats/
+241,Lubbock,TX,Texas,2,https://dogwashatlas.com/texas/lubbock/,https://dogwashatlas.com/stats/
+242,Madison,AL,Alabama,2,https://dogwashatlas.com/alabama/madison/,https://dogwashatlas.com/stats/
+243,Madison,MS,Mississippi,2,https://dogwashatlas.com/mississippi/madison/,https://dogwashatlas.com/stats/
+244,Mansfield,TX,Texas,2,https://dogwashatlas.com/texas/mansfield/,https://dogwashatlas.com/stats/
+245,Manteca,CA,California,2,https://dogwashatlas.com/california/manteca/,https://dogwashatlas.com/stats/
+246,Mashpee,MA,Massachusetts,2,https://dogwashatlas.com/massachusetts/mashpee/,https://dogwashatlas.com/stats/
+247,McAllen,TX,Texas,2,https://dogwashatlas.com/texas/mcallen/,https://dogwashatlas.com/stats/
+248,Medford,OR,Oregon,2,https://dogwashatlas.com/oregon/medford/,https://dogwashatlas.com/stats/
+249,Mesa,AZ,Arizona,2,https://dogwashatlas.com/arizona/mesa/,https://dogwashatlas.com/stats/
+250,Miami,FL,Florida,2,https://dogwashatlas.com/florida/miami/,https://dogwashatlas.com/stats/

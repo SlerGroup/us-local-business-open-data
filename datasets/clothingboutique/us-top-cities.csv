@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,248,https://clothingboutiqueatlas.com/texas/houston/,https://clothingboutiqueatlas.com/stats/
+2,New York,NY,New York,196,https://clothingboutiqueatlas.com/new-york/new-york/,https://clothingboutiqueatlas.com/stats/
+3,Chicago,IL,Illinois,158,https://clothingboutiqueatlas.com/illinois/chicago/,https://clothingboutiqueatlas.com/stats/
+4,Los Angeles,CA,California,153,https://clothingboutiqueatlas.com/california/los-angeles/,https://clothingboutiqueatlas.com/stats/
+5,Miami,FL,Florida,141,https://clothingboutiqueatlas.com/florida/miami/,https://clothingboutiqueatlas.com/stats/
+6,Atlanta,GA,Georgia,105,https://clothingboutiqueatlas.com/georgia/atlanta/,https://clothingboutiqueatlas.com/stats/
+7,Las Vegas,NV,Nevada,95,https://clothingboutiqueatlas.com/nevada/las-vegas/,https://clothingboutiqueatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,88,https://clothingboutiqueatlas.com/pennsylvania/philadelphia/,https://clothingboutiqueatlas.com/stats/
+9,San Antonio,TX,Texas,81,https://clothingboutiqueatlas.com/texas/san-antonio/,https://clothingboutiqueatlas.com/stats/
+10,Dallas,TX,Texas,76,https://clothingboutiqueatlas.com/texas/dallas/,https://clothingboutiqueatlas.com/stats/
+11,Tampa,FL,Florida,71,https://clothingboutiqueatlas.com/florida/tampa/,https://clothingboutiqueatlas.com/stats/
+12,Memphis,TN,Tennessee,63,https://clothingboutiqueatlas.com/tennessee/memphis/,https://clothingboutiqueatlas.com/stats/
+13,Phoenix,AZ,Arizona,63,https://clothingboutiqueatlas.com/arizona/phoenix/,https://clothingboutiqueatlas.com/stats/
+14,Brooklyn,NY,New York,60,https://clothingboutiqueatlas.com/new-york/brooklyn/,https://clothingboutiqueatlas.com/stats/
+15,Charlotte,NC,North Carolina,57,https://clothingboutiqueatlas.com/north-carolina/charlotte/,https://clothingboutiqueatlas.com/stats/
+16,Denver,CO,Colorado,55,https://clothingboutiqueatlas.com/colorado/denver/,https://clothingboutiqueatlas.com/stats/
+17,Cincinnati,OH,Ohio,53,https://clothingboutiqueatlas.com/ohio/cincinnati/,https://clothingboutiqueatlas.com/stats/
+18,New Orleans,LA,Louisiana,53,https://clothingboutiqueatlas.com/louisiana/new-orleans/,https://clothingboutiqueatlas.com/stats/
+19,Detroit,MI,Michigan,52,https://clothingboutiqueatlas.com/michigan/detroit/,https://clothingboutiqueatlas.com/stats/
+20,Orlando,FL,Florida,52,https://clothingboutiqueatlas.com/florida/orlando/,https://clothingboutiqueatlas.com/stats/
+21,San Diego,CA,California,50,https://clothingboutiqueatlas.com/california/san-diego/,https://clothingboutiqueatlas.com/stats/
+22,Baton Rouge,LA,Louisiana,48,https://clothingboutiqueatlas.com/louisiana/baton-rouge/,https://clothingboutiqueatlas.com/stats/
+23,Jacksonville,FL,Florida,48,https://clothingboutiqueatlas.com/florida/jacksonville/,https://clothingboutiqueatlas.com/stats/
+24,Nashville,TN,Tennessee,48,https://clothingboutiqueatlas.com/tennessee/nashville/,https://clothingboutiqueatlas.com/stats/
+25,Austin,TX,Texas,47,https://clothingboutiqueatlas.com/texas/austin/,https://clothingboutiqueatlas.com/stats/
+26,Indianapolis,IN,Indiana,47,https://clothingboutiqueatlas.com/indiana/indianapolis/,https://clothingboutiqueatlas.com/stats/
+27,Raleigh,NC,North Carolina,46,https://clothingboutiqueatlas.com/north-carolina/raleigh/,https://clothingboutiqueatlas.com/stats/
+28,Scottsdale,AZ,Arizona,45,https://clothingboutiqueatlas.com/arizona/scottsdale/,https://clothingboutiqueatlas.com/stats/
+29,Baltimore,MD,Maryland,44,https://clothingboutiqueatlas.com/maryland/baltimore/,https://clothingboutiqueatlas.com/stats/
+30,Laredo,TX,Texas,43,https://clothingboutiqueatlas.com/texas/laredo/,https://clothingboutiqueatlas.com/stats/
+31,McAllen,TX,Texas,42,https://clothingboutiqueatlas.com/texas/mcallen/,https://clothingboutiqueatlas.com/stats/
+32,Mobile,AL,Alabama,42,https://clothingboutiqueatlas.com/alabama/mobile/,https://clothingboutiqueatlas.com/stats/
+33,Knoxville,TN,Tennessee,41,https://clothingboutiqueatlas.com/tennessee/knoxville/,https://clothingboutiqueatlas.com/stats/
+34,Louisville,KY,Kentucky,39,https://clothingboutiqueatlas.com/kentucky/louisville/,https://clothingboutiqueatlas.com/stats/
+35,Portland,OR,Oregon,38,https://clothingboutiqueatlas.com/oregon/portland/,https://clothingboutiqueatlas.com/stats/
+36,San Francisco,CA,California,38,https://clothingboutiqueatlas.com/california/san-francisco/,https://clothingboutiqueatlas.com/stats/
+37,Sarasota,FL,Florida,38,https://clothingboutiqueatlas.com/florida/sarasota/,https://clothingboutiqueatlas.com/stats/
+38,Birmingham,AL,Alabama,37,https://clothingboutiqueatlas.com/alabama/birmingham/,https://clothingboutiqueatlas.com/stats/
+39,Huntsville,AL,Alabama,37,https://clothingboutiqueatlas.com/alabama/huntsville/,https://clothingboutiqueatlas.com/stats/
+40,Fort Worth,TX,Texas,36,https://clothingboutiqueatlas.com/texas/fort-worth/,https://clothingboutiqueatlas.com/stats/
+41,Oklahoma City,OK,Oklahoma,36,https://clothingboutiqueatlas.com/oklahoma/oklahoma-city/,https://clothingboutiqueatlas.com/stats/
+42,Sacramento,CA,California,36,https://clothingboutiqueatlas.com/california/sacramento/,https://clothingboutiqueatlas.com/stats/
+43,Boston,MA,Massachusetts,35,https://clothingboutiqueatlas.com/massachusetts/boston/,https://clothingboutiqueatlas.com/stats/
+44,Omaha,NE,Nebraska,35,https://clothingboutiqueatlas.com/nebraska/omaha/,https://clothingboutiqueatlas.com/stats/
+45,Lafayette,LA,Louisiana,33,https://clothingboutiqueatlas.com/louisiana/lafayette/,https://clothingboutiqueatlas.com/stats/
+46,Cleveland,OH,Ohio,32,https://clothingboutiqueatlas.com/ohio/cleveland/,https://clothingboutiqueatlas.com/stats/
+47,Colorado Springs,CO,Colorado,32,https://clothingboutiqueatlas.com/colorado/colorado-springs/,https://clothingboutiqueatlas.com/stats/
+48,Greensboro,NC,North Carolina,32,https://clothingboutiqueatlas.com/north-carolina/greensboro/,https://clothingboutiqueatlas.com/stats/
+49,Tulsa,OK,Oklahoma,31,https://clothingboutiqueatlas.com/oklahoma/tulsa/,https://clothingboutiqueatlas.com/stats/
+50,Charleston,SC,South Carolina,30,https://clothingboutiqueatlas.com/south-carolina/charleston/,https://clothingboutiqueatlas.com/stats/
+51,El Paso,TX,Texas,30,https://clothingboutiqueatlas.com/texas/el-paso/,https://clothingboutiqueatlas.com/stats/
+52,Fort Myers,FL,Florida,30,https://clothingboutiqueatlas.com/florida/fort-myers/,https://clothingboutiqueatlas.com/stats/
+53,Pittsburgh,PA,Pennsylvania,30,https://clothingboutiqueatlas.com/pennsylvania/pittsburgh/,https://clothingboutiqueatlas.com/stats/
+54,St Louis,MO,Missouri,30,https://clothingboutiqueatlas.com/missouri/st-louis/,https://clothingboutiqueatlas.com/stats/
+55,Milwaukee,WI,Wisconsin,29,https://clothingboutiqueatlas.com/wisconsin/milwaukee/,https://clothingboutiqueatlas.com/stats/
+56,Boca Raton,FL,Florida,28,https://clothingboutiqueatlas.com/florida/boca-raton/,https://clothingboutiqueatlas.com/stats/
+57,Columbia,SC,South Carolina,28,https://clothingboutiqueatlas.com/south-carolina/columbia/,https://clothingboutiqueatlas.com/stats/
+58,Lubbock,TX,Texas,28,https://clothingboutiqueatlas.com/texas/lubbock/,https://clothingboutiqueatlas.com/stats/
+59,Metairie,LA,Louisiana,28,https://clothingboutiqueatlas.com/louisiana/metairie/,https://clothingboutiqueatlas.com/stats/
+60,Tucson,AZ,Arizona,28,https://clothingboutiqueatlas.com/arizona/tucson/,https://clothingboutiqueatlas.com/stats/
+61,Honolulu,HI,Hawaii,27,https://clothingboutiqueatlas.com/hawaii/honolulu/,https://clothingboutiqueatlas.com/stats/
+62,Kansas City,MO,Missouri,27,https://clothingboutiqueatlas.com/missouri/kansas-city/,https://clothingboutiqueatlas.com/stats/
+63,Little Rock,AR,Arkansas,27,https://clothingboutiqueatlas.com/arkansas/little-rock/,https://clothingboutiqueatlas.com/stats/
+64,Midland,TX,Texas,27,https://clothingboutiqueatlas.com/texas/midland/,https://clothingboutiqueatlas.com/stats/
+65,Southfield,MI,Michigan,27,https://clothingboutiqueatlas.com/michigan/southfield/,https://clothingboutiqueatlas.com/stats/
+66,Spring,TX,Texas,27,https://clothingboutiqueatlas.com/texas/spring/,https://clothingboutiqueatlas.com/stats/
+67,Virginia Beach,VA,Virginia,27,https://clothingboutiqueatlas.com/virginia/virginia-beach/,https://clothingboutiqueatlas.com/stats/
+68,Wichita,KS,Kansas,27,https://clothingboutiqueatlas.com/kansas/wichita/,https://clothingboutiqueatlas.com/stats/
+69,Wilmington,NC,North Carolina,27,https://clothingboutiqueatlas.com/north-carolina/wilmington/,https://clothingboutiqueatlas.com/stats/
+70,Hialeah,FL,Florida,26,https://clothingboutiqueatlas.com/florida/hialeah/,https://clothingboutiqueatlas.com/stats/
+71,Amarillo,TX,Texas,25,https://clothingboutiqueatlas.com/texas/amarillo/,https://clothingboutiqueatlas.com/stats/
+72,Greenville,SC,South Carolina,25,https://clothingboutiqueatlas.com/south-carolina/greenville/,https://clothingboutiqueatlas.com/stats/
+73,Macon,GA,Georgia,25,https://clothingboutiqueatlas.com/georgia/macon/,https://clothingboutiqueatlas.com/stats/
+74,Naples,FL,Florida,25,https://clothingboutiqueatlas.com/florida/naples/,https://clothingboutiqueatlas.com/stats/
+75,Richmond,VA,Virginia,25,https://clothingboutiqueatlas.com/virginia/richmond/,https://clothingboutiqueatlas.com/stats/
+76,Seattle,WA,Washington,25,https://clothingboutiqueatlas.com/washington/seattle/,https://clothingboutiqueatlas.com/stats/
+77,Shreveport,LA,Louisiana,25,https://clothingboutiqueatlas.com/louisiana/shreveport/,https://clothingboutiqueatlas.com/stats/
+78,Tallahassee,FL,Florida,25,https://clothingboutiqueatlas.com/florida/tallahassee/,https://clothingboutiqueatlas.com/stats/
+79,Waco,TX,Texas,25,https://clothingboutiqueatlas.com/texas/waco/,https://clothingboutiqueatlas.com/stats/
+80,Abilene,TX,Texas,24,https://clothingboutiqueatlas.com/texas/abilene/,https://clothingboutiqueatlas.com/stats/
+81,Albuquerque,NM,New Mexico,24,https://clothingboutiqueatlas.com/new-mexico/albuquerque/,https://clothingboutiqueatlas.com/stats/
+82,Corpus Christi,TX,Texas,24,https://clothingboutiqueatlas.com/texas/corpus-christi/,https://clothingboutiqueatlas.com/stats/
+83,Fort Lauderdale,FL,Florida,24,https://clothingboutiqueatlas.com/florida/fort-lauderdale/,https://clothingboutiqueatlas.com/stats/
+84,Hattiesburg,MS,Mississippi,24,https://clothingboutiqueatlas.com/mississippi/hattiesburg/,https://clothingboutiqueatlas.com/stats/
+85,Minneapolis,MN,Minnesota,24,https://clothingboutiqueatlas.com/minnesota/minneapolis/,https://clothingboutiqueatlas.com/stats/
+86,Rochester,NY,New York,24,https://clothingboutiqueatlas.com/new-york/rochester/,https://clothingboutiqueatlas.com/stats/
+87,Myrtle Beach,SC,South Carolina,23,https://clothingboutiqueatlas.com/south-carolina/myrtle-beach/,https://clothingboutiqueatlas.com/stats/
+88,Pensacola,FL,Florida,23,https://clothingboutiqueatlas.com/florida/pensacola/,https://clothingboutiqueatlas.com/stats/
+89,West Palm Beach,FL,Florida,23,https://clothingboutiqueatlas.com/florida/west-palm-beach/,https://clothingboutiqueatlas.com/stats/
+90,Buffalo,NY,New York,22,https://clothingboutiqueatlas.com/new-york/buffalo/,https://clothingboutiqueatlas.com/stats/
+91,Columbus,GA,Georgia,22,https://clothingboutiqueatlas.com/georgia/columbus/,https://clothingboutiqueatlas.com/stats/
+92,Delray Beach,FL,Florida,22,https://clothingboutiqueatlas.com/florida/delray-beach/,https://clothingboutiqueatlas.com/stats/
+93,Harlingen,TX,Texas,22,https://clothingboutiqueatlas.com/texas/harlingen/,https://clothingboutiqueatlas.com/stats/
+94,San Jose,CA,California,22,https://clothingboutiqueatlas.com/california/san-jose/,https://clothingboutiqueatlas.com/stats/
+95,Springfield,MO,Missouri,22,https://clothingboutiqueatlas.com/missouri/springfield/,https://clothingboutiqueatlas.com/stats/
+96,Winston-Salem,NC,North Carolina,22,https://clothingboutiqueatlas.com/north-carolina/winston-salem/,https://clothingboutiqueatlas.com/stats/
+97,Augusta,GA,Georgia,21,https://clothingboutiqueatlas.com/georgia/augusta/,https://clothingboutiqueatlas.com/stats/
+98,Bakersfield,CA,California,21,https://clothingboutiqueatlas.com/california/bakersfield/,https://clothingboutiqueatlas.com/stats/
+99,Columbus,OH,Ohio,21,https://clothingboutiqueatlas.com/ohio/columbus/,https://clothingboutiqueatlas.com/stats/
+100,Fayetteville,NC,North Carolina,21,https://clothingboutiqueatlas.com/north-carolina/fayetteville/,https://clothingboutiqueatlas.com/stats/
+101,Fort Wayne,IN,Indiana,21,https://clothingboutiqueatlas.com/indiana/fort-wayne/,https://clothingboutiqueatlas.com/stats/
+102,Jonesboro,AR,Arkansas,21,https://clothingboutiqueatlas.com/arkansas/jonesboro/,https://clothingboutiqueatlas.com/stats/
+103,Montgomery,AL,Alabama,21,https://clothingboutiqueatlas.com/alabama/montgomery/,https://clothingboutiqueatlas.com/stats/
+104,Sioux Falls,SD,South Dakota,21,https://clothingboutiqueatlas.com/south-dakota/sioux-falls/,https://clothingboutiqueatlas.com/stats/
+105,Washington,DC,District of Columbia,21,https://clothingboutiqueatlas.com/district-of-columbia/washington/,https://clothingboutiqueatlas.com/stats/
+106,West Monroe,LA,Louisiana,21,https://clothingboutiqueatlas.com/louisiana/west-monroe/,https://clothingboutiqueatlas.com/stats/
+107,Anchorage,AK,Alaska,20,https://clothingboutiqueatlas.com/alaska/anchorage/,https://clothingboutiqueatlas.com/stats/
+108,Asheville,NC,North Carolina,20,https://clothingboutiqueatlas.com/north-carolina/asheville/,https://clothingboutiqueatlas.com/stats/
+109,Aurora,CO,Colorado,20,https://clothingboutiqueatlas.com/colorado/aurora/,https://clothingboutiqueatlas.com/stats/
+110,Bossier City,LA,Louisiana,20,https://clothingboutiqueatlas.com/louisiana/bossier-city/,https://clothingboutiqueatlas.com/stats/
+111,Fort Collins,CO,Colorado,20,https://clothingboutiqueatlas.com/colorado/fort-collins/,https://clothingboutiqueatlas.com/stats/
+112,Fresno,CA,California,20,https://clothingboutiqueatlas.com/california/fresno/,https://clothingboutiqueatlas.com/stats/
+113,Frisco,TX,Texas,20,https://clothingboutiqueatlas.com/texas/frisco/,https://clothingboutiqueatlas.com/stats/
+114,Houma,LA,Louisiana,20,https://clothingboutiqueatlas.com/louisiana/houma/,https://clothingboutiqueatlas.com/stats/
+115,Jackson,MS,Mississippi,20,https://clothingboutiqueatlas.com/mississippi/jackson/,https://clothingboutiqueatlas.com/stats/
+116,Newark,NJ,New Jersey,20,https://clothingboutiqueatlas.com/new-jersey/newark/,https://clothingboutiqueatlas.com/stats/
+117,Tyler,TX,Texas,20,https://clothingboutiqueatlas.com/texas/tyler/,https://clothingboutiqueatlas.com/stats/
+118,Brownsville,TX,Texas,19,https://clothingboutiqueatlas.com/texas/brownsville/,https://clothingboutiqueatlas.com/stats/
+119,Florence,SC,South Carolina,19,https://clothingboutiqueatlas.com/south-carolina/florence/,https://clothingboutiqueatlas.com/stats/
+120,Grand Rapids,MI,Michigan,19,https://clothingboutiqueatlas.com/michigan/grand-rapids/,https://clothingboutiqueatlas.com/stats/
+121,Jackson,TN,Tennessee,19,https://clothingboutiqueatlas.com/tennessee/jackson/,https://clothingboutiqueatlas.com/stats/
+122,Lexington,KY,Kentucky,19,https://clothingboutiqueatlas.com/kentucky/lexington/,https://clothingboutiqueatlas.com/stats/
+123,Marietta,GA,Georgia,19,https://clothingboutiqueatlas.com/georgia/marietta/,https://clothingboutiqueatlas.com/stats/
+124,Mesa,AZ,Arizona,19,https://clothingboutiqueatlas.com/arizona/mesa/,https://clothingboutiqueatlas.com/stats/
+125,Miami Beach,FL,Florida,19,https://clothingboutiqueatlas.com/florida/miami-beach/,https://clothingboutiqueatlas.com/stats/
+126,Norfolk,VA,Virginia,19,https://clothingboutiqueatlas.com/virginia/norfolk/,https://clothingboutiqueatlas.com/stats/
+127,Oakland,CA,California,19,https://clothingboutiqueatlas.com/california/oakland/,https://clothingboutiqueatlas.com/stats/
+128,Alpharetta,GA,Georgia,18,https://clothingboutiqueatlas.com/georgia/alpharetta/,https://clothingboutiqueatlas.com/stats/
+129,Dothan,AL,Alabama,18,https://clothingboutiqueatlas.com/alabama/dothan/,https://clothingboutiqueatlas.com/stats/
+130,Lincoln,NE,Nebraska,18,https://clothingboutiqueatlas.com/nebraska/lincoln/,https://clothingboutiqueatlas.com/stats/
+131,Long Beach,CA,California,18,https://clothingboutiqueatlas.com/california/long-beach/,https://clothingboutiqueatlas.com/stats/
+132,Odessa,TX,Texas,18,https://clothingboutiqueatlas.com/texas/odessa/,https://clothingboutiqueatlas.com/stats/
+133,Reno,NV,Nevada,18,https://clothingboutiqueatlas.com/nevada/reno/,https://clothingboutiqueatlas.com/stats/
+134,Savannah,GA,Georgia,18,https://clothingboutiqueatlas.com/georgia/savannah/,https://clothingboutiqueatlas.com/stats/
+135,Spartanburg,SC,South Carolina,18,https://clothingboutiqueatlas.com/south-carolina/spartanburg/,https://clothingboutiqueatlas.com/stats/
+136,St Augustine,FL,Florida,18,https://clothingboutiqueatlas.com/florida/st-augustine/,https://clothingboutiqueatlas.com/stats/
+137,Valdosta,GA,Georgia,18,https://clothingboutiqueatlas.com/georgia/valdosta/,https://clothingboutiqueatlas.com/stats/
+138,Beverly Hills,CA,California,17,https://clothingboutiqueatlas.com/california/beverly-hills/,https://clothingboutiqueatlas.com/stats/
+139,Bronx,NY,New York,17,https://clothingboutiqueatlas.com/new-york/bronx/,https://clothingboutiqueatlas.com/stats/
+140,Chattanooga,TN,Tennessee,17,https://clothingboutiqueatlas.com/tennessee/chattanooga/,https://clothingboutiqueatlas.com/stats/
+141,Fayetteville,AR,Arkansas,17,https://clothingboutiqueatlas.com/arkansas/fayetteville/,https://clothingboutiqueatlas.com/stats/
+142,Fort Smith,AR,Arkansas,17,https://clothingboutiqueatlas.com/arkansas/fort-smith/,https://clothingboutiqueatlas.com/stats/
+143,Jupiter,FL,Florida,17,https://clothingboutiqueatlas.com/florida/jupiter/,https://clothingboutiqueatlas.com/stats/
+144,Katy,TX,Texas,17,https://clothingboutiqueatlas.com/texas/katy/,https://clothingboutiqueatlas.com/stats/
+145,Murfreesboro,TN,Tennessee,17,https://clothingboutiqueatlas.com/tennessee/murfreesboro/,https://clothingboutiqueatlas.com/stats/
+146,Pearland,TX,Texas,17,https://clothingboutiqueatlas.com/texas/pearland/,https://clothingboutiqueatlas.com/stats/
+147,Saint Louis,MO,Missouri,17,https://clothingboutiqueatlas.com/missouri/saint-louis/,https://clothingboutiqueatlas.com/stats/
+148,Spokane,WA,Washington,17,https://clothingboutiqueatlas.com/washington/spokane/,https://clothingboutiqueatlas.com/stats/
+149,St Petersburg,FL,Florida,17,https://clothingboutiqueatlas.com/florida/st-petersburg/,https://clothingboutiqueatlas.com/stats/
+150,Stuart,FL,Florida,17,https://clothingboutiqueatlas.com/florida/stuart/,https://clothingboutiqueatlas.com/stats/
+151,Thomasville,GA,Georgia,17,https://clothingboutiqueatlas.com/georgia/thomasville/,https://clothingboutiqueatlas.com/stats/
+152,Cookeville,TN,Tennessee,16,https://clothingboutiqueatlas.com/tennessee/cookeville/,https://clothingboutiqueatlas.com/stats/
+153,Coral Gables,FL,Florida,16,https://clothingboutiqueatlas.com/florida/coral-gables/,https://clothingboutiqueatlas.com/stats/
+154,Costa Mesa,CA,California,16,https://clothingboutiqueatlas.com/california/costa-mesa/,https://clothingboutiqueatlas.com/stats/
+155,Dayton,OH,Ohio,16,https://clothingboutiqueatlas.com/ohio/dayton/,https://clothingboutiqueatlas.com/stats/
+156,Evansville,IN,Indiana,16,https://clothingboutiqueatlas.com/indiana/evansville/,https://clothingboutiqueatlas.com/stats/
+157,Gonzales,LA,Louisiana,16,https://clothingboutiqueatlas.com/louisiana/gonzales/,https://clothingboutiqueatlas.com/stats/
+158,Mt Pleasant,SC,South Carolina,16,https://clothingboutiqueatlas.com/south-carolina/mt-pleasant/,https://clothingboutiqueatlas.com/stats/
+159,Ocean Springs,MS,Mississippi,16,https://clothingboutiqueatlas.com/mississippi/ocean-springs/,https://clothingboutiqueatlas.com/stats/
+160,Salt Lake City,UT,Utah,16,https://clothingboutiqueatlas.com/utah/salt-lake-city/,https://clothingboutiqueatlas.com/stats/
+161,San Angelo,TX,Texas,16,https://clothingboutiqueatlas.com/texas/san-angelo/,https://clothingboutiqueatlas.com/stats/
+162,Santa Barbara,CA,California,16,https://clothingboutiqueatlas.com/california/santa-barbara/,https://clothingboutiqueatlas.com/stats/
+163,Tupelo,MS,Mississippi,16,https://clothingboutiqueatlas.com/mississippi/tupelo/,https://clothingboutiqueatlas.com/stats/
+164,Akron,OH,Ohio,15,https://clothingboutiqueatlas.com/ohio/akron/,https://clothingboutiqueatlas.com/stats/
+165,Alexandria,VA,Virginia,15,https://clothingboutiqueatlas.com/virginia/alexandria/,https://clothingboutiqueatlas.com/stats/
+166,Decatur,GA,Georgia,15,https://clothingboutiqueatlas.com/georgia/decatur/,https://clothingboutiqueatlas.com/stats/
+167,Denham Springs,LA,Louisiana,15,https://clothingboutiqueatlas.com/louisiana/denham-springs/,https://clothingboutiqueatlas.com/stats/
+168,Gulfport,MS,Mississippi,15,https://clothingboutiqueatlas.com/mississippi/gulfport/,https://clothingboutiqueatlas.com/stats/
+169,Mansfield,TX,Texas,15,https://clothingboutiqueatlas.com/texas/mansfield/,https://clothingboutiqueatlas.com/stats/
+170,McKinney,TX,Texas,15,https://clothingboutiqueatlas.com/texas/mckinney/,https://clothingboutiqueatlas.com/stats/
+171,New Braunfels,TX,Texas,15,https://clothingboutiqueatlas.com/texas/new-braunfels/,https://clothingboutiqueatlas.com/stats/
+172,Plano,TX,Texas,15,https://clothingboutiqueatlas.com/texas/plano/,https://clothingboutiqueatlas.com/stats/
+173,Springfield,IL,Illinois,15,https://clothingboutiqueatlas.com/illinois/springfield/,https://clothingboutiqueatlas.com/stats/
+174,Sugar Land,TX,Texas,15,https://clothingboutiqueatlas.com/texas/sugar-land/,https://clothingboutiqueatlas.com/stats/
+175,Warner Robins,GA,Georgia,15,https://clothingboutiqueatlas.com/georgia/warner-robins/,https://clothingboutiqueatlas.com/stats/
+176,Weatherford,TX,Texas,15,https://clothingboutiqueatlas.com/texas/weatherford/,https://clothingboutiqueatlas.com/stats/
+177,Albany,GA,Georgia,14,https://clothingboutiqueatlas.com/georgia/albany/,https://clothingboutiqueatlas.com/stats/
+178,Bismarck,ND,North Dakota,14,https://clothingboutiqueatlas.com/north-dakota/bismarck/,https://clothingboutiqueatlas.com/stats/
+179,Columbus,MS,Mississippi,14,https://clothingboutiqueatlas.com/mississippi/columbus/,https://clothingboutiqueatlas.com/stats/
+180,Eastpointe,MI,Michigan,14,https://clothingboutiqueatlas.com/michigan/eastpointe/,https://clothingboutiqueatlas.com/stats/
+181,Edinburg,TX,Texas,14,https://clothingboutiqueatlas.com/texas/edinburg/,https://clothingboutiqueatlas.com/stats/
+182,Franklin,TN,Tennessee,14,https://clothingboutiqueatlas.com/tennessee/franklin/,https://clothingboutiqueatlas.com/stats/
+183,Gilbert,AZ,Arizona,14,https://clothingboutiqueatlas.com/arizona/gilbert/,https://clothingboutiqueatlas.com/stats/
+184,Greenwood,SC,South Carolina,14,https://clothingboutiqueatlas.com/south-carolina/greenwood/,https://clothingboutiqueatlas.com/stats/
+185,Irving,TX,Texas,14,https://clothingboutiqueatlas.com/texas/irving/,https://clothingboutiqueatlas.com/stats/
+186,Kissimmee,FL,Florida,14,https://clothingboutiqueatlas.com/florida/kissimmee/,https://clothingboutiqueatlas.com/stats/
+187,London,KY,Kentucky,14,https://clothingboutiqueatlas.com/kentucky/london/,https://clothingboutiqueatlas.com/stats/
+188,Longview,TX,Texas,14,https://clothingboutiqueatlas.com/texas/longview/,https://clothingboutiqueatlas.com/stats/
+189,Mission,TX,Texas,14,https://clothingboutiqueatlas.com/texas/mission/,https://clothingboutiqueatlas.com/stats/
+190,Peoria,IL,Illinois,14,https://clothingboutiqueatlas.com/illinois/peoria/,https://clothingboutiqueatlas.com/stats/
+191,Tifton,GA,Georgia,14,https://clothingboutiqueatlas.com/georgia/tifton/,https://clothingboutiqueatlas.com/stats/
+192,Alexandria,LA,Louisiana,13,https://clothingboutiqueatlas.com/louisiana/alexandria/,https://clothingboutiqueatlas.com/stats/
+193,Arlington,TX,Texas,13,https://clothingboutiqueatlas.com/texas/arlington/,https://clothingboutiqueatlas.com/stats/
+194,Beaumont,TX,Texas,13,https://clothingboutiqueatlas.com/texas/beaumont/,https://clothingboutiqueatlas.com/stats/
+195,Bowling Green,KY,Kentucky,13,https://clothingboutiqueatlas.com/kentucky/bowling-green/,https://clothingboutiqueatlas.com/stats/
+196,Bradenton,FL,Florida,13,https://clothingboutiqueatlas.com/florida/bradenton/,https://clothingboutiqueatlas.com/stats/
+197,Desoto,TX,Texas,13,https://clothingboutiqueatlas.com/texas/desoto/,https://clothingboutiqueatlas.com/stats/
+198,Durham,NC,North Carolina,13,https://clothingboutiqueatlas.com/north-carolina/durham/,https://clothingboutiqueatlas.com/stats/
+199,Folsom,CA,California,13,https://clothingboutiqueatlas.com/california/folsom/,https://clothingboutiqueatlas.com/stats/
+200,Jasper,AL,Alabama,13,https://clothingboutiqueatlas.com/alabama/jasper/,https://clothingboutiqueatlas.com/stats/
+201,Jonesboro,GA,Georgia,13,https://clothingboutiqueatlas.com/georgia/jonesboro/,https://clothingboutiqueatlas.com/stats/
+202,Key West,FL,Florida,13,https://clothingboutiqueatlas.com/florida/key-west/,https://clothingboutiqueatlas.com/stats/
+203,Kingsport,TN,Tennessee,13,https://clothingboutiqueatlas.com/tennessee/kingsport/,https://clothingboutiqueatlas.com/stats/
+204,Lakeland,FL,Florida,13,https://clothingboutiqueatlas.com/florida/lakeland/,https://clothingboutiqueatlas.com/stats/
+205,Lawrenceville,GA,Georgia,13,https://clothingboutiqueatlas.com/georgia/lawrenceville/,https://clothingboutiqueatlas.com/stats/
+206,Lexington,SC,South Carolina,13,https://clothingboutiqueatlas.com/south-carolina/lexington/,https://clothingboutiqueatlas.com/stats/
+207,Madison,WI,Wisconsin,13,https://clothingboutiqueatlas.com/wisconsin/madison/,https://clothingboutiqueatlas.com/stats/
+208,Nacogdoches,TX,Texas,13,https://clothingboutiqueatlas.com/texas/nacogdoches/,https://clothingboutiqueatlas.com/stats/
+209,New Smyrna Beach,FL,Florida,13,https://clothingboutiqueatlas.com/florida/new-smyrna-beach/,https://clothingboutiqueatlas.com/stats/
+210,Overland Park,KS,Kansas,13,https://clothingboutiqueatlas.com/kansas/overland-park/,https://clothingboutiqueatlas.com/stats/
+211,Paducah,KY,Kentucky,13,https://clothingboutiqueatlas.com/kentucky/paducah/,https://clothingboutiqueatlas.com/stats/
+212,Rock Hill,SC,South Carolina,13,https://clothingboutiqueatlas.com/south-carolina/rock-hill/,https://clothingboutiqueatlas.com/stats/
+213,Rome,GA,Georgia,13,https://clothingboutiqueatlas.com/georgia/rome/,https://clothingboutiqueatlas.com/stats/
+214,Ruston,LA,Louisiana,13,https://clothingboutiqueatlas.com/louisiana/ruston/,https://clothingboutiqueatlas.com/stats/
+215,Springdale,AR,Arkansas,13,https://clothingboutiqueatlas.com/arkansas/springdale/,https://clothingboutiqueatlas.com/stats/
+216,Statesboro,GA,Georgia,13,https://clothingboutiqueatlas.com/georgia/statesboro/,https://clothingboutiqueatlas.com/stats/
+217,Thibodaux,LA,Louisiana,13,https://clothingboutiqueatlas.com/louisiana/thibodaux/,https://clothingboutiqueatlas.com/stats/
+218,Toledo,OH,Ohio,13,https://clothingboutiqueatlas.com/ohio/toledo/,https://clothingboutiqueatlas.com/stats/
+219,Tuscaloosa,AL,Alabama,13,https://clothingboutiqueatlas.com/alabama/tuscaloosa/,https://clothingboutiqueatlas.com/stats/
+220,Vero Beach,FL,Florida,13,https://clothingboutiqueatlas.com/florida/vero-beach/,https://clothingboutiqueatlas.com/stats/
+221,Visalia,CA,California,13,https://clothingboutiqueatlas.com/california/visalia/,https://clothingboutiqueatlas.com/stats/
+222,Wichita Falls,TX,Texas,13,https://clothingboutiqueatlas.com/texas/wichita-falls/,https://clothingboutiqueatlas.com/stats/
+223,Cape Coral,FL,Florida,12,https://clothingboutiqueatlas.com/florida/cape-coral/,https://clothingboutiqueatlas.com/stats/
+224,Carrollton,GA,Georgia,12,https://clothingboutiqueatlas.com/georgia/carrollton/,https://clothingboutiqueatlas.com/stats/
+225,Cedar Rapids,IA,Iowa,12,https://clothingboutiqueatlas.com/iowa/cedar-rapids/,https://clothingboutiqueatlas.com/stats/
+226,Cumming,GA,Georgia,12,https://clothingboutiqueatlas.com/georgia/cumming/,https://clothingboutiqueatlas.com/stats/
+227,Dubuque,IA,Iowa,12,https://clothingboutiqueatlas.com/iowa/dubuque/,https://clothingboutiqueatlas.com/stats/
+228,Enid,OK,Oklahoma,12,https://clothingboutiqueatlas.com/oklahoma/enid/,https://clothingboutiqueatlas.com/stats/
+229,Fargo,ND,North Dakota,12,https://clothingboutiqueatlas.com/north-dakota/fargo/,https://clothingboutiqueatlas.com/stats/
+230,Greenville,NC,North Carolina,12,https://clothingboutiqueatlas.com/north-carolina/greenville/,https://clothingboutiqueatlas.com/stats/
+231,Hoover,AL,Alabama,12,https://clothingboutiqueatlas.com/alabama/hoover/,https://clothingboutiqueatlas.com/stats/
+232,Huntington,NY,New York,12,https://clothingboutiqueatlas.com/new-york/huntington/,https://clothingboutiqueatlas.com/stats/
+233,Johnson City,TN,Tennessee,12,https://clothingboutiqueatlas.com/tennessee/johnson-city/,https://clothingboutiqueatlas.com/stats/
+234,Laguna Beach,CA,California,12,https://clothingboutiqueatlas.com/california/laguna-beach/,https://clothingboutiqueatlas.com/stats/
+235,Lansing,MI,Michigan,12,https://clothingboutiqueatlas.com/michigan/lansing/,https://clothingboutiqueatlas.com/stats/
+236,Mooresville,NC,North Carolina,12,https://clothingboutiqueatlas.com/north-carolina/mooresville/,https://clothingboutiqueatlas.com/stats/
+237,North Charleston,SC,South Carolina,12,https://clothingboutiqueatlas.com/south-carolina/north-charleston/,https://clothingboutiqueatlas.com/stats/
+238,Owensboro,KY,Kentucky,12,https://clothingboutiqueatlas.com/kentucky/owensboro/,https://clothingboutiqueatlas.com/stats/
+239,Ozark,MO,Missouri,12,https://clothingboutiqueatlas.com/missouri/ozark/,https://clothingboutiqueatlas.com/stats/
+240,Panama City,FL,Florida,12,https://clothingboutiqueatlas.com/florida/panama-city/,https://clothingboutiqueatlas.com/stats/
+241,Panama City Beach,FL,Florida,12,https://clothingboutiqueatlas.com/florida/panama-city-beach/,https://clothingboutiqueatlas.com/stats/
+242,Portsmouth,NH,New Hampshire,12,https://clothingboutiqueatlas.com/new-hampshire/portsmouth/,https://clothingboutiqueatlas.com/stats/
+243,Salem,OR,Oregon,12,https://clothingboutiqueatlas.com/oregon/salem/,https://clothingboutiqueatlas.com/stats/
+244,Southaven,MS,Mississippi,12,https://clothingboutiqueatlas.com/mississippi/southaven/,https://clothingboutiqueatlas.com/stats/
+245,Whittier,CA,California,12,https://clothingboutiqueatlas.com/california/whittier/,https://clothingboutiqueatlas.com/stats/
+246,Anderson,SC,South Carolina,11,https://clothingboutiqueatlas.com/south-carolina/anderson/,https://clothingboutiqueatlas.com/stats/
+247,Ankeny,IA,Iowa,11,https://clothingboutiqueatlas.com/iowa/ankeny/,https://clothingboutiqueatlas.com/stats/
+248,Baytown,TX,Texas,11,https://clothingboutiqueatlas.com/texas/baytown/,https://clothingboutiqueatlas.com/stats/
+249,Carmel,IN,Indiana,11,https://clothingboutiqueatlas.com/indiana/carmel/,https://clothingboutiqueatlas.com/stats/
+250,College Station,TX,Texas,11,https://clothingboutiqueatlas.com/texas/college-station/,https://clothingboutiqueatlas.com/stats/

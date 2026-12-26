@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,51,https://urgentcarecenteratlas.com/texas/houston/,https://urgentcarecenteratlas.com/stats/
+2,Brooklyn,NY,New York,49,https://urgentcarecenteratlas.com/new-york/brooklyn/,https://urgentcarecenteratlas.com/stats/
+3,New York,NY,New York,49,https://urgentcarecenteratlas.com/new-york/new-york/,https://urgentcarecenteratlas.com/stats/
+4,San Antonio,TX,Texas,45,https://urgentcarecenteratlas.com/texas/san-antonio/,https://urgentcarecenteratlas.com/stats/
+5,Chicago,IL,Illinois,32,https://urgentcarecenteratlas.com/illinois/chicago/,https://urgentcarecenteratlas.com/stats/
+6,Los Angeles,CA,California,30,https://urgentcarecenteratlas.com/california/los-angeles/,https://urgentcarecenteratlas.com/stats/
+7,Phoenix,AZ,Arizona,29,https://urgentcarecenteratlas.com/arizona/phoenix/,https://urgentcarecenteratlas.com/stats/
+8,Atlanta,GA,Georgia,23,https://urgentcarecenteratlas.com/georgia/atlanta/,https://urgentcarecenteratlas.com/stats/
+9,Columbus,OH,Ohio,23,https://urgentcarecenteratlas.com/ohio/columbus/,https://urgentcarecenteratlas.com/stats/
+10,Las Vegas,NV,Nevada,22,https://urgentcarecenteratlas.com/nevada/las-vegas/,https://urgentcarecenteratlas.com/stats/
+11,Austin,TX,Texas,20,https://urgentcarecenteratlas.com/texas/austin/,https://urgentcarecenteratlas.com/stats/
+12,San Francisco,CA,California,19,https://urgentcarecenteratlas.com/california/san-francisco/,https://urgentcarecenteratlas.com/stats/
+13,Tampa,FL,Florida,19,https://urgentcarecenteratlas.com/florida/tampa/,https://urgentcarecenteratlas.com/stats/
+14,Baton Rouge,LA,Louisiana,17,https://urgentcarecenteratlas.com/louisiana/baton-rouge/,https://urgentcarecenteratlas.com/stats/
+15,Bronx,NY,New York,17,https://urgentcarecenteratlas.com/new-york/bronx/,https://urgentcarecenteratlas.com/stats/
+16,Louisville,KY,Kentucky,17,https://urgentcarecenteratlas.com/kentucky/louisville/,https://urgentcarecenteratlas.com/stats/
+17,Fort Worth,TX,Texas,16,https://urgentcarecenteratlas.com/texas/fort-worth/,https://urgentcarecenteratlas.com/stats/
+18,Pittsburgh,PA,Pennsylvania,16,https://urgentcarecenteratlas.com/pennsylvania/pittsburgh/,https://urgentcarecenteratlas.com/stats/
+19,Dallas,TX,Texas,15,https://urgentcarecenteratlas.com/texas/dallas/,https://urgentcarecenteratlas.com/stats/
+20,Arlington,VA,Virginia,14,https://urgentcarecenteratlas.com/virginia/arlington/,https://urgentcarecenteratlas.com/stats/
+21,Orlando,FL,Florida,14,https://urgentcarecenteratlas.com/florida/orlando/,https://urgentcarecenteratlas.com/stats/
+22,San Jose,CA,California,14,https://urgentcarecenteratlas.com/california/san-jose/,https://urgentcarecenteratlas.com/stats/
+23,Albuquerque,NM,New Mexico,13,https://urgentcarecenteratlas.com/new-mexico/albuquerque/,https://urgentcarecenteratlas.com/stats/
+24,Miami,FL,Florida,13,https://urgentcarecenteratlas.com/florida/miami/,https://urgentcarecenteratlas.com/stats/
+25,Portland,OR,Oregon,13,https://urgentcarecenteratlas.com/oregon/portland/,https://urgentcarecenteratlas.com/stats/
+26,El Paso,TX,Texas,12,https://urgentcarecenteratlas.com/texas/el-paso/,https://urgentcarecenteratlas.com/stats/
+27,Marietta,GA,Georgia,12,https://urgentcarecenteratlas.com/georgia/marietta/,https://urgentcarecenteratlas.com/stats/
+28,Mesa,AZ,Arizona,12,https://urgentcarecenteratlas.com/arizona/mesa/,https://urgentcarecenteratlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,12,https://urgentcarecenteratlas.com/oklahoma/oklahoma-city/,https://urgentcarecenteratlas.com/stats/
+30,Omaha,NE,Nebraska,12,https://urgentcarecenteratlas.com/nebraska/omaha/,https://urgentcarecenteratlas.com/stats/
+31,Raleigh,NC,North Carolina,12,https://urgentcarecenteratlas.com/north-carolina/raleigh/,https://urgentcarecenteratlas.com/stats/
+32,Anaheim,CA,California,11,https://urgentcarecenteratlas.com/california/anaheim/,https://urgentcarecenteratlas.com/stats/
+33,Charlotte,NC,North Carolina,11,https://urgentcarecenteratlas.com/north-carolina/charlotte/,https://urgentcarecenteratlas.com/stats/
+34,Cincinnati,OH,Ohio,11,https://urgentcarecenteratlas.com/ohio/cincinnati/,https://urgentcarecenteratlas.com/stats/
+35,Gilbert,AZ,Arizona,11,https://urgentcarecenteratlas.com/arizona/gilbert/,https://urgentcarecenteratlas.com/stats/
+36,Modesto,CA,California,11,https://urgentcarecenteratlas.com/california/modesto/,https://urgentcarecenteratlas.com/stats/
+37,Savannah,GA,Georgia,11,https://urgentcarecenteratlas.com/georgia/savannah/,https://urgentcarecenteratlas.com/stats/
+38,Spokane,WA,Washington,11,https://urgentcarecenteratlas.com/washington/spokane/,https://urgentcarecenteratlas.com/stats/
+39,Tulsa,OK,Oklahoma,11,https://urgentcarecenteratlas.com/oklahoma/tulsa/,https://urgentcarecenteratlas.com/stats/
+40,Vancouver,WA,Washington,11,https://urgentcarecenteratlas.com/washington/vancouver/,https://urgentcarecenteratlas.com/stats/
+41,Chandler,AZ,Arizona,10,https://urgentcarecenteratlas.com/arizona/chandler/,https://urgentcarecenteratlas.com/stats/
+42,Fresno,CA,California,10,https://urgentcarecenteratlas.com/california/fresno/,https://urgentcarecenteratlas.com/stats/
+43,Knoxville,TN,Tennessee,10,https://urgentcarecenteratlas.com/tennessee/knoxville/,https://urgentcarecenteratlas.com/stats/
+44,New Orleans,LA,Louisiana,10,https://urgentcarecenteratlas.com/louisiana/new-orleans/,https://urgentcarecenteratlas.com/stats/
+45,Philadelphia,PA,Pennsylvania,10,https://urgentcarecenteratlas.com/pennsylvania/philadelphia/,https://urgentcarecenteratlas.com/stats/
+46,Plano,TX,Texas,10,https://urgentcarecenteratlas.com/texas/plano/,https://urgentcarecenteratlas.com/stats/
+47,Sacramento,CA,California,10,https://urgentcarecenteratlas.com/california/sacramento/,https://urgentcarecenteratlas.com/stats/
+48,Scottsdale,AZ,Arizona,10,https://urgentcarecenteratlas.com/arizona/scottsdale/,https://urgentcarecenteratlas.com/stats/
+49,Tucson,AZ,Arizona,10,https://urgentcarecenteratlas.com/arizona/tucson/,https://urgentcarecenteratlas.com/stats/
+50,Bakersfield,CA,California,9,https://urgentcarecenteratlas.com/california/bakersfield/,https://urgentcarecenteratlas.com/stats/
+51,Colorado Springs,CO,Colorado,9,https://urgentcarecenteratlas.com/colorado/colorado-springs/,https://urgentcarecenteratlas.com/stats/
+52,Columbia,SC,South Carolina,9,https://urgentcarecenteratlas.com/south-carolina/columbia/,https://urgentcarecenteratlas.com/stats/
+53,Columbus,GA,Georgia,9,https://urgentcarecenteratlas.com/georgia/columbus/,https://urgentcarecenteratlas.com/stats/
+54,Denver,CO,Colorado,9,https://urgentcarecenteratlas.com/colorado/denver/,https://urgentcarecenteratlas.com/stats/
+55,Indianapolis,IN,Indiana,9,https://urgentcarecenteratlas.com/indiana/indianapolis/,https://urgentcarecenteratlas.com/stats/
+56,Jacksonville,FL,Florida,9,https://urgentcarecenteratlas.com/florida/jacksonville/,https://urgentcarecenteratlas.com/stats/
+57,Dayton,OH,Ohio,8,https://urgentcarecenteratlas.com/ohio/dayton/,https://urgentcarecenteratlas.com/stats/
+58,Greensboro,NC,North Carolina,8,https://urgentcarecenteratlas.com/north-carolina/greensboro/,https://urgentcarecenteratlas.com/stats/
+59,Honolulu,HI,Hawaii,8,https://urgentcarecenteratlas.com/hawaii/honolulu/,https://urgentcarecenteratlas.com/stats/
+60,Katy,TX,Texas,8,https://urgentcarecenteratlas.com/texas/katy/,https://urgentcarecenteratlas.com/stats/
+61,Lexington,KY,Kentucky,8,https://urgentcarecenteratlas.com/kentucky/lexington/,https://urgentcarecenteratlas.com/stats/
+62,Livonia,MI,Michigan,8,https://urgentcarecenteratlas.com/michigan/livonia/,https://urgentcarecenteratlas.com/stats/
+63,Nashville,TN,Tennessee,8,https://urgentcarecenteratlas.com/tennessee/nashville/,https://urgentcarecenteratlas.com/stats/
+64,Ocala,FL,Florida,8,https://urgentcarecenteratlas.com/florida/ocala/,https://urgentcarecenteratlas.com/stats/
+65,Riverside,CA,California,8,https://urgentcarecenteratlas.com/california/riverside/,https://urgentcarecenteratlas.com/stats/
+66,Rochester,NY,New York,8,https://urgentcarecenteratlas.com/new-york/rochester/,https://urgentcarecenteratlas.com/stats/
+67,Tempe,AZ,Arizona,8,https://urgentcarecenteratlas.com/arizona/tempe/,https://urgentcarecenteratlas.com/stats/
+68,Aurora,CO,Colorado,7,https://urgentcarecenteratlas.com/colorado/aurora/,https://urgentcarecenteratlas.com/stats/
+69,Birmingham,AL,Alabama,7,https://urgentcarecenteratlas.com/alabama/birmingham/,https://urgentcarecenteratlas.com/stats/
+70,Charleston,SC,South Carolina,7,https://urgentcarecenteratlas.com/south-carolina/charleston/,https://urgentcarecenteratlas.com/stats/
+71,Covington,LA,Louisiana,7,https://urgentcarecenteratlas.com/louisiana/covington/,https://urgentcarecenteratlas.com/stats/
+72,Dearborn,MI,Michigan,7,https://urgentcarecenteratlas.com/michigan/dearborn/,https://urgentcarecenteratlas.com/stats/
+73,Edmond,OK,Oklahoma,7,https://urgentcarecenteratlas.com/oklahoma/edmond/,https://urgentcarecenteratlas.com/stats/
+74,Frederick,MD,Maryland,7,https://urgentcarecenteratlas.com/maryland/frederick/,https://urgentcarecenteratlas.com/stats/
+75,Grand Rapids,MI,Michigan,7,https://urgentcarecenteratlas.com/michigan/grand-rapids/,https://urgentcarecenteratlas.com/stats/
+76,Hollywood,FL,Florida,7,https://urgentcarecenteratlas.com/florida/hollywood/,https://urgentcarecenteratlas.com/stats/
+77,Huntington Beach,CA,California,7,https://urgentcarecenteratlas.com/california/huntington-beach/,https://urgentcarecenteratlas.com/stats/
+78,Irving,TX,Texas,7,https://urgentcarecenteratlas.com/texas/irving/,https://urgentcarecenteratlas.com/stats/
+79,Kansas City,MO,Missouri,7,https://urgentcarecenteratlas.com/missouri/kansas-city/,https://urgentcarecenteratlas.com/stats/
+80,Long Beach,CA,California,7,https://urgentcarecenteratlas.com/california/long-beach/,https://urgentcarecenteratlas.com/stats/
+81,Milwaukee,WI,Wisconsin,7,https://urgentcarecenteratlas.com/wisconsin/milwaukee/,https://urgentcarecenteratlas.com/stats/
+82,Montgomery,AL,Alabama,7,https://urgentcarecenteratlas.com/alabama/montgomery/,https://urgentcarecenteratlas.com/stats/
+83,Murrieta,CA,California,7,https://urgentcarecenteratlas.com/california/murrieta/,https://urgentcarecenteratlas.com/stats/
+84,Oxnard,CA,California,7,https://urgentcarecenteratlas.com/california/oxnard/,https://urgentcarecenteratlas.com/stats/
+85,Saint Louis,MO,Missouri,7,https://urgentcarecenteratlas.com/missouri/saint-louis/,https://urgentcarecenteratlas.com/stats/
+86,San Diego,CA,California,7,https://urgentcarecenteratlas.com/california/san-diego/,https://urgentcarecenteratlas.com/stats/
+87,Sarasota,FL,Florida,7,https://urgentcarecenteratlas.com/florida/sarasota/,https://urgentcarecenteratlas.com/stats/
+88,Springfield,MO,Missouri,7,https://urgentcarecenteratlas.com/missouri/springfield/,https://urgentcarecenteratlas.com/stats/
+89,Washington,DC,District of Columbia,7,https://urgentcarecenteratlas.com/district-of-columbia/washington/,https://urgentcarecenteratlas.com/stats/
+90,Woodbridge,VA,Virginia,7,https://urgentcarecenteratlas.com/virginia/woodbridge/,https://urgentcarecenteratlas.com/stats/
+91,Alpharetta,GA,Georgia,6,https://urgentcarecenteratlas.com/georgia/alpharetta/,https://urgentcarecenteratlas.com/stats/
+92,Ann Arbor,MI,Michigan,6,https://urgentcarecenteratlas.com/michigan/ann-arbor/,https://urgentcarecenteratlas.com/stats/
+93,Baltimore,MD,Maryland,6,https://urgentcarecenteratlas.com/maryland/baltimore/,https://urgentcarecenteratlas.com/stats/
+94,Bellevue,WA,Washington,6,https://urgentcarecenteratlas.com/washington/bellevue/,https://urgentcarecenteratlas.com/stats/
+95,Boca Raton,FL,Florida,6,https://urgentcarecenteratlas.com/florida/boca-raton/,https://urgentcarecenteratlas.com/stats/
+96,Burbank,CA,California,6,https://urgentcarecenteratlas.com/california/burbank/,https://urgentcarecenteratlas.com/stats/
+97,Cary,NC,North Carolina,6,https://urgentcarecenteratlas.com/north-carolina/cary/,https://urgentcarecenteratlas.com/stats/
+98,Coral Springs,FL,Florida,6,https://urgentcarecenteratlas.com/florida/coral-springs/,https://urgentcarecenteratlas.com/stats/
+99,Farmington Hills,MI,Michigan,6,https://urgentcarecenteratlas.com/michigan/farmington-hills/,https://urgentcarecenteratlas.com/stats/
+100,Fayetteville,NC,North Carolina,6,https://urgentcarecenteratlas.com/north-carolina/fayetteville/,https://urgentcarecenteratlas.com/stats/
+101,Fort Lauderdale,FL,Florida,6,https://urgentcarecenteratlas.com/florida/fort-lauderdale/,https://urgentcarecenteratlas.com/stats/
+102,Fort Smith,AR,Arkansas,6,https://urgentcarecenteratlas.com/arkansas/fort-smith/,https://urgentcarecenteratlas.com/stats/
+103,Frisco,TX,Texas,6,https://urgentcarecenteratlas.com/texas/frisco/,https://urgentcarecenteratlas.com/stats/
+104,Glendale,AZ,Arizona,6,https://urgentcarecenteratlas.com/arizona/glendale/,https://urgentcarecenteratlas.com/stats/
+105,Jefferson City,MO,Missouri,6,https://urgentcarecenteratlas.com/missouri/jefferson-city/,https://urgentcarecenteratlas.com/stats/
+106,Kissimmee,FL,Florida,6,https://urgentcarecenteratlas.com/florida/kissimmee/,https://urgentcarecenteratlas.com/stats/
+107,Lafayette,LA,Louisiana,6,https://urgentcarecenteratlas.com/louisiana/lafayette/,https://urgentcarecenteratlas.com/stats/
+108,Lake Charles,LA,Louisiana,6,https://urgentcarecenteratlas.com/louisiana/lake-charles/,https://urgentcarecenteratlas.com/stats/
+109,Lincoln,NE,Nebraska,6,https://urgentcarecenteratlas.com/nebraska/lincoln/,https://urgentcarecenteratlas.com/stats/
+110,Lubbock,TX,Texas,6,https://urgentcarecenteratlas.com/texas/lubbock/,https://urgentcarecenteratlas.com/stats/
+111,Macon,GA,Georgia,6,https://urgentcarecenteratlas.com/georgia/macon/,https://urgentcarecenteratlas.com/stats/
+112,McKinney,TX,Texas,6,https://urgentcarecenteratlas.com/texas/mckinney/,https://urgentcarecenteratlas.com/stats/
+113,Memphis,TN,Tennessee,6,https://urgentcarecenteratlas.com/tennessee/memphis/,https://urgentcarecenteratlas.com/stats/
+114,Midland,TX,Texas,6,https://urgentcarecenteratlas.com/texas/midland/,https://urgentcarecenteratlas.com/stats/
+115,Mooresville,NC,North Carolina,6,https://urgentcarecenteratlas.com/north-carolina/mooresville/,https://urgentcarecenteratlas.com/stats/
+116,Naperville,IL,Illinois,6,https://urgentcarecenteratlas.com/illinois/naperville/,https://urgentcarecenteratlas.com/stats/
+117,Naples,FL,Florida,6,https://urgentcarecenteratlas.com/florida/naples/,https://urgentcarecenteratlas.com/stats/
+118,New Windsor,NY,New York,6,https://urgentcarecenteratlas.com/new-york/new-windsor/,https://urgentcarecenteratlas.com/stats/
+119,Orange,CA,California,6,https://urgentcarecenteratlas.com/california/orange/,https://urgentcarecenteratlas.com/stats/
+120,Reno,NV,Nevada,6,https://urgentcarecenteratlas.com/nevada/reno/,https://urgentcarecenteratlas.com/stats/
+121,Rochester Hills,MI,Michigan,6,https://urgentcarecenteratlas.com/michigan/rochester-hills/,https://urgentcarecenteratlas.com/stats/
+122,Santa Ana,CA,California,6,https://urgentcarecenteratlas.com/california/santa-ana/,https://urgentcarecenteratlas.com/stats/
+123,Seattle,WA,Washington,6,https://urgentcarecenteratlas.com/washington/seattle/,https://urgentcarecenteratlas.com/stats/
+124,Simi Valley,CA,California,6,https://urgentcarecenteratlas.com/california/simi-valley/,https://urgentcarecenteratlas.com/stats/
+125,Sugar Land,TX,Texas,6,https://urgentcarecenteratlas.com/texas/sugar-land/,https://urgentcarecenteratlas.com/stats/
+126,Surprise,AZ,Arizona,6,https://urgentcarecenteratlas.com/arizona/surprise/,https://urgentcarecenteratlas.com/stats/
+127,Akron,OH,Ohio,5,https://urgentcarecenteratlas.com/ohio/akron/,https://urgentcarecenteratlas.com/stats/
+128,Anchorage,AK,Alaska,5,https://urgentcarecenteratlas.com/alaska/anchorage/,https://urgentcarecenteratlas.com/stats/
+129,Avon,OH,Ohio,5,https://urgentcarecenteratlas.com/ohio/avon/,https://urgentcarecenteratlas.com/stats/
+130,Bloomfield Hills,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/bloomfield-hills/,https://urgentcarecenteratlas.com/stats/
+131,Canton,GA,Georgia,5,https://urgentcarecenteratlas.com/georgia/canton/,https://urgentcarecenteratlas.com/stats/
+132,Chattanooga,TN,Tennessee,5,https://urgentcarecenteratlas.com/tennessee/chattanooga/,https://urgentcarecenteratlas.com/stats/
+133,Clarksville,TN,Tennessee,5,https://urgentcarecenteratlas.com/tennessee/clarksville/,https://urgentcarecenteratlas.com/stats/
+134,Duluth,GA,Georgia,5,https://urgentcarecenteratlas.com/georgia/duluth/,https://urgentcarecenteratlas.com/stats/
+135,Englewood,CO,Colorado,5,https://urgentcarecenteratlas.com/colorado/englewood/,https://urgentcarecenteratlas.com/stats/
+136,Fayetteville,AR,Arkansas,5,https://urgentcarecenteratlas.com/arkansas/fayetteville/,https://urgentcarecenteratlas.com/stats/
+137,Fort Myers,FL,Florida,5,https://urgentcarecenteratlas.com/florida/fort-myers/,https://urgentcarecenteratlas.com/stats/
+138,Fort Wayne,IN,Indiana,5,https://urgentcarecenteratlas.com/indiana/fort-wayne/,https://urgentcarecenteratlas.com/stats/
+139,Greenville,SC,South Carolina,5,https://urgentcarecenteratlas.com/south-carolina/greenville/,https://urgentcarecenteratlas.com/stats/
+140,Helena,MT,Montana,5,https://urgentcarecenteratlas.com/montana/helena/,https://urgentcarecenteratlas.com/stats/
+141,Hickory,NC,North Carolina,5,https://urgentcarecenteratlas.com/north-carolina/hickory/,https://urgentcarecenteratlas.com/stats/
+142,High Point,NC,North Carolina,5,https://urgentcarecenteratlas.com/north-carolina/high-point/,https://urgentcarecenteratlas.com/stats/
+143,Hillsboro,OR,Oregon,5,https://urgentcarecenteratlas.com/oregon/hillsboro/,https://urgentcarecenteratlas.com/stats/
+144,Kennesaw,GA,Georgia,5,https://urgentcarecenteratlas.com/georgia/kennesaw/,https://urgentcarecenteratlas.com/stats/
+145,Lakewood,CO,Colorado,5,https://urgentcarecenteratlas.com/colorado/lakewood/,https://urgentcarecenteratlas.com/stats/
+146,Macomb,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/macomb/,https://urgentcarecenteratlas.com/stats/
+147,Metairie,LA,Louisiana,5,https://urgentcarecenteratlas.com/louisiana/metairie/,https://urgentcarecenteratlas.com/stats/
+148,Mount Prospect,IL,Illinois,5,https://urgentcarecenteratlas.com/illinois/mount-prospect/,https://urgentcarecenteratlas.com/stats/
+149,Norman,OK,Oklahoma,5,https://urgentcarecenteratlas.com/oklahoma/norman/,https://urgentcarecenteratlas.com/stats/
+150,Pembroke Pines,FL,Florida,5,https://urgentcarecenteratlas.com/florida/pembroke-pines/,https://urgentcarecenteratlas.com/stats/
+151,Richmond,TX,Texas,5,https://urgentcarecenteratlas.com/texas/richmond/,https://urgentcarecenteratlas.com/stats/
+152,Richmond,VA,Virginia,5,https://urgentcarecenteratlas.com/virginia/richmond/,https://urgentcarecenteratlas.com/stats/
+153,Roswell,GA,Georgia,5,https://urgentcarecenteratlas.com/georgia/roswell/,https://urgentcarecenteratlas.com/stats/
+154,Saginaw,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/saginaw/,https://urgentcarecenteratlas.com/stats/
+155,Santa Clara,CA,California,5,https://urgentcarecenteratlas.com/california/santa-clara/,https://urgentcarecenteratlas.com/stats/
+156,Skokie,IL,Illinois,5,https://urgentcarecenteratlas.com/illinois/skokie/,https://urgentcarecenteratlas.com/stats/
+157,Southfield,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/southfield/,https://urgentcarecenteratlas.com/stats/
+158,Spartanburg,SC,South Carolina,5,https://urgentcarecenteratlas.com/south-carolina/spartanburg/,https://urgentcarecenteratlas.com/stats/
+159,Sterling Heights,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/sterling-heights/,https://urgentcarecenteratlas.com/stats/
+160,Tallahassee,FL,Florida,5,https://urgentcarecenteratlas.com/florida/tallahassee/,https://urgentcarecenteratlas.com/stats/
+161,Thousand Oaks,CA,California,5,https://urgentcarecenteratlas.com/california/thousand-oaks/,https://urgentcarecenteratlas.com/stats/
+162,Titusville,FL,Florida,5,https://urgentcarecenteratlas.com/florida/titusville/,https://urgentcarecenteratlas.com/stats/
+163,Toledo,OH,Ohio,5,https://urgentcarecenteratlas.com/ohio/toledo/,https://urgentcarecenteratlas.com/stats/
+164,Torrance,CA,California,5,https://urgentcarecenteratlas.com/california/torrance/,https://urgentcarecenteratlas.com/stats/
+165,Venice,FL,Florida,5,https://urgentcarecenteratlas.com/florida/venice/,https://urgentcarecenteratlas.com/stats/
+166,Virginia Beach,VA,Virginia,5,https://urgentcarecenteratlas.com/virginia/virginia-beach/,https://urgentcarecenteratlas.com/stats/
+167,Waterford,MI,Michigan,5,https://urgentcarecenteratlas.com/michigan/waterford/,https://urgentcarecenteratlas.com/stats/
+168,Wilmington,DE,Delaware,5,https://urgentcarecenteratlas.com/delaware/wilmington/,https://urgentcarecenteratlas.com/stats/
+169,York,PA,Pennsylvania,5,https://urgentcarecenteratlas.com/pennsylvania/york/,https://urgentcarecenteratlas.com/stats/
+170,Albany,NY,New York,4,https://urgentcarecenteratlas.com/new-york/albany/,https://urgentcarecenteratlas.com/stats/
+171,Arlington,TX,Texas,4,https://urgentcarecenteratlas.com/texas/arlington/,https://urgentcarecenteratlas.com/stats/
+172,Bethesda,MD,Maryland,4,https://urgentcarecenteratlas.com/maryland/bethesda/,https://urgentcarecenteratlas.com/stats/
+173,Beverly Hills,CA,California,4,https://urgentcarecenteratlas.com/california/beverly-hills/,https://urgentcarecenteratlas.com/stats/
+174,Boulder,CO,Colorado,4,https://urgentcarecenteratlas.com/colorado/boulder/,https://urgentcarecenteratlas.com/stats/
+175,Brockton,MA,Massachusetts,4,https://urgentcarecenteratlas.com/massachusetts/brockton/,https://urgentcarecenteratlas.com/stats/
+176,Broken Arrow,OK,Oklahoma,4,https://urgentcarecenteratlas.com/oklahoma/broken-arrow/,https://urgentcarecenteratlas.com/stats/
+177,Buford,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/buford/,https://urgentcarecenteratlas.com/stats/
+178,Clearwater,FL,Florida,4,https://urgentcarecenteratlas.com/florida/clearwater/,https://urgentcarecenteratlas.com/stats/
+179,Cleveland,OH,Ohio,4,https://urgentcarecenteratlas.com/ohio/cleveland/,https://urgentcarecenteratlas.com/stats/
+180,Columbia,MD,Maryland,4,https://urgentcarecenteratlas.com/maryland/columbia/,https://urgentcarecenteratlas.com/stats/
+181,Cumming,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/cumming/,https://urgentcarecenteratlas.com/stats/
+182,Cypress,CA,California,4,https://urgentcarecenteratlas.com/california/cypress/,https://urgentcarecenteratlas.com/stats/
+183,Decatur,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/decatur/,https://urgentcarecenteratlas.com/stats/
+184,Douglasville,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/douglasville/,https://urgentcarecenteratlas.com/stats/
+185,Edison,NJ,New Jersey,4,https://urgentcarecenteratlas.com/new-jersey/edison/,https://urgentcarecenteratlas.com/stats/
+186,Encino,CA,California,4,https://urgentcarecenteratlas.com/california/encino/,https://urgentcarecenteratlas.com/stats/
+187,Erie,PA,Pennsylvania,4,https://urgentcarecenteratlas.com/pennsylvania/erie/,https://urgentcarecenteratlas.com/stats/
+188,Escondido,CA,California,4,https://urgentcarecenteratlas.com/california/escondido/,https://urgentcarecenteratlas.com/stats/
+189,Eugene,OR,Oregon,4,https://urgentcarecenteratlas.com/oregon/eugene/,https://urgentcarecenteratlas.com/stats/
+190,Fairfax,VA,Virginia,4,https://urgentcarecenteratlas.com/virginia/fairfax/,https://urgentcarecenteratlas.com/stats/
+191,Fishers,IN,Indiana,4,https://urgentcarecenteratlas.com/indiana/fishers/,https://urgentcarecenteratlas.com/stats/
+192,Flint,MI,Michigan,4,https://urgentcarecenteratlas.com/michigan/flint/,https://urgentcarecenteratlas.com/stats/
+193,Fort Collins,CO,Colorado,4,https://urgentcarecenteratlas.com/colorado/fort-collins/,https://urgentcarecenteratlas.com/stats/
+194,Fort Mill,SC,South Carolina,4,https://urgentcarecenteratlas.com/south-carolina/fort-mill/,https://urgentcarecenteratlas.com/stats/
+195,Fullerton,CA,California,4,https://urgentcarecenteratlas.com/california/fullerton/,https://urgentcarecenteratlas.com/stats/
+196,Gainesville,FL,Florida,4,https://urgentcarecenteratlas.com/florida/gainesville/,https://urgentcarecenteratlas.com/stats/
+197,Gresham,OR,Oregon,4,https://urgentcarecenteratlas.com/oregon/gresham/,https://urgentcarecenteratlas.com/stats/
+198,Hagerstown,MD,Maryland,4,https://urgentcarecenteratlas.com/maryland/hagerstown/,https://urgentcarecenteratlas.com/stats/
+199,Hamden,CT,Connecticut,4,https://urgentcarecenteratlas.com/connecticut/hamden/,https://urgentcarecenteratlas.com/stats/
+200,Hamilton,OH,Ohio,4,https://urgentcarecenteratlas.com/ohio/hamilton/,https://urgentcarecenteratlas.com/stats/
+201,Harrisburg,PA,Pennsylvania,4,https://urgentcarecenteratlas.com/pennsylvania/harrisburg/,https://urgentcarecenteratlas.com/stats/
+202,Hattiesburg,MS,Mississippi,4,https://urgentcarecenteratlas.com/mississippi/hattiesburg/,https://urgentcarecenteratlas.com/stats/
+203,Henderson,KY,Kentucky,4,https://urgentcarecenteratlas.com/kentucky/henderson/,https://urgentcarecenteratlas.com/stats/
+204,Hilliard,OH,Ohio,4,https://urgentcarecenteratlas.com/ohio/hilliard/,https://urgentcarecenteratlas.com/stats/
+205,Indio,CA,California,4,https://urgentcarecenteratlas.com/california/indio/,https://urgentcarecenteratlas.com/stats/
+206,Irvine,CA,California,4,https://urgentcarecenteratlas.com/california/irvine/,https://urgentcarecenteratlas.com/stats/
+207,Kansas City,KS,Kansas,4,https://urgentcarecenteratlas.com/kansas/kansas-city/,https://urgentcarecenteratlas.com/stats/
+208,Kingsport,TN,Tennessee,4,https://urgentcarecenteratlas.com/tennessee/kingsport/,https://urgentcarecenteratlas.com/stats/
+209,Lafayette,IN,Indiana,4,https://urgentcarecenteratlas.com/indiana/lafayette/,https://urgentcarecenteratlas.com/stats/
+210,Lakeland,FL,Florida,4,https://urgentcarecenteratlas.com/florida/lakeland/,https://urgentcarecenteratlas.com/stats/
+211,Lancaster,PA,Pennsylvania,4,https://urgentcarecenteratlas.com/pennsylvania/lancaster/,https://urgentcarecenteratlas.com/stats/
+212,Lansing,MI,Michigan,4,https://urgentcarecenteratlas.com/michigan/lansing/,https://urgentcarecenteratlas.com/stats/
+213,Largo,FL,Florida,4,https://urgentcarecenteratlas.com/florida/largo/,https://urgentcarecenteratlas.com/stats/
+214,Lawrenceville,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/lawrenceville/,https://urgentcarecenteratlas.com/stats/
+215,League City,TX,Texas,4,https://urgentcarecenteratlas.com/texas/league-city/,https://urgentcarecenteratlas.com/stats/
+216,Lebanon,PA,Pennsylvania,4,https://urgentcarecenteratlas.com/pennsylvania/lebanon/,https://urgentcarecenteratlas.com/stats/
+217,Leesburg,FL,Florida,4,https://urgentcarecenteratlas.com/florida/leesburg/,https://urgentcarecenteratlas.com/stats/
+218,Little Rock,AR,Arkansas,4,https://urgentcarecenteratlas.com/arkansas/little-rock/,https://urgentcarecenteratlas.com/stats/
+219,Littleton,CO,Colorado,4,https://urgentcarecenteratlas.com/colorado/littleton/,https://urgentcarecenteratlas.com/stats/
+220,Madison Heights,MI,Michigan,4,https://urgentcarecenteratlas.com/michigan/madison-heights/,https://urgentcarecenteratlas.com/stats/
+221,Mandeville,LA,Louisiana,4,https://urgentcarecenteratlas.com/louisiana/mandeville/,https://urgentcarecenteratlas.com/stats/
+222,Mansfield,TX,Texas,4,https://urgentcarecenteratlas.com/texas/mansfield/,https://urgentcarecenteratlas.com/stats/
+223,McDonough,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/mcdonough/,https://urgentcarecenteratlas.com/stats/
+224,McLean,VA,Virginia,4,https://urgentcarecenteratlas.com/virginia/mclean/,https://urgentcarecenteratlas.com/stats/
+225,Meridian,ID,Idaho,4,https://urgentcarecenteratlas.com/idaho/meridian/,https://urgentcarecenteratlas.com/stats/
+226,Miami Beach,FL,Florida,4,https://urgentcarecenteratlas.com/florida/miami-beach/,https://urgentcarecenteratlas.com/stats/
+227,Mobile,AL,Alabama,4,https://urgentcarecenteratlas.com/alabama/mobile/,https://urgentcarecenteratlas.com/stats/
+228,Murfreesboro,TN,Tennessee,4,https://urgentcarecenteratlas.com/tennessee/murfreesboro/,https://urgentcarecenteratlas.com/stats/
+229,Nampa,ID,Idaho,4,https://urgentcarecenteratlas.com/idaho/nampa/,https://urgentcarecenteratlas.com/stats/
+230,New Port Richey,FL,Florida,4,https://urgentcarecenteratlas.com/florida/new-port-richey/,https://urgentcarecenteratlas.com/stats/
+231,Newark,DE,Delaware,4,https://urgentcarecenteratlas.com/delaware/newark/,https://urgentcarecenteratlas.com/stats/
+232,Newport,KY,Kentucky,4,https://urgentcarecenteratlas.com/kentucky/newport/,https://urgentcarecenteratlas.com/stats/
+233,North Little Rock,AR,Arkansas,4,https://urgentcarecenteratlas.com/arkansas/north-little-rock/,https://urgentcarecenteratlas.com/stats/
+234,Norwalk,CT,Connecticut,4,https://urgentcarecenteratlas.com/connecticut/norwalk/,https://urgentcarecenteratlas.com/stats/
+235,Oakland,CA,California,4,https://urgentcarecenteratlas.com/california/oakland/,https://urgentcarecenteratlas.com/stats/
+236,Overland Park,KS,Kansas,4,https://urgentcarecenteratlas.com/kansas/overland-park/,https://urgentcarecenteratlas.com/stats/
+237,Palm Desert,CA,California,4,https://urgentcarecenteratlas.com/california/palm-desert/,https://urgentcarecenteratlas.com/stats/
+238,Palm Springs,CA,California,4,https://urgentcarecenteratlas.com/california/palm-springs/,https://urgentcarecenteratlas.com/stats/
+239,Panama City Beach,FL,Florida,4,https://urgentcarecenteratlas.com/florida/panama-city-beach/,https://urgentcarecenteratlas.com/stats/
+240,Paramus,NJ,New Jersey,4,https://urgentcarecenteratlas.com/new-jersey/paramus/,https://urgentcarecenteratlas.com/stats/
+241,Pasadena,CA,California,4,https://urgentcarecenteratlas.com/california/pasadena/,https://urgentcarecenteratlas.com/stats/
+242,Pearland,TX,Texas,4,https://urgentcarecenteratlas.com/texas/pearland/,https://urgentcarecenteratlas.com/stats/
+243,Peoria,AZ,Arizona,4,https://urgentcarecenteratlas.com/arizona/peoria/,https://urgentcarecenteratlas.com/stats/
+244,Pleasanton,CA,California,4,https://urgentcarecenteratlas.com/california/pleasanton/,https://urgentcarecenteratlas.com/stats/
+245,Pomona,CA,California,4,https://urgentcarecenteratlas.com/california/pomona/,https://urgentcarecenteratlas.com/stats/
+246,Pooler,GA,Georgia,4,https://urgentcarecenteratlas.com/georgia/pooler/,https://urgentcarecenteratlas.com/stats/
+247,Prosper,TX,Texas,4,https://urgentcarecenteratlas.com/texas/prosper/,https://urgentcarecenteratlas.com/stats/
+248,Queen Creek,AZ,Arizona,4,https://urgentcarecenteratlas.com/arizona/queen-creek/,https://urgentcarecenteratlas.com/stats/
+249,Quincy,MA,Massachusetts,4,https://urgentcarecenteratlas.com/massachusetts/quincy/,https://urgentcarecenteratlas.com/stats/
+250,Rapid City,SD,South Dakota,4,https://urgentcarecenteratlas.com/south-dakota/rapid-city/,https://urgentcarecenteratlas.com/stats/

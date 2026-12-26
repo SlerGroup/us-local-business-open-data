@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,366,https://thaifoodatlas.com/new-york/new-york/,https://thaifoodatlas.com/stats/
+2,Los Angeles,CA,California,263,https://thaifoodatlas.com/california/los-angeles/,https://thaifoodatlas.com/stats/
+3,Portland,OR,Oregon,201,https://thaifoodatlas.com/oregon/portland/,https://thaifoodatlas.com/stats/
+4,Seattle,WA,Washington,176,https://thaifoodatlas.com/washington/seattle/,https://thaifoodatlas.com/stats/
+5,Chicago,IL,Illinois,173,https://thaifoodatlas.com/illinois/chicago/,https://thaifoodatlas.com/stats/
+6,San Francisco,CA,California,167,https://thaifoodatlas.com/california/san-francisco/,https://thaifoodatlas.com/stats/
+7,Las Vegas,NV,Nevada,159,https://thaifoodatlas.com/nevada/las-vegas/,https://thaifoodatlas.com/stats/
+8,San Diego,CA,California,137,https://thaifoodatlas.com/california/san-diego/,https://thaifoodatlas.com/stats/
+9,Brooklyn,NY,New York,122,https://thaifoodatlas.com/new-york/brooklyn/,https://thaifoodatlas.com/stats/
+10,Houston,TX,Texas,117,https://thaifoodatlas.com/texas/houston/,https://thaifoodatlas.com/stats/
+11,San Antonio,TX,Texas,83,https://thaifoodatlas.com/texas/san-antonio/,https://thaifoodatlas.com/stats/
+12,Dallas,TX,Texas,75,https://thaifoodatlas.com/texas/dallas/,https://thaifoodatlas.com/stats/
+13,Austin,TX,Texas,72,https://thaifoodatlas.com/texas/austin/,https://thaifoodatlas.com/stats/
+14,Sacramento,CA,California,69,https://thaifoodatlas.com/california/sacramento/,https://thaifoodatlas.com/stats/
+15,Washington,DC,District of Columbia,69,https://thaifoodatlas.com/district-of-columbia/washington/,https://thaifoodatlas.com/stats/
+16,Denver,CO,Colorado,62,https://thaifoodatlas.com/colorado/denver/,https://thaifoodatlas.com/stats/
+17,Atlanta,GA,Georgia,61,https://thaifoodatlas.com/georgia/atlanta/,https://thaifoodatlas.com/stats/
+18,Honolulu,HI,Hawaii,60,https://thaifoodatlas.com/hawaii/honolulu/,https://thaifoodatlas.com/stats/
+19,San Jose,CA,California,59,https://thaifoodatlas.com/california/san-jose/,https://thaifoodatlas.com/stats/
+20,Philadelphia,PA,Pennsylvania,58,https://thaifoodatlas.com/pennsylvania/philadelphia/,https://thaifoodatlas.com/stats/
+21,Orlando,FL,Florida,48,https://thaifoodatlas.com/florida/orlando/,https://thaifoodatlas.com/stats/
+22,Phoenix,AZ,Arizona,48,https://thaifoodatlas.com/arizona/phoenix/,https://thaifoodatlas.com/stats/
+23,Jacksonville,FL,Florida,44,https://thaifoodatlas.com/florida/jacksonville/,https://thaifoodatlas.com/stats/
+24,Long Beach,CA,California,44,https://thaifoodatlas.com/california/long-beach/,https://thaifoodatlas.com/stats/
+25,Boston,MA,Massachusetts,38,https://thaifoodatlas.com/massachusetts/boston/,https://thaifoodatlas.com/stats/
+26,Miami,FL,Florida,38,https://thaifoodatlas.com/florida/miami/,https://thaifoodatlas.com/stats/
+27,Pittsburgh,PA,Pennsylvania,37,https://thaifoodatlas.com/pennsylvania/pittsburgh/,https://thaifoodatlas.com/stats/
+28,Berkeley,CA,California,35,https://thaifoodatlas.com/california/berkeley/,https://thaifoodatlas.com/stats/
+29,Oakland,CA,California,34,https://thaifoodatlas.com/california/oakland/,https://thaifoodatlas.com/stats/
+30,Salt Lake City,UT,Utah,34,https://thaifoodatlas.com/utah/salt-lake-city/,https://thaifoodatlas.com/stats/
+31,Tampa,FL,Florida,34,https://thaifoodatlas.com/florida/tampa/,https://thaifoodatlas.com/stats/
+32,Charlotte,NC,North Carolina,33,https://thaifoodatlas.com/north-carolina/charlotte/,https://thaifoodatlas.com/stats/
+33,Cincinnati,OH,Ohio,33,https://thaifoodatlas.com/ohio/cincinnati/,https://thaifoodatlas.com/stats/
+34,Fresno,CA,California,33,https://thaifoodatlas.com/california/fresno/,https://thaifoodatlas.com/stats/
+35,Vancouver,WA,Washington,32,https://thaifoodatlas.com/washington/vancouver/,https://thaifoodatlas.com/stats/
+36,Omaha,NE,Nebraska,30,https://thaifoodatlas.com/nebraska/omaha/,https://thaifoodatlas.com/stats/
+37,Indianapolis,IN,Indiana,29,https://thaifoodatlas.com/indiana/indianapolis/,https://thaifoodatlas.com/stats/
+38,Minneapolis,MN,Minnesota,29,https://thaifoodatlas.com/minnesota/minneapolis/,https://thaifoodatlas.com/stats/
+39,Amarillo,TX,Texas,28,https://thaifoodatlas.com/texas/amarillo/,https://thaifoodatlas.com/stats/
+40,Colorado Springs,CO,Colorado,28,https://thaifoodatlas.com/colorado/colorado-springs/,https://thaifoodatlas.com/stats/
+41,Nashville,TN,Tennessee,28,https://thaifoodatlas.com/tennessee/nashville/,https://thaifoodatlas.com/stats/
+42,Eugene,OR,Oregon,27,https://thaifoodatlas.com/oregon/eugene/,https://thaifoodatlas.com/stats/
+43,St Paul,MN,Minnesota,27,https://thaifoodatlas.com/minnesota/st-paul/,https://thaifoodatlas.com/stats/
+44,Fort Worth,TX,Texas,26,https://thaifoodatlas.com/texas/fort-worth/,https://thaifoodatlas.com/stats/
+45,Pasadena,CA,California,26,https://thaifoodatlas.com/california/pasadena/,https://thaifoodatlas.com/stats/
+46,Alexandria,VA,Virginia,25,https://thaifoodatlas.com/virginia/alexandria/,https://thaifoodatlas.com/stats/
+47,Arlington,VA,Virginia,25,https://thaifoodatlas.com/virginia/arlington/,https://thaifoodatlas.com/stats/
+48,Baltimore,MD,Maryland,25,https://thaifoodatlas.com/maryland/baltimore/,https://thaifoodatlas.com/stats/
+49,Scottsdale,AZ,Arizona,25,https://thaifoodatlas.com/arizona/scottsdale/,https://thaifoodatlas.com/stats/
+50,Tacoma,WA,Washington,25,https://thaifoodatlas.com/washington/tacoma/,https://thaifoodatlas.com/stats/
+51,Anaheim,CA,California,24,https://thaifoodatlas.com/california/anaheim/,https://thaifoodatlas.com/stats/
+52,Beaverton,OR,Oregon,24,https://thaifoodatlas.com/oregon/beaverton/,https://thaifoodatlas.com/stats/
+53,Richmond,VA,Virginia,24,https://thaifoodatlas.com/virginia/richmond/,https://thaifoodatlas.com/stats/
+54,Albuquerque,NM,New Mexico,23,https://thaifoodatlas.com/new-mexico/albuquerque/,https://thaifoodatlas.com/stats/
+55,Bellevue,WA,Washington,23,https://thaifoodatlas.com/washington/bellevue/,https://thaifoodatlas.com/stats/
+56,Fort Lauderdale,FL,Florida,23,https://thaifoodatlas.com/florida/fort-lauderdale/,https://thaifoodatlas.com/stats/
+57,North Hollywood,CA,California,23,https://thaifoodatlas.com/california/north-hollywood/,https://thaifoodatlas.com/stats/
+58,Henderson,NV,Nevada,22,https://thaifoodatlas.com/nevada/henderson/,https://thaifoodatlas.com/stats/
+59,Tempe,AZ,Arizona,21,https://thaifoodatlas.com/arizona/tempe/,https://thaifoodatlas.com/stats/
+60,Charlottesville,VA,Virginia,20,https://thaifoodatlas.com/virginia/charlottesville/,https://thaifoodatlas.com/stats/
+61,Fort Walton Beach,FL,Florida,20,https://thaifoodatlas.com/florida/fort-walton-beach/,https://thaifoodatlas.com/stats/
+62,Mesa,AZ,Arizona,20,https://thaifoodatlas.com/arizona/mesa/,https://thaifoodatlas.com/stats/
+63,Oklahoma City,OK,Oklahoma,20,https://thaifoodatlas.com/oklahoma/oklahoma-city/,https://thaifoodatlas.com/stats/
+64,Plano,TX,Texas,20,https://thaifoodatlas.com/texas/plano/,https://thaifoodatlas.com/stats/
+65,Anchorage,AK,Alaska,19,https://thaifoodatlas.com/alaska/anchorage/,https://thaifoodatlas.com/stats/
+66,Elmhurst,NY,New York,19,https://thaifoodatlas.com/new-york/elmhurst/,https://thaifoodatlas.com/stats/
+67,Everett,WA,Washington,19,https://thaifoodatlas.com/washington/everett/,https://thaifoodatlas.com/stats/
+68,Greenville,SC,South Carolina,19,https://thaifoodatlas.com/south-carolina/greenville/,https://thaifoodatlas.com/stats/
+69,Huntington Beach,CA,California,19,https://thaifoodatlas.com/california/huntington-beach/,https://thaifoodatlas.com/stats/
+70,Madison,WI,Wisconsin,19,https://thaifoodatlas.com/wisconsin/madison/,https://thaifoodatlas.com/stats/
+71,New Orleans,LA,Louisiana,19,https://thaifoodatlas.com/louisiana/new-orleans/,https://thaifoodatlas.com/stats/
+72,Cambridge,MA,Massachusetts,18,https://thaifoodatlas.com/massachusetts/cambridge/,https://thaifoodatlas.com/stats/
+73,Fairbanks,AK,Alaska,18,https://thaifoodatlas.com/alaska/fairbanks/,https://thaifoodatlas.com/stats/
+74,Sarasota,FL,Florida,18,https://thaifoodatlas.com/florida/sarasota/,https://thaifoodatlas.com/stats/
+75,Chandler,AZ,Arizona,17,https://thaifoodatlas.com/arizona/chandler/,https://thaifoodatlas.com/stats/
+76,Frisco,TX,Texas,17,https://thaifoodatlas.com/texas/frisco/,https://thaifoodatlas.com/stats/
+77,Irving,TX,Texas,17,https://thaifoodatlas.com/texas/irving/,https://thaifoodatlas.com/stats/
+78,Renton,WA,Washington,17,https://thaifoodatlas.com/washington/renton/,https://thaifoodatlas.com/stats/
+79,St Louis,MO,Missouri,17,https://thaifoodatlas.com/missouri/st-louis/,https://thaifoodatlas.com/stats/
+80,Bend,OR,Oregon,16,https://thaifoodatlas.com/oregon/bend/,https://thaifoodatlas.com/stats/
+81,Clearwater,FL,Florida,16,https://thaifoodatlas.com/florida/clearwater/,https://thaifoodatlas.com/stats/
+82,Columbus,OH,Ohio,16,https://thaifoodatlas.com/ohio/columbus/,https://thaifoodatlas.com/stats/
+83,Fort Wayne,IN,Indiana,16,https://thaifoodatlas.com/indiana/fort-wayne/,https://thaifoodatlas.com/stats/
+84,Gilbert,AZ,Arizona,16,https://thaifoodatlas.com/arizona/gilbert/,https://thaifoodatlas.com/stats/
+85,Grand Rapids,MI,Michigan,16,https://thaifoodatlas.com/michigan/grand-rapids/,https://thaifoodatlas.com/stats/
+86,Kansas City,MO,Missouri,16,https://thaifoodatlas.com/missouri/kansas-city/,https://thaifoodatlas.com/stats/
+87,Lynnwood,WA,Washington,16,https://thaifoodatlas.com/washington/lynnwood/,https://thaifoodatlas.com/stats/
+88,Milwaukee,WI,Wisconsin,16,https://thaifoodatlas.com/wisconsin/milwaukee/,https://thaifoodatlas.com/stats/
+89,Murfreesboro,TN,Tennessee,16,https://thaifoodatlas.com/tennessee/murfreesboro/,https://thaifoodatlas.com/stats/
+90,Naples,FL,Florida,16,https://thaifoodatlas.com/florida/naples/,https://thaifoodatlas.com/stats/
+91,Reno,NV,Nevada,16,https://thaifoodatlas.com/nevada/reno/,https://thaifoodatlas.com/stats/
+92,Tucson,AZ,Arizona,16,https://thaifoodatlas.com/arizona/tucson/,https://thaifoodatlas.com/stats/
+93,Alpharetta,GA,Georgia,15,https://thaifoodatlas.com/georgia/alpharetta/,https://thaifoodatlas.com/stats/
+94,Asheville,NC,North Carolina,15,https://thaifoodatlas.com/north-carolina/asheville/,https://thaifoodatlas.com/stats/
+95,Astoria,NY,New York,15,https://thaifoodatlas.com/new-york/astoria/,https://thaifoodatlas.com/stats/
+96,Boise,ID,Idaho,15,https://thaifoodatlas.com/idaho/boise/,https://thaifoodatlas.com/stats/
+97,Fairfax,VA,Virginia,15,https://thaifoodatlas.com/virginia/fairfax/,https://thaifoodatlas.com/stats/
+98,Falls Church,VA,Virginia,15,https://thaifoodatlas.com/virginia/falls-church/,https://thaifoodatlas.com/stats/
+99,Garden Grove,CA,California,15,https://thaifoodatlas.com/california/garden-grove/,https://thaifoodatlas.com/stats/
+100,Glendale,CA,California,15,https://thaifoodatlas.com/california/glendale/,https://thaifoodatlas.com/stats/
+101,New Haven,CT,Connecticut,15,https://thaifoodatlas.com/connecticut/new-haven/,https://thaifoodatlas.com/stats/
+102,Richardson,TX,Texas,15,https://thaifoodatlas.com/texas/richardson/,https://thaifoodatlas.com/stats/
+103,Rockville,MD,Maryland,15,https://thaifoodatlas.com/maryland/rockville/,https://thaifoodatlas.com/stats/
+104,Salem,OR,Oregon,15,https://thaifoodatlas.com/oregon/salem/,https://thaifoodatlas.com/stats/
+105,Santa Ana,CA,California,15,https://thaifoodatlas.com/california/santa-ana/,https://thaifoodatlas.com/stats/
+106,Aurora,CO,Colorado,14,https://thaifoodatlas.com/colorado/aurora/,https://thaifoodatlas.com/stats/
+107,Bellingham,WA,Washington,14,https://thaifoodatlas.com/washington/bellingham/,https://thaifoodatlas.com/stats/
+108,Columbia,MO,Missouri,14,https://thaifoodatlas.com/missouri/columbia/,https://thaifoodatlas.com/stats/
+109,Durham,NC,North Carolina,14,https://thaifoodatlas.com/north-carolina/durham/,https://thaifoodatlas.com/stats/
+110,Irvine,CA,California,14,https://thaifoodatlas.com/california/irvine/,https://thaifoodatlas.com/stats/
+111,Katy,TX,Texas,14,https://thaifoodatlas.com/texas/katy/,https://thaifoodatlas.com/stats/
+112,Kent,WA,Washington,14,https://thaifoodatlas.com/washington/kent/,https://thaifoodatlas.com/stats/
+113,Overland Park,KS,Kansas,14,https://thaifoodatlas.com/kansas/overland-park/,https://thaifoodatlas.com/stats/
+114,Portland,ME,Maine,14,https://thaifoodatlas.com/maine/portland/,https://thaifoodatlas.com/stats/
+115,Raleigh,NC,North Carolina,14,https://thaifoodatlas.com/north-carolina/raleigh/,https://thaifoodatlas.com/stats/
+116,Riverside,CA,California,14,https://thaifoodatlas.com/california/riverside/,https://thaifoodatlas.com/stats/
+117,Santa Clarita,CA,California,14,https://thaifoodatlas.com/california/santa-clarita/,https://thaifoodatlas.com/stats/
+118,Silver Spring,MD,Maryland,14,https://thaifoodatlas.com/maryland/silver-spring/,https://thaifoodatlas.com/stats/
+119,Stuart,FL,Florida,14,https://thaifoodatlas.com/florida/stuart/,https://thaifoodatlas.com/stats/
+120,Sugar Land,TX,Texas,14,https://thaifoodatlas.com/texas/sugar-land/,https://thaifoodatlas.com/stats/
+121,Temecula,CA,California,14,https://thaifoodatlas.com/california/temecula/,https://thaifoodatlas.com/stats/
+122,Ann Arbor,MI,Michigan,13,https://thaifoodatlas.com/michigan/ann-arbor/,https://thaifoodatlas.com/stats/
+123,Bakersfield,CA,California,13,https://thaifoodatlas.com/california/bakersfield/,https://thaifoodatlas.com/stats/
+124,Carrollton,TX,Texas,13,https://thaifoodatlas.com/texas/carrollton/,https://thaifoodatlas.com/stats/
+125,Folsom,CA,California,13,https://thaifoodatlas.com/california/folsom/,https://thaifoodatlas.com/stats/
+126,Greensboro,NC,North Carolina,13,https://thaifoodatlas.com/north-carolina/greensboro/,https://thaifoodatlas.com/stats/
+127,Knoxville,TN,Tennessee,13,https://thaifoodatlas.com/tennessee/knoxville/,https://thaifoodatlas.com/stats/
+128,Louisville,KY,Kentucky,13,https://thaifoodatlas.com/kentucky/louisville/,https://thaifoodatlas.com/stats/
+129,Marietta,GA,Georgia,13,https://thaifoodatlas.com/georgia/marietta/,https://thaifoodatlas.com/stats/
+130,Melbourne,FL,Florida,13,https://thaifoodatlas.com/florida/melbourne/,https://thaifoodatlas.com/stats/
+131,Norfolk,VA,Virginia,13,https://thaifoodatlas.com/virginia/norfolk/,https://thaifoodatlas.com/stats/
+132,Orem,UT,Utah,13,https://thaifoodatlas.com/utah/orem/,https://thaifoodatlas.com/stats/
+133,Pensacola,FL,Florida,13,https://thaifoodatlas.com/florida/pensacola/,https://thaifoodatlas.com/stats/
+134,Redmond,WA,Washington,13,https://thaifoodatlas.com/washington/redmond/,https://thaifoodatlas.com/stats/
+135,San Marcos,CA,California,13,https://thaifoodatlas.com/california/san-marcos/,https://thaifoodatlas.com/stats/
+136,Santa Monica,CA,California,13,https://thaifoodatlas.com/california/santa-monica/,https://thaifoodatlas.com/stats/
+137,Ventura,CA,California,13,https://thaifoodatlas.com/california/ventura/,https://thaifoodatlas.com/stats/
+138,Virginia Beach,VA,Virginia,13,https://thaifoodatlas.com/virginia/virginia-beach/,https://thaifoodatlas.com/stats/
+139,Wichita,KS,Kansas,13,https://thaifoodatlas.com/kansas/wichita/,https://thaifoodatlas.com/stats/
+140,Akron,OH,Ohio,12,https://thaifoodatlas.com/ohio/akron/,https://thaifoodatlas.com/stats/
+141,Alameda,CA,California,12,https://thaifoodatlas.com/california/alameda/,https://thaifoodatlas.com/stats/
+142,Arlington,TX,Texas,12,https://thaifoodatlas.com/texas/arlington/,https://thaifoodatlas.com/stats/
+143,Ashburn,VA,Virginia,12,https://thaifoodatlas.com/virginia/ashburn/,https://thaifoodatlas.com/stats/
+144,Boca Raton,FL,Florida,12,https://thaifoodatlas.com/florida/boca-raton/,https://thaifoodatlas.com/stats/
+145,Champaign,IL,Illinois,12,https://thaifoodatlas.com/illinois/champaign/,https://thaifoodatlas.com/stats/
+146,Charleston,SC,South Carolina,12,https://thaifoodatlas.com/south-carolina/charleston/,https://thaifoodatlas.com/stats/
+147,Concord,CA,California,12,https://thaifoodatlas.com/california/concord/,https://thaifoodatlas.com/stats/
+148,Fayetteville,NC,North Carolina,12,https://thaifoodatlas.com/north-carolina/fayetteville/,https://thaifoodatlas.com/stats/
+149,Fort Collins,CO,Colorado,12,https://thaifoodatlas.com/colorado/fort-collins/,https://thaifoodatlas.com/stats/
+150,Fremont,CA,California,12,https://thaifoodatlas.com/california/fremont/,https://thaifoodatlas.com/stats/
+151,Gardena,CA,California,12,https://thaifoodatlas.com/california/gardena/,https://thaifoodatlas.com/stats/
+152,Hollywood,FL,Florida,12,https://thaifoodatlas.com/florida/hollywood/,https://thaifoodatlas.com/stats/
+153,Lexington,KY,Kentucky,12,https://thaifoodatlas.com/kentucky/lexington/,https://thaifoodatlas.com/stats/
+154,Norman,OK,Oklahoma,12,https://thaifoodatlas.com/oklahoma/norman/,https://thaifoodatlas.com/stats/
+155,Oceanside,CA,California,12,https://thaifoodatlas.com/california/oceanside/,https://thaifoodatlas.com/stats/
+156,Providence,RI,Rhode Island,12,https://thaifoodatlas.com/rhode-island/providence/,https://thaifoodatlas.com/stats/
+157,San Rafael,CA,California,12,https://thaifoodatlas.com/california/san-rafael/,https://thaifoodatlas.com/stats/
+158,Santa Rosa,CA,California,12,https://thaifoodatlas.com/california/santa-rosa/,https://thaifoodatlas.com/stats/
+159,Spokane,WA,Washington,12,https://thaifoodatlas.com/washington/spokane/,https://thaifoodatlas.com/stats/
+160,Springfield,MO,Missouri,12,https://thaifoodatlas.com/missouri/springfield/,https://thaifoodatlas.com/stats/
+161,Tulsa,OK,Oklahoma,12,https://thaifoodatlas.com/oklahoma/tulsa/,https://thaifoodatlas.com/stats/
+162,Bradenton,FL,Florida,11,https://thaifoodatlas.com/florida/bradenton/,https://thaifoodatlas.com/stats/
+163,Buffalo,NY,New York,11,https://thaifoodatlas.com/new-york/buffalo/,https://thaifoodatlas.com/stats/
+164,Chattanooga,TN,Tennessee,11,https://thaifoodatlas.com/tennessee/chattanooga/,https://thaifoodatlas.com/stats/
+165,Columbus,GA,Georgia,11,https://thaifoodatlas.com/georgia/columbus/,https://thaifoodatlas.com/stats/
+166,Corona,CA,California,11,https://thaifoodatlas.com/california/corona/,https://thaifoodatlas.com/stats/
+167,Dayton,OH,Ohio,11,https://thaifoodatlas.com/ohio/dayton/,https://thaifoodatlas.com/stats/
+168,Detroit,MI,Michigan,11,https://thaifoodatlas.com/michigan/detroit/,https://thaifoodatlas.com/stats/
+169,Edmond,OK,Oklahoma,11,https://thaifoodatlas.com/oklahoma/edmond/,https://thaifoodatlas.com/stats/
+170,Hilo,HI,Hawaii,11,https://thaifoodatlas.com/hawaii/hilo/,https://thaifoodatlas.com/stats/
+171,Kennewick,WA,Washington,11,https://thaifoodatlas.com/washington/kennewick/,https://thaifoodatlas.com/stats/
+172,Kirkland,WA,Washington,11,https://thaifoodatlas.com/washington/kirkland/,https://thaifoodatlas.com/stats/
+173,Merced,CA,California,11,https://thaifoodatlas.com/california/merced/,https://thaifoodatlas.com/stats/
+174,Mobile,AL,Alabama,11,https://thaifoodatlas.com/alabama/mobile/,https://thaifoodatlas.com/stats/
+175,Northridge,CA,California,11,https://thaifoodatlas.com/california/northridge/,https://thaifoodatlas.com/stats/
+176,Olympia,WA,Washington,11,https://thaifoodatlas.com/washington/olympia/,https://thaifoodatlas.com/stats/
+177,Santa Clara,CA,California,11,https://thaifoodatlas.com/california/santa-clara/,https://thaifoodatlas.com/stats/
+178,Simi Valley,CA,California,11,https://thaifoodatlas.com/california/simi-valley/,https://thaifoodatlas.com/stats/
+179,Tallahassee,FL,Florida,11,https://thaifoodatlas.com/florida/tallahassee/,https://thaifoodatlas.com/stats/
+180,Van Nuys,CA,California,11,https://thaifoodatlas.com/california/van-nuys/,https://thaifoodatlas.com/stats/
+181,Warren,MI,Michigan,11,https://thaifoodatlas.com/michigan/warren/,https://thaifoodatlas.com/stats/
+182,West Covina,CA,California,11,https://thaifoodatlas.com/california/west-covina/,https://thaifoodatlas.com/stats/
+183,Billings,MT,Montana,10,https://thaifoodatlas.com/montana/billings/,https://thaifoodatlas.com/stats/
+184,Burbank,CA,California,10,https://thaifoodatlas.com/california/burbank/,https://thaifoodatlas.com/stats/
+185,Columbia,SC,South Carolina,10,https://thaifoodatlas.com/south-carolina/columbia/,https://thaifoodatlas.com/stats/
+186,Davis,CA,California,10,https://thaifoodatlas.com/california/davis/,https://thaifoodatlas.com/stats/
+187,Evanston,IL,Illinois,10,https://thaifoodatlas.com/illinois/evanston/,https://thaifoodatlas.com/stats/
+188,Fayetteville,AR,Arkansas,10,https://thaifoodatlas.com/arkansas/fayetteville/,https://thaifoodatlas.com/stats/
+189,Fort Smith,AR,Arkansas,10,https://thaifoodatlas.com/arkansas/fort-smith/,https://thaifoodatlas.com/stats/
+190,Gainesville,FL,Florida,10,https://thaifoodatlas.com/florida/gainesville/,https://thaifoodatlas.com/stats/
+191,Gaithersburg,MD,Maryland,10,https://thaifoodatlas.com/maryland/gaithersburg/,https://thaifoodatlas.com/stats/
+192,Green Bay,WI,Wisconsin,10,https://thaifoodatlas.com/wisconsin/green-bay/,https://thaifoodatlas.com/stats/
+193,Kailua Kona,HI,Hawaii,10,https://thaifoodatlas.com/hawaii/kailua-kona/,https://thaifoodatlas.com/stats/
+194,Lake Forest,CA,California,10,https://thaifoodatlas.com/california/lake-forest/,https://thaifoodatlas.com/stats/
+195,Lakewood,CO,Colorado,10,https://thaifoodatlas.com/colorado/lakewood/,https://thaifoodatlas.com/stats/
+196,Livermore,CA,California,10,https://thaifoodatlas.com/california/livermore/,https://thaifoodatlas.com/stats/
+197,Manchester,NH,New Hampshire,10,https://thaifoodatlas.com/new-hampshire/manchester/,https://thaifoodatlas.com/stats/
+198,Medford,OR,Oregon,10,https://thaifoodatlas.com/oregon/medford/,https://thaifoodatlas.com/stats/
+199,Petaluma,CA,California,10,https://thaifoodatlas.com/california/petaluma/,https://thaifoodatlas.com/stats/
+200,Quincy,MA,Massachusetts,10,https://thaifoodatlas.com/massachusetts/quincy/,https://thaifoodatlas.com/stats/
+201,Redlands,CA,California,10,https://thaifoodatlas.com/california/redlands/,https://thaifoodatlas.com/stats/
+202,Redondo Beach,CA,California,10,https://thaifoodatlas.com/california/redondo-beach/,https://thaifoodatlas.com/stats/
+203,Roseville,CA,California,10,https://thaifoodatlas.com/california/roseville/,https://thaifoodatlas.com/stats/
+204,Saint Louis,MO,Missouri,10,https://thaifoodatlas.com/missouri/saint-louis/,https://thaifoodatlas.com/stats/
+205,Saint Paul,MN,Minnesota,10,https://thaifoodatlas.com/minnesota/saint-paul/,https://thaifoodatlas.com/stats/
+206,St. Petersburg,FL,Florida,10,https://thaifoodatlas.com/florida/st-petersburg/,https://thaifoodatlas.com/stats/
+207,Sterling Heights,MI,Michigan,10,https://thaifoodatlas.com/michigan/sterling-heights/,https://thaifoodatlas.com/stats/
+208,Summerville,SC,South Carolina,10,https://thaifoodatlas.com/south-carolina/summerville/,https://thaifoodatlas.com/stats/
+209,Vienna,VA,Virginia,10,https://thaifoodatlas.com/virginia/vienna/,https://thaifoodatlas.com/stats/
+210,Winston-Salem,NC,North Carolina,10,https://thaifoodatlas.com/north-carolina/winston-salem/,https://thaifoodatlas.com/stats/
+211,Albany,NY,New York,9,https://thaifoodatlas.com/new-york/albany/,https://thaifoodatlas.com/stats/
+212,Birmingham,AL,Alabama,9,https://thaifoodatlas.com/alabama/birmingham/,https://thaifoodatlas.com/stats/
+213,Bloomington,IN,Indiana,9,https://thaifoodatlas.com/indiana/bloomington/,https://thaifoodatlas.com/stats/
+214,Boulder,CO,Colorado,9,https://thaifoodatlas.com/colorado/boulder/,https://thaifoodatlas.com/stats/
+215,Brookline,MA,Massachusetts,9,https://thaifoodatlas.com/massachusetts/brookline/,https://thaifoodatlas.com/stats/
+216,Chino Hills,CA,California,9,https://thaifoodatlas.com/california/chino-hills/,https://thaifoodatlas.com/stats/
+217,Chula Vista,CA,California,9,https://thaifoodatlas.com/california/chula-vista/,https://thaifoodatlas.com/stats/
+218,Corpus Christi,TX,Texas,9,https://thaifoodatlas.com/texas/corpus-christi/,https://thaifoodatlas.com/stats/
+219,Costa Mesa,CA,California,9,https://thaifoodatlas.com/california/costa-mesa/,https://thaifoodatlas.com/stats/
+220,Culver City,CA,California,9,https://thaifoodatlas.com/california/culver-city/,https://thaifoodatlas.com/stats/
+221,Delray Beach,FL,Florida,9,https://thaifoodatlas.com/florida/delray-beach/,https://thaifoodatlas.com/stats/
+222,Denton,TX,Texas,9,https://thaifoodatlas.com/texas/denton/,https://thaifoodatlas.com/stats/
+223,Des Moines,IA,Iowa,9,https://thaifoodatlas.com/iowa/des-moines/,https://thaifoodatlas.com/stats/
+224,Flushing,NY,New York,9,https://thaifoodatlas.com/new-york/flushing/,https://thaifoodatlas.com/stats/
+225,Frederick,MD,Maryland,9,https://thaifoodatlas.com/maryland/frederick/,https://thaifoodatlas.com/stats/
+226,Haltom City,TX,Texas,9,https://thaifoodatlas.com/texas/haltom-city/,https://thaifoodatlas.com/stats/
+227,Jersey City,NJ,New Jersey,9,https://thaifoodatlas.com/new-jersey/jersey-city/,https://thaifoodatlas.com/stats/
+228,Lancaster,PA,Pennsylvania,9,https://thaifoodatlas.com/pennsylvania/lancaster/,https://thaifoodatlas.com/stats/
+229,Lubbock,TX,Texas,9,https://thaifoodatlas.com/texas/lubbock/,https://thaifoodatlas.com/stats/
+230,McKinney,TX,Texas,9,https://thaifoodatlas.com/texas/mckinney/,https://thaifoodatlas.com/stats/
+231,McLean,VA,Virginia,9,https://thaifoodatlas.com/virginia/mclean/,https://thaifoodatlas.com/stats/
+232,Montclair,NJ,New Jersey,9,https://thaifoodatlas.com/new-jersey/montclair/,https://thaifoodatlas.com/stats/
+233,Ogden,UT,Utah,9,https://thaifoodatlas.com/utah/ogden/,https://thaifoodatlas.com/stats/
+234,Panama City,FL,Florida,9,https://thaifoodatlas.com/florida/panama-city/,https://thaifoodatlas.com/stats/
+235,Provo,UT,Utah,9,https://thaifoodatlas.com/utah/provo/,https://thaifoodatlas.com/stats/
+236,Rancho Cucamonga,CA,California,9,https://thaifoodatlas.com/california/rancho-cucamonga/,https://thaifoodatlas.com/stats/
+237,Redding,CA,California,9,https://thaifoodatlas.com/california/redding/,https://thaifoodatlas.com/stats/
+238,Santa Barbara,CA,California,9,https://thaifoodatlas.com/california/santa-barbara/,https://thaifoodatlas.com/stats/
+239,Santa Cruz,CA,California,9,https://thaifoodatlas.com/california/santa-cruz/,https://thaifoodatlas.com/stats/
+240,Somerville,MA,Massachusetts,9,https://thaifoodatlas.com/massachusetts/somerville/,https://thaifoodatlas.com/stats/
+241,Spartanburg,SC,South Carolina,9,https://thaifoodatlas.com/south-carolina/spartanburg/,https://thaifoodatlas.com/stats/
+242,Springfield,VA,Virginia,9,https://thaifoodatlas.com/virginia/springfield/,https://thaifoodatlas.com/stats/
+243,Troy,MI,Michigan,9,https://thaifoodatlas.com/michigan/troy/,https://thaifoodatlas.com/stats/
+244,Vacaville,CA,California,9,https://thaifoodatlas.com/california/vacaville/,https://thaifoodatlas.com/stats/
+245,West Palm Beach,FL,Florida,9,https://thaifoodatlas.com/florida/west-palm-beach/,https://thaifoodatlas.com/stats/
+246,Whittier,CA,California,9,https://thaifoodatlas.com/california/whittier/,https://thaifoodatlas.com/stats/
+247,Woodland Hills,CA,California,9,https://thaifoodatlas.com/california/woodland-hills/,https://thaifoodatlas.com/stats/
+248,Woodside,NY,New York,9,https://thaifoodatlas.com/new-york/woodside/,https://thaifoodatlas.com/stats/
+249,Azusa,CA,California,8,https://thaifoodatlas.com/california/azusa/,https://thaifoodatlas.com/stats/
+250,Brandon,FL,Florida,8,https://thaifoodatlas.com/florida/brandon/,https://thaifoodatlas.com/stats/

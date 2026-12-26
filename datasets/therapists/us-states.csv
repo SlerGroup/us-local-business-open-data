@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,12331,39431263,31.27,69.0,0.5,https://therapistsatlas.com/stats/
+TX,Texas,8801,31290831,28.13,72.8,0.4,https://therapistsatlas.com/stats/
+FL,Florida,8260,23372215,35.34,68.0,0.9,https://therapistsatlas.com/stats/
+NY,New York,5013,19867248,25.23,71.1,0.7,https://therapistsatlas.com/stats/
+CO,Colorado,4482,5957493,75.23,72.1,0.5,https://therapistsatlas.com/stats/
+IL,Illinois,4449,12710158,35.0,72.8,0.7,https://therapistsatlas.com/stats/
+NC,North Carolina,4326,11046024,39.16,71.1,0.8,https://therapistsatlas.com/stats/
+PA,Pennsylvania,3856,13078751,29.48,72.6,0.9,https://therapistsatlas.com/stats/
+GA,Georgia,3811,11180878,34.08,71.2,0.6,https://therapistsatlas.com/stats/
+MI,Michigan,3406,10140459,33.59,69.8,1.0,https://therapistsatlas.com/stats/
+VA,Virginia,3188,8811195,36.18,70.6,1.1,https://therapistsatlas.com/stats/
+WA,Washington,3174,7958180,39.88,70.0,0.8,https://therapistsatlas.com/stats/
+OH,Ohio,3168,11883304,26.66,71.1,0.9,https://therapistsatlas.com/stats/
+MD,Maryland,2792,6263220,44.58,72.7,0.8,https://therapistsatlas.com/stats/
+NJ,New Jersey,2762,9500851,29.07,75.6,1.1,https://therapistsatlas.com/stats/
+AZ,Arizona,2467,7582384,32.54,71.1,0.9,https://therapistsatlas.com/stats/
+MN,Minnesota,2352,5793151,40.6,72.2,1.1,https://therapistsatlas.com/stats/
+MA,Massachusetts,2156,7136171,30.21,72.7,1.0,https://therapistsatlas.com/stats/
+MO,Missouri,1816,6245466,29.08,72.4,0.7,https://therapistsatlas.com/stats/
+TN,Tennessee,1781,7227750,24.64,72.8,0.8,https://therapistsatlas.com/stats/
+CT,Connecticut,1740,3675069,47.35,68.0,0.9,https://therapistsatlas.com/stats/
+IN,Indiana,1708,6924275,24.67,70.0,0.9,https://therapistsatlas.com/stats/
+WI,Wisconsin,1640,5960975,27.51,74.0,1.0,https://therapistsatlas.com/stats/
+OR,Oregon,1589,4272371,37.19,72.6,0.7,https://therapistsatlas.com/stats/
+LA,Louisiana,1478,4597740,32.15,61.2,0.3,https://therapistsatlas.com/stats/
+SC,South Carolina,1432,5478831,26.14,73.7,1.3,https://therapistsatlas.com/stats/
+UT,Utah,1430,3503613,40.82,73.4,1.5,https://therapistsatlas.com/stats/
+OK,Oklahoma,1314,4095393,32.08,63.0,0.5,https://therapistsatlas.com/stats/
+KY,Kentucky,1291,4588372,28.14,69.0,0.7,https://therapistsatlas.com/stats/
+AL,Alabama,1280,5157699,24.82,73.8,1.1,https://therapistsatlas.com/stats/
+KS,Kansas,1067,2970606,35.92,72.3,0.7,https://therapistsatlas.com/stats/
+NV,Nevada,1046,3267467,32.01,61.0,0.4,https://therapistsatlas.com/stats/
+AR,Arkansas,952,3088354,30.83,75.3,0.5,https://therapistsatlas.com/stats/
+ID,Idaho,947,2001619,47.31,66.9,1.7,https://therapistsatlas.com/stats/
+IA,Iowa,905,3241488,27.92,74.5,0.8,https://therapistsatlas.com/stats/
+NM,New Mexico,706,2130256,33.14,66.3,1.3,https://therapistsatlas.com/stats/
+NE,Nebraska,704,2005465,35.1,71.4,1.3,https://therapistsatlas.com/stats/
+MS,Mississippi,661,2943045,22.46,67.6,2.9,https://therapistsatlas.com/stats/
+MT,Montana,635,1137233,55.84,59.7,1.3,https://therapistsatlas.com/stats/
+ME,Maine,495,1405012,35.23,66.5,0.8,https://therapistsatlas.com/stats/
+NH,New Hampshire,432,1409032,30.66,71.1,0.5,https://therapistsatlas.com/stats/
+DC,District of Columbia,425,702250,60.52,73.2,0.0,https://therapistsatlas.com/stats/
+WV,West Virginia,396,1769979,22.37,66.2,0.5,https://therapistsatlas.com/stats/
+RI,Rhode Island,377,1112308,33.89,70.3,0.5,https://therapistsatlas.com/stats/
+HI,Hawaii,373,1446146,25.79,64.9,1.1,https://therapistsatlas.com/stats/
+DE,Delaware,314,1051917,29.85,70.4,1.0,https://therapistsatlas.com/stats/
+SD,South Dakota,302,924669,32.66,76.5,2.6,https://therapistsatlas.com/stats/
+WY,Wyoming,279,587618,47.48,65.9,1.1,https://therapistsatlas.com/stats/
+ND,North Dakota,254,796568,31.89,76.4,1.2,https://therapistsatlas.com/stats/
+VT,Vermont,254,648493,39.17,61.4,0.0,https://therapistsatlas.com/stats/
+AK,Alaska,208,740133,28.1,76.9,1.0,https://therapistsatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,8186,39431263,20.76,71.1,0.0,https://hotelmotelatlas.com/stats/
+TX,Texas,7520,31290831,24.03,72.2,0.0,https://hotelmotelatlas.com/stats/
+FL,Florida,7044,23372215,30.14,64.6,0.0,https://hotelmotelatlas.com/stats/
+NY,New York,3752,19867248,18.89,69.5,0.0,https://hotelmotelatlas.com/stats/
+GA,Georgia,2670,11180878,23.88,77.2,0.0,https://hotelmotelatlas.com/stats/
+NC,North Carolina,2658,11046024,24.06,75.1,0.0,https://hotelmotelatlas.com/stats/
+MI,Michigan,2406,10140459,23.73,70.1,0.0,https://hotelmotelatlas.com/stats/
+PA,Pennsylvania,2304,13078751,17.62,72.2,0.0,https://hotelmotelatlas.com/stats/
+TN,Tennessee,2249,7227750,31.12,75.0,0.0,https://hotelmotelatlas.com/stats/
+OH,Ohio,2053,11883304,17.28,78.8,0.0,https://hotelmotelatlas.com/stats/
+VA,Virginia,2022,8811195,22.95,77.5,0.0,https://hotelmotelatlas.com/stats/
+CO,Colorado,1942,5957493,32.6,72.5,0.1,https://hotelmotelatlas.com/stats/
+IL,Illinois,1895,12710158,14.91,72.4,0.0,https://hotelmotelatlas.com/stats/
+WI,Wisconsin,1730,5960975,29.02,71.3,0.0,https://hotelmotelatlas.com/stats/
+SC,South Carolina,1714,5478831,31.28,71.4,0.0,https://hotelmotelatlas.com/stats/
+MO,Missouri,1664,6245466,26.64,70.4,0.0,https://hotelmotelatlas.com/stats/
+WA,Washington,1611,7958180,20.24,73.5,0.0,https://hotelmotelatlas.com/stats/
+AZ,Arizona,1597,7582384,21.06,73.8,0.0,https://hotelmotelatlas.com/stats/
+NJ,New Jersey,1563,9500851,16.45,69.5,0.0,https://hotelmotelatlas.com/stats/
+OR,Oregon,1342,4272371,31.41,76.3,0.0,https://hotelmotelatlas.com/stats/
+AL,Alabama,1322,5157699,25.63,77.7,0.0,https://hotelmotelatlas.com/stats/
+MN,Minnesota,1264,5793151,21.82,73.2,0.0,https://hotelmotelatlas.com/stats/
+IN,Indiana,1263,6924275,18.24,78.8,0.0,https://hotelmotelatlas.com/stats/
+OK,Oklahoma,1224,4095393,29.89,72.5,0.1,https://hotelmotelatlas.com/stats/
+LA,Louisiana,1195,4597740,25.99,74.5,0.0,https://hotelmotelatlas.com/stats/
+MA,Massachusetts,1175,7136171,16.47,72.1,0.0,https://hotelmotelatlas.com/stats/
+KY,Kentucky,1049,4588372,22.86,77.7,0.0,https://hotelmotelatlas.com/stats/
+AR,Arkansas,1043,3088354,33.77,71.3,0.0,https://hotelmotelatlas.com/stats/
+MD,Maryland,1013,6263220,16.17,73.9,0.0,https://hotelmotelatlas.com/stats/
+NV,Nevada,996,3267467,30.48,60.0,0.0,https://hotelmotelatlas.com/stats/
+UT,Utah,924,3503613,26.37,77.3,0.0,https://hotelmotelatlas.com/stats/
+NM,New Mexico,915,2130256,42.95,71.5,0.0,https://hotelmotelatlas.com/stats/
+IA,Iowa,892,3241488,27.52,76.0,0.0,https://hotelmotelatlas.com/stats/
+MS,Mississippi,882,2943045,29.97,74.5,0.0,https://hotelmotelatlas.com/stats/
+KS,Kansas,872,2970606,29.35,70.2,0.0,https://hotelmotelatlas.com/stats/
+ME,Maine,764,1405012,54.38,70.8,0.0,https://hotelmotelatlas.com/stats/
+MT,Montana,724,1137233,63.66,75.8,0.0,https://hotelmotelatlas.com/stats/
+HI,Hawaii,693,1446146,47.92,60.8,0.1,https://hotelmotelatlas.com/stats/
+NE,Nebraska,590,2005465,29.42,74.6,0.0,https://hotelmotelatlas.com/stats/
+ID,Idaho,575,2001619,28.73,72.9,0.0,https://hotelmotelatlas.com/stats/
+SD,South Dakota,533,924669,57.64,76.0,0.0,https://hotelmotelatlas.com/stats/
+NH,New Hampshire,527,1409032,37.4,71.5,0.0,https://hotelmotelatlas.com/stats/
+WY,Wyoming,525,587618,89.34,76.4,0.0,https://hotelmotelatlas.com/stats/
+WV,West Virginia,486,1769979,27.46,69.3,0.0,https://hotelmotelatlas.com/stats/
+AK,Alaska,472,740133,63.77,68.4,0.0,https://hotelmotelatlas.com/stats/
+CT,Connecticut,472,3675069,12.84,71.8,0.0,https://hotelmotelatlas.com/stats/
+ND,North Dakota,389,796568,48.83,72.8,0.0,https://hotelmotelatlas.com/stats/
+VT,Vermont,325,648493,50.12,68.9,0.0,https://hotelmotelatlas.com/stats/
+DE,Delaware,247,1051917,23.48,71.3,0.0,https://hotelmotelatlas.com/stats/
+RI,Rhode Island,197,1112308,17.71,72.1,0.0,https://hotelmotelatlas.com/stats/
+DC,District of Columbia,155,702250,22.07,78.1,0.0,https://hotelmotelatlas.com/stats/

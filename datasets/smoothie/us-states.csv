@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2552,39431263,6.47,73.5,17.5,https://smoothieatlas.com/stats/
+FL,Florida,1810,23372215,7.74,68.3,17.3,https://smoothieatlas.com/stats/
+TX,Texas,1718,31290831,5.49,69.3,14.7,https://smoothieatlas.com/stats/
+NY,New York,1201,19867248,6.05,59.6,10.1,https://smoothieatlas.com/stats/
+GA,Georgia,659,11180878,5.89,73.9,16.1,https://smoothieatlas.com/stats/
+NJ,New Jersey,546,9500851,5.75,71.4,20.3,https://smoothieatlas.com/stats/
+NC,North Carolina,533,11046024,4.83,74.1,25.5,https://smoothieatlas.com/stats/
+OH,Ohio,502,11883304,4.22,77.7,20.9,https://smoothieatlas.com/stats/
+IL,Illinois,461,12710158,3.63,69.8,22.3,https://smoothieatlas.com/stats/
+PA,Pennsylvania,438,13078751,3.35,71.7,19.4,https://smoothieatlas.com/stats/
+AZ,Arizona,425,7582384,5.61,76.2,20.7,https://smoothieatlas.com/stats/
+MI,Michigan,424,10140459,4.18,77.4,36.3,https://smoothieatlas.com/stats/
+VA,Virginia,379,8811195,4.3,79.9,40.6,https://smoothieatlas.com/stats/
+TN,Tennessee,329,7227750,4.55,70.5,18.5,https://smoothieatlas.com/stats/
+LA,Louisiana,325,4597740,7.07,69.8,7.4,https://smoothieatlas.com/stats/
+MD,Maryland,307,6263220,4.9,79.5,35.8,https://smoothieatlas.com/stats/
+MA,Massachusetts,292,7136171,4.09,75.3,21.6,https://smoothieatlas.com/stats/
+CO,Colorado,275,5957493,4.62,77.8,17.8,https://smoothieatlas.com/stats/
+SC,South Carolina,272,5478831,4.96,73.5,23.9,https://smoothieatlas.com/stats/
+WA,Washington,261,7958180,3.28,64.8,13.0,https://smoothieatlas.com/stats/
+IN,Indiana,234,6924275,3.38,65.0,16.7,https://smoothieatlas.com/stats/
+MO,Missouri,226,6245466,3.62,72.1,17.3,https://smoothieatlas.com/stats/
+CT,Connecticut,199,3675069,5.41,69.3,10.6,https://smoothieatlas.com/stats/
+AL,Alabama,196,5157699,3.8,68.9,17.9,https://smoothieatlas.com/stats/
+UT,Utah,188,3503613,5.37,72.9,26.1,https://smoothieatlas.com/stats/
+NV,Nevada,183,3267467,5.6,76.5,19.7,https://smoothieatlas.com/stats/
+OR,Oregon,180,4272371,4.21,68.9,19.4,https://smoothieatlas.com/stats/
+WI,Wisconsin,178,5960975,2.99,65.7,19.1,https://smoothieatlas.com/stats/
+OK,Oklahoma,177,4095393,4.32,58.8,23.2,https://smoothieatlas.com/stats/
+MN,Minnesota,173,5793151,2.99,65.3,15.6,https://smoothieatlas.com/stats/
+HI,Hawaii,150,1446146,10.37,67.3,6.0,https://smoothieatlas.com/stats/
+KY,Kentucky,140,4588372,3.05,65.0,29.3,https://smoothieatlas.com/stats/
+MS,Mississippi,134,2943045,4.55,63.4,11.2,https://smoothieatlas.com/stats/
+IA,Iowa,120,3241488,3.7,49.2,15.0,https://smoothieatlas.com/stats/
+AR,Arkansas,111,3088354,3.59,60.4,31.5,https://smoothieatlas.com/stats/
+KS,Kansas,103,2970606,3.47,66.0,20.4,https://smoothieatlas.com/stats/
+ID,Idaho,96,2001619,4.8,65.6,20.8,https://smoothieatlas.com/stats/
+NE,Nebraska,82,2005465,4.09,64.6,4.9,https://smoothieatlas.com/stats/
+NM,New Mexico,75,2130256,3.52,64.0,8.0,https://smoothieatlas.com/stats/
+RI,Rhode Island,67,1112308,6.02,59.7,14.9,https://smoothieatlas.com/stats/
+DC,District of Columbia,64,702250,9.11,87.5,25.0,https://smoothieatlas.com/stats/
+NH,New Hampshire,60,1409032,4.26,68.3,20.0,https://smoothieatlas.com/stats/
+DE,Delaware,53,1051917,5.04,75.5,30.2,https://smoothieatlas.com/stats/
+MT,Montana,40,1137233,3.52,62.5,5.0,https://smoothieatlas.com/stats/
+ME,Maine,39,1405012,2.78,51.3,10.3,https://smoothieatlas.com/stats/
+WV,West Virginia,28,1769979,1.58,60.7,10.7,https://smoothieatlas.com/stats/
+ND,North Dakota,27,796568,3.39,66.7,22.2,https://smoothieatlas.com/stats/
+AK,Alaska,21,740133,2.84,66.7,9.5,https://smoothieatlas.com/stats/
+SD,South Dakota,21,924669,2.27,85.7,28.6,https://smoothieatlas.com/stats/
+WY,Wyoming,17,587618,2.89,52.9,0.0,https://smoothieatlas.com/stats/
+VT,Vermont,13,648493,2.0,61.5,0.0,https://smoothieatlas.com/stats/

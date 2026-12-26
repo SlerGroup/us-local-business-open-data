@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,113,https://farmersmarketsatlas.com/new-york/new-york/,https://farmersmarketsatlas.com/stats/
+2,Los Angeles,CA,California,106,https://farmersmarketsatlas.com/california/los-angeles/,https://farmersmarketsatlas.com/stats/
+3,Brooklyn,NY,New York,65,https://farmersmarketsatlas.com/new-york/brooklyn/,https://farmersmarketsatlas.com/stats/
+4,Chicago,IL,Illinois,62,https://farmersmarketsatlas.com/illinois/chicago/,https://farmersmarketsatlas.com/stats/
+5,San Francisco,CA,California,59,https://farmersmarketsatlas.com/california/san-francisco/,https://farmersmarketsatlas.com/stats/
+6,Houston,TX,Texas,52,https://farmersmarketsatlas.com/texas/houston/,https://farmersmarketsatlas.com/stats/
+7,Seattle,WA,Washington,49,https://farmersmarketsatlas.com/washington/seattle/,https://farmersmarketsatlas.com/stats/
+8,Washington,DC,District of Columbia,47,https://farmersmarketsatlas.com/district-of-columbia/washington/,https://farmersmarketsatlas.com/stats/
+9,Miami,FL,Florida,46,https://farmersmarketsatlas.com/florida/miami/,https://farmersmarketsatlas.com/stats/
+10,Portland,OR,Oregon,44,https://farmersmarketsatlas.com/oregon/portland/,https://farmersmarketsatlas.com/stats/
+11,Philadelphia,PA,Pennsylvania,43,https://farmersmarketsatlas.com/pennsylvania/philadelphia/,https://farmersmarketsatlas.com/stats/
+12,San Diego,CA,California,42,https://farmersmarketsatlas.com/california/san-diego/,https://farmersmarketsatlas.com/stats/
+13,Atlanta,GA,Georgia,37,https://farmersmarketsatlas.com/georgia/atlanta/,https://farmersmarketsatlas.com/stats/
+14,San Antonio,TX,Texas,36,https://farmersmarketsatlas.com/texas/san-antonio/,https://farmersmarketsatlas.com/stats/
+15,Baltimore,MD,Maryland,33,https://farmersmarketsatlas.com/maryland/baltimore/,https://farmersmarketsatlas.com/stats/
+16,Austin,TX,Texas,32,https://farmersmarketsatlas.com/texas/austin/,https://farmersmarketsatlas.com/stats/
+17,Charlotte,NC,North Carolina,31,https://farmersmarketsatlas.com/north-carolina/charlotte/,https://farmersmarketsatlas.com/stats/
+18,Louisville,KY,Kentucky,31,https://farmersmarketsatlas.com/kentucky/louisville/,https://farmersmarketsatlas.com/stats/
+19,San Jose,CA,California,31,https://farmersmarketsatlas.com/california/san-jose/,https://farmersmarketsatlas.com/stats/
+20,Sacramento,CA,California,28,https://farmersmarketsatlas.com/california/sacramento/,https://farmersmarketsatlas.com/stats/
+21,Tampa,FL,Florida,28,https://farmersmarketsatlas.com/florida/tampa/,https://farmersmarketsatlas.com/stats/
+22,Honolulu,HI,Hawaii,27,https://farmersmarketsatlas.com/hawaii/honolulu/,https://farmersmarketsatlas.com/stats/
+23,Minneapolis,MN,Minnesota,27,https://farmersmarketsatlas.com/minnesota/minneapolis/,https://farmersmarketsatlas.com/stats/
+24,Phoenix,AZ,Arizona,26,https://farmersmarketsatlas.com/arizona/phoenix/,https://farmersmarketsatlas.com/stats/
+25,Indianapolis,IN,Indiana,25,https://farmersmarketsatlas.com/indiana/indianapolis/,https://farmersmarketsatlas.com/stats/
+26,Pittsburgh,PA,Pennsylvania,25,https://farmersmarketsatlas.com/pennsylvania/pittsburgh/,https://farmersmarketsatlas.com/stats/
+27,Columbus,OH,Ohio,24,https://farmersmarketsatlas.com/ohio/columbus/,https://farmersmarketsatlas.com/stats/
+28,Denver,CO,Colorado,24,https://farmersmarketsatlas.com/colorado/denver/,https://farmersmarketsatlas.com/stats/
+29,Cincinnati,OH,Ohio,23,https://farmersmarketsatlas.com/ohio/cincinnati/,https://farmersmarketsatlas.com/stats/
+30,Jacksonville,FL,Florida,23,https://farmersmarketsatlas.com/florida/jacksonville/,https://farmersmarketsatlas.com/stats/
+31,Nashville,TN,Tennessee,23,https://farmersmarketsatlas.com/tennessee/nashville/,https://farmersmarketsatlas.com/stats/
+32,Madison,WI,Wisconsin,21,https://farmersmarketsatlas.com/wisconsin/madison/,https://farmersmarketsatlas.com/stats/
+33,New Orleans,LA,Louisiana,21,https://farmersmarketsatlas.com/louisiana/new-orleans/,https://farmersmarketsatlas.com/stats/
+34,Fresno,CA,California,20,https://farmersmarketsatlas.com/california/fresno/,https://farmersmarketsatlas.com/stats/
+35,Kansas City,MO,Missouri,20,https://farmersmarketsatlas.com/missouri/kansas-city/,https://farmersmarketsatlas.com/stats/
+36,Stockton,CA,California,20,https://farmersmarketsatlas.com/california/stockton/,https://farmersmarketsatlas.com/stats/
+37,Tucson,AZ,Arizona,20,https://farmersmarketsatlas.com/arizona/tucson/,https://farmersmarketsatlas.com/stats/
+38,Boston,MA,Massachusetts,19,https://farmersmarketsatlas.com/massachusetts/boston/,https://farmersmarketsatlas.com/stats/
+39,Dallas,TX,Texas,19,https://farmersmarketsatlas.com/texas/dallas/,https://farmersmarketsatlas.com/stats/
+40,Oakland,CA,California,19,https://farmersmarketsatlas.com/california/oakland/,https://farmersmarketsatlas.com/stats/
+41,Orlando,FL,Florida,19,https://farmersmarketsatlas.com/florida/orlando/,https://farmersmarketsatlas.com/stats/
+42,Raleigh,NC,North Carolina,19,https://farmersmarketsatlas.com/north-carolina/raleigh/,https://farmersmarketsatlas.com/stats/
+43,Cleveland,OH,Ohio,18,https://farmersmarketsatlas.com/ohio/cleveland/,https://farmersmarketsatlas.com/stats/
+44,Detroit,MI,Michigan,18,https://farmersmarketsatlas.com/michigan/detroit/,https://farmersmarketsatlas.com/stats/
+45,Richmond,VA,Virginia,18,https://farmersmarketsatlas.com/virginia/richmond/,https://farmersmarketsatlas.com/stats/
+46,St Petersburg,FL,Florida,18,https://farmersmarketsatlas.com/florida/st-petersburg/,https://farmersmarketsatlas.com/stats/
+47,Bronx,NY,New York,17,https://farmersmarketsatlas.com/new-york/bronx/,https://farmersmarketsatlas.com/stats/
+48,Buffalo,NY,New York,17,https://farmersmarketsatlas.com/new-york/buffalo/,https://farmersmarketsatlas.com/stats/
+49,Fort Myers,FL,Florida,17,https://farmersmarketsatlas.com/florida/fort-myers/,https://farmersmarketsatlas.com/stats/
+50,Las Vegas,NV,Nevada,17,https://farmersmarketsatlas.com/nevada/las-vegas/,https://farmersmarketsatlas.com/stats/
+51,Rochester,NY,New York,17,https://farmersmarketsatlas.com/new-york/rochester/,https://farmersmarketsatlas.com/stats/
+52,Traverse City,MI,Michigan,17,https://farmersmarketsatlas.com/michigan/traverse-city/,https://farmersmarketsatlas.com/stats/
+53,Albuquerque,NM,New Mexico,16,https://farmersmarketsatlas.com/new-mexico/albuquerque/,https://farmersmarketsatlas.com/stats/
+54,Franklin,TN,Tennessee,16,https://farmersmarketsatlas.com/tennessee/franklin/,https://farmersmarketsatlas.com/stats/
+55,Lancaster,PA,Pennsylvania,16,https://farmersmarketsatlas.com/pennsylvania/lancaster/,https://farmersmarketsatlas.com/stats/
+56,Salem,OR,Oregon,16,https://farmersmarketsatlas.com/oregon/salem/,https://farmersmarketsatlas.com/stats/
+57,Santa Rosa,CA,California,16,https://farmersmarketsatlas.com/california/santa-rosa/,https://farmersmarketsatlas.com/stats/
+58,St Louis,MO,Missouri,16,https://farmersmarketsatlas.com/missouri/st-louis/,https://farmersmarketsatlas.com/stats/
+59,Fort Worth,TX,Texas,15,https://farmersmarketsatlas.com/texas/fort-worth/,https://farmersmarketsatlas.com/stats/
+60,McAllen,TX,Texas,15,https://farmersmarketsatlas.com/texas/mcallen/,https://farmersmarketsatlas.com/stats/
+61,Omaha,NE,Nebraska,15,https://farmersmarketsatlas.com/nebraska/omaha/,https://farmersmarketsatlas.com/stats/
+62,Virginia Beach,VA,Virginia,15,https://farmersmarketsatlas.com/virginia/virginia-beach/,https://farmersmarketsatlas.com/stats/
+63,Chattanooga,TN,Tennessee,14,https://farmersmarketsatlas.com/tennessee/chattanooga/,https://farmersmarketsatlas.com/stats/
+64,Greensboro,NC,North Carolina,14,https://farmersmarketsatlas.com/north-carolina/greensboro/,https://farmersmarketsatlas.com/stats/
+65,Hendersonville,NC,North Carolina,14,https://farmersmarketsatlas.com/north-carolina/hendersonville/,https://farmersmarketsatlas.com/stats/
+66,Mesa,AZ,Arizona,14,https://farmersmarketsatlas.com/arizona/mesa/,https://farmersmarketsatlas.com/stats/
+67,Milwaukee,WI,Wisconsin,14,https://farmersmarketsatlas.com/wisconsin/milwaukee/,https://farmersmarketsatlas.com/stats/
+68,Plant City,FL,Florida,14,https://farmersmarketsatlas.com/florida/plant-city/,https://farmersmarketsatlas.com/stats/
+69,Sarasota,FL,Florida,14,https://farmersmarketsatlas.com/florida/sarasota/,https://farmersmarketsatlas.com/stats/
+70,Anchorage,AK,Alaska,13,https://farmersmarketsatlas.com/alaska/anchorage/,https://farmersmarketsatlas.com/stats/
+71,Bakersfield,CA,California,13,https://farmersmarketsatlas.com/california/bakersfield/,https://farmersmarketsatlas.com/stats/
+72,Brooksville,FL,Florida,13,https://farmersmarketsatlas.com/florida/brooksville/,https://farmersmarketsatlas.com/stats/
+73,El Paso,TX,Texas,13,https://farmersmarketsatlas.com/texas/el-paso/,https://farmersmarketsatlas.com/stats/
+74,Fort Wayne,IN,Indiana,13,https://farmersmarketsatlas.com/indiana/fort-wayne/,https://farmersmarketsatlas.com/stats/
+75,Knoxville,TN,Tennessee,13,https://farmersmarketsatlas.com/tennessee/knoxville/,https://farmersmarketsatlas.com/stats/
+76,Naples,FL,Florida,13,https://farmersmarketsatlas.com/florida/naples/,https://farmersmarketsatlas.com/stats/
+77,Redlands,CA,California,13,https://farmersmarketsatlas.com/california/redlands/,https://farmersmarketsatlas.com/stats/
+78,Scottsdale,AZ,Arizona,13,https://farmersmarketsatlas.com/arizona/scottsdale/,https://farmersmarketsatlas.com/stats/
+79,St Augustine,FL,Florida,13,https://farmersmarketsatlas.com/florida/st-augustine/,https://farmersmarketsatlas.com/stats/
+80,Tallahassee,FL,Florida,13,https://farmersmarketsatlas.com/florida/tallahassee/,https://farmersmarketsatlas.com/stats/
+81,Albany,OR,Oregon,12,https://farmersmarketsatlas.com/oregon/albany/,https://farmersmarketsatlas.com/stats/
+82,Arlington,VA,Virginia,12,https://farmersmarketsatlas.com/virginia/arlington/,https://farmersmarketsatlas.com/stats/
+83,Charleston,SC,South Carolina,12,https://farmersmarketsatlas.com/south-carolina/charleston/,https://farmersmarketsatlas.com/stats/
+84,Colorado Springs,CO,Colorado,12,https://farmersmarketsatlas.com/colorado/colorado-springs/,https://farmersmarketsatlas.com/stats/
+85,Dayton,OH,Ohio,12,https://farmersmarketsatlas.com/ohio/dayton/,https://farmersmarketsatlas.com/stats/
+86,Eugene,OR,Oregon,12,https://farmersmarketsatlas.com/oregon/eugene/,https://farmersmarketsatlas.com/stats/
+87,Frederick,MD,Maryland,12,https://farmersmarketsatlas.com/maryland/frederick/,https://farmersmarketsatlas.com/stats/
+88,Gilroy,CA,California,12,https://farmersmarketsatlas.com/california/gilroy/,https://farmersmarketsatlas.com/stats/
+89,Grand Rapids,MI,Michigan,12,https://farmersmarketsatlas.com/michigan/grand-rapids/,https://farmersmarketsatlas.com/stats/
+90,Hillsboro,OR,Oregon,12,https://farmersmarketsatlas.com/oregon/hillsboro/,https://farmersmarketsatlas.com/stats/
+91,Homestead,FL,Florida,12,https://farmersmarketsatlas.com/florida/homestead/,https://farmersmarketsatlas.com/stats/
+92,Huntsville,AL,Alabama,12,https://farmersmarketsatlas.com/alabama/huntsville/,https://farmersmarketsatlas.com/stats/
+93,Irvine,CA,California,12,https://farmersmarketsatlas.com/california/irvine/,https://farmersmarketsatlas.com/stats/
+94,Jersey City,NJ,New Jersey,12,https://farmersmarketsatlas.com/new-jersey/jersey-city/,https://farmersmarketsatlas.com/stats/
+95,Memphis,TN,Tennessee,12,https://farmersmarketsatlas.com/tennessee/memphis/,https://farmersmarketsatlas.com/stats/
+96,Missoula,MT,Montana,12,https://farmersmarketsatlas.com/montana/missoula/,https://farmersmarketsatlas.com/stats/
+97,Salinas,CA,California,12,https://farmersmarketsatlas.com/california/salinas/,https://farmersmarketsatlas.com/stats/
+98,Salt Lake City,UT,Utah,12,https://farmersmarketsatlas.com/utah/salt-lake-city/,https://farmersmarketsatlas.com/stats/
+99,Syracuse,NY,New York,12,https://farmersmarketsatlas.com/new-york/syracuse/,https://farmersmarketsatlas.com/stats/
+100,Tulsa,OK,Oklahoma,12,https://farmersmarketsatlas.com/oklahoma/tulsa/,https://farmersmarketsatlas.com/stats/
+101,Yuma,AZ,Arizona,12,https://farmersmarketsatlas.com/arizona/yuma/,https://farmersmarketsatlas.com/stats/
+102,Alexandria,VA,Virginia,11,https://farmersmarketsatlas.com/virginia/alexandria/,https://farmersmarketsatlas.com/stats/
+103,Asheville,NC,North Carolina,11,https://farmersmarketsatlas.com/north-carolina/asheville/,https://farmersmarketsatlas.com/stats/
+104,Birmingham,AL,Alabama,11,https://farmersmarketsatlas.com/alabama/birmingham/,https://farmersmarketsatlas.com/stats/
+105,Chesapeake,VA,Virginia,11,https://farmersmarketsatlas.com/virginia/chesapeake/,https://farmersmarketsatlas.com/stats/
+106,Corpus Christi,TX,Texas,11,https://farmersmarketsatlas.com/texas/corpus-christi/,https://farmersmarketsatlas.com/stats/
+107,Lexington,KY,Kentucky,11,https://farmersmarketsatlas.com/kentucky/lexington/,https://farmersmarketsatlas.com/stats/
+108,Little Rock,AR,Arkansas,11,https://farmersmarketsatlas.com/arkansas/little-rock/,https://farmersmarketsatlas.com/stats/
+109,Long Beach,CA,California,11,https://farmersmarketsatlas.com/california/long-beach/,https://farmersmarketsatlas.com/stats/
+110,Macon,GA,Georgia,11,https://farmersmarketsatlas.com/georgia/macon/,https://farmersmarketsatlas.com/stats/
+111,Oklahoma City,OK,Oklahoma,11,https://farmersmarketsatlas.com/oklahoma/oklahoma-city/,https://farmersmarketsatlas.com/stats/
+112,Olympia,WA,Washington,11,https://farmersmarketsatlas.com/washington/olympia/,https://farmersmarketsatlas.com/stats/
+113,Riverhead,NY,New York,11,https://farmersmarketsatlas.com/new-york/riverhead/,https://farmersmarketsatlas.com/stats/
+114,Riverside,CA,California,11,https://farmersmarketsatlas.com/california/riverside/,https://farmersmarketsatlas.com/stats/
+115,Savannah,GA,Georgia,11,https://farmersmarketsatlas.com/georgia/savannah/,https://farmersmarketsatlas.com/stats/
+116,Spokane,WA,Washington,11,https://farmersmarketsatlas.com/washington/spokane/,https://farmersmarketsatlas.com/stats/
+117,Waco,TX,Texas,11,https://farmersmarketsatlas.com/texas/waco/,https://farmersmarketsatlas.com/stats/
+118,Wilmington,DE,Delaware,11,https://farmersmarketsatlas.com/delaware/wilmington/,https://farmersmarketsatlas.com/stats/
+119,Bradenton,FL,Florida,10,https://farmersmarketsatlas.com/florida/bradenton/,https://farmersmarketsatlas.com/stats/
+120,Chehalis,WA,Washington,10,https://farmersmarketsatlas.com/washington/chehalis/,https://farmersmarketsatlas.com/stats/
+121,Conway,AR,Arkansas,10,https://farmersmarketsatlas.com/arkansas/conway/,https://farmersmarketsatlas.com/stats/
+122,Corvallis,OR,Oregon,10,https://farmersmarketsatlas.com/oregon/corvallis/,https://farmersmarketsatlas.com/stats/
+123,Des Moines,IA,Iowa,10,https://farmersmarketsatlas.com/iowa/des-moines/,https://farmersmarketsatlas.com/stats/
+124,Durham,NC,North Carolina,10,https://farmersmarketsatlas.com/north-carolina/durham/,https://farmersmarketsatlas.com/stats/
+125,Fort Lauderdale,FL,Florida,10,https://farmersmarketsatlas.com/florida/fort-lauderdale/,https://farmersmarketsatlas.com/stats/
+126,Jackson,MI,Michigan,10,https://farmersmarketsatlas.com/michigan/jackson/,https://farmersmarketsatlas.com/stats/
+127,Kalamazoo,MI,Michigan,10,https://farmersmarketsatlas.com/michigan/kalamazoo/,https://farmersmarketsatlas.com/stats/
+128,Kamuela,HI,Hawaii,10,https://farmersmarketsatlas.com/hawaii/kamuela/,https://farmersmarketsatlas.com/stats/
+129,Melbourne,FL,Florida,10,https://farmersmarketsatlas.com/florida/melbourne/,https://farmersmarketsatlas.com/stats/
+130,Oxnard,CA,California,10,https://farmersmarketsatlas.com/california/oxnard/,https://farmersmarketsatlas.com/stats/
+131,Springfield,OH,Ohio,10,https://farmersmarketsatlas.com/ohio/springfield/,https://farmersmarketsatlas.com/stats/
+132,Ventura,CA,California,10,https://farmersmarketsatlas.com/california/ventura/,https://farmersmarketsatlas.com/stats/
+133,West Palm Beach,FL,Florida,10,https://farmersmarketsatlas.com/florida/west-palm-beach/,https://farmersmarketsatlas.com/stats/
+134,York,PA,Pennsylvania,10,https://farmersmarketsatlas.com/pennsylvania/york/,https://farmersmarketsatlas.com/stats/
+135,Ann Arbor,MI,Michigan,9,https://farmersmarketsatlas.com/michigan/ann-arbor/,https://farmersmarketsatlas.com/stats/
+136,Clarksville,TN,Tennessee,9,https://farmersmarketsatlas.com/tennessee/clarksville/,https://farmersmarketsatlas.com/stats/
+137,Cleveland,TN,Tennessee,9,https://farmersmarketsatlas.com/tennessee/cleveland/,https://farmersmarketsatlas.com/stats/
+138,Fort Pierce,FL,Florida,9,https://farmersmarketsatlas.com/florida/fort-pierce/,https://farmersmarketsatlas.com/stats/
+139,Fredericksburg,TX,Texas,9,https://farmersmarketsatlas.com/texas/fredericksburg/,https://farmersmarketsatlas.com/stats/
+140,Glastonbury,CT,Connecticut,9,https://farmersmarketsatlas.com/connecticut/glastonbury/,https://farmersmarketsatlas.com/stats/
+141,Ithaca,NY,New York,9,https://farmersmarketsatlas.com/new-york/ithaca/,https://farmersmarketsatlas.com/stats/
+142,Lakeland,FL,Florida,9,https://farmersmarketsatlas.com/florida/lakeland/,https://farmersmarketsatlas.com/stats/
+143,Marietta,GA,Georgia,9,https://farmersmarketsatlas.com/georgia/marietta/,https://farmersmarketsatlas.com/stats/
+144,Pensacola,FL,Florida,9,https://farmersmarketsatlas.com/florida/pensacola/,https://farmersmarketsatlas.com/stats/
+145,Reno,NV,Nevada,9,https://farmersmarketsatlas.com/nevada/reno/,https://farmersmarketsatlas.com/stats/
+146,Spring,TX,Texas,9,https://farmersmarketsatlas.com/texas/spring/,https://farmersmarketsatlas.com/stats/
+147,St Paul,MN,Minnesota,9,https://farmersmarketsatlas.com/minnesota/st-paul/,https://farmersmarketsatlas.com/stats/
+148,Valparaiso,IN,Indiana,9,https://farmersmarketsatlas.com/indiana/valparaiso/,https://farmersmarketsatlas.com/stats/
+149,Visalia,CA,California,9,https://farmersmarketsatlas.com/california/visalia/,https://farmersmarketsatlas.com/stats/
+150,Wilmington,NC,North Carolina,9,https://farmersmarketsatlas.com/north-carolina/wilmington/,https://farmersmarketsatlas.com/stats/
+151,Alachua,FL,Florida,8,https://farmersmarketsatlas.com/florida/alachua/,https://farmersmarketsatlas.com/stats/
+152,Albany,NY,New York,8,https://farmersmarketsatlas.com/new-york/albany/,https://farmersmarketsatlas.com/stats/
+153,Augusta,GA,Georgia,8,https://farmersmarketsatlas.com/georgia/augusta/,https://farmersmarketsatlas.com/stats/
+154,Bend,OR,Oregon,8,https://farmersmarketsatlas.com/oregon/bend/,https://farmersmarketsatlas.com/stats/
+155,Benton Harbor,MI,Michigan,8,https://farmersmarketsatlas.com/michigan/benton-harbor/,https://farmersmarketsatlas.com/stats/
+156,Bethlehem,PA,Pennsylvania,8,https://farmersmarketsatlas.com/pennsylvania/bethlehem/,https://farmersmarketsatlas.com/stats/
+157,Bozeman,MT,Montana,8,https://farmersmarketsatlas.com/montana/bozeman/,https://farmersmarketsatlas.com/stats/
+158,Bridgeport,CT,Connecticut,8,https://farmersmarketsatlas.com/connecticut/bridgeport/,https://farmersmarketsatlas.com/stats/
+159,Cambridge,MA,Massachusetts,8,https://farmersmarketsatlas.com/massachusetts/cambridge/,https://farmersmarketsatlas.com/stats/
+160,Chillicothe,OH,Ohio,8,https://farmersmarketsatlas.com/ohio/chillicothe/,https://farmersmarketsatlas.com/stats/
+161,Columbia,MO,Missouri,8,https://farmersmarketsatlas.com/missouri/columbia/,https://farmersmarketsatlas.com/stats/
+162,Columbia,SC,South Carolina,8,https://farmersmarketsatlas.com/south-carolina/columbia/,https://farmersmarketsatlas.com/stats/
+163,Crossville,TN,Tennessee,8,https://farmersmarketsatlas.com/tennessee/crossville/,https://farmersmarketsatlas.com/stats/
+164,Davie,FL,Florida,8,https://farmersmarketsatlas.com/florida/davie/,https://farmersmarketsatlas.com/stats/
+165,Duluth,MN,Minnesota,8,https://farmersmarketsatlas.com/minnesota/duluth/,https://farmersmarketsatlas.com/stats/
+166,East Hampton,NY,New York,8,https://farmersmarketsatlas.com/new-york/east-hampton/,https://farmersmarketsatlas.com/stats/
+167,Ellijay,GA,Georgia,8,https://farmersmarketsatlas.com/georgia/ellijay/,https://farmersmarketsatlas.com/stats/
+168,Emmett,ID,Idaho,8,https://farmersmarketsatlas.com/idaho/emmett/,https://farmersmarketsatlas.com/stats/
+169,Evansville,IN,Indiana,8,https://farmersmarketsatlas.com/indiana/evansville/,https://farmersmarketsatlas.com/stats/
+170,Fayetteville,NC,North Carolina,8,https://farmersmarketsatlas.com/north-carolina/fayetteville/,https://farmersmarketsatlas.com/stats/
+171,Gilbert,AZ,Arizona,8,https://farmersmarketsatlas.com/arizona/gilbert/,https://farmersmarketsatlas.com/stats/
+172,Gorham,ME,Maine,8,https://farmersmarketsatlas.com/maine/gorham/,https://farmersmarketsatlas.com/stats/
+173,Hagerstown,MD,Maryland,8,https://farmersmarketsatlas.com/maryland/hagerstown/,https://farmersmarketsatlas.com/stats/
+174,Lafayette,LA,Louisiana,8,https://farmersmarketsatlas.com/louisiana/lafayette/,https://farmersmarketsatlas.com/stats/
+175,Lebanon,OH,Ohio,8,https://farmersmarketsatlas.com/ohio/lebanon/,https://farmersmarketsatlas.com/stats/
+176,Lebanon,OR,Oregon,8,https://farmersmarketsatlas.com/oregon/lebanon/,https://farmersmarketsatlas.com/stats/
+177,London,KY,Kentucky,8,https://farmersmarketsatlas.com/kentucky/london/,https://farmersmarketsatlas.com/stats/
+178,Maryville,TN,Tennessee,8,https://farmersmarketsatlas.com/tennessee/maryville/,https://farmersmarketsatlas.com/stats/
+179,Mooresville,NC,North Carolina,8,https://farmersmarketsatlas.com/north-carolina/mooresville/,https://farmersmarketsatlas.com/stats/
+180,Moultrie,GA,Georgia,8,https://farmersmarketsatlas.com/georgia/moultrie/,https://farmersmarketsatlas.com/stats/
+181,New Port Richey,FL,Florida,8,https://farmersmarketsatlas.com/florida/new-port-richey/,https://farmersmarketsatlas.com/stats/
+182,Newark,NJ,New Jersey,8,https://farmersmarketsatlas.com/new-jersey/newark/,https://farmersmarketsatlas.com/stats/
+183,Panama City,FL,Florida,8,https://farmersmarketsatlas.com/florida/panama-city/,https://farmersmarketsatlas.com/stats/
+184,Peoria,AZ,Arizona,8,https://farmersmarketsatlas.com/arizona/peoria/,https://farmersmarketsatlas.com/stats/
+185,Petaluma,CA,California,8,https://farmersmarketsatlas.com/california/petaluma/,https://farmersmarketsatlas.com/stats/
+186,Pittsboro,NC,North Carolina,8,https://farmersmarketsatlas.com/north-carolina/pittsboro/,https://farmersmarketsatlas.com/stats/
+187,Portland,TN,Tennessee,8,https://farmersmarketsatlas.com/tennessee/portland/,https://farmersmarketsatlas.com/stats/
+188,Reading,PA,Pennsylvania,8,https://farmersmarketsatlas.com/pennsylvania/reading/,https://farmersmarketsatlas.com/stats/
+189,Redding,CA,California,8,https://farmersmarketsatlas.com/california/redding/,https://farmersmarketsatlas.com/stats/
+190,Salem,OH,Ohio,8,https://farmersmarketsatlas.com/ohio/salem/,https://farmersmarketsatlas.com/stats/
+191,Santa Barbara,CA,California,8,https://farmersmarketsatlas.com/california/santa-barbara/,https://farmersmarketsatlas.com/stats/
+192,Santa Cruz,CA,California,8,https://farmersmarketsatlas.com/california/santa-cruz/,https://farmersmarketsatlas.com/stats/
+193,Santa Fe,NM,New Mexico,8,https://farmersmarketsatlas.com/new-mexico/santa-fe/,https://farmersmarketsatlas.com/stats/
+194,South Bend,IN,Indiana,8,https://farmersmarketsatlas.com/indiana/south-bend/,https://farmersmarketsatlas.com/stats/
+195,State College,PA,Pennsylvania,8,https://farmersmarketsatlas.com/pennsylvania/state-college/,https://farmersmarketsatlas.com/stats/
+196,Sunbury,PA,Pennsylvania,8,https://farmersmarketsatlas.com/pennsylvania/sunbury/,https://farmersmarketsatlas.com/stats/
+197,Tacoma,WA,Washington,8,https://farmersmarketsatlas.com/washington/tacoma/,https://farmersmarketsatlas.com/stats/
+198,Vancouver,WA,Washington,8,https://farmersmarketsatlas.com/washington/vancouver/,https://farmersmarketsatlas.com/stats/
+199,Winchester,VA,Virginia,8,https://farmersmarketsatlas.com/virginia/winchester/,https://farmersmarketsatlas.com/stats/
+200,Worcester,MA,Massachusetts,8,https://farmersmarketsatlas.com/massachusetts/worcester/,https://farmersmarketsatlas.com/stats/
+201,Yakima,WA,Washington,8,https://farmersmarketsatlas.com/washington/yakima/,https://farmersmarketsatlas.com/stats/
+202,Alliance,OH,Ohio,7,https://farmersmarketsatlas.com/ohio/alliance/,https://farmersmarketsatlas.com/stats/
+203,Baton Rouge,LA,Louisiana,7,https://farmersmarketsatlas.com/louisiana/baton-rouge/,https://farmersmarketsatlas.com/stats/
+204,Berkeley,CA,California,7,https://farmersmarketsatlas.com/california/berkeley/,https://farmersmarketsatlas.com/stats/
+205,Berlin,MD,Maryland,7,https://farmersmarketsatlas.com/maryland/berlin/,https://farmersmarketsatlas.com/stats/
+206,Bloomington,IN,Indiana,7,https://farmersmarketsatlas.com/indiana/bloomington/,https://farmersmarketsatlas.com/stats/
+207,Brentwood,CA,California,7,https://farmersmarketsatlas.com/california/brentwood/,https://farmersmarketsatlas.com/stats/
+208,Brookhaven,NY,New York,7,https://farmersmarketsatlas.com/new-york/brookhaven/,https://farmersmarketsatlas.com/stats/
+209,Calhoun,GA,Georgia,7,https://farmersmarketsatlas.com/georgia/calhoun/,https://farmersmarketsatlas.com/stats/
+210,Cedar Park,TX,Texas,7,https://farmersmarketsatlas.com/texas/cedar-park/,https://farmersmarketsatlas.com/stats/
+211,Columbia Falls,MT,Montana,7,https://farmersmarketsatlas.com/montana/columbia-falls/,https://farmersmarketsatlas.com/stats/
+212,Columbus,IN,Indiana,7,https://farmersmarketsatlas.com/indiana/columbus/,https://farmersmarketsatlas.com/stats/
+213,Conroe,TX,Texas,7,https://farmersmarketsatlas.com/texas/conroe/,https://farmersmarketsatlas.com/stats/
+214,Conway,SC,South Carolina,7,https://farmersmarketsatlas.com/south-carolina/conway/,https://farmersmarketsatlas.com/stats/
+215,Covington,LA,Louisiana,7,https://farmersmarketsatlas.com/louisiana/covington/,https://farmersmarketsatlas.com/stats/
+216,Delaware,OH,Ohio,7,https://farmersmarketsatlas.com/ohio/delaware/,https://farmersmarketsatlas.com/stats/
+217,Dothan,AL,Alabama,7,https://farmersmarketsatlas.com/alabama/dothan/,https://farmersmarketsatlas.com/stats/
+218,Dover,PA,Pennsylvania,7,https://farmersmarketsatlas.com/pennsylvania/dover/,https://farmersmarketsatlas.com/stats/
+219,East Aurora,NY,New York,7,https://farmersmarketsatlas.com/new-york/east-aurora/,https://farmersmarketsatlas.com/stats/
+220,Everett,WA,Washington,7,https://farmersmarketsatlas.com/washington/everett/,https://farmersmarketsatlas.com/stats/
+221,Fairfax,VA,Virginia,7,https://farmersmarketsatlas.com/virginia/fairfax/,https://farmersmarketsatlas.com/stats/
+222,Florence,SC,South Carolina,7,https://farmersmarketsatlas.com/south-carolina/florence/,https://farmersmarketsatlas.com/stats/
+223,Fort Collins,CO,Colorado,7,https://farmersmarketsatlas.com/colorado/fort-collins/,https://farmersmarketsatlas.com/stats/
+224,Fredericksburg,VA,Virginia,7,https://farmersmarketsatlas.com/virginia/fredericksburg/,https://farmersmarketsatlas.com/stats/
+225,Gainesville,FL,Florida,7,https://farmersmarketsatlas.com/florida/gainesville/,https://farmersmarketsatlas.com/stats/
+226,Glendale,CA,California,7,https://farmersmarketsatlas.com/california/glendale/,https://farmersmarketsatlas.com/stats/
+227,Grand Junction,CO,Colorado,7,https://farmersmarketsatlas.com/colorado/grand-junction/,https://farmersmarketsatlas.com/stats/
+228,Grants Pass,OR,Oregon,7,https://farmersmarketsatlas.com/oregon/grants-pass/,https://farmersmarketsatlas.com/stats/
+229,Greeley,CO,Colorado,7,https://farmersmarketsatlas.com/colorado/greeley/,https://farmersmarketsatlas.com/stats/
+230,Greenbrier,AR,Arkansas,7,https://farmersmarketsatlas.com/arkansas/greenbrier/,https://farmersmarketsatlas.com/stats/
+231,Greenville,NC,North Carolina,7,https://farmersmarketsatlas.com/north-carolina/greenville/,https://farmersmarketsatlas.com/stats/
+232,Greenville,SC,South Carolina,7,https://farmersmarketsatlas.com/south-carolina/greenville/,https://farmersmarketsatlas.com/stats/
+233,Griffin,GA,Georgia,7,https://farmersmarketsatlas.com/georgia/griffin/,https://farmersmarketsatlas.com/stats/
+234,Hamilton,OH,Ohio,7,https://farmersmarketsatlas.com/ohio/hamilton/,https://farmersmarketsatlas.com/stats/
+235,Hanover,PA,Pennsylvania,7,https://farmersmarketsatlas.com/pennsylvania/hanover/,https://farmersmarketsatlas.com/stats/
+236,Hartford,CT,Connecticut,7,https://farmersmarketsatlas.com/connecticut/hartford/,https://farmersmarketsatlas.com/stats/
+237,Hattiesburg,MS,Mississippi,7,https://farmersmarketsatlas.com/mississippi/hattiesburg/,https://farmersmarketsatlas.com/stats/
+238,Hood River,OR,Oregon,7,https://farmersmarketsatlas.com/oregon/hood-river/,https://farmersmarketsatlas.com/stats/
+239,Hudson,NY,New York,7,https://farmersmarketsatlas.com/new-york/hudson/,https://farmersmarketsatlas.com/stats/
+240,Imlay City,MI,Michigan,7,https://farmersmarketsatlas.com/michigan/imlay-city/,https://farmersmarketsatlas.com/stats/
+241,Johns Island,SC,South Carolina,7,https://farmersmarketsatlas.com/south-carolina/johns-island/,https://farmersmarketsatlas.com/stats/
+242,Lake Charles,LA,Louisiana,7,https://farmersmarketsatlas.com/louisiana/lake-charles/,https://farmersmarketsatlas.com/stats/
+243,Lansing,MI,Michigan,7,https://farmersmarketsatlas.com/michigan/lansing/,https://farmersmarketsatlas.com/stats/
+244,Leesburg,VA,Virginia,7,https://farmersmarketsatlas.com/virginia/leesburg/,https://farmersmarketsatlas.com/stats/
+245,Lockport,NY,New York,7,https://farmersmarketsatlas.com/new-york/lockport/,https://farmersmarketsatlas.com/stats/
+246,Lodi,CA,California,7,https://farmersmarketsatlas.com/california/lodi/,https://farmersmarketsatlas.com/stats/
+247,Longmont,CO,Colorado,7,https://farmersmarketsatlas.com/colorado/longmont/,https://farmersmarketsatlas.com/stats/
+248,Loris,SC,South Carolina,7,https://farmersmarketsatlas.com/south-carolina/loris/,https://farmersmarketsatlas.com/stats/
+249,Makawao,HI,Hawaii,7,https://farmersmarketsatlas.com/hawaii/makawao/,https://farmersmarketsatlas.com/stats/
+250,Manheim,PA,Pennsylvania,7,https://farmersmarketsatlas.com/pennsylvania/manheim/,https://farmersmarketsatlas.com/stats/

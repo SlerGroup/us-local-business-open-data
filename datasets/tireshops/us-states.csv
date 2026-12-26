@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,6737,31290831,21.53,47.2,18.5,https://tireshopsatlas.com/stats/
+CA,California,6223,39431263,15.78,56.4,25.3,https://tireshopsatlas.com/stats/
+FL,Florida,4335,23372215,18.55,55.3,31.1,https://tireshopsatlas.com/stats/
+GA,Georgia,2607,11180878,23.32,54.2,25.3,https://tireshopsatlas.com/stats/
+NC,North Carolina,2403,11046024,21.75,55.4,25.7,https://tireshopsatlas.com/stats/
+OH,Ohio,2181,11883304,18.35,60.8,28.2,https://tireshopsatlas.com/stats/
+PA,Pennsylvania,2065,13078751,15.79,64.6,34.4,https://tireshopsatlas.com/stats/
+NY,New York,2019,19867248,10.16,57.6,34.2,https://tireshopsatlas.com/stats/
+IL,Illinois,1865,12710158,14.67,58.9,27.1,https://tireshopsatlas.com/stats/
+VA,Virginia,1448,8811195,16.43,63.2,27.1,https://tireshopsatlas.com/stats/
+MI,Michigan,1438,10140459,14.18,59.4,30.4,https://tireshopsatlas.com/stats/
+TN,Tennessee,1421,7227750,19.66,53.6,21.9,https://tireshopsatlas.com/stats/
+AL,Alabama,1347,5157699,26.12,55.8,27.4,https://tireshopsatlas.com/stats/
+MO,Missouri,1305,6245466,20.9,59.4,29.3,https://tireshopsatlas.com/stats/
+AZ,Arizona,1286,7582384,16.96,59.3,25.8,https://tireshopsatlas.com/stats/
+NJ,New Jersey,1226,9500851,12.9,60.0,33.4,https://tireshopsatlas.com/stats/
+SC,South Carolina,1178,5478831,21.5,55.4,26.8,https://tireshopsatlas.com/stats/
+IN,Indiana,1086,6924275,15.68,61.1,26.7,https://tireshopsatlas.com/stats/
+LA,Louisiana,1066,4597740,23.19,48.9,20.5,https://tireshopsatlas.com/stats/
+CO,Colorado,976,5957493,16.38,67.3,37.6,https://tireshopsatlas.com/stats/
+OK,Oklahoma,879,4095393,21.46,43.9,20.6,https://tireshopsatlas.com/stats/
+WA,Washington,877,7958180,11.02,69.8,40.8,https://tireshopsatlas.com/stats/
+KY,Kentucky,843,4588372,18.37,51.6,25.7,https://tireshopsatlas.com/stats/
+MD,Maryland,811,6263220,12.95,64.6,31.7,https://tireshopsatlas.com/stats/
+MN,Minnesota,789,5793151,13.62,70.0,36.8,https://tireshopsatlas.com/stats/
+WI,Wisconsin,761,5960975,12.77,62.8,32.3,https://tireshopsatlas.com/stats/
+MS,Mississippi,715,2943045,24.29,47.6,19.7,https://tireshopsatlas.com/stats/
+AR,Arkansas,711,3088354,23.02,46.8,23.9,https://tireshopsatlas.com/stats/
+MA,Massachusetts,711,7136171,9.96,74.7,39.8,https://tireshopsatlas.com/stats/
+IA,Iowa,668,3241488,20.61,59.0,35.9,https://tireshopsatlas.com/stats/
+KS,Kansas,619,2970606,20.84,52.3,22.6,https://tireshopsatlas.com/stats/
+UT,Utah,543,3503613,15.5,73.5,40.7,https://tireshopsatlas.com/stats/
+OR,Oregon,531,4272371,12.43,71.8,46.1,https://tireshopsatlas.com/stats/
+NV,Nevada,491,3267467,15.03,64.0,32.4,https://tireshopsatlas.com/stats/
+CT,Connecticut,469,3675069,12.76,65.7,41.8,https://tireshopsatlas.com/stats/
+NM,New Mexico,410,2130256,19.25,48.3,23.9,https://tireshopsatlas.com/stats/
+NE,Nebraska,398,2005465,19.85,64.6,27.4,https://tireshopsatlas.com/stats/
+ID,Idaho,317,2001619,15.84,78.2,53.6,https://tireshopsatlas.com/stats/
+WV,West Virginia,316,1769979,17.85,50.9,21.8,https://tireshopsatlas.com/stats/
+NH,New Hampshire,267,1409032,18.95,83.9,43.1,https://tireshopsatlas.com/stats/
+ME,Maine,227,1405012,16.16,78.0,30.0,https://tireshopsatlas.com/stats/
+MT,Montana,203,1137233,17.85,72.4,37.9,https://tireshopsatlas.com/stats/
+DE,Delaware,152,1051917,14.45,67.1,36.2,https://tireshopsatlas.com/stats/
+ND,North Dakota,149,796568,18.71,70.5,31.5,https://tireshopsatlas.com/stats/
+SD,South Dakota,146,924669,15.79,67.8,37.0,https://tireshopsatlas.com/stats/
+WY,Wyoming,136,587618,23.14,72.8,33.1,https://tireshopsatlas.com/stats/
+RI,Rhode Island,130,1112308,11.69,63.1,41.5,https://tireshopsatlas.com/stats/
+VT,Vermont,106,648493,16.35,62.3,34.0,https://tireshopsatlas.com/stats/
+HI,Hawaii,104,1446146,7.19,61.5,50.0,https://tireshopsatlas.com/stats/
+AK,Alaska,74,740133,10.0,56.8,21.6,https://tireshopsatlas.com/stats/
+DC,District of Columbia,35,702250,4.98,40.0,25.7,https://tireshopsatlas.com/stats/

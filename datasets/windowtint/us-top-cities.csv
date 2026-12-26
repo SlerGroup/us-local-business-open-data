@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,128,https://windowtintatlas.com/texas/houston/,https://windowtintatlas.com/stats/
+2,Las Vegas,NV,Nevada,103,https://windowtintatlas.com/nevada/las-vegas/,https://windowtintatlas.com/stats/
+3,San Antonio,TX,Texas,95,https://windowtintatlas.com/texas/san-antonio/,https://windowtintatlas.com/stats/
+4,Phoenix,AZ,Arizona,88,https://windowtintatlas.com/arizona/phoenix/,https://windowtintatlas.com/stats/
+5,Los Angeles,CA,California,77,https://windowtintatlas.com/california/los-angeles/,https://windowtintatlas.com/stats/
+6,Orlando,FL,Florida,70,https://windowtintatlas.com/florida/orlando/,https://windowtintatlas.com/stats/
+7,Miami,FL,Florida,64,https://windowtintatlas.com/florida/miami/,https://windowtintatlas.com/stats/
+8,Tampa,FL,Florida,57,https://windowtintatlas.com/florida/tampa/,https://windowtintatlas.com/stats/
+9,San Diego,CA,California,55,https://windowtintatlas.com/california/san-diego/,https://windowtintatlas.com/stats/
+10,Jacksonville,FL,Florida,53,https://windowtintatlas.com/florida/jacksonville/,https://windowtintatlas.com/stats/
+11,Austin,TX,Texas,51,https://windowtintatlas.com/texas/austin/,https://windowtintatlas.com/stats/
+12,Dallas,TX,Texas,45,https://windowtintatlas.com/texas/dallas/,https://windowtintatlas.com/stats/
+13,Mesa,AZ,Arizona,45,https://windowtintatlas.com/arizona/mesa/,https://windowtintatlas.com/stats/
+14,Tucson,AZ,Arizona,44,https://windowtintatlas.com/arizona/tucson/,https://windowtintatlas.com/stats/
+15,El Paso,TX,Texas,41,https://windowtintatlas.com/texas/el-paso/,https://windowtintatlas.com/stats/
+16,Sacramento,CA,California,41,https://windowtintatlas.com/california/sacramento/,https://windowtintatlas.com/stats/
+17,Colorado Springs,CO,Colorado,40,https://windowtintatlas.com/colorado/colorado-springs/,https://windowtintatlas.com/stats/
+18,Albuquerque,NM,New Mexico,34,https://windowtintatlas.com/new-mexico/albuquerque/,https://windowtintatlas.com/stats/
+19,Denver,CO,Colorado,34,https://windowtintatlas.com/colorado/denver/,https://windowtintatlas.com/stats/
+20,Oklahoma City,OK,Oklahoma,34,https://windowtintatlas.com/oklahoma/oklahoma-city/,https://windowtintatlas.com/stats/
+21,San Jose,CA,California,34,https://windowtintatlas.com/california/san-jose/,https://windowtintatlas.com/stats/
+22,Fresno,CA,California,33,https://windowtintatlas.com/california/fresno/,https://windowtintatlas.com/stats/
+23,Philadelphia,PA,Pennsylvania,33,https://windowtintatlas.com/pennsylvania/philadelphia/,https://windowtintatlas.com/stats/
+24,Fort Myers,FL,Florida,32,https://windowtintatlas.com/florida/fort-myers/,https://windowtintatlas.com/stats/
+25,Sarasota,FL,Florida,31,https://windowtintatlas.com/florida/sarasota/,https://windowtintatlas.com/stats/
+26,Columbus,OH,Ohio,29,https://windowtintatlas.com/ohio/columbus/,https://windowtintatlas.com/stats/
+27,Louisville,KY,Kentucky,29,https://windowtintatlas.com/kentucky/louisville/,https://windowtintatlas.com/stats/
+28,Scottsdale,AZ,Arizona,29,https://windowtintatlas.com/arizona/scottsdale/,https://windowtintatlas.com/stats/
+29,Fort Worth,TX,Texas,28,https://windowtintatlas.com/texas/fort-worth/,https://windowtintatlas.com/stats/
+30,Honolulu,HI,Hawaii,28,https://windowtintatlas.com/hawaii/honolulu/,https://windowtintatlas.com/stats/
+31,Indianapolis,IN,Indiana,28,https://windowtintatlas.com/indiana/indianapolis/,https://windowtintatlas.com/stats/
+32,Riverside,CA,California,28,https://windowtintatlas.com/california/riverside/,https://windowtintatlas.com/stats/
+33,Charlotte,NC,North Carolina,27,https://windowtintatlas.com/north-carolina/charlotte/,https://windowtintatlas.com/stats/
+34,Chicago,IL,Illinois,27,https://windowtintatlas.com/illinois/chicago/,https://windowtintatlas.com/stats/
+35,Naples,FL,Florida,26,https://windowtintatlas.com/florida/naples/,https://windowtintatlas.com/stats/
+36,New York,NY,New York,26,https://windowtintatlas.com/new-york/new-york/,https://windowtintatlas.com/stats/
+37,Marietta,GA,Georgia,25,https://windowtintatlas.com/georgia/marietta/,https://windowtintatlas.com/stats/
+38,Ocala,FL,Florida,25,https://windowtintatlas.com/florida/ocala/,https://windowtintatlas.com/stats/
+39,Bakersfield,CA,California,24,https://windowtintatlas.com/california/bakersfield/,https://windowtintatlas.com/stats/
+40,Santa Ana,CA,California,24,https://windowtintatlas.com/california/santa-ana/,https://windowtintatlas.com/stats/
+41,Lubbock,TX,Texas,23,https://windowtintatlas.com/texas/lubbock/,https://windowtintatlas.com/stats/
+42,Omaha,NE,Nebraska,23,https://windowtintatlas.com/nebraska/omaha/,https://windowtintatlas.com/stats/
+43,Pensacola,FL,Florida,23,https://windowtintatlas.com/florida/pensacola/,https://windowtintatlas.com/stats/
+44,Port St Lucie,FL,Florida,23,https://windowtintatlas.com/florida/port-st-lucie/,https://windowtintatlas.com/stats/
+45,Tulsa,OK,Oklahoma,23,https://windowtintatlas.com/oklahoma/tulsa/,https://windowtintatlas.com/stats/
+46,Aurora,CO,Colorado,22,https://windowtintatlas.com/colorado/aurora/,https://windowtintatlas.com/stats/
+47,Baton Rouge,LA,Louisiana,22,https://windowtintatlas.com/louisiana/baton-rouge/,https://windowtintatlas.com/stats/
+48,Chandler,AZ,Arizona,22,https://windowtintatlas.com/arizona/chandler/,https://windowtintatlas.com/stats/
+49,Corpus Christi,TX,Texas,22,https://windowtintatlas.com/texas/corpus-christi/,https://windowtintatlas.com/stats/
+50,Fayetteville,NC,North Carolina,22,https://windowtintatlas.com/north-carolina/fayetteville/,https://windowtintatlas.com/stats/
+51,San Bernardino,CA,California,22,https://windowtintatlas.com/california/san-bernardino/,https://windowtintatlas.com/stats/
+52,Virginia Beach,VA,Virginia,22,https://windowtintatlas.com/virginia/virginia-beach/,https://windowtintatlas.com/stats/
+53,Atlanta,GA,Georgia,21,https://windowtintatlas.com/georgia/atlanta/,https://windowtintatlas.com/stats/
+54,Augusta,GA,Georgia,21,https://windowtintatlas.com/georgia/augusta/,https://windowtintatlas.com/stats/
+55,Lakeland,FL,Florida,21,https://windowtintatlas.com/florida/lakeland/,https://windowtintatlas.com/stats/
+56,Boca Raton,FL,Florida,20,https://windowtintatlas.com/florida/boca-raton/,https://windowtintatlas.com/stats/
+57,Fort Lauderdale,FL,Florida,20,https://windowtintatlas.com/florida/fort-lauderdale/,https://windowtintatlas.com/stats/
+58,Kansas City,MO,Missouri,20,https://windowtintatlas.com/missouri/kansas-city/,https://windowtintatlas.com/stats/
+59,Kissimmee,FL,Florida,20,https://windowtintatlas.com/florida/kissimmee/,https://windowtintatlas.com/stats/
+60,Melbourne,FL,Florida,20,https://windowtintatlas.com/florida/melbourne/,https://windowtintatlas.com/stats/
+61,Murrieta,CA,California,20,https://windowtintatlas.com/california/murrieta/,https://windowtintatlas.com/stats/
+62,Stockton,CA,California,20,https://windowtintatlas.com/california/stockton/,https://windowtintatlas.com/stats/
+63,Memphis,TN,Tennessee,19,https://windowtintatlas.com/tennessee/memphis/,https://windowtintatlas.com/stats/
+64,Tempe,AZ,Arizona,19,https://windowtintatlas.com/arizona/tempe/,https://windowtintatlas.com/stats/
+65,Baltimore,MD,Maryland,18,https://windowtintatlas.com/maryland/baltimore/,https://windowtintatlas.com/stats/
+66,Cincinnati,OH,Ohio,18,https://windowtintatlas.com/ohio/cincinnati/,https://windowtintatlas.com/stats/
+67,Clearwater,FL,Florida,18,https://windowtintatlas.com/florida/clearwater/,https://windowtintatlas.com/stats/
+68,Henderson,NV,Nevada,18,https://windowtintatlas.com/nevada/henderson/,https://windowtintatlas.com/stats/
+69,Saint Louis,MO,Missouri,18,https://windowtintatlas.com/missouri/saint-louis/,https://windowtintatlas.com/stats/
+70,Cleveland,OH,Ohio,17,https://windowtintatlas.com/ohio/cleveland/,https://windowtintatlas.com/stats/
+71,Costa Mesa,CA,California,17,https://windowtintatlas.com/california/costa-mesa/,https://windowtintatlas.com/stats/
+72,Knoxville,TN,Tennessee,17,https://windowtintatlas.com/tennessee/knoxville/,https://windowtintatlas.com/stats/
+73,Madison,WI,Wisconsin,17,https://windowtintatlas.com/wisconsin/madison/,https://windowtintatlas.com/stats/
+74,Modesto,CA,California,17,https://windowtintatlas.com/california/modesto/,https://windowtintatlas.com/stats/
+75,Ontario,CA,California,17,https://windowtintatlas.com/california/ontario/,https://windowtintatlas.com/stats/
+76,Portland,OR,Oregon,17,https://windowtintatlas.com/oregon/portland/,https://windowtintatlas.com/stats/
+77,Raleigh,NC,North Carolina,17,https://windowtintatlas.com/north-carolina/raleigh/,https://windowtintatlas.com/stats/
+78,Upland,CA,California,17,https://windowtintatlas.com/california/upland/,https://windowtintatlas.com/stats/
+79,Bradenton,FL,Florida,16,https://windowtintatlas.com/florida/bradenton/,https://windowtintatlas.com/stats/
+80,Brooklyn,NY,New York,16,https://windowtintatlas.com/new-york/brooklyn/,https://windowtintatlas.com/stats/
+81,Chattanooga,TN,Tennessee,16,https://windowtintatlas.com/tennessee/chattanooga/,https://windowtintatlas.com/stats/
+82,Glendale,AZ,Arizona,16,https://windowtintatlas.com/arizona/glendale/,https://windowtintatlas.com/stats/
+83,Mobile,AL,Alabama,16,https://windowtintatlas.com/alabama/mobile/,https://windowtintatlas.com/stats/
+84,Pompano Beach,FL,Florida,16,https://windowtintatlas.com/florida/pompano-beach/,https://windowtintatlas.com/stats/
+85,Reno,NV,Nevada,16,https://windowtintatlas.com/nevada/reno/,https://windowtintatlas.com/stats/
+86,Roseville,CA,California,16,https://windowtintatlas.com/california/roseville/,https://windowtintatlas.com/stats/
+87,San Francisco,CA,California,16,https://windowtintatlas.com/california/san-francisco/,https://windowtintatlas.com/stats/
+88,Santa Clara,CA,California,16,https://windowtintatlas.com/california/santa-clara/,https://windowtintatlas.com/stats/
+89,Seattle,WA,Washington,16,https://windowtintatlas.com/washington/seattle/,https://windowtintatlas.com/stats/
+90,Tacoma,WA,Washington,16,https://windowtintatlas.com/washington/tacoma/,https://windowtintatlas.com/stats/
+91,Wilmington,NC,North Carolina,16,https://windowtintatlas.com/north-carolina/wilmington/,https://windowtintatlas.com/stats/
+92,Doral,FL,Florida,15,https://windowtintatlas.com/florida/doral/,https://windowtintatlas.com/stats/
+93,Fort Collins,CO,Colorado,15,https://windowtintatlas.com/colorado/fort-collins/,https://windowtintatlas.com/stats/
+94,Gilbert,AZ,Arizona,15,https://windowtintatlas.com/arizona/gilbert/,https://windowtintatlas.com/stats/
+95,Greensboro,NC,North Carolina,15,https://windowtintatlas.com/north-carolina/greensboro/,https://windowtintatlas.com/stats/
+96,Murfreesboro,TN,Tennessee,15,https://windowtintatlas.com/tennessee/murfreesboro/,https://windowtintatlas.com/stats/
+97,Nashville,TN,Tennessee,15,https://windowtintatlas.com/tennessee/nashville/,https://windowtintatlas.com/stats/
+98,Richmond,VA,Virginia,15,https://windowtintatlas.com/virginia/richmond/,https://windowtintatlas.com/stats/
+99,Santa Rosa,CA,California,15,https://windowtintatlas.com/california/santa-rosa/,https://windowtintatlas.com/stats/
+100,Columbia,SC,South Carolina,14,https://windowtintatlas.com/south-carolina/columbia/,https://windowtintatlas.com/stats/
+101,El Cajon,CA,California,14,https://windowtintatlas.com/california/el-cajon/,https://windowtintatlas.com/stats/
+102,Escondido,CA,California,14,https://windowtintatlas.com/california/escondido/,https://windowtintatlas.com/stats/
+103,Hayward,CA,California,14,https://windowtintatlas.com/california/hayward/,https://windowtintatlas.com/stats/
+104,Savannah,GA,Georgia,14,https://windowtintatlas.com/georgia/savannah/,https://windowtintatlas.com/stats/
+105,Victorville,CA,California,14,https://windowtintatlas.com/california/victorville/,https://windowtintatlas.com/stats/
+106,Amarillo,TX,Texas,13,https://windowtintatlas.com/texas/amarillo/,https://windowtintatlas.com/stats/
+107,Edmond,OK,Oklahoma,13,https://windowtintatlas.com/oklahoma/edmond/,https://windowtintatlas.com/stats/
+108,Glendale,CA,California,13,https://windowtintatlas.com/california/glendale/,https://windowtintatlas.com/stats/
+109,Hialeah,FL,Florida,13,https://windowtintatlas.com/florida/hialeah/,https://windowtintatlas.com/stats/
+110,Katy,TX,Texas,13,https://windowtintatlas.com/texas/katy/,https://windowtintatlas.com/stats/
+111,Lafayette,LA,Louisiana,13,https://windowtintatlas.com/louisiana/lafayette/,https://windowtintatlas.com/stats/
+112,Lincoln,NE,Nebraska,13,https://windowtintatlas.com/nebraska/lincoln/,https://windowtintatlas.com/stats/
+113,Littleton,CO,Colorado,13,https://windowtintatlas.com/colorado/littleton/,https://windowtintatlas.com/stats/
+114,Midland,TX,Texas,13,https://windowtintatlas.com/texas/midland/,https://windowtintatlas.com/stats/
+115,Montgomery,AL,Alabama,13,https://windowtintatlas.com/alabama/montgomery/,https://windowtintatlas.com/stats/
+116,Myrtle Beach,SC,South Carolina,13,https://windowtintatlas.com/south-carolina/myrtle-beach/,https://windowtintatlas.com/stats/
+117,Pueblo,CO,Colorado,13,https://windowtintatlas.com/colorado/pueblo/,https://windowtintatlas.com/stats/
+118,Simi Valley,CA,California,13,https://windowtintatlas.com/california/simi-valley/,https://windowtintatlas.com/stats/
+119,Alpharetta,GA,Georgia,12,https://windowtintatlas.com/georgia/alpharetta/,https://windowtintatlas.com/stats/
+120,Birmingham,AL,Alabama,12,https://windowtintatlas.com/alabama/birmingham/,https://windowtintatlas.com/stats/
+121,Charleston,SC,South Carolina,12,https://windowtintatlas.com/south-carolina/charleston/,https://windowtintatlas.com/stats/
+122,Chula Vista,CA,California,12,https://windowtintatlas.com/california/chula-vista/,https://windowtintatlas.com/stats/
+123,Everett,WA,Washington,12,https://windowtintatlas.com/washington/everett/,https://windowtintatlas.com/stats/
+124,Greenville,SC,South Carolina,12,https://windowtintatlas.com/south-carolina/greenville/,https://windowtintatlas.com/stats/
+125,Lancaster,CA,California,12,https://windowtintatlas.com/california/lancaster/,https://windowtintatlas.com/stats/
+126,Long Beach,CA,California,12,https://windowtintatlas.com/california/long-beach/,https://windowtintatlas.com/stats/
+127,Milwaukee,WI,Wisconsin,12,https://windowtintatlas.com/wisconsin/milwaukee/,https://windowtintatlas.com/stats/
+128,Odessa,TX,Texas,12,https://windowtintatlas.com/texas/odessa/,https://windowtintatlas.com/stats/
+129,Puyallup,WA,Washington,12,https://windowtintatlas.com/washington/puyallup/,https://windowtintatlas.com/stats/
+130,Rancho Cordova,CA,California,12,https://windowtintatlas.com/california/rancho-cordova/,https://windowtintatlas.com/stats/
+131,Salem,OR,Oregon,12,https://windowtintatlas.com/oregon/salem/,https://windowtintatlas.com/stats/
+132,Spring,TX,Texas,12,https://windowtintatlas.com/texas/spring/,https://windowtintatlas.com/stats/
+133,St George,UT,Utah,12,https://windowtintatlas.com/utah/st-george/,https://windowtintatlas.com/stats/
+134,Tallahassee,FL,Florida,12,https://windowtintatlas.com/florida/tallahassee/,https://windowtintatlas.com/stats/
+135,Temecula,CA,California,12,https://windowtintatlas.com/california/temecula/,https://windowtintatlas.com/stats/
+136,Torrance,CA,California,12,https://windowtintatlas.com/california/torrance/,https://windowtintatlas.com/stats/
+137,Ventura,CA,California,12,https://windowtintatlas.com/california/ventura/,https://windowtintatlas.com/stats/
+138,Visalia,CA,California,12,https://windowtintatlas.com/california/visalia/,https://windowtintatlas.com/stats/
+139,Waldorf,MD,Maryland,12,https://windowtintatlas.com/maryland/waldorf/,https://windowtintatlas.com/stats/
+140,West Palm Beach,FL,Florida,12,https://windowtintatlas.com/florida/west-palm-beach/,https://windowtintatlas.com/stats/
+141,Allentown,PA,Pennsylvania,11,https://windowtintatlas.com/pennsylvania/allentown/,https://windowtintatlas.com/stats/
+142,Boise,ID,Idaho,11,https://windowtintatlas.com/idaho/boise/,https://windowtintatlas.com/stats/
+143,Carrollton,TX,Texas,11,https://windowtintatlas.com/texas/carrollton/,https://windowtintatlas.com/stats/
+144,Centennial,CO,Colorado,11,https://windowtintatlas.com/colorado/centennial/,https://windowtintatlas.com/stats/
+145,Columbus,GA,Georgia,11,https://windowtintatlas.com/georgia/columbus/,https://windowtintatlas.com/stats/
+146,Corona,CA,California,11,https://windowtintatlas.com/california/corona/,https://windowtintatlas.com/stats/
+147,Fredericksburg,VA,Virginia,11,https://windowtintatlas.com/virginia/fredericksburg/,https://windowtintatlas.com/stats/
+148,Gainesville,FL,Florida,11,https://windowtintatlas.com/florida/gainesville/,https://windowtintatlas.com/stats/
+149,Garland,TX,Texas,11,https://windowtintatlas.com/texas/garland/,https://windowtintatlas.com/stats/
+150,Lakewood,CO,Colorado,11,https://windowtintatlas.com/colorado/lakewood/,https://windowtintatlas.com/stats/
+151,Las Cruces,NM,New Mexico,11,https://windowtintatlas.com/new-mexico/las-cruces/,https://windowtintatlas.com/stats/
+152,Lawrenceville,GA,Georgia,11,https://windowtintatlas.com/georgia/lawrenceville/,https://windowtintatlas.com/stats/
+153,Little Rock,AR,Arkansas,11,https://windowtintatlas.com/arkansas/little-rock/,https://windowtintatlas.com/stats/
+154,Palm Desert,CA,California,11,https://windowtintatlas.com/california/palm-desert/,https://windowtintatlas.com/stats/
+155,Palmdale,CA,California,11,https://windowtintatlas.com/california/palmdale/,https://windowtintatlas.com/stats/
+156,Peoria,AZ,Arizona,11,https://windowtintatlas.com/arizona/peoria/,https://windowtintatlas.com/stats/
+157,Plano,TX,Texas,11,https://windowtintatlas.com/texas/plano/,https://windowtintatlas.com/stats/
+158,Rochester,NY,New York,11,https://windowtintatlas.com/new-york/rochester/,https://windowtintatlas.com/stats/
+159,Rockville,MD,Maryland,11,https://windowtintatlas.com/maryland/rockville/,https://windowtintatlas.com/stats/
+160,St Louis,MO,Missouri,11,https://windowtintatlas.com/missouri/st-louis/,https://windowtintatlas.com/stats/
+161,Tyler,TX,Texas,11,https://windowtintatlas.com/texas/tyler/,https://windowtintatlas.com/stats/
+162,West Valley City,UT,Utah,11,https://windowtintatlas.com/utah/west-valley-city/,https://windowtintatlas.com/stats/
+163,Wichita,KS,Kansas,11,https://windowtintatlas.com/kansas/wichita/,https://windowtintatlas.com/stats/
+164,Winston-Salem,NC,North Carolina,11,https://windowtintatlas.com/north-carolina/winston-salem/,https://windowtintatlas.com/stats/
+165,Anaheim,CA,California,10,https://windowtintatlas.com/california/anaheim/,https://windowtintatlas.com/stats/
+166,Auburn,WA,Washington,10,https://windowtintatlas.com/washington/auburn/,https://windowtintatlas.com/stats/
+167,Cape Coral,FL,Florida,10,https://windowtintatlas.com/florida/cape-coral/,https://windowtintatlas.com/stats/
+168,Capitol Heights,MD,Maryland,10,https://windowtintatlas.com/maryland/capitol-heights/,https://windowtintatlas.com/stats/
+169,Cedar Park,TX,Texas,10,https://windowtintatlas.com/texas/cedar-park/,https://windowtintatlas.com/stats/
+170,Chesapeake,VA,Virginia,10,https://windowtintatlas.com/virginia/chesapeake/,https://windowtintatlas.com/stats/
+171,Delray Beach,FL,Florida,10,https://windowtintatlas.com/florida/delray-beach/,https://windowtintatlas.com/stats/
+172,Denton,TX,Texas,10,https://windowtintatlas.com/texas/denton/,https://windowtintatlas.com/stats/
+173,Eugene,OR,Oregon,10,https://windowtintatlas.com/oregon/eugene/,https://windowtintatlas.com/stats/
+174,Evansville,IN,Indiana,10,https://windowtintatlas.com/indiana/evansville/,https://windowtintatlas.com/stats/
+175,Fullerton,CA,California,10,https://windowtintatlas.com/california/fullerton/,https://windowtintatlas.com/stats/
+176,Gulfport,MS,Mississippi,10,https://windowtintatlas.com/mississippi/gulfport/,https://windowtintatlas.com/stats/
+177,Hartford,CT,Connecticut,10,https://windowtintatlas.com/connecticut/hartford/,https://windowtintatlas.com/stats/
+178,Hollywood,FL,Florida,10,https://windowtintatlas.com/florida/hollywood/,https://windowtintatlas.com/stats/
+179,Killeen,TX,Texas,10,https://windowtintatlas.com/texas/killeen/,https://windowtintatlas.com/stats/
+180,Lexington,KY,Kentucky,10,https://windowtintatlas.com/kentucky/lexington/,https://windowtintatlas.com/stats/
+181,Longwood,FL,Florida,10,https://windowtintatlas.com/florida/longwood/,https://windowtintatlas.com/stats/
+182,McAllen,TX,Texas,10,https://windowtintatlas.com/texas/mcallen/,https://windowtintatlas.com/stats/
+183,McKinney,TX,Texas,10,https://windowtintatlas.com/texas/mckinney/,https://windowtintatlas.com/stats/
+184,New Orleans,LA,Louisiana,10,https://windowtintatlas.com/louisiana/new-orleans/,https://windowtintatlas.com/stats/
+185,New Port Richey,FL,Florida,10,https://windowtintatlas.com/florida/new-port-richey/,https://windowtintatlas.com/stats/
+186,Overland Park,KS,Kansas,10,https://windowtintatlas.com/kansas/overland-park/,https://windowtintatlas.com/stats/
+187,Oxnard,CA,California,10,https://windowtintatlas.com/california/oxnard/,https://windowtintatlas.com/stats/
+188,Pasadena,TX,Texas,10,https://windowtintatlas.com/texas/pasadena/,https://windowtintatlas.com/stats/
+189,Pinellas Park,FL,Florida,10,https://windowtintatlas.com/florida/pinellas-park/,https://windowtintatlas.com/stats/
+190,Port Charlotte,FL,Florida,10,https://windowtintatlas.com/florida/port-charlotte/,https://windowtintatlas.com/stats/
+191,Rancho Cucamonga,CA,California,10,https://windowtintatlas.com/california/rancho-cucamonga/,https://windowtintatlas.com/stats/
+192,Redding,CA,California,10,https://windowtintatlas.com/california/redding/,https://windowtintatlas.com/stats/
+193,San Angelo,TX,Texas,10,https://windowtintatlas.com/texas/san-angelo/,https://windowtintatlas.com/stats/
+194,Santa Barbara,CA,California,10,https://windowtintatlas.com/california/santa-barbara/,https://windowtintatlas.com/stats/
+195,Schaumburg,IL,Illinois,10,https://windowtintatlas.com/illinois/schaumburg/,https://windowtintatlas.com/stats/
+196,Springfield,MO,Missouri,10,https://windowtintatlas.com/missouri/springfield/,https://windowtintatlas.com/stats/
+197,St Cloud,FL,Florida,10,https://windowtintatlas.com/florida/st-cloud/,https://windowtintatlas.com/stats/
+198,Yakima,WA,Washington,10,https://windowtintatlas.com/washington/yakima/,https://windowtintatlas.com/stats/
+199,Abilene,TX,Texas,9,https://windowtintatlas.com/texas/abilene/,https://windowtintatlas.com/stats/
+200,Beaumont,TX,Texas,9,https://windowtintatlas.com/texas/beaumont/,https://windowtintatlas.com/stats/
+201,Bossier City,LA,Louisiana,9,https://windowtintatlas.com/louisiana/bossier-city/,https://windowtintatlas.com/stats/
+202,Bozeman,MT,Montana,9,https://windowtintatlas.com/montana/bozeman/,https://windowtintatlas.com/stats/
+203,Carlsbad,CA,California,9,https://windowtintatlas.com/california/carlsbad/,https://windowtintatlas.com/stats/
+204,Clarksville,TN,Tennessee,9,https://windowtintatlas.com/tennessee/clarksville/,https://windowtintatlas.com/stats/
+205,Clovis,CA,California,9,https://windowtintatlas.com/california/clovis/,https://windowtintatlas.com/stats/
+206,Columbia,MO,Missouri,9,https://windowtintatlas.com/missouri/columbia/,https://windowtintatlas.com/stats/
+207,Concord,CA,California,9,https://windowtintatlas.com/california/concord/,https://windowtintatlas.com/stats/
+208,Davie,FL,Florida,9,https://windowtintatlas.com/florida/davie/,https://windowtintatlas.com/stats/
+209,Decatur,GA,Georgia,9,https://windowtintatlas.com/georgia/decatur/,https://windowtintatlas.com/stats/
+210,Detroit,MI,Michigan,9,https://windowtintatlas.com/michigan/detroit/,https://windowtintatlas.com/stats/
+211,Farmington,NM,New Mexico,9,https://windowtintatlas.com/new-mexico/farmington/,https://windowtintatlas.com/stats/
+212,Florence,SC,South Carolina,9,https://windowtintatlas.com/south-carolina/florence/,https://windowtintatlas.com/stats/
+213,Frederick,MD,Maryland,9,https://windowtintatlas.com/maryland/frederick/,https://windowtintatlas.com/stats/
+214,Frisco,TX,Texas,9,https://windowtintatlas.com/texas/frisco/,https://windowtintatlas.com/stats/
+215,Gainesville,GA,Georgia,9,https://windowtintatlas.com/georgia/gainesville/,https://windowtintatlas.com/stats/
+216,Garden City,ID,Idaho,9,https://windowtintatlas.com/idaho/garden-city/,https://windowtintatlas.com/stats/
+217,Greenville,NC,North Carolina,9,https://windowtintatlas.com/north-carolina/greenville/,https://windowtintatlas.com/stats/
+218,Hampton,VA,Virginia,9,https://windowtintatlas.com/virginia/hampton/,https://windowtintatlas.com/stats/
+219,Hesperia,CA,California,9,https://windowtintatlas.com/california/hesperia/,https://windowtintatlas.com/stats/
+220,Jacksonville,NC,North Carolina,9,https://windowtintatlas.com/north-carolina/jacksonville/,https://windowtintatlas.com/stats/
+221,Joplin,MO,Missouri,9,https://windowtintatlas.com/missouri/joplin/,https://windowtintatlas.com/stats/
+222,Kennewick,WA,Washington,9,https://windowtintatlas.com/washington/kennewick/,https://windowtintatlas.com/stats/
+223,Medford,OR,Oregon,9,https://windowtintatlas.com/oregon/medford/,https://windowtintatlas.com/stats/
+224,Metairie,LA,Louisiana,9,https://windowtintatlas.com/louisiana/metairie/,https://windowtintatlas.com/stats/
+225,New Braunfels,TX,Texas,9,https://windowtintatlas.com/texas/new-braunfels/,https://windowtintatlas.com/stats/
+226,North Hollywood,CA,California,9,https://windowtintatlas.com/california/north-hollywood/,https://windowtintatlas.com/stats/
+227,Panama City,FL,Florida,9,https://windowtintatlas.com/florida/panama-city/,https://windowtintatlas.com/stats/
+228,Roswell,GA,Georgia,9,https://windowtintatlas.com/georgia/roswell/,https://windowtintatlas.com/stats/
+229,Salinas,CA,California,9,https://windowtintatlas.com/california/salinas/,https://windowtintatlas.com/stats/
+230,San Leandro,CA,California,9,https://windowtintatlas.com/california/san-leandro/,https://windowtintatlas.com/stats/
+231,Santa Clarita,CA,California,9,https://windowtintatlas.com/california/santa-clarita/,https://windowtintatlas.com/stats/
+232,Santa Fe,NM,New Mexico,9,https://windowtintatlas.com/new-mexico/santa-fe/,https://windowtintatlas.com/stats/
+233,Santa Maria,CA,California,9,https://windowtintatlas.com/california/santa-maria/,https://windowtintatlas.com/stats/
+234,Sioux Falls,SD,South Dakota,9,https://windowtintatlas.com/south-dakota/sioux-falls/,https://windowtintatlas.com/stats/
+235,Springfield,IL,Illinois,9,https://windowtintatlas.com/illinois/springfield/,https://windowtintatlas.com/stats/
+236,Vista,CA,California,9,https://windowtintatlas.com/california/vista/,https://windowtintatlas.com/stats/
+237,West Jordan,UT,Utah,9,https://windowtintatlas.com/utah/west-jordan/,https://windowtintatlas.com/stats/
+238,Whittier,CA,California,9,https://windowtintatlas.com/california/whittier/,https://windowtintatlas.com/stats/
+239,Winter Park,FL,Florida,9,https://windowtintatlas.com/florida/winter-park/,https://windowtintatlas.com/stats/
+240,Anderson,SC,South Carolina,8,https://windowtintatlas.com/south-carolina/anderson/,https://windowtintatlas.com/stats/
+241,Athens,GA,Georgia,8,https://windowtintatlas.com/georgia/athens/,https://windowtintatlas.com/stats/
+242,Chico,CA,California,8,https://windowtintatlas.com/california/chico/,https://windowtintatlas.com/stats/
+243,Commerce City,CO,Colorado,8,https://windowtintatlas.com/colorado/commerce-city/,https://windowtintatlas.com/stats/
+244,Conroe,TX,Texas,8,https://windowtintatlas.com/texas/conroe/,https://windowtintatlas.com/stats/
+245,Cypress,TX,Texas,8,https://windowtintatlas.com/texas/cypress/,https://windowtintatlas.com/stats/
+246,Daytona Beach,FL,Florida,8,https://windowtintatlas.com/florida/daytona-beach/,https://windowtintatlas.com/stats/
+247,Duluth,GA,Georgia,8,https://windowtintatlas.com/georgia/duluth/,https://windowtintatlas.com/stats/
+248,Durham,NC,North Carolina,8,https://windowtintatlas.com/north-carolina/durham/,https://windowtintatlas.com/stats/
+249,Elgin,IL,Illinois,8,https://windowtintatlas.com/illinois/elgin/,https://windowtintatlas.com/stats/
+250,Elizabeth,NJ,New Jersey,8,https://windowtintatlas.com/new-jersey/elizabeth/,https://windowtintatlas.com/stats/

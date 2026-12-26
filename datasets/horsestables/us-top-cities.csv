@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Ocala,FL,Florida,119,https://horsestablesatlas.com/florida/ocala/,https://horsestablesatlas.com/stats/
+2,Wellington,FL,Florida,101,https://horsestablesatlas.com/florida/wellington/,https://horsestablesatlas.com/stats/
+3,Aiken,SC,South Carolina,79,https://horsestablesatlas.com/south-carolina/aiken/,https://horsestablesatlas.com/stats/
+4,Lexington,KY,Kentucky,69,https://horsestablesatlas.com/kentucky/lexington/,https://horsestablesatlas.com/stats/
+5,Tucson,AZ,Arizona,68,https://horsestablesatlas.com/arizona/tucson/,https://horsestablesatlas.com/stats/
+6,Scottsdale,AZ,Arizona,65,https://horsestablesatlas.com/arizona/scottsdale/,https://horsestablesatlas.com/stats/
+7,Loxahatchee,FL,Florida,59,https://horsestablesatlas.com/florida/loxahatchee/,https://horsestablesatlas.com/stats/
+8,Southwest Ranches,FL,Florida,45,https://horsestablesatlas.com/florida/southwest-ranches/,https://horsestablesatlas.com/stats/
+9,Los Angeles,CA,California,42,https://horsestablesatlas.com/california/los-angeles/,https://horsestablesatlas.com/stats/
+10,Temecula,CA,California,40,https://horsestablesatlas.com/california/temecula/,https://horsestablesatlas.com/stats/
+11,Canton,GA,Georgia,38,https://horsestablesatlas.com/georgia/canton/,https://horsestablesatlas.com/stats/
+12,Morriston,FL,Florida,37,https://horsestablesatlas.com/florida/morriston/,https://horsestablesatlas.com/stats/
+13,Bend,OR,Oregon,36,https://horsestablesatlas.com/oregon/bend/,https://horsestablesatlas.com/stats/
+14,Petaluma,CA,California,36,https://horsestablesatlas.com/california/petaluma/,https://horsestablesatlas.com/stats/
+15,Las Vegas,NV,Nevada,35,https://horsestablesatlas.com/nevada/las-vegas/,https://horsestablesatlas.com/stats/
+16,San Diego,CA,California,35,https://horsestablesatlas.com/california/san-diego/,https://horsestablesatlas.com/stats/
+17,Fort Collins,CO,Colorado,34,https://horsestablesatlas.com/colorado/fort-collins/,https://horsestablesatlas.com/stats/
+18,Reddick,FL,Florida,34,https://horsestablesatlas.com/florida/reddick/,https://horsestablesatlas.com/stats/
+19,San Juan Capistrano,CA,California,34,https://horsestablesatlas.com/california/san-juan-capistrano/,https://horsestablesatlas.com/stats/
+20,Cave Creek,AZ,Arizona,33,https://horsestablesatlas.com/arizona/cave-creek/,https://horsestablesatlas.com/stats/
+21,Phoenix,AZ,Arizona,33,https://horsestablesatlas.com/arizona/phoenix/,https://horsestablesatlas.com/stats/
+22,Weatherford,TX,Texas,33,https://horsestablesatlas.com/texas/weatherford/,https://horsestablesatlas.com/stats/
+23,Austin,TX,Texas,32,https://horsestablesatlas.com/texas/austin/,https://horsestablesatlas.com/stats/
+24,Williston,FL,Florida,32,https://horsestablesatlas.com/florida/williston/,https://horsestablesatlas.com/stats/
+25,Magnolia,TX,Texas,31,https://horsestablesatlas.com/texas/magnolia/,https://horsestablesatlas.com/stats/
+26,Snohomish,WA,Washington,31,https://horsestablesatlas.com/washington/snohomish/,https://horsestablesatlas.com/stats/
+27,Paris,KY,Kentucky,30,https://horsestablesatlas.com/kentucky/paris/,https://horsestablesatlas.com/stats/
+28,Pilot Point,TX,Texas,30,https://horsestablesatlas.com/texas/pilot-point/,https://horsestablesatlas.com/stats/
+29,Santa Rosa,CA,California,30,https://horsestablesatlas.com/california/santa-rosa/,https://horsestablesatlas.com/stats/
+30,Davie,FL,Florida,29,https://horsestablesatlas.com/florida/davie/,https://horsestablesatlas.com/stats/
+31,Moorpark,CA,California,29,https://horsestablesatlas.com/california/moorpark/,https://horsestablesatlas.com/stats/
+32,Norco,CA,California,29,https://horsestablesatlas.com/california/norco/,https://horsestablesatlas.com/stats/
+33,Palm City,FL,Florida,29,https://horsestablesatlas.com/florida/palm-city/,https://horsestablesatlas.com/stats/
+34,Versailles,KY,Kentucky,29,https://horsestablesatlas.com/kentucky/versailles/,https://horsestablesatlas.com/stats/
+35,Miami,FL,Florida,28,https://horsestablesatlas.com/florida/miami/,https://horsestablesatlas.com/stats/
+36,Parker,CO,Colorado,28,https://horsestablesatlas.com/colorado/parker/,https://horsestablesatlas.com/stats/
+37,Santa Clarita,CA,California,28,https://horsestablesatlas.com/california/santa-clarita/,https://horsestablesatlas.com/stats/
+38,Alpharetta,GA,Georgia,27,https://horsestablesatlas.com/georgia/alpharetta/,https://horsestablesatlas.com/stats/
+39,Aubrey,TX,Texas,27,https://horsestablesatlas.com/texas/aubrey/,https://horsestablesatlas.com/stats/
+40,Conroe,TX,Texas,27,https://horsestablesatlas.com/texas/conroe/,https://horsestablesatlas.com/stats/
+41,Longmont,CO,Colorado,27,https://horsestablesatlas.com/colorado/longmont/,https://horsestablesatlas.com/stats/
+42,Virginia Beach,VA,Virginia,27,https://horsestablesatlas.com/virginia/virginia-beach/,https://horsestablesatlas.com/stats/
+43,Georgetown,KY,Kentucky,26,https://horsestablesatlas.com/kentucky/georgetown/,https://horsestablesatlas.com/stats/
+44,Waxhaw,NC,North Carolina,26,https://horsestablesatlas.com/north-carolina/waxhaw/,https://horsestablesatlas.com/stats/
+45,Leesburg,VA,Virginia,24,https://horsestablesatlas.com/virginia/leesburg/,https://horsestablesatlas.com/stats/
+46,Odessa,FL,Florida,24,https://horsestablesatlas.com/florida/odessa/,https://horsestablesatlas.com/stats/
+47,Olympia,WA,Washington,24,https://horsestablesatlas.com/washington/olympia/,https://horsestablesatlas.com/stats/
+48,Middleburg,VA,Virginia,23,https://horsestablesatlas.com/virginia/middleburg/,https://horsestablesatlas.com/stats/
+49,San Antonio,TX,Texas,23,https://horsestablesatlas.com/texas/san-antonio/,https://horsestablesatlas.com/stats/
+50,Colorado Springs,CO,Colorado,22,https://horsestablesatlas.com/colorado/colorado-springs/,https://horsestablesatlas.com/stats/
+51,Folsom,LA,Louisiana,22,https://horsestablesatlas.com/louisiana/folsom/,https://horsestablesatlas.com/stats/
+52,Pinellas Park,FL,Florida,22,https://horsestablesatlas.com/florida/pinellas-park/,https://horsestablesatlas.com/stats/
+53,Redmond,WA,Washington,22,https://horsestablesatlas.com/washington/redmond/,https://horsestablesatlas.com/stats/
+54,Argyle,TX,Texas,21,https://horsestablesatlas.com/texas/argyle/,https://horsestablesatlas.com/stats/
+55,Arlington,WA,Washington,21,https://horsestablesatlas.com/washington/arlington/,https://horsestablesatlas.com/stats/
+56,Brentwood,CA,California,21,https://horsestablesatlas.com/california/brentwood/,https://horsestablesatlas.com/stats/
+57,Brooksville,FL,Florida,21,https://horsestablesatlas.com/florida/brooksville/,https://horsestablesatlas.com/stats/
+58,Eugene,OR,Oregon,21,https://horsestablesatlas.com/oregon/eugene/,https://horsestablesatlas.com/stats/
+59,Franklin,TN,Tennessee,21,https://horsestablesatlas.com/tennessee/franklin/,https://horsestablesatlas.com/stats/
+60,Shelbyville,KY,Kentucky,21,https://horsestablesatlas.com/kentucky/shelbyville/,https://horsestablesatlas.com/stats/
+61,Woodinville,WA,Washington,21,https://horsestablesatlas.com/washington/woodinville/,https://horsestablesatlas.com/stats/
+62,Gilroy,CA,California,20,https://horsestablesatlas.com/california/gilroy/,https://horsestablesatlas.com/stats/
+63,Livermore,CA,California,20,https://horsestablesatlas.com/california/livermore/,https://horsestablesatlas.com/stats/
+64,Loveland,CO,Colorado,20,https://horsestablesatlas.com/colorado/loveland/,https://horsestablesatlas.com/stats/
+65,Medina,OH,Ohio,20,https://horsestablesatlas.com/ohio/medina/,https://horsestablesatlas.com/stats/
+66,Rancho Santa Fe,CA,California,20,https://horsestablesatlas.com/california/rancho-santa-fe/,https://horsestablesatlas.com/stats/
+67,Suffolk,VA,Virginia,20,https://horsestablesatlas.com/virginia/suffolk/,https://horsestablesatlas.com/stats/
+68,Camden,SC,South Carolina,19,https://horsestablesatlas.com/south-carolina/camden/,https://horsestablesatlas.com/stats/
+69,Colts Neck,NJ,New Jersey,19,https://horsestablesatlas.com/new-jersey/colts-neck/,https://horsestablesatlas.com/stats/
+70,Cypress,TX,Texas,19,https://horsestablesatlas.com/texas/cypress/,https://horsestablesatlas.com/stats/
+71,Littleton,CO,Colorado,19,https://horsestablesatlas.com/colorado/littleton/,https://horsestablesatlas.com/stats/
+72,Naples,FL,Florida,19,https://horsestablesatlas.com/florida/naples/,https://horsestablesatlas.com/stats/
+73,Newberg,OR,Oregon,19,https://horsestablesatlas.com/oregon/newberg/,https://horsestablesatlas.com/stats/
+74,Oregon City,OR,Oregon,19,https://horsestablesatlas.com/oregon/oregon-city/,https://horsestablesatlas.com/stats/
+75,Ridgefield,WA,Washington,19,https://horsestablesatlas.com/washington/ridgefield/,https://horsestablesatlas.com/stats/
+76,Stephenville,TX,Texas,19,https://horsestablesatlas.com/texas/stephenville/,https://horsestablesatlas.com/stats/
+77,Bakersfield,CA,California,18,https://horsestablesatlas.com/california/bakersfield/,https://horsestablesatlas.com/stats/
+78,Castro Valley,CA,California,18,https://horsestablesatlas.com/california/castro-valley/,https://horsestablesatlas.com/stats/
+79,Edmond,OK,Oklahoma,18,https://horsestablesatlas.com/oklahoma/edmond/,https://horsestablesatlas.com/stats/
+80,Enumclaw,WA,Washington,18,https://horsestablesatlas.com/washington/enumclaw/,https://horsestablesatlas.com/stats/
+81,Fort Worth,TX,Texas,18,https://horsestablesatlas.com/texas/fort-worth/,https://horsestablesatlas.com/stats/
+82,Lakeside,CA,California,18,https://horsestablesatlas.com/california/lakeside/,https://horsestablesatlas.com/stats/
+83,North Salem,NY,New York,18,https://horsestablesatlas.com/new-york/north-salem/,https://horsestablesatlas.com/stats/
+84,Powhatan,VA,Virginia,18,https://horsestablesatlas.com/virginia/powhatan/,https://horsestablesatlas.com/stats/
+85,San Marcos,CA,California,18,https://horsestablesatlas.com/california/san-marcos/,https://horsestablesatlas.com/stats/
+86,Chesapeake,VA,Virginia,17,https://horsestablesatlas.com/virginia/chesapeake/,https://horsestablesatlas.com/stats/
+87,Citra,FL,Florida,17,https://horsestablesatlas.com/florida/citra/,https://horsestablesatlas.com/stats/
+88,Columbus,NC,North Carolina,17,https://horsestablesatlas.com/north-carolina/columbus/,https://horsestablesatlas.com/stats/
+89,Cumming,GA,Georgia,17,https://horsestablesatlas.com/georgia/cumming/,https://horsestablesatlas.com/stats/
+90,Escondido,CA,California,17,https://horsestablesatlas.com/california/escondido/,https://horsestablesatlas.com/stats/
+91,Fredericksburg,VA,Virginia,17,https://horsestablesatlas.com/virginia/fredericksburg/,https://horsestablesatlas.com/stats/
+92,Houston,TX,Texas,17,https://horsestablesatlas.com/texas/houston/,https://horsestablesatlas.com/stats/
+93,Jacksonville,FL,Florida,17,https://horsestablesatlas.com/florida/jacksonville/,https://horsestablesatlas.com/stats/
+94,Jupiter,FL,Florida,17,https://horsestablesatlas.com/florida/jupiter/,https://horsestablesatlas.com/stats/
+95,Murrieta,CA,California,17,https://horsestablesatlas.com/california/murrieta/,https://horsestablesatlas.com/stats/
+96,Nokesville,VA,Virginia,17,https://horsestablesatlas.com/virginia/nokesville/,https://horsestablesatlas.com/stats/
+97,Oklahoma City,OK,Oklahoma,17,https://horsestablesatlas.com/oklahoma/oklahoma-city/,https://horsestablesatlas.com/stats/
+98,Pleasanton,CA,California,17,https://horsestablesatlas.com/california/pleasanton/,https://horsestablesatlas.com/stats/
+99,Poolesville,MD,Maryland,17,https://horsestablesatlas.com/maryland/poolesville/,https://horsestablesatlas.com/stats/
+100,Poway,CA,California,17,https://horsestablesatlas.com/california/poway/,https://horsestablesatlas.com/stats/
+101,Salem,OR,Oregon,17,https://horsestablesatlas.com/oregon/salem/,https://horsestablesatlas.com/stats/
+102,Santa Ynez,CA,California,17,https://horsestablesatlas.com/california/santa-ynez/,https://horsestablesatlas.com/stats/
+103,Whitesboro,TX,Texas,17,https://horsestablesatlas.com/texas/whitesboro/,https://horsestablesatlas.com/stats/
+104,Wilton,CA,California,17,https://horsestablesatlas.com/california/wilton/,https://horsestablesatlas.com/stats/
+105,Albuquerque,NM,New Mexico,16,https://horsestablesatlas.com/new-mexico/albuquerque/,https://horsestablesatlas.com/stats/
+106,Aldie,VA,Virginia,16,https://horsestablesatlas.com/virginia/aldie/,https://horsestablesatlas.com/stats/
+107,Ball Ground,GA,Georgia,16,https://horsestablesatlas.com/georgia/ball-ground/,https://horsestablesatlas.com/stats/
+108,Boerne,TX,Texas,16,https://horsestablesatlas.com/texas/boerne/,https://horsestablesatlas.com/stats/
+109,Bryan,TX,Texas,16,https://horsestablesatlas.com/texas/bryan/,https://horsestablesatlas.com/stats/
+110,Dade City,FL,Florida,16,https://horsestablesatlas.com/florida/dade-city/,https://horsestablesatlas.com/stats/
+111,Kansas City,MO,Missouri,16,https://horsestablesatlas.com/missouri/kansas-city/,https://horsestablesatlas.com/stats/
+112,Mooresville,NC,North Carolina,16,https://horsestablesatlas.com/north-carolina/mooresville/,https://horsestablesatlas.com/stats/
+113,North Fort Myers,FL,Florida,16,https://horsestablesatlas.com/florida/north-fort-myers/,https://horsestablesatlas.com/stats/
+114,Plant City,FL,Florida,16,https://horsestablesatlas.com/florida/plant-city/,https://horsestablesatlas.com/stats/
+115,Portola Valley,CA,California,16,https://horsestablesatlas.com/california/portola-valley/,https://horsestablesatlas.com/stats/
+116,Powder Springs,GA,Georgia,16,https://horsestablesatlas.com/georgia/powder-springs/,https://horsestablesatlas.com/stats/
+117,Ramona,CA,California,16,https://horsestablesatlas.com/california/ramona/,https://horsestablesatlas.com/stats/
+118,Tomball,TX,Texas,16,https://horsestablesatlas.com/texas/tomball/,https://horsestablesatlas.com/stats/
+119,Vacaville,CA,California,16,https://horsestablesatlas.com/california/vacaville/,https://horsestablesatlas.com/stats/
+120,Vero Beach,FL,Florida,16,https://horsestablesatlas.com/florida/vero-beach/,https://horsestablesatlas.com/stats/
+121,Watsonville,CA,California,16,https://horsestablesatlas.com/california/watsonville/,https://horsestablesatlas.com/stats/
+122,Woodstock,IL,Illinois,16,https://horsestablesatlas.com/illinois/woodstock/,https://horsestablesatlas.com/stats/
+123,Billings,MT,Montana,15,https://horsestablesatlas.com/montana/billings/,https://horsestablesatlas.com/stats/
+124,Georgetown,TX,Texas,15,https://horsestablesatlas.com/texas/georgetown/,https://horsestablesatlas.com/stats/
+125,Johnstown,OH,Ohio,15,https://horsestablesatlas.com/ohio/johnstown/,https://horsestablesatlas.com/stats/
+126,Maple Park,IL,Illinois,15,https://horsestablesatlas.com/illinois/maple-park/,https://horsestablesatlas.com/stats/
+127,Marengo,IL,Illinois,15,https://horsestablesatlas.com/illinois/marengo/,https://horsestablesatlas.com/stats/
+128,Monroe,NC,North Carolina,15,https://horsestablesatlas.com/north-carolina/monroe/,https://horsestablesatlas.com/stats/
+129,Mt Airy,MD,Maryland,15,https://horsestablesatlas.com/maryland/mt-airy/,https://horsestablesatlas.com/stats/
+130,Murfreesboro,TN,Tennessee,15,https://horsestablesatlas.com/tennessee/murfreesboro/,https://horsestablesatlas.com/stats/
+131,Newnan,GA,Georgia,15,https://horsestablesatlas.com/georgia/newnan/,https://horsestablesatlas.com/stats/
+132,Orlando,FL,Florida,15,https://horsestablesatlas.com/florida/orlando/,https://horsestablesatlas.com/stats/
+133,Reno,NV,Nevada,15,https://horsestablesatlas.com/nevada/reno/,https://horsestablesatlas.com/stats/
+134,Spokane,WA,Washington,15,https://horsestablesatlas.com/washington/spokane/,https://horsestablesatlas.com/stats/
+135,St Augustine,FL,Florida,15,https://horsestablesatlas.com/florida/st-augustine/,https://horsestablesatlas.com/stats/
+136,Sylmar,CA,California,15,https://horsestablesatlas.com/california/sylmar/,https://horsestablesatlas.com/stats/
+137,Anderson,SC,South Carolina,14,https://horsestablesatlas.com/south-carolina/anderson/,https://horsestablesatlas.com/stats/
+138,Arvada,CO,Colorado,14,https://horsestablesatlas.com/colorado/arvada/,https://horsestablesatlas.com/stats/
+139,Bedminster,NJ,New Jersey,14,https://horsestablesatlas.com/new-jersey/bedminster/,https://horsestablesatlas.com/stats/
+140,Berryville,VA,Virginia,14,https://horsestablesatlas.com/virginia/berryville/,https://horsestablesatlas.com/stats/
+141,Brewster,NY,New York,14,https://horsestablesatlas.com/new-york/brewster/,https://horsestablesatlas.com/stats/
+142,Chagrin Falls,OH,Ohio,14,https://horsestablesatlas.com/ohio/chagrin-falls/,https://horsestablesatlas.com/stats/
+143,Chino Hills,CA,California,14,https://horsestablesatlas.com/california/chino-hills/,https://horsestablesatlas.com/stats/
+144,Clovis,CA,California,14,https://horsestablesatlas.com/california/clovis/,https://horsestablesatlas.com/stats/
+145,Corvallis,OR,Oregon,14,https://horsestablesatlas.com/oregon/corvallis/,https://horsestablesatlas.com/stats/
+146,Delray Beach,FL,Florida,14,https://horsestablesatlas.com/florida/delray-beach/,https://horsestablesatlas.com/stats/
+147,Guthrie,OK,Oklahoma,14,https://horsestablesatlas.com/oklahoma/guthrie/,https://horsestablesatlas.com/stats/
+148,Marshall,VA,Virginia,14,https://horsestablesatlas.com/virginia/marshall/,https://horsestablesatlas.com/stats/
+149,Milton,GA,Georgia,14,https://horsestablesatlas.com/georgia/milton/,https://horsestablesatlas.com/stats/
+150,Monroe,WA,Washington,14,https://horsestablesatlas.com/washington/monroe/,https://horsestablesatlas.com/stats/
+151,Myakka City,FL,Florida,14,https://horsestablesatlas.com/florida/myakka-city/,https://horsestablesatlas.com/stats/
+152,Oxford,MI,Michigan,14,https://horsestablesatlas.com/michigan/oxford/,https://horsestablesatlas.com/stats/
+153,Pittstown,NJ,New Jersey,14,https://horsestablesatlas.com/new-jersey/pittstown/,https://horsestablesatlas.com/stats/
+154,Port Orchard,WA,Washington,14,https://horsestablesatlas.com/washington/port-orchard/,https://horsestablesatlas.com/stats/
+155,Raleigh,NC,North Carolina,14,https://horsestablesatlas.com/north-carolina/raleigh/,https://horsestablesatlas.com/stats/
+156,San Luis Obispo,CA,California,14,https://horsestablesatlas.com/california/san-luis-obispo/,https://horsestablesatlas.com/stats/
+157,Sarasota,FL,Florida,14,https://horsestablesatlas.com/florida/sarasota/,https://horsestablesatlas.com/stats/
+158,Shelbyville,TN,Tennessee,14,https://horsestablesatlas.com/tennessee/shelbyville/,https://horsestablesatlas.com/stats/
+159,Stillwater,MN,Minnesota,14,https://horsestablesatlas.com/minnesota/stillwater/,https://horsestablesatlas.com/stats/
+160,Tallahassee,FL,Florida,14,https://horsestablesatlas.com/florida/tallahassee/,https://horsestablesatlas.com/stats/
+161,Warrenton,VA,Virginia,14,https://horsestablesatlas.com/virginia/warrenton/,https://horsestablesatlas.com/stats/
+162,Woodside,CA,California,14,https://horsestablesatlas.com/california/woodside/,https://horsestablesatlas.com/stats/
+163,Amarillo,TX,Texas,13,https://horsestablesatlas.com/texas/amarillo/,https://horsestablesatlas.com/stats/
+164,Charlottesville,VA,Virginia,13,https://horsestablesatlas.com/virginia/charlottesville/,https://horsestablesatlas.com/stats/
+165,Chico,CA,California,13,https://horsestablesatlas.com/california/chico/,https://horsestablesatlas.com/stats/
+166,Clermont,FL,Florida,13,https://horsestablesatlas.com/florida/clermont/,https://horsestablesatlas.com/stats/
+167,Coatesville,PA,Pennsylvania,13,https://horsestablesatlas.com/pennsylvania/coatesville/,https://horsestablesatlas.com/stats/
+168,Concord,NC,North Carolina,13,https://horsestablesatlas.com/north-carolina/concord/,https://horsestablesatlas.com/stats/
+169,Elkton,MD,Maryland,13,https://horsestablesatlas.com/maryland/elkton/,https://horsestablesatlas.com/stats/
+170,Fallbrook,CA,California,13,https://horsestablesatlas.com/california/fallbrook/,https://horsestablesatlas.com/stats/
+171,Fort Edward,NY,New York,13,https://horsestablesatlas.com/new-york/fort-edward/,https://horsestablesatlas.com/stats/
+172,Fort Myers,FL,Florida,13,https://horsestablesatlas.com/florida/fort-myers/,https://horsestablesatlas.com/stats/
+173,Gilbert,AZ,Arizona,13,https://horsestablesatlas.com/arizona/gilbert/,https://horsestablesatlas.com/stats/
+174,Helena,MT,Montana,13,https://horsestablesatlas.com/montana/helena/,https://horsestablesatlas.com/stats/
+175,Hugo,MN,Minnesota,13,https://horsestablesatlas.com/minnesota/hugo/,https://horsestablesatlas.com/stats/
+176,Knoxville,TN,Tennessee,13,https://horsestablesatlas.com/tennessee/knoxville/,https://horsestablesatlas.com/stats/
+177,Medford,OR,Oregon,13,https://horsestablesatlas.com/oregon/medford/,https://horsestablesatlas.com/stats/
+178,Mocksville,NC,North Carolina,13,https://horsestablesatlas.com/north-carolina/mocksville/,https://horsestablesatlas.com/stats/
+179,Purcellville,VA,Virginia,13,https://horsestablesatlas.com/virginia/purcellville/,https://horsestablesatlas.com/stats/
+180,Ringoes,NJ,New Jersey,13,https://horsestablesatlas.com/new-jersey/ringoes/,https://horsestablesatlas.com/stats/
+181,Sherwood,OR,Oregon,13,https://horsestablesatlas.com/oregon/sherwood/,https://horsestablesatlas.com/stats/
+182,Sunbury,OH,Ohio,13,https://horsestablesatlas.com/ohio/sunbury/,https://horsestablesatlas.com/stats/
+183,The Plains,VA,Virginia,13,https://horsestablesatlas.com/virginia/the-plains/,https://horsestablesatlas.com/stats/
+184,Woodstock,GA,Georgia,13,https://horsestablesatlas.com/georgia/woodstock/,https://horsestablesatlas.com/stats/
+185,Anthony,NM,New Mexico,12,https://horsestablesatlas.com/new-mexico/anthony/,https://horsestablesatlas.com/stats/
+186,Apex,NC,North Carolina,12,https://horsestablesatlas.com/north-carolina/apex/,https://horsestablesatlas.com/stats/
+187,Auburn,WA,Washington,12,https://horsestablesatlas.com/washington/auburn/,https://horsestablesatlas.com/stats/
+188,Batavia,OH,Ohio,12,https://horsestablesatlas.com/ohio/batavia/,https://horsestablesatlas.com/stats/
+189,Bradenton,FL,Florida,12,https://horsestablesatlas.com/florida/bradenton/,https://horsestablesatlas.com/stats/
+190,Brighton,CO,Colorado,12,https://horsestablesatlas.com/colorado/brighton/,https://horsestablesatlas.com/stats/
+191,Burleson,TX,Texas,12,https://horsestablesatlas.com/texas/burleson/,https://horsestablesatlas.com/stats/
+192,Carlisle,PA,Pennsylvania,12,https://horsestablesatlas.com/pennsylvania/carlisle/,https://horsestablesatlas.com/stats/
+193,Cartersville,GA,Georgia,12,https://horsestablesatlas.com/georgia/cartersville/,https://horsestablesatlas.com/stats/
+194,Chesterfield,VA,Virginia,12,https://horsestablesatlas.com/virginia/chesterfield/,https://horsestablesatlas.com/stats/
+195,Covington,GA,Georgia,12,https://horsestablesatlas.com/georgia/covington/,https://horsestablesatlas.com/stats/
+196,Dillsburg,PA,Pennsylvania,12,https://horsestablesatlas.com/pennsylvania/dillsburg/,https://horsestablesatlas.com/stats/
+197,El Paso,TX,Texas,12,https://horsestablesatlas.com/texas/el-paso/,https://horsestablesatlas.com/stats/
+198,Elizabeth,CO,Colorado,12,https://horsestablesatlas.com/colorado/elizabeth/,https://horsestablesatlas.com/stats/
+199,Franktown,CO,Colorado,12,https://horsestablesatlas.com/colorado/franktown/,https://horsestablesatlas.com/stats/
+200,Gainesville,FL,Florida,12,https://horsestablesatlas.com/florida/gainesville/,https://horsestablesatlas.com/stats/
+201,Grass Valley,CA,California,12,https://horsestablesatlas.com/california/grass-valley/,https://horsestablesatlas.com/stats/
+202,Hampshire,IL,Illinois,12,https://horsestablesatlas.com/illinois/hampshire/,https://horsestablesatlas.com/stats/
+203,Hillsboro,OR,Oregon,12,https://horsestablesatlas.com/oregon/hillsboro/,https://horsestablesatlas.com/stats/
+204,Indianapolis,IN,Indiana,12,https://horsestablesatlas.com/indiana/indianapolis/,https://horsestablesatlas.com/stats/
+205,Lake Worth Beach,FL,Florida,12,https://horsestablesatlas.com/florida/lake-worth-beach/,https://horsestablesatlas.com/stats/
+206,Long Valley,NJ,New Jersey,12,https://horsestablesatlas.com/new-jersey/long-valley/,https://horsestablesatlas.com/stats/
+207,Louisville,KY,Kentucky,12,https://horsestablesatlas.com/kentucky/louisville/,https://horsestablesatlas.com/stats/
+208,Loxahatchee Groves,FL,Florida,12,https://horsestablesatlas.com/florida/loxahatchee-groves/,https://horsestablesatlas.com/stats/
+209,Malibu,CA,California,12,https://horsestablesatlas.com/california/malibu/,https://horsestablesatlas.com/stats/
+210,Mesa,AZ,Arizona,12,https://horsestablesatlas.com/arizona/mesa/,https://horsestablesatlas.com/stats/
+211,Milton,FL,Florida,12,https://horsestablesatlas.com/florida/milton/,https://horsestablesatlas.com/stats/
+212,New Smyrna Beach,FL,Florida,12,https://horsestablesatlas.com/florida/new-smyrna-beach/,https://horsestablesatlas.com/stats/
+213,Omaha,NE,Nebraska,12,https://horsestablesatlas.com/nebraska/omaha/,https://horsestablesatlas.com/stats/
+214,Princeton,TX,Texas,12,https://horsestablesatlas.com/texas/princeton/,https://horsestablesatlas.com/stats/
+215,Quakertown,PA,Pennsylvania,12,https://horsestablesatlas.com/pennsylvania/quakertown/,https://horsestablesatlas.com/stats/
+216,Raeford,NC,North Carolina,12,https://horsestablesatlas.com/north-carolina/raeford/,https://horsestablesatlas.com/stats/
+217,Riverside,CA,California,12,https://horsestablesatlas.com/california/riverside/,https://horsestablesatlas.com/stats/
+218,Sanford,NC,North Carolina,12,https://horsestablesatlas.com/north-carolina/sanford/,https://horsestablesatlas.com/stats/
+219,Sheridan,IN,Indiana,12,https://horsestablesatlas.com/indiana/sheridan/,https://horsestablesatlas.com/stats/
+220,Simpsonville,KY,Kentucky,12,https://horsestablesatlas.com/kentucky/simpsonville/,https://horsestablesatlas.com/stats/
+221,Tyler,TX,Texas,12,https://horsestablesatlas.com/texas/tyler/,https://horsestablesatlas.com/stats/
+222,Upper Marlboro,MD,Maryland,12,https://horsestablesatlas.com/maryland/upper-marlboro/,https://horsestablesatlas.com/stats/
+223,Valley Center,CA,California,12,https://horsestablesatlas.com/california/valley-center/,https://horsestablesatlas.com/stats/
+224,Woodland,CA,California,12,https://horsestablesatlas.com/california/woodland/,https://horsestablesatlas.com/stats/
+225,Aurora,OR,Oregon,11,https://horsestablesatlas.com/oregon/aurora/,https://horsestablesatlas.com/stats/
+226,Bozeman,MT,Montana,11,https://horsestablesatlas.com/montana/bozeman/,https://horsestablesatlas.com/stats/
+227,Chapel Hill,NC,North Carolina,11,https://horsestablesatlas.com/north-carolina/chapel-hill/,https://horsestablesatlas.com/stats/
+228,Chardon,OH,Ohio,11,https://horsestablesatlas.com/ohio/chardon/,https://horsestablesatlas.com/stats/
+229,Chester Springs,PA,Pennsylvania,11,https://horsestablesatlas.com/pennsylvania/chester-springs/,https://horsestablesatlas.com/stats/
+230,Cincinnati,OH,Ohio,11,https://horsestablesatlas.com/ohio/cincinnati/,https://horsestablesatlas.com/stats/
+231,Clover,SC,South Carolina,11,https://horsestablesatlas.com/south-carolina/clover/,https://horsestablesatlas.com/stats/
+232,Cochranville,PA,Pennsylvania,11,https://horsestablesatlas.com/pennsylvania/cochranville/,https://horsestablesatlas.com/stats/
+233,Cocoa,FL,Florida,11,https://horsestablesatlas.com/florida/cocoa/,https://horsestablesatlas.com/stats/
+234,College Station,TX,Texas,11,https://horsestablesatlas.com/texas/college-station/,https://horsestablesatlas.com/stats/
+235,Columbia,MO,Missouri,11,https://horsestablesatlas.com/missouri/columbia/,https://horsestablesatlas.com/stats/
+236,Dallas,TX,Texas,11,https://horsestablesatlas.com/texas/dallas/,https://horsestablesatlas.com/stats/
+237,Encinitas,CA,California,11,https://horsestablesatlas.com/california/encinitas/,https://horsestablesatlas.com/stats/
+238,Evansville,IN,Indiana,11,https://horsestablesatlas.com/indiana/evansville/,https://horsestablesatlas.com/stats/
+239,Frederick,MD,Maryland,11,https://horsestablesatlas.com/maryland/frederick/,https://horsestablesatlas.com/stats/
+240,Fulton,MO,Missouri,11,https://horsestablesatlas.com/missouri/fulton/,https://horsestablesatlas.com/stats/
+241,Gardnerville,NV,Nevada,11,https://horsestablesatlas.com/nevada/gardnerville/,https://horsestablesatlas.com/stats/
+242,Hastings,MN,Minnesota,11,https://horsestablesatlas.com/minnesota/hastings/,https://horsestablesatlas.com/stats/
+243,Holly,MI,Michigan,11,https://horsestablesatlas.com/michigan/holly/,https://horsestablesatlas.com/stats/
+244,Howell,MI,Michigan,11,https://horsestablesatlas.com/michigan/howell/,https://horsestablesatlas.com/stats/
+245,Howell,NJ,New Jersey,11,https://horsestablesatlas.com/new-jersey/howell/,https://horsestablesatlas.com/stats/
+246,Larkspur,CO,Colorado,11,https://horsestablesatlas.com/colorado/larkspur/,https://horsestablesatlas.com/stats/
+247,Lebanon,OH,Ohio,11,https://horsestablesatlas.com/ohio/lebanon/,https://horsestablesatlas.com/stats/
+248,Lincoln,CA,California,11,https://horsestablesatlas.com/california/lincoln/,https://horsestablesatlas.com/stats/
+249,Lincoln,NE,Nebraska,11,https://horsestablesatlas.com/nebraska/lincoln/,https://horsestablesatlas.com/stats/
+250,Lutz,FL,Florida,11,https://horsestablesatlas.com/florida/lutz/,https://horsestablesatlas.com/stats/

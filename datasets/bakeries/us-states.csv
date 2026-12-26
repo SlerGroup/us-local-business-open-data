@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,5875,39431263,14.9,63.8,7.9,https://bakeriesatlas.com/stats/
+TX,Texas,4285,31290831,13.69,59.3,7.3,https://bakeriesatlas.com/stats/
+NY,New York,3876,19867248,19.51,58.3,6.2,https://bakeriesatlas.com/stats/
+FL,Florida,3160,23372215,13.52,57.2,5.7,https://bakeriesatlas.com/stats/
+PA,Pennsylvania,1877,13078751,14.35,62.0,6.0,https://bakeriesatlas.com/stats/
+IL,Illinois,1779,12710158,14.0,59.7,5.2,https://bakeriesatlas.com/stats/
+OH,Ohio,1603,11883304,13.49,58.8,6.1,https://bakeriesatlas.com/stats/
+NJ,New Jersey,1569,9500851,16.51,62.5,8.3,https://bakeriesatlas.com/stats/
+GA,Georgia,1467,11180878,13.12,56.0,6.7,https://bakeriesatlas.com/stats/
+MI,Michigan,1466,10140459,14.46,59.9,6.1,https://bakeriesatlas.com/stats/
+NC,North Carolina,1456,11046024,13.18,55.4,6.4,https://bakeriesatlas.com/stats/
+MA,Massachusetts,1230,7136171,17.24,68.3,7.7,https://bakeriesatlas.com/stats/
+VA,Virginia,1092,8811195,12.39,63.7,8.3,https://bakeriesatlas.com/stats/
+WA,Washington,1056,7958180,13.27,67.0,7.6,https://bakeriesatlas.com/stats/
+IN,Indiana,915,6924275,13.21,56.6,8.4,https://bakeriesatlas.com/stats/
+TN,Tennessee,843,7227750,11.66,57.4,7.6,https://bakeriesatlas.com/stats/
+WI,Wisconsin,837,5960975,14.04,63.2,8.4,https://bakeriesatlas.com/stats/
+MD,Maryland,783,6263220,12.5,65.0,7.2,https://bakeriesatlas.com/stats/
+CO,Colorado,778,5957493,13.06,62.3,6.6,https://bakeriesatlas.com/stats/
+MO,Missouri,749,6245466,11.99,58.1,7.3,https://bakeriesatlas.com/stats/
+OR,Oregon,703,4272371,16.45,64.0,6.1,https://bakeriesatlas.com/stats/
+AZ,Arizona,678,7582384,8.94,62.4,6.0,https://bakeriesatlas.com/stats/
+MN,Minnesota,641,5793151,11.06,64.9,8.1,https://bakeriesatlas.com/stats/
+LA,Louisiana,620,4597740,13.48,61.6,7.1,https://bakeriesatlas.com/stats/
+CT,Connecticut,618,3675069,16.82,64.1,6.5,https://bakeriesatlas.com/stats/
+SC,South Carolina,586,5478831,10.7,51.9,6.0,https://bakeriesatlas.com/stats/
+KY,Kentucky,501,4588372,10.92,50.3,6.2,https://bakeriesatlas.com/stats/
+AL,Alabama,500,5157699,9.69,52.2,6.0,https://bakeriesatlas.com/stats/
+OK,Oklahoma,480,4095393,11.72,53.3,8.1,https://bakeriesatlas.com/stats/
+UT,Utah,478,3503613,13.64,68.6,9.2,https://bakeriesatlas.com/stats/
+IA,Iowa,476,3241488,14.68,50.8,4.6,https://bakeriesatlas.com/stats/
+KS,Kansas,383,2970606,12.89,53.8,8.6,https://bakeriesatlas.com/stats/
+NV,Nevada,370,3267467,11.32,63.0,6.8,https://bakeriesatlas.com/stats/
+AR,Arkansas,354,3088354,11.46,52.0,7.6,https://bakeriesatlas.com/stats/
+HI,Hawaii,344,1446146,23.79,64.2,9.0,https://bakeriesatlas.com/stats/
+ME,Maine,341,1405012,24.27,57.8,5.9,https://bakeriesatlas.com/stats/
+MS,Mississippi,311,2943045,10.57,42.4,2.6,https://bakeriesatlas.com/stats/
+NE,Nebraska,278,2005465,13.86,54.3,6.8,https://bakeriesatlas.com/stats/
+NH,New Hampshire,274,1409032,19.45,61.7,3.6,https://bakeriesatlas.com/stats/
+ID,Idaho,251,2001619,12.54,60.6,5.6,https://bakeriesatlas.com/stats/
+WV,West Virginia,236,1769979,13.33,42.4,17.4,https://bakeriesatlas.com/stats/
+NM,New Mexico,219,2130256,10.28,49.3,4.6,https://bakeriesatlas.com/stats/
+RI,Rhode Island,212,1112308,19.06,57.5,6.1,https://bakeriesatlas.com/stats/
+VT,Vermont,212,648493,32.69,65.6,1.9,https://bakeriesatlas.com/stats/
+MT,Montana,199,1137233,17.5,57.8,13.1,https://bakeriesatlas.com/stats/
+DC,District of Columbia,151,702250,21.5,72.8,6.6,https://bakeriesatlas.com/stats/
+SD,South Dakota,114,924669,12.33,56.1,10.5,https://bakeriesatlas.com/stats/
+AK,Alaska,110,740133,14.86,59.1,9.1,https://bakeriesatlas.com/stats/
+DE,Delaware,107,1051917,10.17,67.3,2.8,https://bakeriesatlas.com/stats/
+ND,North Dakota,100,796568,12.55,53.0,8.0,https://bakeriesatlas.com/stats/
+WY,Wyoming,75,587618,12.76,52.0,8.0,https://bakeriesatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,3776,31290831,12.07,58.9,3.9,https://bbqjointatlas.com/stats/
+CA,California,1974,39431263,5.01,64.6,2.9,https://bbqjointatlas.com/stats/
+FL,Florida,1801,23372215,7.71,58.4,4.6,https://bbqjointatlas.com/stats/
+GA,Georgia,1275,11180878,11.4,60.4,3.6,https://bbqjointatlas.com/stats/
+TN,Tennessee,958,7227750,13.25,56.8,4.4,https://bbqjointatlas.com/stats/
+NC,North Carolina,914,11046024,8.27,67.8,4.5,https://bbqjointatlas.com/stats/
+IL,Illinois,851,12710158,6.7,59.3,2.7,https://bbqjointatlas.com/stats/
+NY,New York,831,19867248,4.18,60.0,1.9,https://bbqjointatlas.com/stats/
+AL,Alabama,763,5157699,14.79,54.3,6.0,https://bbqjointatlas.com/stats/
+PA,Pennsylvania,703,13078751,5.38,56.6,2.8,https://bbqjointatlas.com/stats/
+OH,Ohio,671,11883304,5.65,58.7,3.9,https://bbqjointatlas.com/stats/
+MO,Missouri,646,6245466,10.34,60.1,3.1,https://bbqjointatlas.com/stats/
+MI,Michigan,589,10140459,5.81,58.4,1.7,https://bbqjointatlas.com/stats/
+VA,Virginia,588,8811195,6.67,63.6,3.4,https://bbqjointatlas.com/stats/
+SC,South Carolina,569,5478831,10.39,64.0,4.6,https://bbqjointatlas.com/stats/
+OK,Oklahoma,489,4095393,11.94,60.9,4.9,https://bbqjointatlas.com/stats/
+IN,Indiana,466,6924275,6.73,51.7,4.9,https://bbqjointatlas.com/stats/
+CO,Colorado,450,5957493,7.55,65.6,1.8,https://bbqjointatlas.com/stats/
+AR,Arkansas,449,3088354,14.54,45.7,5.8,https://bbqjointatlas.com/stats/
+NJ,New Jersey,444,9500851,4.67,59.2,2.3,https://bbqjointatlas.com/stats/
+KY,Kentucky,432,4588372,9.42,48.6,1.4,https://bbqjointatlas.com/stats/
+MS,Mississippi,425,2943045,14.44,45.2,1.2,https://bbqjointatlas.com/stats/
+AZ,Arizona,373,7582384,4.92,60.6,5.1,https://bbqjointatlas.com/stats/
+LA,Louisiana,357,4597740,7.76,57.1,4.5,https://bbqjointatlas.com/stats/
+MD,Maryland,350,6263220,5.59,67.4,2.6,https://bbqjointatlas.com/stats/
+WA,Washington,340,7958180,4.27,63.5,1.5,https://bbqjointatlas.com/stats/
+WI,Wisconsin,308,5960975,5.17,63.6,1.3,https://bbqjointatlas.com/stats/
+KS,Kansas,281,2970606,9.46,60.5,4.3,https://bbqjointatlas.com/stats/
+OR,Oregon,281,4272371,6.58,56.2,6.0,https://bbqjointatlas.com/stats/
+MN,Minnesota,248,5793151,4.28,66.5,1.2,https://bbqjointatlas.com/stats/
+IA,Iowa,231,3241488,7.13,57.6,3.5,https://bbqjointatlas.com/stats/
+MA,Massachusetts,216,7136171,3.03,59.3,0.9,https://bbqjointatlas.com/stats/
+NV,Nevada,191,3267467,5.85,68.1,6.3,https://bbqjointatlas.com/stats/
+UT,Utah,181,3503613,5.17,65.2,1.7,https://bbqjointatlas.com/stats/
+NM,New Mexico,152,2130256,7.14,52.6,4.6,https://bbqjointatlas.com/stats/
+CT,Connecticut,141,3675069,3.84,61.7,0.7,https://bbqjointatlas.com/stats/
+NE,Nebraska,135,2005465,6.73,59.3,2.2,https://bbqjointatlas.com/stats/
+HI,Hawaii,134,1446146,9.27,64.9,3.0,https://bbqjointatlas.com/stats/
+ID,Idaho,127,2001619,6.34,56.7,3.9,https://bbqjointatlas.com/stats/
+WV,West Virginia,122,1769979,6.89,51.6,0.8,https://bbqjointatlas.com/stats/
+MT,Montana,88,1137233,7.74,63.6,1.1,https://bbqjointatlas.com/stats/
+ME,Maine,76,1405012,5.41,65.8,1.3,https://bbqjointatlas.com/stats/
+NH,New Hampshire,74,1409032,5.25,66.2,0.0,https://bbqjointatlas.com/stats/
+DE,Delaware,62,1051917,5.89,74.2,3.2,https://bbqjointatlas.com/stats/
+SD,South Dakota,54,924669,5.84,66.7,1.9,https://bbqjointatlas.com/stats/
+WY,Wyoming,53,587618,9.02,43.4,0.0,https://bbqjointatlas.com/stats/
+VT,Vermont,51,648493,7.86,54.9,0.0,https://bbqjointatlas.com/stats/
+AK,Alaska,47,740133,6.35,36.2,0.0,https://bbqjointatlas.com/stats/
+RI,Rhode Island,41,1112308,3.69,51.2,0.0,https://bbqjointatlas.com/stats/
+ND,North Dakota,39,796568,4.9,61.5,2.6,https://bbqjointatlas.com/stats/
+DC,District of Columbia,38,702250,5.41,78.9,13.2,https://bbqjointatlas.com/stats/

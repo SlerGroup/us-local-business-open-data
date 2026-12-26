@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,844,31290831,2.7,43.2,57.9,https://hairbraidingatlas.com/stats/
+GA,Georgia,705,11180878,6.31,38.2,62.7,https://hairbraidingatlas.com/stats/
+MD,Maryland,493,6263220,7.87,42.6,60.6,https://hairbraidingatlas.com/stats/
+NY,New York,391,19867248,1.97,27.4,56.5,https://hairbraidingatlas.com/stats/
+IL,Illinois,346,12710158,2.72,27.7,55.8,https://hairbraidingatlas.com/stats/
+NC,North Carolina,332,11046024,3.01,34.6,61.4,https://hairbraidingatlas.com/stats/
+FL,Florida,295,23372215,1.26,38.6,54.2,https://hairbraidingatlas.com/stats/
+VA,Virginia,279,8811195,3.17,40.1,61.3,https://hairbraidingatlas.com/stats/
+CA,California,256,39431263,0.65,41.0,56.6,https://hairbraidingatlas.com/stats/
+NJ,New Jersey,213,9500851,2.24,29.1,72.3,https://hairbraidingatlas.com/stats/
+MI,Michigan,210,10140459,2.07,38.1,63.8,https://hairbraidingatlas.com/stats/
+PA,Pennsylvania,209,13078751,1.6,30.1,67.0,https://hairbraidingatlas.com/stats/
+SC,South Carolina,198,5478831,3.61,31.3,59.6,https://hairbraidingatlas.com/stats/
+OH,Ohio,159,11883304,1.34,39.0,57.2,https://hairbraidingatlas.com/stats/
+AL,Alabama,139,5157699,2.7,37.4,64.7,https://hairbraidingatlas.com/stats/
+MO,Missouri,106,6245466,1.7,34.9,56.6,https://hairbraidingatlas.com/stats/
+IN,Indiana,104,6924275,1.5,38.5,52.9,https://hairbraidingatlas.com/stats/
+TN,Tennessee,101,7227750,1.4,39.6,57.4,https://hairbraidingatlas.com/stats/
+MS,Mississippi,100,2943045,3.4,44.0,47.0,https://hairbraidingatlas.com/stats/
+MN,Minnesota,86,5793151,1.48,38.4,64.0,https://hairbraidingatlas.com/stats/
+MA,Massachusetts,75,7136171,1.05,40.0,69.3,https://hairbraidingatlas.com/stats/
+CT,Connecticut,67,3675069,1.82,23.9,70.1,https://hairbraidingatlas.com/stats/
+LA,Louisiana,65,4597740,1.41,41.5,61.5,https://hairbraidingatlas.com/stats/
+WA,Washington,63,7958180,0.79,39.7,44.4,https://hairbraidingatlas.com/stats/
+AZ,Arizona,58,7582384,0.76,55.2,53.4,https://hairbraidingatlas.com/stats/
+CO,Colorado,57,5957493,0.96,40.4,63.2,https://hairbraidingatlas.com/stats/
+WI,Wisconsin,54,5960975,0.91,31.5,61.1,https://hairbraidingatlas.com/stats/
+AR,Arkansas,46,3088354,1.49,30.4,60.9,https://hairbraidingatlas.com/stats/
+KY,Kentucky,44,4588372,0.96,43.2,70.5,https://hairbraidingatlas.com/stats/
+KS,Kansas,40,2970606,1.35,50.0,60.0,https://hairbraidingatlas.com/stats/
+OK,Oklahoma,34,4095393,0.83,47.1,61.8,https://hairbraidingatlas.com/stats/
+DC,District of Columbia,30,702250,4.27,50.0,56.7,https://hairbraidingatlas.com/stats/
+IA,Iowa,29,3241488,0.89,34.5,58.6,https://hairbraidingatlas.com/stats/
+NE,Nebraska,27,2005465,1.35,44.4,77.8,https://hairbraidingatlas.com/stats/
+NV,Nevada,27,3267467,0.83,48.1,55.6,https://hairbraidingatlas.com/stats/
+DE,Delaware,24,1051917,2.28,33.3,66.7,https://hairbraidingatlas.com/stats/
+NH,New Hampshire,7,1409032,0.5,42.9,71.4,https://hairbraidingatlas.com/stats/
+UT,Utah,7,3503613,0.2,42.9,57.1,https://hairbraidingatlas.com/stats/
+RI,Rhode Island,6,1112308,0.54,16.7,33.3,https://hairbraidingatlas.com/stats/
+HI,Hawaii,5,1446146,0.35,60.0,40.0,https://hairbraidingatlas.com/stats/
+WV,West Virginia,5,1769979,0.28,60.0,60.0,https://hairbraidingatlas.com/stats/
+ND,North Dakota,4,796568,0.5,25.0,75.0,https://hairbraidingatlas.com/stats/
+AK,Alaska,3,740133,0.41,33.3,66.7,https://hairbraidingatlas.com/stats/
+ID,Idaho,3,2001619,0.15,33.3,33.3,https://hairbraidingatlas.com/stats/
+OR,Oregon,3,4272371,0.07,100.0,66.7,https://hairbraidingatlas.com/stats/
+NM,New Mexico,2,2130256,0.09,50.0,0.0,https://hairbraidingatlas.com/stats/
+ME,Maine,1,1405012,0.07,0.0,100.0,https://hairbraidingatlas.com/stats/
+SD,South Dakota,1,924669,0.11,0.0,0.0,https://hairbraidingatlas.com/stats/
+VT,Vermont,1,648493,0.15,0.0,100.0,https://hairbraidingatlas.com/stats/
+WY,Wyoming,1,587618,0.17,0.0,0.0,https://hairbraidingatlas.com/stats/
+MT,Montana,0,1137233,0.0,0.0,0.0,https://hairbraidingatlas.com/stats/

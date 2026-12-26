@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,337,https://phoatlas.com/texas/houston/,https://phoatlas.com/stats/
+2,San Jose,CA,California,193,https://phoatlas.com/california/san-jose/,https://phoatlas.com/stats/
+3,Garden Grove,CA,California,142,https://phoatlas.com/california/garden-grove/,https://phoatlas.com/stats/
+4,Westminster,CA,California,129,https://phoatlas.com/california/westminster/,https://phoatlas.com/stats/
+5,Seattle,WA,Washington,125,https://phoatlas.com/washington/seattle/,https://phoatlas.com/stats/
+6,San Francisco,CA,California,110,https://phoatlas.com/california/san-francisco/,https://phoatlas.com/stats/
+7,New York,NY,New York,103,https://phoatlas.com/new-york/new-york/,https://phoatlas.com/stats/
+8,Los Angeles,CA,California,90,https://phoatlas.com/california/los-angeles/,https://phoatlas.com/stats/
+9,San Diego,CA,California,80,https://phoatlas.com/california/san-diego/,https://phoatlas.com/stats/
+10,Portland,OR,Oregon,76,https://phoatlas.com/oregon/portland/,https://phoatlas.com/stats/
+11,Philadelphia,PA,Pennsylvania,75,https://phoatlas.com/pennsylvania/philadelphia/,https://phoatlas.com/stats/
+12,Honolulu,HI,Hawaii,67,https://phoatlas.com/hawaii/honolulu/,https://phoatlas.com/stats/
+13,Chicago,IL,Illinois,65,https://phoatlas.com/illinois/chicago/,https://phoatlas.com/stats/
+14,Las Vegas,NV,Nevada,64,https://phoatlas.com/nevada/las-vegas/,https://phoatlas.com/stats/
+15,Austin,TX,Texas,61,https://phoatlas.com/texas/austin/,https://phoatlas.com/stats/
+16,Sacramento,CA,California,56,https://phoatlas.com/california/sacramento/,https://phoatlas.com/stats/
+17,Orlando,FL,Florida,53,https://phoatlas.com/florida/orlando/,https://phoatlas.com/stats/
+18,Denver,CO,Colorado,51,https://phoatlas.com/colorado/denver/,https://phoatlas.com/stats/
+19,Brooklyn,NY,New York,47,https://phoatlas.com/new-york/brooklyn/,https://phoatlas.com/stats/
+20,San Antonio,TX,Texas,47,https://phoatlas.com/texas/san-antonio/,https://phoatlas.com/stats/
+21,Oakland,CA,California,45,https://phoatlas.com/california/oakland/,https://phoatlas.com/stats/
+22,Falls Church,VA,Virginia,39,https://phoatlas.com/virginia/falls-church/,https://phoatlas.com/stats/
+23,Dallas,TX,Texas,36,https://phoatlas.com/texas/dallas/,https://phoatlas.com/stats/
+24,Charlotte,NC,North Carolina,35,https://phoatlas.com/north-carolina/charlotte/,https://phoatlas.com/stats/
+25,Katy,TX,Texas,33,https://phoatlas.com/texas/katy/,https://phoatlas.com/stats/
+26,Oklahoma City,OK,Oklahoma,33,https://phoatlas.com/oklahoma/oklahoma-city/,https://phoatlas.com/stats/
+27,Washington,DC,District of Columbia,33,https://phoatlas.com/district-of-columbia/washington/,https://phoatlas.com/stats/
+28,Phoenix,AZ,Arizona,32,https://phoatlas.com/arizona/phoenix/,https://phoatlas.com/stats/
+29,Albuquerque,NM,New Mexico,31,https://phoatlas.com/new-mexico/albuquerque/,https://phoatlas.com/stats/
+30,Atlanta,GA,Georgia,31,https://phoatlas.com/georgia/atlanta/,https://phoatlas.com/stats/
+31,Garland,TX,Texas,31,https://phoatlas.com/texas/garland/,https://phoatlas.com/stats/
+32,Santa Ana,CA,California,31,https://phoatlas.com/california/santa-ana/,https://phoatlas.com/stats/
+33,Tacoma,WA,Washington,30,https://phoatlas.com/washington/tacoma/,https://phoatlas.com/stats/
+34,Arlington,TX,Texas,29,https://phoatlas.com/texas/arlington/,https://phoatlas.com/stats/
+35,Wichita,KS,Kansas,26,https://phoatlas.com/kansas/wichita/,https://phoatlas.com/stats/
+36,New Orleans,LA,Louisiana,25,https://phoatlas.com/louisiana/new-orleans/,https://phoatlas.com/stats/
+37,Aurora,CO,Colorado,24,https://phoatlas.com/colorado/aurora/,https://phoatlas.com/stats/
+38,Anaheim,CA,California,23,https://phoatlas.com/california/anaheim/,https://phoatlas.com/stats/
+39,Boston,MA,Massachusetts,23,https://phoatlas.com/massachusetts/boston/,https://phoatlas.com/stats/
+40,Fountain Valley,CA,California,23,https://phoatlas.com/california/fountain-valley/,https://phoatlas.com/stats/
+41,Minneapolis,MN,Minnesota,22,https://phoatlas.com/minnesota/minneapolis/,https://phoatlas.com/stats/
+42,Tampa,FL,Florida,22,https://phoatlas.com/florida/tampa/,https://phoatlas.com/stats/
+43,Vancouver,WA,Washington,22,https://phoatlas.com/washington/vancouver/,https://phoatlas.com/stats/
+44,Anchorage,AK,Alaska,21,https://phoatlas.com/alaska/anchorage/,https://phoatlas.com/stats/
+45,Colorado Springs,CO,Colorado,21,https://phoatlas.com/colorado/colorado-springs/,https://phoatlas.com/stats/
+46,Tucson,AZ,Arizona,21,https://phoatlas.com/arizona/tucson/,https://phoatlas.com/stats/
+47,Duluth,GA,Georgia,20,https://phoatlas.com/georgia/duluth/,https://phoatlas.com/stats/
+48,Kent,WA,Washington,19,https://phoatlas.com/washington/kent/,https://phoatlas.com/stats/
+49,San Leandro,CA,California,19,https://phoatlas.com/california/san-leandro/,https://phoatlas.com/stats/
+50,El Paso,TX,Texas,18,https://phoatlas.com/texas/el-paso/,https://phoatlas.com/stats/
+51,Fresno,CA,California,18,https://phoatlas.com/california/fresno/,https://phoatlas.com/stats/
+52,Renton,WA,Washington,18,https://phoatlas.com/washington/renton/,https://phoatlas.com/stats/
+53,Everett,WA,Washington,17,https://phoatlas.com/washington/everett/,https://phoatlas.com/stats/
+54,Fort Worth,TX,Texas,17,https://phoatlas.com/texas/fort-worth/,https://phoatlas.com/stats/
+55,Long Beach,CA,California,17,https://phoatlas.com/california/long-beach/,https://phoatlas.com/stats/
+56,Mesa,AZ,Arizona,17,https://phoatlas.com/arizona/mesa/,https://phoatlas.com/stats/
+57,Rosemead,CA,California,17,https://phoatlas.com/california/rosemead/,https://phoatlas.com/stats/
+58,Chandler,AZ,Arizona,16,https://phoatlas.com/arizona/chandler/,https://phoatlas.com/stats/
+59,Huntington Beach,CA,California,16,https://phoatlas.com/california/huntington-beach/,https://phoatlas.com/stats/
+60,Milpitas,CA,California,16,https://phoatlas.com/california/milpitas/,https://phoatlas.com/stats/
+61,Riverside,CA,California,16,https://phoatlas.com/california/riverside/,https://phoatlas.com/stats/
+62,Sugar Land,TX,Texas,16,https://phoatlas.com/texas/sugar-land/,https://phoatlas.com/stats/
+63,Sunnyvale,CA,California,16,https://phoatlas.com/california/sunnyvale/,https://phoatlas.com/stats/
+64,Columbus,OH,Ohio,15,https://phoatlas.com/ohio/columbus/,https://phoatlas.com/stats/
+65,Jacksonville,FL,Florida,15,https://phoatlas.com/florida/jacksonville/,https://phoatlas.com/stats/
+66,Lynnwood,WA,Washington,15,https://phoatlas.com/washington/lynnwood/,https://phoatlas.com/stats/
+67,Memphis,TN,Tennessee,15,https://phoatlas.com/tennessee/memphis/,https://phoatlas.com/stats/
+68,Miami,FL,Florida,15,https://phoatlas.com/florida/miami/,https://phoatlas.com/stats/
+69,Modesto,CA,California,15,https://phoatlas.com/california/modesto/,https://phoatlas.com/stats/
+70,Nashville,TN,Tennessee,15,https://phoatlas.com/tennessee/nashville/,https://phoatlas.com/stats/
+71,Pinellas Park,FL,Florida,15,https://phoatlas.com/florida/pinellas-park/,https://phoatlas.com/stats/
+72,Arlington,VA,Virginia,14,https://phoatlas.com/virginia/arlington/,https://phoatlas.com/stats/
+73,Fairfax,VA,Virginia,14,https://phoatlas.com/virginia/fairfax/,https://phoatlas.com/stats/
+74,Norcross,GA,Georgia,14,https://phoatlas.com/georgia/norcross/,https://phoatlas.com/stats/
+75,Plano,TX,Texas,14,https://phoatlas.com/texas/plano/,https://phoatlas.com/stats/
+76,Raleigh,NC,North Carolina,14,https://phoatlas.com/north-carolina/raleigh/,https://phoatlas.com/stats/
+77,Reno,NV,Nevada,14,https://phoatlas.com/nevada/reno/,https://phoatlas.com/stats/
+78,Richardson,TX,Texas,14,https://phoatlas.com/texas/richardson/,https://phoatlas.com/stats/
+79,Spring,TX,Texas,14,https://phoatlas.com/texas/spring/,https://phoatlas.com/stats/
+80,Stockton,CA,California,14,https://phoatlas.com/california/stockton/,https://phoatlas.com/stats/
+81,Alhambra,CA,California,13,https://phoatlas.com/california/alhambra/,https://phoatlas.com/stats/
+82,El Monte,CA,California,13,https://phoatlas.com/california/el-monte/,https://phoatlas.com/stats/
+83,Federal Way,WA,Washington,13,https://phoatlas.com/washington/federal-way/,https://phoatlas.com/stats/
+84,Santa Clara,CA,California,13,https://phoatlas.com/california/santa-clara/,https://phoatlas.com/stats/
+85,Alexandria,VA,Virginia,12,https://phoatlas.com/virginia/alexandria/,https://phoatlas.com/stats/
+86,Beaverton,OR,Oregon,12,https://phoatlas.com/oregon/beaverton/,https://phoatlas.com/stats/
+87,Bellevue,WA,Washington,12,https://phoatlas.com/washington/bellevue/,https://phoatlas.com/stats/
+88,Haltom City,TX,Texas,12,https://phoatlas.com/texas/haltom-city/,https://phoatlas.com/stats/
+89,Irvine,CA,California,12,https://phoatlas.com/california/irvine/,https://phoatlas.com/stats/
+90,Littleton,CO,Colorado,12,https://phoatlas.com/colorado/littleton/,https://phoatlas.com/stats/
+91,Milwaukee,WI,Wisconsin,12,https://phoatlas.com/wisconsin/milwaukee/,https://phoatlas.com/stats/
+92,Pittsburgh,PA,Pennsylvania,12,https://phoatlas.com/pennsylvania/pittsburgh/,https://phoatlas.com/stats/
+93,Salt Lake City,UT,Utah,12,https://phoatlas.com/utah/salt-lake-city/,https://phoatlas.com/stats/
+94,Silver Spring,MD,Maryland,12,https://phoatlas.com/maryland/silver-spring/,https://phoatlas.com/stats/
+95,Virginia Beach,VA,Virginia,12,https://phoatlas.com/virginia/virginia-beach/,https://phoatlas.com/stats/
+96,Worcester,MA,Massachusetts,12,https://phoatlas.com/massachusetts/worcester/,https://phoatlas.com/stats/
+97,Boise,ID,Idaho,11,https://phoatlas.com/idaho/boise/,https://phoatlas.com/stats/
+98,Fort Myers,FL,Florida,11,https://phoatlas.com/florida/fort-myers/,https://phoatlas.com/stats/
+99,Frederick,MD,Maryland,11,https://phoatlas.com/maryland/frederick/,https://phoatlas.com/stats/
+100,Indianapolis,IN,Indiana,11,https://phoatlas.com/indiana/indianapolis/,https://phoatlas.com/stats/
+101,Lancaster,PA,Pennsylvania,11,https://phoatlas.com/pennsylvania/lancaster/,https://phoatlas.com/stats/
+102,Richmond,VA,Virginia,11,https://phoatlas.com/virginia/richmond/,https://phoatlas.com/stats/
+103,St Paul,MN,Minnesota,11,https://phoatlas.com/minnesota/st-paul/,https://phoatlas.com/stats/
+104,Bakersfield,CA,California,10,https://phoatlas.com/california/bakersfield/,https://phoatlas.com/stats/
+105,Baton Rouge,LA,Louisiana,10,https://phoatlas.com/louisiana/baton-rouge/,https://phoatlas.com/stats/
+106,Berkeley,CA,California,10,https://phoatlas.com/california/berkeley/,https://phoatlas.com/stats/
+107,Carrollton,TX,Texas,10,https://phoatlas.com/texas/carrollton/,https://phoatlas.com/stats/
+108,Chula Vista,CA,California,10,https://phoatlas.com/california/chula-vista/,https://phoatlas.com/stats/
+109,Elk Grove,CA,California,10,https://phoatlas.com/california/elk-grove/,https://phoatlas.com/stats/
+110,Greensboro,NC,North Carolina,10,https://phoatlas.com/north-carolina/greensboro/,https://phoatlas.com/stats/
+111,Herndon,VA,Virginia,10,https://phoatlas.com/virginia/herndon/,https://phoatlas.com/stats/
+112,Hillsboro,OR,Oregon,10,https://phoatlas.com/oregon/hillsboro/,https://phoatlas.com/stats/
+113,Kansas City,MO,Missouri,10,https://phoatlas.com/missouri/kansas-city/,https://phoatlas.com/stats/
+114,Lake Forest,CA,California,10,https://phoatlas.com/california/lake-forest/,https://phoatlas.com/stats/
+115,Lincoln,NE,Nebraska,10,https://phoatlas.com/nebraska/lincoln/,https://phoatlas.com/stats/
+116,Louisville,KY,Kentucky,10,https://phoatlas.com/kentucky/louisville/,https://phoatlas.com/stats/
+117,Metairie,LA,Louisiana,10,https://phoatlas.com/louisiana/metairie/,https://phoatlas.com/stats/
+118,Orange,CA,California,10,https://phoatlas.com/california/orange/,https://phoatlas.com/stats/
+119,San Gabriel,CA,California,10,https://phoatlas.com/california/san-gabriel/,https://phoatlas.com/stats/
+120,Santa Rosa,CA,California,10,https://phoatlas.com/california/santa-rosa/,https://phoatlas.com/stats/
+121,South El Monte,CA,California,10,https://phoatlas.com/california/south-el-monte/,https://phoatlas.com/stats/
+122,West Covina,CA,California,10,https://phoatlas.com/california/west-covina/,https://phoatlas.com/stats/
+123,West Valley City,UT,Utah,10,https://phoatlas.com/utah/west-valley-city/,https://phoatlas.com/stats/
+124,Westminster,CO,Colorado,10,https://phoatlas.com/colorado/westminster/,https://phoatlas.com/stats/
+125,Alameda,CA,California,9,https://phoatlas.com/california/alameda/,https://phoatlas.com/stats/
+126,Auburn,WA,Washington,9,https://phoatlas.com/washington/auburn/,https://phoatlas.com/stats/
+127,Costa Mesa,CA,California,9,https://phoatlas.com/california/costa-mesa/,https://phoatlas.com/stats/
+128,Cypress,TX,Texas,9,https://phoatlas.com/texas/cypress/,https://phoatlas.com/stats/
+129,Des Moines,IA,Iowa,9,https://phoatlas.com/iowa/des-moines/,https://phoatlas.com/stats/
+130,Flushing,NY,New York,9,https://phoatlas.com/new-york/flushing/,https://phoatlas.com/stats/
+131,Hilo,HI,Hawaii,9,https://phoatlas.com/hawaii/hilo/,https://phoatlas.com/stats/
+132,Monterey Park,CA,California,9,https://phoatlas.com/california/monterey-park/,https://phoatlas.com/stats/
+133,Omaha,NE,Nebraska,9,https://phoatlas.com/nebraska/omaha/,https://phoatlas.com/stats/
+134,Pasadena,TX,Texas,9,https://phoatlas.com/texas/pasadena/,https://phoatlas.com/stats/
+135,Pearland,TX,Texas,9,https://phoatlas.com/texas/pearland/,https://phoatlas.com/stats/
+136,Pensacola,FL,Florida,9,https://phoatlas.com/florida/pensacola/,https://phoatlas.com/stats/
+137,Round Rock,TX,Texas,9,https://phoatlas.com/texas/round-rock/,https://phoatlas.com/stats/
+138,San Bernardino,CA,California,9,https://phoatlas.com/california/san-bernardino/,https://phoatlas.com/stats/
+139,Tulsa,OK,Oklahoma,9,https://phoatlas.com/oklahoma/tulsa/,https://phoatlas.com/stats/
+140,Baltimore,MD,Maryland,8,https://phoatlas.com/maryland/baltimore/,https://phoatlas.com/stats/
+141,Cherry Hill,NJ,New Jersey,8,https://phoatlas.com/new-jersey/cherry-hill/,https://phoatlas.com/stats/
+142,Chino,CA,California,8,https://phoatlas.com/california/chino/,https://phoatlas.com/stats/
+143,Corona,CA,California,8,https://phoatlas.com/california/corona/,https://phoatlas.com/stats/
+144,Corpus Christi,TX,Texas,8,https://phoatlas.com/texas/corpus-christi/,https://phoatlas.com/stats/
+145,Fort Wayne,IN,Indiana,8,https://phoatlas.com/indiana/fort-wayne/,https://phoatlas.com/stats/
+146,Fremont,CA,California,8,https://phoatlas.com/california/fremont/,https://phoatlas.com/stats/
+147,Fullerton,CA,California,8,https://phoatlas.com/california/fullerton/,https://phoatlas.com/stats/
+148,Gaithersburg,MD,Maryland,8,https://phoatlas.com/maryland/gaithersburg/,https://phoatlas.com/stats/
+149,Gardena,CA,California,8,https://phoatlas.com/california/gardena/,https://phoatlas.com/stats/
+150,Glendale,AZ,Arizona,8,https://phoatlas.com/arizona/glendale/,https://phoatlas.com/stats/
+151,Harvey,LA,Louisiana,8,https://phoatlas.com/louisiana/harvey/,https://phoatlas.com/stats/
+152,Jersey City,NJ,New Jersey,8,https://phoatlas.com/new-jersey/jersey-city/,https://phoatlas.com/stats/
+153,Lakewood,WA,Washington,8,https://phoatlas.com/washington/lakewood/,https://phoatlas.com/stats/
+154,Lawrenceville,GA,Georgia,8,https://phoatlas.com/georgia/lawrenceville/,https://phoatlas.com/stats/
+155,Lowell,MA,Massachusetts,8,https://phoatlas.com/massachusetts/lowell/,https://phoatlas.com/stats/
+156,National City,CA,California,8,https://phoatlas.com/california/national-city/,https://phoatlas.com/stats/
+157,Puyallup,WA,Washington,8,https://phoatlas.com/washington/puyallup/,https://phoatlas.com/stats/
+158,Richmond,TX,Texas,8,https://phoatlas.com/texas/richmond/,https://phoatlas.com/stats/
+159,Rockville,MD,Maryland,8,https://phoatlas.com/maryland/rockville/,https://phoatlas.com/stats/
+160,Saint Paul,MN,Minnesota,8,https://phoatlas.com/minnesota/saint-paul/,https://phoatlas.com/stats/
+161,Springfield,VA,Virginia,8,https://phoatlas.com/virginia/springfield/,https://phoatlas.com/stats/
+162,Visalia,CA,California,8,https://phoatlas.com/california/visalia/,https://phoatlas.com/stats/
+163,Ashburn,VA,Virginia,7,https://phoatlas.com/virginia/ashburn/,https://phoatlas.com/stats/
+164,Bellingham,WA,Washington,7,https://phoatlas.com/washington/bellingham/,https://phoatlas.com/stats/
+165,Cleveland,OH,Ohio,7,https://phoatlas.com/ohio/cleveland/,https://phoatlas.com/stats/
+166,Clovis,CA,California,7,https://phoatlas.com/california/clovis/,https://phoatlas.com/stats/
+167,Cypress,CA,California,7,https://phoatlas.com/california/cypress/,https://phoatlas.com/stats/
+168,Davie,FL,Florida,7,https://phoatlas.com/florida/davie/,https://phoatlas.com/stats/
+169,Durham,NC,North Carolina,7,https://phoatlas.com/north-carolina/durham/,https://phoatlas.com/stats/
+170,Fort Smith,AR,Arkansas,7,https://phoatlas.com/arkansas/fort-smith/,https://phoatlas.com/stats/
+171,Harrisburg,PA,Pennsylvania,7,https://phoatlas.com/pennsylvania/harrisburg/,https://phoatlas.com/stats/
+172,Hartford,CT,Connecticut,7,https://phoatlas.com/connecticut/hartford/,https://phoatlas.com/stats/
+173,Hayward,CA,California,7,https://phoatlas.com/california/hayward/,https://phoatlas.com/stats/
+174,Henrico,VA,Virginia,7,https://phoatlas.com/virginia/henrico/,https://phoatlas.com/stats/
+175,Humble,TX,Texas,7,https://phoatlas.com/texas/humble/,https://phoatlas.com/stats/
+176,Kirkland,WA,Washington,7,https://phoatlas.com/washington/kirkland/,https://phoatlas.com/stats/
+177,Livermore,CA,California,7,https://phoatlas.com/california/livermore/,https://phoatlas.com/stats/
+178,Madison,WI,Wisconsin,7,https://phoatlas.com/wisconsin/madison/,https://phoatlas.com/stats/
+179,Madison Heights,MI,Michigan,7,https://phoatlas.com/michigan/madison-heights/,https://phoatlas.com/stats/
+180,Manassas,VA,Virginia,7,https://phoatlas.com/virginia/manassas/,https://phoatlas.com/stats/
+181,Newark,CA,California,7,https://phoatlas.com/california/newark/,https://phoatlas.com/stats/
+182,Olympia,WA,Washington,7,https://phoatlas.com/washington/olympia/,https://phoatlas.com/stats/
+183,Oxnard,CA,California,7,https://phoatlas.com/california/oxnard/,https://phoatlas.com/stats/
+184,Portland,ME,Maine,7,https://phoatlas.com/maine/portland/,https://phoatlas.com/stats/
+185,Rancho Cucamonga,CA,California,7,https://phoatlas.com/california/rancho-cucamonga/,https://phoatlas.com/stats/
+186,Rowland Heights,CA,California,7,https://phoatlas.com/california/rowland-heights/,https://phoatlas.com/stats/
+187,Saint Louis,MO,Missouri,7,https://phoatlas.com/missouri/saint-louis/,https://phoatlas.com/stats/
+188,San Rafael,CA,California,7,https://phoatlas.com/california/san-rafael/,https://phoatlas.com/stats/
+189,Scottsdale,AZ,Arizona,7,https://phoatlas.com/arizona/scottsdale/,https://phoatlas.com/stats/
+190,St Louis,MO,Missouri,7,https://phoatlas.com/missouri/st-louis/,https://phoatlas.com/stats/
+191,Sterling,VA,Virginia,7,https://phoatlas.com/virginia/sterling/,https://phoatlas.com/stats/
+192,Tempe,AZ,Arizona,7,https://phoatlas.com/arizona/tempe/,https://phoatlas.com/stats/
+193,Thornton,CO,Colorado,7,https://phoatlas.com/colorado/thornton/,https://phoatlas.com/stats/
+194,Torrance,CA,California,7,https://phoatlas.com/california/torrance/,https://phoatlas.com/stats/
+195,Union City,CA,California,7,https://phoatlas.com/california/union-city/,https://phoatlas.com/stats/
+196,Vallejo,CA,California,7,https://phoatlas.com/california/vallejo/,https://phoatlas.com/stats/
+197,Wilmington,NC,North Carolina,7,https://phoatlas.com/north-carolina/wilmington/,https://phoatlas.com/stats/
+198,Amarillo,TX,Texas,6,https://phoatlas.com/texas/amarillo/,https://phoatlas.com/stats/
+199,Augusta,GA,Georgia,6,https://phoatlas.com/georgia/augusta/,https://phoatlas.com/stats/
+200,Blaine,MN,Minnesota,6,https://phoatlas.com/minnesota/blaine/,https://phoatlas.com/stats/
+201,Boca Raton,FL,Florida,6,https://phoatlas.com/florida/boca-raton/,https://phoatlas.com/stats/
+202,Boulder,CO,Colorado,6,https://phoatlas.com/colorado/boulder/,https://phoatlas.com/stats/
+203,Buena Park,CA,California,6,https://phoatlas.com/california/buena-park/,https://phoatlas.com/stats/
+204,Buffalo,NY,New York,6,https://phoatlas.com/new-york/buffalo/,https://phoatlas.com/stats/
+205,Burlington,VT,Vermont,6,https://phoatlas.com/vermont/burlington/,https://phoatlas.com/stats/
+206,Carson,CA,California,6,https://phoatlas.com/california/carson/,https://phoatlas.com/stats/
+207,Catonsville,MD,Maryland,6,https://phoatlas.com/maryland/catonsville/,https://phoatlas.com/stats/
+208,Charleston,SC,South Carolina,6,https://phoatlas.com/south-carolina/charleston/,https://phoatlas.com/stats/
+209,Chino Hills,CA,California,6,https://phoatlas.com/california/chino-hills/,https://phoatlas.com/stats/
+210,Cincinnati,OH,Ohio,6,https://phoatlas.com/ohio/cincinnati/,https://phoatlas.com/stats/
+211,Clarksville,TN,Tennessee,6,https://phoatlas.com/tennessee/clarksville/,https://phoatlas.com/stats/
+212,College Station,TX,Texas,6,https://phoatlas.com/texas/college-station/,https://phoatlas.com/stats/
+213,Dorchester,MA,Massachusetts,6,https://phoatlas.com/massachusetts/dorchester/,https://phoatlas.com/stats/
+214,Dublin,CA,California,6,https://phoatlas.com/california/dublin/,https://phoatlas.com/stats/
+215,Escondido,CA,California,6,https://phoatlas.com/california/escondido/,https://phoatlas.com/stats/
+216,Eugene,OR,Oregon,6,https://phoatlas.com/oregon/eugene/,https://phoatlas.com/stats/
+217,Fayetteville,NC,North Carolina,6,https://phoatlas.com/north-carolina/fayetteville/,https://phoatlas.com/stats/
+218,Gainesville,FL,Florida,6,https://phoatlas.com/florida/gainesville/,https://phoatlas.com/stats/
+219,Grand Prairie,TX,Texas,6,https://phoatlas.com/texas/grand-prairie/,https://phoatlas.com/stats/
+220,Grand Rapids,MI,Michigan,6,https://phoatlas.com/michigan/grand-rapids/,https://phoatlas.com/stats/
+221,Greenville,SC,South Carolina,6,https://phoatlas.com/south-carolina/greenville/,https://phoatlas.com/stats/
+222,Gretna,LA,Louisiana,6,https://phoatlas.com/louisiana/gretna/,https://phoatlas.com/stats/
+223,Henderson,NV,Nevada,6,https://phoatlas.com/nevada/henderson/,https://phoatlas.com/stats/
+224,Los Gatos,CA,California,6,https://phoatlas.com/california/los-gatos/,https://phoatlas.com/stats/
+225,Mountain View,CA,California,6,https://phoatlas.com/california/mountain-view/,https://phoatlas.com/stats/
+226,Myrtle Beach,SC,South Carolina,6,https://phoatlas.com/south-carolina/myrtle-beach/,https://phoatlas.com/stats/
+227,Oceanside,CA,California,6,https://phoatlas.com/california/oceanside/,https://phoatlas.com/stats/
+228,Palo Alto,CA,California,6,https://phoatlas.com/california/palo-alto/,https://phoatlas.com/stats/
+229,Pasadena,CA,California,6,https://phoatlas.com/california/pasadena/,https://phoatlas.com/stats/
+230,Pomona,CA,California,6,https://phoatlas.com/california/pomona/,https://phoatlas.com/stats/
+231,Rochester,NY,New York,6,https://phoatlas.com/new-york/rochester/,https://phoatlas.com/stats/
+232,Salinas,CA,California,6,https://phoatlas.com/california/salinas/,https://phoatlas.com/stats/
+233,Sarasota,FL,Florida,6,https://phoatlas.com/florida/sarasota/,https://phoatlas.com/stats/
+234,Savannah,GA,Georgia,6,https://phoatlas.com/georgia/savannah/,https://phoatlas.com/stats/
+235,Shoreline,WA,Washington,6,https://phoatlas.com/washington/shoreline/,https://phoatlas.com/stats/
+236,Spokane,WA,Washington,6,https://phoatlas.com/washington/spokane/,https://phoatlas.com/stats/
+237,Aiea,HI,Hawaii,5,https://phoatlas.com/hawaii/aiea/,https://phoatlas.com/stats/
+238,Bremerton,WA,Washington,5,https://phoatlas.com/washington/bremerton/,https://phoatlas.com/stats/
+239,Campbell,CA,California,5,https://phoatlas.com/california/campbell/,https://phoatlas.com/stats/
+240,Cedar Park,TX,Texas,5,https://phoatlas.com/texas/cedar-park/,https://phoatlas.com/stats/
+241,Cerritos,CA,California,5,https://phoatlas.com/california/cerritos/,https://phoatlas.com/stats/
+242,Clearwater,FL,Florida,5,https://phoatlas.com/florida/clearwater/,https://phoatlas.com/stats/
+243,Concord,CA,California,5,https://phoatlas.com/california/concord/,https://phoatlas.com/stats/
+244,Conroe,TX,Texas,5,https://phoatlas.com/texas/conroe/,https://phoatlas.com/stats/
+245,Dayton,OH,Ohio,5,https://phoatlas.com/ohio/dayton/,https://phoatlas.com/stats/
+246,Doraville,GA,Georgia,5,https://phoatlas.com/georgia/doraville/,https://phoatlas.com/stats/
+247,Edmond,OK,Oklahoma,5,https://phoatlas.com/oklahoma/edmond/,https://phoatlas.com/stats/
+248,Fargo,ND,North Dakota,5,https://phoatlas.com/north-dakota/fargo/,https://phoatlas.com/stats/
+249,Flagstaff,AZ,Arizona,5,https://phoatlas.com/arizona/flagstaff/,https://phoatlas.com/stats/
+250,Friendswood,TX,Texas,5,https://phoatlas.com/texas/friendswood/,https://phoatlas.com/stats/

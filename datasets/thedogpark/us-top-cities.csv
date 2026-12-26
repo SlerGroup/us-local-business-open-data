@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,398,https://thedogparkatlas.com/new-york/new-york/,https://thedogparkatlas.com/stats/
+2,Chicago,IL,Illinois,281,https://thedogparkatlas.com/illinois/chicago/,https://thedogparkatlas.com/stats/
+3,Houston,TX,Texas,245,https://thedogparkatlas.com/texas/houston/,https://thedogparkatlas.com/stats/
+4,Los Angeles,CA,California,238,https://thedogparkatlas.com/california/los-angeles/,https://thedogparkatlas.com/stats/
+5,San Diego,CA,California,193,https://thedogparkatlas.com/california/san-diego/,https://thedogparkatlas.com/stats/
+6,Austin,TX,Texas,170,https://thedogparkatlas.com/texas/austin/,https://thedogparkatlas.com/stats/
+7,Phoenix,AZ,Arizona,153,https://thedogparkatlas.com/arizona/phoenix/,https://thedogparkatlas.com/stats/
+8,Las Vegas,NV,Nevada,139,https://thedogparkatlas.com/nevada/las-vegas/,https://thedogparkatlas.com/stats/
+9,Portland,OR,Oregon,133,https://thedogparkatlas.com/oregon/portland/,https://thedogparkatlas.com/stats/
+10,San Francisco,CA,California,133,https://thedogparkatlas.com/california/san-francisco/,https://thedogparkatlas.com/stats/
+11,San Antonio,TX,Texas,129,https://thedogparkatlas.com/texas/san-antonio/,https://thedogparkatlas.com/stats/
+12,Seattle,WA,Washington,128,https://thedogparkatlas.com/washington/seattle/,https://thedogparkatlas.com/stats/
+13,Denver,CO,Colorado,124,https://thedogparkatlas.com/colorado/denver/,https://thedogparkatlas.com/stats/
+14,Dallas,TX,Texas,121,https://thedogparkatlas.com/texas/dallas/,https://thedogparkatlas.com/stats/
+15,Miami,FL,Florida,121,https://thedogparkatlas.com/florida/miami/,https://thedogparkatlas.com/stats/
+16,Tampa,FL,Florida,115,https://thedogparkatlas.com/florida/tampa/,https://thedogparkatlas.com/stats/
+17,Atlanta,GA,Georgia,109,https://thedogparkatlas.com/georgia/atlanta/,https://thedogparkatlas.com/stats/
+18,Charlotte,NC,North Carolina,105,https://thedogparkatlas.com/north-carolina/charlotte/,https://thedogparkatlas.com/stats/
+19,Tucson,AZ,Arizona,104,https://thedogparkatlas.com/arizona/tucson/,https://thedogparkatlas.com/stats/
+20,Colorado Springs,CO,Colorado,101,https://thedogparkatlas.com/colorado/colorado-springs/,https://thedogparkatlas.com/stats/
+21,Brooklyn,NY,New York,99,https://thedogparkatlas.com/new-york/brooklyn/,https://thedogparkatlas.com/stats/
+22,Orlando,FL,Florida,91,https://thedogparkatlas.com/florida/orlando/,https://thedogparkatlas.com/stats/
+23,Jacksonville,FL,Florida,88,https://thedogparkatlas.com/florida/jacksonville/,https://thedogparkatlas.com/stats/
+24,Philadelphia,PA,Pennsylvania,87,https://thedogparkatlas.com/pennsylvania/philadelphia/,https://thedogparkatlas.com/stats/
+25,Indianapolis,IN,Indiana,86,https://thedogparkatlas.com/indiana/indianapolis/,https://thedogparkatlas.com/stats/
+26,Washington,DC,District of Columbia,78,https://thedogparkatlas.com/district-of-columbia/washington/,https://thedogparkatlas.com/stats/
+27,Cincinnati,OH,Ohio,77,https://thedogparkatlas.com/ohio/cincinnati/,https://thedogparkatlas.com/stats/
+28,Raleigh,NC,North Carolina,77,https://thedogparkatlas.com/north-carolina/raleigh/,https://thedogparkatlas.com/stats/
+29,San Jose,CA,California,77,https://thedogparkatlas.com/california/san-jose/,https://thedogparkatlas.com/stats/
+30,Columbus,OH,Ohio,75,https://thedogparkatlas.com/ohio/columbus/,https://thedogparkatlas.com/stats/
+31,Pittsburgh,PA,Pennsylvania,70,https://thedogparkatlas.com/pennsylvania/pittsburgh/,https://thedogparkatlas.com/stats/
+32,Louisville,KY,Kentucky,68,https://thedogparkatlas.com/kentucky/louisville/,https://thedogparkatlas.com/stats/
+33,Nashville,TN,Tennessee,66,https://thedogparkatlas.com/tennessee/nashville/,https://thedogparkatlas.com/stats/
+34,Sacramento,CA,California,65,https://thedogparkatlas.com/california/sacramento/,https://thedogparkatlas.com/stats/
+35,Albuquerque,NM,New Mexico,64,https://thedogparkatlas.com/new-mexico/albuquerque/,https://thedogparkatlas.com/stats/
+36,Naples,FL,Florida,64,https://thedogparkatlas.com/florida/naples/,https://thedogparkatlas.com/stats/
+37,Fort Worth,TX,Texas,62,https://thedogparkatlas.com/texas/fort-worth/,https://thedogparkatlas.com/stats/
+38,Knoxville,TN,Tennessee,59,https://thedogparkatlas.com/tennessee/knoxville/,https://thedogparkatlas.com/stats/
+39,Scottsdale,AZ,Arizona,59,https://thedogparkatlas.com/arizona/scottsdale/,https://thedogparkatlas.com/stats/
+40,Virginia Beach,VA,Virginia,57,https://thedogparkatlas.com/virginia/virginia-beach/,https://thedogparkatlas.com/stats/
+41,Omaha,NE,Nebraska,56,https://thedogparkatlas.com/nebraska/omaha/,https://thedogparkatlas.com/stats/
+42,New Orleans,LA,Louisiana,55,https://thedogparkatlas.com/louisiana/new-orleans/,https://thedogparkatlas.com/stats/
+43,Oklahoma City,OK,Oklahoma,54,https://thedogparkatlas.com/oklahoma/oklahoma-city/,https://thedogparkatlas.com/stats/
+44,Baltimore,MD,Maryland,53,https://thedogparkatlas.com/maryland/baltimore/,https://thedogparkatlas.com/stats/
+45,Madison,WI,Wisconsin,53,https://thedogparkatlas.com/wisconsin/madison/,https://thedogparkatlas.com/stats/
+46,Minneapolis,MN,Minnesota,53,https://thedogparkatlas.com/minnesota/minneapolis/,https://thedogparkatlas.com/stats/
+47,Sarasota,FL,Florida,53,https://thedogparkatlas.com/florida/sarasota/,https://thedogparkatlas.com/stats/
+48,West Palm Beach,FL,Florida,52,https://thedogparkatlas.com/florida/west-palm-beach/,https://thedogparkatlas.com/stats/
+49,Boston,MA,Massachusetts,51,https://thedogparkatlas.com/massachusetts/boston/,https://thedogparkatlas.com/stats/
+50,St Petersburg,FL,Florida,51,https://thedogparkatlas.com/florida/st-petersburg/,https://thedogparkatlas.com/stats/
+51,St Louis,MO,Missouri,50,https://thedogparkatlas.com/missouri/st-louis/,https://thedogparkatlas.com/stats/
+52,Fort Lauderdale,FL,Florida,49,https://thedogparkatlas.com/florida/fort-lauderdale/,https://thedogparkatlas.com/stats/
+53,Anchorage,AK,Alaska,48,https://thedogparkatlas.com/alaska/anchorage/,https://thedogparkatlas.com/stats/
+54,Fort Collins,CO,Colorado,48,https://thedogparkatlas.com/colorado/fort-collins/,https://thedogparkatlas.com/stats/
+55,Kansas City,MO,Missouri,48,https://thedogparkatlas.com/missouri/kansas-city/,https://thedogparkatlas.com/stats/
+56,Reno,NV,Nevada,47,https://thedogparkatlas.com/nevada/reno/,https://thedogparkatlas.com/stats/
+57,Alexandria,VA,Virginia,46,https://thedogparkatlas.com/virginia/alexandria/,https://thedogparkatlas.com/stats/
+58,Long Beach,CA,California,46,https://thedogparkatlas.com/california/long-beach/,https://thedogparkatlas.com/stats/
+59,Tulsa,OK,Oklahoma,45,https://thedogparkatlas.com/oklahoma/tulsa/,https://thedogparkatlas.com/stats/
+60,Huntsville,AL,Alabama,44,https://thedogparkatlas.com/alabama/huntsville/,https://thedogparkatlas.com/stats/
+61,Richmond,VA,Virginia,44,https://thedogparkatlas.com/virginia/richmond/,https://thedogparkatlas.com/stats/
+62,Tacoma,WA,Washington,44,https://thedogparkatlas.com/washington/tacoma/,https://thedogparkatlas.com/stats/
+63,Asheville,NC,North Carolina,43,https://thedogparkatlas.com/north-carolina/asheville/,https://thedogparkatlas.com/stats/
+64,Boise,ID,Idaho,43,https://thedogparkatlas.com/idaho/boise/,https://thedogparkatlas.com/stats/
+65,Honolulu,HI,Hawaii,43,https://thedogparkatlas.com/hawaii/honolulu/,https://thedogparkatlas.com/stats/
+66,Lincoln,NE,Nebraska,43,https://thedogparkatlas.com/nebraska/lincoln/,https://thedogparkatlas.com/stats/
+67,Wilmington,NC,North Carolina,43,https://thedogparkatlas.com/north-carolina/wilmington/,https://thedogparkatlas.com/stats/
+68,Memphis,TN,Tennessee,42,https://thedogparkatlas.com/tennessee/memphis/,https://thedogparkatlas.com/stats/
+69,Mesa,AZ,Arizona,42,https://thedogparkatlas.com/arizona/mesa/,https://thedogparkatlas.com/stats/
+70,Rochester,NY,New York,42,https://thedogparkatlas.com/new-york/rochester/,https://thedogparkatlas.com/stats/
+71,Santa Rosa,CA,California,42,https://thedogparkatlas.com/california/santa-rosa/,https://thedogparkatlas.com/stats/
+72,Greensboro,NC,North Carolina,41,https://thedogparkatlas.com/north-carolina/greensboro/,https://thedogparkatlas.com/stats/
+73,Plano,TX,Texas,41,https://thedogparkatlas.com/texas/plano/,https://thedogparkatlas.com/stats/
+74,Tallahassee,FL,Florida,41,https://thedogparkatlas.com/florida/tallahassee/,https://thedogparkatlas.com/stats/
+75,Bradenton,FL,Florida,40,https://thedogparkatlas.com/florida/bradenton/,https://thedogparkatlas.com/stats/
+76,Durham,NC,North Carolina,40,https://thedogparkatlas.com/north-carolina/durham/,https://thedogparkatlas.com/stats/
+77,Oakland,CA,California,40,https://thedogparkatlas.com/california/oakland/,https://thedogparkatlas.com/stats/
+78,Alpharetta,GA,Georgia,39,https://thedogparkatlas.com/georgia/alpharetta/,https://thedogparkatlas.com/stats/
+79,Cleveland,OH,Ohio,39,https://thedogparkatlas.com/ohio/cleveland/,https://thedogparkatlas.com/stats/
+80,Columbia,SC,South Carolina,39,https://thedogparkatlas.com/south-carolina/columbia/,https://thedogparkatlas.com/stats/
+81,Vancouver,WA,Washington,39,https://thedogparkatlas.com/washington/vancouver/,https://thedogparkatlas.com/stats/
+82,Arlington,VA,Virginia,38,https://thedogparkatlas.com/virginia/arlington/,https://thedogparkatlas.com/stats/
+83,Marietta,GA,Georgia,38,https://thedogparkatlas.com/georgia/marietta/,https://thedogparkatlas.com/stats/
+84,Salt Lake City,UT,Utah,38,https://thedogparkatlas.com/utah/salt-lake-city/,https://thedogparkatlas.com/stats/
+85,Spring,TX,Texas,38,https://thedogparkatlas.com/texas/spring/,https://thedogparkatlas.com/stats/
+86,Wichita,KS,Kansas,38,https://thedogparkatlas.com/kansas/wichita/,https://thedogparkatlas.com/stats/
+87,Gainesville,FL,Florida,37,https://thedogparkatlas.com/florida/gainesville/,https://thedogparkatlas.com/stats/
+88,Katy,TX,Texas,37,https://thedogparkatlas.com/texas/katy/,https://thedogparkatlas.com/stats/
+89,Milwaukee,WI,Wisconsin,37,https://thedogparkatlas.com/wisconsin/milwaukee/,https://thedogparkatlas.com/stats/
+90,Chandler,AZ,Arizona,36,https://thedogparkatlas.com/arizona/chandler/,https://thedogparkatlas.com/stats/
+91,Decatur,GA,Georgia,36,https://thedogparkatlas.com/georgia/decatur/,https://thedogparkatlas.com/stats/
+92,El Paso,TX,Texas,36,https://thedogparkatlas.com/texas/el-paso/,https://thedogparkatlas.com/stats/
+93,Fort Myers,FL,Florida,36,https://thedogparkatlas.com/florida/fort-myers/,https://thedogparkatlas.com/stats/
+94,Grand Rapids,MI,Michigan,36,https://thedogparkatlas.com/michigan/grand-rapids/,https://thedogparkatlas.com/stats/
+95,Boca Raton,FL,Florida,35,https://thedogparkatlas.com/florida/boca-raton/,https://thedogparkatlas.com/stats/
+96,Charleston,SC,South Carolina,35,https://thedogparkatlas.com/south-carolina/charleston/,https://thedogparkatlas.com/stats/
+97,Detroit,MI,Michigan,35,https://thedogparkatlas.com/michigan/detroit/,https://thedogparkatlas.com/stats/
+98,Buffalo,NY,New York,34,https://thedogparkatlas.com/new-york/buffalo/,https://thedogparkatlas.com/stats/
+99,Ocala,FL,Florida,34,https://thedogparkatlas.com/florida/ocala/,https://thedogparkatlas.com/stats/
+100,Savannah,GA,Georgia,34,https://thedogparkatlas.com/georgia/savannah/,https://thedogparkatlas.com/stats/
+101,Spokane,WA,Washington,34,https://thedogparkatlas.com/washington/spokane/,https://thedogparkatlas.com/stats/
+102,Conroe,TX,Texas,33,https://thedogparkatlas.com/texas/conroe/,https://thedogparkatlas.com/stats/
+103,Evansville,IN,Indiana,33,https://thedogparkatlas.com/indiana/evansville/,https://thedogparkatlas.com/stats/
+104,Littleton,CO,Colorado,33,https://thedogparkatlas.com/colorado/littleton/,https://thedogparkatlas.com/stats/
+105,Pensacola,FL,Florida,33,https://thedogparkatlas.com/florida/pensacola/,https://thedogparkatlas.com/stats/
+106,Birmingham,AL,Alabama,32,https://thedogparkatlas.com/alabama/birmingham/,https://thedogparkatlas.com/stats/
+107,Cumming,GA,Georgia,32,https://thedogparkatlas.com/georgia/cumming/,https://thedogparkatlas.com/stats/
+108,Salem,OR,Oregon,32,https://thedogparkatlas.com/oregon/salem/,https://thedogparkatlas.com/stats/
+109,Springfield,MO,Missouri,32,https://thedogparkatlas.com/missouri/springfield/,https://thedogparkatlas.com/stats/
+110,St Augustine,FL,Florida,32,https://thedogparkatlas.com/florida/st-augustine/,https://thedogparkatlas.com/stats/
+111,Amarillo,TX,Texas,31,https://thedogparkatlas.com/texas/amarillo/,https://thedogparkatlas.com/stats/
+112,Brooksville,FL,Florida,31,https://thedogparkatlas.com/florida/brooksville/,https://thedogparkatlas.com/stats/
+113,Greenville,SC,South Carolina,31,https://thedogparkatlas.com/south-carolina/greenville/,https://thedogparkatlas.com/stats/
+114,Mooresville,NC,North Carolina,31,https://thedogparkatlas.com/north-carolina/mooresville/,https://thedogparkatlas.com/stats/
+115,Naperville,IL,Illinois,31,https://thedogparkatlas.com/illinois/naperville/,https://thedogparkatlas.com/stats/
+116,Chattanooga,TN,Tennessee,30,https://thedogparkatlas.com/tennessee/chattanooga/,https://thedogparkatlas.com/stats/
+117,Eugene,OR,Oregon,30,https://thedogparkatlas.com/oregon/eugene/,https://thedogparkatlas.com/stats/
+118,Frederick,MD,Maryland,30,https://thedogparkatlas.com/maryland/frederick/,https://thedogparkatlas.com/stats/
+119,Gilbert,AZ,Arizona,30,https://thedogparkatlas.com/arizona/gilbert/,https://thedogparkatlas.com/stats/
+120,Henderson,NV,Nevada,30,https://thedogparkatlas.com/nevada/henderson/,https://thedogparkatlas.com/stats/
+121,Aurora,CO,Colorado,29,https://thedogparkatlas.com/colorado/aurora/,https://thedogparkatlas.com/stats/
+122,Cary,NC,North Carolina,29,https://thedogparkatlas.com/north-carolina/cary/,https://thedogparkatlas.com/stats/
+123,Des Moines,IA,Iowa,29,https://thedogparkatlas.com/iowa/des-moines/,https://thedogparkatlas.com/stats/
+124,Myrtle Beach,SC,South Carolina,29,https://thedogparkatlas.com/south-carolina/myrtle-beach/,https://thedogparkatlas.com/stats/
+125,Santa Monica,CA,California,29,https://thedogparkatlas.com/california/santa-monica/,https://thedogparkatlas.com/stats/
+126,Bend,OR,Oregon,28,https://thedogparkatlas.com/oregon/bend/,https://thedogparkatlas.com/stats/
+127,Little Rock,AR,Arkansas,28,https://thedogparkatlas.com/arkansas/little-rock/,https://thedogparkatlas.com/stats/
+128,Lubbock,TX,Texas,28,https://thedogparkatlas.com/texas/lubbock/,https://thedogparkatlas.com/stats/
+129,Baton Rouge,LA,Louisiana,27,https://thedogparkatlas.com/louisiana/baton-rouge/,https://thedogparkatlas.com/stats/
+130,Billings,MT,Montana,27,https://thedogparkatlas.com/montana/billings/,https://thedogparkatlas.com/stats/
+131,Carrollton,TX,Texas,27,https://thedogparkatlas.com/texas/carrollton/,https://thedogparkatlas.com/stats/
+132,Castle Rock,CO,Colorado,27,https://thedogparkatlas.com/colorado/castle-rock/,https://thedogparkatlas.com/stats/
+133,Clearwater,FL,Florida,27,https://thedogparkatlas.com/florida/clearwater/,https://thedogparkatlas.com/stats/
+134,Fayetteville,AR,Arkansas,27,https://thedogparkatlas.com/arkansas/fayetteville/,https://thedogparkatlas.com/stats/
+135,Fredericksburg,VA,Virginia,27,https://thedogparkatlas.com/virginia/fredericksburg/,https://thedogparkatlas.com/stats/
+136,Jersey City,NJ,New Jersey,27,https://thedogparkatlas.com/new-jersey/jersey-city/,https://thedogparkatlas.com/stats/
+137,Miami Beach,FL,Florida,27,https://thedogparkatlas.com/florida/miami-beach/,https://thedogparkatlas.com/stats/
+138,Rockville,MD,Maryland,27,https://thedogparkatlas.com/maryland/rockville/,https://thedogparkatlas.com/stats/
+139,Tempe,AZ,Arizona,27,https://thedogparkatlas.com/arizona/tempe/,https://thedogparkatlas.com/stats/
+140,Edmond,OK,Oklahoma,26,https://thedogparkatlas.com/oklahoma/edmond/,https://thedogparkatlas.com/stats/
+141,Fargo,ND,North Dakota,26,https://thedogparkatlas.com/north-dakota/fargo/,https://thedogparkatlas.com/stats/
+142,Fresno,CA,California,26,https://thedogparkatlas.com/california/fresno/,https://thedogparkatlas.com/stats/
+143,Frisco,TX,Texas,26,https://thedogparkatlas.com/texas/frisco/,https://thedogparkatlas.com/stats/
+144,Lafayette,LA,Louisiana,26,https://thedogparkatlas.com/louisiana/lafayette/,https://thedogparkatlas.com/stats/
+145,Lexington,KY,Kentucky,26,https://thedogparkatlas.com/kentucky/lexington/,https://thedogparkatlas.com/stats/
+146,Melbourne,FL,Florida,26,https://thedogparkatlas.com/florida/melbourne/,https://thedogparkatlas.com/stats/
+147,Mobile,AL,Alabama,26,https://thedogparkatlas.com/alabama/mobile/,https://thedogparkatlas.com/stats/
+148,Sioux Falls,SD,South Dakota,26,https://thedogparkatlas.com/south-dakota/sioux-falls/,https://thedogparkatlas.com/stats/
+149,Temecula,CA,California,26,https://thedogparkatlas.com/california/temecula/,https://thedogparkatlas.com/stats/
+150,Weatherford,TX,Texas,26,https://thedogparkatlas.com/texas/weatherford/,https://thedogparkatlas.com/stats/
+151,Clarksville,TN,Tennessee,25,https://thedogparkatlas.com/tennessee/clarksville/,https://thedogparkatlas.com/stats/
+152,Fort Wayne,IN,Indiana,25,https://thedogparkatlas.com/indiana/fort-wayne/,https://thedogparkatlas.com/stats/
+153,Georgetown,TX,Texas,25,https://thedogparkatlas.com/texas/georgetown/,https://thedogparkatlas.com/stats/
+154,Grand Junction,CO,Colorado,25,https://thedogparkatlas.com/colorado/grand-junction/,https://thedogparkatlas.com/stats/
+155,Lakeland,FL,Florida,25,https://thedogparkatlas.com/florida/lakeland/,https://thedogparkatlas.com/stats/
+156,Lakewood,CO,Colorado,25,https://thedogparkatlas.com/colorado/lakewood/,https://thedogparkatlas.com/stats/
+157,Longmont,CO,Colorado,25,https://thedogparkatlas.com/colorado/longmont/,https://thedogparkatlas.com/stats/
+158,McKinney,TX,Texas,25,https://thedogparkatlas.com/texas/mckinney/,https://thedogparkatlas.com/stats/
+159,Missoula,MT,Montana,25,https://thedogparkatlas.com/montana/missoula/,https://thedogparkatlas.com/stats/
+160,Morgantown,WV,West Virginia,25,https://thedogparkatlas.com/west-virginia/morgantown/,https://thedogparkatlas.com/stats/
+161,Murfreesboro,TN,Tennessee,25,https://thedogparkatlas.com/tennessee/murfreesboro/,https://thedogparkatlas.com/stats/
+162,Pompano Beach,FL,Florida,25,https://thedogparkatlas.com/florida/pompano-beach/,https://thedogparkatlas.com/stats/
+163,Santa Clarita,CA,California,25,https://thedogparkatlas.com/california/santa-clarita/,https://thedogparkatlas.com/stats/
+164,Santa Fe,NM,New Mexico,25,https://thedogparkatlas.com/new-mexico/santa-fe/,https://thedogparkatlas.com/stats/
+165,Toledo,OH,Ohio,25,https://thedogparkatlas.com/ohio/toledo/,https://thedogparkatlas.com/stats/
+166,Winston-Salem,NC,North Carolina,25,https://thedogparkatlas.com/north-carolina/winston-salem/,https://thedogparkatlas.com/stats/
+167,Dayton,OH,Ohio,24,https://thedogparkatlas.com/ohio/dayton/,https://thedogparkatlas.com/stats/
+168,Duluth,MN,Minnesota,24,https://thedogparkatlas.com/minnesota/duluth/,https://thedogparkatlas.com/stats/
+169,Encinitas,CA,California,24,https://thedogparkatlas.com/california/encinitas/,https://thedogparkatlas.com/stats/
+170,Everett,WA,Washington,24,https://thedogparkatlas.com/washington/everett/,https://thedogparkatlas.com/stats/
+171,Las Cruces,NM,New Mexico,24,https://thedogparkatlas.com/new-mexico/las-cruces/,https://thedogparkatlas.com/stats/
+172,Magnolia,TX,Texas,24,https://thedogparkatlas.com/texas/magnolia/,https://thedogparkatlas.com/stats/
+173,New Braunfels,TX,Texas,24,https://thedogparkatlas.com/texas/new-braunfels/,https://thedogparkatlas.com/stats/
+174,St Paul,MN,Minnesota,24,https://thedogparkatlas.com/minnesota/st-paul/,https://thedogparkatlas.com/stats/
+175,Aiken,SC,South Carolina,23,https://thedogparkatlas.com/south-carolina/aiken/,https://thedogparkatlas.com/stats/
+176,Bakersfield,CA,California,23,https://thedogparkatlas.com/california/bakersfield/,https://thedogparkatlas.com/stats/
+177,Bloomington,IN,Indiana,23,https://thedogparkatlas.com/indiana/bloomington/,https://thedogparkatlas.com/stats/
+178,Cedar Rapids,IA,Iowa,23,https://thedogparkatlas.com/iowa/cedar-rapids/,https://thedogparkatlas.com/stats/
+179,Chesapeake,VA,Virginia,23,https://thedogparkatlas.com/virginia/chesapeake/,https://thedogparkatlas.com/stats/
+180,Gig Harbor,WA,Washington,23,https://thedogparkatlas.com/washington/gig-harbor/,https://thedogparkatlas.com/stats/
+181,Green Bay,WI,Wisconsin,23,https://thedogparkatlas.com/wisconsin/green-bay/,https://thedogparkatlas.com/stats/
+182,Jupiter,FL,Florida,23,https://thedogparkatlas.com/florida/jupiter/,https://thedogparkatlas.com/stats/
+183,Lawrenceville,GA,Georgia,23,https://thedogparkatlas.com/georgia/lawrenceville/,https://thedogparkatlas.com/stats/
+184,Montgomery,TX,Texas,23,https://thedogparkatlas.com/texas/montgomery/,https://thedogparkatlas.com/stats/
+185,Overland Park,KS,Kansas,23,https://thedogparkatlas.com/kansas/overland-park/,https://thedogparkatlas.com/stats/
+186,Palm City,FL,Florida,23,https://thedogparkatlas.com/florida/palm-city/,https://thedogparkatlas.com/stats/
+187,Panama City,FL,Florida,23,https://thedogparkatlas.com/florida/panama-city/,https://thedogparkatlas.com/stats/
+188,Pasadena,CA,California,23,https://thedogparkatlas.com/california/pasadena/,https://thedogparkatlas.com/stats/
+189,Roanoke,VA,Virginia,23,https://thedogparkatlas.com/virginia/roanoke/,https://thedogparkatlas.com/stats/
+190,San Mateo,CA,California,23,https://thedogparkatlas.com/california/san-mateo/,https://thedogparkatlas.com/stats/
+191,Tyler,TX,Texas,23,https://thedogparkatlas.com/texas/tyler/,https://thedogparkatlas.com/stats/
+192,Ann Arbor,MI,Michigan,22,https://thedogparkatlas.com/michigan/ann-arbor/,https://thedogparkatlas.com/stats/
+193,Arvada,CO,Colorado,22,https://thedogparkatlas.com/colorado/arvada/,https://thedogparkatlas.com/stats/
+194,Boulder,CO,Colorado,22,https://thedogparkatlas.com/colorado/boulder/,https://thedogparkatlas.com/stats/
+195,Canton,GA,Georgia,22,https://thedogparkatlas.com/georgia/canton/,https://thedogparkatlas.com/stats/
+196,Hillsboro,OR,Oregon,22,https://thedogparkatlas.com/oregon/hillsboro/,https://thedogparkatlas.com/stats/
+197,Huntington Beach,CA,California,22,https://thedogparkatlas.com/california/huntington-beach/,https://thedogparkatlas.com/stats/
+198,Leander,TX,Texas,22,https://thedogparkatlas.com/texas/leander/,https://thedogparkatlas.com/stats/
+199,Medina,OH,Ohio,22,https://thedogparkatlas.com/ohio/medina/,https://thedogparkatlas.com/stats/
+200,Newport Beach,CA,California,22,https://thedogparkatlas.com/california/newport-beach/,https://thedogparkatlas.com/stats/
+201,Olympia,WA,Washington,22,https://thedogparkatlas.com/washington/olympia/,https://thedogparkatlas.com/stats/
+202,Petaluma,CA,California,22,https://thedogparkatlas.com/california/petaluma/,https://thedogparkatlas.com/stats/
+203,Saint Louis,MO,Missouri,22,https://thedogparkatlas.com/missouri/saint-louis/,https://thedogparkatlas.com/stats/
+204,Silver Spring,MD,Maryland,22,https://thedogparkatlas.com/maryland/silver-spring/,https://thedogparkatlas.com/stats/
+205,Winter Park,FL,Florida,22,https://thedogparkatlas.com/florida/winter-park/,https://thedogparkatlas.com/stats/
+206,Beaverton,OR,Oregon,21,https://thedogparkatlas.com/oregon/beaverton/,https://thedogparkatlas.com/stats/
+207,Bozeman,MT,Montana,21,https://thedogparkatlas.com/montana/bozeman/,https://thedogparkatlas.com/stats/
+208,Cleveland,TN,Tennessee,21,https://thedogparkatlas.com/tennessee/cleveland/,https://thedogparkatlas.com/stats/
+209,Crystal Lake,IL,Illinois,21,https://thedogparkatlas.com/illinois/crystal-lake/,https://thedogparkatlas.com/stats/
+210,Escondido,CA,California,21,https://thedogparkatlas.com/california/escondido/,https://thedogparkatlas.com/stats/
+211,Grass Valley,CA,California,21,https://thedogparkatlas.com/california/grass-valley/,https://thedogparkatlas.com/stats/
+212,Greenville,NC,North Carolina,21,https://thedogparkatlas.com/north-carolina/greenville/,https://thedogparkatlas.com/stats/
+213,Janesville,WI,Wisconsin,21,https://thedogparkatlas.com/wisconsin/janesville/,https://thedogparkatlas.com/stats/
+214,Meridian,ID,Idaho,21,https://thedogparkatlas.com/idaho/meridian/,https://thedogparkatlas.com/stats/
+215,Mt Pleasant,SC,South Carolina,21,https://thedogparkatlas.com/south-carolina/mt-pleasant/,https://thedogparkatlas.com/stats/
+216,Newark,DE,Delaware,21,https://thedogparkatlas.com/delaware/newark/,https://thedogparkatlas.com/stats/
+217,Norman,OK,Oklahoma,21,https://thedogparkatlas.com/oklahoma/norman/,https://thedogparkatlas.com/stats/
+218,Riverside,CA,California,21,https://thedogparkatlas.com/california/riverside/,https://thedogparkatlas.com/stats/
+219,San Rafael,CA,California,21,https://thedogparkatlas.com/california/san-rafael/,https://thedogparkatlas.com/stats/
+220,Santa Barbara,CA,California,21,https://thedogparkatlas.com/california/santa-barbara/,https://thedogparkatlas.com/stats/
+221,Snohomish,WA,Washington,21,https://thedogparkatlas.com/washington/snohomish/,https://thedogparkatlas.com/stats/
+222,Warwick,RI,Rhode Island,21,https://thedogparkatlas.com/rhode-island/warwick/,https://thedogparkatlas.com/stats/
+223,Woodbridge,VA,Virginia,21,https://thedogparkatlas.com/virginia/woodbridge/,https://thedogparkatlas.com/stats/
+224,Woodstock,GA,Georgia,21,https://thedogparkatlas.com/georgia/woodstock/,https://thedogparkatlas.com/stats/
+225,Anaheim,CA,California,20,https://thedogparkatlas.com/california/anaheim/,https://thedogparkatlas.com/stats/
+226,Bellingham,WA,Washington,20,https://thedogparkatlas.com/washington/bellingham/,https://thedogparkatlas.com/stats/
+227,Bothell,WA,Washington,20,https://thedogparkatlas.com/washington/bothell/,https://thedogparkatlas.com/stats/
+228,Corpus Christi,TX,Texas,20,https://thedogparkatlas.com/texas/corpus-christi/,https://thedogparkatlas.com/stats/
+229,Durango,CO,Colorado,20,https://thedogparkatlas.com/colorado/durango/,https://thedogparkatlas.com/stats/
+230,Erie,PA,Pennsylvania,20,https://thedogparkatlas.com/pennsylvania/erie/,https://thedogparkatlas.com/stats/
+231,Irvine,CA,California,20,https://thedogparkatlas.com/california/irvine/,https://thedogparkatlas.com/stats/
+232,Macon,GA,Georgia,20,https://thedogparkatlas.com/georgia/macon/,https://thedogparkatlas.com/stats/
+233,Modesto,CA,California,20,https://thedogparkatlas.com/california/modesto/,https://thedogparkatlas.com/stats/
+234,Mt Juliet,TN,Tennessee,20,https://thedogparkatlas.com/tennessee/mt-juliet/,https://thedogparkatlas.com/stats/
+235,Ogden,UT,Utah,20,https://thedogparkatlas.com/utah/ogden/,https://thedogparkatlas.com/stats/
+236,Peoria,AZ,Arizona,20,https://thedogparkatlas.com/arizona/peoria/,https://thedogparkatlas.com/stats/
+237,Rochester,MN,Minnesota,20,https://thedogparkatlas.com/minnesota/rochester/,https://thedogparkatlas.com/stats/
+238,Round Rock,TX,Texas,20,https://thedogparkatlas.com/texas/round-rock/,https://thedogparkatlas.com/stats/
+239,Stamford,CT,Connecticut,20,https://thedogparkatlas.com/connecticut/stamford/,https://thedogparkatlas.com/stats/
+240,Walnut Creek,CA,California,20,https://thedogparkatlas.com/california/walnut-creek/,https://thedogparkatlas.com/stats/
+241,Bellevue,WA,Washington,19,https://thedogparkatlas.com/washington/bellevue/,https://thedogparkatlas.com/stats/
+242,Burbank,CA,California,19,https://thedogparkatlas.com/california/burbank/,https://thedogparkatlas.com/stats/
+243,DeLand,FL,Florida,19,https://thedogparkatlas.com/florida/deland/,https://thedogparkatlas.com/stats/
+244,Fairfax,VA,Virginia,19,https://thedogparkatlas.com/virginia/fairfax/,https://thedogparkatlas.com/stats/
+245,Leesburg,VA,Virginia,19,https://thedogparkatlas.com/virginia/leesburg/,https://thedogparkatlas.com/stats/
+246,Longview,TX,Texas,19,https://thedogparkatlas.com/texas/longview/,https://thedogparkatlas.com/stats/
+247,Norfolk,VA,Virginia,19,https://thedogparkatlas.com/virginia/norfolk/,https://thedogparkatlas.com/stats/
+248,Parker,CO,Colorado,19,https://thedogparkatlas.com/colorado/parker/,https://thedogparkatlas.com/stats/
+249,Santa Cruz,CA,California,19,https://thedogparkatlas.com/california/santa-cruz/,https://thedogparkatlas.com/stats/
+250,Shreveport,LA,Louisiana,19,https://thedogparkatlas.com/louisiana/shreveport/,https://thedogparkatlas.com/stats/

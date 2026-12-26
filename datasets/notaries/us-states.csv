@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,8158,39431263,20.69,59.6,16.9,https://notariesatlas.com/stats/
+TX,Texas,4927,31290831,15.75,57.7,14.7,https://notariesatlas.com/stats/
+FL,Florida,4834,23372215,20.68,55.3,14.9,https://notariesatlas.com/stats/
+NY,New York,2810,19867248,14.14,60.7,15.0,https://notariesatlas.com/stats/
+GA,Georgia,1910,11180878,17.08,55.2,13.0,https://notariesatlas.com/stats/
+IL,Illinois,1771,12710158,13.93,60.5,15.9,https://notariesatlas.com/stats/
+PA,Pennsylvania,1744,13078751,13.33,57.1,19.3,https://notariesatlas.com/stats/
+VA,Virginia,1361,8811195,15.45,64.2,16.0,https://notariesatlas.com/stats/
+NC,North Carolina,1258,11046024,11.39,59.1,14.9,https://notariesatlas.com/stats/
+OH,Ohio,1214,11883304,10.22,56.3,16.0,https://notariesatlas.com/stats/
+AZ,Arizona,1206,7582384,15.91,63.7,17.1,https://notariesatlas.com/stats/
+MI,Michigan,1200,10140459,11.83,58.8,14.7,https://notariesatlas.com/stats/
+NJ,New Jersey,1108,9500851,11.66,58.9,14.9,https://notariesatlas.com/stats/
+MD,Maryland,982,6263220,15.68,60.4,16.7,https://notariesatlas.com/stats/
+WA,Washington,948,7958180,11.91,65.7,19.6,https://notariesatlas.com/stats/
+CO,Colorado,909,5957493,15.26,64.2,19.0,https://notariesatlas.com/stats/
+MA,Massachusetts,875,7136171,12.26,62.2,13.8,https://notariesatlas.com/stats/
+MO,Missouri,782,6245466,12.52,64.3,19.3,https://notariesatlas.com/stats/
+TN,Tennessee,771,7227750,10.67,60.4,17.5,https://notariesatlas.com/stats/
+LA,Louisiana,767,4597740,16.68,53.6,17.9,https://notariesatlas.com/stats/
+SC,South Carolina,664,5478831,12.12,57.1,17.8,https://notariesatlas.com/stats/
+IN,Indiana,659,6924275,9.52,56.6,14.3,https://notariesatlas.com/stats/
+NV,Nevada,659,3267467,20.17,55.8,17.5,https://notariesatlas.com/stats/
+MN,Minnesota,639,5793151,11.03,62.1,17.8,https://notariesatlas.com/stats/
+WI,Wisconsin,620,5960975,10.4,61.6,15.6,https://notariesatlas.com/stats/
+AL,Alabama,548,5157699,10.62,50.5,10.0,https://notariesatlas.com/stats/
+OR,Oregon,536,4272371,12.55,66.6,16.8,https://notariesatlas.com/stats/
+OK,Oklahoma,475,4095393,11.6,56.0,14.7,https://notariesatlas.com/stats/
+UT,Utah,429,3503613,12.24,65.5,21.0,https://notariesatlas.com/stats/
+KY,Kentucky,418,4588372,9.11,56.5,11.5,https://notariesatlas.com/stats/
+CT,Connecticut,410,3675069,11.16,55.9,11.7,https://notariesatlas.com/stats/
+IA,Iowa,350,3241488,10.8,66.3,30.6,https://notariesatlas.com/stats/
+KS,Kansas,320,2970606,10.77,61.3,14.1,https://notariesatlas.com/stats/
+AR,Arkansas,314,3088354,10.17,53.5,15.6,https://notariesatlas.com/stats/
+MS,Mississippi,301,2943045,10.23,51.5,8.6,https://notariesatlas.com/stats/
+ID,Idaho,262,2001619,13.09,72.9,19.1,https://notariesatlas.com/stats/
+NM,New Mexico,244,2130256,11.45,52.5,18.0,https://notariesatlas.com/stats/
+DC,District of Columbia,210,702250,29.9,67.6,18.6,https://notariesatlas.com/stats/
+NE,Nebraska,196,2005465,9.77,62.8,13.8,https://notariesatlas.com/stats/
+HI,Hawaii,179,1446146,12.38,60.9,15.1,https://notariesatlas.com/stats/
+MT,Montana,161,1137233,14.16,64.6,23.0,https://notariesatlas.com/stats/
+DE,Delaware,142,1051917,13.5,53.5,16.2,https://notariesatlas.com/stats/
+NH,New Hampshire,136,1409032,9.65,66.9,13.2,https://notariesatlas.com/stats/
+WV,West Virginia,131,1769979,7.4,67.9,6.1,https://notariesatlas.com/stats/
+RI,Rhode Island,119,1112308,10.7,60.5,15.1,https://notariesatlas.com/stats/
+ME,Maine,118,1405012,8.4,53.4,12.7,https://notariesatlas.com/stats/
+SD,South Dakota,98,924669,10.6,65.3,22.4,https://notariesatlas.com/stats/
+WY,Wyoming,85,587618,14.47,51.8,12.9,https://notariesatlas.com/stats/
+ND,North Dakota,82,796568,10.29,58.5,8.5,https://notariesatlas.com/stats/
+AK,Alaska,79,740133,10.67,70.9,22.8,https://notariesatlas.com/stats/
+VT,Vermont,50,648493,7.71,60.0,10.0,https://notariesatlas.com/stats/

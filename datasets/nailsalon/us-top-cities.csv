@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1930,https://nailsalonatlas.com/new-york/new-york/,https://nailsalonatlas.com/stats/
+2,Houston,TX,Texas,1220,https://nailsalonatlas.com/texas/houston/,https://nailsalonatlas.com/stats/
+3,Los Angeles,CA,California,819,https://nailsalonatlas.com/california/los-angeles/,https://nailsalonatlas.com/stats/
+4,Chicago,IL,Illinois,797,https://nailsalonatlas.com/illinois/chicago/,https://nailsalonatlas.com/stats/
+5,Las Vegas,NV,Nevada,618,https://nailsalonatlas.com/nevada/las-vegas/,https://nailsalonatlas.com/stats/
+6,San Antonio,TX,Texas,600,https://nailsalonatlas.com/texas/san-antonio/,https://nailsalonatlas.com/stats/
+7,Philadelphia,PA,Pennsylvania,540,https://nailsalonatlas.com/pennsylvania/philadelphia/,https://nailsalonatlas.com/stats/
+8,Miami,FL,Florida,526,https://nailsalonatlas.com/florida/miami/,https://nailsalonatlas.com/stats/
+9,Brooklyn,NY,New York,475,https://nailsalonatlas.com/new-york/brooklyn/,https://nailsalonatlas.com/stats/
+10,Orlando,FL,Florida,428,https://nailsalonatlas.com/florida/orlando/,https://nailsalonatlas.com/stats/
+11,Dallas,TX,Texas,412,https://nailsalonatlas.com/texas/dallas/,https://nailsalonatlas.com/stats/
+12,Phoenix,AZ,Arizona,403,https://nailsalonatlas.com/arizona/phoenix/,https://nailsalonatlas.com/stats/
+13,San Diego,CA,California,398,https://nailsalonatlas.com/california/san-diego/,https://nailsalonatlas.com/stats/
+14,Charlotte,NC,North Carolina,396,https://nailsalonatlas.com/north-carolina/charlotte/,https://nailsalonatlas.com/stats/
+15,Tampa,FL,Florida,393,https://nailsalonatlas.com/florida/tampa/,https://nailsalonatlas.com/stats/
+16,Jacksonville,FL,Florida,373,https://nailsalonatlas.com/florida/jacksonville/,https://nailsalonatlas.com/stats/
+17,Austin,TX,Texas,372,https://nailsalonatlas.com/texas/austin/,https://nailsalonatlas.com/stats/
+18,Atlanta,GA,Georgia,325,https://nailsalonatlas.com/georgia/atlanta/,https://nailsalonatlas.com/stats/
+19,San Jose,CA,California,303,https://nailsalonatlas.com/california/san-jose/,https://nailsalonatlas.com/stats/
+20,San Francisco,CA,California,281,https://nailsalonatlas.com/california/san-francisco/,https://nailsalonatlas.com/stats/
+21,Sacramento,CA,California,262,https://nailsalonatlas.com/california/sacramento/,https://nailsalonatlas.com/stats/
+22,El Paso,TX,Texas,260,https://nailsalonatlas.com/texas/el-paso/,https://nailsalonatlas.com/stats/
+23,Oklahoma City,OK,Oklahoma,249,https://nailsalonatlas.com/oklahoma/oklahoma-city/,https://nailsalonatlas.com/stats/
+24,Memphis,TN,Tennessee,248,https://nailsalonatlas.com/tennessee/memphis/,https://nailsalonatlas.com/stats/
+25,Indianapolis,IN,Indiana,244,https://nailsalonatlas.com/indiana/indianapolis/,https://nailsalonatlas.com/stats/
+26,Tucson,AZ,Arizona,239,https://nailsalonatlas.com/arizona/tucson/,https://nailsalonatlas.com/stats/
+27,Columbus,OH,Ohio,235,https://nailsalonatlas.com/ohio/columbus/,https://nailsalonatlas.com/stats/
+28,Fort Worth,TX,Texas,233,https://nailsalonatlas.com/texas/fort-worth/,https://nailsalonatlas.com/stats/
+29,Denver,CO,Colorado,231,https://nailsalonatlas.com/colorado/denver/,https://nailsalonatlas.com/stats/
+30,Bronx,NY,New York,225,https://nailsalonatlas.com/new-york/bronx/,https://nailsalonatlas.com/stats/
+31,Louisville,KY,Kentucky,215,https://nailsalonatlas.com/kentucky/louisville/,https://nailsalonatlas.com/stats/
+32,Albuquerque,NM,New Mexico,207,https://nailsalonatlas.com/new-mexico/albuquerque/,https://nailsalonatlas.com/stats/
+33,Portland,OR,Oregon,207,https://nailsalonatlas.com/oregon/portland/,https://nailsalonatlas.com/stats/
+34,Baton Rouge,LA,Louisiana,204,https://nailsalonatlas.com/louisiana/baton-rouge/,https://nailsalonatlas.com/stats/
+35,Raleigh,NC,North Carolina,204,https://nailsalonatlas.com/north-carolina/raleigh/,https://nailsalonatlas.com/stats/
+36,Nashville,TN,Tennessee,202,https://nailsalonatlas.com/tennessee/nashville/,https://nailsalonatlas.com/stats/
+37,Katy,TX,Texas,191,https://nailsalonatlas.com/texas/katy/,https://nailsalonatlas.com/stats/
+38,Seattle,WA,Washington,177,https://nailsalonatlas.com/washington/seattle/,https://nailsalonatlas.com/stats/
+39,Washington,DC,District of Columbia,175,https://nailsalonatlas.com/district-of-columbia/washington/,https://nailsalonatlas.com/stats/
+40,Virginia Beach,VA,Virginia,174,https://nailsalonatlas.com/virginia/virginia-beach/,https://nailsalonatlas.com/stats/
+41,Mesa,AZ,Arizona,173,https://nailsalonatlas.com/arizona/mesa/,https://nailsalonatlas.com/stats/
+42,Greensboro,NC,North Carolina,172,https://nailsalonatlas.com/north-carolina/greensboro/,https://nailsalonatlas.com/stats/
+43,Naples,FL,Florida,171,https://nailsalonatlas.com/florida/naples/,https://nailsalonatlas.com/stats/
+44,Scottsdale,AZ,Arizona,168,https://nailsalonatlas.com/arizona/scottsdale/,https://nailsalonatlas.com/stats/
+45,Colorado Springs,CO,Colorado,167,https://nailsalonatlas.com/colorado/colorado-springs/,https://nailsalonatlas.com/stats/
+46,Long Beach,CA,California,165,https://nailsalonatlas.com/california/long-beach/,https://nailsalonatlas.com/stats/
+47,Cincinnati,OH,Ohio,162,https://nailsalonatlas.com/ohio/cincinnati/,https://nailsalonatlas.com/stats/
+48,Kissimmee,FL,Florida,157,https://nailsalonatlas.com/florida/kissimmee/,https://nailsalonatlas.com/stats/
+49,Milwaukee,WI,Wisconsin,157,https://nailsalonatlas.com/wisconsin/milwaukee/,https://nailsalonatlas.com/stats/
+50,Tulsa,OK,Oklahoma,157,https://nailsalonatlas.com/oklahoma/tulsa/,https://nailsalonatlas.com/stats/
+51,Fresno,CA,California,155,https://nailsalonatlas.com/california/fresno/,https://nailsalonatlas.com/stats/
+52,Kansas City,MO,Missouri,154,https://nailsalonatlas.com/missouri/kansas-city/,https://nailsalonatlas.com/stats/
+53,New Orleans,LA,Louisiana,154,https://nailsalonatlas.com/louisiana/new-orleans/,https://nailsalonatlas.com/stats/
+54,Columbia,SC,South Carolina,152,https://nailsalonatlas.com/south-carolina/columbia/,https://nailsalonatlas.com/stats/
+55,Baltimore,MD,Maryland,151,https://nailsalonatlas.com/maryland/baltimore/,https://nailsalonatlas.com/stats/
+56,Pittsburgh,PA,Pennsylvania,151,https://nailsalonatlas.com/pennsylvania/pittsburgh/,https://nailsalonatlas.com/stats/
+57,Rochester,NY,New York,151,https://nailsalonatlas.com/new-york/rochester/,https://nailsalonatlas.com/stats/
+58,Omaha,NE,Nebraska,150,https://nailsalonatlas.com/nebraska/omaha/,https://nailsalonatlas.com/stats/
+59,Boston,MA,Massachusetts,148,https://nailsalonatlas.com/massachusetts/boston/,https://nailsalonatlas.com/stats/
+60,Fort Myers,FL,Florida,148,https://nailsalonatlas.com/florida/fort-myers/,https://nailsalonatlas.com/stats/
+61,Bakersfield,CA,California,144,https://nailsalonatlas.com/california/bakersfield/,https://nailsalonatlas.com/stats/
+62,Pensacola,FL,Florida,142,https://nailsalonatlas.com/florida/pensacola/,https://nailsalonatlas.com/stats/
+63,Spring,TX,Texas,140,https://nailsalonatlas.com/texas/spring/,https://nailsalonatlas.com/stats/
+64,Arlington,TX,Texas,139,https://nailsalonatlas.com/texas/arlington/,https://nailsalonatlas.com/stats/
+65,Detroit,MI,Michigan,138,https://nailsalonatlas.com/michigan/detroit/,https://nailsalonatlas.com/stats/
+66,Henderson,NV,Nevada,138,https://nailsalonatlas.com/nevada/henderson/,https://nailsalonatlas.com/stats/
+67,St Louis,MO,Missouri,138,https://nailsalonatlas.com/missouri/st-louis/,https://nailsalonatlas.com/stats/
+68,Wichita,KS,Kansas,137,https://nailsalonatlas.com/kansas/wichita/,https://nailsalonatlas.com/stats/
+69,Vancouver,WA,Washington,132,https://nailsalonatlas.com/washington/vancouver/,https://nailsalonatlas.com/stats/
+70,Chandler,AZ,Arizona,131,https://nailsalonatlas.com/arizona/chandler/,https://nailsalonatlas.com/stats/
+71,Plano,TX,Texas,130,https://nailsalonatlas.com/texas/plano/,https://nailsalonatlas.com/stats/
+72,Knoxville,TN,Tennessee,129,https://nailsalonatlas.com/tennessee/knoxville/,https://nailsalonatlas.com/stats/
+73,Glendale,AZ,Arizona,128,https://nailsalonatlas.com/arizona/glendale/,https://nailsalonatlas.com/stats/
+74,Mobile,AL,Alabama,127,https://nailsalonatlas.com/alabama/mobile/,https://nailsalonatlas.com/stats/
+75,St Petersburg,FL,Florida,126,https://nailsalonatlas.com/florida/st-petersburg/,https://nailsalonatlas.com/stats/
+76,Hialeah,FL,Florida,124,https://nailsalonatlas.com/florida/hialeah/,https://nailsalonatlas.com/stats/
+77,Richmond,VA,Virginia,124,https://nailsalonatlas.com/virginia/richmond/,https://nailsalonatlas.com/stats/
+78,Sarasota,FL,Florida,124,https://nailsalonatlas.com/florida/sarasota/,https://nailsalonatlas.com/stats/
+79,Marietta,GA,Georgia,122,https://nailsalonatlas.com/georgia/marietta/,https://nailsalonatlas.com/stats/
+80,Corpus Christi,TX,Texas,121,https://nailsalonatlas.com/texas/corpus-christi/,https://nailsalonatlas.com/stats/
+81,Fayetteville,NC,North Carolina,121,https://nailsalonatlas.com/north-carolina/fayetteville/,https://nailsalonatlas.com/stats/
+82,Lubbock,TX,Texas,121,https://nailsalonatlas.com/texas/lubbock/,https://nailsalonatlas.com/stats/
+83,Honolulu,HI,Hawaii,119,https://nailsalonatlas.com/hawaii/honolulu/,https://nailsalonatlas.com/stats/
+84,Huntington Beach,CA,California,118,https://nailsalonatlas.com/california/huntington-beach/,https://nailsalonatlas.com/stats/
+85,West Palm Beach,FL,Florida,118,https://nailsalonatlas.com/florida/west-palm-beach/,https://nailsalonatlas.com/stats/
+86,Gilbert,AZ,Arizona,114,https://nailsalonatlas.com/arizona/gilbert/,https://nailsalonatlas.com/stats/
+87,Aurora,CO,Colorado,111,https://nailsalonatlas.com/colorado/aurora/,https://nailsalonatlas.com/stats/
+88,Oakland,CA,California,111,https://nailsalonatlas.com/california/oakland/,https://nailsalonatlas.com/stats/
+89,Bradenton,FL,Florida,109,https://nailsalonatlas.com/florida/bradenton/,https://nailsalonatlas.com/stats/
+90,Chattanooga,TN,Tennessee,108,https://nailsalonatlas.com/tennessee/chattanooga/,https://nailsalonatlas.com/stats/
+91,Durham,NC,North Carolina,106,https://nailsalonatlas.com/north-carolina/durham/,https://nailsalonatlas.com/stats/
+92,Anaheim,CA,California,105,https://nailsalonatlas.com/california/anaheim/,https://nailsalonatlas.com/stats/
+93,Riverside,CA,California,105,https://nailsalonatlas.com/california/riverside/,https://nailsalonatlas.com/stats/
+94,Boca Raton,FL,Florida,104,https://nailsalonatlas.com/florida/boca-raton/,https://nailsalonatlas.com/stats/
+95,McAllen,TX,Texas,104,https://nailsalonatlas.com/texas/mcallen/,https://nailsalonatlas.com/stats/
+96,Alexandria,VA,Virginia,103,https://nailsalonatlas.com/virginia/alexandria/,https://nailsalonatlas.com/stats/
+97,Boise,ID,Idaho,103,https://nailsalonatlas.com/idaho/boise/,https://nailsalonatlas.com/stats/
+98,Lakeland,FL,Florida,103,https://nailsalonatlas.com/florida/lakeland/,https://nailsalonatlas.com/stats/
+99,Reno,NV,Nevada,103,https://nailsalonatlas.com/nevada/reno/,https://nailsalonatlas.com/stats/
+100,Tallahassee,FL,Florida,103,https://nailsalonatlas.com/florida/tallahassee/,https://nailsalonatlas.com/stats/
+101,Hempstead,NY,New York,102,https://nailsalonatlas.com/new-york/hempstead/,https://nailsalonatlas.com/stats/
+102,Ocala,FL,Florida,102,https://nailsalonatlas.com/florida/ocala/,https://nailsalonatlas.com/stats/
+103,Stockton,CA,California,102,https://nailsalonatlas.com/california/stockton/,https://nailsalonatlas.com/stats/
+104,Lafayette,LA,Louisiana,101,https://nailsalonatlas.com/louisiana/lafayette/,https://nailsalonatlas.com/stats/
+105,Augusta,GA,Georgia,100,https://nailsalonatlas.com/georgia/augusta/,https://nailsalonatlas.com/stats/
+106,Cypress,TX,Texas,100,https://nailsalonatlas.com/texas/cypress/,https://nailsalonatlas.com/stats/
+107,Wilmington,NC,North Carolina,99,https://nailsalonatlas.com/north-carolina/wilmington/,https://nailsalonatlas.com/stats/
+108,Staten Island,NY,New York,98,https://nailsalonatlas.com/new-york/staten-island/,https://nailsalonatlas.com/stats/
+109,Fort Lauderdale,FL,Florida,97,https://nailsalonatlas.com/florida/fort-lauderdale/,https://nailsalonatlas.com/stats/
+110,Frisco,TX,Texas,96,https://nailsalonatlas.com/texas/frisco/,https://nailsalonatlas.com/stats/
+111,Cape Coral,FL,Florida,94,https://nailsalonatlas.com/florida/cape-coral/,https://nailsalonatlas.com/stats/
+112,Fort Wayne,IN,Indiana,94,https://nailsalonatlas.com/indiana/fort-wayne/,https://nailsalonatlas.com/stats/
+113,Greenville,SC,South Carolina,94,https://nailsalonatlas.com/south-carolina/greenville/,https://nailsalonatlas.com/stats/
+114,Birmingham,AL,Alabama,93,https://nailsalonatlas.com/alabama/birmingham/,https://nailsalonatlas.com/stats/
+115,Chesapeake,VA,Virginia,93,https://nailsalonatlas.com/virginia/chesapeake/,https://nailsalonatlas.com/stats/
+116,Clarksville,TN,Tennessee,93,https://nailsalonatlas.com/tennessee/clarksville/,https://nailsalonatlas.com/stats/
+117,Lincoln,NE,Nebraska,93,https://nailsalonatlas.com/nebraska/lincoln/,https://nailsalonatlas.com/stats/
+118,Port St Lucie,FL,Florida,93,https://nailsalonatlas.com/florida/port-st-lucie/,https://nailsalonatlas.com/stats/
+119,Springfield,MO,Missouri,93,https://nailsalonatlas.com/missouri/springfield/,https://nailsalonatlas.com/stats/
+120,Santa Ana,CA,California,92,https://nailsalonatlas.com/california/santa-ana/,https://nailsalonatlas.com/stats/
+121,Lawrenceville,GA,Georgia,90,https://nailsalonatlas.com/georgia/lawrenceville/,https://nailsalonatlas.com/stats/
+122,Huntsville,AL,Alabama,89,https://nailsalonatlas.com/alabama/huntsville/,https://nailsalonatlas.com/stats/
+123,Winston-Salem,NC,North Carolina,89,https://nailsalonatlas.com/north-carolina/winston-salem/,https://nailsalonatlas.com/stats/
+124,Littleton,CO,Colorado,88,https://nailsalonatlas.com/colorado/littleton/,https://nailsalonatlas.com/stats/
+125,Little Rock,AR,Arkansas,87,https://nailsalonatlas.com/arkansas/little-rock/,https://nailsalonatlas.com/stats/
+126,Savannah,GA,Georgia,86,https://nailsalonatlas.com/georgia/savannah/,https://nailsalonatlas.com/stats/
+127,Torrance,CA,California,86,https://nailsalonatlas.com/california/torrance/,https://nailsalonatlas.com/stats/
+128,Columbus,GA,Georgia,85,https://nailsalonatlas.com/georgia/columbus/,https://nailsalonatlas.com/stats/
+129,Minneapolis,MN,Minnesota,85,https://nailsalonatlas.com/minnesota/minneapolis/,https://nailsalonatlas.com/stats/
+130,Montgomery,AL,Alabama,85,https://nailsalonatlas.com/alabama/montgomery/,https://nailsalonatlas.com/stats/
+131,Shreveport,LA,Louisiana,85,https://nailsalonatlas.com/louisiana/shreveport/,https://nailsalonatlas.com/stats/
+132,Alpharetta,GA,Georgia,84,https://nailsalonatlas.com/georgia/alpharetta/,https://nailsalonatlas.com/stats/
+133,Cleveland,OH,Ohio,84,https://nailsalonatlas.com/ohio/cleveland/,https://nailsalonatlas.com/stats/
+134,Gainesville,FL,Florida,84,https://nailsalonatlas.com/florida/gainesville/,https://nailsalonatlas.com/stats/
+135,Orange,CA,California,84,https://nailsalonatlas.com/california/orange/,https://nailsalonatlas.com/stats/
+136,Wilmington,DE,Delaware,84,https://nailsalonatlas.com/delaware/wilmington/,https://nailsalonatlas.com/stats/
+137,Amarillo,TX,Texas,83,https://nailsalonatlas.com/texas/amarillo/,https://nailsalonatlas.com/stats/
+138,Coral Springs,FL,Florida,83,https://nailsalonatlas.com/florida/coral-springs/,https://nailsalonatlas.com/stats/
+139,Glendale,CA,California,83,https://nailsalonatlas.com/california/glendale/,https://nailsalonatlas.com/stats/
+140,Spokane,WA,Washington,83,https://nailsalonatlas.com/washington/spokane/,https://nailsalonatlas.com/stats/
+141,Tempe,AZ,Arizona,83,https://nailsalonatlas.com/arizona/tempe/,https://nailsalonatlas.com/stats/
+142,Grand Rapids,MI,Michigan,82,https://nailsalonatlas.com/michigan/grand-rapids/,https://nailsalonatlas.com/stats/
+143,Murfreesboro,TN,Tennessee,81,https://nailsalonatlas.com/tennessee/murfreesboro/,https://nailsalonatlas.com/stats/
+144,Garden Grove,CA,California,80,https://nailsalonatlas.com/california/garden-grove/,https://nailsalonatlas.com/stats/
+145,Tacoma,WA,Washington,80,https://nailsalonatlas.com/washington/tacoma/,https://nailsalonatlas.com/stats/
+146,Lexington,KY,Kentucky,79,https://nailsalonatlas.com/kentucky/lexington/,https://nailsalonatlas.com/stats/
+147,Fredericksburg,VA,Virginia,78,https://nailsalonatlas.com/virginia/fredericksburg/,https://nailsalonatlas.com/stats/
+148,Melbourne,FL,Florida,78,https://nailsalonatlas.com/florida/melbourne/,https://nailsalonatlas.com/stats/
+149,Mission,TX,Texas,78,https://nailsalonatlas.com/texas/mission/,https://nailsalonatlas.com/stats/
+150,Sugar Land,TX,Texas,78,https://nailsalonatlas.com/texas/sugar-land/,https://nailsalonatlas.com/stats/
+151,Clearwater,FL,Florida,77,https://nailsalonatlas.com/florida/clearwater/,https://nailsalonatlas.com/stats/
+152,Madison,WI,Wisconsin,77,https://nailsalonatlas.com/wisconsin/madison/,https://nailsalonatlas.com/stats/
+153,Pearland,TX,Texas,77,https://nailsalonatlas.com/texas/pearland/,https://nailsalonatlas.com/stats/
+154,Peoria,AZ,Arizona,77,https://nailsalonatlas.com/arizona/peoria/,https://nailsalonatlas.com/stats/
+155,Toledo,OH,Ohio,77,https://nailsalonatlas.com/ohio/toledo/,https://nailsalonatlas.com/stats/
+156,Costa Mesa,CA,California,76,https://nailsalonatlas.com/california/costa-mesa/,https://nailsalonatlas.com/stats/
+157,Metairie,LA,Louisiana,76,https://nailsalonatlas.com/louisiana/metairie/,https://nailsalonatlas.com/stats/
+158,Tyler,TX,Texas,76,https://nailsalonatlas.com/texas/tyler/,https://nailsalonatlas.com/stats/
+159,Yonkers,NY,New York,76,https://nailsalonatlas.com/new-york/yonkers/,https://nailsalonatlas.com/stats/
+160,Garland,TX,Texas,75,https://nailsalonatlas.com/texas/garland/,https://nailsalonatlas.com/stats/
+161,Charleston,SC,South Carolina,74,https://nailsalonatlas.com/south-carolina/charleston/,https://nailsalonatlas.com/stats/
+162,Elk Grove,CA,California,74,https://nailsalonatlas.com/california/elk-grove/,https://nailsalonatlas.com/stats/
+163,Laredo,TX,Texas,74,https://nailsalonatlas.com/texas/laredo/,https://nailsalonatlas.com/stats/
+164,Pasadena,CA,California,74,https://nailsalonatlas.com/california/pasadena/,https://nailsalonatlas.com/stats/
+165,Chula Vista,CA,California,73,https://nailsalonatlas.com/california/chula-vista/,https://nailsalonatlas.com/stats/
+166,Decatur,GA,Georgia,73,https://nailsalonatlas.com/georgia/decatur/,https://nailsalonatlas.com/stats/
+167,Overland Park,KS,Kansas,73,https://nailsalonatlas.com/kansas/overland-park/,https://nailsalonatlas.com/stats/
+168,Summerville,SC,South Carolina,73,https://nailsalonatlas.com/south-carolina/summerville/,https://nailsalonatlas.com/stats/
+169,Anchorage,AK,Alaska,72,https://nailsalonatlas.com/alaska/anchorage/,https://nailsalonatlas.com/stats/
+170,Brookhaven,NY,New York,72,https://nailsalonatlas.com/new-york/brookhaven/,https://nailsalonatlas.com/stats/
+171,Cumming,GA,Georgia,72,https://nailsalonatlas.com/georgia/cumming/,https://nailsalonatlas.com/stats/
+172,Midland,TX,Texas,72,https://nailsalonatlas.com/texas/midland/,https://nailsalonatlas.com/stats/
+173,Modesto,CA,California,72,https://nailsalonatlas.com/california/modesto/,https://nailsalonatlas.com/stats/
+174,Cary,NC,North Carolina,71,https://nailsalonatlas.com/north-carolina/cary/,https://nailsalonatlas.com/stats/
+175,Myrtle Beach,SC,South Carolina,71,https://nailsalonatlas.com/south-carolina/myrtle-beach/,https://nailsalonatlas.com/stats/
+176,Rancho Cucamonga,CA,California,71,https://nailsalonatlas.com/california/rancho-cucamonga/,https://nailsalonatlas.com/stats/
+177,Humble,TX,Texas,70,https://nailsalonatlas.com/texas/humble/,https://nailsalonatlas.com/stats/
+178,Round Rock,TX,Texas,70,https://nailsalonatlas.com/texas/round-rock/,https://nailsalonatlas.com/stats/
+179,Irving,TX,Texas,69,https://nailsalonatlas.com/texas/irving/,https://nailsalonatlas.com/stats/
+180,Salt Lake City,UT,Utah,69,https://nailsalonatlas.com/utah/salt-lake-city/,https://nailsalonatlas.com/stats/
+181,Brandon,FL,Florida,68,https://nailsalonatlas.com/florida/brandon/,https://nailsalonatlas.com/stats/
+182,Buffalo,NY,New York,68,https://nailsalonatlas.com/new-york/buffalo/,https://nailsalonatlas.com/stats/
+183,Henrico,VA,Virginia,68,https://nailsalonatlas.com/virginia/henrico/,https://nailsalonatlas.com/stats/
+184,Killeen,TX,Texas,68,https://nailsalonatlas.com/texas/killeen/,https://nailsalonatlas.com/stats/
+185,Odessa,TX,Texas,68,https://nailsalonatlas.com/texas/odessa/,https://nailsalonatlas.com/stats/
+186,Pembroke Pines,FL,Florida,68,https://nailsalonatlas.com/florida/pembroke-pines/,https://nailsalonatlas.com/stats/
+187,Frederick,MD,Maryland,67,https://nailsalonatlas.com/maryland/frederick/,https://nailsalonatlas.com/stats/
+188,McKinney,TX,Texas,67,https://nailsalonatlas.com/texas/mckinney/,https://nailsalonatlas.com/stats/
+189,Newport News,VA,Virginia,67,https://nailsalonatlas.com/virginia/newport-news/,https://nailsalonatlas.com/stats/
+190,Sioux Falls,SD,South Dakota,67,https://nailsalonatlas.com/south-dakota/sioux-falls/,https://nailsalonatlas.com/stats/
+191,Roseville,CA,California,65,https://nailsalonatlas.com/california/roseville/,https://nailsalonatlas.com/stats/
+192,Santa Clarita,CA,California,65,https://nailsalonatlas.com/california/santa-clarita/,https://nailsalonatlas.com/stats/
+193,Boynton Beach,FL,Florida,64,https://nailsalonatlas.com/florida/boynton-beach/,https://nailsalonatlas.com/stats/
+194,Hollywood,FL,Florida,64,https://nailsalonatlas.com/florida/hollywood/,https://nailsalonatlas.com/stats/
+195,Jersey City,NJ,New Jersey,64,https://nailsalonatlas.com/new-jersey/jersey-city/,https://nailsalonatlas.com/stats/
+196,Fargo,ND,North Dakota,63,https://nailsalonatlas.com/north-dakota/fargo/,https://nailsalonatlas.com/stats/
+197,Largo,FL,Florida,63,https://nailsalonatlas.com/florida/largo/,https://nailsalonatlas.com/stats/
+198,Newark,NJ,New Jersey,63,https://nailsalonatlas.com/new-jersey/newark/,https://nailsalonatlas.com/stats/
+199,Santa Rosa,CA,California,63,https://nailsalonatlas.com/california/santa-rosa/,https://nailsalonatlas.com/stats/
+200,Fairfax,VA,Virginia,62,https://nailsalonatlas.com/virginia/fairfax/,https://nailsalonatlas.com/stats/
+201,Grand Prairie,TX,Texas,62,https://nailsalonatlas.com/texas/grand-prairie/,https://nailsalonatlas.com/stats/
+202,Lake Charles,LA,Louisiana,62,https://nailsalonatlas.com/louisiana/lake-charles/,https://nailsalonatlas.com/stats/
+203,Lancaster,PA,Pennsylvania,62,https://nailsalonatlas.com/pennsylvania/lancaster/,https://nailsalonatlas.com/stats/
+204,Pasadena,TX,Texas,62,https://nailsalonatlas.com/texas/pasadena/,https://nailsalonatlas.com/stats/
+205,Silver Spring,MD,Maryland,62,https://nailsalonatlas.com/maryland/silver-spring/,https://nailsalonatlas.com/stats/
+206,Abilene,TX,Texas,61,https://nailsalonatlas.com/texas/abilene/,https://nailsalonatlas.com/stats/
+207,Arlington,VA,Virginia,61,https://nailsalonatlas.com/virginia/arlington/,https://nailsalonatlas.com/stats/
+208,Fremont,CA,California,61,https://nailsalonatlas.com/california/fremont/,https://nailsalonatlas.com/stats/
+209,Burbank,CA,California,60,https://nailsalonatlas.com/california/burbank/,https://nailsalonatlas.com/stats/
+210,Clovis,CA,California,60,https://nailsalonatlas.com/california/clovis/,https://nailsalonatlas.com/stats/
+211,Corona,CA,California,60,https://nailsalonatlas.com/california/corona/,https://nailsalonatlas.com/stats/
+212,New Port Richey,FL,Florida,60,https://nailsalonatlas.com/florida/new-port-richey/,https://nailsalonatlas.com/stats/
+213,Worcester,MA,Massachusetts,60,https://nailsalonatlas.com/massachusetts/worcester/,https://nailsalonatlas.com/stats/
+214,Beverly Hills,CA,California,59,https://nailsalonatlas.com/california/beverly-hills/,https://nailsalonatlas.com/stats/
+215,Concord,NC,North Carolina,59,https://nailsalonatlas.com/north-carolina/concord/,https://nailsalonatlas.com/stats/
+216,Conroe,TX,Texas,59,https://nailsalonatlas.com/texas/conroe/,https://nailsalonatlas.com/stats/
+217,Fort Smith,AR,Arkansas,59,https://nailsalonatlas.com/arkansas/fort-smith/,https://nailsalonatlas.com/stats/
+218,Richmond,TX,Texas,59,https://nailsalonatlas.com/texas/richmond/,https://nailsalonatlas.com/stats/
+219,Buford,GA,Georgia,58,https://nailsalonatlas.com/georgia/buford/,https://nailsalonatlas.com/stats/
+220,Edmond,OK,Oklahoma,58,https://nailsalonatlas.com/oklahoma/edmond/,https://nailsalonatlas.com/stats/
+221,Lynnwood,WA,Washington,58,https://nailsalonatlas.com/washington/lynnwood/,https://nailsalonatlas.com/stats/
+222,Pompano Beach,FL,Florida,58,https://nailsalonatlas.com/florida/pompano-beach/,https://nailsalonatlas.com/stats/
+223,Puyallup,WA,Washington,58,https://nailsalonatlas.com/washington/puyallup/,https://nailsalonatlas.com/stats/
+224,Jackson,MS,Mississippi,57,https://nailsalonatlas.com/mississippi/jackson/,https://nailsalonatlas.com/stats/
+225,North Las Vegas,NV,Nevada,57,https://nailsalonatlas.com/nevada/north-las-vegas/,https://nailsalonatlas.com/stats/
+226,Waco,TX,Texas,57,https://nailsalonatlas.com/texas/waco/,https://nailsalonatlas.com/stats/
+227,Allentown,PA,Pennsylvania,56,https://nailsalonatlas.com/pennsylvania/allentown/,https://nailsalonatlas.com/stats/
+228,Cranston,RI,Rhode Island,56,https://nailsalonatlas.com/rhode-island/cranston/,https://nailsalonatlas.com/stats/
+229,Dayton,OH,Ohio,56,https://nailsalonatlas.com/ohio/dayton/,https://nailsalonatlas.com/stats/
+230,Fort Collins,CO,Colorado,56,https://nailsalonatlas.com/colorado/fort-collins/,https://nailsalonatlas.com/stats/
+231,High Point,NC,North Carolina,56,https://nailsalonatlas.com/north-carolina/high-point/,https://nailsalonatlas.com/stats/
+232,Plantation,FL,Florida,56,https://nailsalonatlas.com/florida/plantation/,https://nailsalonatlas.com/stats/
+233,San Leandro,CA,California,56,https://nailsalonatlas.com/california/san-leandro/,https://nailsalonatlas.com/stats/
+234,Springfield,IL,Illinois,56,https://nailsalonatlas.com/illinois/springfield/,https://nailsalonatlas.com/stats/
+235,Surprise,AZ,Arizona,56,https://nailsalonatlas.com/arizona/surprise/,https://nailsalonatlas.com/stats/
+236,Temecula,CA,California,56,https://nailsalonatlas.com/california/temecula/,https://nailsalonatlas.com/stats/
+237,Akron,OH,Ohio,55,https://nailsalonatlas.com/ohio/akron/,https://nailsalonatlas.com/stats/
+238,Beaverton,OR,Oregon,55,https://nailsalonatlas.com/oregon/beaverton/,https://nailsalonatlas.com/stats/
+239,Billings,MT,Montana,55,https://nailsalonatlas.com/montana/billings/,https://nailsalonatlas.com/stats/
+240,Brownsville,TX,Texas,55,https://nailsalonatlas.com/texas/brownsville/,https://nailsalonatlas.com/stats/
+241,Burlington,NC,North Carolina,55,https://nailsalonatlas.com/north-carolina/burlington/,https://nailsalonatlas.com/stats/
+242,El Cajon,CA,California,55,https://nailsalonatlas.com/california/el-cajon/,https://nailsalonatlas.com/stats/
+243,Florence,SC,South Carolina,55,https://nailsalonatlas.com/south-carolina/florence/,https://nailsalonatlas.com/stats/
+244,Lakewood,CO,Colorado,55,https://nailsalonatlas.com/colorado/lakewood/,https://nailsalonatlas.com/stats/
+245,Southfield,MI,Michigan,55,https://nailsalonatlas.com/michigan/southfield/,https://nailsalonatlas.com/stats/
+246,Whittier,CA,California,55,https://nailsalonatlas.com/california/whittier/,https://nailsalonatlas.com/stats/
+247,Dothan,AL,Alabama,54,https://nailsalonatlas.com/alabama/dothan/,https://nailsalonatlas.com/stats/
+248,Edinburg,TX,Texas,54,https://nailsalonatlas.com/texas/edinburg/,https://nailsalonatlas.com/stats/
+249,Flushing,NY,New York,54,https://nailsalonatlas.com/new-york/flushing/,https://nailsalonatlas.com/stats/
+250,Harrisburg,PA,Pennsylvania,54,https://nailsalonatlas.com/pennsylvania/harrisburg/,https://nailsalonatlas.com/stats/

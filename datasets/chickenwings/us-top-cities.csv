@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,470,https://chickenwingsatlas.com/texas/houston/,https://chickenwingsatlas.com/stats/
+2,New York,NY,New York,361,https://chickenwingsatlas.com/new-york/new-york/,https://chickenwingsatlas.com/stats/
+3,Chicago,IL,Illinois,343,https://chickenwingsatlas.com/illinois/chicago/,https://chickenwingsatlas.com/stats/
+4,Dallas,TX,Texas,276,https://chickenwingsatlas.com/texas/dallas/,https://chickenwingsatlas.com/stats/
+5,Los Angeles,CA,California,273,https://chickenwingsatlas.com/california/los-angeles/,https://chickenwingsatlas.com/stats/
+6,San Antonio,TX,Texas,232,https://chickenwingsatlas.com/texas/san-antonio/,https://chickenwingsatlas.com/stats/
+7,Atlanta,GA,Georgia,219,https://chickenwingsatlas.com/georgia/atlanta/,https://chickenwingsatlas.com/stats/
+8,Memphis,TN,Tennessee,216,https://chickenwingsatlas.com/tennessee/memphis/,https://chickenwingsatlas.com/stats/
+9,Brooklyn,NY,New York,210,https://chickenwingsatlas.com/new-york/brooklyn/,https://chickenwingsatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,166,https://chickenwingsatlas.com/pennsylvania/philadelphia/,https://chickenwingsatlas.com/stats/
+11,Las Vegas,NV,Nevada,156,https://chickenwingsatlas.com/nevada/las-vegas/,https://chickenwingsatlas.com/stats/
+12,Jacksonville,FL,Florida,144,https://chickenwingsatlas.com/florida/jacksonville/,https://chickenwingsatlas.com/stats/
+13,Miami,FL,Florida,143,https://chickenwingsatlas.com/florida/miami/,https://chickenwingsatlas.com/stats/
+14,Orlando,FL,Florida,141,https://chickenwingsatlas.com/florida/orlando/,https://chickenwingsatlas.com/stats/
+15,Charlotte,NC,North Carolina,130,https://chickenwingsatlas.com/north-carolina/charlotte/,https://chickenwingsatlas.com/stats/
+16,Fort Worth,TX,Texas,122,https://chickenwingsatlas.com/texas/fort-worth/,https://chickenwingsatlas.com/stats/
+17,Phoenix,AZ,Arizona,121,https://chickenwingsatlas.com/arizona/phoenix/,https://chickenwingsatlas.com/stats/
+18,Austin,TX,Texas,115,https://chickenwingsatlas.com/texas/austin/,https://chickenwingsatlas.com/stats/
+19,Nashville,TN,Tennessee,114,https://chickenwingsatlas.com/tennessee/nashville/,https://chickenwingsatlas.com/stats/
+20,Baltimore,MD,Maryland,107,https://chickenwingsatlas.com/maryland/baltimore/,https://chickenwingsatlas.com/stats/
+21,El Paso,TX,Texas,106,https://chickenwingsatlas.com/texas/el-paso/,https://chickenwingsatlas.com/stats/
+22,Tampa,FL,Florida,106,https://chickenwingsatlas.com/florida/tampa/,https://chickenwingsatlas.com/stats/
+23,Louisville,KY,Kentucky,103,https://chickenwingsatlas.com/kentucky/louisville/,https://chickenwingsatlas.com/stats/
+24,Bronx,NY,New York,102,https://chickenwingsatlas.com/new-york/bronx/,https://chickenwingsatlas.com/stats/
+25,Indianapolis,IN,Indiana,101,https://chickenwingsatlas.com/indiana/indianapolis/,https://chickenwingsatlas.com/stats/
+26,San Diego,CA,California,97,https://chickenwingsatlas.com/california/san-diego/,https://chickenwingsatlas.com/stats/
+27,Columbus,OH,Ohio,91,https://chickenwingsatlas.com/ohio/columbus/,https://chickenwingsatlas.com/stats/
+28,Detroit,MI,Michigan,91,https://chickenwingsatlas.com/michigan/detroit/,https://chickenwingsatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,91,https://chickenwingsatlas.com/oklahoma/oklahoma-city/,https://chickenwingsatlas.com/stats/
+30,Cincinnati,OH,Ohio,85,https://chickenwingsatlas.com/ohio/cincinnati/,https://chickenwingsatlas.com/stats/
+31,Washington,DC,District of Columbia,84,https://chickenwingsatlas.com/district-of-columbia/washington/,https://chickenwingsatlas.com/stats/
+32,Birmingham,AL,Alabama,83,https://chickenwingsatlas.com/alabama/birmingham/,https://chickenwingsatlas.com/stats/
+33,Baton Rouge,LA,Louisiana,76,https://chickenwingsatlas.com/louisiana/baton-rouge/,https://chickenwingsatlas.com/stats/
+34,Kansas City,MO,Missouri,73,https://chickenwingsatlas.com/missouri/kansas-city/,https://chickenwingsatlas.com/stats/
+35,Montgomery,AL,Alabama,72,https://chickenwingsatlas.com/alabama/montgomery/,https://chickenwingsatlas.com/stats/
+36,Richmond,VA,Virginia,72,https://chickenwingsatlas.com/virginia/richmond/,https://chickenwingsatlas.com/stats/
+37,Denver,CO,Colorado,70,https://chickenwingsatlas.com/colorado/denver/,https://chickenwingsatlas.com/stats/
+38,Decatur,GA,Georgia,68,https://chickenwingsatlas.com/georgia/decatur/,https://chickenwingsatlas.com/stats/
+39,Columbus,GA,Georgia,67,https://chickenwingsatlas.com/georgia/columbus/,https://chickenwingsatlas.com/stats/
+40,Portland,OR,Oregon,67,https://chickenwingsatlas.com/oregon/portland/,https://chickenwingsatlas.com/stats/
+41,Columbia,SC,South Carolina,65,https://chickenwingsatlas.com/south-carolina/columbia/,https://chickenwingsatlas.com/stats/
+42,New Orleans,LA,Louisiana,65,https://chickenwingsatlas.com/louisiana/new-orleans/,https://chickenwingsatlas.com/stats/
+43,San Jose,CA,California,64,https://chickenwingsatlas.com/california/san-jose/,https://chickenwingsatlas.com/stats/
+44,Arlington,TX,Texas,63,https://chickenwingsatlas.com/texas/arlington/,https://chickenwingsatlas.com/stats/
+45,Marietta,GA,Georgia,63,https://chickenwingsatlas.com/georgia/marietta/,https://chickenwingsatlas.com/stats/
+46,Sacramento,CA,California,63,https://chickenwingsatlas.com/california/sacramento/,https://chickenwingsatlas.com/stats/
+47,San Francisco,CA,California,63,https://chickenwingsatlas.com/california/san-francisco/,https://chickenwingsatlas.com/stats/
+48,Seattle,WA,Washington,63,https://chickenwingsatlas.com/washington/seattle/,https://chickenwingsatlas.com/stats/
+49,Milwaukee,WI,Wisconsin,62,https://chickenwingsatlas.com/wisconsin/milwaukee/,https://chickenwingsatlas.com/stats/
+50,Little Rock,AR,Arkansas,60,https://chickenwingsatlas.com/arkansas/little-rock/,https://chickenwingsatlas.com/stats/
+51,Mobile,AL,Alabama,56,https://chickenwingsatlas.com/alabama/mobile/,https://chickenwingsatlas.com/stats/
+52,Tallahassee,FL,Florida,56,https://chickenwingsatlas.com/florida/tallahassee/,https://chickenwingsatlas.com/stats/
+53,Tulsa,OK,Oklahoma,55,https://chickenwingsatlas.com/oklahoma/tulsa/,https://chickenwingsatlas.com/stats/
+54,Shreveport,LA,Louisiana,53,https://chickenwingsatlas.com/louisiana/shreveport/,https://chickenwingsatlas.com/stats/
+55,Albuquerque,NM,New Mexico,52,https://chickenwingsatlas.com/new-mexico/albuquerque/,https://chickenwingsatlas.com/stats/
+56,Colorado Springs,CO,Colorado,52,https://chickenwingsatlas.com/colorado/colorado-springs/,https://chickenwingsatlas.com/stats/
+57,Tucson,AZ,Arizona,52,https://chickenwingsatlas.com/arizona/tucson/,https://chickenwingsatlas.com/stats/
+58,Pittsburgh,PA,Pennsylvania,51,https://chickenwingsatlas.com/pennsylvania/pittsburgh/,https://chickenwingsatlas.com/stats/
+59,Virginia Beach,VA,Virginia,51,https://chickenwingsatlas.com/virginia/virginia-beach/,https://chickenwingsatlas.com/stats/
+60,Bakersfield,CA,California,50,https://chickenwingsatlas.com/california/bakersfield/,https://chickenwingsatlas.com/stats/
+61,Mesa,AZ,Arizona,49,https://chickenwingsatlas.com/arizona/mesa/,https://chickenwingsatlas.com/stats/
+62,Chattanooga,TN,Tennessee,48,https://chickenwingsatlas.com/tennessee/chattanooga/,https://chickenwingsatlas.com/stats/
+63,Greensboro,NC,North Carolina,48,https://chickenwingsatlas.com/north-carolina/greensboro/,https://chickenwingsatlas.com/stats/
+64,Macon,GA,Georgia,48,https://chickenwingsatlas.com/georgia/macon/,https://chickenwingsatlas.com/stats/
+65,Augusta,GA,Georgia,47,https://chickenwingsatlas.com/georgia/augusta/,https://chickenwingsatlas.com/stats/
+66,Huntsville,AL,Alabama,47,https://chickenwingsatlas.com/alabama/huntsville/,https://chickenwingsatlas.com/stats/
+67,Lake Charles,LA,Louisiana,47,https://chickenwingsatlas.com/louisiana/lake-charles/,https://chickenwingsatlas.com/stats/
+68,Aurora,CO,Colorado,46,https://chickenwingsatlas.com/colorado/aurora/,https://chickenwingsatlas.com/stats/
+69,Kissimmee,FL,Florida,46,https://chickenwingsatlas.com/florida/kissimmee/,https://chickenwingsatlas.com/stats/
+70,Long Beach,CA,California,46,https://chickenwingsatlas.com/california/long-beach/,https://chickenwingsatlas.com/stats/
+71,Oakland,CA,California,46,https://chickenwingsatlas.com/california/oakland/,https://chickenwingsatlas.com/stats/
+72,Omaha,NE,Nebraska,46,https://chickenwingsatlas.com/nebraska/omaha/,https://chickenwingsatlas.com/stats/
+73,Pensacola,FL,Florida,46,https://chickenwingsatlas.com/florida/pensacola/,https://chickenwingsatlas.com/stats/
+74,St Louis,MO,Missouri,46,https://chickenwingsatlas.com/missouri/st-louis/,https://chickenwingsatlas.com/stats/
+75,Cleveland,OH,Ohio,45,https://chickenwingsatlas.com/ohio/cleveland/,https://chickenwingsatlas.com/stats/
+76,Jackson,MS,Mississippi,45,https://chickenwingsatlas.com/mississippi/jackson/,https://chickenwingsatlas.com/stats/
+77,Dayton,OH,Ohio,44,https://chickenwingsatlas.com/ohio/dayton/,https://chickenwingsatlas.com/stats/
+78,Fresno,CA,California,44,https://chickenwingsatlas.com/california/fresno/,https://chickenwingsatlas.com/stats/
+79,Irving,TX,Texas,44,https://chickenwingsatlas.com/texas/irving/,https://chickenwingsatlas.com/stats/
+80,Raleigh,NC,North Carolina,44,https://chickenwingsatlas.com/north-carolina/raleigh/,https://chickenwingsatlas.com/stats/
+81,Lawrenceville,GA,Georgia,43,https://chickenwingsatlas.com/georgia/lawrenceville/,https://chickenwingsatlas.com/stats/
+82,Lexington,KY,Kentucky,43,https://chickenwingsatlas.com/kentucky/lexington/,https://chickenwingsatlas.com/stats/
+83,Corpus Christi,TX,Texas,42,https://chickenwingsatlas.com/texas/corpus-christi/,https://chickenwingsatlas.com/stats/
+84,Greenville,SC,South Carolina,42,https://chickenwingsatlas.com/south-carolina/greenville/,https://chickenwingsatlas.com/stats/
+85,Plano,TX,Texas,41,https://chickenwingsatlas.com/texas/plano/,https://chickenwingsatlas.com/stats/
+86,Katy,TX,Texas,40,https://chickenwingsatlas.com/texas/katy/,https://chickenwingsatlas.com/stats/
+87,Brownsville,TX,Texas,39,https://chickenwingsatlas.com/texas/brownsville/,https://chickenwingsatlas.com/stats/
+88,Wichita,KS,Kansas,39,https://chickenwingsatlas.com/kansas/wichita/,https://chickenwingsatlas.com/stats/
+89,Newark,NJ,New Jersey,38,https://chickenwingsatlas.com/new-jersey/newark/,https://chickenwingsatlas.com/stats/
+90,Lafayette,LA,Louisiana,37,https://chickenwingsatlas.com/louisiana/lafayette/,https://chickenwingsatlas.com/stats/
+91,Tyler,TX,Texas,37,https://chickenwingsatlas.com/texas/tyler/,https://chickenwingsatlas.com/stats/
+92,Anaheim,CA,California,36,https://chickenwingsatlas.com/california/anaheim/,https://chickenwingsatlas.com/stats/
+93,Grand Rapids,MI,Michigan,36,https://chickenwingsatlas.com/michigan/grand-rapids/,https://chickenwingsatlas.com/stats/
+94,Killeen,TX,Texas,36,https://chickenwingsatlas.com/texas/killeen/,https://chickenwingsatlas.com/stats/
+95,Lubbock,TX,Texas,36,https://chickenwingsatlas.com/texas/lubbock/,https://chickenwingsatlas.com/stats/
+96,Minneapolis,MN,Minnesota,36,https://chickenwingsatlas.com/minnesota/minneapolis/,https://chickenwingsatlas.com/stats/
+97,Ocala,FL,Florida,36,https://chickenwingsatlas.com/florida/ocala/,https://chickenwingsatlas.com/stats/
+98,Rochester,NY,New York,36,https://chickenwingsatlas.com/new-york/rochester/,https://chickenwingsatlas.com/stats/
+99,Gainesville,FL,Florida,35,https://chickenwingsatlas.com/florida/gainesville/,https://chickenwingsatlas.com/stats/
+100,Garland,TX,Texas,35,https://chickenwingsatlas.com/texas/garland/,https://chickenwingsatlas.com/stats/
+101,Jamaica,NY,New York,35,https://chickenwingsatlas.com/new-york/jamaica/,https://chickenwingsatlas.com/stats/
+102,Laredo,TX,Texas,35,https://chickenwingsatlas.com/texas/laredo/,https://chickenwingsatlas.com/stats/
+103,Boston,MA,Massachusetts,34,https://chickenwingsatlas.com/massachusetts/boston/,https://chickenwingsatlas.com/stats/
+104,Riverside,CA,California,34,https://chickenwingsatlas.com/california/riverside/,https://chickenwingsatlas.com/stats/
+105,Saint Louis,MO,Missouri,33,https://chickenwingsatlas.com/missouri/saint-louis/,https://chickenwingsatlas.com/stats/
+106,Alexandria,VA,Virginia,32,https://chickenwingsatlas.com/virginia/alexandria/,https://chickenwingsatlas.com/stats/
+107,Kansas City,KS,Kansas,32,https://chickenwingsatlas.com/kansas/kansas-city/,https://chickenwingsatlas.com/stats/
+108,Knoxville,TN,Tennessee,32,https://chickenwingsatlas.com/tennessee/knoxville/,https://chickenwingsatlas.com/stats/
+109,San Bernardino,CA,California,32,https://chickenwingsatlas.com/california/san-bernardino/,https://chickenwingsatlas.com/stats/
+110,Stockton,CA,California,32,https://chickenwingsatlas.com/california/stockton/,https://chickenwingsatlas.com/stats/
+111,Toledo,OH,Ohio,32,https://chickenwingsatlas.com/ohio/toledo/,https://chickenwingsatlas.com/stats/
+112,Buffalo,NY,New York,31,https://chickenwingsatlas.com/new-york/buffalo/,https://chickenwingsatlas.com/stats/
+113,Carrollton,TX,Texas,31,https://chickenwingsatlas.com/texas/carrollton/,https://chickenwingsatlas.com/stats/
+114,Glendale,AZ,Arizona,31,https://chickenwingsatlas.com/arizona/glendale/,https://chickenwingsatlas.com/stats/
+115,Tuscaloosa,AL,Alabama,31,https://chickenwingsatlas.com/alabama/tuscaloosa/,https://chickenwingsatlas.com/stats/
+116,Clarksville,TN,Tennessee,30,https://chickenwingsatlas.com/tennessee/clarksville/,https://chickenwingsatlas.com/stats/
+117,Frisco,TX,Texas,30,https://chickenwingsatlas.com/texas/frisco/,https://chickenwingsatlas.com/stats/
+118,Humble,TX,Texas,30,https://chickenwingsatlas.com/texas/humble/,https://chickenwingsatlas.com/stats/
+119,Norfolk,VA,Virginia,30,https://chickenwingsatlas.com/virginia/norfolk/,https://chickenwingsatlas.com/stats/
+120,Savannah,GA,Georgia,30,https://chickenwingsatlas.com/georgia/savannah/,https://chickenwingsatlas.com/stats/
+121,Warner Robins,GA,Georgia,30,https://chickenwingsatlas.com/georgia/warner-robins/,https://chickenwingsatlas.com/stats/
+122,Wilmington,DE,Delaware,30,https://chickenwingsatlas.com/delaware/wilmington/,https://chickenwingsatlas.com/stats/
+123,Athens,GA,Georgia,29,https://chickenwingsatlas.com/georgia/athens/,https://chickenwingsatlas.com/stats/
+124,Fredericksburg,VA,Virginia,29,https://chickenwingsatlas.com/virginia/fredericksburg/,https://chickenwingsatlas.com/stats/
+125,Jersey City,NJ,New Jersey,29,https://chickenwingsatlas.com/new-jersey/jersey-city/,https://chickenwingsatlas.com/stats/
+126,Spring,TX,Texas,29,https://chickenwingsatlas.com/texas/spring/,https://chickenwingsatlas.com/stats/
+127,Tempe,AZ,Arizona,29,https://chickenwingsatlas.com/arizona/tempe/,https://chickenwingsatlas.com/stats/
+128,Waco,TX,Texas,29,https://chickenwingsatlas.com/texas/waco/,https://chickenwingsatlas.com/stats/
+129,Winston-Salem,NC,North Carolina,29,https://chickenwingsatlas.com/north-carolina/winston-salem/,https://chickenwingsatlas.com/stats/
+130,Auburn,AL,Alabama,28,https://chickenwingsatlas.com/alabama/auburn/,https://chickenwingsatlas.com/stats/
+131,Conyers,GA,Georgia,28,https://chickenwingsatlas.com/georgia/conyers/,https://chickenwingsatlas.com/stats/
+132,Fayetteville,NC,North Carolina,28,https://chickenwingsatlas.com/north-carolina/fayetteville/,https://chickenwingsatlas.com/stats/
+133,Fort Lauderdale,FL,Florida,28,https://chickenwingsatlas.com/florida/fort-lauderdale/,https://chickenwingsatlas.com/stats/
+134,Lakeland,FL,Florida,28,https://chickenwingsatlas.com/florida/lakeland/,https://chickenwingsatlas.com/stats/
+135,Murfreesboro,TN,Tennessee,28,https://chickenwingsatlas.com/tennessee/murfreesboro/,https://chickenwingsatlas.com/stats/
+136,Cypress,TX,Texas,27,https://chickenwingsatlas.com/texas/cypress/,https://chickenwingsatlas.com/stats/
+137,Honolulu,HI,Hawaii,27,https://chickenwingsatlas.com/hawaii/honolulu/,https://chickenwingsatlas.com/stats/
+138,Reno,NV,Nevada,27,https://chickenwingsatlas.com/nevada/reno/,https://chickenwingsatlas.com/stats/
+139,Durham,NC,North Carolina,26,https://chickenwingsatlas.com/north-carolina/durham/,https://chickenwingsatlas.com/stats/
+140,McAllen,TX,Texas,26,https://chickenwingsatlas.com/texas/mcallen/,https://chickenwingsatlas.com/stats/
+141,Pasadena,CA,California,26,https://chickenwingsatlas.com/california/pasadena/,https://chickenwingsatlas.com/stats/
+142,Peoria,IL,Illinois,26,https://chickenwingsatlas.com/illinois/peoria/,https://chickenwingsatlas.com/stats/
+143,Conroe,TX,Texas,25,https://chickenwingsatlas.com/texas/conroe/,https://chickenwingsatlas.com/stats/
+144,Edinburg,TX,Texas,25,https://chickenwingsatlas.com/texas/edinburg/,https://chickenwingsatlas.com/stats/
+145,Jackson,TN,Tennessee,25,https://chickenwingsatlas.com/tennessee/jackson/,https://chickenwingsatlas.com/stats/
+146,Lithonia,GA,Georgia,25,https://chickenwingsatlas.com/georgia/lithonia/,https://chickenwingsatlas.com/stats/
+147,Ontario,CA,California,25,https://chickenwingsatlas.com/california/ontario/,https://chickenwingsatlas.com/stats/
+148,Staten Island,NY,New York,25,https://chickenwingsatlas.com/new-york/staten-island/,https://chickenwingsatlas.com/stats/
+149,Statesboro,GA,Georgia,25,https://chickenwingsatlas.com/georgia/statesboro/,https://chickenwingsatlas.com/stats/
+150,Albany,GA,Georgia,24,https://chickenwingsatlas.com/georgia/albany/,https://chickenwingsatlas.com/stats/
+151,Duluth,GA,Georgia,24,https://chickenwingsatlas.com/georgia/duluth/,https://chickenwingsatlas.com/stats/
+152,Grand Prairie,TX,Texas,24,https://chickenwingsatlas.com/texas/grand-prairie/,https://chickenwingsatlas.com/stats/
+153,McDonough,GA,Georgia,24,https://chickenwingsatlas.com/georgia/mcdonough/,https://chickenwingsatlas.com/stats/
+154,Richardson,TX,Texas,24,https://chickenwingsatlas.com/texas/richardson/,https://chickenwingsatlas.com/stats/
+155,Santa Ana,CA,California,24,https://chickenwingsatlas.com/california/santa-ana/,https://chickenwingsatlas.com/stats/
+156,Fontana,CA,California,23,https://chickenwingsatlas.com/california/fontana/,https://chickenwingsatlas.com/stats/
+157,Greenbelt,MD,Maryland,23,https://chickenwingsatlas.com/maryland/greenbelt/,https://chickenwingsatlas.com/stats/
+158,Hattiesburg,MS,Mississippi,23,https://chickenwingsatlas.com/mississippi/hattiesburg/,https://chickenwingsatlas.com/stats/
+159,Henderson,NV,Nevada,23,https://chickenwingsatlas.com/nevada/henderson/,https://chickenwingsatlas.com/stats/
+160,Jonesboro,AR,Arkansas,23,https://chickenwingsatlas.com/arkansas/jonesboro/,https://chickenwingsatlas.com/stats/
+161,Jonesboro,GA,Georgia,23,https://chickenwingsatlas.com/georgia/jonesboro/,https://chickenwingsatlas.com/stats/
+162,North Little Rock,AR,Arkansas,23,https://chickenwingsatlas.com/arkansas/north-little-rock/,https://chickenwingsatlas.com/stats/
+163,Round Rock,TX,Texas,23,https://chickenwingsatlas.com/texas/round-rock/,https://chickenwingsatlas.com/stats/
+164,Silver Spring,MD,Maryland,23,https://chickenwingsatlas.com/maryland/silver-spring/,https://chickenwingsatlas.com/stats/
+165,West Palm Beach,FL,Florida,23,https://chickenwingsatlas.com/florida/west-palm-beach/,https://chickenwingsatlas.com/stats/
+166,Bossier City,LA,Louisiana,22,https://chickenwingsatlas.com/louisiana/bossier-city/,https://chickenwingsatlas.com/stats/
+167,Fort Myers,FL,Florida,22,https://chickenwingsatlas.com/florida/fort-myers/,https://chickenwingsatlas.com/stats/
+168,Fullerton,CA,California,22,https://chickenwingsatlas.com/california/fullerton/,https://chickenwingsatlas.com/stats/
+169,Kennesaw,GA,Georgia,22,https://chickenwingsatlas.com/georgia/kennesaw/,https://chickenwingsatlas.com/stats/
+170,Lansing,MI,Michigan,22,https://chickenwingsatlas.com/michigan/lansing/,https://chickenwingsatlas.com/stats/
+171,Longview,TX,Texas,22,https://chickenwingsatlas.com/texas/longview/,https://chickenwingsatlas.com/stats/
+172,Metairie,LA,Louisiana,22,https://chickenwingsatlas.com/louisiana/metairie/,https://chickenwingsatlas.com/stats/
+173,Modesto,CA,California,22,https://chickenwingsatlas.com/california/modesto/,https://chickenwingsatlas.com/stats/
+174,Norcross,GA,Georgia,22,https://chickenwingsatlas.com/georgia/norcross/,https://chickenwingsatlas.com/stats/
+175,Odessa,TX,Texas,22,https://chickenwingsatlas.com/texas/odessa/,https://chickenwingsatlas.com/stats/
+176,Scottsdale,AZ,Arizona,22,https://chickenwingsatlas.com/arizona/scottsdale/,https://chickenwingsatlas.com/stats/
+177,Akron,OH,Ohio,21,https://chickenwingsatlas.com/ohio/akron/,https://chickenwingsatlas.com/stats/
+178,Chandler,AZ,Arizona,21,https://chickenwingsatlas.com/arizona/chandler/,https://chickenwingsatlas.com/stats/
+179,Chesapeake,VA,Virginia,21,https://chickenwingsatlas.com/virginia/chesapeake/,https://chickenwingsatlas.com/stats/
+180,Covington,GA,Georgia,21,https://chickenwingsatlas.com/georgia/covington/,https://chickenwingsatlas.com/stats/
+181,Greenville,NC,North Carolina,21,https://chickenwingsatlas.com/north-carolina/greenville/,https://chickenwingsatlas.com/stats/
+182,Hyattsville,MD,Maryland,21,https://chickenwingsatlas.com/maryland/hyattsville/,https://chickenwingsatlas.com/stats/
+183,Inglewood,CA,California,21,https://chickenwingsatlas.com/california/inglewood/,https://chickenwingsatlas.com/stats/
+184,Norman,OK,Oklahoma,21,https://chickenwingsatlas.com/oklahoma/norman/,https://chickenwingsatlas.com/stats/
+185,Pasadena,TX,Texas,21,https://chickenwingsatlas.com/texas/pasadena/,https://chickenwingsatlas.com/stats/
+186,Tacoma,WA,Washington,21,https://chickenwingsatlas.com/washington/tacoma/,https://chickenwingsatlas.com/stats/
+187,Torrance,CA,California,21,https://chickenwingsatlas.com/california/torrance/,https://chickenwingsatlas.com/stats/
+188,Warren,MI,Michigan,21,https://chickenwingsatlas.com/michigan/warren/,https://chickenwingsatlas.com/stats/
+189,Amarillo,TX,Texas,20,https://chickenwingsatlas.com/texas/amarillo/,https://chickenwingsatlas.com/stats/
+190,College Station,TX,Texas,20,https://chickenwingsatlas.com/texas/college-station/,https://chickenwingsatlas.com/stats/
+191,Fairfax,VA,Virginia,20,https://chickenwingsatlas.com/virginia/fairfax/,https://chickenwingsatlas.com/stats/
+192,High Point,NC,North Carolina,20,https://chickenwingsatlas.com/north-carolina/high-point/,https://chickenwingsatlas.com/stats/
+193,Panama City,FL,Florida,20,https://chickenwingsatlas.com/florida/panama-city/,https://chickenwingsatlas.com/stats/
+194,Pearland,TX,Texas,20,https://chickenwingsatlas.com/texas/pearland/,https://chickenwingsatlas.com/stats/
+195,Richmond,TX,Texas,20,https://chickenwingsatlas.com/texas/richmond/,https://chickenwingsatlas.com/stats/
+196,Southfield,MI,Michigan,20,https://chickenwingsatlas.com/michigan/southfield/,https://chickenwingsatlas.com/stats/
+197,Syracuse,NY,New York,20,https://chickenwingsatlas.com/new-york/syracuse/,https://chickenwingsatlas.com/stats/
+198,Temple,TX,Texas,20,https://chickenwingsatlas.com/texas/temple/,https://chickenwingsatlas.com/stats/
+199,Alpharetta,GA,Georgia,19,https://chickenwingsatlas.com/georgia/alpharetta/,https://chickenwingsatlas.com/stats/
+200,Beaumont,TX,Texas,19,https://chickenwingsatlas.com/texas/beaumont/,https://chickenwingsatlas.com/stats/
+201,Bradenton,FL,Florida,19,https://chickenwingsatlas.com/florida/bradenton/,https://chickenwingsatlas.com/stats/
+202,Bryan,TX,Texas,19,https://chickenwingsatlas.com/texas/bryan/,https://chickenwingsatlas.com/stats/
+203,Charleston,SC,South Carolina,19,https://chickenwingsatlas.com/south-carolina/charleston/,https://chickenwingsatlas.com/stats/
+204,Corona,CA,California,19,https://chickenwingsatlas.com/california/corona/,https://chickenwingsatlas.com/stats/
+205,Fort Wayne,IN,Indiana,19,https://chickenwingsatlas.com/indiana/fort-wayne/,https://chickenwingsatlas.com/stats/
+206,Gardena,CA,California,19,https://chickenwingsatlas.com/california/gardena/,https://chickenwingsatlas.com/stats/
+207,Hialeah,FL,Florida,19,https://chickenwingsatlas.com/florida/hialeah/,https://chickenwingsatlas.com/stats/
+208,Lewisville,TX,Texas,19,https://chickenwingsatlas.com/texas/lewisville/,https://chickenwingsatlas.com/stats/
+209,Mesquite,TX,Texas,19,https://chickenwingsatlas.com/texas/mesquite/,https://chickenwingsatlas.com/stats/
+210,Myrtle Beach,SC,South Carolina,19,https://chickenwingsatlas.com/south-carolina/myrtle-beach/,https://chickenwingsatlas.com/stats/
+211,Newport News,VA,Virginia,19,https://chickenwingsatlas.com/virginia/newport-news/,https://chickenwingsatlas.com/stats/
+212,Pembroke Pines,FL,Florida,19,https://chickenwingsatlas.com/florida/pembroke-pines/,https://chickenwingsatlas.com/stats/
+213,Rock Hill,SC,South Carolina,19,https://chickenwingsatlas.com/south-carolina/rock-hill/,https://chickenwingsatlas.com/stats/
+214,Sarasota,FL,Florida,19,https://chickenwingsatlas.com/florida/sarasota/,https://chickenwingsatlas.com/stats/
+215,South Bend,IN,Indiana,19,https://chickenwingsatlas.com/indiana/south-bend/,https://chickenwingsatlas.com/stats/
+216,Stockbridge,GA,Georgia,19,https://chickenwingsatlas.com/georgia/stockbridge/,https://chickenwingsatlas.com/stats/
+217,Stone Mountain,GA,Georgia,19,https://chickenwingsatlas.com/georgia/stone-mountain/,https://chickenwingsatlas.com/stats/
+218,York,PA,Pennsylvania,19,https://chickenwingsatlas.com/pennsylvania/york/,https://chickenwingsatlas.com/stats/
+219,Bessemer,AL,Alabama,18,https://chickenwingsatlas.com/alabama/bessemer/,https://chickenwingsatlas.com/stats/
+220,Denton,TX,Texas,18,https://chickenwingsatlas.com/texas/denton/,https://chickenwingsatlas.com/stats/
+221,Fayetteville,AR,Arkansas,18,https://chickenwingsatlas.com/arkansas/fayetteville/,https://chickenwingsatlas.com/stats/
+222,Florence,SC,South Carolina,18,https://chickenwingsatlas.com/south-carolina/florence/,https://chickenwingsatlas.com/stats/
+223,Hollywood,FL,Florida,18,https://chickenwingsatlas.com/florida/hollywood/,https://chickenwingsatlas.com/stats/
+224,Miami Beach,FL,Florida,18,https://chickenwingsatlas.com/florida/miami-beach/,https://chickenwingsatlas.com/stats/
+225,Monroe,LA,Louisiana,18,https://chickenwingsatlas.com/louisiana/monroe/,https://chickenwingsatlas.com/stats/
+226,Naples,FL,Florida,18,https://chickenwingsatlas.com/florida/naples/,https://chickenwingsatlas.com/stats/
+227,New Haven,CT,Connecticut,18,https://chickenwingsatlas.com/connecticut/new-haven/,https://chickenwingsatlas.com/stats/
+228,North Charleston,SC,South Carolina,18,https://chickenwingsatlas.com/south-carolina/north-charleston/,https://chickenwingsatlas.com/stats/
+229,Olive Branch,MS,Mississippi,18,https://chickenwingsatlas.com/mississippi/olive-branch/,https://chickenwingsatlas.com/stats/
+230,Providence,RI,Rhode Island,18,https://chickenwingsatlas.com/rhode-island/providence/,https://chickenwingsatlas.com/stats/
+231,Rancho Cucamonga,CA,California,18,https://chickenwingsatlas.com/california/rancho-cucamonga/,https://chickenwingsatlas.com/stats/
+232,Santa Clarita,CA,California,18,https://chickenwingsatlas.com/california/santa-clarita/,https://chickenwingsatlas.com/stats/
+233,Slidell,LA,Louisiana,18,https://chickenwingsatlas.com/louisiana/slidell/,https://chickenwingsatlas.com/stats/
+234,Snellville,GA,Georgia,18,https://chickenwingsatlas.com/georgia/snellville/,https://chickenwingsatlas.com/stats/
+235,Spartanburg,SC,South Carolina,18,https://chickenwingsatlas.com/south-carolina/spartanburg/,https://chickenwingsatlas.com/stats/
+236,Springfield,MA,Massachusetts,18,https://chickenwingsatlas.com/massachusetts/springfield/,https://chickenwingsatlas.com/stats/
+237,Sugar Land,TX,Texas,18,https://chickenwingsatlas.com/texas/sugar-land/,https://chickenwingsatlas.com/stats/
+238,Woodbridge,VA,Virginia,18,https://chickenwingsatlas.com/virginia/woodbridge/,https://chickenwingsatlas.com/stats/
+239,Albany,NY,New York,17,https://chickenwingsatlas.com/new-york/albany/,https://chickenwingsatlas.com/stats/
+240,Columbia,MO,Missouri,17,https://chickenwingsatlas.com/missouri/columbia/,https://chickenwingsatlas.com/stats/
+241,Compton,CA,California,17,https://chickenwingsatlas.com/california/compton/,https://chickenwingsatlas.com/stats/
+242,Conway,AR,Arkansas,17,https://chickenwingsatlas.com/arkansas/conway/,https://chickenwingsatlas.com/stats/
+243,Cordova,TN,Tennessee,17,https://chickenwingsatlas.com/tennessee/cordova/,https://chickenwingsatlas.com/stats/
+244,Flint,MI,Michigan,17,https://chickenwingsatlas.com/michigan/flint/,https://chickenwingsatlas.com/stats/
+245,Flushing,NY,New York,17,https://chickenwingsatlas.com/new-york/flushing/,https://chickenwingsatlas.com/stats/
+246,Glen Burnie,MD,Maryland,17,https://chickenwingsatlas.com/maryland/glen-burnie/,https://chickenwingsatlas.com/stats/
+247,Naperville,IL,Illinois,17,https://chickenwingsatlas.com/illinois/naperville/,https://chickenwingsatlas.com/stats/
+248,North Las Vegas,NV,Nevada,17,https://chickenwingsatlas.com/nevada/north-las-vegas/,https://chickenwingsatlas.com/stats/
+249,San Marcos,TX,Texas,17,https://chickenwingsatlas.com/texas/san-marcos/,https://chickenwingsatlas.com/stats/
+250,Suwanee,GA,Georgia,17,https://chickenwingsatlas.com/georgia/suwanee/,https://chickenwingsatlas.com/stats/

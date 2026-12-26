@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,717,https://cocktailbaratlas.com/new-york/new-york/,https://cocktailbaratlas.com/stats/
+2,Chicago,IL,Illinois,263,https://cocktailbaratlas.com/illinois/chicago/,https://cocktailbaratlas.com/stats/
+3,San Francisco,CA,California,204,https://cocktailbaratlas.com/california/san-francisco/,https://cocktailbaratlas.com/stats/
+4,Houston,TX,Texas,200,https://cocktailbaratlas.com/texas/houston/,https://cocktailbaratlas.com/stats/
+5,Los Angeles,CA,California,199,https://cocktailbaratlas.com/california/los-angeles/,https://cocktailbaratlas.com/stats/
+6,Brooklyn,NY,New York,178,https://cocktailbaratlas.com/new-york/brooklyn/,https://cocktailbaratlas.com/stats/
+7,Las Vegas,NV,Nevada,165,https://cocktailbaratlas.com/nevada/las-vegas/,https://cocktailbaratlas.com/stats/
+8,Austin,TX,Texas,136,https://cocktailbaratlas.com/texas/austin/,https://cocktailbaratlas.com/stats/
+9,Denver,CO,Colorado,125,https://cocktailbaratlas.com/colorado/denver/,https://cocktailbaratlas.com/stats/
+10,Portland,OR,Oregon,123,https://cocktailbaratlas.com/oregon/portland/,https://cocktailbaratlas.com/stats/
+11,Atlanta,GA,Georgia,122,https://cocktailbaratlas.com/georgia/atlanta/,https://cocktailbaratlas.com/stats/
+12,Dallas,TX,Texas,122,https://cocktailbaratlas.com/texas/dallas/,https://cocktailbaratlas.com/stats/
+13,Seattle,WA,Washington,121,https://cocktailbaratlas.com/washington/seattle/,https://cocktailbaratlas.com/stats/
+14,Washington,DC,District of Columbia,120,https://cocktailbaratlas.com/district-of-columbia/washington/,https://cocktailbaratlas.com/stats/
+15,San Antonio,TX,Texas,108,https://cocktailbaratlas.com/texas/san-antonio/,https://cocktailbaratlas.com/stats/
+16,New Orleans,LA,Louisiana,106,https://cocktailbaratlas.com/louisiana/new-orleans/,https://cocktailbaratlas.com/stats/
+17,San Diego,CA,California,90,https://cocktailbaratlas.com/california/san-diego/,https://cocktailbaratlas.com/stats/
+18,Nashville,TN,Tennessee,89,https://cocktailbaratlas.com/tennessee/nashville/,https://cocktailbaratlas.com/stats/
+19,Miami,FL,Florida,80,https://cocktailbaratlas.com/florida/miami/,https://cocktailbaratlas.com/stats/
+20,Philadelphia,PA,Pennsylvania,77,https://cocktailbaratlas.com/pennsylvania/philadelphia/,https://cocktailbaratlas.com/stats/
+21,Phoenix,AZ,Arizona,74,https://cocktailbaratlas.com/arizona/phoenix/,https://cocktailbaratlas.com/stats/
+22,Milwaukee,WI,Wisconsin,68,https://cocktailbaratlas.com/wisconsin/milwaukee/,https://cocktailbaratlas.com/stats/
+23,Orlando,FL,Florida,68,https://cocktailbaratlas.com/florida/orlando/,https://cocktailbaratlas.com/stats/
+24,Omaha,NE,Nebraska,65,https://cocktailbaratlas.com/nebraska/omaha/,https://cocktailbaratlas.com/stats/
+25,Detroit,MI,Michigan,61,https://cocktailbaratlas.com/michigan/detroit/,https://cocktailbaratlas.com/stats/
+26,Raleigh,NC,North Carolina,56,https://cocktailbaratlas.com/north-carolina/raleigh/,https://cocktailbaratlas.com/stats/
+27,Miami Beach,FL,Florida,55,https://cocktailbaratlas.com/florida/miami-beach/,https://cocktailbaratlas.com/stats/
+28,Cincinnati,OH,Ohio,54,https://cocktailbaratlas.com/ohio/cincinnati/,https://cocktailbaratlas.com/stats/
+29,Boston,MA,Massachusetts,53,https://cocktailbaratlas.com/massachusetts/boston/,https://cocktailbaratlas.com/stats/
+30,Charlotte,NC,North Carolina,53,https://cocktailbaratlas.com/north-carolina/charlotte/,https://cocktailbaratlas.com/stats/
+31,Kansas City,MO,Missouri,53,https://cocktailbaratlas.com/missouri/kansas-city/,https://cocktailbaratlas.com/stats/
+32,Louisville,KY,Kentucky,53,https://cocktailbaratlas.com/kentucky/louisville/,https://cocktailbaratlas.com/stats/
+33,St Louis,MO,Missouri,47,https://cocktailbaratlas.com/missouri/st-louis/,https://cocktailbaratlas.com/stats/
+34,Columbus,OH,Ohio,46,https://cocktailbaratlas.com/ohio/columbus/,https://cocktailbaratlas.com/stats/
+35,Baltimore,MD,Maryland,44,https://cocktailbaratlas.com/maryland/baltimore/,https://cocktailbaratlas.com/stats/
+36,Indianapolis,IN,Indiana,44,https://cocktailbaratlas.com/indiana/indianapolis/,https://cocktailbaratlas.com/stats/
+37,Minneapolis,MN,Minnesota,44,https://cocktailbaratlas.com/minnesota/minneapolis/,https://cocktailbaratlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,44,https://cocktailbaratlas.com/pennsylvania/pittsburgh/,https://cocktailbaratlas.com/stats/
+39,El Paso,TX,Texas,43,https://cocktailbaratlas.com/texas/el-paso/,https://cocktailbaratlas.com/stats/
+40,Oklahoma City,OK,Oklahoma,43,https://cocktailbaratlas.com/oklahoma/oklahoma-city/,https://cocktailbaratlas.com/stats/
+41,Oakland,CA,California,42,https://cocktailbaratlas.com/california/oakland/,https://cocktailbaratlas.com/stats/
+42,Tampa,FL,Florida,41,https://cocktailbaratlas.com/florida/tampa/,https://cocktailbaratlas.com/stats/
+43,Honolulu,HI,Hawaii,40,https://cocktailbaratlas.com/hawaii/honolulu/,https://cocktailbaratlas.com/stats/
+44,Fort Worth,TX,Texas,39,https://cocktailbaratlas.com/texas/fort-worth/,https://cocktailbaratlas.com/stats/
+45,Sacramento,CA,California,39,https://cocktailbaratlas.com/california/sacramento/,https://cocktailbaratlas.com/stats/
+46,Cleveland,OH,Ohio,38,https://cocktailbaratlas.com/ohio/cleveland/,https://cocktailbaratlas.com/stats/
+47,Savannah,GA,Georgia,38,https://cocktailbaratlas.com/georgia/savannah/,https://cocktailbaratlas.com/stats/
+48,Charleston,SC,South Carolina,37,https://cocktailbaratlas.com/south-carolina/charleston/,https://cocktailbaratlas.com/stats/
+49,Salt Lake City,UT,Utah,37,https://cocktailbaratlas.com/utah/salt-lake-city/,https://cocktailbaratlas.com/stats/
+50,Baton Rouge,LA,Louisiana,36,https://cocktailbaratlas.com/louisiana/baton-rouge/,https://cocktailbaratlas.com/stats/
+51,Scottsdale,AZ,Arizona,36,https://cocktailbaratlas.com/arizona/scottsdale/,https://cocktailbaratlas.com/stats/
+52,Reno,NV,Nevada,34,https://cocktailbaratlas.com/nevada/reno/,https://cocktailbaratlas.com/stats/
+53,Birmingham,AL,Alabama,33,https://cocktailbaratlas.com/alabama/birmingham/,https://cocktailbaratlas.com/stats/
+54,Asheville,NC,North Carolina,32,https://cocktailbaratlas.com/north-carolina/asheville/,https://cocktailbaratlas.com/stats/
+55,Fort Lauderdale,FL,Florida,32,https://cocktailbaratlas.com/florida/fort-lauderdale/,https://cocktailbaratlas.com/stats/
+56,Colorado Springs,CO,Colorado,31,https://cocktailbaratlas.com/colorado/colorado-springs/,https://cocktailbaratlas.com/stats/
+57,St Petersburg,FL,Florida,30,https://cocktailbaratlas.com/florida/st-petersburg/,https://cocktailbaratlas.com/stats/
+58,Richmond,VA,Virginia,29,https://cocktailbaratlas.com/virginia/richmond/,https://cocktailbaratlas.com/stats/
+59,West Hollywood,CA,California,27,https://cocktailbaratlas.com/california/west-hollywood/,https://cocktailbaratlas.com/stats/
+60,Sarasota,FL,Florida,26,https://cocktailbaratlas.com/florida/sarasota/,https://cocktailbaratlas.com/stats/
+61,Tucson,AZ,Arizona,26,https://cocktailbaratlas.com/arizona/tucson/,https://cocktailbaratlas.com/stats/
+62,Long Beach,CA,California,25,https://cocktailbaratlas.com/california/long-beach/,https://cocktailbaratlas.com/stats/
+63,Madison,WI,Wisconsin,25,https://cocktailbaratlas.com/wisconsin/madison/,https://cocktailbaratlas.com/stats/
+64,San Jose,CA,California,25,https://cocktailbaratlas.com/california/san-jose/,https://cocktailbaratlas.com/stats/
+65,Spokane,WA,Washington,25,https://cocktailbaratlas.com/washington/spokane/,https://cocktailbaratlas.com/stats/
+66,Buffalo,NY,New York,24,https://cocktailbaratlas.com/new-york/buffalo/,https://cocktailbaratlas.com/stats/
+67,Memphis,TN,Tennessee,24,https://cocktailbaratlas.com/tennessee/memphis/,https://cocktailbaratlas.com/stats/
+68,Boise,ID,Idaho,22,https://cocktailbaratlas.com/idaho/boise/,https://cocktailbaratlas.com/stats/
+69,Des Moines,IA,Iowa,22,https://cocktailbaratlas.com/iowa/des-moines/,https://cocktailbaratlas.com/stats/
+70,Lexington,KY,Kentucky,22,https://cocktailbaratlas.com/kentucky/lexington/,https://cocktailbaratlas.com/stats/
+71,Providence,RI,Rhode Island,22,https://cocktailbaratlas.com/rhode-island/providence/,https://cocktailbaratlas.com/stats/
+72,Bakersfield,CA,California,21,https://cocktailbaratlas.com/california/bakersfield/,https://cocktailbaratlas.com/stats/
+73,Knoxville,TN,Tennessee,21,https://cocktailbaratlas.com/tennessee/knoxville/,https://cocktailbaratlas.com/stats/
+74,Wilmington,NC,North Carolina,21,https://cocktailbaratlas.com/north-carolina/wilmington/,https://cocktailbaratlas.com/stats/
+75,Clearwater,FL,Florida,20,https://cocktailbaratlas.com/florida/clearwater/,https://cocktailbaratlas.com/stats/
+76,Lincoln,NE,Nebraska,20,https://cocktailbaratlas.com/nebraska/lincoln/,https://cocktailbaratlas.com/stats/
+77,Portland,ME,Maine,20,https://cocktailbaratlas.com/maine/portland/,https://cocktailbaratlas.com/stats/
+78,Tulsa,OK,Oklahoma,20,https://cocktailbaratlas.com/oklahoma/tulsa/,https://cocktailbaratlas.com/stats/
+79,Columbia,MO,Missouri,19,https://cocktailbaratlas.com/missouri/columbia/,https://cocktailbaratlas.com/stats/
+80,Metairie,LA,Louisiana,19,https://cocktailbaratlas.com/louisiana/metairie/,https://cocktailbaratlas.com/stats/
+81,Rochester,NY,New York,19,https://cocktailbaratlas.com/new-york/rochester/,https://cocktailbaratlas.com/stats/
+82,Grand Rapids,MI,Michigan,18,https://cocktailbaratlas.com/michigan/grand-rapids/,https://cocktailbaratlas.com/stats/
+83,Jacksonville,FL,Florida,18,https://cocktailbaratlas.com/florida/jacksonville/,https://cocktailbaratlas.com/stats/
+84,McAllen,TX,Texas,18,https://cocktailbaratlas.com/texas/mcallen/,https://cocktailbaratlas.com/stats/
+85,Tacoma,WA,Washington,18,https://cocktailbaratlas.com/washington/tacoma/,https://cocktailbaratlas.com/stats/
+86,Wichita,KS,Kansas,18,https://cocktailbaratlas.com/kansas/wichita/,https://cocktailbaratlas.com/stats/
+87,Daytona Beach,FL,Florida,17,https://cocktailbaratlas.com/florida/daytona-beach/,https://cocktailbaratlas.com/stats/
+88,Galveston,TX,Texas,17,https://cocktailbaratlas.com/texas/galveston/,https://cocktailbaratlas.com/stats/
+89,Greenville,SC,South Carolina,17,https://cocktailbaratlas.com/south-carolina/greenville/,https://cocktailbaratlas.com/stats/
+90,Hollywood,FL,Florida,17,https://cocktailbaratlas.com/florida/hollywood/,https://cocktailbaratlas.com/stats/
+91,Shreveport,LA,Louisiana,17,https://cocktailbaratlas.com/louisiana/shreveport/,https://cocktailbaratlas.com/stats/
+92,Anaheim,CA,California,16,https://cocktailbaratlas.com/california/anaheim/,https://cocktailbaratlas.com/stats/
+93,Key West,FL,Florida,16,https://cocktailbaratlas.com/florida/key-west/,https://cocktailbaratlas.com/stats/
+94,Naples,FL,Florida,16,https://cocktailbaratlas.com/florida/naples/,https://cocktailbaratlas.com/stats/
+95,Saint Louis,MO,Missouri,16,https://cocktailbaratlas.com/missouri/saint-louis/,https://cocktailbaratlas.com/stats/
+96,Springfield,MO,Missouri,16,https://cocktailbaratlas.com/missouri/springfield/,https://cocktailbaratlas.com/stats/
+97,Tempe,AZ,Arizona,16,https://cocktailbaratlas.com/arizona/tempe/,https://cocktailbaratlas.com/stats/
+98,Winston-Salem,NC,North Carolina,16,https://cocktailbaratlas.com/north-carolina/winston-salem/,https://cocktailbaratlas.com/stats/
+99,Albuquerque,NM,New Mexico,15,https://cocktailbaratlas.com/new-mexico/albuquerque/,https://cocktailbaratlas.com/stats/
+100,Bellingham,WA,Washington,15,https://cocktailbaratlas.com/washington/bellingham/,https://cocktailbaratlas.com/stats/
+101,Brownsville,TX,Texas,15,https://cocktailbaratlas.com/texas/brownsville/,https://cocktailbaratlas.com/stats/
+102,Covington,KY,Kentucky,15,https://cocktailbaratlas.com/kentucky/covington/,https://cocktailbaratlas.com/stats/
+103,Fort Myers,FL,Florida,15,https://cocktailbaratlas.com/florida/fort-myers/,https://cocktailbaratlas.com/stats/
+104,Fresno,CA,California,15,https://cocktailbaratlas.com/california/fresno/,https://cocktailbaratlas.com/stats/
+105,Huntsville,AL,Alabama,15,https://cocktailbaratlas.com/alabama/huntsville/,https://cocktailbaratlas.com/stats/
+106,Palm Springs,CA,California,15,https://cocktailbaratlas.com/california/palm-springs/,https://cocktailbaratlas.com/stats/
+107,Ann Arbor,MI,Michigan,14,https://cocktailbaratlas.com/michigan/ann-arbor/,https://cocktailbaratlas.com/stats/
+108,Durham,NC,North Carolina,14,https://cocktailbaratlas.com/north-carolina/durham/,https://cocktailbaratlas.com/stats/
+109,Mobile,AL,Alabama,14,https://cocktailbaratlas.com/alabama/mobile/,https://cocktailbaratlas.com/stats/
+110,Santa Ana,CA,California,14,https://cocktailbaratlas.com/california/santa-ana/,https://cocktailbaratlas.com/stats/
+111,Santa Barbara,CA,California,14,https://cocktailbaratlas.com/california/santa-barbara/,https://cocktailbaratlas.com/stats/
+112,Santa Monica,CA,California,14,https://cocktailbaratlas.com/california/santa-monica/,https://cocktailbaratlas.com/stats/
+113,Tallahassee,FL,Florida,14,https://cocktailbaratlas.com/florida/tallahassee/,https://cocktailbaratlas.com/stats/
+114,West Palm Beach,FL,Florida,14,https://cocktailbaratlas.com/florida/west-palm-beach/,https://cocktailbaratlas.com/stats/
+115,Chattanooga,TN,Tennessee,13,https://cocktailbaratlas.com/tennessee/chattanooga/,https://cocktailbaratlas.com/stats/
+116,Columbia,SC,South Carolina,13,https://cocktailbaratlas.com/south-carolina/columbia/,https://cocktailbaratlas.com/stats/
+117,Corpus Christi,TX,Texas,13,https://cocktailbaratlas.com/texas/corpus-christi/,https://cocktailbaratlas.com/stats/
+118,Fayetteville,AR,Arkansas,13,https://cocktailbaratlas.com/arkansas/fayetteville/,https://cocktailbaratlas.com/stats/
+119,Jersey City,NJ,New Jersey,13,https://cocktailbaratlas.com/new-jersey/jersey-city/,https://cocktailbaratlas.com/stats/
+120,Lafayette,LA,Louisiana,13,https://cocktailbaratlas.com/louisiana/lafayette/,https://cocktailbaratlas.com/stats/
+121,Waco,TX,Texas,13,https://cocktailbaratlas.com/texas/waco/,https://cocktailbaratlas.com/stats/
+122,Arlington,TX,Texas,12,https://cocktailbaratlas.com/texas/arlington/,https://cocktailbaratlas.com/stats/
+123,Atlantic City,NJ,New Jersey,12,https://cocktailbaratlas.com/new-jersey/atlantic-city/,https://cocktailbaratlas.com/stats/
+124,Myrtle Beach,SC,South Carolina,12,https://cocktailbaratlas.com/south-carolina/myrtle-beach/,https://cocktailbaratlas.com/stats/
+125,Santa Fe,NM,New Mexico,12,https://cocktailbaratlas.com/new-mexico/santa-fe/,https://cocktailbaratlas.com/stats/
+126,Syracuse,NY,New York,12,https://cocktailbaratlas.com/new-york/syracuse/,https://cocktailbaratlas.com/stats/
+127,Virginia Beach,VA,Virginia,12,https://cocktailbaratlas.com/virginia/virginia-beach/,https://cocktailbaratlas.com/stats/
+128,Akron,OH,Ohio,11,https://cocktailbaratlas.com/ohio/akron/,https://cocktailbaratlas.com/stats/
+129,Alexandria,VA,Virginia,11,https://cocktailbaratlas.com/virginia/alexandria/,https://cocktailbaratlas.com/stats/
+130,Athens,GA,Georgia,11,https://cocktailbaratlas.com/georgia/athens/,https://cocktailbaratlas.com/stats/
+131,Bend,OR,Oregon,11,https://cocktailbaratlas.com/oregon/bend/,https://cocktailbaratlas.com/stats/
+132,Davenport,IA,Iowa,11,https://cocktailbaratlas.com/iowa/davenport/,https://cocktailbaratlas.com/stats/
+133,Dayton,OH,Ohio,11,https://cocktailbaratlas.com/ohio/dayton/,https://cocktailbaratlas.com/stats/
+134,Delray Beach,FL,Florida,11,https://cocktailbaratlas.com/florida/delray-beach/,https://cocktailbaratlas.com/stats/
+135,Ocean Springs,MS,Mississippi,11,https://cocktailbaratlas.com/mississippi/ocean-springs/,https://cocktailbaratlas.com/stats/
+136,Pensacola,FL,Florida,11,https://cocktailbaratlas.com/florida/pensacola/,https://cocktailbaratlas.com/stats/
+137,Slidell,LA,Louisiana,11,https://cocktailbaratlas.com/louisiana/slidell/,https://cocktailbaratlas.com/stats/
+138,Toledo,OH,Ohio,11,https://cocktailbaratlas.com/ohio/toledo/,https://cocktailbaratlas.com/stats/
+139,Amarillo,TX,Texas,10,https://cocktailbaratlas.com/texas/amarillo/,https://cocktailbaratlas.com/stats/
+140,Beverly Hills,CA,California,10,https://cocktailbaratlas.com/california/beverly-hills/,https://cocktailbaratlas.com/stats/
+141,Boca Raton,FL,Florida,10,https://cocktailbaratlas.com/florida/boca-raton/,https://cocktailbaratlas.com/stats/
+142,Cocoa Beach,FL,Florida,10,https://cocktailbaratlas.com/florida/cocoa-beach/,https://cocktailbaratlas.com/stats/
+143,Costa Mesa,CA,California,10,https://cocktailbaratlas.com/california/costa-mesa/,https://cocktailbaratlas.com/stats/
+144,Greensboro,NC,North Carolina,10,https://cocktailbaratlas.com/north-carolina/greensboro/,https://cocktailbaratlas.com/stats/
+145,Jackson,MS,Mississippi,10,https://cocktailbaratlas.com/mississippi/jackson/,https://cocktailbaratlas.com/stats/
+146,Kissimmee,FL,Florida,10,https://cocktailbaratlas.com/florida/kissimmee/,https://cocktailbaratlas.com/stats/
+147,Lake Charles,LA,Louisiana,10,https://cocktailbaratlas.com/louisiana/lake-charles/,https://cocktailbaratlas.com/stats/
+148,Macon,GA,Georgia,10,https://cocktailbaratlas.com/georgia/macon/,https://cocktailbaratlas.com/stats/
+149,Norwalk,CT,Connecticut,10,https://cocktailbaratlas.com/connecticut/norwalk/,https://cocktailbaratlas.com/stats/
+150,Oceanside,CA,California,10,https://cocktailbaratlas.com/california/oceanside/,https://cocktailbaratlas.com/stats/
+151,Pasadena,CA,California,10,https://cocktailbaratlas.com/california/pasadena/,https://cocktailbaratlas.com/stats/
+152,Spring,TX,Texas,10,https://cocktailbaratlas.com/texas/spring/,https://cocktailbaratlas.com/stats/
+153,Tuscaloosa,AL,Alabama,10,https://cocktailbaratlas.com/alabama/tuscaloosa/,https://cocktailbaratlas.com/stats/
+154,Vancouver,WA,Washington,10,https://cocktailbaratlas.com/washington/vancouver/,https://cocktailbaratlas.com/stats/
+155,Worcester,MA,Massachusetts,10,https://cocktailbaratlas.com/massachusetts/worcester/,https://cocktailbaratlas.com/stats/
+156,Aurora,CO,Colorado,9,https://cocktailbaratlas.com/colorado/aurora/,https://cocktailbaratlas.com/stats/
+157,Cambridge,MA,Massachusetts,9,https://cocktailbaratlas.com/massachusetts/cambridge/,https://cocktailbaratlas.com/stats/
+158,Gainesville,FL,Florida,9,https://cocktailbaratlas.com/florida/gainesville/,https://cocktailbaratlas.com/stats/
+159,Little Rock,AR,Arkansas,9,https://cocktailbaratlas.com/arkansas/little-rock/,https://cocktailbaratlas.com/stats/
+160,Midland,TX,Texas,9,https://cocktailbaratlas.com/texas/midland/,https://cocktailbaratlas.com/stats/
+161,New Braunfels,TX,Texas,9,https://cocktailbaratlas.com/texas/new-braunfels/,https://cocktailbaratlas.com/stats/
+162,Plano,TX,Texas,9,https://cocktailbaratlas.com/texas/plano/,https://cocktailbaratlas.com/stats/
+163,Venice,CA,California,9,https://cocktailbaratlas.com/california/venice/,https://cocktailbaratlas.com/stats/
+164,Alpharetta,GA,Georgia,8,https://cocktailbaratlas.com/georgia/alpharetta/,https://cocktailbaratlas.com/stats/
+165,Appleton,WI,Wisconsin,8,https://cocktailbaratlas.com/wisconsin/appleton/,https://cocktailbaratlas.com/stats/
+166,Augusta,GA,Georgia,8,https://cocktailbaratlas.com/georgia/augusta/,https://cocktailbaratlas.com/stats/
+167,Bellevue,WA,Washington,8,https://cocktailbaratlas.com/washington/bellevue/,https://cocktailbaratlas.com/stats/
+168,Bentonville,AR,Arkansas,8,https://cocktailbaratlas.com/arkansas/bentonville/,https://cocktailbaratlas.com/stats/
+169,Berkeley,CA,California,8,https://cocktailbaratlas.com/california/berkeley/,https://cocktailbaratlas.com/stats/
+170,Burlington,VT,Vermont,8,https://cocktailbaratlas.com/vermont/burlington/,https://cocktailbaratlas.com/stats/
+171,Cary,NC,North Carolina,8,https://cocktailbaratlas.com/north-carolina/cary/,https://cocktailbaratlas.com/stats/
+172,Culver City,CA,California,8,https://cocktailbaratlas.com/california/culver-city/,https://cocktailbaratlas.com/stats/
+173,Dunedin,FL,Florida,8,https://cocktailbaratlas.com/florida/dunedin/,https://cocktailbaratlas.com/stats/
+174,Eugene,OR,Oregon,8,https://cocktailbaratlas.com/oregon/eugene/,https://cocktailbaratlas.com/stats/
+175,Fort Collins,CO,Colorado,8,https://cocktailbaratlas.com/colorado/fort-collins/,https://cocktailbaratlas.com/stats/
+176,Fort Pierce,FL,Florida,8,https://cocktailbaratlas.com/florida/fort-pierce/,https://cocktailbaratlas.com/stats/
+177,Frisco,TX,Texas,8,https://cocktailbaratlas.com/texas/frisco/,https://cocktailbaratlas.com/stats/
+178,Fullerton,CA,California,8,https://cocktailbaratlas.com/california/fullerton/,https://cocktailbaratlas.com/stats/
+179,Glendale,AZ,Arizona,8,https://cocktailbaratlas.com/arizona/glendale/,https://cocktailbaratlas.com/stats/
+180,Green Bay,WI,Wisconsin,8,https://cocktailbaratlas.com/wisconsin/green-bay/,https://cocktailbaratlas.com/stats/
+181,Huntington Beach,CA,California,8,https://cocktailbaratlas.com/california/huntington-beach/,https://cocktailbaratlas.com/stats/
+182,Lancaster,PA,Pennsylvania,8,https://cocktailbaratlas.com/pennsylvania/lancaster/,https://cocktailbaratlas.com/stats/
+183,Marrero,LA,Louisiana,8,https://cocktailbaratlas.com/louisiana/marrero/,https://cocktailbaratlas.com/stats/
+184,Newport,KY,Kentucky,8,https://cocktailbaratlas.com/kentucky/newport/,https://cocktailbaratlas.com/stats/
+185,Norfolk,VA,Virginia,8,https://cocktailbaratlas.com/virginia/norfolk/,https://cocktailbaratlas.com/stats/
+186,Ocean City,MD,Maryland,8,https://cocktailbaratlas.com/maryland/ocean-city/,https://cocktailbaratlas.com/stats/
+187,Olympia,WA,Washington,8,https://cocktailbaratlas.com/washington/olympia/,https://cocktailbaratlas.com/stats/
+188,Santa Cruz,CA,California,8,https://cocktailbaratlas.com/california/santa-cruz/,https://cocktailbaratlas.com/stats/
+189,Sioux Falls,SD,South Dakota,8,https://cocktailbaratlas.com/south-dakota/sioux-falls/,https://cocktailbaratlas.com/stats/
+190,Vero Beach,FL,Florida,8,https://cocktailbaratlas.com/florida/vero-beach/,https://cocktailbaratlas.com/stats/
+191,Anchorage,AK,Alaska,7,https://cocktailbaratlas.com/alaska/anchorage/,https://cocktailbaratlas.com/stats/
+192,Annapolis,MD,Maryland,7,https://cocktailbaratlas.com/maryland/annapolis/,https://cocktailbaratlas.com/stats/
+193,Aspen,CO,Colorado,7,https://cocktailbaratlas.com/colorado/aspen/,https://cocktailbaratlas.com/stats/
+194,Astoria,NY,New York,7,https://cocktailbaratlas.com/new-york/astoria/,https://cocktailbaratlas.com/stats/
+195,Canton,OH,Ohio,7,https://cocktailbaratlas.com/ohio/canton/,https://cocktailbaratlas.com/stats/
+196,Charlottesville,VA,Virginia,7,https://cocktailbaratlas.com/virginia/charlottesville/,https://cocktailbaratlas.com/stats/
+197,Chico,CA,California,7,https://cocktailbaratlas.com/california/chico/,https://cocktailbaratlas.com/stats/
+198,Columbus,GA,Georgia,7,https://cocktailbaratlas.com/georgia/columbus/,https://cocktailbaratlas.com/stats/
+199,Conroe,TX,Texas,7,https://cocktailbaratlas.com/texas/conroe/,https://cocktailbaratlas.com/stats/
+200,Denham Springs,LA,Louisiana,7,https://cocktailbaratlas.com/louisiana/denham-springs/,https://cocktailbaratlas.com/stats/
+201,Flagstaff,AZ,Arizona,7,https://cocktailbaratlas.com/arizona/flagstaff/,https://cocktailbaratlas.com/stats/
+202,Fort Walton Beach,FL,Florida,7,https://cocktailbaratlas.com/florida/fort-walton-beach/,https://cocktailbaratlas.com/stats/
+203,Hartford,CT,Connecticut,7,https://cocktailbaratlas.com/connecticut/hartford/,https://cocktailbaratlas.com/stats/
+204,Hoboken,NJ,New Jersey,7,https://cocktailbaratlas.com/new-jersey/hoboken/,https://cocktailbaratlas.com/stats/
+205,Key Largo,FL,Florida,7,https://cocktailbaratlas.com/florida/key-largo/,https://cocktailbaratlas.com/stats/
+206,Lawrence,KS,Kansas,7,https://cocktailbaratlas.com/kansas/lawrence/,https://cocktailbaratlas.com/stats/
+207,Los Gatos,CA,California,7,https://cocktailbaratlas.com/california/los-gatos/,https://cocktailbaratlas.com/stats/
+208,Monroe,LA,Louisiana,7,https://cocktailbaratlas.com/louisiana/monroe/,https://cocktailbaratlas.com/stats/
+209,Montgomery,AL,Alabama,7,https://cocktailbaratlas.com/alabama/montgomery/,https://cocktailbaratlas.com/stats/
+210,Mooresville,NC,North Carolina,7,https://cocktailbaratlas.com/north-carolina/mooresville/,https://cocktailbaratlas.com/stats/
+211,Morgantown,WV,West Virginia,7,https://cocktailbaratlas.com/west-virginia/morgantown/,https://cocktailbaratlas.com/stats/
+212,New Haven,CT,Connecticut,7,https://cocktailbaratlas.com/connecticut/new-haven/,https://cocktailbaratlas.com/stats/
+213,New Smyrna Beach,FL,Florida,7,https://cocktailbaratlas.com/florida/new-smyrna-beach/,https://cocktailbaratlas.com/stats/
+214,Ocala,FL,Florida,7,https://cocktailbaratlas.com/florida/ocala/,https://cocktailbaratlas.com/stats/
+215,Oxford,MS,Mississippi,7,https://cocktailbaratlas.com/mississippi/oxford/,https://cocktailbaratlas.com/stats/
+216,Paducah,KY,Kentucky,7,https://cocktailbaratlas.com/kentucky/paducah/,https://cocktailbaratlas.com/stats/
+217,Park City,UT,Utah,7,https://cocktailbaratlas.com/utah/park-city/,https://cocktailbaratlas.com/stats/
+218,Pflugerville,TX,Texas,7,https://cocktailbaratlas.com/texas/pflugerville/,https://cocktailbaratlas.com/stats/
+219,Put-in-Bay,OH,Ohio,7,https://cocktailbaratlas.com/ohio/put-in-bay/,https://cocktailbaratlas.com/stats/
+220,Redwood City,CA,California,7,https://cocktailbaratlas.com/california/redwood-city/,https://cocktailbaratlas.com/stats/
+221,Round Rock,TX,Texas,7,https://cocktailbaratlas.com/texas/round-rock/,https://cocktailbaratlas.com/stats/
+222,Salem,OR,Oregon,7,https://cocktailbaratlas.com/oregon/salem/,https://cocktailbaratlas.com/stats/
+223,San Marcos,TX,Texas,7,https://cocktailbaratlas.com/texas/san-marcos/,https://cocktailbaratlas.com/stats/
+224,Sanford,FL,Florida,7,https://cocktailbaratlas.com/florida/sanford/,https://cocktailbaratlas.com/stats/
+225,Saratoga Springs,NY,New York,7,https://cocktailbaratlas.com/new-york/saratoga-springs/,https://cocktailbaratlas.com/stats/
+226,St Augustine,FL,Florida,7,https://cocktailbaratlas.com/florida/st-augustine/,https://cocktailbaratlas.com/stats/
+227,St Paul,MN,Minnesota,7,https://cocktailbaratlas.com/minnesota/st-paul/,https://cocktailbaratlas.com/stats/
+228,State College,PA,Pennsylvania,7,https://cocktailbaratlas.com/pennsylvania/state-college/,https://cocktailbaratlas.com/stats/
+229,Stuart,FL,Florida,7,https://cocktailbaratlas.com/florida/stuart/,https://cocktailbaratlas.com/stats/
+230,Vallejo,CA,California,7,https://cocktailbaratlas.com/california/vallejo/,https://cocktailbaratlas.com/stats/
+231,Wilmington,DE,Delaware,7,https://cocktailbaratlas.com/delaware/wilmington/,https://cocktailbaratlas.com/stats/
+232,Yuma,AZ,Arizona,7,https://cocktailbaratlas.com/arizona/yuma/,https://cocktailbaratlas.com/stats/
+233,Alameda,CA,California,6,https://cocktailbaratlas.com/california/alameda/,https://cocktailbaratlas.com/stats/
+234,Albany,NY,New York,6,https://cocktailbaratlas.com/new-york/albany/,https://cocktailbaratlas.com/stats/
+235,Bay Shore,NY,New York,6,https://cocktailbaratlas.com/new-york/bay-shore/,https://cocktailbaratlas.com/stats/
+236,Beaverton,OR,Oregon,6,https://cocktailbaratlas.com/oregon/beaverton/,https://cocktailbaratlas.com/stats/
+237,Bonita Springs,FL,Florida,6,https://cocktailbaratlas.com/florida/bonita-springs/,https://cocktailbaratlas.com/stats/
+238,Bozeman,MT,Montana,6,https://cocktailbaratlas.com/montana/bozeman/,https://cocktailbaratlas.com/stats/
+239,Bryan,TX,Texas,6,https://cocktailbaratlas.com/texas/bryan/,https://cocktailbaratlas.com/stats/
+240,Carmel,IN,Indiana,6,https://cocktailbaratlas.com/indiana/carmel/,https://cocktailbaratlas.com/stats/
+241,Chesapeake,VA,Virginia,6,https://cocktailbaratlas.com/virginia/chesapeake/,https://cocktailbaratlas.com/stats/
+242,Chula Vista,CA,California,6,https://cocktailbaratlas.com/california/chula-vista/,https://cocktailbaratlas.com/stats/
+243,College Station,TX,Texas,6,https://cocktailbaratlas.com/texas/college-station/,https://cocktailbaratlas.com/stats/
+244,Covina,CA,California,6,https://cocktailbaratlas.com/california/covina/,https://cocktailbaratlas.com/stats/
+245,Denton,TX,Texas,6,https://cocktailbaratlas.com/texas/denton/,https://cocktailbaratlas.com/stats/
+246,Duluth,MN,Minnesota,6,https://cocktailbaratlas.com/minnesota/duluth/,https://cocktailbaratlas.com/stats/
+247,Durango,CO,Colorado,6,https://cocktailbaratlas.com/colorado/durango/,https://cocktailbaratlas.com/stats/
+248,Erie,PA,Pennsylvania,6,https://cocktailbaratlas.com/pennsylvania/erie/,https://cocktailbaratlas.com/stats/
+249,Gilbert,AZ,Arizona,6,https://cocktailbaratlas.com/arizona/gilbert/,https://cocktailbaratlas.com/stats/
+250,Gretna,LA,Louisiana,6,https://cocktailbaratlas.com/louisiana/gretna/,https://cocktailbaratlas.com/stats/

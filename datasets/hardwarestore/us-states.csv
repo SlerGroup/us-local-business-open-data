@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2062,39431263,5.23,77.7,27.0,https://hardwarestoreatlas.com/stats/
+TX,Texas,1981,31290831,6.33,77.0,26.7,https://hardwarestoreatlas.com/stats/
+NY,New York,1622,19867248,8.16,70.8,18.1,https://hardwarestoreatlas.com/stats/
+FL,Florida,1283,23372215,5.49,79.8,28.1,https://hardwarestoreatlas.com/stats/
+PA,Pennsylvania,1131,13078751,8.65,75.9,23.5,https://hardwarestoreatlas.com/stats/
+MI,Michigan,1025,10140459,10.11,81.9,20.6,https://hardwarestoreatlas.com/stats/
+OH,Ohio,980,11883304,8.25,78.6,23.5,https://hardwarestoreatlas.com/stats/
+IL,Illinois,857,12710158,6.74,78.8,19.1,https://hardwarestoreatlas.com/stats/
+GA,Georgia,827,11180878,7.4,79.2,27.2,https://hardwarestoreatlas.com/stats/
+NC,North Carolina,800,11046024,7.24,77.1,28.6,https://hardwarestoreatlas.com/stats/
+MN,Minnesota,651,5793151,11.24,78.8,15.7,https://hardwarestoreatlas.com/stats/
+IN,Indiana,644,6924275,9.3,73.0,20.7,https://hardwarestoreatlas.com/stats/
+MO,Missouri,602,6245466,9.64,77.1,21.6,https://hardwarestoreatlas.com/stats/
+WI,Wisconsin,564,5960975,9.46,80.0,18.3,https://hardwarestoreatlas.com/stats/
+WA,Washington,562,7958180,7.06,84.7,27.6,https://hardwarestoreatlas.com/stats/
+TN,Tennessee,558,7227750,7.72,78.0,25.4,https://hardwarestoreatlas.com/stats/
+AL,Alabama,516,5157699,10.0,75.8,25.6,https://hardwarestoreatlas.com/stats/
+VA,Virginia,510,8811195,5.79,80.4,32.7,https://hardwarestoreatlas.com/stats/
+MA,Massachusetts,478,7136171,6.7,80.3,22.4,https://hardwarestoreatlas.com/stats/
+NJ,New Jersey,475,9500851,5.0,76.6,26.3,https://hardwarestoreatlas.com/stats/
+LA,Louisiana,457,4597740,9.94,71.6,21.9,https://hardwarestoreatlas.com/stats/
+KY,Kentucky,452,4588372,9.85,77.0,24.1,https://hardwarestoreatlas.com/stats/
+AZ,Arizona,451,7582384,5.95,84.0,27.3,https://hardwarestoreatlas.com/stats/
+SC,South Carolina,442,5478831,8.07,73.1,25.8,https://hardwarestoreatlas.com/stats/
+CO,Colorado,432,5957493,7.25,85.0,28.0,https://hardwarestoreatlas.com/stats/
+OR,Oregon,414,4272371,9.69,80.7,24.2,https://hardwarestoreatlas.com/stats/
+IA,Iowa,390,3241488,12.03,80.5,14.1,https://hardwarestoreatlas.com/stats/
+OK,Oklahoma,390,4095393,9.52,79.2,24.9,https://hardwarestoreatlas.com/stats/
+KS,Kansas,352,2970606,11.85,77.0,19.3,https://hardwarestoreatlas.com/stats/
+AR,Arkansas,333,3088354,10.78,71.8,22.8,https://hardwarestoreatlas.com/stats/
+MS,Mississippi,332,2943045,11.28,69.6,21.7,https://hardwarestoreatlas.com/stats/
+MD,Maryland,288,6263220,4.6,78.8,29.5,https://hardwarestoreatlas.com/stats/
+NE,Nebraska,268,2005465,13.36,76.9,13.4,https://hardwarestoreatlas.com/stats/
+UT,Utah,252,3503613,7.19,82.5,22.2,https://hardwarestoreatlas.com/stats/
+CT,Connecticut,250,3675069,6.8,76.8,26.4,https://hardwarestoreatlas.com/stats/
+ID,Idaho,227,2001619,11.34,83.7,24.2,https://hardwarestoreatlas.com/stats/
+MT,Montana,217,1137233,19.08,81.1,21.7,https://hardwarestoreatlas.com/stats/
+ME,Maine,215,1405012,15.3,80.0,22.3,https://hardwarestoreatlas.com/stats/
+WV,West Virginia,205,1769979,11.58,75.1,22.9,https://hardwarestoreatlas.com/stats/
+NH,New Hampshire,187,1409032,13.27,81.8,27.3,https://hardwarestoreatlas.com/stats/
+SD,South Dakota,169,924669,18.28,79.9,17.2,https://hardwarestoreatlas.com/stats/
+NM,New Mexico,166,2130256,7.79,77.7,25.3,https://hardwarestoreatlas.com/stats/
+ND,North Dakota,153,796568,19.21,80.4,17.6,https://hardwarestoreatlas.com/stats/
+VT,Vermont,132,648493,20.35,75.8,15.2,https://hardwarestoreatlas.com/stats/
+NV,Nevada,124,3267467,3.79,82.3,29.0,https://hardwarestoreatlas.com/stats/
+WY,Wyoming,97,587618,16.51,78.4,19.6,https://hardwarestoreatlas.com/stats/
+AK,Alaska,89,740133,12.02,86.5,15.7,https://hardwarestoreatlas.com/stats/
+DE,Delaware,78,1051917,7.42,78.2,34.6,https://hardwarestoreatlas.com/stats/
+HI,Hawaii,75,1446146,5.19,82.7,24.0,https://hardwarestoreatlas.com/stats/
+RI,Rhode Island,70,1112308,6.29,70.0,17.1,https://hardwarestoreatlas.com/stats/
+DC,District of Columbia,16,702250,2.28,81.2,12.5,https://hardwarestoreatlas.com/stats/

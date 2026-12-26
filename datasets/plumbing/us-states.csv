@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,5288,39431263,13.41,74.6,3.4,https://plumbingatlas.com/stats/
+TX,Texas,3962,31290831,12.66,79.3,2.6,https://plumbingatlas.com/stats/
+FL,Florida,2848,23372215,12.19,73.6,3.9,https://plumbingatlas.com/stats/
+NY,New York,1931,19867248,9.72,67.4,1.8,https://plumbingatlas.com/stats/
+IL,Illinois,1633,12710158,12.85,78.1,4.5,https://plumbingatlas.com/stats/
+PA,Pennsylvania,1312,13078751,10.03,73.7,3.0,https://plumbingatlas.com/stats/
+OH,Ohio,1281,11883304,10.78,73.1,3.1,https://plumbingatlas.com/stats/
+GA,Georgia,1139,11180878,10.19,74.5,4.7,https://plumbingatlas.com/stats/
+NC,North Carolina,1090,11046024,9.87,72.8,3.7,https://plumbingatlas.com/stats/
+AZ,Arizona,955,7582384,12.59,74.9,4.2,https://plumbingatlas.com/stats/
+MI,Michigan,935,10140459,9.22,72.6,3.0,https://plumbingatlas.com/stats/
+NJ,New Jersey,922,9500851,9.7,75.5,2.6,https://plumbingatlas.com/stats/
+WA,Washington,857,7958180,10.77,79.8,3.5,https://plumbingatlas.com/stats/
+MA,Massachusetts,813,7136171,11.39,73.6,3.3,https://plumbingatlas.com/stats/
+CO,Colorado,801,5957493,13.45,74.3,4.1,https://plumbingatlas.com/stats/
+VA,Virginia,786,8811195,8.92,71.6,3.1,https://plumbingatlas.com/stats/
+IN,Indiana,706,6924275,10.2,69.5,4.1,https://plumbingatlas.com/stats/
+MN,Minnesota,702,5793151,12.12,74.8,1.9,https://plumbingatlas.com/stats/
+WI,Wisconsin,686,5960975,11.51,72.6,3.2,https://plumbingatlas.com/stats/
+MD,Maryland,667,6263220,10.65,74.2,4.2,https://plumbingatlas.com/stats/
+MO,Missouri,667,6245466,10.68,69.7,3.4,https://plumbingatlas.com/stats/
+TN,Tennessee,603,7227750,8.34,72.8,3.6,https://plumbingatlas.com/stats/
+SC,South Carolina,470,5478831,8.58,73.8,5.3,https://plumbingatlas.com/stats/
+AL,Alabama,469,5157699,9.09,68.2,6.2,https://plumbingatlas.com/stats/
+OK,Oklahoma,460,4095393,11.23,69.3,4.3,https://plumbingatlas.com/stats/
+LA,Louisiana,452,4597740,9.83,65.7,6.2,https://plumbingatlas.com/stats/
+OR,Oregon,449,4272371,10.51,74.6,5.1,https://plumbingatlas.com/stats/
+CT,Connecticut,446,3675069,12.14,74.4,1.6,https://plumbingatlas.com/stats/
+IA,Iowa,420,3241488,12.96,65.2,4.0,https://plumbingatlas.com/stats/
+UT,Utah,413,3503613,11.79,79.9,2.9,https://plumbingatlas.com/stats/
+KS,Kansas,364,2970606,12.25,65.4,2.2,https://plumbingatlas.com/stats/
+KY,Kentucky,356,4588372,7.76,67.4,4.2,https://plumbingatlas.com/stats/
+NV,Nevada,317,3267467,9.7,73.8,6.0,https://plumbingatlas.com/stats/
+AR,Arkansas,293,3088354,9.49,64.5,4.8,https://plumbingatlas.com/stats/
+ID,Idaho,253,2001619,12.64,74.3,5.9,https://plumbingatlas.com/stats/
+NE,Nebraska,235,2005465,11.72,68.5,4.7,https://plumbingatlas.com/stats/
+NM,New Mexico,231,2130256,10.84,64.5,4.3,https://plumbingatlas.com/stats/
+MS,Mississippi,211,2943045,7.17,62.6,0.9,https://plumbingatlas.com/stats/
+NH,New Hampshire,168,1409032,11.92,76.8,1.2,https://plumbingatlas.com/stats/
+MT,Montana,155,1137233,13.63,70.3,3.9,https://plumbingatlas.com/stats/
+HI,Hawaii,144,1446146,9.96,75.0,2.1,https://plumbingatlas.com/stats/
+ME,Maine,118,1405012,8.4,68.6,2.5,https://plumbingatlas.com/stats/
+RI,Rhode Island,117,1112308,10.52,74.4,1.7,https://plumbingatlas.com/stats/
+SD,South Dakota,105,924669,11.36,61.0,2.9,https://plumbingatlas.com/stats/
+DE,Delaware,99,1051917,9.41,76.8,4.0,https://plumbingatlas.com/stats/
+WV,West Virginia,95,1769979,5.37,82.1,0.0,https://plumbingatlas.com/stats/
+WY,Wyoming,85,587618,14.47,65.9,8.2,https://plumbingatlas.com/stats/
+ND,North Dakota,83,796568,10.42,59.0,6.0,https://plumbingatlas.com/stats/
+VT,Vermont,71,648493,10.95,76.1,1.4,https://plumbingatlas.com/stats/
+AK,Alaska,61,740133,8.24,73.8,6.6,https://plumbingatlas.com/stats/
+DC,District of Columbia,18,702250,2.56,83.3,11.1,https://plumbingatlas.com/stats/

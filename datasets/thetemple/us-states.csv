@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,936,39431263,2.37,55.6,11.1,https://thetempleatlas.com/stats/
+NY,New York,393,19867248,1.98,52.2,7.9,https://thetempleatlas.com/stats/
+TX,Texas,314,31290831,1.0,58.6,17.5,https://thetempleatlas.com/stats/
+FL,Florida,223,23372215,0.95,40.8,13.9,https://thetempleatlas.com/stats/
+NJ,New Jersey,155,9500851,1.63,69.0,19.4,https://thetempleatlas.com/stats/
+HI,Hawaii,136,1446146,9.4,64.7,10.3,https://thetempleatlas.com/stats/
+IL,Illinois,135,12710158,1.06,63.7,18.5,https://thetempleatlas.com/stats/
+WA,Washington,133,7958180,1.67,56.4,14.3,https://thetempleatlas.com/stats/
+GA,Georgia,129,11180878,1.15,51.9,12.4,https://thetempleatlas.com/stats/
+PA,Pennsylvania,124,13078751,0.95,53.2,10.5,https://thetempleatlas.com/stats/
+OH,Ohio,100,11883304,0.84,54.0,16.0,https://thetempleatlas.com/stats/
+MA,Massachusetts,98,7136171,1.37,64.3,13.3,https://thetempleatlas.com/stats/
+VA,Virginia,95,8811195,1.08,62.1,13.7,https://thetempleatlas.com/stats/
+NC,North Carolina,94,11046024,0.85,53.2,12.8,https://thetempleatlas.com/stats/
+MI,Michigan,86,10140459,0.85,61.6,12.8,https://thetempleatlas.com/stats/
+MD,Maryland,80,6263220,1.28,57.5,20.0,https://thetempleatlas.com/stats/
+AZ,Arizona,68,7582384,0.9,52.9,14.7,https://thetempleatlas.com/stats/
+OR,Oregon,68,4272371,1.59,60.3,17.6,https://thetempleatlas.com/stats/
+CO,Colorado,60,5957493,1.01,58.3,11.7,https://thetempleatlas.com/stats/
+IN,Indiana,60,6924275,0.87,50.0,15.0,https://thetempleatlas.com/stats/
+TN,Tennessee,50,7227750,0.69,48.0,18.0,https://thetempleatlas.com/stats/
+NV,Nevada,45,3267467,1.38,57.8,26.7,https://thetempleatlas.com/stats/
+WI,Wisconsin,45,5960975,0.75,62.2,15.6,https://thetempleatlas.com/stats/
+MN,Minnesota,40,5793151,0.69,67.5,17.5,https://thetempleatlas.com/stats/
+CT,Connecticut,38,3675069,1.03,55.3,18.4,https://thetempleatlas.com/stats/
+MO,Missouri,36,6245466,0.58,63.9,11.1,https://thetempleatlas.com/stats/
+SC,South Carolina,35,5478831,0.64,42.9,11.4,https://thetempleatlas.com/stats/
+LA,Louisiana,33,4597740,0.72,42.4,18.2,https://thetempleatlas.com/stats/
+AL,Alabama,28,5157699,0.54,21.4,7.1,https://thetempleatlas.com/stats/
+IA,Iowa,26,3241488,0.8,53.8,0.0,https://thetempleatlas.com/stats/
+KY,Kentucky,26,4588372,0.57,50.0,15.4,https://thetempleatlas.com/stats/
+NM,New Mexico,26,2130256,1.22,65.4,11.5,https://thetempleatlas.com/stats/
+UT,Utah,26,3503613,0.74,30.8,3.8,https://thetempleatlas.com/stats/
+AR,Arkansas,24,3088354,0.78,29.2,20.8,https://thetempleatlas.com/stats/
+KS,Kansas,23,2970606,0.77,52.2,8.7,https://thetempleatlas.com/stats/
+OK,Oklahoma,23,4095393,0.56,69.6,4.3,https://thetempleatlas.com/stats/
+MS,Mississippi,15,2943045,0.51,46.7,20.0,https://thetempleatlas.com/stats/
+NE,Nebraska,13,2005465,0.65,38.5,7.7,https://thetempleatlas.com/stats/
+MT,Montana,10,1137233,0.88,90.0,20.0,https://thetempleatlas.com/stats/
+AK,Alaska,9,740133,1.22,44.4,0.0,https://thetempleatlas.com/stats/
+DC,District of Columbia,9,702250,1.28,44.4,11.1,https://thetempleatlas.com/stats/
+WV,West Virginia,9,1769979,0.51,55.6,0.0,https://thetempleatlas.com/stats/
+DE,Delaware,8,1051917,0.76,87.5,0.0,https://thetempleatlas.com/stats/
+ID,Idaho,8,2001619,0.4,62.5,37.5,https://thetempleatlas.com/stats/
+ME,Maine,8,1405012,0.57,62.5,0.0,https://thetempleatlas.com/stats/
+NH,New Hampshire,7,1409032,0.5,71.4,0.0,https://thetempleatlas.com/stats/
+RI,Rhode Island,7,1112308,0.63,28.6,14.3,https://thetempleatlas.com/stats/
+VT,Vermont,6,648493,0.93,83.3,16.7,https://thetempleatlas.com/stats/
+SD,South Dakota,2,924669,0.22,100.0,50.0,https://thetempleatlas.com/stats/
+WY,Wyoming,1,587618,0.17,0.0,0.0,https://thetempleatlas.com/stats/
+ND,North Dakota,0,796568,0.0,0.0,0.0,https://thetempleatlas.com/stats/

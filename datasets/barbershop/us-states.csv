@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,8951,31290831,28.61,41.9,26.2,https://barbershopatlas.com/stats/
+CA,California,8704,39431263,22.07,40.7,35.3,https://barbershopatlas.com/stats/
+FL,Florida,7388,23372215,31.61,39.3,32.7,https://barbershopatlas.com/stats/
+NY,New York,5437,19867248,27.37,32.3,20.9,https://barbershopatlas.com/stats/
+GA,Georgia,3136,11180878,28.05,38.3,31.1,https://barbershopatlas.com/stats/
+IL,Illinois,3020,12710158,23.76,41.6,40.1,https://barbershopatlas.com/stats/
+PA,Pennsylvania,2822,13078751,21.58,39.7,20.7,https://barbershopatlas.com/stats/
+NC,North Carolina,2775,11046024,25.12,34.9,24.6,https://barbershopatlas.com/stats/
+OH,Ohio,2599,11883304,21.87,39.7,23.9,https://barbershopatlas.com/stats/
+NJ,New Jersey,2404,9500851,25.3,39.8,18.1,https://barbershopatlas.com/stats/
+AZ,Arizona,1947,7582384,25.68,45.5,44.7,https://barbershopatlas.com/stats/
+VA,Virginia,1936,8811195,21.97,38.2,24.2,https://barbershopatlas.com/stats/
+MA,Massachusetts,1909,7136171,26.75,43.7,23.7,https://barbershopatlas.com/stats/
+MI,Michigan,1878,10140459,18.52,40.6,17.8,https://barbershopatlas.com/stats/
+TN,Tennessee,1737,7227750,24.03,41.5,27.7,https://barbershopatlas.com/stats/
+MD,Maryland,1566,6263220,25.0,37.6,37.5,https://barbershopatlas.com/stats/
+SC,South Carolina,1518,5478831,27.71,34.6,18.4,https://barbershopatlas.com/stats/
+LA,Louisiana,1476,4597740,32.1,35.2,16.5,https://barbershopatlas.com/stats/
+WA,Washington,1460,7958180,18.35,47.3,26.7,https://barbershopatlas.com/stats/
+AL,Alabama,1439,5157699,27.9,29.6,44.2,https://barbershopatlas.com/stats/
+IN,Indiana,1404,6924275,20.28,41.0,41.8,https://barbershopatlas.com/stats/
+MO,Missouri,1384,6245466,22.16,44.5,26.2,https://barbershopatlas.com/stats/
+CO,Colorado,1298,5957493,21.79,54.7,38.8,https://barbershopatlas.com/stats/
+CT,Connecticut,1087,3675069,29.58,39.7,36.7,https://barbershopatlas.com/stats/
+WI,Wisconsin,1068,5960975,17.92,48.0,22.1,https://barbershopatlas.com/stats/
+KY,Kentucky,1038,4588372,22.62,36.8,51.3,https://barbershopatlas.com/stats/
+OK,Oklahoma,872,4095393,21.29,39.8,26.9,https://barbershopatlas.com/stats/
+MS,Mississippi,811,2943045,27.56,28.6,13.7,https://barbershopatlas.com/stats/
+MN,Minnesota,788,5793151,13.6,48.2,26.4,https://barbershopatlas.com/stats/
+OR,Oregon,779,4272371,18.23,53.1,27.0,https://barbershopatlas.com/stats/
+AR,Arkansas,757,3088354,24.51,32.2,35.3,https://barbershopatlas.com/stats/
+UT,Utah,646,3503613,18.44,63.9,29.4,https://barbershopatlas.com/stats/
+KS,Kansas,596,2970606,20.06,45.8,41.6,https://barbershopatlas.com/stats/
+NM,New Mexico,524,2130256,24.6,33.2,24.6,https://barbershopatlas.com/stats/
+NV,Nevada,520,3267467,15.91,45.0,31.3,https://barbershopatlas.com/stats/
+IA,Iowa,487,3241488,15.02,43.9,42.7,https://barbershopatlas.com/stats/
+WV,West Virginia,373,1769979,21.07,23.3,5.6,https://barbershopatlas.com/stats/
+ID,Idaho,369,2001619,18.44,50.4,45.0,https://barbershopatlas.com/stats/
+NE,Nebraska,329,2005465,16.41,48.6,31.6,https://barbershopatlas.com/stats/
+RI,Rhode Island,321,1112308,28.86,37.4,24.3,https://barbershopatlas.com/stats/
+NH,New Hampshire,309,1409032,21.93,57.9,20.1,https://barbershopatlas.com/stats/
+ME,Maine,251,1405012,17.86,39.8,23.1,https://barbershopatlas.com/stats/
+DE,Delaware,232,1051917,22.05,37.5,41.8,https://barbershopatlas.com/stats/
+HI,Hawaii,198,1446146,13.69,42.9,48.0,https://barbershopatlas.com/stats/
+MT,Montana,181,1137233,15.92,47.0,13.8,https://barbershopatlas.com/stats/
+DC,District of Columbia,143,702250,20.36,42.0,48.3,https://barbershopatlas.com/stats/
+ND,North Dakota,131,796568,16.45,47.3,15.3,https://barbershopatlas.com/stats/
+AK,Alaska,103,740133,13.92,41.7,60.2,https://barbershopatlas.com/stats/
+SD,South Dakota,99,924669,10.71,48.5,18.2,https://barbershopatlas.com/stats/
+WY,Wyoming,97,587618,16.51,35.1,11.3,https://barbershopatlas.com/stats/
+VT,Vermont,74,648493,11.41,40.5,13.5,https://barbershopatlas.com/stats/

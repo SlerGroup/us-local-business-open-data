@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,1017,https://notariesatlas.com/texas/houston/,https://notariesatlas.com/stats/
+2,New York,NY,New York,693,https://notariesatlas.com/new-york/new-york/,https://notariesatlas.com/stats/
+3,Los Angeles,CA,California,604,https://notariesatlas.com/california/los-angeles/,https://notariesatlas.com/stats/
+4,Chicago,IL,Illinois,519,https://notariesatlas.com/illinois/chicago/,https://notariesatlas.com/stats/
+5,Miami,FL,Florida,478,https://notariesatlas.com/florida/miami/,https://notariesatlas.com/stats/
+6,Las Vegas,NV,Nevada,428,https://notariesatlas.com/nevada/las-vegas/,https://notariesatlas.com/stats/
+7,Dallas,TX,Texas,411,https://notariesatlas.com/texas/dallas/,https://notariesatlas.com/stats/
+8,San Diego,CA,California,376,https://notariesatlas.com/california/san-diego/,https://notariesatlas.com/stats/
+9,Orlando,FL,Florida,359,https://notariesatlas.com/florida/orlando/,https://notariesatlas.com/stats/
+10,Atlanta,GA,Georgia,345,https://notariesatlas.com/georgia/atlanta/,https://notariesatlas.com/stats/
+11,Phoenix,AZ,Arizona,327,https://notariesatlas.com/arizona/phoenix/,https://notariesatlas.com/stats/
+12,Brooklyn,NY,New York,283,https://notariesatlas.com/new-york/brooklyn/,https://notariesatlas.com/stats/
+13,Tampa,FL,Florida,271,https://notariesatlas.com/florida/tampa/,https://notariesatlas.com/stats/
+14,San Antonio,TX,Texas,256,https://notariesatlas.com/texas/san-antonio/,https://notariesatlas.com/stats/
+15,Austin,TX,Texas,237,https://notariesatlas.com/texas/austin/,https://notariesatlas.com/stats/
+16,San Francisco,CA,California,234,https://notariesatlas.com/california/san-francisco/,https://notariesatlas.com/stats/
+17,Jacksonville,FL,Florida,224,https://notariesatlas.com/florida/jacksonville/,https://notariesatlas.com/stats/
+18,Philadelphia,PA,Pennsylvania,223,https://notariesatlas.com/pennsylvania/philadelphia/,https://notariesatlas.com/stats/
+19,San Jose,CA,California,218,https://notariesatlas.com/california/san-jose/,https://notariesatlas.com/stats/
+20,Charlotte,NC,North Carolina,216,https://notariesatlas.com/north-carolina/charlotte/,https://notariesatlas.com/stats/
+21,Washington,DC,District of Columbia,208,https://notariesatlas.com/district-of-columbia/washington/,https://notariesatlas.com/stats/
+22,Bronx,NY,New York,196,https://notariesatlas.com/new-york/bronx/,https://notariesatlas.com/stats/
+23,Indianapolis,IN,Indiana,191,https://notariesatlas.com/indiana/indianapolis/,https://notariesatlas.com/stats/
+24,Sacramento,CA,California,186,https://notariesatlas.com/california/sacramento/,https://notariesatlas.com/stats/
+25,Denver,CO,Colorado,183,https://notariesatlas.com/colorado/denver/,https://notariesatlas.com/stats/
+26,Memphis,TN,Tennessee,155,https://notariesatlas.com/tennessee/memphis/,https://notariesatlas.com/stats/
+27,Tucson,AZ,Arizona,149,https://notariesatlas.com/arizona/tucson/,https://notariesatlas.com/stats/
+28,Fort Worth,TX,Texas,147,https://notariesatlas.com/texas/fort-worth/,https://notariesatlas.com/stats/
+29,Seattle,WA,Washington,147,https://notariesatlas.com/washington/seattle/,https://notariesatlas.com/stats/
+30,El Paso,TX,Texas,146,https://notariesatlas.com/texas/el-paso/,https://notariesatlas.com/stats/
+31,Columbus,OH,Ohio,140,https://notariesatlas.com/ohio/columbus/,https://notariesatlas.com/stats/
+32,Saint Louis,MO,Missouri,137,https://notariesatlas.com/missouri/saint-louis/,https://notariesatlas.com/stats/
+33,Irvine,CA,California,134,https://notariesatlas.com/california/irvine/,https://notariesatlas.com/stats/
+34,Santa Ana,CA,California,129,https://notariesatlas.com/california/santa-ana/,https://notariesatlas.com/stats/
+35,Baton Rouge,LA,Louisiana,127,https://notariesatlas.com/louisiana/baton-rouge/,https://notariesatlas.com/stats/
+36,Baltimore,MD,Maryland,126,https://notariesatlas.com/maryland/baltimore/,https://notariesatlas.com/stats/
+37,Boston,MA,Massachusetts,125,https://notariesatlas.com/massachusetts/boston/,https://notariesatlas.com/stats/
+38,West Palm Beach,FL,Florida,125,https://notariesatlas.com/florida/west-palm-beach/,https://notariesatlas.com/stats/
+39,Louisville,KY,Kentucky,124,https://notariesatlas.com/kentucky/louisville/,https://notariesatlas.com/stats/
+40,Arlington,TX,Texas,120,https://notariesatlas.com/texas/arlington/,https://notariesatlas.com/stats/
+41,Oklahoma City,OK,Oklahoma,120,https://notariesatlas.com/oklahoma/oklahoma-city/,https://notariesatlas.com/stats/
+42,Detroit,MI,Michigan,116,https://notariesatlas.com/michigan/detroit/,https://notariesatlas.com/stats/
+43,Bakersfield,CA,California,113,https://notariesatlas.com/california/bakersfield/,https://notariesatlas.com/stats/
+44,Cincinnati,OH,Ohio,113,https://notariesatlas.com/ohio/cincinnati/,https://notariesatlas.com/stats/
+45,Fort Lauderdale,FL,Florida,112,https://notariesatlas.com/florida/fort-lauderdale/,https://notariesatlas.com/stats/
+46,Long Beach,CA,California,111,https://notariesatlas.com/california/long-beach/,https://notariesatlas.com/stats/
+47,Fresno,CA,California,109,https://notariesatlas.com/california/fresno/,https://notariesatlas.com/stats/
+48,Portland,OR,Oregon,107,https://notariesatlas.com/oregon/portland/,https://notariesatlas.com/stats/
+49,Albuquerque,NM,New Mexico,106,https://notariesatlas.com/new-mexico/albuquerque/,https://notariesatlas.com/stats/
+50,Raleigh,NC,North Carolina,106,https://notariesatlas.com/north-carolina/raleigh/,https://notariesatlas.com/stats/
+51,Glendale,CA,California,105,https://notariesatlas.com/california/glendale/,https://notariesatlas.com/stats/
+52,Riverside,CA,California,104,https://notariesatlas.com/california/riverside/,https://notariesatlas.com/stats/
+53,Colorado Springs,CO,Colorado,102,https://notariesatlas.com/colorado/colorado-springs/,https://notariesatlas.com/stats/
+54,Milwaukee,WI,Wisconsin,101,https://notariesatlas.com/wisconsin/milwaukee/,https://notariesatlas.com/stats/
+55,Hialeah,FL,Florida,100,https://notariesatlas.com/florida/hialeah/,https://notariesatlas.com/stats/
+56,Nashville,TN,Tennessee,100,https://notariesatlas.com/tennessee/nashville/,https://notariesatlas.com/stats/
+57,Virginia Beach,VA,Virginia,100,https://notariesatlas.com/virginia/virginia-beach/,https://notariesatlas.com/stats/
+58,Plano,TX,Texas,97,https://notariesatlas.com/texas/plano/,https://notariesatlas.com/stats/
+59,Minneapolis,MN,Minnesota,96,https://notariesatlas.com/minnesota/minneapolis/,https://notariesatlas.com/stats/
+60,Mesa,AZ,Arizona,94,https://notariesatlas.com/arizona/mesa/,https://notariesatlas.com/stats/
+61,Scottsdale,AZ,Arizona,94,https://notariesatlas.com/arizona/scottsdale/,https://notariesatlas.com/stats/
+62,Richmond,VA,Virginia,93,https://notariesatlas.com/virginia/richmond/,https://notariesatlas.com/stats/
+63,Tulsa,OK,Oklahoma,93,https://notariesatlas.com/oklahoma/tulsa/,https://notariesatlas.com/stats/
+64,Anaheim,CA,California,84,https://notariesatlas.com/california/anaheim/,https://notariesatlas.com/stats/
+65,Oakland,CA,California,84,https://notariesatlas.com/california/oakland/,https://notariesatlas.com/stats/
+66,Pittsburgh,PA,Pennsylvania,84,https://notariesatlas.com/pennsylvania/pittsburgh/,https://notariesatlas.com/stats/
+67,Greenville,SC,South Carolina,83,https://notariesatlas.com/south-carolina/greenville/,https://notariesatlas.com/stats/
+68,Kansas City,MO,Missouri,83,https://notariesatlas.com/missouri/kansas-city/,https://notariesatlas.com/stats/
+69,Reno,NV,Nevada,83,https://notariesatlas.com/nevada/reno/,https://notariesatlas.com/stats/
+70,Kissimmee,FL,Florida,82,https://notariesatlas.com/florida/kissimmee/,https://notariesatlas.com/stats/
+71,New Orleans,LA,Louisiana,82,https://notariesatlas.com/louisiana/new-orleans/,https://notariesatlas.com/stats/
+72,Omaha,NE,Nebraska,81,https://notariesatlas.com/nebraska/omaha/,https://notariesatlas.com/stats/
+73,Columbia,SC,South Carolina,80,https://notariesatlas.com/south-carolina/columbia/,https://notariesatlas.com/stats/
+74,Fort Myers,FL,Florida,79,https://notariesatlas.com/florida/fort-myers/,https://notariesatlas.com/stats/
+75,Alexandria,VA,Virginia,78,https://notariesatlas.com/virginia/alexandria/,https://notariesatlas.com/stats/
+76,Aurora,CO,Colorado,76,https://notariesatlas.com/colorado/aurora/,https://notariesatlas.com/stats/
+77,Rochester,NY,New York,76,https://notariesatlas.com/new-york/rochester/,https://notariesatlas.com/stats/
+78,Boca Raton,FL,Florida,74,https://notariesatlas.com/florida/boca-raton/,https://notariesatlas.com/stats/
+79,Salt Lake City,UT,Utah,74,https://notariesatlas.com/utah/salt-lake-city/,https://notariesatlas.com/stats/
+80,Birmingham,AL,Alabama,73,https://notariesatlas.com/alabama/birmingham/,https://notariesatlas.com/stats/
+81,Marietta,GA,Georgia,72,https://notariesatlas.com/georgia/marietta/,https://notariesatlas.com/stats/
+82,Rancho Cucamonga,CA,California,72,https://notariesatlas.com/california/rancho-cucamonga/,https://notariesatlas.com/stats/
+83,Naples,FL,Florida,71,https://notariesatlas.com/florida/naples/,https://notariesatlas.com/stats/
+84,Burbank,CA,California,69,https://notariesatlas.com/california/burbank/,https://notariesatlas.com/stats/
+85,Cleveland,OH,Ohio,69,https://notariesatlas.com/ohio/cleveland/,https://notariesatlas.com/stats/
+86,Greensboro,NC,North Carolina,69,https://notariesatlas.com/north-carolina/greensboro/,https://notariesatlas.com/stats/
+87,Pasadena,CA,California,69,https://notariesatlas.com/california/pasadena/,https://notariesatlas.com/stats/
+88,Coral Gables,FL,Florida,67,https://notariesatlas.com/florida/coral-gables/,https://notariesatlas.com/stats/
+89,Honolulu,HI,Hawaii,67,https://notariesatlas.com/hawaii/honolulu/,https://notariesatlas.com/stats/
+90,Irving,TX,Texas,67,https://notariesatlas.com/texas/irving/,https://notariesatlas.com/stats/
+91,Wichita,KS,Kansas,67,https://notariesatlas.com/kansas/wichita/,https://notariesatlas.com/stats/
+92,Orange,CA,California,66,https://notariesatlas.com/california/orange/,https://notariesatlas.com/stats/
+93,Sarasota,FL,Florida,65,https://notariesatlas.com/florida/sarasota/,https://notariesatlas.com/stats/
+94,Chula Vista,CA,California,64,https://notariesatlas.com/california/chula-vista/,https://notariesatlas.com/stats/
+95,Mobile,AL,Alabama,64,https://notariesatlas.com/alabama/mobile/,https://notariesatlas.com/stats/
+96,Katy,TX,Texas,63,https://notariesatlas.com/texas/katy/,https://notariesatlas.com/stats/
+97,Glendale,AZ,Arizona,62,https://notariesatlas.com/arizona/glendale/,https://notariesatlas.com/stats/
+98,Wilmington,DE,Delaware,62,https://notariesatlas.com/delaware/wilmington/,https://notariesatlas.com/stats/
+99,Boise,ID,Idaho,60,https://notariesatlas.com/idaho/boise/,https://notariesatlas.com/stats/
+100,Hollywood,FL,Florida,60,https://notariesatlas.com/florida/hollywood/,https://notariesatlas.com/stats/
+101,Newport Beach,CA,California,60,https://notariesatlas.com/california/newport-beach/,https://notariesatlas.com/stats/
+102,Durham,NC,North Carolina,59,https://notariesatlas.com/north-carolina/durham/,https://notariesatlas.com/stats/
+103,San Bernardino,CA,California,59,https://notariesatlas.com/california/san-bernardino/,https://notariesatlas.com/stats/
+104,Torrance,CA,California,59,https://notariesatlas.com/california/torrance/,https://notariesatlas.com/stats/
+105,Henderson,NV,Nevada,56,https://notariesatlas.com/nevada/henderson/,https://notariesatlas.com/stats/
+106,Huntington Beach,CA,California,55,https://notariesatlas.com/california/huntington-beach/,https://notariesatlas.com/stats/
+107,Huntsville,AL,Alabama,55,https://notariesatlas.com/alabama/huntsville/,https://notariesatlas.com/stats/
+108,Overland Park,KS,Kansas,55,https://notariesatlas.com/kansas/overland-park/,https://notariesatlas.com/stats/
+109,Staten Island,NY,New York,55,https://notariesatlas.com/new-york/staten-island/,https://notariesatlas.com/stats/
+110,Beverly Hills,CA,California,54,https://notariesatlas.com/california/beverly-hills/,https://notariesatlas.com/stats/
+111,Silver Spring,MD,Maryland,54,https://notariesatlas.com/maryland/silver-spring/,https://notariesatlas.com/stats/
+112,Southfield,MI,Michigan,54,https://notariesatlas.com/michigan/southfield/,https://notariesatlas.com/stats/
+113,Clearwater,FL,Florida,53,https://notariesatlas.com/florida/clearwater/,https://notariesatlas.com/stats/
+114,Little Rock,AR,Arkansas,53,https://notariesatlas.com/arkansas/little-rock/,https://notariesatlas.com/stats/
+115,Tallahassee,FL,Florida,53,https://notariesatlas.com/florida/tallahassee/,https://notariesatlas.com/stats/
+116,Downey,CA,California,52,https://notariesatlas.com/california/downey/,https://notariesatlas.com/stats/
+117,Grand Rapids,MI,Michigan,52,https://notariesatlas.com/michigan/grand-rapids/,https://notariesatlas.com/stats/
+118,Knoxville,TN,Tennessee,52,https://notariesatlas.com/tennessee/knoxville/,https://notariesatlas.com/stats/
+119,Ocala,FL,Florida,52,https://notariesatlas.com/florida/ocala/,https://notariesatlas.com/stats/
+120,Arlington,VA,Virginia,51,https://notariesatlas.com/virginia/arlington/,https://notariesatlas.com/stats/
+121,Bellevue,WA,Washington,51,https://notariesatlas.com/washington/bellevue/,https://notariesatlas.com/stats/
+122,Corona,CA,California,51,https://notariesatlas.com/california/corona/,https://notariesatlas.com/stats/
+123,Toledo,OH,Ohio,50,https://notariesatlas.com/ohio/toledo/,https://notariesatlas.com/stats/
+124,Allentown,PA,Pennsylvania,49,https://notariesatlas.com/pennsylvania/allentown/,https://notariesatlas.com/stats/
+125,Encino,CA,California,49,https://notariesatlas.com/california/encino/,https://notariesatlas.com/stats/
+126,Fremont,CA,California,49,https://notariesatlas.com/california/fremont/,https://notariesatlas.com/stats/
+127,Temecula,CA,California,49,https://notariesatlas.com/california/temecula/,https://notariesatlas.com/stats/
+128,Woodland Hills,CA,California,49,https://notariesatlas.com/california/woodland-hills/,https://notariesatlas.com/stats/
+129,Carlsbad,CA,California,48,https://notariesatlas.com/california/carlsbad/,https://notariesatlas.com/stats/
+130,Decatur,GA,Georgia,48,https://notariesatlas.com/georgia/decatur/,https://notariesatlas.com/stats/
+131,Lafayette,LA,Louisiana,48,https://notariesatlas.com/louisiana/lafayette/,https://notariesatlas.com/stats/
+132,Laredo,TX,Texas,48,https://notariesatlas.com/texas/laredo/,https://notariesatlas.com/stats/
+133,Spring,TX,Texas,48,https://notariesatlas.com/texas/spring/,https://notariesatlas.com/stats/
+134,Sugar Land,TX,Texas,48,https://notariesatlas.com/texas/sugar-land/,https://notariesatlas.com/stats/
+135,Jamaica,NY,New York,47,https://notariesatlas.com/new-york/jamaica/,https://notariesatlas.com/stats/
+136,Jersey City,NJ,New Jersey,47,https://notariesatlas.com/new-jersey/jersey-city/,https://notariesatlas.com/stats/
+137,Lakeland,FL,Florida,47,https://notariesatlas.com/florida/lakeland/,https://notariesatlas.com/stats/
+138,Augusta,GA,Georgia,46,https://notariesatlas.com/georgia/augusta/,https://notariesatlas.com/stats/
+139,Chandler,AZ,Arizona,46,https://notariesatlas.com/arizona/chandler/,https://notariesatlas.com/stats/
+140,Fairfax,VA,Virginia,46,https://notariesatlas.com/virginia/fairfax/,https://notariesatlas.com/stats/
+141,Garland,TX,Texas,46,https://notariesatlas.com/texas/garland/,https://notariesatlas.com/stats/
+142,Plantation,FL,Florida,46,https://notariesatlas.com/florida/plantation/,https://notariesatlas.com/stats/
+143,Rockville,MD,Maryland,46,https://notariesatlas.com/maryland/rockville/,https://notariesatlas.com/stats/
+144,Tacoma,WA,Washington,46,https://notariesatlas.com/washington/tacoma/,https://notariesatlas.com/stats/
+145,Tempe,AZ,Arizona,46,https://notariesatlas.com/arizona/tempe/,https://notariesatlas.com/stats/
+146,Anchorage,AK,Alaska,45,https://notariesatlas.com/alaska/anchorage/,https://notariesatlas.com/stats/
+147,Buffalo,NY,New York,45,https://notariesatlas.com/new-york/buffalo/,https://notariesatlas.com/stats/
+148,Chattanooga,TN,Tennessee,45,https://notariesatlas.com/tennessee/chattanooga/,https://notariesatlas.com/stats/
+149,Corpus Christi,TX,Texas,45,https://notariesatlas.com/texas/corpus-christi/,https://notariesatlas.com/stats/
+150,Dayton,OH,Ohio,45,https://notariesatlas.com/ohio/dayton/,https://notariesatlas.com/stats/
+151,Lawrenceville,GA,Georgia,45,https://notariesatlas.com/georgia/lawrenceville/,https://notariesatlas.com/stats/
+152,Lexington,KY,Kentucky,45,https://notariesatlas.com/kentucky/lexington/,https://notariesatlas.com/stats/
+153,Metairie,LA,Louisiana,45,https://notariesatlas.com/louisiana/metairie/,https://notariesatlas.com/stats/
+154,Vancouver,WA,Washington,45,https://notariesatlas.com/washington/vancouver/,https://notariesatlas.com/stats/
+155,Dearborn,MI,Michigan,44,https://notariesatlas.com/michigan/dearborn/,https://notariesatlas.com/stats/
+156,Newark,NJ,New Jersey,44,https://notariesatlas.com/new-jersey/newark/,https://notariesatlas.com/stats/
+157,Tustin,CA,California,44,https://notariesatlas.com/california/tustin/,https://notariesatlas.com/stats/
+158,Coral Springs,FL,Florida,43,https://notariesatlas.com/florida/coral-springs/,https://notariesatlas.com/stats/
+159,Doral,FL,Florida,43,https://notariesatlas.com/florida/doral/,https://notariesatlas.com/stats/
+160,Ontario,CA,California,43,https://notariesatlas.com/california/ontario/,https://notariesatlas.com/stats/
+161,Springfield,MO,Missouri,43,https://notariesatlas.com/missouri/springfield/,https://notariesatlas.com/stats/
+162,Winston Salem,NC,North Carolina,43,https://notariesatlas.com/north-carolina/winston-salem/,https://notariesatlas.com/stats/
+163,Modesto,CA,California,42,https://notariesatlas.com/california/modesto/,https://notariesatlas.com/stats/
+164,Norfolk,VA,Virginia,42,https://notariesatlas.com/virginia/norfolk/,https://notariesatlas.com/stats/
+165,Roseville,CA,California,42,https://notariesatlas.com/california/roseville/,https://notariesatlas.com/stats/
+166,Alpharetta,GA,Georgia,41,https://notariesatlas.com/georgia/alpharetta/,https://notariesatlas.com/stats/
+167,Madison,WI,Wisconsin,41,https://notariesatlas.com/wisconsin/madison/,https://notariesatlas.com/stats/
+168,Melbourne,FL,Florida,41,https://notariesatlas.com/florida/melbourne/,https://notariesatlas.com/stats/
+169,Pompano Beach,FL,Florida,41,https://notariesatlas.com/florida/pompano-beach/,https://notariesatlas.com/stats/
+170,Shreveport,LA,Louisiana,41,https://notariesatlas.com/louisiana/shreveport/,https://notariesatlas.com/stats/
+171,Amarillo,TX,Texas,40,https://notariesatlas.com/texas/amarillo/,https://notariesatlas.com/stats/
+172,Columbus,GA,Georgia,40,https://notariesatlas.com/georgia/columbus/,https://notariesatlas.com/stats/
+173,Saint Paul,MN,Minnesota,40,https://notariesatlas.com/minnesota/saint-paul/,https://notariesatlas.com/stats/
+174,Savannah,GA,Georgia,40,https://notariesatlas.com/georgia/savannah/,https://notariesatlas.com/stats/
+175,Stockton,CA,California,40,https://notariesatlas.com/california/stockton/,https://notariesatlas.com/stats/
+176,Boynton Beach,FL,Florida,39,https://notariesatlas.com/florida/boynton-beach/,https://notariesatlas.com/stats/
+177,Chesapeake,VA,Virginia,39,https://notariesatlas.com/virginia/chesapeake/,https://notariesatlas.com/stats/
+178,Falls Church,VA,Virginia,39,https://notariesatlas.com/virginia/falls-church/,https://notariesatlas.com/stats/
+179,Costa Mesa,CA,California,38,https://notariesatlas.com/california/costa-mesa/,https://notariesatlas.com/stats/
+180,Fredericksburg,VA,Virginia,38,https://notariesatlas.com/virginia/fredericksburg/,https://notariesatlas.com/stats/
+181,Inglewood,CA,California,38,https://notariesatlas.com/california/inglewood/,https://notariesatlas.com/stats/
+182,Murrieta,CA,California,38,https://notariesatlas.com/california/murrieta/,https://notariesatlas.com/stats/
+183,Roanoke,VA,Virginia,38,https://notariesatlas.com/virginia/roanoke/,https://notariesatlas.com/stats/
+184,Santa Clarita,CA,California,38,https://notariesatlas.com/california/santa-clarita/,https://notariesatlas.com/stats/
+185,Sioux Falls,SD,South Dakota,38,https://notariesatlas.com/south-dakota/sioux-falls/,https://notariesatlas.com/stats/
+186,Whittier,CA,California,38,https://notariesatlas.com/california/whittier/,https://notariesatlas.com/stats/
+187,Frisco,TX,Texas,37,https://notariesatlas.com/texas/frisco/,https://notariesatlas.com/stats/
+188,Gaithersburg,MD,Maryland,37,https://notariesatlas.com/maryland/gaithersburg/,https://notariesatlas.com/stats/
+189,Garden Grove,CA,California,37,https://notariesatlas.com/california/garden-grove/,https://notariesatlas.com/stats/
+190,Jackson,MS,Mississippi,37,https://notariesatlas.com/mississippi/jackson/,https://notariesatlas.com/stats/
+191,Bradenton,FL,Florida,36,https://notariesatlas.com/florida/bradenton/,https://notariesatlas.com/stats/
+192,Brownsville,TX,Texas,36,https://notariesatlas.com/texas/brownsville/,https://notariesatlas.com/stats/
+193,Cary,NC,North Carolina,36,https://notariesatlas.com/north-carolina/cary/,https://notariesatlas.com/stats/
+194,Flushing,NY,New York,36,https://notariesatlas.com/new-york/flushing/,https://notariesatlas.com/stats/
+195,Gilbert,AZ,Arizona,36,https://notariesatlas.com/arizona/gilbert/,https://notariesatlas.com/stats/
+196,Manassas,VA,Virginia,36,https://notariesatlas.com/virginia/manassas/,https://notariesatlas.com/stats/
+197,Troy,MI,Michigan,36,https://notariesatlas.com/michigan/troy/,https://notariesatlas.com/stats/
+198,Wilmington,NC,North Carolina,36,https://notariesatlas.com/north-carolina/wilmington/,https://notariesatlas.com/stats/
+199,Macon,GA,Georgia,35,https://notariesatlas.com/georgia/macon/,https://notariesatlas.com/stats/
+200,McAllen,TX,Texas,35,https://notariesatlas.com/texas/mcallen/,https://notariesatlas.com/stats/
+201,Oxnard,CA,California,35,https://notariesatlas.com/california/oxnard/,https://notariesatlas.com/stats/
+202,Richardson,TX,Texas,35,https://notariesatlas.com/texas/richardson/,https://notariesatlas.com/stats/
+203,Charleston,SC,South Carolina,34,https://notariesatlas.com/south-carolina/charleston/,https://notariesatlas.com/stats/
+204,Gainesville,FL,Florida,34,https://notariesatlas.com/florida/gainesville/,https://notariesatlas.com/stats/
+205,Lubbock,TX,Texas,34,https://notariesatlas.com/texas/lubbock/,https://notariesatlas.com/stats/
+206,Norcross,GA,Georgia,34,https://notariesatlas.com/georgia/norcross/,https://notariesatlas.com/stats/
+207,Providence,RI,Rhode Island,34,https://notariesatlas.com/rhode-island/providence/,https://notariesatlas.com/stats/
+208,Rockford,IL,Illinois,34,https://notariesatlas.com/illinois/rockford/,https://notariesatlas.com/stats/
+209,Saint Petersburg,FL,Florida,34,https://notariesatlas.com/florida/saint-petersburg/,https://notariesatlas.com/stats/
+210,Santa Clara,CA,California,34,https://notariesatlas.com/california/santa-clara/,https://notariesatlas.com/stats/
+211,Sherman Oaks,CA,California,34,https://notariesatlas.com/california/sherman-oaks/,https://notariesatlas.com/stats/
+212,Altamonte Springs,FL,Florida,33,https://notariesatlas.com/florida/altamonte-springs/,https://notariesatlas.com/stats/
+213,Beaverton,OR,Oregon,33,https://notariesatlas.com/oregon/beaverton/,https://notariesatlas.com/stats/
+214,Chino,CA,California,33,https://notariesatlas.com/california/chino/,https://notariesatlas.com/stats/
+215,Duluth,GA,Georgia,33,https://notariesatlas.com/georgia/duluth/,https://notariesatlas.com/stats/
+216,Fort Wayne,IN,Indiana,33,https://notariesatlas.com/indiana/fort-wayne/,https://notariesatlas.com/stats/
+217,Frederick,MD,Maryland,33,https://notariesatlas.com/maryland/frederick/,https://notariesatlas.com/stats/
+218,Miami Beach,FL,Florida,33,https://notariesatlas.com/florida/miami-beach/,https://notariesatlas.com/stats/
+219,Peoria,AZ,Arizona,33,https://notariesatlas.com/arizona/peoria/,https://notariesatlas.com/stats/
+220,Salem,OR,Oregon,33,https://notariesatlas.com/oregon/salem/,https://notariesatlas.com/stats/
+221,Simi Valley,CA,California,33,https://notariesatlas.com/california/simi-valley/,https://notariesatlas.com/stats/
+222,Spokane,WA,Washington,33,https://notariesatlas.com/washington/spokane/,https://notariesatlas.com/stats/
+223,The Woodlands,TX,Texas,33,https://notariesatlas.com/texas/the-woodlands/,https://notariesatlas.com/stats/
+224,Van Nuys,CA,California,33,https://notariesatlas.com/california/van-nuys/,https://notariesatlas.com/stats/
+225,Walnut Creek,CA,California,33,https://notariesatlas.com/california/walnut-creek/,https://notariesatlas.com/stats/
+226,White Plains,NY,New York,33,https://notariesatlas.com/new-york/white-plains/,https://notariesatlas.com/stats/
+227,Woodbridge,VA,Virginia,33,https://notariesatlas.com/virginia/woodbridge/,https://notariesatlas.com/stats/
+228,Akron,OH,Ohio,32,https://notariesatlas.com/ohio/akron/,https://notariesatlas.com/stats/
+229,Albany,NY,New York,32,https://notariesatlas.com/new-york/albany/,https://notariesatlas.com/stats/
+230,Athens,GA,Georgia,32,https://notariesatlas.com/georgia/athens/,https://notariesatlas.com/stats/
+231,Conyers,GA,Georgia,32,https://notariesatlas.com/georgia/conyers/,https://notariesatlas.com/stats/
+232,Fargo,ND,North Dakota,32,https://notariesatlas.com/north-dakota/fargo/,https://notariesatlas.com/stats/
+233,Fort Collins,CO,Colorado,32,https://notariesatlas.com/colorado/fort-collins/,https://notariesatlas.com/stats/
+234,Hartford,CT,Connecticut,32,https://notariesatlas.com/connecticut/hartford/,https://notariesatlas.com/stats/
+235,Humble,TX,Texas,32,https://notariesatlas.com/texas/humble/,https://notariesatlas.com/stats/
+236,Littleton,CO,Colorado,32,https://notariesatlas.com/colorado/littleton/,https://notariesatlas.com/stats/
+237,McKinney,TX,Texas,32,https://notariesatlas.com/texas/mckinney/,https://notariesatlas.com/stats/
+238,Palmdale,CA,California,32,https://notariesatlas.com/california/palmdale/,https://notariesatlas.com/stats/
+239,Upland,CA,California,32,https://notariesatlas.com/california/upland/,https://notariesatlas.com/stats/
+240,Billings,MT,Montana,31,https://notariesatlas.com/montana/billings/,https://notariesatlas.com/stats/
+241,Cape Coral,FL,Florida,31,https://notariesatlas.com/florida/cape-coral/,https://notariesatlas.com/stats/
+242,Carrollton,TX,Texas,31,https://notariesatlas.com/texas/carrollton/,https://notariesatlas.com/stats/
+243,Lancaster,CA,California,31,https://notariesatlas.com/california/lancaster/,https://notariesatlas.com/stats/
+244,Pembroke Pines,FL,Florida,31,https://notariesatlas.com/florida/pembroke-pines/,https://notariesatlas.com/stats/
+245,Pensacola,FL,Florida,31,https://notariesatlas.com/florida/pensacola/,https://notariesatlas.com/stats/
+246,Redlands,CA,California,31,https://notariesatlas.com/california/redlands/,https://notariesatlas.com/stats/
+247,San Mateo,CA,California,31,https://notariesatlas.com/california/san-mateo/,https://notariesatlas.com/stats/
+248,San Ramon,CA,California,31,https://notariesatlas.com/california/san-ramon/,https://notariesatlas.com/stats/
+249,Stone Mountain,GA,Georgia,31,https://notariesatlas.com/georgia/stone-mountain/,https://notariesatlas.com/stats/
+250,El Cajon,CA,California,30,https://notariesatlas.com/california/el-cajon/,https://notariesatlas.com/stats/

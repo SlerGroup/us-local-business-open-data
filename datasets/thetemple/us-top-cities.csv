@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,176,https://thetempleatlas.com/new-york/new-york/,https://thetempleatlas.com/stats/
+2,Los Angeles,CA,California,77,https://thetempleatlas.com/california/los-angeles/,https://thetempleatlas.com/stats/
+3,Houston,TX,Texas,76,https://thetempleatlas.com/texas/houston/,https://thetempleatlas.com/stats/
+4,San Jose,CA,California,51,https://thetempleatlas.com/california/san-jose/,https://thetempleatlas.com/stats/
+5,Honolulu,HI,Hawaii,41,https://thetempleatlas.com/hawaii/honolulu/,https://thetempleatlas.com/stats/
+6,Sacramento,CA,California,41,https://thetempleatlas.com/california/sacramento/,https://thetempleatlas.com/stats/
+7,San Francisco,CA,California,40,https://thetempleatlas.com/california/san-francisco/,https://thetempleatlas.com/stats/
+8,Las Vegas,NV,Nevada,32,https://thetempleatlas.com/nevada/las-vegas/,https://thetempleatlas.com/stats/
+9,Portland,OR,Oregon,32,https://thetempleatlas.com/oregon/portland/,https://thetempleatlas.com/stats/
+10,San Diego,CA,California,29,https://thetempleatlas.com/california/san-diego/,https://thetempleatlas.com/stats/
+11,Seattle,WA,Washington,29,https://thetempleatlas.com/washington/seattle/,https://thetempleatlas.com/stats/
+12,Chicago,IL,Illinois,27,https://thetempleatlas.com/illinois/chicago/,https://thetempleatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,27,https://thetempleatlas.com/pennsylvania/philadelphia/,https://thetempleatlas.com/stats/
+14,Garden Grove,CA,California,26,https://thetempleatlas.com/california/garden-grove/,https://thetempleatlas.com/stats/
+15,Fresno,CA,California,25,https://thetempleatlas.com/california/fresno/,https://thetempleatlas.com/stats/
+16,Orlando,FL,Florida,24,https://thetempleatlas.com/florida/orlando/,https://thetempleatlas.com/stats/
+17,Long Beach,CA,California,23,https://thetempleatlas.com/california/long-beach/,https://thetempleatlas.com/stats/
+18,Phoenix,AZ,Arizona,23,https://thetempleatlas.com/arizona/phoenix/,https://thetempleatlas.com/stats/
+19,Austin,TX,Texas,20,https://thetempleatlas.com/texas/austin/,https://thetempleatlas.com/stats/
+20,Jacksonville,FL,Florida,19,https://thetempleatlas.com/florida/jacksonville/,https://thetempleatlas.com/stats/
+21,Santa Ana,CA,California,19,https://thetempleatlas.com/california/santa-ana/,https://thetempleatlas.com/stats/
+22,Stockton,CA,California,18,https://thetempleatlas.com/california/stockton/,https://thetempleatlas.com/stats/
+23,Columbus,OH,Ohio,17,https://thetempleatlas.com/ohio/columbus/,https://thetempleatlas.com/stats/
+24,Milpitas,CA,California,17,https://thetempleatlas.com/california/milpitas/,https://thetempleatlas.com/stats/
+25,Oklahoma City,OK,Oklahoma,16,https://thetempleatlas.com/oklahoma/oklahoma-city/,https://thetempleatlas.com/stats/
+26,Tampa,FL,Florida,16,https://thetempleatlas.com/florida/tampa/,https://thetempleatlas.com/stats/
+27,Albuquerque,NM,New Mexico,15,https://thetempleatlas.com/new-mexico/albuquerque/,https://thetempleatlas.com/stats/
+28,Jersey City,NJ,New Jersey,15,https://thetempleatlas.com/new-jersey/jersey-city/,https://thetempleatlas.com/stats/
+29,Silver Spring,MD,Maryland,15,https://thetempleatlas.com/maryland/silver-spring/,https://thetempleatlas.com/stats/
+30,Denver,CO,Colorado,14,https://thetempleatlas.com/colorado/denver/,https://thetempleatlas.com/stats/
+31,Fremont,CA,California,14,https://thetempleatlas.com/california/fremont/,https://thetempleatlas.com/stats/
+32,Tucson,AZ,Arizona,14,https://thetempleatlas.com/arizona/tucson/,https://thetempleatlas.com/stats/
+33,Berkeley,CA,California,13,https://thetempleatlas.com/california/berkeley/,https://thetempleatlas.com/stats/
+34,Brooklyn,NY,New York,13,https://thetempleatlas.com/new-york/brooklyn/,https://thetempleatlas.com/stats/
+35,Charlotte,NC,North Carolina,13,https://thetempleatlas.com/north-carolina/charlotte/,https://thetempleatlas.com/stats/
+36,Flushing,NY,New York,13,https://thetempleatlas.com/new-york/flushing/,https://thetempleatlas.com/stats/
+37,Louisville,KY,Kentucky,13,https://thetempleatlas.com/kentucky/louisville/,https://thetempleatlas.com/stats/
+38,San Antonio,TX,Texas,13,https://thetempleatlas.com/texas/san-antonio/,https://thetempleatlas.com/stats/
+39,Irving,TX,Texas,12,https://thetempleatlas.com/texas/irving/,https://thetempleatlas.com/stats/
+40,Nashville,TN,Tennessee,12,https://thetempleatlas.com/tennessee/nashville/,https://thetempleatlas.com/stats/
+41,Norcross,GA,Georgia,12,https://thetempleatlas.com/georgia/norcross/,https://thetempleatlas.com/stats/
+42,Oakland,CA,California,12,https://thetempleatlas.com/california/oakland/,https://thetempleatlas.com/stats/
+43,Fort Wayne,IN,Indiana,11,https://thetempleatlas.com/indiana/fort-wayne/,https://thetempleatlas.com/stats/
+44,Fort Worth,TX,Texas,11,https://thetempleatlas.com/texas/fort-worth/,https://thetempleatlas.com/stats/
+45,Lowell,MA,Massachusetts,11,https://thetempleatlas.com/massachusetts/lowell/,https://thetempleatlas.com/stats/
+46,New Orleans,LA,Louisiana,11,https://thetempleatlas.com/louisiana/new-orleans/,https://thetempleatlas.com/stats/
+47,Plano,TX,Texas,11,https://thetempleatlas.com/texas/plano/,https://thetempleatlas.com/stats/
+48,Tacoma,WA,Washington,11,https://thetempleatlas.com/washington/tacoma/,https://thetempleatlas.com/stats/
+49,Bakersfield,CA,California,10,https://thetempleatlas.com/california/bakersfield/,https://thetempleatlas.com/stats/
+50,Edison,NJ,New Jersey,10,https://thetempleatlas.com/new-jersey/edison/,https://thetempleatlas.com/stats/
+51,El Monte,CA,California,10,https://thetempleatlas.com/california/el-monte/,https://thetempleatlas.com/stats/
+52,Indianapolis,IN,Indiana,10,https://thetempleatlas.com/indiana/indianapolis/,https://thetempleatlas.com/stats/
+53,Kansas City,MO,Missouri,10,https://thetempleatlas.com/missouri/kansas-city/,https://thetempleatlas.com/stats/
+54,Kent,WA,Washington,10,https://thetempleatlas.com/washington/kent/,https://thetempleatlas.com/stats/
+55,Memphis,TN,Tennessee,10,https://thetempleatlas.com/tennessee/memphis/,https://thetempleatlas.com/stats/
+56,Miami,FL,Florida,10,https://thetempleatlas.com/florida/miami/,https://thetempleatlas.com/stats/
+57,Milwaukee,WI,Wisconsin,10,https://thetempleatlas.com/wisconsin/milwaukee/,https://thetempleatlas.com/stats/
+58,Modesto,CA,California,10,https://thetempleatlas.com/california/modesto/,https://thetempleatlas.com/stats/
+59,Wichita,KS,Kansas,10,https://thetempleatlas.com/kansas/wichita/,https://thetempleatlas.com/stats/
+60,Atlanta,GA,Georgia,9,https://thetempleatlas.com/georgia/atlanta/,https://thetempleatlas.com/stats/
+61,Cincinnati,OH,Ohio,9,https://thetempleatlas.com/ohio/cincinnati/,https://thetempleatlas.com/stats/
+62,Dayton,OH,Ohio,9,https://thetempleatlas.com/ohio/dayton/,https://thetempleatlas.com/stats/
+63,Hayward,CA,California,9,https://thetempleatlas.com/california/hayward/,https://thetempleatlas.com/stats/
+64,Hilo,HI,Hawaii,9,https://thetempleatlas.com/hawaii/hilo/,https://thetempleatlas.com/stats/
+65,Pittsburgh,PA,Pennsylvania,9,https://thetempleatlas.com/pennsylvania/pittsburgh/,https://thetempleatlas.com/stats/
+66,Riverside,CA,California,9,https://thetempleatlas.com/california/riverside/,https://thetempleatlas.com/stats/
+67,Rosemead,CA,California,9,https://thetempleatlas.com/california/rosemead/,https://thetempleatlas.com/stats/
+68,Washington,DC,District of Columbia,9,https://thetempleatlas.com/district-of-columbia/washington/,https://thetempleatlas.com/stats/
+69,Aurora,IL,Illinois,8,https://thetempleatlas.com/illinois/aurora/,https://thetempleatlas.com/stats/
+70,Buffalo,NY,New York,8,https://thetempleatlas.com/new-york/buffalo/,https://thetempleatlas.com/stats/
+71,Dallas,TX,Texas,8,https://thetempleatlas.com/texas/dallas/,https://thetempleatlas.com/stats/
+72,Fairfax,VA,Virginia,8,https://thetempleatlas.com/virginia/fairfax/,https://thetempleatlas.com/stats/
+73,Pasadena,CA,California,8,https://thetempleatlas.com/california/pasadena/,https://thetempleatlas.com/stats/
+74,Pomona,CA,California,8,https://thetempleatlas.com/california/pomona/,https://thetempleatlas.com/stats/
+75,Reno,NV,Nevada,8,https://thetempleatlas.com/nevada/reno/,https://thetempleatlas.com/stats/
+76,Rochester,NY,New York,8,https://thetempleatlas.com/new-york/rochester/,https://thetempleatlas.com/stats/
+77,Somerset,NJ,New Jersey,8,https://thetempleatlas.com/new-jersey/somerset/,https://thetempleatlas.com/stats/
+78,Sugar Land,TX,Texas,8,https://thetempleatlas.com/texas/sugar-land/,https://thetempleatlas.com/stats/
+79,Sunnyvale,CA,California,8,https://thetempleatlas.com/california/sunnyvale/,https://thetempleatlas.com/stats/
+80,Yuba City,CA,California,8,https://thetempleatlas.com/california/yuba-city/,https://thetempleatlas.com/stats/
+81,Bloomington,IN,Indiana,7,https://thetempleatlas.com/indiana/bloomington/,https://thetempleatlas.com/stats/
+82,Boise,ID,Idaho,7,https://thetempleatlas.com/idaho/boise/,https://thetempleatlas.com/stats/
+83,Cherry Hill,NJ,New Jersey,7,https://thetempleatlas.com/new-jersey/cherry-hill/,https://thetempleatlas.com/stats/
+84,Fort Smith,AR,Arkansas,7,https://thetempleatlas.com/arkansas/fort-smith/,https://thetempleatlas.com/stats/
+85,Gainesville,FL,Florida,7,https://thetempleatlas.com/florida/gainesville/,https://thetempleatlas.com/stats/
+86,Garland,TX,Texas,7,https://thetempleatlas.com/texas/garland/,https://thetempleatlas.com/stats/
+87,Kissimmee,FL,Florida,7,https://thetempleatlas.com/florida/kissimmee/,https://thetempleatlas.com/stats/
+88,La Puente,CA,California,7,https://thetempleatlas.com/california/la-puente/,https://thetempleatlas.com/stats/
+89,Lodi,CA,California,7,https://thetempleatlas.com/california/lodi/,https://thetempleatlas.com/stats/
+90,Madison,WI,Wisconsin,7,https://thetempleatlas.com/wisconsin/madison/,https://thetempleatlas.com/stats/
+91,Richmond,VA,Virginia,7,https://thetempleatlas.com/virginia/richmond/,https://thetempleatlas.com/stats/
+92,Salt Lake City,UT,Utah,7,https://thetempleatlas.com/utah/salt-lake-city/,https://thetempleatlas.com/stats/
+93,Schenectady,NY,New York,7,https://thetempleatlas.com/new-york/schenectady/,https://thetempleatlas.com/stats/
+94,Tracy,CA,California,7,https://thetempleatlas.com/california/tracy/,https://thetempleatlas.com/stats/
+95,Alhambra,CA,California,6,https://thetempleatlas.com/california/alhambra/,https://thetempleatlas.com/stats/
+96,Anaheim,CA,California,6,https://thetempleatlas.com/california/anaheim/,https://thetempleatlas.com/stats/
+97,Anchorage,AK,Alaska,6,https://thetempleatlas.com/alaska/anchorage/,https://thetempleatlas.com/stats/
+98,Baton Rouge,LA,Louisiana,6,https://thetempleatlas.com/louisiana/baton-rouge/,https://thetempleatlas.com/stats/
+99,Beaverton,OR,Oregon,6,https://thetempleatlas.com/oregon/beaverton/,https://thetempleatlas.com/stats/
+100,Chandler,AZ,Arizona,6,https://thetempleatlas.com/arizona/chandler/,https://thetempleatlas.com/stats/
+101,Chesapeake,VA,Virginia,6,https://thetempleatlas.com/virginia/chesapeake/,https://thetempleatlas.com/stats/
+102,Cleveland,OH,Ohio,6,https://thetempleatlas.com/ohio/cleveland/,https://thetempleatlas.com/stats/
+103,Des Moines,IA,Iowa,6,https://thetempleatlas.com/iowa/des-moines/,https://thetempleatlas.com/stats/
+104,Escondido,CA,California,6,https://thetempleatlas.com/california/escondido/,https://thetempleatlas.com/stats/
+105,Fort Myers,FL,Florida,6,https://thetempleatlas.com/florida/fort-myers/,https://thetempleatlas.com/stats/
+106,Frisco,TX,Texas,6,https://thetempleatlas.com/texas/frisco/,https://thetempleatlas.com/stats/
+107,Jamaica,NY,New York,6,https://thetempleatlas.com/new-york/jamaica/,https://thetempleatlas.com/stats/
+108,Lilburn,GA,Georgia,6,https://thetempleatlas.com/georgia/lilburn/,https://thetempleatlas.com/stats/
+109,Minneapolis,MN,Minnesota,6,https://thetempleatlas.com/minnesota/minneapolis/,https://thetempleatlas.com/stats/
+110,Morrisville,NC,North Carolina,6,https://thetempleatlas.com/north-carolina/morrisville/,https://thetempleatlas.com/stats/
+111,Norwalk,CA,California,6,https://thetempleatlas.com/california/norwalk/,https://thetempleatlas.com/stats/
+112,Redmond,WA,Washington,6,https://thetempleatlas.com/washington/redmond/,https://thetempleatlas.com/stats/
+113,Richmond,CA,California,6,https://thetempleatlas.com/california/richmond/,https://thetempleatlas.com/stats/
+114,Santa Barbara,CA,California,6,https://thetempleatlas.com/california/santa-barbara/,https://thetempleatlas.com/stats/
+115,South Richmond Hill,NY,New York,6,https://thetempleatlas.com/new-york/south-richmond-hill/,https://thetempleatlas.com/stats/
+116,St Louis,MO,Missouri,6,https://thetempleatlas.com/missouri/st-louis/,https://thetempleatlas.com/stats/
+117,Sterling,VA,Virginia,6,https://thetempleatlas.com/virginia/sterling/,https://thetempleatlas.com/stats/
+118,Watsonville,CA,California,6,https://thetempleatlas.com/california/watsonville/,https://thetempleatlas.com/stats/
+119,Akron,OH,Ohio,5,https://thetempleatlas.com/ohio/akron/,https://thetempleatlas.com/stats/
+120,Albany,NY,New York,5,https://thetempleatlas.com/new-york/albany/,https://thetempleatlas.com/stats/
+121,Amarillo,TX,Texas,5,https://thetempleatlas.com/texas/amarillo/,https://thetempleatlas.com/stats/
+122,Bellevue,WA,Washington,5,https://thetempleatlas.com/washington/bellevue/,https://thetempleatlas.com/stats/
+123,Boulder,CO,Colorado,5,https://thetempleatlas.com/colorado/boulder/,https://thetempleatlas.com/stats/
+124,Brighton,CO,Colorado,5,https://thetempleatlas.com/colorado/brighton/,https://thetempleatlas.com/stats/
+125,Canton,MI,Michigan,5,https://thetempleatlas.com/michigan/canton/,https://thetempleatlas.com/stats/
+126,Cary,NC,North Carolina,5,https://thetempleatlas.com/north-carolina/cary/,https://thetempleatlas.com/stats/
+127,Chantilly,VA,Virginia,5,https://thetempleatlas.com/virginia/chantilly/,https://thetempleatlas.com/stats/
+128,Columbia,SC,South Carolina,5,https://thetempleatlas.com/south-carolina/columbia/,https://thetempleatlas.com/stats/
+129,Corpus Christi,TX,Texas,5,https://thetempleatlas.com/texas/corpus-christi/,https://thetempleatlas.com/stats/
+130,Crestone,CO,Colorado,5,https://thetempleatlas.com/colorado/crestone/,https://thetempleatlas.com/stats/
+131,Cumming,GA,Georgia,5,https://thetempleatlas.com/georgia/cumming/,https://thetempleatlas.com/stats/
+132,El Paso,TX,Texas,5,https://thetempleatlas.com/texas/el-paso/,https://thetempleatlas.com/stats/
+133,Eugene,OR,Oregon,5,https://thetempleatlas.com/oregon/eugene/,https://thetempleatlas.com/stats/
+134,Hacienda Heights,CA,California,5,https://thetempleatlas.com/california/hacienda-heights/,https://thetempleatlas.com/stats/
+135,High Point,NC,North Carolina,5,https://thetempleatlas.com/north-carolina/high-point/,https://thetempleatlas.com/stats/
+136,Irvine,CA,California,5,https://thetempleatlas.com/california/irvine/,https://thetempleatlas.com/stats/
+137,Jackson,MS,Mississippi,5,https://thetempleatlas.com/mississippi/jackson/,https://thetempleatlas.com/stats/
+138,Knoxville,TN,Tennessee,5,https://thetempleatlas.com/tennessee/knoxville/,https://thetempleatlas.com/stats/
+139,Lahaina,HI,Hawaii,5,https://thetempleatlas.com/hawaii/lahaina/,https://thetempleatlas.com/stats/
+140,Lincoln,NE,Nebraska,5,https://thetempleatlas.com/nebraska/lincoln/,https://thetempleatlas.com/stats/
+141,Little Rock,AR,Arkansas,5,https://thetempleatlas.com/arkansas/little-rock/,https://thetempleatlas.com/stats/
+142,Melbourne,FL,Florida,5,https://thetempleatlas.com/florida/melbourne/,https://thetempleatlas.com/stats/
+143,Middletown,CT,Connecticut,5,https://thetempleatlas.com/connecticut/middletown/,https://thetempleatlas.com/stats/
+144,Monterey Park,CA,California,5,https://thetempleatlas.com/california/monterey-park/,https://thetempleatlas.com/stats/
+145,Moreno Valley,CA,California,5,https://thetempleatlas.com/california/moreno-valley/,https://thetempleatlas.com/stats/
+146,Murfreesboro,TN,Tennessee,5,https://thetempleatlas.com/tennessee/murfreesboro/,https://thetempleatlas.com/stats/
+147,Olympia,WA,Washington,5,https://thetempleatlas.com/washington/olympia/,https://thetempleatlas.com/stats/
+148,Omaha,NE,Nebraska,5,https://thetempleatlas.com/nebraska/omaha/,https://thetempleatlas.com/stats/
+149,Paia,HI,Hawaii,5,https://thetempleatlas.com/hawaii/paia/,https://thetempleatlas.com/stats/
+150,Parsippany,NJ,New Jersey,5,https://thetempleatlas.com/new-jersey/parsippany/,https://thetempleatlas.com/stats/
+151,Pearland,TX,Texas,5,https://thetempleatlas.com/texas/pearland/,https://thetempleatlas.com/stats/
+152,Raleigh,NC,North Carolina,5,https://thetempleatlas.com/north-carolina/raleigh/,https://thetempleatlas.com/stats/
+153,Renton,WA,Washington,5,https://thetempleatlas.com/washington/renton/,https://thetempleatlas.com/stats/
+154,Riverdale,GA,Georgia,5,https://thetempleatlas.com/georgia/riverdale/,https://thetempleatlas.com/stats/
+155,San Bernardino,CA,California,5,https://thetempleatlas.com/california/san-bernardino/,https://thetempleatlas.com/stats/
+156,Santa Clara,CA,California,5,https://thetempleatlas.com/california/santa-clara/,https://thetempleatlas.com/stats/
+157,Santa Monica,CA,California,5,https://thetempleatlas.com/california/santa-monica/,https://thetempleatlas.com/stats/
+158,Santa Rosa,CA,California,5,https://thetempleatlas.com/california/santa-rosa/,https://thetempleatlas.com/stats/
+159,Spokane,WA,Washington,5,https://thetempleatlas.com/washington/spokane/,https://thetempleatlas.com/stats/
+160,St Petersburg,FL,Florida,5,https://thetempleatlas.com/florida/st-petersburg/,https://thetempleatlas.com/stats/
+161,Stafford,TX,Texas,5,https://thetempleatlas.com/texas/stafford/,https://thetempleatlas.com/stats/
+162,Tallahassee,FL,Florida,5,https://thetempleatlas.com/florida/tallahassee/,https://thetempleatlas.com/stats/
+163,Waianae,HI,Hawaii,5,https://thetempleatlas.com/hawaii/waianae/,https://thetempleatlas.com/stats/
+164,Wailuku,HI,Hawaii,5,https://thetempleatlas.com/hawaii/wailuku/,https://thetempleatlas.com/stats/
+165,Wappingers Falls,NY,New York,5,https://thetempleatlas.com/new-york/wappingers-falls/,https://thetempleatlas.com/stats/
+166,Warren,MI,Michigan,5,https://thetempleatlas.com/michigan/warren/,https://thetempleatlas.com/stats/
+167,West Chicago,IL,Illinois,5,https://thetempleatlas.com/illinois/west-chicago/,https://thetempleatlas.com/stats/
+168,Woodside,NY,New York,5,https://thetempleatlas.com/new-york/woodside/,https://thetempleatlas.com/stats/
+169,Arlington,TX,Texas,4,https://thetempleatlas.com/texas/arlington/,https://thetempleatlas.com/stats/
+170,Augusta,GA,Georgia,4,https://thetempleatlas.com/georgia/augusta/,https://thetempleatlas.com/stats/
+171,Azusa,CA,California,4,https://thetempleatlas.com/california/azusa/,https://thetempleatlas.com/stats/
+172,Baltimore,MD,Maryland,4,https://thetempleatlas.com/maryland/baltimore/,https://thetempleatlas.com/stats/
+173,Boston,MA,Massachusetts,4,https://thetempleatlas.com/massachusetts/boston/,https://thetempleatlas.com/stats/
+174,Bowling Green,KY,Kentucky,4,https://thetempleatlas.com/kentucky/bowling-green/,https://thetempleatlas.com/stats/
+175,Bozeman,MT,Montana,4,https://thetempleatlas.com/montana/bozeman/,https://thetempleatlas.com/stats/
+176,Braintree,MA,Massachusetts,4,https://thetempleatlas.com/massachusetts/braintree/,https://thetempleatlas.com/stats/
+177,Chapel Hill,NC,North Carolina,4,https://thetempleatlas.com/north-carolina/chapel-hill/,https://thetempleatlas.com/stats/
+178,Chino,CA,California,4,https://thetempleatlas.com/california/chino/,https://thetempleatlas.com/stats/
+179,Davenport,IA,Iowa,4,https://thetempleatlas.com/iowa/davenport/,https://thetempleatlas.com/stats/
+180,Davie,FL,Florida,4,https://thetempleatlas.com/florida/davie/,https://thetempleatlas.com/stats/
+181,Des Plaines,IL,Illinois,4,https://thetempleatlas.com/illinois/des-plaines/,https://thetempleatlas.com/stats/
+182,Detroit,MI,Michigan,4,https://thetempleatlas.com/michigan/detroit/,https://thetempleatlas.com/stats/
+183,Elmhurst,NY,New York,4,https://thetempleatlas.com/new-york/elmhurst/,https://thetempleatlas.com/stats/
+184,Erie,PA,Pennsylvania,4,https://thetempleatlas.com/pennsylvania/erie/,https://thetempleatlas.com/stats/
+185,Fairfield,CA,California,4,https://thetempleatlas.com/california/fairfield/,https://thetempleatlas.com/stats/
+186,Gaithersburg,MD,Maryland,4,https://thetempleatlas.com/maryland/gaithersburg/,https://thetempleatlas.com/stats/
+187,Germantown,MD,Maryland,4,https://thetempleatlas.com/maryland/germantown/,https://thetempleatlas.com/stats/
+188,Grand Rapids,MI,Michigan,4,https://thetempleatlas.com/michigan/grand-rapids/,https://thetempleatlas.com/stats/
+189,Greensboro,NC,North Carolina,4,https://thetempleatlas.com/north-carolina/greensboro/,https://thetempleatlas.com/stats/
+190,Hicksville,NY,New York,4,https://thetempleatlas.com/new-york/hicksville/,https://thetempleatlas.com/stats/
+191,Hightstown,NJ,New Jersey,4,https://thetempleatlas.com/new-jersey/hightstown/,https://thetempleatlas.com/stats/
+192,Hillsboro,OR,Oregon,4,https://thetempleatlas.com/oregon/hillsboro/,https://thetempleatlas.com/stats/
+193,Homestead,FL,Florida,4,https://thetempleatlas.com/florida/homestead/,https://thetempleatlas.com/stats/
+194,Howell,NJ,New Jersey,4,https://thetempleatlas.com/new-jersey/howell/,https://thetempleatlas.com/stats/
+195,Hutto,TX,Texas,4,https://thetempleatlas.com/texas/hutto/,https://thetempleatlas.com/stats/
+196,Kapaa,HI,Hawaii,4,https://thetempleatlas.com/hawaii/kapaa/,https://thetempleatlas.com/stats/
+197,Lansing,MI,Michigan,4,https://thetempleatlas.com/michigan/lansing/,https://thetempleatlas.com/stats/
+198,Lawrenceville,GA,Georgia,4,https://thetempleatlas.com/georgia/lawrenceville/,https://thetempleatlas.com/stats/
+199,Livermore,CA,California,4,https://thetempleatlas.com/california/livermore/,https://thetempleatlas.com/stats/
+200,Lubbock,TX,Texas,4,https://thetempleatlas.com/texas/lubbock/,https://thetempleatlas.com/stats/
+201,Manassas,VA,Virginia,4,https://thetempleatlas.com/virginia/manassas/,https://thetempleatlas.com/stats/
+202,Manteca,CA,California,4,https://thetempleatlas.com/california/manteca/,https://thetempleatlas.com/stats/
+203,Matthews,NC,North Carolina,4,https://thetempleatlas.com/north-carolina/matthews/,https://thetempleatlas.com/stats/
+204,Monroeville,PA,Pennsylvania,4,https://thetempleatlas.com/pennsylvania/monroeville/,https://thetempleatlas.com/stats/
+205,Montgomery,AL,Alabama,4,https://thetempleatlas.com/alabama/montgomery/,https://thetempleatlas.com/stats/
+206,Moundsville,WV,West Virginia,4,https://thetempleatlas.com/west-virginia/moundsville/,https://thetempleatlas.com/stats/
+207,Mountain View,CA,California,4,https://thetempleatlas.com/california/mountain-view/,https://thetempleatlas.com/stats/
+208,Naperville,IL,Illinois,4,https://thetempleatlas.com/illinois/naperville/,https://thetempleatlas.com/stats/
+209,Newark,CA,California,4,https://thetempleatlas.com/california/newark/,https://thetempleatlas.com/stats/
+210,Ocala,FL,Florida,4,https://thetempleatlas.com/florida/ocala/,https://thetempleatlas.com/stats/
+211,Pearl City,HI,Hawaii,4,https://thetempleatlas.com/hawaii/pearl-city/,https://thetempleatlas.com/stats/
+212,Pittsburg,CA,California,4,https://thetempleatlas.com/california/pittsburg/,https://thetempleatlas.com/stats/
+213,Redlands,CA,California,4,https://thetempleatlas.com/california/redlands/,https://thetempleatlas.com/stats/
+214,San Bruno,CA,California,4,https://thetempleatlas.com/california/san-bruno/,https://thetempleatlas.com/stats/
+215,San Mateo,CA,California,4,https://thetempleatlas.com/california/san-mateo/,https://thetempleatlas.com/stats/
+216,Sebastopol,CA,California,4,https://thetempleatlas.com/california/sebastopol/,https://thetempleatlas.com/stats/
+217,Sedona,AZ,Arizona,4,https://thetempleatlas.com/arizona/sedona/,https://thetempleatlas.com/stats/
+218,Selma,CA,California,4,https://thetempleatlas.com/california/selma/,https://thetempleatlas.com/stats/
+219,South Ozone Park,NY,New York,4,https://thetempleatlas.com/new-york/south-ozone-park/,https://thetempleatlas.com/stats/
+220,South Plainfield,NJ,New Jersey,4,https://thetempleatlas.com/new-jersey/south-plainfield/,https://thetempleatlas.com/stats/
+221,Spartanburg,SC,South Carolina,4,https://thetempleatlas.com/south-carolina/spartanburg/,https://thetempleatlas.com/stats/
+222,St Paul,MN,Minnesota,4,https://thetempleatlas.com/minnesota/st-paul/,https://thetempleatlas.com/stats/
+223,Stone Mountain,GA,Georgia,4,https://thetempleatlas.com/georgia/stone-mountain/,https://thetempleatlas.com/stats/
+224,Syracuse,NY,New York,4,https://thetempleatlas.com/new-york/syracuse/,https://thetempleatlas.com/stats/
+225,Troy,MI,Michigan,4,https://thetempleatlas.com/michigan/troy/,https://thetempleatlas.com/stats/
+226,Tulsa,OK,Oklahoma,4,https://thetempleatlas.com/oklahoma/tulsa/,https://thetempleatlas.com/stats/
+227,Upper Darby,PA,Pennsylvania,4,https://thetempleatlas.com/pennsylvania/upper-darby/,https://thetempleatlas.com/stats/
+228,Vancouver,WA,Washington,4,https://thetempleatlas.com/washington/vancouver/,https://thetempleatlas.com/stats/
+229,Visalia,CA,California,4,https://thetempleatlas.com/california/visalia/,https://thetempleatlas.com/stats/
+230,Wahiawa,HI,Hawaii,4,https://thetempleatlas.com/hawaii/wahiawa/,https://thetempleatlas.com/stats/
+231,West Sacramento,CA,California,4,https://thetempleatlas.com/california/west-sacramento/,https://thetempleatlas.com/stats/
+232,Woodinville,WA,Washington,4,https://thetempleatlas.com/washington/woodinville/,https://thetempleatlas.com/stats/
+233,Allen,TX,Texas,3,https://thetempleatlas.com/texas/allen/,https://thetempleatlas.com/stats/
+234,Annandale,VA,Virginia,3,https://thetempleatlas.com/virginia/annandale/,https://thetempleatlas.com/stats/
+235,Annapolis,MD,Maryland,3,https://thetempleatlas.com/maryland/annapolis/,https://thetempleatlas.com/stats/
+236,Antioch,TN,Tennessee,3,https://thetempleatlas.com/tennessee/antioch/,https://thetempleatlas.com/stats/
+237,Ashland,OR,Oregon,3,https://thetempleatlas.com/oregon/ashland/,https://thetempleatlas.com/stats/
+238,Auburn,WA,Washington,3,https://thetempleatlas.com/washington/auburn/,https://thetempleatlas.com/stats/
+239,Beltsville,MD,Maryland,3,https://thetempleatlas.com/maryland/beltsville/,https://thetempleatlas.com/stats/
+240,Bensalem,PA,Pennsylvania,3,https://thetempleatlas.com/pennsylvania/bensalem/,https://thetempleatlas.com/stats/
+241,Billerica,MA,Massachusetts,3,https://thetempleatlas.com/massachusetts/billerica/,https://thetempleatlas.com/stats/
+242,Biloxi,MS,Mississippi,3,https://thetempleatlas.com/mississippi/biloxi/,https://thetempleatlas.com/stats/
+243,Bloomington,IL,Illinois,3,https://thetempleatlas.com/illinois/bloomington/,https://thetempleatlas.com/stats/
+244,Bronx,NY,New York,3,https://thetempleatlas.com/new-york/bronx/,https://thetempleatlas.com/stats/
+245,Buena Park,CA,California,3,https://thetempleatlas.com/california/buena-park/,https://thetempleatlas.com/stats/
+246,Cambridge,MA,Massachusetts,3,https://thetempleatlas.com/massachusetts/cambridge/,https://thetempleatlas.com/stats/
+247,Cedar Park,TX,Texas,3,https://thetempleatlas.com/texas/cedar-park/,https://thetempleatlas.com/stats/
+248,Champaign,IL,Illinois,3,https://thetempleatlas.com/illinois/champaign/,https://thetempleatlas.com/stats/
+249,Clovis,CA,California,3,https://thetempleatlas.com/california/clovis/,https://thetempleatlas.com/stats/
+250,Colonie,NY,New York,3,https://thetempleatlas.com/new-york/colonie/,https://thetempleatlas.com/stats/

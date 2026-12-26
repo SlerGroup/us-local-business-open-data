@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,369,https://pilatesstudioatlas.com/new-york/new-york/,https://pilatesstudioatlas.com/stats/
+2,Los Angeles,CA,California,220,https://pilatesstudioatlas.com/california/los-angeles/,https://pilatesstudioatlas.com/stats/
+3,San Diego,CA,California,133,https://pilatesstudioatlas.com/california/san-diego/,https://pilatesstudioatlas.com/stats/
+4,Chicago,IL,Illinois,132,https://pilatesstudioatlas.com/illinois/chicago/,https://pilatesstudioatlas.com/stats/
+5,Houston,TX,Texas,121,https://pilatesstudioatlas.com/texas/houston/,https://pilatesstudioatlas.com/stats/
+6,Austin,TX,Texas,116,https://pilatesstudioatlas.com/texas/austin/,https://pilatesstudioatlas.com/stats/
+7,Denver,CO,Colorado,103,https://pilatesstudioatlas.com/colorado/denver/,https://pilatesstudioatlas.com/stats/
+8,Brooklyn,NY,New York,99,https://pilatesstudioatlas.com/new-york/brooklyn/,https://pilatesstudioatlas.com/stats/
+9,San Francisco,CA,California,97,https://pilatesstudioatlas.com/california/san-francisco/,https://pilatesstudioatlas.com/stats/
+10,Miami,FL,Florida,85,https://pilatesstudioatlas.com/florida/miami/,https://pilatesstudioatlas.com/stats/
+11,Dallas,TX,Texas,82,https://pilatesstudioatlas.com/texas/dallas/,https://pilatesstudioatlas.com/stats/
+12,Seattle,WA,Washington,76,https://pilatesstudioatlas.com/washington/seattle/,https://pilatesstudioatlas.com/stats/
+13,Scottsdale,AZ,Arizona,63,https://pilatesstudioatlas.com/arizona/scottsdale/,https://pilatesstudioatlas.com/stats/
+14,Atlanta,GA,Georgia,60,https://pilatesstudioatlas.com/georgia/atlanta/,https://pilatesstudioatlas.com/stats/
+15,Las Vegas,NV,Nevada,60,https://pilatesstudioatlas.com/nevada/las-vegas/,https://pilatesstudioatlas.com/stats/
+16,Tampa,FL,Florida,55,https://pilatesstudioatlas.com/florida/tampa/,https://pilatesstudioatlas.com/stats/
+17,Phoenix,AZ,Arizona,54,https://pilatesstudioatlas.com/arizona/phoenix/,https://pilatesstudioatlas.com/stats/
+18,Nashville,TN,Tennessee,51,https://pilatesstudioatlas.com/tennessee/nashville/,https://pilatesstudioatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,50,https://pilatesstudioatlas.com/pennsylvania/philadelphia/,https://pilatesstudioatlas.com/stats/
+20,Portland,OR,Oregon,46,https://pilatesstudioatlas.com/oregon/portland/,https://pilatesstudioatlas.com/stats/
+21,Washington,DC,District of Columbia,44,https://pilatesstudioatlas.com/district-of-columbia/washington/,https://pilatesstudioatlas.com/stats/
+22,Tucson,AZ,Arizona,42,https://pilatesstudioatlas.com/arizona/tucson/,https://pilatesstudioatlas.com/stats/
+23,Charlotte,NC,North Carolina,41,https://pilatesstudioatlas.com/north-carolina/charlotte/,https://pilatesstudioatlas.com/stats/
+24,Santa Monica,CA,California,40,https://pilatesstudioatlas.com/california/santa-monica/,https://pilatesstudioatlas.com/stats/
+25,Oakland,CA,California,37,https://pilatesstudioatlas.com/california/oakland/,https://pilatesstudioatlas.com/stats/
+26,Boston,MA,Massachusetts,36,https://pilatesstudioatlas.com/massachusetts/boston/,https://pilatesstudioatlas.com/stats/
+27,Newport Beach,CA,California,35,https://pilatesstudioatlas.com/california/newport-beach/,https://pilatesstudioatlas.com/stats/
+28,Costa Mesa,CA,California,34,https://pilatesstudioatlas.com/california/costa-mesa/,https://pilatesstudioatlas.com/stats/
+29,Colorado Springs,CO,Colorado,31,https://pilatesstudioatlas.com/colorado/colorado-springs/,https://pilatesstudioatlas.com/stats/
+30,Fort Worth,TX,Texas,31,https://pilatesstudioatlas.com/texas/fort-worth/,https://pilatesstudioatlas.com/stats/
+31,Sarasota,FL,Florida,31,https://pilatesstudioatlas.com/florida/sarasota/,https://pilatesstudioatlas.com/stats/
+32,Boca Raton,FL,Florida,30,https://pilatesstudioatlas.com/florida/boca-raton/,https://pilatesstudioatlas.com/stats/
+33,Cincinnati,OH,Ohio,30,https://pilatesstudioatlas.com/ohio/cincinnati/,https://pilatesstudioatlas.com/stats/
+34,Naples,FL,Florida,30,https://pilatesstudioatlas.com/florida/naples/,https://pilatesstudioatlas.com/stats/
+35,Orlando,FL,Florida,30,https://pilatesstudioatlas.com/florida/orlando/,https://pilatesstudioatlas.com/stats/
+36,Raleigh,NC,North Carolina,30,https://pilatesstudioatlas.com/north-carolina/raleigh/,https://pilatesstudioatlas.com/stats/
+37,San Antonio,TX,Texas,30,https://pilatesstudioatlas.com/texas/san-antonio/,https://pilatesstudioatlas.com/stats/
+38,San Jose,CA,California,30,https://pilatesstudioatlas.com/california/san-jose/,https://pilatesstudioatlas.com/stats/
+39,Boulder,CO,Colorado,29,https://pilatesstudioatlas.com/colorado/boulder/,https://pilatesstudioatlas.com/stats/
+40,Indianapolis,IN,Indiana,29,https://pilatesstudioatlas.com/indiana/indianapolis/,https://pilatesstudioatlas.com/stats/
+41,Long Beach,CA,California,28,https://pilatesstudioatlas.com/california/long-beach/,https://pilatesstudioatlas.com/stats/
+42,Santa Barbara,CA,California,28,https://pilatesstudioatlas.com/california/santa-barbara/,https://pilatesstudioatlas.com/stats/
+43,Pittsburgh,PA,Pennsylvania,27,https://pilatesstudioatlas.com/pennsylvania/pittsburgh/,https://pilatesstudioatlas.com/stats/
+44,Fort Lauderdale,FL,Florida,25,https://pilatesstudioatlas.com/florida/fort-lauderdale/,https://pilatesstudioatlas.com/stats/
+45,Irvine,CA,California,25,https://pilatesstudioatlas.com/california/irvine/,https://pilatesstudioatlas.com/stats/
+46,Louisville,KY,Kentucky,24,https://pilatesstudioatlas.com/kentucky/louisville/,https://pilatesstudioatlas.com/stats/
+47,Sacramento,CA,California,24,https://pilatesstudioatlas.com/california/sacramento/,https://pilatesstudioatlas.com/stats/
+48,Salt Lake City,UT,Utah,24,https://pilatesstudioatlas.com/utah/salt-lake-city/,https://pilatesstudioatlas.com/stats/
+49,Alexandria,VA,Virginia,23,https://pilatesstudioatlas.com/virginia/alexandria/,https://pilatesstudioatlas.com/stats/
+50,Carlsbad,CA,California,23,https://pilatesstudioatlas.com/california/carlsbad/,https://pilatesstudioatlas.com/stats/
+51,Huntington Beach,CA,California,23,https://pilatesstudioatlas.com/california/huntington-beach/,https://pilatesstudioatlas.com/stats/
+52,Minneapolis,MN,Minnesota,23,https://pilatesstudioatlas.com/minnesota/minneapolis/,https://pilatesstudioatlas.com/stats/
+53,Arlington,VA,Virginia,22,https://pilatesstudioatlas.com/virginia/arlington/,https://pilatesstudioatlas.com/stats/
+54,Delray Beach,FL,Florida,22,https://pilatesstudioatlas.com/florida/delray-beach/,https://pilatesstudioatlas.com/stats/
+55,Henderson,NV,Nevada,22,https://pilatesstudioatlas.com/nevada/henderson/,https://pilatesstudioatlas.com/stats/
+56,Kansas City,MO,Missouri,22,https://pilatesstudioatlas.com/missouri/kansas-city/,https://pilatesstudioatlas.com/stats/
+57,Omaha,NE,Nebraska,22,https://pilatesstudioatlas.com/nebraska/omaha/,https://pilatesstudioatlas.com/stats/
+58,Pasadena,CA,California,22,https://pilatesstudioatlas.com/california/pasadena/,https://pilatesstudioatlas.com/stats/
+59,Plano,TX,Texas,22,https://pilatesstudioatlas.com/texas/plano/,https://pilatesstudioatlas.com/stats/
+60,Richmond,VA,Virginia,22,https://pilatesstudioatlas.com/virginia/richmond/,https://pilatesstudioatlas.com/stats/
+61,St Petersburg,FL,Florida,22,https://pilatesstudioatlas.com/florida/st-petersburg/,https://pilatesstudioatlas.com/stats/
+62,Wilmington,NC,North Carolina,22,https://pilatesstudioatlas.com/north-carolina/wilmington/,https://pilatesstudioatlas.com/stats/
+63,Jacksonville,FL,Florida,21,https://pilatesstudioatlas.com/florida/jacksonville/,https://pilatesstudioatlas.com/stats/
+64,Oklahoma City,OK,Oklahoma,21,https://pilatesstudioatlas.com/oklahoma/oklahoma-city/,https://pilatesstudioatlas.com/stats/
+65,Wichita,KS,Kansas,21,https://pilatesstudioatlas.com/kansas/wichita/,https://pilatesstudioatlas.com/stats/
+66,Columbus,OH,Ohio,20,https://pilatesstudioatlas.com/ohio/columbus/,https://pilatesstudioatlas.com/stats/
+67,Encinitas,CA,California,20,https://pilatesstudioatlas.com/california/encinitas/,https://pilatesstudioatlas.com/stats/
+68,New Orleans,LA,Louisiana,20,https://pilatesstudioatlas.com/louisiana/new-orleans/,https://pilatesstudioatlas.com/stats/
+69,Redondo Beach,CA,California,20,https://pilatesstudioatlas.com/california/redondo-beach/,https://pilatesstudioatlas.com/stats/
+70,West Hollywood,CA,California,20,https://pilatesstudioatlas.com/california/west-hollywood/,https://pilatesstudioatlas.com/stats/
+71,Ann Arbor,MI,Michigan,19,https://pilatesstudioatlas.com/michigan/ann-arbor/,https://pilatesstudioatlas.com/stats/
+72,Asheville,NC,North Carolina,19,https://pilatesstudioatlas.com/north-carolina/asheville/,https://pilatesstudioatlas.com/stats/
+73,Baton Rouge,LA,Louisiana,19,https://pilatesstudioatlas.com/louisiana/baton-rouge/,https://pilatesstudioatlas.com/stats/
+74,Charleston,SC,South Carolina,19,https://pilatesstudioatlas.com/south-carolina/charleston/,https://pilatesstudioatlas.com/stats/
+75,Coral Gables,FL,Florida,19,https://pilatesstudioatlas.com/florida/coral-gables/,https://pilatesstudioatlas.com/stats/
+76,Gilbert,AZ,Arizona,19,https://pilatesstudioatlas.com/arizona/gilbert/,https://pilatesstudioatlas.com/stats/
+77,Greensboro,NC,North Carolina,19,https://pilatesstudioatlas.com/north-carolina/greensboro/,https://pilatesstudioatlas.com/stats/
+78,Lexington,KY,Kentucky,19,https://pilatesstudioatlas.com/kentucky/lexington/,https://pilatesstudioatlas.com/stats/
+79,Miami Beach,FL,Florida,19,https://pilatesstudioatlas.com/florida/miami-beach/,https://pilatesstudioatlas.com/stats/
+80,St Louis,MO,Missouri,19,https://pilatesstudioatlas.com/missouri/st-louis/,https://pilatesstudioatlas.com/stats/
+81,Albuquerque,NM,New Mexico,18,https://pilatesstudioatlas.com/new-mexico/albuquerque/,https://pilatesstudioatlas.com/stats/
+82,Littleton,CO,Colorado,18,https://pilatesstudioatlas.com/colorado/littleton/,https://pilatesstudioatlas.com/stats/
+83,Beverly Hills,CA,California,17,https://pilatesstudioatlas.com/california/beverly-hills/,https://pilatesstudioatlas.com/stats/
+84,Frisco,TX,Texas,17,https://pilatesstudioatlas.com/texas/frisco/,https://pilatesstudioatlas.com/stats/
+85,Hoboken,NJ,New Jersey,17,https://pilatesstudioatlas.com/new-jersey/hoboken/,https://pilatesstudioatlas.com/stats/
+86,Honolulu,HI,Hawaii,17,https://pilatesstudioatlas.com/hawaii/honolulu/,https://pilatesstudioatlas.com/stats/
+87,Reno,NV,Nevada,17,https://pilatesstudioatlas.com/nevada/reno/,https://pilatesstudioatlas.com/stats/
+88,Virginia Beach,VA,Virginia,17,https://pilatesstudioatlas.com/virginia/virginia-beach/,https://pilatesstudioatlas.com/stats/
+89,Boise,ID,Idaho,16,https://pilatesstudioatlas.com/idaho/boise/,https://pilatesstudioatlas.com/stats/
+90,Chandler,AZ,Arizona,16,https://pilatesstudioatlas.com/arizona/chandler/,https://pilatesstudioatlas.com/stats/
+91,Fort Collins,CO,Colorado,16,https://pilatesstudioatlas.com/colorado/fort-collins/,https://pilatesstudioatlas.com/stats/
+92,Los Gatos,CA,California,16,https://pilatesstudioatlas.com/california/los-gatos/,https://pilatesstudioatlas.com/stats/
+93,Overland Park,KS,Kansas,16,https://pilatesstudioatlas.com/kansas/overland-park/,https://pilatesstudioatlas.com/stats/
+94,Berkeley,CA,California,15,https://pilatesstudioatlas.com/california/berkeley/,https://pilatesstudioatlas.com/stats/
+95,Durham,NC,North Carolina,15,https://pilatesstudioatlas.com/north-carolina/durham/,https://pilatesstudioatlas.com/stats/
+96,El Paso,TX,Texas,15,https://pilatesstudioatlas.com/texas/el-paso/,https://pilatesstudioatlas.com/stats/
+97,Fort Myers,FL,Florida,15,https://pilatesstudioatlas.com/florida/fort-myers/,https://pilatesstudioatlas.com/stats/
+98,Katy,TX,Texas,15,https://pilatesstudioatlas.com/texas/katy/,https://pilatesstudioatlas.com/stats/
+99,McLean,VA,Virginia,15,https://pilatesstudioatlas.com/virginia/mclean/,https://pilatesstudioatlas.com/stats/
+100,Montclair,NJ,New Jersey,15,https://pilatesstudioatlas.com/new-jersey/montclair/,https://pilatesstudioatlas.com/stats/
+101,Spokane,WA,Washington,15,https://pilatesstudioatlas.com/washington/spokane/,https://pilatesstudioatlas.com/stats/
+102,Tustin,CA,California,15,https://pilatesstudioatlas.com/california/tustin/,https://pilatesstudioatlas.com/stats/
+103,Baltimore,MD,Maryland,14,https://pilatesstudioatlas.com/maryland/baltimore/,https://pilatesstudioatlas.com/stats/
+104,Bellevue,WA,Washington,14,https://pilatesstudioatlas.com/washington/bellevue/,https://pilatesstudioatlas.com/stats/
+105,Buffalo,NY,New York,14,https://pilatesstudioatlas.com/new-york/buffalo/,https://pilatesstudioatlas.com/stats/
+106,Chapel Hill,NC,North Carolina,14,https://pilatesstudioatlas.com/north-carolina/chapel-hill/,https://pilatesstudioatlas.com/stats/
+107,Chattanooga,TN,Tennessee,14,https://pilatesstudioatlas.com/tennessee/chattanooga/,https://pilatesstudioatlas.com/stats/
+108,Clearwater,FL,Florida,14,https://pilatesstudioatlas.com/florida/clearwater/,https://pilatesstudioatlas.com/stats/
+109,Fairfax,VA,Virginia,14,https://pilatesstudioatlas.com/virginia/fairfax/,https://pilatesstudioatlas.com/stats/
+110,Franklin,TN,Tennessee,14,https://pilatesstudioatlas.com/tennessee/franklin/,https://pilatesstudioatlas.com/stats/
+111,Huntsville,AL,Alabama,14,https://pilatesstudioatlas.com/alabama/huntsville/,https://pilatesstudioatlas.com/stats/
+112,Marietta,GA,Georgia,14,https://pilatesstudioatlas.com/georgia/marietta/,https://pilatesstudioatlas.com/stats/
+113,San Mateo,CA,California,14,https://pilatesstudioatlas.com/california/san-mateo/,https://pilatesstudioatlas.com/stats/
+114,Spring,TX,Texas,14,https://pilatesstudioatlas.com/texas/spring/,https://pilatesstudioatlas.com/stats/
+115,Torrance,CA,California,14,https://pilatesstudioatlas.com/california/torrance/,https://pilatesstudioatlas.com/stats/
+116,Tulsa,OK,Oklahoma,14,https://pilatesstudioatlas.com/oklahoma/tulsa/,https://pilatesstudioatlas.com/stats/
+117,Vancouver,WA,Washington,14,https://pilatesstudioatlas.com/washington/vancouver/,https://pilatesstudioatlas.com/stats/
+118,Cary,NC,North Carolina,13,https://pilatesstudioatlas.com/north-carolina/cary/,https://pilatesstudioatlas.com/stats/
+119,Charlottesville,VA,Virginia,13,https://pilatesstudioatlas.com/virginia/charlottesville/,https://pilatesstudioatlas.com/stats/
+120,Cypress,TX,Texas,13,https://pilatesstudioatlas.com/texas/cypress/,https://pilatesstudioatlas.com/stats/
+121,Greenville,SC,South Carolina,13,https://pilatesstudioatlas.com/south-carolina/greenville/,https://pilatesstudioatlas.com/stats/
+122,Huntington,NY,New York,13,https://pilatesstudioatlas.com/new-york/huntington/,https://pilatesstudioatlas.com/stats/
+123,La Jolla,CA,California,13,https://pilatesstudioatlas.com/california/la-jolla/,https://pilatesstudioatlas.com/stats/
+124,Pensacola,FL,Florida,13,https://pilatesstudioatlas.com/florida/pensacola/,https://pilatesstudioatlas.com/stats/
+125,Santa Cruz,CA,California,13,https://pilatesstudioatlas.com/california/santa-cruz/,https://pilatesstudioatlas.com/stats/
+126,Tempe,AZ,Arizona,13,https://pilatesstudioatlas.com/arizona/tempe/,https://pilatesstudioatlas.com/stats/
+127,The Woodlands,TX,Texas,13,https://pilatesstudioatlas.com/texas/the-woodlands/,https://pilatesstudioatlas.com/stats/
+128,Walnut Creek,CA,California,13,https://pilatesstudioatlas.com/california/walnut-creek/,https://pilatesstudioatlas.com/stats/
+129,Bethesda,MD,Maryland,12,https://pilatesstudioatlas.com/maryland/bethesda/,https://pilatesstudioatlas.com/stats/
+130,Carmel,IN,Indiana,12,https://pilatesstudioatlas.com/indiana/carmel/,https://pilatesstudioatlas.com/stats/
+131,Jersey City,NJ,New Jersey,12,https://pilatesstudioatlas.com/new-jersey/jersey-city/,https://pilatesstudioatlas.com/stats/
+132,Jupiter,FL,Florida,12,https://pilatesstudioatlas.com/florida/jupiter/,https://pilatesstudioatlas.com/stats/
+133,Knoxville,TN,Tennessee,12,https://pilatesstudioatlas.com/tennessee/knoxville/,https://pilatesstudioatlas.com/stats/
+134,Laguna Niguel,CA,California,12,https://pilatesstudioatlas.com/california/laguna-niguel/,https://pilatesstudioatlas.com/stats/
+135,McAllen,TX,Texas,12,https://pilatesstudioatlas.com/texas/mcallen/,https://pilatesstudioatlas.com/stats/
+136,McKinney,TX,Texas,12,https://pilatesstudioatlas.com/texas/mckinney/,https://pilatesstudioatlas.com/stats/
+137,Mesa,AZ,Arizona,12,https://pilatesstudioatlas.com/arizona/mesa/,https://pilatesstudioatlas.com/stats/
+138,Milwaukee,WI,Wisconsin,12,https://pilatesstudioatlas.com/wisconsin/milwaukee/,https://pilatesstudioatlas.com/stats/
+139,Mt Pleasant,SC,South Carolina,12,https://pilatesstudioatlas.com/south-carolina/mt-pleasant/,https://pilatesstudioatlas.com/stats/
+140,Orange,CA,California,12,https://pilatesstudioatlas.com/california/orange/,https://pilatesstudioatlas.com/stats/
+141,Round Rock,TX,Texas,12,https://pilatesstudioatlas.com/texas/round-rock/,https://pilatesstudioatlas.com/stats/
+142,Santa Rosa,CA,California,12,https://pilatesstudioatlas.com/california/santa-rosa/,https://pilatesstudioatlas.com/stats/
+143,Westlake Village,CA,California,12,https://pilatesstudioatlas.com/california/westlake-village/,https://pilatesstudioatlas.com/stats/
+144,Westport,CT,Connecticut,12,https://pilatesstudioatlas.com/connecticut/westport/,https://pilatesstudioatlas.com/stats/
+145,Aventura,FL,Florida,11,https://pilatesstudioatlas.com/florida/aventura/,https://pilatesstudioatlas.com/stats/
+146,Bend,OR,Oregon,11,https://pilatesstudioatlas.com/oregon/bend/,https://pilatesstudioatlas.com/stats/
+147,Birmingham,MI,Michigan,11,https://pilatesstudioatlas.com/michigan/birmingham/,https://pilatesstudioatlas.com/stats/
+148,Columbia,SC,South Carolina,11,https://pilatesstudioatlas.com/south-carolina/columbia/,https://pilatesstudioatlas.com/stats/
+149,Darien,CT,Connecticut,11,https://pilatesstudioatlas.com/connecticut/darien/,https://pilatesstudioatlas.com/stats/
+150,Evanston,IL,Illinois,11,https://pilatesstudioatlas.com/illinois/evanston/,https://pilatesstudioatlas.com/stats/
+151,Fort Wayne,IN,Indiana,11,https://pilatesstudioatlas.com/indiana/fort-wayne/,https://pilatesstudioatlas.com/stats/
+152,Gainesville,FL,Florida,11,https://pilatesstudioatlas.com/florida/gainesville/,https://pilatesstudioatlas.com/stats/
+153,Grand Rapids,MI,Michigan,11,https://pilatesstudioatlas.com/michigan/grand-rapids/,https://pilatesstudioatlas.com/stats/
+154,Greenwich,CT,Connecticut,11,https://pilatesstudioatlas.com/connecticut/greenwich/,https://pilatesstudioatlas.com/stats/
+155,Kailua,HI,Hawaii,11,https://pilatesstudioatlas.com/hawaii/kailua/,https://pilatesstudioatlas.com/stats/
+156,Madison,WI,Wisconsin,11,https://pilatesstudioatlas.com/wisconsin/madison/,https://pilatesstudioatlas.com/stats/
+157,Manhattan Beach,CA,California,11,https://pilatesstudioatlas.com/california/manhattan-beach/,https://pilatesstudioatlas.com/stats/
+158,Melbourne,FL,Florida,11,https://pilatesstudioatlas.com/florida/melbourne/,https://pilatesstudioatlas.com/stats/
+159,Oceanside,CA,California,11,https://pilatesstudioatlas.com/california/oceanside/,https://pilatesstudioatlas.com/stats/
+160,Santa Clarita,CA,California,11,https://pilatesstudioatlas.com/california/santa-clarita/,https://pilatesstudioatlas.com/stats/
+161,Studio City,CA,California,11,https://pilatesstudioatlas.com/california/studio-city/,https://pilatesstudioatlas.com/stats/
+162,Ventura,CA,California,11,https://pilatesstudioatlas.com/california/ventura/,https://pilatesstudioatlas.com/stats/
+163,Vienna,VA,Virginia,11,https://pilatesstudioatlas.com/virginia/vienna/,https://pilatesstudioatlas.com/stats/
+164,Weston,FL,Florida,11,https://pilatesstudioatlas.com/florida/weston/,https://pilatesstudioatlas.com/stats/
+165,Alpharetta,GA,Georgia,10,https://pilatesstudioatlas.com/georgia/alpharetta/,https://pilatesstudioatlas.com/stats/
+166,Bellingham,WA,Washington,10,https://pilatesstudioatlas.com/washington/bellingham/,https://pilatesstudioatlas.com/stats/
+167,Billings,MT,Montana,10,https://pilatesstudioatlas.com/montana/billings/,https://pilatesstudioatlas.com/stats/
+168,Birmingham,AL,Alabama,10,https://pilatesstudioatlas.com/alabama/birmingham/,https://pilatesstudioatlas.com/stats/
+169,Bradenton,FL,Florida,10,https://pilatesstudioatlas.com/florida/bradenton/,https://pilatesstudioatlas.com/stats/
+170,Dana Point,CA,California,10,https://pilatesstudioatlas.com/california/dana-point/,https://pilatesstudioatlas.com/stats/
+171,Fresno,CA,California,10,https://pilatesstudioatlas.com/california/fresno/,https://pilatesstudioatlas.com/stats/
+172,Greenwood Village,CO,Colorado,10,https://pilatesstudioatlas.com/colorado/greenwood-village/,https://pilatesstudioatlas.com/stats/
+173,La Mesa,CA,California,10,https://pilatesstudioatlas.com/california/la-mesa/,https://pilatesstudioatlas.com/stats/
+174,Oak Park,IL,Illinois,10,https://pilatesstudioatlas.com/illinois/oak-park/,https://pilatesstudioatlas.com/stats/
+175,Palm Springs,CA,California,10,https://pilatesstudioatlas.com/california/palm-springs/,https://pilatesstudioatlas.com/stats/
+176,Palo Alto,CA,California,10,https://pilatesstudioatlas.com/california/palo-alto/,https://pilatesstudioatlas.com/stats/
+177,Park City,UT,Utah,10,https://pilatesstudioatlas.com/utah/park-city/,https://pilatesstudioatlas.com/stats/
+178,Petaluma,CA,California,10,https://pilatesstudioatlas.com/california/petaluma/,https://pilatesstudioatlas.com/stats/
+179,Pleasanton,CA,California,10,https://pilatesstudioatlas.com/california/pleasanton/,https://pilatesstudioatlas.com/stats/
+180,Prescott,AZ,Arizona,10,https://pilatesstudioatlas.com/arizona/prescott/,https://pilatesstudioatlas.com/stats/
+181,San Luis Obispo,CA,California,10,https://pilatesstudioatlas.com/california/san-luis-obispo/,https://pilatesstudioatlas.com/stats/
+182,Santa Fe,NM,New Mexico,10,https://pilatesstudioatlas.com/new-mexico/santa-fe/,https://pilatesstudioatlas.com/stats/
+183,Sherman Oaks,CA,California,10,https://pilatesstudioatlas.com/california/sherman-oaks/,https://pilatesstudioatlas.com/stats/
+184,St Augustine,FL,Florida,10,https://pilatesstudioatlas.com/florida/st-augustine/,https://pilatesstudioatlas.com/stats/
+185,Staten Island,NY,New York,10,https://pilatesstudioatlas.com/new-york/staten-island/,https://pilatesstudioatlas.com/stats/
+186,Tacoma,WA,Washington,10,https://pilatesstudioatlas.com/washington/tacoma/,https://pilatesstudioatlas.com/stats/
+187,Tallahassee,FL,Florida,10,https://pilatesstudioatlas.com/florida/tallahassee/,https://pilatesstudioatlas.com/stats/
+188,Thousand Oaks,CA,California,10,https://pilatesstudioatlas.com/california/thousand-oaks/,https://pilatesstudioatlas.com/stats/
+189,Wellington,FL,Florida,10,https://pilatesstudioatlas.com/florida/wellington/,https://pilatesstudioatlas.com/stats/
+190,Wilmington,DE,Delaware,10,https://pilatesstudioatlas.com/delaware/wilmington/,https://pilatesstudioatlas.com/stats/
+191,Bethlehem,PA,Pennsylvania,9,https://pilatesstudioatlas.com/pennsylvania/bethlehem/,https://pilatesstudioatlas.com/stats/
+192,Bozeman,MT,Montana,9,https://pilatesstudioatlas.com/montana/bozeman/,https://pilatesstudioatlas.com/stats/
+193,Brookline,MA,Massachusetts,9,https://pilatesstudioatlas.com/massachusetts/brookline/,https://pilatesstudioatlas.com/stats/
+194,Burbank,CA,California,9,https://pilatesstudioatlas.com/california/burbank/,https://pilatesstudioatlas.com/stats/
+195,Castle Rock,CO,Colorado,9,https://pilatesstudioatlas.com/colorado/castle-rock/,https://pilatesstudioatlas.com/stats/
+196,Cedar Park,TX,Texas,9,https://pilatesstudioatlas.com/texas/cedar-park/,https://pilatesstudioatlas.com/stats/
+197,Centennial,CO,Colorado,9,https://pilatesstudioatlas.com/colorado/centennial/,https://pilatesstudioatlas.com/stats/
+198,Chico,CA,California,9,https://pilatesstudioatlas.com/california/chico/,https://pilatesstudioatlas.com/stats/
+199,Corpus Christi,TX,Texas,9,https://pilatesstudioatlas.com/texas/corpus-christi/,https://pilatesstudioatlas.com/stats/
+200,Dedham,MA,Massachusetts,9,https://pilatesstudioatlas.com/massachusetts/dedham/,https://pilatesstudioatlas.com/stats/
+201,Doylestown,PA,Pennsylvania,9,https://pilatesstudioatlas.com/pennsylvania/doylestown/,https://pilatesstudioatlas.com/stats/
+202,Edmonds,WA,Washington,9,https://pilatesstudioatlas.com/washington/edmonds/,https://pilatesstudioatlas.com/stats/
+203,Frederick,MD,Maryland,9,https://pilatesstudioatlas.com/maryland/frederick/,https://pilatesstudioatlas.com/stats/
+204,Highland Park,IL,Illinois,9,https://pilatesstudioatlas.com/illinois/highland-park/,https://pilatesstudioatlas.com/stats/
+205,Kalamazoo,MI,Michigan,9,https://pilatesstudioatlas.com/michigan/kalamazoo/,https://pilatesstudioatlas.com/stats/
+206,Laguna Beach,CA,California,9,https://pilatesstudioatlas.com/california/laguna-beach/,https://pilatesstudioatlas.com/stats/
+207,Lincoln,NE,Nebraska,9,https://pilatesstudioatlas.com/nebraska/lincoln/,https://pilatesstudioatlas.com/stats/
+208,Malibu,CA,California,9,https://pilatesstudioatlas.com/california/malibu/,https://pilatesstudioatlas.com/stats/
+209,Metairie,LA,Louisiana,9,https://pilatesstudioatlas.com/louisiana/metairie/,https://pilatesstudioatlas.com/stats/
+210,Mill Valley,CA,California,9,https://pilatesstudioatlas.com/california/mill-valley/,https://pilatesstudioatlas.com/stats/
+211,Napa,CA,California,9,https://pilatesstudioatlas.com/california/napa/,https://pilatesstudioatlas.com/stats/
+212,Olympia,WA,Washington,9,https://pilatesstudioatlas.com/washington/olympia/,https://pilatesstudioatlas.com/stats/
+213,Palm Beach Gardens,FL,Florida,9,https://pilatesstudioatlas.com/florida/palm-beach-gardens/,https://pilatesstudioatlas.com/stats/
+214,Pearland,TX,Texas,9,https://pilatesstudioatlas.com/texas/pearland/,https://pilatesstudioatlas.com/stats/
+215,Portland,ME,Maine,9,https://pilatesstudioatlas.com/maine/portland/,https://pilatesstudioatlas.com/stats/
+216,Redmond,WA,Washington,9,https://pilatesstudioatlas.com/washington/redmond/,https://pilatesstudioatlas.com/stats/
+217,Riverside,CA,California,9,https://pilatesstudioatlas.com/california/riverside/,https://pilatesstudioatlas.com/stats/
+218,Roanoke,VA,Virginia,9,https://pilatesstudioatlas.com/virginia/roanoke/,https://pilatesstudioatlas.com/stats/
+219,San Clemente,CA,California,9,https://pilatesstudioatlas.com/california/san-clemente/,https://pilatesstudioatlas.com/stats/
+220,Savannah,GA,Georgia,9,https://pilatesstudioatlas.com/georgia/savannah/,https://pilatesstudioatlas.com/stats/
+221,Solana Beach,CA,California,9,https://pilatesstudioatlas.com/california/solana-beach/,https://pilatesstudioatlas.com/stats/
+222,Southlake,TX,Texas,9,https://pilatesstudioatlas.com/texas/southlake/,https://pilatesstudioatlas.com/stats/
+223,Temecula,CA,California,9,https://pilatesstudioatlas.com/california/temecula/,https://pilatesstudioatlas.com/stats/
+224,Upland,CA,California,9,https://pilatesstudioatlas.com/california/upland/,https://pilatesstudioatlas.com/stats/
+225,West Bloomfield,MI,Michigan,9,https://pilatesstudioatlas.com/michigan/west-bloomfield/,https://pilatesstudioatlas.com/stats/
+226,West Palm Beach,FL,Florida,9,https://pilatesstudioatlas.com/florida/west-palm-beach/,https://pilatesstudioatlas.com/stats/
+227,Winston-Salem,NC,North Carolina,9,https://pilatesstudioatlas.com/north-carolina/winston-salem/,https://pilatesstudioatlas.com/stats/
+228,Alameda,CA,California,8,https://pilatesstudioatlas.com/california/alameda/,https://pilatesstudioatlas.com/stats/
+229,Anaheim,CA,California,8,https://pilatesstudioatlas.com/california/anaheim/,https://pilatesstudioatlas.com/stats/
+230,Annapolis,MD,Maryland,8,https://pilatesstudioatlas.com/maryland/annapolis/,https://pilatesstudioatlas.com/stats/
+231,Aurora,CO,Colorado,8,https://pilatesstudioatlas.com/colorado/aurora/,https://pilatesstudioatlas.com/stats/
+232,Barrington,IL,Illinois,8,https://pilatesstudioatlas.com/illinois/barrington/,https://pilatesstudioatlas.com/stats/
+233,Calabasas,CA,California,8,https://pilatesstudioatlas.com/california/calabasas/,https://pilatesstudioatlas.com/stats/
+234,Campbell,CA,California,8,https://pilatesstudioatlas.com/california/campbell/,https://pilatesstudioatlas.com/stats/
+235,Carmel-by-the-Sea,CA,California,8,https://pilatesstudioatlas.com/california/carmel-by-the-sea/,https://pilatesstudioatlas.com/stats/
+236,Coral Springs,FL,Florida,8,https://pilatesstudioatlas.com/florida/coral-springs/,https://pilatesstudioatlas.com/stats/
+237,Danville,CA,California,8,https://pilatesstudioatlas.com/california/danville/,https://pilatesstudioatlas.com/stats/
+238,Davie,FL,Florida,8,https://pilatesstudioatlas.com/florida/davie/,https://pilatesstudioatlas.com/stats/
+239,Decatur,GA,Georgia,8,https://pilatesstudioatlas.com/georgia/decatur/,https://pilatesstudioatlas.com/stats/
+240,Doral,FL,Florida,8,https://pilatesstudioatlas.com/florida/doral/,https://pilatesstudioatlas.com/stats/
+241,Edina,MN,Minnesota,8,https://pilatesstudioatlas.com/minnesota/edina/,https://pilatesstudioatlas.com/stats/
+242,Edmond,OK,Oklahoma,8,https://pilatesstudioatlas.com/oklahoma/edmond/,https://pilatesstudioatlas.com/stats/
+243,Elk Grove,CA,California,8,https://pilatesstudioatlas.com/california/elk-grove/,https://pilatesstudioatlas.com/stats/
+244,Encino,CA,California,8,https://pilatesstudioatlas.com/california/encino/,https://pilatesstudioatlas.com/stats/
+245,Fishers,IN,Indiana,8,https://pilatesstudioatlas.com/indiana/fishers/,https://pilatesstudioatlas.com/stats/
+246,Flower Mound,TX,Texas,8,https://pilatesstudioatlas.com/texas/flower-mound/,https://pilatesstudioatlas.com/stats/
+247,Folsom,CA,California,8,https://pilatesstudioatlas.com/california/folsom/,https://pilatesstudioatlas.com/stats/
+248,Fort Mill,SC,South Carolina,8,https://pilatesstudioatlas.com/south-carolina/fort-mill/,https://pilatesstudioatlas.com/stats/
+249,Henrico,VA,Virginia,8,https://pilatesstudioatlas.com/virginia/henrico/,https://pilatesstudioatlas.com/stats/
+250,Hollywood,FL,Florida,8,https://pilatesstudioatlas.com/florida/hollywood/,https://pilatesstudioatlas.com/stats/

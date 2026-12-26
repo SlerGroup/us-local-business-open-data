@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1630,39431263,4.13,76.3,1.0,https://carpetcleaningatlas.com/stats/
+TX,Texas,805,31290831,2.57,74.7,1.9,https://carpetcleaningatlas.com/stats/
+FL,Florida,669,23372215,2.86,69.5,2.2,https://carpetcleaningatlas.com/stats/
+NY,New York,433,19867248,2.18,79.7,1.4,https://carpetcleaningatlas.com/stats/
+NC,North Carolina,356,11046024,3.22,72.8,1.1,https://carpetcleaningatlas.com/stats/
+IL,Illinois,354,12710158,2.79,73.4,2.0,https://carpetcleaningatlas.com/stats/
+OH,Ohio,333,11883304,2.8,73.0,0.9,https://carpetcleaningatlas.com/stats/
+MA,Massachusetts,326,7136171,4.57,73.0,1.8,https://carpetcleaningatlas.com/stats/
+CO,Colorado,291,5957493,4.88,76.3,1.0,https://carpetcleaningatlas.com/stats/
+GA,Georgia,284,11180878,2.54,73.9,1.4,https://carpetcleaningatlas.com/stats/
+AZ,Arizona,275,7582384,3.63,73.1,4.0,https://carpetcleaningatlas.com/stats/
+MI,Michigan,273,10140459,2.69,75.1,0.7,https://carpetcleaningatlas.com/stats/
+VA,Virginia,273,8811195,3.1,81.7,2.6,https://carpetcleaningatlas.com/stats/
+PA,Pennsylvania,251,13078751,1.92,75.7,3.6,https://carpetcleaningatlas.com/stats/
+WA,Washington,238,7958180,2.99,73.9,2.9,https://carpetcleaningatlas.com/stats/
+IN,Indiana,199,6924275,2.87,74.4,1.5,https://carpetcleaningatlas.com/stats/
+TN,Tennessee,199,7227750,2.75,78.4,3.5,https://carpetcleaningatlas.com/stats/
+NJ,New Jersey,177,9500851,1.86,78.0,1.1,https://carpetcleaningatlas.com/stats/
+WI,Wisconsin,174,5960975,2.92,71.8,2.9,https://carpetcleaningatlas.com/stats/
+MO,Missouri,168,6245466,2.69,72.6,3.0,https://carpetcleaningatlas.com/stats/
+AL,Alabama,165,5157699,3.2,78.2,3.0,https://carpetcleaningatlas.com/stats/
+MD,Maryland,162,6263220,2.59,74.7,0.6,https://carpetcleaningatlas.com/stats/
+OR,Oregon,160,4272371,3.74,69.4,0.0,https://carpetcleaningatlas.com/stats/
+MN,Minnesota,151,5793151,2.61,76.8,0.0,https://carpetcleaningatlas.com/stats/
+UT,Utah,148,3503613,4.22,79.1,1.4,https://carpetcleaningatlas.com/stats/
+SC,South Carolina,143,5478831,2.61,72.7,0.7,https://carpetcleaningatlas.com/stats/
+NV,Nevada,140,3267467,4.28,72.1,0.7,https://carpetcleaningatlas.com/stats/
+ID,Idaho,105,2001619,5.25,81.0,2.9,https://carpetcleaningatlas.com/stats/
+OK,Oklahoma,101,4095393,2.47,70.3,5.0,https://carpetcleaningatlas.com/stats/
+KS,Kansas,85,2970606,2.86,69.4,0.0,https://carpetcleaningatlas.com/stats/
+KY,Kentucky,85,4588372,1.85,77.6,1.2,https://carpetcleaningatlas.com/stats/
+CT,Connecticut,82,3675069,2.23,82.9,3.7,https://carpetcleaningatlas.com/stats/
+IA,Iowa,80,3241488,2.47,81.2,1.2,https://carpetcleaningatlas.com/stats/
+LA,Louisiana,65,4597740,1.41,70.8,0.0,https://carpetcleaningatlas.com/stats/
+NE,Nebraska,60,2005465,2.99,83.3,1.7,https://carpetcleaningatlas.com/stats/
+NM,New Mexico,57,2130256,2.68,73.7,1.8,https://carpetcleaningatlas.com/stats/
+AR,Arkansas,52,3088354,1.68,82.7,0.0,https://carpetcleaningatlas.com/stats/
+MS,Mississippi,52,2943045,1.77,63.5,3.8,https://carpetcleaningatlas.com/stats/
+MT,Montana,42,1137233,3.69,66.7,4.8,https://carpetcleaningatlas.com/stats/
+ND,North Dakota,40,796568,5.02,80.0,0.0,https://carpetcleaningatlas.com/stats/
+NH,New Hampshire,39,1409032,2.77,66.7,0.0,https://carpetcleaningatlas.com/stats/
+HI,Hawaii,35,1446146,2.42,74.3,0.0,https://carpetcleaningatlas.com/stats/
+ME,Maine,33,1405012,2.35,72.7,0.0,https://carpetcleaningatlas.com/stats/
+WY,Wyoming,29,587618,4.94,69.0,3.4,https://carpetcleaningatlas.com/stats/
+DC,District of Columbia,27,702250,3.84,85.2,0.0,https://carpetcleaningatlas.com/stats/
+DE,Delaware,26,1051917,2.47,73.1,0.0,https://carpetcleaningatlas.com/stats/
+SD,South Dakota,26,924669,2.81,65.4,3.8,https://carpetcleaningatlas.com/stats/
+AK,Alaska,23,740133,3.11,82.6,8.7,https://carpetcleaningatlas.com/stats/
+RI,Rhode Island,23,1112308,2.07,73.9,0.0,https://carpetcleaningatlas.com/stats/
+WV,West Virginia,20,1769979,1.13,60.0,0.0,https://carpetcleaningatlas.com/stats/
+VT,Vermont,18,648493,2.78,83.3,5.6,https://carpetcleaningatlas.com/stats/

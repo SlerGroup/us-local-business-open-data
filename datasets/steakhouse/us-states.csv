@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,1431,31290831,4.57,78.6,3.4,https://steakhouseatlas.com/stats/
+FL,Florida,1207,23372215,5.16,81.8,3.5,https://steakhouseatlas.com/stats/
+CA,California,1202,39431263,3.05,79.3,3.6,https://steakhouseatlas.com/stats/
+NY,New York,802,19867248,4.04,74.8,1.4,https://steakhouseatlas.com/stats/
+IL,Illinois,538,12710158,4.23,81.4,2.0,https://steakhouseatlas.com/stats/
+PA,Pennsylvania,538,13078751,4.11,77.7,4.8,https://steakhouseatlas.com/stats/
+GA,Georgia,529,11180878,4.73,79.4,3.4,https://steakhouseatlas.com/stats/
+OH,Ohio,515,11883304,4.33,83.3,3.5,https://steakhouseatlas.com/stats/
+NC,North Carolina,507,11046024,4.59,82.1,2.8,https://steakhouseatlas.com/stats/
+MI,Michigan,404,10140459,3.98,81.4,0.2,https://steakhouseatlas.com/stats/
+TN,Tennessee,404,7227750,5.59,76.2,3.7,https://steakhouseatlas.com/stats/
+NJ,New Jersey,383,9500851,4.03,78.1,0.8,https://steakhouseatlas.com/stats/
+VA,Virginia,363,8811195,4.12,84.3,4.7,https://steakhouseatlas.com/stats/
+IN,Indiana,321,6924275,4.64,82.2,3.1,https://steakhouseatlas.com/stats/
+CO,Colorado,320,5957493,5.37,79.1,0.9,https://steakhouseatlas.com/stats/
+WI,Wisconsin,320,5960975,5.37,76.2,2.2,https://steakhouseatlas.com/stats/
+MO,Missouri,315,6245466,5.04,77.1,2.5,https://steakhouseatlas.com/stats/
+AZ,Arizona,310,7582384,4.09,78.7,3.5,https://steakhouseatlas.com/stats/
+AL,Alabama,251,5157699,4.87,75.7,1.6,https://steakhouseatlas.com/stats/
+SC,South Carolina,247,5478831,4.51,83.8,4.5,https://steakhouseatlas.com/stats/
+OK,Oklahoma,233,4095393,5.69,74.7,0.9,https://steakhouseatlas.com/stats/
+KY,Kentucky,231,4588372,5.03,73.2,1.7,https://steakhouseatlas.com/stats/
+MA,Massachusetts,223,7136171,3.12,79.8,1.3,https://steakhouseatlas.com/stats/
+NV,Nevada,223,3267467,6.82,83.9,1.3,https://steakhouseatlas.com/stats/
+WA,Washington,223,7958180,2.8,79.8,3.1,https://steakhouseatlas.com/stats/
+MS,Mississippi,220,2943045,7.48,65.5,3.2,https://steakhouseatlas.com/stats/
+MD,Maryland,202,6263220,3.23,81.7,3.0,https://steakhouseatlas.com/stats/
+LA,Louisiana,193,4597740,4.2,81.9,4.1,https://steakhouseatlas.com/stats/
+AR,Arkansas,186,3088354,6.02,77.4,5.9,https://steakhouseatlas.com/stats/
+MN,Minnesota,184,5793151,3.18,70.7,2.7,https://steakhouseatlas.com/stats/
+IA,Iowa,183,3241488,5.65,68.3,1.6,https://steakhouseatlas.com/stats/
+NE,Nebraska,149,2005465,7.43,65.8,1.3,https://steakhouseatlas.com/stats/
+KS,Kansas,143,2970606,4.81,65.7,0.7,https://steakhouseatlas.com/stats/
+OR,Oregon,137,4272371,3.21,75.9,1.5,https://steakhouseatlas.com/stats/
+UT,Utah,135,3503613,3.85,77.8,0.7,https://steakhouseatlas.com/stats/
+CT,Connecticut,133,3675069,3.62,78.2,1.5,https://steakhouseatlas.com/stats/
+MT,Montana,130,1137233,11.43,73.8,3.8,https://steakhouseatlas.com/stats/
+ID,Idaho,105,2001619,5.25,86.7,6.7,https://steakhouseatlas.com/stats/
+NM,New Mexico,98,2130256,4.6,71.4,7.1,https://steakhouseatlas.com/stats/
+SD,South Dakota,97,924669,10.49,59.8,3.1,https://steakhouseatlas.com/stats/
+WV,West Virginia,92,1769979,5.2,76.1,3.3,https://steakhouseatlas.com/stats/
+HI,Hawaii,80,1446146,5.53,67.5,1.2,https://steakhouseatlas.com/stats/
+WY,Wyoming,72,587618,12.25,69.4,1.4,https://steakhouseatlas.com/stats/
+ND,North Dakota,59,796568,7.41,62.7,0.0,https://steakhouseatlas.com/stats/
+NH,New Hampshire,48,1409032,3.41,79.2,0.0,https://steakhouseatlas.com/stats/
+DC,District of Columbia,45,702250,6.41,75.6,8.9,https://steakhouseatlas.com/stats/
+DE,Delaware,44,1051917,4.18,81.8,11.4,https://steakhouseatlas.com/stats/
+RI,Rhode Island,35,1112308,3.15,82.9,0.0,https://steakhouseatlas.com/stats/
+ME,Maine,32,1405012,2.28,81.2,6.2,https://steakhouseatlas.com/stats/
+AK,Alaska,28,740133,3.78,75.0,10.7,https://steakhouseatlas.com/stats/
+VT,Vermont,24,648493,3.7,75.0,0.0,https://steakhouseatlas.com/stats/

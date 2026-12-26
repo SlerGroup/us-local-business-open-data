@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,290,https://indianrestaurantatlas.com/new-york/new-york/,https://indianrestaurantatlas.com/stats/
+2,Chicago,IL,Illinois,118,https://indianrestaurantatlas.com/illinois/chicago/,https://indianrestaurantatlas.com/stats/
+3,Houston,TX,Texas,110,https://indianrestaurantatlas.com/texas/houston/,https://indianrestaurantatlas.com/stats/
+4,Los Angeles,CA,California,92,https://indianrestaurantatlas.com/california/los-angeles/,https://indianrestaurantatlas.com/stats/
+5,San Francisco,CA,California,90,https://indianrestaurantatlas.com/california/san-francisco/,https://indianrestaurantatlas.com/stats/
+6,Sunnyvale,CA,California,79,https://indianrestaurantatlas.com/california/sunnyvale/,https://indianrestaurantatlas.com/stats/
+7,Brooklyn,NY,New York,76,https://indianrestaurantatlas.com/new-york/brooklyn/,https://indianrestaurantatlas.com/stats/
+8,Irving,TX,Texas,74,https://indianrestaurantatlas.com/texas/irving/,https://indianrestaurantatlas.com/stats/
+9,Seattle,WA,Washington,74,https://indianrestaurantatlas.com/washington/seattle/,https://indianrestaurantatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,72,https://indianrestaurantatlas.com/pennsylvania/philadelphia/,https://indianrestaurantatlas.com/stats/
+11,San Jose,CA,California,71,https://indianrestaurantatlas.com/california/san-jose/,https://indianrestaurantatlas.com/stats/
+12,Austin,TX,Texas,70,https://indianrestaurantatlas.com/texas/austin/,https://indianrestaurantatlas.com/stats/
+13,San Diego,CA,California,68,https://indianrestaurantatlas.com/california/san-diego/,https://indianrestaurantatlas.com/stats/
+14,Jersey City,NJ,New Jersey,66,https://indianrestaurantatlas.com/new-jersey/jersey-city/,https://indianrestaurantatlas.com/stats/
+15,Washington,DC,District of Columbia,64,https://indianrestaurantatlas.com/district-of-columbia/washington/,https://indianrestaurantatlas.com/stats/
+16,Fremont,CA,California,61,https://indianrestaurantatlas.com/california/fremont/,https://indianrestaurantatlas.com/stats/
+17,Plano,TX,Texas,58,https://indianrestaurantatlas.com/texas/plano/,https://indianrestaurantatlas.com/stats/
+18,Orlando,FL,Florida,53,https://indianrestaurantatlas.com/florida/orlando/,https://indianrestaurantatlas.com/stats/
+19,Columbus,OH,Ohio,48,https://indianrestaurantatlas.com/ohio/columbus/,https://indianrestaurantatlas.com/stats/
+20,Las Vegas,NV,Nevada,48,https://indianrestaurantatlas.com/nevada/las-vegas/,https://indianrestaurantatlas.com/stats/
+21,Charlotte,NC,North Carolina,46,https://indianrestaurantatlas.com/north-carolina/charlotte/,https://indianrestaurantatlas.com/stats/
+22,Indianapolis,IN,Indiana,44,https://indianrestaurantatlas.com/indiana/indianapolis/,https://indianrestaurantatlas.com/stats/
+23,Frisco,TX,Texas,42,https://indianrestaurantatlas.com/texas/frisco/,https://indianrestaurantatlas.com/stats/
+24,Portland,OR,Oregon,42,https://indianrestaurantatlas.com/oregon/portland/,https://indianrestaurantatlas.com/stats/
+25,Atlanta,GA,Georgia,41,https://indianrestaurantatlas.com/georgia/atlanta/,https://indianrestaurantatlas.com/stats/
+26,Edison,NJ,New Jersey,40,https://indianrestaurantatlas.com/new-jersey/edison/,https://indianrestaurantatlas.com/stats/
+27,Sacramento,CA,California,40,https://indianrestaurantatlas.com/california/sacramento/,https://indianrestaurantatlas.com/stats/
+28,Tampa,FL,Florida,40,https://indianrestaurantatlas.com/florida/tampa/,https://indianrestaurantatlas.com/stats/
+29,Pittsburgh,PA,Pennsylvania,39,https://indianrestaurantatlas.com/pennsylvania/pittsburgh/,https://indianrestaurantatlas.com/stats/
+30,San Antonio,TX,Texas,38,https://indianrestaurantatlas.com/texas/san-antonio/,https://indianrestaurantatlas.com/stats/
+31,Cincinnati,OH,Ohio,36,https://indianrestaurantatlas.com/ohio/cincinnati/,https://indianrestaurantatlas.com/stats/
+32,Iselin,NJ,New Jersey,36,https://indianrestaurantatlas.com/new-jersey/iselin/,https://indianrestaurantatlas.com/stats/
+33,Milpitas,CA,California,35,https://indianrestaurantatlas.com/california/milpitas/,https://indianrestaurantatlas.com/stats/
+34,Fresno,CA,California,33,https://indianrestaurantatlas.com/california/fresno/,https://indianrestaurantatlas.com/stats/
+35,Bellevue,WA,Washington,32,https://indianrestaurantatlas.com/washington/bellevue/,https://indianrestaurantatlas.com/stats/
+36,Miami,FL,Florida,32,https://indianrestaurantatlas.com/florida/miami/,https://indianrestaurantatlas.com/stats/
+37,Phoenix,AZ,Arizona,32,https://indianrestaurantatlas.com/arizona/phoenix/,https://indianrestaurantatlas.com/stats/
+38,Santa Clara,CA,California,32,https://indianrestaurantatlas.com/california/santa-clara/,https://indianrestaurantatlas.com/stats/
+39,Alpharetta,GA,Georgia,30,https://indianrestaurantatlas.com/georgia/alpharetta/,https://indianrestaurantatlas.com/stats/
+40,Baltimore,MD,Maryland,30,https://indianrestaurantatlas.com/maryland/baltimore/,https://indianrestaurantatlas.com/stats/
+41,Hicksville,NY,New York,30,https://indianrestaurantatlas.com/new-york/hicksville/,https://indianrestaurantatlas.com/stats/
+42,Naperville,IL,Illinois,30,https://indianrestaurantatlas.com/illinois/naperville/,https://indianrestaurantatlas.com/stats/
+43,Berkeley,CA,California,28,https://indianrestaurantatlas.com/california/berkeley/,https://indianrestaurantatlas.com/stats/
+44,Raleigh,NC,North Carolina,28,https://indianrestaurantatlas.com/north-carolina/raleigh/,https://indianrestaurantatlas.com/stats/
+45,Cary,NC,North Carolina,27,https://indianrestaurantatlas.com/north-carolina/cary/,https://indianrestaurantatlas.com/stats/
+46,Dallas,TX,Texas,27,https://indianrestaurantatlas.com/texas/dallas/,https://indianrestaurantatlas.com/stats/
+47,Bakersfield,CA,California,26,https://indianrestaurantatlas.com/california/bakersfield/,https://indianrestaurantatlas.com/stats/
+48,Denver,CO,Colorado,26,https://indianrestaurantatlas.com/colorado/denver/,https://indianrestaurantatlas.com/stats/
+49,Herndon,VA,Virginia,26,https://indianrestaurantatlas.com/virginia/herndon/,https://indianrestaurantatlas.com/stats/
+50,Artesia,CA,California,25,https://indianrestaurantatlas.com/california/artesia/,https://indianrestaurantatlas.com/stats/
+51,Minneapolis,MN,Minnesota,25,https://indianrestaurantatlas.com/minnesota/minneapolis/,https://indianrestaurantatlas.com/stats/
+52,Nashville,TN,Tennessee,25,https://indianrestaurantatlas.com/tennessee/nashville/,https://indianrestaurantatlas.com/stats/
+53,Oakland,CA,California,24,https://indianrestaurantatlas.com/california/oakland/,https://indianrestaurantatlas.com/stats/
+54,Boston,MA,Massachusetts,23,https://indianrestaurantatlas.com/massachusetts/boston/,https://indianrestaurantatlas.com/stats/
+55,Louisville,KY,Kentucky,23,https://indianrestaurantatlas.com/kentucky/louisville/,https://indianrestaurantatlas.com/stats/
+56,Buffalo,NY,New York,22,https://indianrestaurantatlas.com/new-york/buffalo/,https://indianrestaurantatlas.com/stats/
+57,Omaha,NE,Nebraska,22,https://indianrestaurantatlas.com/nebraska/omaha/,https://indianrestaurantatlas.com/stats/
+58,Richardson,TX,Texas,22,https://indianrestaurantatlas.com/texas/richardson/,https://indianrestaurantatlas.com/stats/
+59,Cambridge,MA,Massachusetts,21,https://indianrestaurantatlas.com/massachusetts/cambridge/,https://indianrestaurantatlas.com/stats/
+60,Chandler,AZ,Arizona,21,https://indianrestaurantatlas.com/arizona/chandler/,https://indianrestaurantatlas.com/stats/
+61,Schaumburg,IL,Illinois,21,https://indianrestaurantatlas.com/illinois/schaumburg/,https://indianrestaurantatlas.com/stats/
+62,Decatur,GA,Georgia,20,https://indianrestaurantatlas.com/georgia/decatur/,https://indianrestaurantatlas.com/stats/
+63,Gaithersburg,MD,Maryland,20,https://indianrestaurantatlas.com/maryland/gaithersburg/,https://indianrestaurantatlas.com/stats/
+64,Overland Park,KS,Kansas,20,https://indianrestaurantatlas.com/kansas/overland-park/,https://indianrestaurantatlas.com/stats/
+65,Pleasanton,CA,California,20,https://indianrestaurantatlas.com/california/pleasanton/,https://indianrestaurantatlas.com/stats/
+66,Salt Lake City,UT,Utah,20,https://indianrestaurantatlas.com/utah/salt-lake-city/,https://indianrestaurantatlas.com/stats/
+67,Sugar Land,TX,Texas,20,https://indianrestaurantatlas.com/texas/sugar-land/,https://indianrestaurantatlas.com/stats/
+68,Durham,NC,North Carolina,19,https://indianrestaurantatlas.com/north-carolina/durham/,https://indianrestaurantatlas.com/stats/
+69,Mountain View,CA,California,19,https://indianrestaurantatlas.com/california/mountain-view/,https://indianrestaurantatlas.com/stats/
+70,Redmond,WA,Washington,19,https://indianrestaurantatlas.com/washington/redmond/,https://indianrestaurantatlas.com/stats/
+71,Cleveland,OH,Ohio,18,https://indianrestaurantatlas.com/ohio/cleveland/,https://indianrestaurantatlas.com/stats/
+72,Colorado Springs,CO,Colorado,18,https://indianrestaurantatlas.com/colorado/colorado-springs/,https://indianrestaurantatlas.com/stats/
+73,Niagara Falls,NY,New York,18,https://indianrestaurantatlas.com/new-york/niagara-falls/,https://indianrestaurantatlas.com/stats/
+74,Ashburn,VA,Virginia,17,https://indianrestaurantatlas.com/virginia/ashburn/,https://indianrestaurantatlas.com/stats/
+75,Farmington Hills,MI,Michigan,17,https://indianrestaurantatlas.com/michigan/farmington-hills/,https://indianrestaurantatlas.com/stats/
+76,Kent,WA,Washington,17,https://indianrestaurantatlas.com/washington/kent/,https://indianrestaurantatlas.com/stats/
+77,Milwaukee,WI,Wisconsin,17,https://indianrestaurantatlas.com/wisconsin/milwaukee/,https://indianrestaurantatlas.com/stats/
+78,Tempe,AZ,Arizona,17,https://indianrestaurantatlas.com/arizona/tempe/,https://indianrestaurantatlas.com/stats/
+79,Arlington,TX,Texas,16,https://indianrestaurantatlas.com/texas/arlington/,https://indianrestaurantatlas.com/stats/
+80,Arlington,VA,Virginia,16,https://indianrestaurantatlas.com/virginia/arlington/,https://indianrestaurantatlas.com/stats/
+81,Cedar Park,TX,Texas,16,https://indianrestaurantatlas.com/texas/cedar-park/,https://indianrestaurantatlas.com/stats/
+82,Chantilly,VA,Virginia,16,https://indianrestaurantatlas.com/virginia/chantilly/,https://indianrestaurantatlas.com/stats/
+83,Dublin,CA,California,16,https://indianrestaurantatlas.com/california/dublin/,https://indianrestaurantatlas.com/stats/
+84,Jamaica,NY,New York,16,https://indianrestaurantatlas.com/new-york/jamaica/,https://indianrestaurantatlas.com/stats/
+85,Katy,TX,Texas,16,https://indianrestaurantatlas.com/texas/katy/,https://indianrestaurantatlas.com/stats/
+86,McKinney,TX,Texas,16,https://indianrestaurantatlas.com/texas/mckinney/,https://indianrestaurantatlas.com/stats/
+87,Morrisville,NC,North Carolina,16,https://indianrestaurantatlas.com/north-carolina/morrisville/,https://indianrestaurantatlas.com/stats/
+88,Oklahoma City,OK,Oklahoma,16,https://indianrestaurantatlas.com/oklahoma/oklahoma-city/,https://indianrestaurantatlas.com/stats/
+89,Round Rock,TX,Texas,16,https://indianrestaurantatlas.com/texas/round-rock/,https://indianrestaurantatlas.com/stats/
+90,Alexandria,VA,Virginia,15,https://indianrestaurantatlas.com/virginia/alexandria/,https://indianrestaurantatlas.com/stats/
+91,Beaverton,OR,Oregon,15,https://indianrestaurantatlas.com/oregon/beaverton/,https://indianrestaurantatlas.com/stats/
+92,Henrico,VA,Virginia,15,https://indianrestaurantatlas.com/virginia/henrico/,https://indianrestaurantatlas.com/stats/
+93,Irvine,CA,California,15,https://indianrestaurantatlas.com/california/irvine/,https://indianrestaurantatlas.com/stats/
+94,Jackson Heights,NY,New York,15,https://indianrestaurantatlas.com/new-york/jackson-heights/,https://indianrestaurantatlas.com/stats/
+95,Jacksonville,FL,Florida,15,https://indianrestaurantatlas.com/florida/jacksonville/,https://indianrestaurantatlas.com/stats/
+96,Madison,WI,Wisconsin,15,https://indianrestaurantatlas.com/wisconsin/madison/,https://indianrestaurantatlas.com/stats/
+97,Richmond,VA,Virginia,15,https://indianrestaurantatlas.com/virginia/richmond/,https://indianrestaurantatlas.com/stats/
+98,Scottsdale,AZ,Arizona,15,https://indianrestaurantatlas.com/arizona/scottsdale/,https://indianrestaurantatlas.com/stats/
+99,Sterling,VA,Virginia,15,https://indianrestaurantatlas.com/virginia/sterling/,https://indianrestaurantatlas.com/stats/
+100,Tucson,AZ,Arizona,15,https://indianrestaurantatlas.com/arizona/tucson/,https://indianrestaurantatlas.com/stats/
+101,Carrollton,TX,Texas,14,https://indianrestaurantatlas.com/texas/carrollton/,https://indianrestaurantatlas.com/stats/
+102,Frederick,MD,Maryland,14,https://indianrestaurantatlas.com/maryland/frederick/,https://indianrestaurantatlas.com/stats/
+103,Hayward,CA,California,14,https://indianrestaurantatlas.com/california/hayward/,https://indianrestaurantatlas.com/stats/
+104,Memphis,TN,Tennessee,14,https://indianrestaurantatlas.com/tennessee/memphis/,https://indianrestaurantatlas.com/stats/
+105,Newark,CA,California,14,https://indianrestaurantatlas.com/california/newark/,https://indianrestaurantatlas.com/stats/
+106,Norcross,GA,Georgia,14,https://indianrestaurantatlas.com/georgia/norcross/,https://indianrestaurantatlas.com/stats/
+107,Pasadena,CA,California,14,https://indianrestaurantatlas.com/california/pasadena/,https://indianrestaurantatlas.com/stats/
+108,Piscataway,NJ,New Jersey,14,https://indianrestaurantatlas.com/new-jersey/piscataway/,https://indianrestaurantatlas.com/stats/
+109,Rochester,NY,New York,14,https://indianrestaurantatlas.com/new-york/rochester/,https://indianrestaurantatlas.com/stats/
+110,Somerset,NJ,New Jersey,14,https://indianrestaurantatlas.com/new-jersey/somerset/,https://indianrestaurantatlas.com/stats/
+111,Suwanee,GA,Georgia,14,https://indianrestaurantatlas.com/georgia/suwanee/,https://indianrestaurantatlas.com/stats/
+112,Fort Worth,TX,Texas,13,https://indianrestaurantatlas.com/texas/fort-worth/,https://indianrestaurantatlas.com/stats/
+113,Grand Rapids,MI,Michigan,13,https://indianrestaurantatlas.com/michigan/grand-rapids/,https://indianrestaurantatlas.com/stats/
+114,Issaquah,WA,Washington,13,https://indianrestaurantatlas.com/washington/issaquah/,https://indianrestaurantatlas.com/stats/
+115,Kansas City,MO,Missouri,13,https://indianrestaurantatlas.com/missouri/kansas-city/,https://indianrestaurantatlas.com/stats/
+116,San Ramon,CA,California,13,https://indianrestaurantatlas.com/california/san-ramon/,https://indianrestaurantatlas.com/stats/
+117,St Louis,MO,Missouri,13,https://indianrestaurantatlas.com/missouri/st-louis/,https://indianrestaurantatlas.com/stats/
+118,Tracy,CA,California,13,https://indianrestaurantatlas.com/california/tracy/,https://indianrestaurantatlas.com/stats/
+119,Troy,MI,Michigan,13,https://indianrestaurantatlas.com/michigan/troy/,https://indianrestaurantatlas.com/stats/
+120,Asheville,NC,North Carolina,12,https://indianrestaurantatlas.com/north-carolina/asheville/,https://indianrestaurantatlas.com/stats/
+121,Bronx,NY,New York,12,https://indianrestaurantatlas.com/new-york/bronx/,https://indianrestaurantatlas.com/stats/
+122,Fairfax,VA,Virginia,12,https://indianrestaurantatlas.com/virginia/fairfax/,https://indianrestaurantatlas.com/stats/
+123,Franklin Park,NJ,New Jersey,12,https://indianrestaurantatlas.com/new-jersey/franklin-park/,https://indianrestaurantatlas.com/stats/
+124,Greenville,SC,South Carolina,12,https://indianrestaurantatlas.com/south-carolina/greenville/,https://indianrestaurantatlas.com/stats/
+125,Harrisburg,PA,Pennsylvania,12,https://indianrestaurantatlas.com/pennsylvania/harrisburg/,https://indianrestaurantatlas.com/stats/
+126,Little Rock,AR,Arkansas,12,https://indianrestaurantatlas.com/arkansas/little-rock/,https://indianrestaurantatlas.com/stats/
+127,North Brunswick,NJ,New Jersey,12,https://indianrestaurantatlas.com/new-jersey/north-brunswick/,https://indianrestaurantatlas.com/stats/
+128,Rockville,MD,Maryland,12,https://indianrestaurantatlas.com/maryland/rockville/,https://indianrestaurantatlas.com/stats/
+129,Roseville,CA,California,12,https://indianrestaurantatlas.com/california/roseville/,https://indianrestaurantatlas.com/stats/
+130,Wilmington,DE,Delaware,12,https://indianrestaurantatlas.com/delaware/wilmington/,https://indianrestaurantatlas.com/stats/
+131,Yuba City,CA,California,12,https://indianrestaurantatlas.com/california/yuba-city/,https://indianrestaurantatlas.com/stats/
+132,Albuquerque,NM,New Mexico,11,https://indianrestaurantatlas.com/new-mexico/albuquerque/,https://indianrestaurantatlas.com/stats/
+133,Anaheim,CA,California,11,https://indianrestaurantatlas.com/california/anaheim/,https://indianrestaurantatlas.com/stats/
+134,Ann Arbor,MI,Michigan,11,https://indianrestaurantatlas.com/michigan/ann-arbor/,https://indianrestaurantatlas.com/stats/
+135,Boulder,CO,Colorado,11,https://indianrestaurantatlas.com/colorado/boulder/,https://indianrestaurantatlas.com/stats/
+136,Dublin,OH,Ohio,11,https://indianrestaurantatlas.com/ohio/dublin/,https://indianrestaurantatlas.com/stats/
+137,Duluth,GA,Georgia,11,https://indianrestaurantatlas.com/georgia/duluth/,https://indianrestaurantatlas.com/stats/
+138,Honolulu,HI,Hawaii,11,https://indianrestaurantatlas.com/hawaii/honolulu/,https://indianrestaurantatlas.com/stats/
+139,Johns Creek,GA,Georgia,11,https://indianrestaurantatlas.com/georgia/johns-creek/,https://indianrestaurantatlas.com/stats/
+140,Malvern,PA,Pennsylvania,11,https://indianrestaurantatlas.com/pennsylvania/malvern/,https://indianrestaurantatlas.com/stats/
+141,Mason,OH,Ohio,11,https://indianrestaurantatlas.com/ohio/mason/,https://indianrestaurantatlas.com/stats/
+142,New Haven,CT,Connecticut,11,https://indianrestaurantatlas.com/connecticut/new-haven/,https://indianrestaurantatlas.com/stats/
+143,New Orleans,LA,Louisiana,11,https://indianrestaurantatlas.com/louisiana/new-orleans/,https://indianrestaurantatlas.com/stats/
+144,Parsippany,NJ,New Jersey,11,https://indianrestaurantatlas.com/new-jersey/parsippany/,https://indianrestaurantatlas.com/stats/
+145,San Mateo,CA,California,11,https://indianrestaurantatlas.com/california/san-mateo/,https://indianrestaurantatlas.com/stats/
+146,Sandy,UT,Utah,11,https://indianrestaurantatlas.com/utah/sandy/,https://indianrestaurantatlas.com/stats/
+147,Somerville,MA,Massachusetts,11,https://indianrestaurantatlas.com/massachusetts/somerville/,https://indianrestaurantatlas.com/stats/
+148,Tallahassee,FL,Florida,11,https://indianrestaurantatlas.com/florida/tallahassee/,https://indianrestaurantatlas.com/stats/
+149,Tustin,CA,California,11,https://indianrestaurantatlas.com/california/tustin/,https://indianrestaurantatlas.com/stats/
+150,Aurora,CO,Colorado,10,https://indianrestaurantatlas.com/colorado/aurora/,https://indianrestaurantatlas.com/stats/
+151,Bethesda,MD,Maryland,10,https://indianrestaurantatlas.com/maryland/bethesda/,https://indianrestaurantatlas.com/stats/
+152,Cumming,GA,Georgia,10,https://indianrestaurantatlas.com/georgia/cumming/,https://indianrestaurantatlas.com/stats/
+153,Folsom,CA,California,10,https://indianrestaurantatlas.com/california/folsom/,https://indianrestaurantatlas.com/stats/
+154,Hillsboro,OR,Oregon,10,https://indianrestaurantatlas.com/oregon/hillsboro/,https://indianrestaurantatlas.com/stats/
+155,Kissimmee,FL,Florida,10,https://indianrestaurantatlas.com/florida/kissimmee/,https://indianrestaurantatlas.com/stats/
+156,Marietta,GA,Georgia,10,https://indianrestaurantatlas.com/georgia/marietta/,https://indianrestaurantatlas.com/stats/
+157,Palo Alto,CA,California,10,https://indianrestaurantatlas.com/california/palo-alto/,https://indianrestaurantatlas.com/stats/
+158,Pearland,TX,Texas,10,https://indianrestaurantatlas.com/texas/pearland/,https://indianrestaurantatlas.com/stats/
+159,Santa Monica,CA,California,10,https://indianrestaurantatlas.com/california/santa-monica/,https://indianrestaurantatlas.com/stats/
+160,South Richmond Hill,NY,New York,10,https://indianrestaurantatlas.com/new-york/south-richmond-hill/,https://indianrestaurantatlas.com/stats/
+161,Sunrise,FL,Florida,10,https://indianrestaurantatlas.com/florida/sunrise/,https://indianrestaurantatlas.com/stats/
+162,West Palm Beach,FL,Florida,10,https://indianrestaurantatlas.com/florida/west-palm-beach/,https://indianrestaurantatlas.com/stats/
+163,Allen,TX,Texas,9,https://indianrestaurantatlas.com/texas/allen/,https://indianrestaurantatlas.com/stats/
+164,Bloomington,IN,Indiana,9,https://indianrestaurantatlas.com/indiana/bloomington/,https://indianrestaurantatlas.com/stats/
+165,Bothell,WA,Washington,9,https://indianrestaurantatlas.com/washington/bothell/,https://indianrestaurantatlas.com/stats/
+166,Corona,CA,California,9,https://indianrestaurantatlas.com/california/corona/,https://indianrestaurantatlas.com/stats/
+167,Culver City,CA,California,9,https://indianrestaurantatlas.com/california/culver-city/,https://indianrestaurantatlas.com/stats/
+168,East Windsor,NJ,New Jersey,9,https://indianrestaurantatlas.com/new-jersey/east-windsor/,https://indianrestaurantatlas.com/stats/
+169,Gainesville,FL,Florida,9,https://indianrestaurantatlas.com/florida/gainesville/,https://indianrestaurantatlas.com/stats/
+170,Lewisville,TX,Texas,9,https://indianrestaurantatlas.com/texas/lewisville/,https://indianrestaurantatlas.com/stats/
+171,Little Elm,TX,Texas,9,https://indianrestaurantatlas.com/texas/little-elm/,https://indianrestaurantatlas.com/stats/
+172,Lone Tree,CO,Colorado,9,https://indianrestaurantatlas.com/colorado/lone-tree/,https://indianrestaurantatlas.com/stats/
+173,New Hyde Park,NY,New York,9,https://indianrestaurantatlas.com/new-york/new-hyde-park/,https://indianrestaurantatlas.com/stats/
+174,Newark,DE,Delaware,9,https://indianrestaurantatlas.com/delaware/newark/,https://indianrestaurantatlas.com/stats/
+175,Pineville,NC,North Carolina,9,https://indianrestaurantatlas.com/north-carolina/pineville/,https://indianrestaurantatlas.com/stats/
+176,Princeton,NJ,New Jersey,9,https://indianrestaurantatlas.com/new-jersey/princeton/,https://indianrestaurantatlas.com/stats/
+177,Reno,NV,Nevada,9,https://indianrestaurantatlas.com/nevada/reno/,https://indianrestaurantatlas.com/stats/
+178,Spring,TX,Texas,9,https://indianrestaurantatlas.com/texas/spring/,https://indianrestaurantatlas.com/stats/
+179,Stafford,TX,Texas,9,https://indianrestaurantatlas.com/texas/stafford/,https://indianrestaurantatlas.com/stats/
+180,Sterling Heights,MI,Michigan,9,https://indianrestaurantatlas.com/michigan/sterling-heights/,https://indianrestaurantatlas.com/stats/
+181,Stockton,CA,California,9,https://indianrestaurantatlas.com/california/stockton/,https://indianrestaurantatlas.com/stats/
+182,Syracuse,NY,New York,9,https://indianrestaurantatlas.com/new-york/syracuse/,https://indianrestaurantatlas.com/stats/
+183,Albany,NY,New York,8,https://indianrestaurantatlas.com/new-york/albany/,https://indianrestaurantatlas.com/stats/
+184,Bellingham,WA,Washington,8,https://indianrestaurantatlas.com/washington/bellingham/,https://indianrestaurantatlas.com/stats/
+185,Bloomington,IL,Illinois,8,https://indianrestaurantatlas.com/illinois/bloomington/,https://indianrestaurantatlas.com/stats/
+186,Centennial,CO,Colorado,8,https://indianrestaurantatlas.com/colorado/centennial/,https://indianrestaurantatlas.com/stats/
+187,Chapel Hill,NC,North Carolina,8,https://indianrestaurantatlas.com/north-carolina/chapel-hill/,https://indianrestaurantatlas.com/stats/
+188,Chico,CA,California,8,https://indianrestaurantatlas.com/california/chico/,https://indianrestaurantatlas.com/stats/
+189,Detroit,MI,Michigan,8,https://indianrestaurantatlas.com/michigan/detroit/,https://indianrestaurantatlas.com/stats/
+190,Erie,PA,Pennsylvania,8,https://indianrestaurantatlas.com/pennsylvania/erie/,https://indianrestaurantatlas.com/stats/
+191,Everett,WA,Washington,8,https://indianrestaurantatlas.com/washington/everett/,https://indianrestaurantatlas.com/stats/
+192,Glen Allen,VA,Virginia,8,https://indianrestaurantatlas.com/virginia/glen-allen/,https://indianrestaurantatlas.com/stats/
+193,Leander,TX,Texas,8,https://indianrestaurantatlas.com/texas/leander/,https://indianrestaurantatlas.com/stats/
+194,Lexington,KY,Kentucky,8,https://indianrestaurantatlas.com/kentucky/lexington/,https://indianrestaurantatlas.com/stats/
+195,Lincoln,NE,Nebraska,8,https://indianrestaurantatlas.com/nebraska/lincoln/,https://indianrestaurantatlas.com/stats/
+196,Lombard,IL,Illinois,8,https://indianrestaurantatlas.com/illinois/lombard/,https://indianrestaurantatlas.com/stats/
+197,Riverside,CA,California,8,https://indianrestaurantatlas.com/california/riverside/,https://indianrestaurantatlas.com/stats/
+198,Santa Ana,CA,California,8,https://indianrestaurantatlas.com/california/santa-ana/,https://indianrestaurantatlas.com/stats/
+199,Sarasota,FL,Florida,8,https://indianrestaurantatlas.com/florida/sarasota/,https://indianrestaurantatlas.com/stats/
+200,Spokane,WA,Washington,8,https://indianrestaurantatlas.com/washington/spokane/,https://indianrestaurantatlas.com/stats/
+201,Torrance,CA,California,8,https://indianrestaurantatlas.com/california/torrance/,https://indianrestaurantatlas.com/stats/
+202,Warren,MI,Michigan,8,https://indianrestaurantatlas.com/michigan/warren/,https://indianrestaurantatlas.com/stats/
+203,Wichita,KS,Kansas,8,https://indianrestaurantatlas.com/kansas/wichita/,https://indianrestaurantatlas.com/stats/
+204,Astoria,NY,New York,7,https://indianrestaurantatlas.com/new-york/astoria/,https://indianrestaurantatlas.com/stats/
+205,Aurora,IL,Illinois,7,https://indianrestaurantatlas.com/illinois/aurora/,https://indianrestaurantatlas.com/stats/
+206,Bentonville,AR,Arkansas,7,https://indianrestaurantatlas.com/arkansas/bentonville/,https://indianrestaurantatlas.com/stats/
+207,Birmingham,AL,Alabama,7,https://indianrestaurantatlas.com/alabama/birmingham/,https://indianrestaurantatlas.com/stats/
+208,Broomfield,CO,Colorado,7,https://indianrestaurantatlas.com/colorado/broomfield/,https://indianrestaurantatlas.com/stats/
+209,Burlington,VT,Vermont,7,https://indianrestaurantatlas.com/vermont/burlington/,https://indianrestaurantatlas.com/stats/
+210,Cedar Rapids,IA,Iowa,7,https://indianrestaurantatlas.com/iowa/cedar-rapids/,https://indianrestaurantatlas.com/stats/
+211,Charleston,SC,South Carolina,7,https://indianrestaurantatlas.com/south-carolina/charleston/,https://indianrestaurantatlas.com/stats/
+212,Chesterfield,MO,Missouri,7,https://indianrestaurantatlas.com/missouri/chesterfield/,https://indianrestaurantatlas.com/stats/
+213,Clearwater,FL,Florida,7,https://indianrestaurantatlas.com/florida/clearwater/,https://indianrestaurantatlas.com/stats/
+214,Columbia,MD,Maryland,7,https://indianrestaurantatlas.com/maryland/columbia/,https://indianrestaurantatlas.com/stats/
+215,Columbia,SC,South Carolina,7,https://indianrestaurantatlas.com/south-carolina/columbia/,https://indianrestaurantatlas.com/stats/
+216,Dearborn,MI,Michigan,7,https://indianrestaurantatlas.com/michigan/dearborn/,https://indianrestaurantatlas.com/stats/
+217,Exton,PA,Pennsylvania,7,https://indianrestaurantatlas.com/pennsylvania/exton/,https://indianrestaurantatlas.com/stats/
+218,Fort Lauderdale,FL,Florida,7,https://indianrestaurantatlas.com/florida/fort-lauderdale/,https://indianrestaurantatlas.com/stats/
+219,Franklin,TN,Tennessee,7,https://indianrestaurantatlas.com/tennessee/franklin/,https://indianrestaurantatlas.com/stats/
+220,Fullerton,CA,California,7,https://indianrestaurantatlas.com/california/fullerton/,https://indianrestaurantatlas.com/stats/
+221,Germantown,MD,Maryland,7,https://indianrestaurantatlas.com/maryland/germantown/,https://indianrestaurantatlas.com/stats/
+222,Greensboro,NC,North Carolina,7,https://indianrestaurantatlas.com/north-carolina/greensboro/,https://indianrestaurantatlas.com/stats/
+223,Hoboken,NJ,New Jersey,7,https://indianrestaurantatlas.com/new-jersey/hoboken/,https://indianrestaurantatlas.com/stats/
+224,Kirkland,WA,Washington,7,https://indianrestaurantatlas.com/washington/kirkland/,https://indianrestaurantatlas.com/stats/
+225,Lauderhill,FL,Florida,7,https://indianrestaurantatlas.com/florida/lauderhill/,https://indianrestaurantatlas.com/stats/
+226,Littleton,CO,Colorado,7,https://indianrestaurantatlas.com/colorado/littleton/,https://indianrestaurantatlas.com/stats/
+227,Long Island City,NY,New York,7,https://indianrestaurantatlas.com/new-york/long-island-city/,https://indianrestaurantatlas.com/stats/
+228,Manchester,NH,New Hampshire,7,https://indianrestaurantatlas.com/new-hampshire/manchester/,https://indianrestaurantatlas.com/stats/
+229,Mechanicsburg,PA,Pennsylvania,7,https://indianrestaurantatlas.com/pennsylvania/mechanicsburg/,https://indianrestaurantatlas.com/stats/
+230,Montclair,NJ,New Jersey,7,https://indianrestaurantatlas.com/new-jersey/montclair/,https://indianrestaurantatlas.com/stats/
+231,Murfreesboro,TN,Tennessee,7,https://indianrestaurantatlas.com/tennessee/murfreesboro/,https://indianrestaurantatlas.com/stats/
+232,Nashua,NH,New Hampshire,7,https://indianrestaurantatlas.com/new-hampshire/nashua/,https://indianrestaurantatlas.com/stats/
+233,North Hollywood,CA,California,7,https://indianrestaurantatlas.com/california/north-hollywood/,https://indianrestaurantatlas.com/stats/
+234,Pensacola,FL,Florida,7,https://indianrestaurantatlas.com/florida/pensacola/,https://indianrestaurantatlas.com/stats/
+235,Providence,RI,Rhode Island,7,https://indianrestaurantatlas.com/rhode-island/providence/,https://indianrestaurantatlas.com/stats/
+236,Saint Louis,MO,Missouri,7,https://indianrestaurantatlas.com/missouri/saint-louis/,https://indianrestaurantatlas.com/stats/
+237,Salem,OR,Oregon,7,https://indianrestaurantatlas.com/oregon/salem/,https://indianrestaurantatlas.com/stats/
+238,St Petersburg,FL,Florida,7,https://indianrestaurantatlas.com/florida/st-petersburg/,https://indianrestaurantatlas.com/stats/
+239,Union City,CA,California,7,https://indianrestaurantatlas.com/california/union-city/,https://indianrestaurantatlas.com/stats/
+240,Vancouver,WA,Washington,7,https://indianrestaurantatlas.com/washington/vancouver/,https://indianrestaurantatlas.com/stats/
+241,Virginia Beach,VA,Virginia,7,https://indianrestaurantatlas.com/virginia/virginia-beach/,https://indianrestaurantatlas.com/stats/
+242,Walnut Creek,CA,California,7,https://indianrestaurantatlas.com/california/walnut-creek/,https://indianrestaurantatlas.com/stats/
+243,Winston-Salem,NC,North Carolina,7,https://indianrestaurantatlas.com/north-carolina/winston-salem/,https://indianrestaurantatlas.com/stats/
+244,Anchorage,AK,Alaska,6,https://indianrestaurantatlas.com/alaska/anchorage/,https://indianrestaurantatlas.com/stats/
+245,Auburn,AL,Alabama,6,https://indianrestaurantatlas.com/alabama/auburn/,https://indianrestaurantatlas.com/stats/
+246,Ballwin,MO,Missouri,6,https://indianrestaurantatlas.com/missouri/ballwin/,https://indianrestaurantatlas.com/stats/
+247,Bellerose,NY,New York,6,https://indianrestaurantatlas.com/new-york/bellerose/,https://indianrestaurantatlas.com/stats/
+248,Boca Raton,FL,Florida,6,https://indianrestaurantatlas.com/florida/boca-raton/,https://indianrestaurantatlas.com/stats/
+249,Buffalo Grove,IL,Illinois,6,https://indianrestaurantatlas.com/illinois/buffalo-grove/,https://indianrestaurantatlas.com/stats/
+250,Canton,MI,Michigan,6,https://indianrestaurantatlas.com/michigan/canton/,https://indianrestaurantatlas.com/stats/

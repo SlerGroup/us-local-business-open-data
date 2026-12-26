@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,902,https://localbutcheratlas.com/new-york/new-york/,https://localbutcheratlas.com/stats/
+2,Los Angeles,CA,California,394,https://localbutcheratlas.com/california/los-angeles/,https://localbutcheratlas.com/stats/
+3,Brooklyn,NY,New York,367,https://localbutcheratlas.com/new-york/brooklyn/,https://localbutcheratlas.com/stats/
+4,Houston,TX,Texas,362,https://localbutcheratlas.com/texas/houston/,https://localbutcheratlas.com/stats/
+5,Chicago,IL,Illinois,339,https://localbutcheratlas.com/illinois/chicago/,https://localbutcheratlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,242,https://localbutcheratlas.com/pennsylvania/philadelphia/,https://localbutcheratlas.com/stats/
+7,Bronx,NY,New York,216,https://localbutcheratlas.com/new-york/bronx/,https://localbutcheratlas.com/stats/
+8,San Francisco,CA,California,182,https://localbutcheratlas.com/california/san-francisco/,https://localbutcheratlas.com/stats/
+9,Miami,FL,Florida,154,https://localbutcheratlas.com/florida/miami/,https://localbutcheratlas.com/stats/
+10,Phoenix,AZ,Arizona,141,https://localbutcheratlas.com/arizona/phoenix/,https://localbutcheratlas.com/stats/
+11,San Antonio,TX,Texas,137,https://localbutcheratlas.com/texas/san-antonio/,https://localbutcheratlas.com/stats/
+12,Denver,CO,Colorado,126,https://localbutcheratlas.com/colorado/denver/,https://localbutcheratlas.com/stats/
+13,Seattle,WA,Washington,123,https://localbutcheratlas.com/washington/seattle/,https://localbutcheratlas.com/stats/
+14,Dallas,TX,Texas,119,https://localbutcheratlas.com/texas/dallas/,https://localbutcheratlas.com/stats/
+15,San Diego,CA,California,119,https://localbutcheratlas.com/california/san-diego/,https://localbutcheratlas.com/stats/
+16,Portland,OR,Oregon,113,https://localbutcheratlas.com/oregon/portland/,https://localbutcheratlas.com/stats/
+17,Tampa,FL,Florida,106,https://localbutcheratlas.com/florida/tampa/,https://localbutcheratlas.com/stats/
+18,Boston,MA,Massachusetts,102,https://localbutcheratlas.com/massachusetts/boston/,https://localbutcheratlas.com/stats/
+19,Charlotte,NC,North Carolina,97,https://localbutcheratlas.com/north-carolina/charlotte/,https://localbutcheratlas.com/stats/
+20,Austin,TX,Texas,95,https://localbutcheratlas.com/texas/austin/,https://localbutcheratlas.com/stats/
+21,Cleveland,OH,Ohio,94,https://localbutcheratlas.com/ohio/cleveland/,https://localbutcheratlas.com/stats/
+22,Atlanta,GA,Georgia,93,https://localbutcheratlas.com/georgia/atlanta/,https://localbutcheratlas.com/stats/
+23,Indianapolis,IN,Indiana,93,https://localbutcheratlas.com/indiana/indianapolis/,https://localbutcheratlas.com/stats/
+24,Las Vegas,NV,Nevada,90,https://localbutcheratlas.com/nevada/las-vegas/,https://localbutcheratlas.com/stats/
+25,Sacramento,CA,California,86,https://localbutcheratlas.com/california/sacramento/,https://localbutcheratlas.com/stats/
+26,Tucson,AZ,Arizona,83,https://localbutcheratlas.com/arizona/tucson/,https://localbutcheratlas.com/stats/
+27,Jacksonville,FL,Florida,81,https://localbutcheratlas.com/florida/jacksonville/,https://localbutcheratlas.com/stats/
+28,Minneapolis,MN,Minnesota,79,https://localbutcheratlas.com/minnesota/minneapolis/,https://localbutcheratlas.com/stats/
+29,Columbus,OH,Ohio,77,https://localbutcheratlas.com/ohio/columbus/,https://localbutcheratlas.com/stats/
+30,St Louis,MO,Missouri,77,https://localbutcheratlas.com/missouri/st-louis/,https://localbutcheratlas.com/stats/
+31,Cincinnati,OH,Ohio,76,https://localbutcheratlas.com/ohio/cincinnati/,https://localbutcheratlas.com/stats/
+32,Milwaukee,WI,Wisconsin,75,https://localbutcheratlas.com/wisconsin/milwaukee/,https://localbutcheratlas.com/stats/
+33,Oakland,CA,California,74,https://localbutcheratlas.com/california/oakland/,https://localbutcheratlas.com/stats/
+34,San Jose,CA,California,74,https://localbutcheratlas.com/california/san-jose/,https://localbutcheratlas.com/stats/
+35,Buffalo,NY,New York,72,https://localbutcheratlas.com/new-york/buffalo/,https://localbutcheratlas.com/stats/
+36,Orlando,FL,Florida,72,https://localbutcheratlas.com/florida/orlando/,https://localbutcheratlas.com/stats/
+37,Detroit,MI,Michigan,71,https://localbutcheratlas.com/michigan/detroit/,https://localbutcheratlas.com/stats/
+38,Honolulu,HI,Hawaii,71,https://localbutcheratlas.com/hawaii/honolulu/,https://localbutcheratlas.com/stats/
+39,Pittsburgh,PA,Pennsylvania,71,https://localbutcheratlas.com/pennsylvania/pittsburgh/,https://localbutcheratlas.com/stats/
+40,Washington,DC,District of Columbia,71,https://localbutcheratlas.com/district-of-columbia/washington/,https://localbutcheratlas.com/stats/
+41,Baltimore,MD,Maryland,70,https://localbutcheratlas.com/maryland/baltimore/,https://localbutcheratlas.com/stats/
+42,Albuquerque,NM,New Mexico,63,https://localbutcheratlas.com/new-mexico/albuquerque/,https://localbutcheratlas.com/stats/
+43,Fort Worth,TX,Texas,63,https://localbutcheratlas.com/texas/fort-worth/,https://localbutcheratlas.com/stats/
+44,Nashville,TN,Tennessee,62,https://localbutcheratlas.com/tennessee/nashville/,https://localbutcheratlas.com/stats/
+45,Louisville,KY,Kentucky,61,https://localbutcheratlas.com/kentucky/louisville/,https://localbutcheratlas.com/stats/
+46,New Orleans,LA,Louisiana,59,https://localbutcheratlas.com/louisiana/new-orleans/,https://localbutcheratlas.com/stats/
+47,Rochester,NY,New York,57,https://localbutcheratlas.com/new-york/rochester/,https://localbutcheratlas.com/stats/
+48,Bakersfield,CA,California,55,https://localbutcheratlas.com/california/bakersfield/,https://localbutcheratlas.com/stats/
+49,El Paso,TX,Texas,55,https://localbutcheratlas.com/texas/el-paso/,https://localbutcheratlas.com/stats/
+50,Omaha,NE,Nebraska,55,https://localbutcheratlas.com/nebraska/omaha/,https://localbutcheratlas.com/stats/
+51,Baton Rouge,LA,Louisiana,54,https://localbutcheratlas.com/louisiana/baton-rouge/,https://localbutcheratlas.com/stats/
+52,Colorado Springs,CO,Colorado,54,https://localbutcheratlas.com/colorado/colorado-springs/,https://localbutcheratlas.com/stats/
+53,Stockton,CA,California,52,https://localbutcheratlas.com/california/stockton/,https://localbutcheratlas.com/stats/
+54,Fresno,CA,California,51,https://localbutcheratlas.com/california/fresno/,https://localbutcheratlas.com/stats/
+55,Raleigh,NC,North Carolina,51,https://localbutcheratlas.com/north-carolina/raleigh/,https://localbutcheratlas.com/stats/
+56,Newark,NJ,New Jersey,49,https://localbutcheratlas.com/new-jersey/newark/,https://localbutcheratlas.com/stats/
+57,Richmond,VA,Virginia,49,https://localbutcheratlas.com/virginia/richmond/,https://localbutcheratlas.com/stats/
+58,Staten Island,NY,New York,48,https://localbutcheratlas.com/new-york/staten-island/,https://localbutcheratlas.com/stats/
+59,Providence,RI,Rhode Island,47,https://localbutcheratlas.com/rhode-island/providence/,https://localbutcheratlas.com/stats/
+60,Kansas City,MO,Missouri,46,https://localbutcheratlas.com/missouri/kansas-city/,https://localbutcheratlas.com/stats/
+61,Long Beach,CA,California,45,https://localbutcheratlas.com/california/long-beach/,https://localbutcheratlas.com/stats/
+62,Oklahoma City,OK,Oklahoma,45,https://localbutcheratlas.com/oklahoma/oklahoma-city/,https://localbutcheratlas.com/stats/
+63,Madison,WI,Wisconsin,44,https://localbutcheratlas.com/wisconsin/madison/,https://localbutcheratlas.com/stats/
+64,St Petersburg,FL,Florida,44,https://localbutcheratlas.com/florida/st-petersburg/,https://localbutcheratlas.com/stats/
+65,Jersey City,NJ,New Jersey,43,https://localbutcheratlas.com/new-jersey/jersey-city/,https://localbutcheratlas.com/stats/
+66,Dearborn,MI,Michigan,42,https://localbutcheratlas.com/michigan/dearborn/,https://localbutcheratlas.com/stats/
+67,Grand Rapids,MI,Michigan,41,https://localbutcheratlas.com/michigan/grand-rapids/,https://localbutcheratlas.com/stats/
+68,Santa Ana,CA,California,40,https://localbutcheratlas.com/california/santa-ana/,https://localbutcheratlas.com/stats/
+69,Aurora,CO,Colorado,38,https://localbutcheratlas.com/colorado/aurora/,https://localbutcheratlas.com/stats/
+70,Boca Raton,FL,Florida,38,https://localbutcheratlas.com/florida/boca-raton/,https://localbutcheratlas.com/stats/
+71,Laredo,TX,Texas,38,https://localbutcheratlas.com/texas/laredo/,https://localbutcheratlas.com/stats/
+72,Sarasota,FL,Florida,38,https://localbutcheratlas.com/florida/sarasota/,https://localbutcheratlas.com/stats/
+73,Katy,TX,Texas,37,https://localbutcheratlas.com/texas/katy/,https://localbutcheratlas.com/stats/
+74,Modesto,CA,California,37,https://localbutcheratlas.com/california/modesto/,https://localbutcheratlas.com/stats/
+75,Paterson,NJ,New Jersey,37,https://localbutcheratlas.com/new-jersey/paterson/,https://localbutcheratlas.com/stats/
+76,Glendale,CA,California,36,https://localbutcheratlas.com/california/glendale/,https://localbutcheratlas.com/stats/
+77,Greenville,SC,South Carolina,36,https://localbutcheratlas.com/south-carolina/greenville/,https://localbutcheratlas.com/stats/
+78,Scottsdale,AZ,Arizona,36,https://localbutcheratlas.com/arizona/scottsdale/,https://localbutcheratlas.com/stats/
+79,Fort Lauderdale,FL,Florida,35,https://localbutcheratlas.com/florida/fort-lauderdale/,https://localbutcheratlas.com/stats/
+80,Knoxville,TN,Tennessee,35,https://localbutcheratlas.com/tennessee/knoxville/,https://localbutcheratlas.com/stats/
+81,Wichita,KS,Kansas,35,https://localbutcheratlas.com/kansas/wichita/,https://localbutcheratlas.com/stats/
+82,Anaheim,CA,California,34,https://localbutcheratlas.com/california/anaheim/,https://localbutcheratlas.com/stats/
+83,Marietta,GA,Georgia,34,https://localbutcheratlas.com/georgia/marietta/,https://localbutcheratlas.com/stats/
+84,McAllen,TX,Texas,34,https://localbutcheratlas.com/texas/mcallen/,https://localbutcheratlas.com/stats/
+85,St Paul,MN,Minnesota,34,https://localbutcheratlas.com/minnesota/st-paul/,https://localbutcheratlas.com/stats/
+86,Alexandria,VA,Virginia,33,https://localbutcheratlas.com/virginia/alexandria/,https://localbutcheratlas.com/stats/
+87,Asheville,NC,North Carolina,33,https://localbutcheratlas.com/north-carolina/asheville/,https://localbutcheratlas.com/stats/
+88,Fort Myers,FL,Florida,33,https://localbutcheratlas.com/florida/fort-myers/,https://localbutcheratlas.com/stats/
+89,Memphis,TN,Tennessee,33,https://localbutcheratlas.com/tennessee/memphis/,https://localbutcheratlas.com/stats/
+90,Tulsa,OK,Oklahoma,33,https://localbutcheratlas.com/oklahoma/tulsa/,https://localbutcheratlas.com/stats/
+91,Birmingham,AL,Alabama,31,https://localbutcheratlas.com/alabama/birmingham/,https://localbutcheratlas.com/stats/
+92,Boise,ID,Idaho,31,https://localbutcheratlas.com/idaho/boise/,https://localbutcheratlas.com/stats/
+93,Chattanooga,TN,Tennessee,31,https://localbutcheratlas.com/tennessee/chattanooga/,https://localbutcheratlas.com/stats/
+94,Greensboro,NC,North Carolina,31,https://localbutcheratlas.com/north-carolina/greensboro/,https://localbutcheratlas.com/stats/
+95,Mesa,AZ,Arizona,31,https://localbutcheratlas.com/arizona/mesa/,https://localbutcheratlas.com/stats/
+96,Salt Lake City,UT,Utah,31,https://localbutcheratlas.com/utah/salt-lake-city/,https://localbutcheratlas.com/stats/
+97,Santa Rosa,CA,California,31,https://localbutcheratlas.com/california/santa-rosa/,https://localbutcheratlas.com/stats/
+98,Spokane,WA,Washington,31,https://localbutcheratlas.com/washington/spokane/,https://localbutcheratlas.com/stats/
+99,Toledo,OH,Ohio,31,https://localbutcheratlas.com/ohio/toledo/,https://localbutcheratlas.com/stats/
+100,Winston-Salem,NC,North Carolina,31,https://localbutcheratlas.com/north-carolina/winston-salem/,https://localbutcheratlas.com/stats/
+101,Lancaster,PA,Pennsylvania,30,https://localbutcheratlas.com/pennsylvania/lancaster/,https://localbutcheratlas.com/stats/
+102,Naples,FL,Florida,30,https://localbutcheratlas.com/florida/naples/,https://localbutcheratlas.com/stats/
+103,Syracuse,NY,New York,30,https://localbutcheratlas.com/new-york/syracuse/,https://localbutcheratlas.com/stats/
+104,Berkeley,CA,California,29,https://localbutcheratlas.com/california/berkeley/,https://localbutcheratlas.com/stats/
+105,Mission,TX,Texas,29,https://localbutcheratlas.com/texas/mission/,https://localbutcheratlas.com/stats/
+106,Plano,TX,Texas,29,https://localbutcheratlas.com/texas/plano/,https://localbutcheratlas.com/stats/
+107,Portland,ME,Maine,29,https://localbutcheratlas.com/maine/portland/,https://localbutcheratlas.com/stats/
+108,Anchorage,AK,Alaska,28,https://localbutcheratlas.com/alaska/anchorage/,https://localbutcheratlas.com/stats/
+109,Brownsville,TX,Texas,28,https://localbutcheratlas.com/texas/brownsville/,https://localbutcheratlas.com/stats/
+110,Columbia,SC,South Carolina,28,https://localbutcheratlas.com/south-carolina/columbia/,https://localbutcheratlas.com/stats/
+111,Flushing,NY,New York,28,https://localbutcheratlas.com/new-york/flushing/,https://localbutcheratlas.com/stats/
+112,Lexington,KY,Kentucky,28,https://localbutcheratlas.com/kentucky/lexington/,https://localbutcheratlas.com/stats/
+113,Lincoln,NE,Nebraska,28,https://localbutcheratlas.com/nebraska/lincoln/,https://localbutcheratlas.com/stats/
+114,Reno,NV,Nevada,28,https://localbutcheratlas.com/nevada/reno/,https://localbutcheratlas.com/stats/
+115,Vancouver,WA,Washington,28,https://localbutcheratlas.com/washington/vancouver/,https://localbutcheratlas.com/stats/
+116,Wilmington,NC,North Carolina,28,https://localbutcheratlas.com/north-carolina/wilmington/,https://localbutcheratlas.com/stats/
+117,Fort Wayne,IN,Indiana,27,https://localbutcheratlas.com/indiana/fort-wayne/,https://localbutcheratlas.com/stats/
+118,Hollywood,FL,Florida,27,https://localbutcheratlas.com/florida/hollywood/,https://localbutcheratlas.com/stats/
+119,Worcester,MA,Massachusetts,27,https://localbutcheratlas.com/massachusetts/worcester/,https://localbutcheratlas.com/stats/
+120,Yonkers,NY,New York,27,https://localbutcheratlas.com/new-york/yonkers/,https://localbutcheratlas.com/stats/
+121,Corpus Christi,TX,Texas,26,https://localbutcheratlas.com/texas/corpus-christi/,https://localbutcheratlas.com/stats/
+122,Decatur,GA,Georgia,26,https://localbutcheratlas.com/georgia/decatur/,https://localbutcheratlas.com/stats/
+123,Falls Church,VA,Virginia,26,https://localbutcheratlas.com/virginia/falls-church/,https://localbutcheratlas.com/stats/
+124,Fort Collins,CO,Colorado,26,https://localbutcheratlas.com/colorado/fort-collins/,https://localbutcheratlas.com/stats/
+125,Kent,WA,Washington,26,https://localbutcheratlas.com/washington/kent/,https://localbutcheratlas.com/stats/
+126,Monroe,WI,Wisconsin,26,https://localbutcheratlas.com/wisconsin/monroe/,https://localbutcheratlas.com/stats/
+127,Naperville,IL,Illinois,26,https://localbutcheratlas.com/illinois/naperville/,https://localbutcheratlas.com/stats/
+128,New Haven,CT,Connecticut,26,https://localbutcheratlas.com/connecticut/new-haven/,https://localbutcheratlas.com/stats/
+129,Oxnard,CA,California,26,https://localbutcheratlas.com/california/oxnard/,https://localbutcheratlas.com/stats/
+130,Reading,PA,Pennsylvania,26,https://localbutcheratlas.com/pennsylvania/reading/,https://localbutcheratlas.com/stats/
+131,Springfield,MO,Missouri,26,https://localbutcheratlas.com/missouri/springfield/,https://localbutcheratlas.com/stats/
+132,Albany,NY,New York,25,https://localbutcheratlas.com/new-york/albany/,https://localbutcheratlas.com/stats/
+133,Arlington,TX,Texas,25,https://localbutcheratlas.com/texas/arlington/,https://localbutcheratlas.com/stats/
+134,Brookhaven,NY,New York,25,https://localbutcheratlas.com/new-york/brookhaven/,https://localbutcheratlas.com/stats/
+135,Clearwater,FL,Florida,25,https://localbutcheratlas.com/florida/clearwater/,https://localbutcheratlas.com/stats/
+136,Edinburg,TX,Texas,25,https://localbutcheratlas.com/texas/edinburg/,https://localbutcheratlas.com/stats/
+137,Petaluma,CA,California,25,https://localbutcheratlas.com/california/petaluma/,https://localbutcheratlas.com/stats/
+138,Riverside,CA,California,25,https://localbutcheratlas.com/california/riverside/,https://localbutcheratlas.com/stats/
+139,Santa Barbara,CA,California,25,https://localbutcheratlas.com/california/santa-barbara/,https://localbutcheratlas.com/stats/
+140,Virginia Beach,VA,Virginia,25,https://localbutcheratlas.com/virginia/virginia-beach/,https://localbutcheratlas.com/stats/
+141,Durham,NC,North Carolina,24,https://localbutcheratlas.com/north-carolina/durham/,https://localbutcheratlas.com/stats/
+142,Kissimmee,FL,Florida,24,https://localbutcheratlas.com/florida/kissimmee/,https://localbutcheratlas.com/stats/
+143,Pompano Beach,FL,Florida,24,https://localbutcheratlas.com/florida/pompano-beach/,https://localbutcheratlas.com/stats/
+144,Savannah,GA,Georgia,24,https://localbutcheratlas.com/georgia/savannah/,https://localbutcheratlas.com/stats/
+145,Spring,TX,Texas,24,https://localbutcheratlas.com/texas/spring/,https://localbutcheratlas.com/stats/
+146,Traverse City,MI,Michigan,24,https://localbutcheratlas.com/michigan/traverse-city/,https://localbutcheratlas.com/stats/
+147,York,PA,Pennsylvania,24,https://localbutcheratlas.com/pennsylvania/york/,https://localbutcheratlas.com/stats/
+148,Ann Arbor,MI,Michigan,23,https://localbutcheratlas.com/michigan/ann-arbor/,https://localbutcheratlas.com/stats/
+149,Astoria,NY,New York,23,https://localbutcheratlas.com/new-york/astoria/,https://localbutcheratlas.com/stats/
+150,Boulder,CO,Colorado,23,https://localbutcheratlas.com/colorado/boulder/,https://localbutcheratlas.com/stats/
+151,Cambridge,MA,Massachusetts,23,https://localbutcheratlas.com/massachusetts/cambridge/,https://localbutcheratlas.com/stats/
+152,Des Moines,IA,Iowa,23,https://localbutcheratlas.com/iowa/des-moines/,https://localbutcheratlas.com/stats/
+153,Hempstead,NY,New York,23,https://localbutcheratlas.com/new-york/hempstead/,https://localbutcheratlas.com/stats/
+154,Jamaica,NY,New York,23,https://localbutcheratlas.com/new-york/jamaica/,https://localbutcheratlas.com/stats/
+155,Santa Fe,NM,New Mexico,23,https://localbutcheratlas.com/new-mexico/santa-fe/,https://localbutcheratlas.com/stats/
+156,Bellevue,WA,Washington,22,https://localbutcheratlas.com/washington/bellevue/,https://localbutcheratlas.com/stats/
+157,Chandler,AZ,Arizona,22,https://localbutcheratlas.com/arizona/chandler/,https://localbutcheratlas.com/stats/
+158,Dayton,OH,Ohio,22,https://localbutcheratlas.com/ohio/dayton/,https://localbutcheratlas.com/stats/
+159,Doral,FL,Florida,22,https://localbutcheratlas.com/florida/doral/,https://localbutcheratlas.com/stats/
+160,Erie,PA,Pennsylvania,22,https://localbutcheratlas.com/pennsylvania/erie/,https://localbutcheratlas.com/stats/
+161,Eugene,OR,Oregon,22,https://localbutcheratlas.com/oregon/eugene/,https://localbutcheratlas.com/stats/
+162,Fredericksburg,VA,Virginia,22,https://localbutcheratlas.com/virginia/fredericksburg/,https://localbutcheratlas.com/stats/
+163,Garland,TX,Texas,22,https://localbutcheratlas.com/texas/garland/,https://localbutcheratlas.com/stats/
+164,Hartford,CT,Connecticut,22,https://localbutcheratlas.com/connecticut/hartford/,https://localbutcheratlas.com/stats/
+165,Overland Park,KS,Kansas,22,https://localbutcheratlas.com/kansas/overland-park/,https://localbutcheratlas.com/stats/
+166,Roanoke,VA,Virginia,22,https://localbutcheratlas.com/virginia/roanoke/,https://localbutcheratlas.com/stats/
+167,Santa Monica,CA,California,22,https://localbutcheratlas.com/california/santa-monica/,https://localbutcheratlas.com/stats/
+168,Wilmington,DE,Delaware,22,https://localbutcheratlas.com/delaware/wilmington/,https://localbutcheratlas.com/stats/
+169,Augusta,GA,Georgia,21,https://localbutcheratlas.com/georgia/augusta/,https://localbutcheratlas.com/stats/
+170,Bradenton,FL,Florida,21,https://localbutcheratlas.com/florida/bradenton/,https://localbutcheratlas.com/stats/
+171,Charleston,SC,South Carolina,21,https://localbutcheratlas.com/south-carolina/charleston/,https://localbutcheratlas.com/stats/
+172,Costa Mesa,CA,California,21,https://localbutcheratlas.com/california/costa-mesa/,https://localbutcheratlas.com/stats/
+173,Delray Beach,FL,Florida,21,https://localbutcheratlas.com/florida/delray-beach/,https://localbutcheratlas.com/stats/
+174,Fremont,CA,California,21,https://localbutcheratlas.com/california/fremont/,https://localbutcheratlas.com/stats/
+175,Myrtle Beach,SC,South Carolina,21,https://localbutcheratlas.com/south-carolina/myrtle-beach/,https://localbutcheratlas.com/stats/
+176,Napa,CA,California,21,https://localbutcheratlas.com/california/napa/,https://localbutcheratlas.com/stats/
+177,Rochester,MN,Minnesota,21,https://localbutcheratlas.com/minnesota/rochester/,https://localbutcheratlas.com/stats/
+178,Sioux Falls,SD,South Dakota,21,https://localbutcheratlas.com/south-dakota/sioux-falls/,https://localbutcheratlas.com/stats/
+179,St Augustine,FL,Florida,21,https://localbutcheratlas.com/florida/st-augustine/,https://localbutcheratlas.com/stats/
+180,West Palm Beach,FL,Florida,21,https://localbutcheratlas.com/florida/west-palm-beach/,https://localbutcheratlas.com/stats/
+181,Allentown,PA,Pennsylvania,20,https://localbutcheratlas.com/pennsylvania/allentown/,https://localbutcheratlas.com/stats/
+182,Arlington,VA,Virginia,20,https://localbutcheratlas.com/virginia/arlington/,https://localbutcheratlas.com/stats/
+183,Athens,GA,Georgia,20,https://localbutcheratlas.com/georgia/athens/,https://localbutcheratlas.com/stats/
+184,Bowling Green,KY,Kentucky,20,https://localbutcheratlas.com/kentucky/bowling-green/,https://localbutcheratlas.com/stats/
+185,Bozeman,MT,Montana,20,https://localbutcheratlas.com/montana/bozeman/,https://localbutcheratlas.com/stats/
+186,Bridgeport,CT,Connecticut,20,https://localbutcheratlas.com/connecticut/bridgeport/,https://localbutcheratlas.com/stats/
+187,Charlottesville,VA,Virginia,20,https://localbutcheratlas.com/virginia/charlottesville/,https://localbutcheratlas.com/stats/
+188,Glendale,AZ,Arizona,20,https://localbutcheratlas.com/arizona/glendale/,https://localbutcheratlas.com/stats/
+189,Hayward,CA,California,20,https://localbutcheratlas.com/california/hayward/,https://localbutcheratlas.com/stats/
+190,Kalamazoo,MI,Michigan,20,https://localbutcheratlas.com/michigan/kalamazoo/,https://localbutcheratlas.com/stats/
+191,Lafayette,LA,Louisiana,20,https://localbutcheratlas.com/louisiana/lafayette/,https://localbutcheratlas.com/stats/
+192,Lawrenceville,GA,Georgia,20,https://localbutcheratlas.com/georgia/lawrenceville/,https://localbutcheratlas.com/stats/
+193,Ontario,CA,California,20,https://localbutcheratlas.com/california/ontario/,https://localbutcheratlas.com/stats/
+194,Pasadena,CA,California,20,https://localbutcheratlas.com/california/pasadena/,https://localbutcheratlas.com/stats/
+195,San Mateo,CA,California,20,https://localbutcheratlas.com/california/san-mateo/,https://localbutcheratlas.com/stats/
+196,Tacoma,WA,Washington,20,https://localbutcheratlas.com/washington/tacoma/,https://localbutcheratlas.com/stats/
+197,Youngstown,OH,Ohio,20,https://localbutcheratlas.com/ohio/youngstown/,https://localbutcheratlas.com/stats/
+198,Danbury,CT,Connecticut,19,https://localbutcheratlas.com/connecticut/danbury/,https://localbutcheratlas.com/stats/
+199,Everett,WA,Washington,19,https://localbutcheratlas.com/washington/everett/,https://localbutcheratlas.com/stats/
+200,Frederick,MD,Maryland,19,https://localbutcheratlas.com/maryland/frederick/,https://localbutcheratlas.com/stats/
+201,Huntsville,AL,Alabama,19,https://localbutcheratlas.com/alabama/huntsville/,https://localbutcheratlas.com/stats/
+202,Pensacola,FL,Florida,19,https://localbutcheratlas.com/florida/pensacola/,https://localbutcheratlas.com/stats/
+203,Salem,OR,Oregon,19,https://localbutcheratlas.com/oregon/salem/,https://localbutcheratlas.com/stats/
+204,Salinas,CA,California,19,https://localbutcheratlas.com/california/salinas/,https://localbutcheratlas.com/stats/
+205,Sunnyvale,CA,California,19,https://localbutcheratlas.com/california/sunnyvale/,https://localbutcheratlas.com/stats/
+206,Billings,MT,Montana,18,https://localbutcheratlas.com/montana/billings/,https://localbutcheratlas.com/stats/
+207,Fayetteville,NC,North Carolina,18,https://localbutcheratlas.com/north-carolina/fayetteville/,https://localbutcheratlas.com/stats/
+208,Hattiesburg,MS,Mississippi,18,https://localbutcheratlas.com/mississippi/hattiesburg/,https://localbutcheratlas.com/stats/
+209,Little Rock,AR,Arkansas,18,https://localbutcheratlas.com/arkansas/little-rock/,https://localbutcheratlas.com/stats/
+210,Lowell,MA,Massachusetts,18,https://localbutcheratlas.com/massachusetts/lowell/,https://localbutcheratlas.com/stats/
+211,Norwalk,CT,Connecticut,18,https://localbutcheratlas.com/connecticut/norwalk/,https://localbutcheratlas.com/stats/
+212,Rapid City,SD,South Dakota,18,https://localbutcheratlas.com/south-dakota/rapid-city/,https://localbutcheratlas.com/stats/
+213,Rockville,MD,Maryland,18,https://localbutcheratlas.com/maryland/rockville/,https://localbutcheratlas.com/stats/
+214,San Bernardino,CA,California,18,https://localbutcheratlas.com/california/san-bernardino/,https://localbutcheratlas.com/stats/
+215,Trenton,NJ,New Jersey,18,https://localbutcheratlas.com/new-jersey/trenton/,https://localbutcheratlas.com/stats/
+216,Vernon,CA,California,18,https://localbutcheratlas.com/california/vernon/,https://localbutcheratlas.com/stats/
+217,Westminster,CA,California,18,https://localbutcheratlas.com/california/westminster/,https://localbutcheratlas.com/stats/
+218,Beaverton,OR,Oregon,17,https://localbutcheratlas.com/oregon/beaverton/,https://localbutcheratlas.com/stats/
+219,Bellingham,WA,Washington,17,https://localbutcheratlas.com/washington/bellingham/,https://localbutcheratlas.com/stats/
+220,Cary,NC,North Carolina,17,https://localbutcheratlas.com/north-carolina/cary/,https://localbutcheratlas.com/stats/
+221,Compton,CA,California,17,https://localbutcheratlas.com/california/compton/,https://localbutcheratlas.com/stats/
+222,El Cajon,CA,California,17,https://localbutcheratlas.com/california/el-cajon/,https://localbutcheratlas.com/stats/
+223,Fredericksburg,TX,Texas,17,https://localbutcheratlas.com/texas/fredericksburg/,https://localbutcheratlas.com/stats/
+224,Harrisburg,PA,Pennsylvania,17,https://localbutcheratlas.com/pennsylvania/harrisburg/,https://localbutcheratlas.com/stats/
+225,Henrico,VA,Virginia,17,https://localbutcheratlas.com/virginia/henrico/,https://localbutcheratlas.com/stats/
+226,Huntington Park,CA,California,17,https://localbutcheratlas.com/california/huntington-park/,https://localbutcheratlas.com/stats/
+227,Lansing,MI,Michigan,17,https://localbutcheratlas.com/michigan/lansing/,https://localbutcheratlas.com/stats/
+228,Littleton,CO,Colorado,17,https://localbutcheratlas.com/colorado/littleton/,https://localbutcheratlas.com/stats/
+229,McKinney,TX,Texas,17,https://localbutcheratlas.com/texas/mckinney/,https://localbutcheratlas.com/stats/
+230,Metairie,LA,Louisiana,17,https://localbutcheratlas.com/louisiana/metairie/,https://localbutcheratlas.com/stats/
+231,North Charleston,SC,South Carolina,17,https://localbutcheratlas.com/south-carolina/north-charleston/,https://localbutcheratlas.com/stats/
+232,Odessa,TX,Texas,17,https://localbutcheratlas.com/texas/odessa/,https://localbutcheratlas.com/stats/
+233,Orange,CA,California,17,https://localbutcheratlas.com/california/orange/,https://localbutcheratlas.com/stats/
+234,Pasco,WA,Washington,17,https://localbutcheratlas.com/washington/pasco/,https://localbutcheratlas.com/stats/
+235,Richmond,CA,California,17,https://localbutcheratlas.com/california/richmond/,https://localbutcheratlas.com/stats/
+236,Schaumburg,IL,Illinois,17,https://localbutcheratlas.com/illinois/schaumburg/,https://localbutcheratlas.com/stats/
+237,Tallahassee,FL,Florida,17,https://localbutcheratlas.com/florida/tallahassee/,https://localbutcheratlas.com/stats/
+238,Waterbury,CT,Connecticut,17,https://localbutcheratlas.com/connecticut/waterbury/,https://localbutcheratlas.com/stats/
+239,Aurora,IL,Illinois,16,https://localbutcheratlas.com/illinois/aurora/,https://localbutcheratlas.com/stats/
+240,Cedar Rapids,IA,Iowa,16,https://localbutcheratlas.com/iowa/cedar-rapids/,https://localbutcheratlas.com/stats/
+241,Fontana,CA,California,16,https://localbutcheratlas.com/california/fontana/,https://localbutcheratlas.com/stats/
+242,Garden Grove,CA,California,16,https://localbutcheratlas.com/california/garden-grove/,https://localbutcheratlas.com/stats/
+243,Henderson,NV,Nevada,16,https://localbutcheratlas.com/nevada/henderson/,https://localbutcheratlas.com/stats/
+244,Hialeah,FL,Florida,16,https://localbutcheratlas.com/florida/hialeah/,https://localbutcheratlas.com/stats/
+245,Huntington,NY,New York,16,https://localbutcheratlas.com/new-york/huntington/,https://localbutcheratlas.com/stats/
+246,Idaho Falls,ID,Idaho,16,https://localbutcheratlas.com/idaho/idaho-falls/,https://localbutcheratlas.com/stats/
+247,Irving,TX,Texas,16,https://localbutcheratlas.com/texas/irving/,https://localbutcheratlas.com/stats/
+248,Kenner,LA,Louisiana,16,https://localbutcheratlas.com/louisiana/kenner/,https://localbutcheratlas.com/stats/
+249,Lakeland,FL,Florida,16,https://localbutcheratlas.com/florida/lakeland/,https://localbutcheratlas.com/stats/
+250,Lynnwood,WA,Washington,16,https://localbutcheratlas.com/washington/lynnwood/,https://localbutcheratlas.com/stats/

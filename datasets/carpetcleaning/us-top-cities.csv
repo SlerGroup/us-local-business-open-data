@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,151,https://carpetcleaningatlas.com/new-york/new-york/,https://carpetcleaningatlas.com/stats/
+2,Los Angeles,CA,California,96,https://carpetcleaningatlas.com/california/los-angeles/,https://carpetcleaningatlas.com/stats/
+3,Las Vegas,NV,Nevada,85,https://carpetcleaningatlas.com/nevada/las-vegas/,https://carpetcleaningatlas.com/stats/
+4,Houston,TX,Texas,84,https://carpetcleaningatlas.com/texas/houston/,https://carpetcleaningatlas.com/stats/
+5,San Diego,CA,California,68,https://carpetcleaningatlas.com/california/san-diego/,https://carpetcleaningatlas.com/stats/
+6,Charlotte,NC,North Carolina,64,https://carpetcleaningatlas.com/north-carolina/charlotte/,https://carpetcleaningatlas.com/stats/
+7,Phoenix,AZ,Arizona,54,https://carpetcleaningatlas.com/arizona/phoenix/,https://carpetcleaningatlas.com/stats/
+8,Dallas,TX,Texas,51,https://carpetcleaningatlas.com/texas/dallas/,https://carpetcleaningatlas.com/stats/
+9,San Antonio,TX,Texas,48,https://carpetcleaningatlas.com/texas/san-antonio/,https://carpetcleaningatlas.com/stats/
+10,San Jose,CA,California,46,https://carpetcleaningatlas.com/california/san-jose/,https://carpetcleaningatlas.com/stats/
+11,Indianapolis,IN,Indiana,44,https://carpetcleaningatlas.com/indiana/indianapolis/,https://carpetcleaningatlas.com/stats/
+12,Colorado Springs,CO,Colorado,43,https://carpetcleaningatlas.com/colorado/colorado-springs/,https://carpetcleaningatlas.com/stats/
+13,Sacramento,CA,California,39,https://carpetcleaningatlas.com/california/sacramento/,https://carpetcleaningatlas.com/stats/
+14,Denver,CO,Colorado,38,https://carpetcleaningatlas.com/colorado/denver/,https://carpetcleaningatlas.com/stats/
+15,Birmingham,AL,Alabama,37,https://carpetcleaningatlas.com/alabama/birmingham/,https://carpetcleaningatlas.com/stats/
+16,Jacksonville,FL,Florida,36,https://carpetcleaningatlas.com/florida/jacksonville/,https://carpetcleaningatlas.com/stats/
+17,Tampa,FL,Florida,36,https://carpetcleaningatlas.com/florida/tampa/,https://carpetcleaningatlas.com/stats/
+18,Chicago,IL,Illinois,35,https://carpetcleaningatlas.com/illinois/chicago/,https://carpetcleaningatlas.com/stats/
+19,Columbus,OH,Ohio,35,https://carpetcleaningatlas.com/ohio/columbus/,https://carpetcleaningatlas.com/stats/
+20,Albuquerque,NM,New Mexico,34,https://carpetcleaningatlas.com/new-mexico/albuquerque/,https://carpetcleaningatlas.com/stats/
+21,Austin,TX,Texas,34,https://carpetcleaningatlas.com/texas/austin/,https://carpetcleaningatlas.com/stats/
+22,Mesa,AZ,Arizona,33,https://carpetcleaningatlas.com/arizona/mesa/,https://carpetcleaningatlas.com/stats/
+23,Tucson,AZ,Arizona,33,https://carpetcleaningatlas.com/arizona/tucson/,https://carpetcleaningatlas.com/stats/
+24,Brooklyn,NY,New York,32,https://carpetcleaningatlas.com/new-york/brooklyn/,https://carpetcleaningatlas.com/stats/
+25,San Francisco,CA,California,32,https://carpetcleaningatlas.com/california/san-francisco/,https://carpetcleaningatlas.com/stats/
+26,Memphis,TN,Tennessee,29,https://carpetcleaningatlas.com/tennessee/memphis/,https://carpetcleaningatlas.com/stats/
+27,Orlando,FL,Florida,29,https://carpetcleaningatlas.com/florida/orlando/,https://carpetcleaningatlas.com/stats/
+28,Washington,DC,District of Columbia,27,https://carpetcleaningatlas.com/district-of-columbia/washington/,https://carpetcleaningatlas.com/stats/
+29,Atlanta,GA,Georgia,26,https://carpetcleaningatlas.com/georgia/atlanta/,https://carpetcleaningatlas.com/stats/
+30,Fresno,CA,California,26,https://carpetcleaningatlas.com/california/fresno/,https://carpetcleaningatlas.com/stats/
+31,Portland,OR,Oregon,26,https://carpetcleaningatlas.com/oregon/portland/,https://carpetcleaningatlas.com/stats/
+32,Raleigh,NC,North Carolina,25,https://carpetcleaningatlas.com/north-carolina/raleigh/,https://carpetcleaningatlas.com/stats/
+33,Sarasota,FL,Florida,25,https://carpetcleaningatlas.com/florida/sarasota/,https://carpetcleaningatlas.com/stats/
+34,Boise,ID,Idaho,24,https://carpetcleaningatlas.com/idaho/boise/,https://carpetcleaningatlas.com/stats/
+35,Oklahoma City,OK,Oklahoma,24,https://carpetcleaningatlas.com/oklahoma/oklahoma-city/,https://carpetcleaningatlas.com/stats/
+36,Omaha,NE,Nebraska,24,https://carpetcleaningatlas.com/nebraska/omaha/,https://carpetcleaningatlas.com/stats/
+37,Seattle,WA,Washington,24,https://carpetcleaningatlas.com/washington/seattle/,https://carpetcleaningatlas.com/stats/
+38,Fort Worth,TX,Texas,23,https://carpetcleaningatlas.com/texas/fort-worth/,https://carpetcleaningatlas.com/stats/
+39,Alexandria,VA,Virginia,22,https://carpetcleaningatlas.com/virginia/alexandria/,https://carpetcleaningatlas.com/stats/
+40,El Paso,TX,Texas,22,https://carpetcleaningatlas.com/texas/el-paso/,https://carpetcleaningatlas.com/stats/
+41,Louisville,KY,Kentucky,22,https://carpetcleaningatlas.com/kentucky/louisville/,https://carpetcleaningatlas.com/stats/
+42,Nashville,TN,Tennessee,22,https://carpetcleaningatlas.com/tennessee/nashville/,https://carpetcleaningatlas.com/stats/
+43,Tulsa,OK,Oklahoma,22,https://carpetcleaningatlas.com/oklahoma/tulsa/,https://carpetcleaningatlas.com/stats/
+44,Katy,TX,Texas,21,https://carpetcleaningatlas.com/texas/katy/,https://carpetcleaningatlas.com/stats/
+45,Plano,TX,Texas,21,https://carpetcleaningatlas.com/texas/plano/,https://carpetcleaningatlas.com/stats/
+46,Fayetteville,NC,North Carolina,20,https://carpetcleaningatlas.com/north-carolina/fayetteville/,https://carpetcleaningatlas.com/stats/
+47,Knoxville,TN,Tennessee,20,https://carpetcleaningatlas.com/tennessee/knoxville/,https://carpetcleaningatlas.com/stats/
+48,Miami,FL,Florida,20,https://carpetcleaningatlas.com/florida/miami/,https://carpetcleaningatlas.com/stats/
+49,Pittsburgh,PA,Pennsylvania,20,https://carpetcleaningatlas.com/pennsylvania/pittsburgh/,https://carpetcleaningatlas.com/stats/
+50,Richmond,VA,Virginia,20,https://carpetcleaningatlas.com/virginia/richmond/,https://carpetcleaningatlas.com/stats/
+51,Virginia Beach,VA,Virginia,20,https://carpetcleaningatlas.com/virginia/virginia-beach/,https://carpetcleaningatlas.com/stats/
+52,Gilbert,AZ,Arizona,19,https://carpetcleaningatlas.com/arizona/gilbert/,https://carpetcleaningatlas.com/stats/
+53,Escondido,CA,California,18,https://carpetcleaningatlas.com/california/escondido/,https://carpetcleaningatlas.com/stats/
+54,Philadelphia,PA,Pennsylvania,18,https://carpetcleaningatlas.com/pennsylvania/philadelphia/,https://carpetcleaningatlas.com/stats/
+55,Santa Ana,CA,California,18,https://carpetcleaningatlas.com/california/santa-ana/,https://carpetcleaningatlas.com/stats/
+56,Bakersfield,CA,California,17,https://carpetcleaningatlas.com/california/bakersfield/,https://carpetcleaningatlas.com/stats/
+57,Bend,OR,Oregon,17,https://carpetcleaningatlas.com/oregon/bend/,https://carpetcleaningatlas.com/stats/
+58,Reno,NV,Nevada,17,https://carpetcleaningatlas.com/nevada/reno/,https://carpetcleaningatlas.com/stats/
+59,Riverside,CA,California,17,https://carpetcleaningatlas.com/california/riverside/,https://carpetcleaningatlas.com/stats/
+60,Chula Vista,CA,California,16,https://carpetcleaningatlas.com/california/chula-vista/,https://carpetcleaningatlas.com/stats/
+61,Fort Myers,FL,Florida,16,https://carpetcleaningatlas.com/florida/fort-myers/,https://carpetcleaningatlas.com/stats/
+62,Marietta,GA,Georgia,16,https://carpetcleaningatlas.com/georgia/marietta/,https://carpetcleaningatlas.com/stats/
+63,Naples,FL,Florida,16,https://carpetcleaningatlas.com/florida/naples/,https://carpetcleaningatlas.com/stats/
+64,Vancouver,WA,Washington,16,https://carpetcleaningatlas.com/washington/vancouver/,https://carpetcleaningatlas.com/stats/
+65,Aurora,CO,Colorado,15,https://carpetcleaningatlas.com/colorado/aurora/,https://carpetcleaningatlas.com/stats/
+66,Boston,MA,Massachusetts,15,https://carpetcleaningatlas.com/massachusetts/boston/,https://carpetcleaningatlas.com/stats/
+67,El Cajon,CA,California,15,https://carpetcleaningatlas.com/california/el-cajon/,https://carpetcleaningatlas.com/stats/
+68,Greensboro,NC,North Carolina,15,https://carpetcleaningatlas.com/north-carolina/greensboro/,https://carpetcleaningatlas.com/stats/
+69,Irvine,CA,California,15,https://carpetcleaningatlas.com/california/irvine/,https://carpetcleaningatlas.com/stats/
+70,Kansas City,MO,Missouri,15,https://carpetcleaningatlas.com/missouri/kansas-city/,https://carpetcleaningatlas.com/stats/
+71,Winston-Salem,NC,North Carolina,15,https://carpetcleaningatlas.com/north-carolina/winston-salem/,https://carpetcleaningatlas.com/stats/
+72,Baltimore,MD,Maryland,14,https://carpetcleaningatlas.com/maryland/baltimore/,https://carpetcleaningatlas.com/stats/
+73,Columbia,SC,South Carolina,14,https://carpetcleaningatlas.com/south-carolina/columbia/,https://carpetcleaningatlas.com/stats/
+74,Fort Wayne,IN,Indiana,14,https://carpetcleaningatlas.com/indiana/fort-wayne/,https://carpetcleaningatlas.com/stats/
+75,Lexington,KY,Kentucky,14,https://carpetcleaningatlas.com/kentucky/lexington/,https://carpetcleaningatlas.com/stats/
+76,Murrieta,CA,California,14,https://carpetcleaningatlas.com/california/murrieta/,https://carpetcleaningatlas.com/stats/
+77,Salem,OR,Oregon,14,https://carpetcleaningatlas.com/oregon/salem/,https://carpetcleaningatlas.com/stats/
+78,Bradenton,FL,Florida,13,https://carpetcleaningatlas.com/florida/bradenton/,https://carpetcleaningatlas.com/stats/
+79,Cincinnati,OH,Ohio,13,https://carpetcleaningatlas.com/ohio/cincinnati/,https://carpetcleaningatlas.com/stats/
+80,Madison,WI,Wisconsin,13,https://carpetcleaningatlas.com/wisconsin/madison/,https://carpetcleaningatlas.com/stats/
+81,McKinney,TX,Texas,13,https://carpetcleaningatlas.com/texas/mckinney/,https://carpetcleaningatlas.com/stats/
+82,Pensacola,FL,Florida,13,https://carpetcleaningatlas.com/florida/pensacola/,https://carpetcleaningatlas.com/stats/
+83,Tempe,AZ,Arizona,13,https://carpetcleaningatlas.com/arizona/tempe/,https://carpetcleaningatlas.com/stats/
+84,West Palm Beach,FL,Florida,13,https://carpetcleaningatlas.com/florida/west-palm-beach/,https://carpetcleaningatlas.com/stats/
+85,Woodbridge,VA,Virginia,13,https://carpetcleaningatlas.com/virginia/woodbridge/,https://carpetcleaningatlas.com/stats/
+86,Alpharetta,GA,Georgia,12,https://carpetcleaningatlas.com/georgia/alpharetta/,https://carpetcleaningatlas.com/stats/
+87,Augusta,GA,Georgia,12,https://carpetcleaningatlas.com/georgia/augusta/,https://carpetcleaningatlas.com/stats/
+88,Dayton,OH,Ohio,12,https://carpetcleaningatlas.com/ohio/dayton/,https://carpetcleaningatlas.com/stats/
+89,Fargo,ND,North Dakota,12,https://carpetcleaningatlas.com/north-dakota/fargo/,https://carpetcleaningatlas.com/stats/
+90,Long Beach,CA,California,12,https://carpetcleaningatlas.com/california/long-beach/,https://carpetcleaningatlas.com/stats/
+91,Mobile,AL,Alabama,12,https://carpetcleaningatlas.com/alabama/mobile/,https://carpetcleaningatlas.com/stats/
+92,Peoria,AZ,Arizona,12,https://carpetcleaningatlas.com/arizona/peoria/,https://carpetcleaningatlas.com/stats/
+93,Redding,CA,California,12,https://carpetcleaningatlas.com/california/redding/,https://carpetcleaningatlas.com/stats/
+94,Roseville,CA,California,12,https://carpetcleaningatlas.com/california/roseville/,https://carpetcleaningatlas.com/stats/
+95,Scottsdale,AZ,Arizona,12,https://carpetcleaningatlas.com/arizona/scottsdale/,https://carpetcleaningatlas.com/stats/
+96,Wichita,KS,Kansas,12,https://carpetcleaningatlas.com/kansas/wichita/,https://carpetcleaningatlas.com/stats/
+97,Amarillo,TX,Texas,11,https://carpetcleaningatlas.com/texas/amarillo/,https://carpetcleaningatlas.com/stats/
+98,Appleton,WI,Wisconsin,11,https://carpetcleaningatlas.com/wisconsin/appleton/,https://carpetcleaningatlas.com/stats/
+99,Arlington,VA,Virginia,11,https://carpetcleaningatlas.com/virginia/arlington/,https://carpetcleaningatlas.com/stats/
+100,Canton,OH,Ohio,11,https://carpetcleaningatlas.com/ohio/canton/,https://carpetcleaningatlas.com/stats/
+101,Cape Coral,FL,Florida,11,https://carpetcleaningatlas.com/florida/cape-coral/,https://carpetcleaningatlas.com/stats/
+102,College Station,TX,Texas,11,https://carpetcleaningatlas.com/texas/college-station/,https://carpetcleaningatlas.com/stats/
+103,Concord,CA,California,11,https://carpetcleaningatlas.com/california/concord/,https://carpetcleaningatlas.com/stats/
+104,Corona,CA,California,11,https://carpetcleaningatlas.com/california/corona/,https://carpetcleaningatlas.com/stats/
+105,Fredericksburg,VA,Virginia,11,https://carpetcleaningatlas.com/virginia/fredericksburg/,https://carpetcleaningatlas.com/stats/
+106,Greenville,SC,South Carolina,11,https://carpetcleaningatlas.com/south-carolina/greenville/,https://carpetcleaningatlas.com/stats/
+107,Lincoln,NE,Nebraska,11,https://carpetcleaningatlas.com/nebraska/lincoln/,https://carpetcleaningatlas.com/stats/
+108,Longmont,CO,Colorado,11,https://carpetcleaningatlas.com/colorado/longmont/,https://carpetcleaningatlas.com/stats/
+109,Modesto,CA,California,11,https://carpetcleaningatlas.com/california/modesto/,https://carpetcleaningatlas.com/stats/
+110,Montgomery,AL,Alabama,11,https://carpetcleaningatlas.com/alabama/montgomery/,https://carpetcleaningatlas.com/stats/
+111,Myrtle Beach,SC,South Carolina,11,https://carpetcleaningatlas.com/south-carolina/myrtle-beach/,https://carpetcleaningatlas.com/stats/
+112,Saint Louis,MO,Missouri,11,https://carpetcleaningatlas.com/missouri/saint-louis/,https://carpetcleaningatlas.com/stats/
+113,San Marcos,CA,California,11,https://carpetcleaningatlas.com/california/san-marcos/,https://carpetcleaningatlas.com/stats/
+114,Santa Maria,CA,California,11,https://carpetcleaningatlas.com/california/santa-maria/,https://carpetcleaningatlas.com/stats/
+115,Santa Rosa,CA,California,11,https://carpetcleaningatlas.com/california/santa-rosa/,https://carpetcleaningatlas.com/stats/
+116,Springfield,MO,Missouri,11,https://carpetcleaningatlas.com/missouri/springfield/,https://carpetcleaningatlas.com/stats/
+117,Toledo,OH,Ohio,11,https://carpetcleaningatlas.com/ohio/toledo/,https://carpetcleaningatlas.com/stats/
+118,Anaheim,CA,California,10,https://carpetcleaningatlas.com/california/anaheim/,https://carpetcleaningatlas.com/stats/
+119,Chandler,AZ,Arizona,10,https://carpetcleaningatlas.com/arizona/chandler/,https://carpetcleaningatlas.com/stats/
+120,Chesapeake,VA,Virginia,10,https://carpetcleaningatlas.com/virginia/chesapeake/,https://carpetcleaningatlas.com/stats/
+121,Chico,CA,California,10,https://carpetcleaningatlas.com/california/chico/,https://carpetcleaningatlas.com/stats/
+122,Clarksville,TN,Tennessee,10,https://carpetcleaningatlas.com/tennessee/clarksville/,https://carpetcleaningatlas.com/stats/
+123,Cleveland,OH,Ohio,10,https://carpetcleaningatlas.com/ohio/cleveland/,https://carpetcleaningatlas.com/stats/
+124,Costa Mesa,CA,California,10,https://carpetcleaningatlas.com/california/costa-mesa/,https://carpetcleaningatlas.com/stats/
+125,Cumming,GA,Georgia,10,https://carpetcleaningatlas.com/georgia/cumming/,https://carpetcleaningatlas.com/stats/
+126,Eugene,OR,Oregon,10,https://carpetcleaningatlas.com/oregon/eugene/,https://carpetcleaningatlas.com/stats/
+127,Evansville,IN,Indiana,10,https://carpetcleaningatlas.com/indiana/evansville/,https://carpetcleaningatlas.com/stats/
+128,Fort Collins,CO,Colorado,10,https://carpetcleaningatlas.com/colorado/fort-collins/,https://carpetcleaningatlas.com/stats/
+129,Fort Lauderdale,FL,Florida,10,https://carpetcleaningatlas.com/florida/fort-lauderdale/,https://carpetcleaningatlas.com/stats/
+130,Gaithersburg,MD,Maryland,10,https://carpetcleaningatlas.com/maryland/gaithersburg/,https://carpetcleaningatlas.com/stats/
+131,Garland,TX,Texas,10,https://carpetcleaningatlas.com/texas/garland/,https://carpetcleaningatlas.com/stats/
+132,Hollywood,FL,Florida,10,https://carpetcleaningatlas.com/florida/hollywood/,https://carpetcleaningatlas.com/stats/
+133,Loveland,CO,Colorado,10,https://carpetcleaningatlas.com/colorado/loveland/,https://carpetcleaningatlas.com/stats/
+134,Minneapolis,MN,Minnesota,10,https://carpetcleaningatlas.com/minnesota/minneapolis/,https://carpetcleaningatlas.com/stats/
+135,Moreno Valley,CA,California,10,https://carpetcleaningatlas.com/california/moreno-valley/,https://carpetcleaningatlas.com/stats/
+136,Norfolk,VA,Virginia,10,https://carpetcleaningatlas.com/virginia/norfolk/,https://carpetcleaningatlas.com/stats/
+137,Orange,CA,California,10,https://carpetcleaningatlas.com/california/orange/,https://carpetcleaningatlas.com/stats/
+138,Palm Desert,CA,California,10,https://carpetcleaningatlas.com/california/palm-desert/,https://carpetcleaningatlas.com/stats/
+139,Salt Lake City,UT,Utah,10,https://carpetcleaningatlas.com/utah/salt-lake-city/,https://carpetcleaningatlas.com/stats/
+140,Spring Hill,FL,Florida,10,https://carpetcleaningatlas.com/florida/spring-hill/,https://carpetcleaningatlas.com/stats/
+141,Tacoma,WA,Washington,10,https://carpetcleaningatlas.com/washington/tacoma/,https://carpetcleaningatlas.com/stats/
+142,Tallahassee,FL,Florida,10,https://carpetcleaningatlas.com/florida/tallahassee/,https://carpetcleaningatlas.com/stats/
+143,Anchorage,AK,Alaska,9,https://carpetcleaningatlas.com/alaska/anchorage/,https://carpetcleaningatlas.com/stats/
+144,Bellingham,WA,Washington,9,https://carpetcleaningatlas.com/washington/bellingham/,https://carpetcleaningatlas.com/stats/
+145,Camarillo,CA,California,9,https://carpetcleaningatlas.com/california/camarillo/,https://carpetcleaningatlas.com/stats/
+146,Carlsbad,CA,California,9,https://carpetcleaningatlas.com/california/carlsbad/,https://carpetcleaningatlas.com/stats/
+147,Castle Rock,CO,Colorado,9,https://carpetcleaningatlas.com/colorado/castle-rock/,https://carpetcleaningatlas.com/stats/
+148,Centennial,CO,Colorado,9,https://carpetcleaningatlas.com/colorado/centennial/,https://carpetcleaningatlas.com/stats/
+149,Falls Church,VA,Virginia,9,https://carpetcleaningatlas.com/virginia/falls-church/,https://carpetcleaningatlas.com/stats/
+150,Glendale,AZ,Arizona,9,https://carpetcleaningatlas.com/arizona/glendale/,https://carpetcleaningatlas.com/stats/
+151,Hayward,CA,California,9,https://carpetcleaningatlas.com/california/hayward/,https://carpetcleaningatlas.com/stats/
+152,Henderson,NV,Nevada,9,https://carpetcleaningatlas.com/nevada/henderson/,https://carpetcleaningatlas.com/stats/
+153,Honolulu,HI,Hawaii,9,https://carpetcleaningatlas.com/hawaii/honolulu/,https://carpetcleaningatlas.com/stats/
+154,Kissimmee,FL,Florida,9,https://carpetcleaningatlas.com/florida/kissimmee/,https://carpetcleaningatlas.com/stats/
+155,Lawrenceville,GA,Georgia,9,https://carpetcleaningatlas.com/georgia/lawrenceville/,https://carpetcleaningatlas.com/stats/
+156,Lowell,MA,Massachusetts,9,https://carpetcleaningatlas.com/massachusetts/lowell/,https://carpetcleaningatlas.com/stats/
+157,Missoula,MT,Montana,9,https://carpetcleaningatlas.com/montana/missoula/,https://carpetcleaningatlas.com/stats/
+158,Mountain View,CA,California,9,https://carpetcleaningatlas.com/california/mountain-view/,https://carpetcleaningatlas.com/stats/
+159,Ocala,FL,Florida,9,https://carpetcleaningatlas.com/florida/ocala/,https://carpetcleaningatlas.com/stats/
+160,Overland Park,KS,Kansas,9,https://carpetcleaningatlas.com/kansas/overland-park/,https://carpetcleaningatlas.com/stats/
+161,Pflugerville,TX,Texas,9,https://carpetcleaningatlas.com/texas/pflugerville/,https://carpetcleaningatlas.com/stats/
+162,Rancho Cucamonga,CA,California,9,https://carpetcleaningatlas.com/california/rancho-cucamonga/,https://carpetcleaningatlas.com/stats/
+163,Rochester,NY,New York,9,https://carpetcleaningatlas.com/new-york/rochester/,https://carpetcleaningatlas.com/stats/
+164,Spokane,WA,Washington,9,https://carpetcleaningatlas.com/washington/spokane/,https://carpetcleaningatlas.com/stats/
+165,Spring,TX,Texas,9,https://carpetcleaningatlas.com/texas/spring/,https://carpetcleaningatlas.com/stats/
+166,Springfield,VA,Virginia,9,https://carpetcleaningatlas.com/virginia/springfield/,https://carpetcleaningatlas.com/stats/
+167,Thornton,CO,Colorado,9,https://carpetcleaningatlas.com/colorado/thornton/,https://carpetcleaningatlas.com/stats/
+168,Akron,OH,Ohio,8,https://carpetcleaningatlas.com/ohio/akron/,https://carpetcleaningatlas.com/stats/
+169,Ann Arbor,MI,Michigan,8,https://carpetcleaningatlas.com/michigan/ann-arbor/,https://carpetcleaningatlas.com/stats/
+170,Arlington,TX,Texas,8,https://carpetcleaningatlas.com/texas/arlington/,https://carpetcleaningatlas.com/stats/
+171,Bellevue,WA,Washington,8,https://carpetcleaningatlas.com/washington/bellevue/,https://carpetcleaningatlas.com/stats/
+172,Billings,MT,Montana,8,https://carpetcleaningatlas.com/montana/billings/,https://carpetcleaningatlas.com/stats/
+173,Bridgeport,CT,Connecticut,8,https://carpetcleaningatlas.com/connecticut/bridgeport/,https://carpetcleaningatlas.com/stats/
+174,Buffalo,NY,New York,8,https://carpetcleaningatlas.com/new-york/buffalo/,https://carpetcleaningatlas.com/stats/
+175,Carmel,IN,Indiana,8,https://carpetcleaningatlas.com/indiana/carmel/,https://carpetcleaningatlas.com/stats/
+176,Columbia,MO,Missouri,8,https://carpetcleaningatlas.com/missouri/columbia/,https://carpetcleaningatlas.com/stats/
+177,Elgin,IL,Illinois,8,https://carpetcleaningatlas.com/illinois/elgin/,https://carpetcleaningatlas.com/stats/
+178,Franklin,TN,Tennessee,8,https://carpetcleaningatlas.com/tennessee/franklin/,https://carpetcleaningatlas.com/stats/
+179,Fremont,CA,California,8,https://carpetcleaningatlas.com/california/fremont/,https://carpetcleaningatlas.com/stats/
+180,Frisco,TX,Texas,8,https://carpetcleaningatlas.com/texas/frisco/,https://carpetcleaningatlas.com/stats/
+181,Gainesville,FL,Florida,8,https://carpetcleaningatlas.com/florida/gainesville/,https://carpetcleaningatlas.com/stats/
+182,Grand Junction,CO,Colorado,8,https://carpetcleaningatlas.com/colorado/grand-junction/,https://carpetcleaningatlas.com/stats/
+183,Greeley,CO,Colorado,8,https://carpetcleaningatlas.com/colorado/greeley/,https://carpetcleaningatlas.com/stats/
+184,Huntington Beach,CA,California,8,https://carpetcleaningatlas.com/california/huntington-beach/,https://carpetcleaningatlas.com/stats/
+185,Idaho Falls,ID,Idaho,8,https://carpetcleaningatlas.com/idaho/idaho-falls/,https://carpetcleaningatlas.com/stats/
+186,Irving,TX,Texas,8,https://carpetcleaningatlas.com/texas/irving/,https://carpetcleaningatlas.com/stats/
+187,Lansing,MI,Michigan,8,https://carpetcleaningatlas.com/michigan/lansing/,https://carpetcleaningatlas.com/stats/
+188,Medford,OR,Oregon,8,https://carpetcleaningatlas.com/oregon/medford/,https://carpetcleaningatlas.com/stats/
+189,Meridian,ID,Idaho,8,https://carpetcleaningatlas.com/idaho/meridian/,https://carpetcleaningatlas.com/stats/
+190,Mesquite,TX,Texas,8,https://carpetcleaningatlas.com/texas/mesquite/,https://carpetcleaningatlas.com/stats/
+191,Oakland,CA,California,8,https://carpetcleaningatlas.com/california/oakland/,https://carpetcleaningatlas.com/stats/
+192,Ogden,UT,Utah,8,https://carpetcleaningatlas.com/utah/ogden/,https://carpetcleaningatlas.com/stats/
+193,Pearland,TX,Texas,8,https://carpetcleaningatlas.com/texas/pearland/,https://carpetcleaningatlas.com/stats/
+194,Rexburg,ID,Idaho,8,https://carpetcleaningatlas.com/idaho/rexburg/,https://carpetcleaningatlas.com/stats/
+195,Rockford,IL,Illinois,8,https://carpetcleaningatlas.com/illinois/rockford/,https://carpetcleaningatlas.com/stats/
+196,Rogers,AR,Arkansas,8,https://carpetcleaningatlas.com/arkansas/rogers/,https://carpetcleaningatlas.com/stats/
+197,Saint Paul,MN,Minnesota,8,https://carpetcleaningatlas.com/minnesota/saint-paul/,https://carpetcleaningatlas.com/stats/
+198,Sandy,UT,Utah,8,https://carpetcleaningatlas.com/utah/sandy/,https://carpetcleaningatlas.com/stats/
+199,South Salt Lake,UT,Utah,8,https://carpetcleaningatlas.com/utah/south-salt-lake/,https://carpetcleaningatlas.com/stats/
+200,Sparks,NV,Nevada,8,https://carpetcleaningatlas.com/nevada/sparks/,https://carpetcleaningatlas.com/stats/
+201,Stockton,CA,California,8,https://carpetcleaningatlas.com/california/stockton/,https://carpetcleaningatlas.com/stats/
+202,Temecula,CA,California,8,https://carpetcleaningatlas.com/california/temecula/,https://carpetcleaningatlas.com/stats/
+203,The Woodlands,TX,Texas,8,https://carpetcleaningatlas.com/texas/the-woodlands/,https://carpetcleaningatlas.com/stats/
+204,Tyler,TX,Texas,8,https://carpetcleaningatlas.com/texas/tyler/,https://carpetcleaningatlas.com/stats/
+205,Ventura,CA,California,8,https://carpetcleaningatlas.com/california/ventura/,https://carpetcleaningatlas.com/stats/
+206,Visalia,CA,California,8,https://carpetcleaningatlas.com/california/visalia/,https://carpetcleaningatlas.com/stats/
+207,Wenatchee,WA,Washington,8,https://carpetcleaningatlas.com/washington/wenatchee/,https://carpetcleaningatlas.com/stats/
+208,Westminster,CO,Colorado,8,https://carpetcleaningatlas.com/colorado/westminster/,https://carpetcleaningatlas.com/stats/
+209,Williamsburg,VA,Virginia,8,https://carpetcleaningatlas.com/virginia/williamsburg/,https://carpetcleaningatlas.com/stats/
+210,Wilmington,DE,Delaware,8,https://carpetcleaningatlas.com/delaware/wilmington/,https://carpetcleaningatlas.com/stats/
+211,York,PA,Pennsylvania,8,https://carpetcleaningatlas.com/pennsylvania/york/,https://carpetcleaningatlas.com/stats/
+212,Yuma,AZ,Arizona,8,https://carpetcleaningatlas.com/arizona/yuma/,https://carpetcleaningatlas.com/stats/
+213,Baton Rouge,LA,Louisiana,7,https://carpetcleaningatlas.com/louisiana/baton-rouge/,https://carpetcleaningatlas.com/stats/
+214,Beverly Hills,CA,California,7,https://carpetcleaningatlas.com/california/beverly-hills/,https://carpetcleaningatlas.com/stats/
+215,Boca Raton,FL,Florida,7,https://carpetcleaningatlas.com/florida/boca-raton/,https://carpetcleaningatlas.com/stats/
+216,Broken Arrow,OK,Oklahoma,7,https://carpetcleaningatlas.com/oklahoma/broken-arrow/,https://carpetcleaningatlas.com/stats/
+217,Cambridge,MA,Massachusetts,7,https://carpetcleaningatlas.com/massachusetts/cambridge/,https://carpetcleaningatlas.com/stats/
+218,Champaign,IL,Illinois,7,https://carpetcleaningatlas.com/illinois/champaign/,https://carpetcleaningatlas.com/stats/
+219,Cheyenne,WY,Wyoming,7,https://carpetcleaningatlas.com/wyoming/cheyenne/,https://carpetcleaningatlas.com/stats/
+220,Citrus Heights,CA,California,7,https://carpetcleaningatlas.com/california/citrus-heights/,https://carpetcleaningatlas.com/stats/
+221,Coeur D Alene,ID,Idaho,7,https://carpetcleaningatlas.com/idaho/coeur-d-alene/,https://carpetcleaningatlas.com/stats/
+222,Commerce City,CO,Colorado,7,https://carpetcleaningatlas.com/colorado/commerce-city/,https://carpetcleaningatlas.com/stats/
+223,Concord,NC,North Carolina,7,https://carpetcleaningatlas.com/north-carolina/concord/,https://carpetcleaningatlas.com/stats/
+224,Durham,NC,North Carolina,7,https://carpetcleaningatlas.com/north-carolina/durham/,https://carpetcleaningatlas.com/stats/
+225,Englewood,CO,Colorado,7,https://carpetcleaningatlas.com/colorado/englewood/,https://carpetcleaningatlas.com/stats/
+226,Fairfax,VA,Virginia,7,https://carpetcleaningatlas.com/virginia/fairfax/,https://carpetcleaningatlas.com/stats/
+227,Folsom,CA,California,7,https://carpetcleaningatlas.com/california/folsom/,https://carpetcleaningatlas.com/stats/
+228,Framingham,MA,Massachusetts,7,https://carpetcleaningatlas.com/massachusetts/framingham/,https://carpetcleaningatlas.com/stats/
+229,Gastonia,NC,North Carolina,7,https://carpetcleaningatlas.com/north-carolina/gastonia/,https://carpetcleaningatlas.com/stats/
+230,Grand Rapids,MI,Michigan,7,https://carpetcleaningatlas.com/michigan/grand-rapids/,https://carpetcleaningatlas.com/stats/
+231,Janesville,WI,Wisconsin,7,https://carpetcleaningatlas.com/wisconsin/janesville/,https://carpetcleaningatlas.com/stats/
+232,Laguna Niguel,CA,California,7,https://carpetcleaningatlas.com/california/laguna-niguel/,https://carpetcleaningatlas.com/stats/
+233,Littleton,CO,Colorado,7,https://carpetcleaningatlas.com/colorado/littleton/,https://carpetcleaningatlas.com/stats/
+234,Lubbock,TX,Texas,7,https://carpetcleaningatlas.com/texas/lubbock/,https://carpetcleaningatlas.com/stats/
+235,Minot,ND,North Dakota,7,https://carpetcleaningatlas.com/north-dakota/minot/,https://carpetcleaningatlas.com/stats/
+236,Mishawaka,IN,Indiana,7,https://carpetcleaningatlas.com/indiana/mishawaka/,https://carpetcleaningatlas.com/stats/
+237,Monterey,CA,California,7,https://carpetcleaningatlas.com/california/monterey/,https://carpetcleaningatlas.com/stats/
+238,Mooresville,NC,North Carolina,7,https://carpetcleaningatlas.com/north-carolina/mooresville/,https://carpetcleaningatlas.com/stats/
+239,Murfreesboro,TN,Tennessee,7,https://carpetcleaningatlas.com/tennessee/murfreesboro/,https://carpetcleaningatlas.com/stats/
+240,Naperville,IL,Illinois,7,https://carpetcleaningatlas.com/illinois/naperville/,https://carpetcleaningatlas.com/stats/
+241,New Orleans,LA,Louisiana,7,https://carpetcleaningatlas.com/louisiana/new-orleans/,https://carpetcleaningatlas.com/stats/
+242,Newark,OH,Ohio,7,https://carpetcleaningatlas.com/ohio/newark/,https://carpetcleaningatlas.com/stats/
+243,Palm Bay,FL,Florida,7,https://carpetcleaningatlas.com/florida/palm-bay/,https://carpetcleaningatlas.com/stats/
+244,Pasadena,CA,California,7,https://carpetcleaningatlas.com/california/pasadena/,https://carpetcleaningatlas.com/stats/
+245,Provo,UT,Utah,7,https://carpetcleaningatlas.com/utah/provo/,https://carpetcleaningatlas.com/stats/
+246,Quincy,MA,Massachusetts,7,https://carpetcleaningatlas.com/massachusetts/quincy/,https://carpetcleaningatlas.com/stats/
+247,Richmond,TX,Texas,7,https://carpetcleaningatlas.com/texas/richmond/,https://carpetcleaningatlas.com/stats/
+248,Riverview,FL,Florida,7,https://carpetcleaningatlas.com/florida/riverview/,https://carpetcleaningatlas.com/stats/
+249,Round Rock,TX,Texas,7,https://carpetcleaningatlas.com/texas/round-rock/,https://carpetcleaningatlas.com/stats/
+250,Salinas,CA,California,7,https://carpetcleaningatlas.com/california/salinas/,https://carpetcleaningatlas.com/stats/

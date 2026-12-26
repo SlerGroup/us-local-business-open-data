@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,168,https://gymsatlas.com/texas/houston/,https://gymsatlas.com/stats/
+2,Chicago,IL,Illinois,166,https://gymsatlas.com/illinois/chicago/,https://gymsatlas.com/stats/
+3,New York,NY,New York,148,https://gymsatlas.com/new-york/new-york/,https://gymsatlas.com/stats/
+4,San Antonio,TX,Texas,126,https://gymsatlas.com/texas/san-antonio/,https://gymsatlas.com/stats/
+5,San Diego,CA,California,108,https://gymsatlas.com/california/san-diego/,https://gymsatlas.com/stats/
+6,Los Angeles,CA,California,107,https://gymsatlas.com/california/los-angeles/,https://gymsatlas.com/stats/
+7,Austin,TX,Texas,100,https://gymsatlas.com/texas/austin/,https://gymsatlas.com/stats/
+8,Las Vegas,NV,Nevada,99,https://gymsatlas.com/nevada/las-vegas/,https://gymsatlas.com/stats/
+9,Atlanta,GA,Georgia,96,https://gymsatlas.com/georgia/atlanta/,https://gymsatlas.com/stats/
+10,Dallas,TX,Texas,92,https://gymsatlas.com/texas/dallas/,https://gymsatlas.com/stats/
+11,Miami,FL,Florida,89,https://gymsatlas.com/florida/miami/,https://gymsatlas.com/stats/
+12,Phoenix,AZ,Arizona,83,https://gymsatlas.com/arizona/phoenix/,https://gymsatlas.com/stats/
+13,Jacksonville,FL,Florida,76,https://gymsatlas.com/florida/jacksonville/,https://gymsatlas.com/stats/
+14,Seattle,WA,Washington,69,https://gymsatlas.com/washington/seattle/,https://gymsatlas.com/stats/
+15,Tampa,FL,Florida,68,https://gymsatlas.com/florida/tampa/,https://gymsatlas.com/stats/
+16,Charlotte,NC,North Carolina,65,https://gymsatlas.com/north-carolina/charlotte/,https://gymsatlas.com/stats/
+17,Denver,CO,Colorado,65,https://gymsatlas.com/colorado/denver/,https://gymsatlas.com/stats/
+18,Brooklyn,NY,New York,64,https://gymsatlas.com/new-york/brooklyn/,https://gymsatlas.com/stats/
+19,El Paso,TX,Texas,62,https://gymsatlas.com/texas/el-paso/,https://gymsatlas.com/stats/
+20,Philadelphia,PA,Pennsylvania,62,https://gymsatlas.com/pennsylvania/philadelphia/,https://gymsatlas.com/stats/
+21,Columbus,OH,Ohio,60,https://gymsatlas.com/ohio/columbus/,https://gymsatlas.com/stats/
+22,Portland,OR,Oregon,60,https://gymsatlas.com/oregon/portland/,https://gymsatlas.com/stats/
+23,Indianapolis,IN,Indiana,59,https://gymsatlas.com/indiana/indianapolis/,https://gymsatlas.com/stats/
+24,Orlando,FL,Florida,59,https://gymsatlas.com/florida/orlando/,https://gymsatlas.com/stats/
+25,Fort Worth,TX,Texas,57,https://gymsatlas.com/texas/fort-worth/,https://gymsatlas.com/stats/
+26,Albuquerque,NM,New Mexico,55,https://gymsatlas.com/new-mexico/albuquerque/,https://gymsatlas.com/stats/
+27,Tucson,AZ,Arizona,54,https://gymsatlas.com/arizona/tucson/,https://gymsatlas.com/stats/
+28,Cincinnati,OH,Ohio,53,https://gymsatlas.com/ohio/cincinnati/,https://gymsatlas.com/stats/
+29,Sacramento,CA,California,53,https://gymsatlas.com/california/sacramento/,https://gymsatlas.com/stats/
+30,San Jose,CA,California,53,https://gymsatlas.com/california/san-jose/,https://gymsatlas.com/stats/
+31,Minneapolis,MN,Minnesota,50,https://gymsatlas.com/minnesota/minneapolis/,https://gymsatlas.com/stats/
+32,Oklahoma City,OK,Oklahoma,47,https://gymsatlas.com/oklahoma/oklahoma-city/,https://gymsatlas.com/stats/
+33,San Francisco,CA,California,47,https://gymsatlas.com/california/san-francisco/,https://gymsatlas.com/stats/
+34,Scottsdale,AZ,Arizona,47,https://gymsatlas.com/arizona/scottsdale/,https://gymsatlas.com/stats/
+35,Louisville,KY,Kentucky,46,https://gymsatlas.com/kentucky/louisville/,https://gymsatlas.com/stats/
+36,Nashville,TN,Tennessee,45,https://gymsatlas.com/tennessee/nashville/,https://gymsatlas.com/stats/
+37,Pittsburgh,PA,Pennsylvania,45,https://gymsatlas.com/pennsylvania/pittsburgh/,https://gymsatlas.com/stats/
+38,St Louis,MO,Missouri,44,https://gymsatlas.com/missouri/st-louis/,https://gymsatlas.com/stats/
+39,Washington,DC,District of Columbia,44,https://gymsatlas.com/district-of-columbia/washington/,https://gymsatlas.com/stats/
+40,Mesa,AZ,Arizona,42,https://gymsatlas.com/arizona/mesa/,https://gymsatlas.com/stats/
+41,Omaha,NE,Nebraska,41,https://gymsatlas.com/nebraska/omaha/,https://gymsatlas.com/stats/
+42,Raleigh,NC,North Carolina,40,https://gymsatlas.com/north-carolina/raleigh/,https://gymsatlas.com/stats/
+43,Colorado Springs,CO,Colorado,38,https://gymsatlas.com/colorado/colorado-springs/,https://gymsatlas.com/stats/
+44,Kansas City,MO,Missouri,38,https://gymsatlas.com/missouri/kansas-city/,https://gymsatlas.com/stats/
+45,Virginia Beach,VA,Virginia,38,https://gymsatlas.com/virginia/virginia-beach/,https://gymsatlas.com/stats/
+46,Knoxville,TN,Tennessee,36,https://gymsatlas.com/tennessee/knoxville/,https://gymsatlas.com/stats/
+47,Madison,WI,Wisconsin,36,https://gymsatlas.com/wisconsin/madison/,https://gymsatlas.com/stats/
+48,Boston,MA,Massachusetts,34,https://gymsatlas.com/massachusetts/boston/,https://gymsatlas.com/stats/
+49,Lexington,KY,Kentucky,34,https://gymsatlas.com/kentucky/lexington/,https://gymsatlas.com/stats/
+50,Spring,TX,Texas,34,https://gymsatlas.com/texas/spring/,https://gymsatlas.com/stats/
+51,Lincoln,NE,Nebraska,33,https://gymsatlas.com/nebraska/lincoln/,https://gymsatlas.com/stats/
+52,Sarasota,FL,Florida,33,https://gymsatlas.com/florida/sarasota/,https://gymsatlas.com/stats/
+53,Arlington,TX,Texas,32,https://gymsatlas.com/texas/arlington/,https://gymsatlas.com/stats/
+54,Baton Rouge,LA,Louisiana,32,https://gymsatlas.com/louisiana/baton-rouge/,https://gymsatlas.com/stats/
+55,Spokane,WA,Washington,32,https://gymsatlas.com/washington/spokane/,https://gymsatlas.com/stats/
+56,Long Beach,CA,California,31,https://gymsatlas.com/california/long-beach/,https://gymsatlas.com/stats/
+57,Milwaukee,WI,Wisconsin,31,https://gymsatlas.com/wisconsin/milwaukee/,https://gymsatlas.com/stats/
+58,Tallahassee,FL,Florida,31,https://gymsatlas.com/florida/tallahassee/,https://gymsatlas.com/stats/
+59,Boca Raton,FL,Florida,30,https://gymsatlas.com/florida/boca-raton/,https://gymsatlas.com/stats/
+60,Chandler,AZ,Arizona,30,https://gymsatlas.com/arizona/chandler/,https://gymsatlas.com/stats/
+61,Tulsa,OK,Oklahoma,30,https://gymsatlas.com/oklahoma/tulsa/,https://gymsatlas.com/stats/
+62,Wichita,KS,Kansas,30,https://gymsatlas.com/kansas/wichita/,https://gymsatlas.com/stats/
+63,Irvine,CA,California,29,https://gymsatlas.com/california/irvine/,https://gymsatlas.com/stats/
+64,New Orleans,LA,Louisiana,29,https://gymsatlas.com/louisiana/new-orleans/,https://gymsatlas.com/stats/
+65,Plano,TX,Texas,29,https://gymsatlas.com/texas/plano/,https://gymsatlas.com/stats/
+66,Richmond,VA,Virginia,29,https://gymsatlas.com/virginia/richmond/,https://gymsatlas.com/stats/
+67,Baltimore,MD,Maryland,28,https://gymsatlas.com/maryland/baltimore/,https://gymsatlas.com/stats/
+68,Glendale,AZ,Arizona,28,https://gymsatlas.com/arizona/glendale/,https://gymsatlas.com/stats/
+69,Memphis,TN,Tennessee,28,https://gymsatlas.com/tennessee/memphis/,https://gymsatlas.com/stats/
+70,Overland Park,KS,Kansas,28,https://gymsatlas.com/kansas/overland-park/,https://gymsatlas.com/stats/
+71,Clearwater,FL,Florida,27,https://gymsatlas.com/florida/clearwater/,https://gymsatlas.com/stats/
+72,Gilbert,AZ,Arizona,27,https://gymsatlas.com/arizona/gilbert/,https://gymsatlas.com/stats/
+73,Marietta,GA,Georgia,27,https://gymsatlas.com/georgia/marietta/,https://gymsatlas.com/stats/
+74,Reno,NV,Nevada,27,https://gymsatlas.com/nevada/reno/,https://gymsatlas.com/stats/
+75,Rochester,NY,New York,27,https://gymsatlas.com/new-york/rochester/,https://gymsatlas.com/stats/
+76,St Petersburg,FL,Florida,27,https://gymsatlas.com/florida/st-petersburg/,https://gymsatlas.com/stats/
+77,Buffalo,NY,New York,26,https://gymsatlas.com/new-york/buffalo/,https://gymsatlas.com/stats/
+78,Fort Collins,CO,Colorado,26,https://gymsatlas.com/colorado/fort-collins/,https://gymsatlas.com/stats/
+79,Greenville,SC,South Carolina,25,https://gymsatlas.com/south-carolina/greenville/,https://gymsatlas.com/stats/
+80,Naples,FL,Florida,25,https://gymsatlas.com/florida/naples/,https://gymsatlas.com/stats/
+81,Bakersfield,CA,California,24,https://gymsatlas.com/california/bakersfield/,https://gymsatlas.com/stats/
+82,Birmingham,AL,Alabama,24,https://gymsatlas.com/alabama/birmingham/,https://gymsatlas.com/stats/
+83,Henderson,NV,Nevada,24,https://gymsatlas.com/nevada/henderson/,https://gymsatlas.com/stats/
+84,Katy,TX,Texas,24,https://gymsatlas.com/texas/katy/,https://gymsatlas.com/stats/
+85,Round Rock,TX,Texas,24,https://gymsatlas.com/texas/round-rock/,https://gymsatlas.com/stats/
+86,Anchorage,AK,Alaska,23,https://gymsatlas.com/alaska/anchorage/,https://gymsatlas.com/stats/
+87,Columbia,SC,South Carolina,23,https://gymsatlas.com/south-carolina/columbia/,https://gymsatlas.com/stats/
+88,Costa Mesa,CA,California,23,https://gymsatlas.com/california/costa-mesa/,https://gymsatlas.com/stats/
+89,Lubbock,TX,Texas,23,https://gymsatlas.com/texas/lubbock/,https://gymsatlas.com/stats/
+90,Meridian,ID,Idaho,23,https://gymsatlas.com/idaho/meridian/,https://gymsatlas.com/stats/
+91,Pasadena,CA,California,23,https://gymsatlas.com/california/pasadena/,https://gymsatlas.com/stats/
+92,Wilmington,NC,North Carolina,23,https://gymsatlas.com/north-carolina/wilmington/,https://gymsatlas.com/stats/
+93,Alexandria,VA,Virginia,22,https://gymsatlas.com/virginia/alexandria/,https://gymsatlas.com/stats/
+94,Alpharetta,GA,Georgia,22,https://gymsatlas.com/georgia/alpharetta/,https://gymsatlas.com/stats/
+95,Bronx,NY,New York,22,https://gymsatlas.com/new-york/bronx/,https://gymsatlas.com/stats/
+96,Chattanooga,TN,Tennessee,22,https://gymsatlas.com/tennessee/chattanooga/,https://gymsatlas.com/stats/
+97,Durham,NC,North Carolina,22,https://gymsatlas.com/north-carolina/durham/,https://gymsatlas.com/stats/
+98,Little Rock,AR,Arkansas,22,https://gymsatlas.com/arkansas/little-rock/,https://gymsatlas.com/stats/
+99,McKinney,TX,Texas,22,https://gymsatlas.com/texas/mckinney/,https://gymsatlas.com/stats/
+100,Riverside,CA,California,22,https://gymsatlas.com/california/riverside/,https://gymsatlas.com/stats/
+101,St Paul,MN,Minnesota,22,https://gymsatlas.com/minnesota/st-paul/,https://gymsatlas.com/stats/
+102,Tempe,AZ,Arizona,22,https://gymsatlas.com/arizona/tempe/,https://gymsatlas.com/stats/
+103,Boulder,CO,Colorado,21,https://gymsatlas.com/colorado/boulder/,https://gymsatlas.com/stats/
+104,Fayetteville,NC,North Carolina,21,https://gymsatlas.com/north-carolina/fayetteville/,https://gymsatlas.com/stats/
+105,Frisco,TX,Texas,21,https://gymsatlas.com/texas/frisco/,https://gymsatlas.com/stats/
+106,Greensboro,NC,North Carolina,21,https://gymsatlas.com/north-carolina/greensboro/,https://gymsatlas.com/stats/
+107,Huntington Beach,CA,California,21,https://gymsatlas.com/california/huntington-beach/,https://gymsatlas.com/stats/
+108,Santa Barbara,CA,California,21,https://gymsatlas.com/california/santa-barbara/,https://gymsatlas.com/stats/
+109,Sioux Falls,SD,South Dakota,21,https://gymsatlas.com/south-dakota/sioux-falls/,https://gymsatlas.com/stats/
+110,Aurora,CO,Colorado,20,https://gymsatlas.com/colorado/aurora/,https://gymsatlas.com/stats/
+111,Boise,ID,Idaho,20,https://gymsatlas.com/idaho/boise/,https://gymsatlas.com/stats/
+112,Cleveland,OH,Ohio,20,https://gymsatlas.com/ohio/cleveland/,https://gymsatlas.com/stats/
+113,Cypress,TX,Texas,20,https://gymsatlas.com/texas/cypress/,https://gymsatlas.com/stats/
+114,Honolulu,HI,Hawaii,20,https://gymsatlas.com/hawaii/honolulu/,https://gymsatlas.com/stats/
+115,Lawrenceville,GA,Georgia,20,https://gymsatlas.com/georgia/lawrenceville/,https://gymsatlas.com/stats/
+116,Olathe,KS,Kansas,20,https://gymsatlas.com/kansas/olathe/,https://gymsatlas.com/stats/
+117,Staten Island,NY,New York,20,https://gymsatlas.com/new-york/staten-island/,https://gymsatlas.com/stats/
+118,Tyler,TX,Texas,20,https://gymsatlas.com/texas/tyler/,https://gymsatlas.com/stats/
+119,Beaverton,OR,Oregon,19,https://gymsatlas.com/oregon/beaverton/,https://gymsatlas.com/stats/
+120,Chesapeake,VA,Virginia,19,https://gymsatlas.com/virginia/chesapeake/,https://gymsatlas.com/stats/
+121,Fresno,CA,California,19,https://gymsatlas.com/california/fresno/,https://gymsatlas.com/stats/
+122,Gainesville,FL,Florida,19,https://gymsatlas.com/florida/gainesville/,https://gymsatlas.com/stats/
+123,Glendale,CA,California,19,https://gymsatlas.com/california/glendale/,https://gymsatlas.com/stats/
+124,Huntsville,AL,Alabama,19,https://gymsatlas.com/alabama/huntsville/,https://gymsatlas.com/stats/
+125,Littleton,CO,Colorado,19,https://gymsatlas.com/colorado/littleton/,https://gymsatlas.com/stats/
+126,Melbourne,FL,Florida,19,https://gymsatlas.com/florida/melbourne/,https://gymsatlas.com/stats/
+127,Metairie,LA,Louisiana,19,https://gymsatlas.com/louisiana/metairie/,https://gymsatlas.com/stats/
+128,Oakland,CA,California,19,https://gymsatlas.com/california/oakland/,https://gymsatlas.com/stats/
+129,Pensacola,FL,Florida,19,https://gymsatlas.com/florida/pensacola/,https://gymsatlas.com/stats/
+130,Shreveport,LA,Louisiana,19,https://gymsatlas.com/louisiana/shreveport/,https://gymsatlas.com/stats/
+131,Springfield,IL,Illinois,19,https://gymsatlas.com/illinois/springfield/,https://gymsatlas.com/stats/
+132,Springfield,MO,Missouri,19,https://gymsatlas.com/missouri/springfield/,https://gymsatlas.com/stats/
+133,Cary,NC,North Carolina,18,https://gymsatlas.com/north-carolina/cary/,https://gymsatlas.com/stats/
+134,Charleston,SC,South Carolina,18,https://gymsatlas.com/south-carolina/charleston/,https://gymsatlas.com/stats/
+135,Des Moines,IA,Iowa,18,https://gymsatlas.com/iowa/des-moines/,https://gymsatlas.com/stats/
+136,Fort Myers,FL,Florida,18,https://gymsatlas.com/florida/fort-myers/,https://gymsatlas.com/stats/
+137,Mobile,AL,Alabama,18,https://gymsatlas.com/alabama/mobile/,https://gymsatlas.com/stats/
+138,Richmond,TX,Texas,18,https://gymsatlas.com/texas/richmond/,https://gymsatlas.com/stats/
+139,Saint Paul,MN,Minnesota,18,https://gymsatlas.com/minnesota/saint-paul/,https://gymsatlas.com/stats/
+140,Tacoma,WA,Washington,18,https://gymsatlas.com/washington/tacoma/,https://gymsatlas.com/stats/
+141,Toledo,OH,Ohio,18,https://gymsatlas.com/ohio/toledo/,https://gymsatlas.com/stats/
+142,Anaheim,CA,California,17,https://gymsatlas.com/california/anaheim/,https://gymsatlas.com/stats/
+143,Ann Arbor,MI,Michigan,17,https://gymsatlas.com/michigan/ann-arbor/,https://gymsatlas.com/stats/
+144,Cumming,GA,Georgia,17,https://gymsatlas.com/georgia/cumming/,https://gymsatlas.com/stats/
+145,Edmond,OK,Oklahoma,17,https://gymsatlas.com/oklahoma/edmond/,https://gymsatlas.com/stats/
+146,Fargo,ND,North Dakota,17,https://gymsatlas.com/north-dakota/fargo/,https://gymsatlas.com/stats/
+147,Fort Wayne,IN,Indiana,17,https://gymsatlas.com/indiana/fort-wayne/,https://gymsatlas.com/stats/
+148,Grand Rapids,MI,Michigan,17,https://gymsatlas.com/michigan/grand-rapids/,https://gymsatlas.com/stats/
+149,Murrieta,CA,California,17,https://gymsatlas.com/california/murrieta/,https://gymsatlas.com/stats/
+150,Salem,OR,Oregon,17,https://gymsatlas.com/oregon/salem/,https://gymsatlas.com/stats/
+151,Arlington,VA,Virginia,16,https://gymsatlas.com/virginia/arlington/,https://gymsatlas.com/stats/
+152,Bellevue,WA,Washington,16,https://gymsatlas.com/washington/bellevue/,https://gymsatlas.com/stats/
+153,Bowling Green,KY,Kentucky,16,https://gymsatlas.com/kentucky/bowling-green/,https://gymsatlas.com/stats/
+154,Bradenton,FL,Florida,16,https://gymsatlas.com/florida/bradenton/,https://gymsatlas.com/stats/
+155,College Station,TX,Texas,16,https://gymsatlas.com/texas/college-station/,https://gymsatlas.com/stats/
+156,Columbia,MO,Missouri,16,https://gymsatlas.com/missouri/columbia/,https://gymsatlas.com/stats/
+157,Corona,CA,California,16,https://gymsatlas.com/california/corona/,https://gymsatlas.com/stats/
+158,Fort Lauderdale,FL,Florida,16,https://gymsatlas.com/florida/fort-lauderdale/,https://gymsatlas.com/stats/
+159,Frederick,MD,Maryland,16,https://gymsatlas.com/maryland/frederick/,https://gymsatlas.com/stats/
+160,Lakeland,FL,Florida,16,https://gymsatlas.com/florida/lakeland/,https://gymsatlas.com/stats/
+161,Newport News,VA,Virginia,16,https://gymsatlas.com/virginia/newport-news/,https://gymsatlas.com/stats/
+162,Norfolk,VA,Virginia,16,https://gymsatlas.com/virginia/norfolk/,https://gymsatlas.com/stats/
+163,Pembroke Pines,FL,Florida,16,https://gymsatlas.com/florida/pembroke-pines/,https://gymsatlas.com/stats/
+164,Roseville,CA,California,16,https://gymsatlas.com/california/roseville/,https://gymsatlas.com/stats/
+165,Syracuse,NY,New York,16,https://gymsatlas.com/new-york/syracuse/,https://gymsatlas.com/stats/
+166,Vancouver,WA,Washington,16,https://gymsatlas.com/washington/vancouver/,https://gymsatlas.com/stats/
+167,Winston-Salem,NC,North Carolina,16,https://gymsatlas.com/north-carolina/winston-salem/,https://gymsatlas.com/stats/
+168,Amarillo,TX,Texas,15,https://gymsatlas.com/texas/amarillo/,https://gymsatlas.com/stats/
+169,Cedar Rapids,IA,Iowa,15,https://gymsatlas.com/iowa/cedar-rapids/,https://gymsatlas.com/stats/
+170,Centennial,CO,Colorado,15,https://gymsatlas.com/colorado/centennial/,https://gymsatlas.com/stats/
+171,Chapel Hill,NC,North Carolina,15,https://gymsatlas.com/north-carolina/chapel-hill/,https://gymsatlas.com/stats/
+172,Fairfax,VA,Virginia,15,https://gymsatlas.com/virginia/fairfax/,https://gymsatlas.com/stats/
+173,Fredericksburg,VA,Virginia,15,https://gymsatlas.com/virginia/fredericksburg/,https://gymsatlas.com/stats/
+174,Lafayette,LA,Louisiana,15,https://gymsatlas.com/louisiana/lafayette/,https://gymsatlas.com/stats/
+175,Rancho Cucamonga,CA,California,15,https://gymsatlas.com/california/rancho-cucamonga/,https://gymsatlas.com/stats/
+176,Roanoke,VA,Virginia,15,https://gymsatlas.com/virginia/roanoke/,https://gymsatlas.com/stats/
+177,Rochester,MN,Minnesota,15,https://gymsatlas.com/minnesota/rochester/,https://gymsatlas.com/stats/
+178,Summerville,SC,South Carolina,15,https://gymsatlas.com/south-carolina/summerville/,https://gymsatlas.com/stats/
+179,Troy,MI,Michigan,15,https://gymsatlas.com/michigan/troy/,https://gymsatlas.com/stats/
+180,Ankeny,IA,Iowa,14,https://gymsatlas.com/iowa/ankeny/,https://gymsatlas.com/stats/
+181,Asheville,NC,North Carolina,14,https://gymsatlas.com/north-carolina/asheville/,https://gymsatlas.com/stats/
+182,Bend,OR,Oregon,14,https://gymsatlas.com/oregon/bend/,https://gymsatlas.com/stats/
+183,Chula Vista,CA,California,14,https://gymsatlas.com/california/chula-vista/,https://gymsatlas.com/stats/
+184,Conroe,TX,Texas,14,https://gymsatlas.com/texas/conroe/,https://gymsatlas.com/stats/
+185,Franklin,TN,Tennessee,14,https://gymsatlas.com/tennessee/franklin/,https://gymsatlas.com/stats/
+186,Kalamazoo,MI,Michigan,14,https://gymsatlas.com/michigan/kalamazoo/,https://gymsatlas.com/stats/
+187,Kissimmee,FL,Florida,14,https://gymsatlas.com/florida/kissimmee/,https://gymsatlas.com/stats/
+188,Montgomery,AL,Alabama,14,https://gymsatlas.com/alabama/montgomery/,https://gymsatlas.com/stats/
+189,Rockford,IL,Illinois,14,https://gymsatlas.com/illinois/rockford/,https://gymsatlas.com/stats/
+190,Saint Louis,MO,Missouri,14,https://gymsatlas.com/missouri/saint-louis/,https://gymsatlas.com/stats/
+191,Salt Lake City,UT,Utah,14,https://gymsatlas.com/utah/salt-lake-city/,https://gymsatlas.com/stats/
+192,Savannah,GA,Georgia,14,https://gymsatlas.com/georgia/savannah/,https://gymsatlas.com/stats/
+193,Stockton,CA,California,14,https://gymsatlas.com/california/stockton/,https://gymsatlas.com/stats/
+194,Vacaville,CA,California,14,https://gymsatlas.com/california/vacaville/,https://gymsatlas.com/stats/
+195,West Palm Beach,FL,Florida,14,https://gymsatlas.com/florida/west-palm-beach/,https://gymsatlas.com/stats/
+196,Wilmington,DE,Delaware,14,https://gymsatlas.com/delaware/wilmington/,https://gymsatlas.com/stats/
+197,Annapolis,MD,Maryland,13,https://gymsatlas.com/maryland/annapolis/,https://gymsatlas.com/stats/
+198,Bellingham,WA,Washington,13,https://gymsatlas.com/washington/bellingham/,https://gymsatlas.com/stats/
+199,Charlottesville,VA,Virginia,13,https://gymsatlas.com/virginia/charlottesville/,https://gymsatlas.com/stats/
+200,Clarksville,TN,Tennessee,13,https://gymsatlas.com/tennessee/clarksville/,https://gymsatlas.com/stats/
+201,Coral Springs,FL,Florida,13,https://gymsatlas.com/florida/coral-springs/,https://gymsatlas.com/stats/
+202,Evansville,IN,Indiana,13,https://gymsatlas.com/indiana/evansville/,https://gymsatlas.com/stats/
+203,Everett,WA,Washington,13,https://gymsatlas.com/washington/everett/,https://gymsatlas.com/stats/
+204,Fayetteville,GA,Georgia,13,https://gymsatlas.com/georgia/fayetteville/,https://gymsatlas.com/stats/
+205,Fort Mill,SC,South Carolina,13,https://gymsatlas.com/south-carolina/fort-mill/,https://gymsatlas.com/stats/
+206,Georgetown,TX,Texas,13,https://gymsatlas.com/texas/georgetown/,https://gymsatlas.com/stats/
+207,Jackson,TN,Tennessee,13,https://gymsatlas.com/tennessee/jackson/,https://gymsatlas.com/stats/
+208,Janesville,WI,Wisconsin,13,https://gymsatlas.com/wisconsin/janesville/,https://gymsatlas.com/stats/
+209,Kenosha,WI,Wisconsin,13,https://gymsatlas.com/wisconsin/kenosha/,https://gymsatlas.com/stats/
+210,Largo,FL,Florida,13,https://gymsatlas.com/florida/largo/,https://gymsatlas.com/stats/
+211,Longmont,CO,Colorado,13,https://gymsatlas.com/colorado/longmont/,https://gymsatlas.com/stats/
+212,Midland,TX,Texas,13,https://gymsatlas.com/texas/midland/,https://gymsatlas.com/stats/
+213,Minnetonka,MN,Minnesota,13,https://gymsatlas.com/minnesota/minnetonka/,https://gymsatlas.com/stats/
+214,Modesto,CA,California,13,https://gymsatlas.com/california/modesto/,https://gymsatlas.com/stats/
+215,Murfreesboro,TN,Tennessee,13,https://gymsatlas.com/tennessee/murfreesboro/,https://gymsatlas.com/stats/
+216,Naperville,IL,Illinois,13,https://gymsatlas.com/illinois/naperville/,https://gymsatlas.com/stats/
+217,Orange,CA,California,13,https://gymsatlas.com/california/orange/,https://gymsatlas.com/stats/
+218,Palm Beach Gardens,FL,Florida,13,https://gymsatlas.com/florida/palm-beach-gardens/,https://gymsatlas.com/stats/
+219,Peoria,AZ,Arizona,13,https://gymsatlas.com/arizona/peoria/,https://gymsatlas.com/stats/
+220,Rock Hill,SC,South Carolina,13,https://gymsatlas.com/south-carolina/rock-hill/,https://gymsatlas.com/stats/
+221,Roswell,GA,Georgia,13,https://gymsatlas.com/georgia/roswell/,https://gymsatlas.com/stats/
+222,Santa Clara,CA,California,13,https://gymsatlas.com/california/santa-clara/,https://gymsatlas.com/stats/
+223,Santa Rosa,CA,California,13,https://gymsatlas.com/california/santa-rosa/,https://gymsatlas.com/stats/
+224,Spartanburg,SC,South Carolina,13,https://gymsatlas.com/south-carolina/spartanburg/,https://gymsatlas.com/stats/
+225,Spokane Valley,WA,Washington,13,https://gymsatlas.com/washington/spokane-valley/,https://gymsatlas.com/stats/
+226,Temecula,CA,California,13,https://gymsatlas.com/california/temecula/,https://gymsatlas.com/stats/
+227,Thousand Oaks,CA,California,13,https://gymsatlas.com/california/thousand-oaks/,https://gymsatlas.com/stats/
+228,Waco,TX,Texas,13,https://gymsatlas.com/texas/waco/,https://gymsatlas.com/stats/
+229,West Chester,PA,Pennsylvania,13,https://gymsatlas.com/pennsylvania/west-chester/,https://gymsatlas.com/stats/
+230,Winter Park,FL,Florida,13,https://gymsatlas.com/florida/winter-park/,https://gymsatlas.com/stats/
+231,Akron,OH,Ohio,12,https://gymsatlas.com/ohio/akron/,https://gymsatlas.com/stats/
+232,Arlington Heights,IL,Illinois,12,https://gymsatlas.com/illinois/arlington-heights/,https://gymsatlas.com/stats/
+233,Berkeley,CA,California,12,https://gymsatlas.com/california/berkeley/,https://gymsatlas.com/stats/
+234,Bossier City,LA,Louisiana,12,https://gymsatlas.com/louisiana/bossier-city/,https://gymsatlas.com/stats/
+235,Boynton Beach,FL,Florida,12,https://gymsatlas.com/florida/boynton-beach/,https://gymsatlas.com/stats/
+236,Burnsville,MN,Minnesota,12,https://gymsatlas.com/minnesota/burnsville/,https://gymsatlas.com/stats/
+237,Cape Coral,FL,Florida,12,https://gymsatlas.com/florida/cape-coral/,https://gymsatlas.com/stats/
+238,Carlsbad,CA,California,12,https://gymsatlas.com/california/carlsbad/,https://gymsatlas.com/stats/
+239,Carmel,IN,Indiana,12,https://gymsatlas.com/indiana/carmel/,https://gymsatlas.com/stats/
+240,Carrollton,TX,Texas,12,https://gymsatlas.com/texas/carrollton/,https://gymsatlas.com/stats/
+241,Chantilly,VA,Virginia,12,https://gymsatlas.com/virginia/chantilly/,https://gymsatlas.com/stats/
+242,Columbus,GA,Georgia,12,https://gymsatlas.com/georgia/columbus/,https://gymsatlas.com/stats/
+243,Concord,CA,California,12,https://gymsatlas.com/california/concord/,https://gymsatlas.com/stats/
+244,Duluth,MN,Minnesota,12,https://gymsatlas.com/minnesota/duluth/,https://gymsatlas.com/stats/
+245,Escondido,CA,California,12,https://gymsatlas.com/california/escondido/,https://gymsatlas.com/stats/
+246,Fairfield,CA,California,12,https://gymsatlas.com/california/fairfield/,https://gymsatlas.com/stats/
+247,Hendersonville,TN,Tennessee,12,https://gymsatlas.com/tennessee/hendersonville/,https://gymsatlas.com/stats/
+248,Hialeah,FL,Florida,12,https://gymsatlas.com/florida/hialeah/,https://gymsatlas.com/stats/
+249,Hickory,NC,North Carolina,12,https://gymsatlas.com/north-carolina/hickory/,https://gymsatlas.com/stats/
+250,Irving,TX,Texas,12,https://gymsatlas.com/texas/irving/,https://gymsatlas.com/stats/

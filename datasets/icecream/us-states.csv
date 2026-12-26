@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,4572,39431263,11.59,65.1,19.4,https://icecreamatlas.com/stats/
+TX,Texas,4274,31290831,13.66,54.4,9.7,https://icecreamatlas.com/stats/
+FL,Florida,3121,23372215,13.35,63.3,11.2,https://icecreamatlas.com/stats/
+NY,New York,2688,19867248,13.53,67.7,17.5,https://icecreamatlas.com/stats/
+PA,Pennsylvania,1824,13078751,13.95,63.1,10.2,https://icecreamatlas.com/stats/
+IL,Illinois,1635,12710158,12.86,60.0,10.2,https://icecreamatlas.com/stats/
+NJ,New Jersey,1427,9500851,15.02,70.6,14.9,https://icecreamatlas.com/stats/
+NC,North Carolina,1386,11046024,12.55,62.4,11.4,https://icecreamatlas.com/stats/
+OH,Ohio,1372,11883304,11.55,64.1,10.6,https://icecreamatlas.com/stats/
+MI,Michigan,1312,10140459,12.94,54.3,8.9,https://icecreamatlas.com/stats/
+GA,Georgia,1068,11180878,9.55,66.2,12.7,https://icecreamatlas.com/stats/
+VA,Virginia,981,8811195,11.13,67.8,13.4,https://icecreamatlas.com/stats/
+MA,Massachusetts,890,7136171,12.47,65.5,14.9,https://icecreamatlas.com/stats/
+AZ,Arizona,854,7582384,11.26,63.3,10.2,https://icecreamatlas.com/stats/
+TN,Tennessee,780,7227750,10.79,60.0,13.6,https://icecreamatlas.com/stats/
+MD,Maryland,740,6263220,11.82,69.1,15.1,https://icecreamatlas.com/stats/
+IN,Indiana,736,6924275,10.63,59.5,8.7,https://icecreamatlas.com/stats/
+SC,South Carolina,687,5478831,12.54,61.9,11.1,https://icecreamatlas.com/stats/
+MO,Missouri,676,6245466,10.82,62.3,11.4,https://icecreamatlas.com/stats/
+CO,Colorado,655,5957493,10.99,68.1,12.1,https://icecreamatlas.com/stats/
+LA,Louisiana,638,4597740,13.88,42.2,7.1,https://icecreamatlas.com/stats/
+WA,Washington,612,7958180,7.69,68.1,21.6,https://icecreamatlas.com/stats/
+WI,Wisconsin,594,5960975,9.96,60.9,9.8,https://icecreamatlas.com/stats/
+OK,Oklahoma,549,4095393,13.41,45.7,16.4,https://icecreamatlas.com/stats/
+CT,Connecticut,504,3675069,13.71,68.7,13.1,https://icecreamatlas.com/stats/
+MN,Minnesota,472,5793151,8.15,72.0,9.7,https://icecreamatlas.com/stats/
+UT,Utah,457,3503613,13.04,60.8,15.8,https://icecreamatlas.com/stats/
+AL,Alabama,444,5157699,8.61,55.0,7.7,https://icecreamatlas.com/stats/
+OR,Oregon,429,4272371,10.04,66.7,14.2,https://icecreamatlas.com/stats/
+KY,Kentucky,413,4588372,9.0,55.0,13.3,https://icecreamatlas.com/stats/
+IA,Iowa,401,3241488,12.37,62.8,8.5,https://icecreamatlas.com/stats/
+AR,Arkansas,391,3088354,12.66,49.4,7.7,https://icecreamatlas.com/stats/
+MS,Mississippi,390,2943045,13.25,42.3,9.5,https://icecreamatlas.com/stats/
+NV,Nevada,389,3267467,11.91,66.8,15.7,https://icecreamatlas.com/stats/
+KS,Kansas,324,2970606,10.91,54.9,12.3,https://icecreamatlas.com/stats/
+HI,Hawaii,311,1446146,21.51,65.6,11.9,https://icecreamatlas.com/stats/
+ME,Maine,275,1405012,19.57,55.3,9.1,https://icecreamatlas.com/stats/
+NM,New Mexico,266,2130256,12.49,50.0,11.7,https://icecreamatlas.com/stats/
+ID,Idaho,241,2001619,12.04,49.8,11.6,https://icecreamatlas.com/stats/
+NH,New Hampshire,241,1409032,17.1,50.2,9.5,https://icecreamatlas.com/stats/
+NE,Nebraska,197,2005465,9.82,54.8,7.6,https://icecreamatlas.com/stats/
+WV,West Virginia,180,1769979,10.17,47.8,7.8,https://icecreamatlas.com/stats/
+DE,Delaware,168,1051917,15.97,68.5,13.7,https://icecreamatlas.com/stats/
+RI,Rhode Island,161,1112308,14.47,70.2,13.7,https://icecreamatlas.com/stats/
+VT,Vermont,122,648493,18.81,54.9,15.6,https://icecreamatlas.com/stats/
+MT,Montana,112,1137233,9.85,58.9,10.7,https://icecreamatlas.com/stats/
+DC,District of Columbia,99,702250,14.1,83.8,2.0,https://icecreamatlas.com/stats/
+SD,South Dakota,88,924669,9.52,67.0,5.7,https://icecreamatlas.com/stats/
+AK,Alaska,76,740133,10.27,60.5,10.5,https://icecreamatlas.com/stats/
+ND,North Dakota,74,796568,9.29,48.6,1.4,https://icecreamatlas.com/stats/
+WY,Wyoming,62,587618,10.55,46.8,11.3,https://icecreamatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,437,https://icecreamatlas.com/new-york/new-york/,https://icecreamatlas.com/stats/
+2,Houston,TX,Texas,370,https://icecreamatlas.com/texas/houston/,https://icecreamatlas.com/stats/
+3,Chicago,IL,Illinois,337,https://icecreamatlas.com/illinois/chicago/,https://icecreamatlas.com/stats/
+4,Los Angeles,CA,California,321,https://icecreamatlas.com/california/los-angeles/,https://icecreamatlas.com/stats/
+5,San Antonio,TX,Texas,276,https://icecreamatlas.com/texas/san-antonio/,https://icecreamatlas.com/stats/
+6,Las Vegas,NV,Nevada,227,https://icecreamatlas.com/nevada/las-vegas/,https://icecreamatlas.com/stats/
+7,Brooklyn,NY,New York,204,https://icecreamatlas.com/new-york/brooklyn/,https://icecreamatlas.com/stats/
+8,Austin,TX,Texas,189,https://icecreamatlas.com/texas/austin/,https://icecreamatlas.com/stats/
+9,Orlando,FL,Florida,188,https://icecreamatlas.com/florida/orlando/,https://icecreamatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,181,https://icecreamatlas.com/pennsylvania/philadelphia/,https://icecreamatlas.com/stats/
+11,Phoenix,AZ,Arizona,174,https://icecreamatlas.com/arizona/phoenix/,https://icecreamatlas.com/stats/
+12,San Diego,CA,California,172,https://icecreamatlas.com/california/san-diego/,https://icecreamatlas.com/stats/
+13,Miami,FL,Florida,169,https://icecreamatlas.com/florida/miami/,https://icecreamatlas.com/stats/
+14,Dallas,TX,Texas,167,https://icecreamatlas.com/texas/dallas/,https://icecreamatlas.com/stats/
+15,Atlanta,GA,Georgia,139,https://icecreamatlas.com/georgia/atlanta/,https://icecreamatlas.com/stats/
+16,Denver,CO,Colorado,134,https://icecreamatlas.com/colorado/denver/,https://icecreamatlas.com/stats/
+17,Charlotte,NC,North Carolina,127,https://icecreamatlas.com/north-carolina/charlotte/,https://icecreamatlas.com/stats/
+18,Fort Worth,TX,Texas,119,https://icecreamatlas.com/texas/fort-worth/,https://icecreamatlas.com/stats/
+19,San Francisco,CA,California,115,https://icecreamatlas.com/california/san-francisco/,https://icecreamatlas.com/stats/
+20,Portland,OR,Oregon,107,https://icecreamatlas.com/oregon/portland/,https://icecreamatlas.com/stats/
+21,Tucson,AZ,Arizona,107,https://icecreamatlas.com/arizona/tucson/,https://icecreamatlas.com/stats/
+22,Tampa,FL,Florida,101,https://icecreamatlas.com/florida/tampa/,https://icecreamatlas.com/stats/
+23,San Jose,CA,California,99,https://icecreamatlas.com/california/san-jose/,https://icecreamatlas.com/stats/
+24,Pittsburgh,PA,Pennsylvania,98,https://icecreamatlas.com/pennsylvania/pittsburgh/,https://icecreamatlas.com/stats/
+25,El Paso,TX,Texas,97,https://icecreamatlas.com/texas/el-paso/,https://icecreamatlas.com/stats/
+26,Albuquerque,NM,New Mexico,95,https://icecreamatlas.com/new-mexico/albuquerque/,https://icecreamatlas.com/stats/
+27,Washington,DC,District of Columbia,95,https://icecreamatlas.com/district-of-columbia/washington/,https://icecreamatlas.com/stats/
+28,Jacksonville,FL,Florida,93,https://icecreamatlas.com/florida/jacksonville/,https://icecreamatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,93,https://icecreamatlas.com/oklahoma/oklahoma-city/,https://icecreamatlas.com/stats/
+30,Honolulu,HI,Hawaii,92,https://icecreamatlas.com/hawaii/honolulu/,https://icecreamatlas.com/stats/
+31,Seattle,WA,Washington,90,https://icecreamatlas.com/washington/seattle/,https://icecreamatlas.com/stats/
+32,Nashville,TN,Tennessee,84,https://icecreamatlas.com/tennessee/nashville/,https://icecreamatlas.com/stats/
+33,Tulsa,OK,Oklahoma,82,https://icecreamatlas.com/oklahoma/tulsa/,https://icecreamatlas.com/stats/
+34,Sacramento,CA,California,81,https://icecreamatlas.com/california/sacramento/,https://icecreamatlas.com/stats/
+35,Cincinnati,OH,Ohio,80,https://icecreamatlas.com/ohio/cincinnati/,https://icecreamatlas.com/stats/
+36,Indianapolis,IN,Indiana,79,https://icecreamatlas.com/indiana/indianapolis/,https://icecreamatlas.com/stats/
+37,Louisville,KY,Kentucky,78,https://icecreamatlas.com/kentucky/louisville/,https://icecreamatlas.com/stats/
+38,Virginia Beach,VA,Virginia,76,https://icecreamatlas.com/virginia/virginia-beach/,https://icecreamatlas.com/stats/
+39,Raleigh,NC,North Carolina,72,https://icecreamatlas.com/north-carolina/raleigh/,https://icecreamatlas.com/stats/
+40,Bakersfield,CA,California,70,https://icecreamatlas.com/california/bakersfield/,https://icecreamatlas.com/stats/
+41,Columbus,OH,Ohio,70,https://icecreamatlas.com/ohio/columbus/,https://icecreamatlas.com/stats/
+42,New Orleans,LA,Louisiana,68,https://icecreamatlas.com/louisiana/new-orleans/,https://icecreamatlas.com/stats/
+43,Myrtle Beach,SC,South Carolina,65,https://icecreamatlas.com/south-carolina/myrtle-beach/,https://icecreamatlas.com/stats/
+44,Baltimore,MD,Maryland,64,https://icecreamatlas.com/maryland/baltimore/,https://icecreamatlas.com/stats/
+45,Scottsdale,AZ,Arizona,64,https://icecreamatlas.com/arizona/scottsdale/,https://icecreamatlas.com/stats/
+46,Mesa,AZ,Arizona,62,https://icecreamatlas.com/arizona/mesa/,https://icecreamatlas.com/stats/
+47,Boston,MA,Massachusetts,60,https://icecreamatlas.com/massachusetts/boston/,https://icecreamatlas.com/stats/
+48,Katy,TX,Texas,60,https://icecreamatlas.com/texas/katy/,https://icecreamatlas.com/stats/
+49,Rochester,NY,New York,60,https://icecreamatlas.com/new-york/rochester/,https://icecreamatlas.com/stats/
+50,Fresno,CA,California,58,https://icecreamatlas.com/california/fresno/,https://icecreamatlas.com/stats/
+51,Kansas City,MO,Missouri,58,https://icecreamatlas.com/missouri/kansas-city/,https://icecreamatlas.com/stats/
+52,Colorado Springs,CO,Colorado,55,https://icecreamatlas.com/colorado/colorado-springs/,https://icecreamatlas.com/stats/
+53,Knoxville,TN,Tennessee,55,https://icecreamatlas.com/tennessee/knoxville/,https://icecreamatlas.com/stats/
+54,Baton Rouge,LA,Louisiana,54,https://icecreamatlas.com/louisiana/baton-rouge/,https://icecreamatlas.com/stats/
+55,Sarasota,FL,Florida,54,https://icecreamatlas.com/florida/sarasota/,https://icecreamatlas.com/stats/
+56,Arlington,TX,Texas,53,https://icecreamatlas.com/texas/arlington/,https://icecreamatlas.com/stats/
+57,Chandler,AZ,Arizona,53,https://icecreamatlas.com/arizona/chandler/,https://icecreamatlas.com/stats/
+58,Plano,TX,Texas,53,https://icecreamatlas.com/texas/plano/,https://icecreamatlas.com/stats/
+59,Boca Raton,FL,Florida,52,https://icecreamatlas.com/florida/boca-raton/,https://icecreamatlas.com/stats/
+60,Richmond,VA,Virginia,52,https://icecreamatlas.com/virginia/richmond/,https://icecreamatlas.com/stats/
+61,Miami Beach,FL,Florida,51,https://icecreamatlas.com/florida/miami-beach/,https://icecreamatlas.com/stats/
+62,Fort Lauderdale,FL,Florida,50,https://icecreamatlas.com/florida/fort-lauderdale/,https://icecreamatlas.com/stats/
+63,Greenville,SC,South Carolina,50,https://icecreamatlas.com/south-carolina/greenville/,https://icecreamatlas.com/stats/
+64,Long Beach,CA,California,50,https://icecreamatlas.com/california/long-beach/,https://icecreamatlas.com/stats/
+65,Marietta,GA,Georgia,50,https://icecreamatlas.com/georgia/marietta/,https://icecreamatlas.com/stats/
+66,St Louis,MO,Missouri,50,https://icecreamatlas.com/missouri/st-louis/,https://icecreamatlas.com/stats/
+67,Detroit,MI,Michigan,49,https://icecreamatlas.com/michigan/detroit/,https://icecreamatlas.com/stats/
+68,Fort Myers,FL,Florida,49,https://icecreamatlas.com/florida/fort-myers/,https://icecreamatlas.com/stats/
+69,Riverside,CA,California,49,https://icecreamatlas.com/california/riverside/,https://icecreamatlas.com/stats/
+70,Staten Island,NY,New York,49,https://icecreamatlas.com/new-york/staten-island/,https://icecreamatlas.com/stats/
+71,Memphis,TN,Tennessee,48,https://icecreamatlas.com/tennessee/memphis/,https://icecreamatlas.com/stats/
+72,Spring,TX,Texas,48,https://icecreamatlas.com/texas/spring/,https://icecreamatlas.com/stats/
+73,Kissimmee,FL,Florida,47,https://icecreamatlas.com/florida/kissimmee/,https://icecreamatlas.com/stats/
+74,McAllen,TX,Texas,47,https://icecreamatlas.com/texas/mcallen/,https://icecreamatlas.com/stats/
+75,Omaha,NE,Nebraska,47,https://icecreamatlas.com/nebraska/omaha/,https://icecreamatlas.com/stats/
+76,Corpus Christi,TX,Texas,46,https://icecreamatlas.com/texas/corpus-christi/,https://icecreamatlas.com/stats/
+77,Laredo,TX,Texas,46,https://icecreamatlas.com/texas/laredo/,https://icecreamatlas.com/stats/
+78,Santa Ana,CA,California,46,https://icecreamatlas.com/california/santa-ana/,https://icecreamatlas.com/stats/
+79,Bronx,NY,New York,45,https://icecreamatlas.com/new-york/bronx/,https://icecreamatlas.com/stats/
+80,Minneapolis,MN,Minnesota,45,https://icecreamatlas.com/minnesota/minneapolis/,https://icecreamatlas.com/stats/
+81,Anaheim,CA,California,44,https://icecreamatlas.com/california/anaheim/,https://icecreamatlas.com/stats/
+82,Greensboro,NC,North Carolina,44,https://icecreamatlas.com/north-carolina/greensboro/,https://icecreamatlas.com/stats/
+83,Aurora,CO,Colorado,43,https://icecreamatlas.com/colorado/aurora/,https://icecreamatlas.com/stats/
+84,Columbia,SC,South Carolina,43,https://icecreamatlas.com/south-carolina/columbia/,https://icecreamatlas.com/stats/
+85,Gilbert,AZ,Arizona,43,https://icecreamatlas.com/arizona/gilbert/,https://icecreamatlas.com/stats/
+86,Glendale,AZ,Arizona,43,https://icecreamatlas.com/arizona/glendale/,https://icecreamatlas.com/stats/
+87,Lexington,KY,Kentucky,43,https://icecreamatlas.com/kentucky/lexington/,https://icecreamatlas.com/stats/
+88,Salt Lake City,UT,Utah,43,https://icecreamatlas.com/utah/salt-lake-city/,https://icecreamatlas.com/stats/
+89,St Augustine,FL,Florida,43,https://icecreamatlas.com/florida/st-augustine/,https://icecreamatlas.com/stats/
+90,Tempe,AZ,Arizona,43,https://icecreamatlas.com/arizona/tempe/,https://icecreamatlas.com/stats/
+91,Durham,NC,North Carolina,41,https://icecreamatlas.com/north-carolina/durham/,https://icecreamatlas.com/stats/
+92,Wichita,KS,Kansas,41,https://icecreamatlas.com/kansas/wichita/,https://icecreamatlas.com/stats/
+93,Wilmington,NC,North Carolina,41,https://icecreamatlas.com/north-carolina/wilmington/,https://icecreamatlas.com/stats/
+94,Charleston,SC,South Carolina,40,https://icecreamatlas.com/south-carolina/charleston/,https://icecreamatlas.com/stats/
+95,Henderson,NV,Nevada,40,https://icecreamatlas.com/nevada/henderson/,https://icecreamatlas.com/stats/
+96,Milwaukee,WI,Wisconsin,40,https://icecreamatlas.com/wisconsin/milwaukee/,https://icecreamatlas.com/stats/
+97,Reno,NV,Nevada,40,https://icecreamatlas.com/nevada/reno/,https://icecreamatlas.com/stats/
+98,Irvine,CA,California,39,https://icecreamatlas.com/california/irvine/,https://icecreamatlas.com/stats/
+99,Lubbock,TX,Texas,39,https://icecreamatlas.com/texas/lubbock/,https://icecreamatlas.com/stats/
+100,Grand Rapids,MI,Michigan,38,https://icecreamatlas.com/michigan/grand-rapids/,https://icecreamatlas.com/stats/
+101,Madison,WI,Wisconsin,38,https://icecreamatlas.com/wisconsin/madison/,https://icecreamatlas.com/stats/
+102,Naples,FL,Florida,38,https://icecreamatlas.com/florida/naples/,https://icecreamatlas.com/stats/
+103,Oakland,CA,California,37,https://icecreamatlas.com/california/oakland/,https://icecreamatlas.com/stats/
+104,Asheville,NC,North Carolina,36,https://icecreamatlas.com/north-carolina/asheville/,https://icecreamatlas.com/stats/
+105,Clearwater,FL,Florida,36,https://icecreamatlas.com/florida/clearwater/,https://icecreamatlas.com/stats/
+106,Fort Wayne,IN,Indiana,36,https://icecreamatlas.com/indiana/fort-wayne/,https://icecreamatlas.com/stats/
+107,Little Rock,AR,Arkansas,36,https://icecreamatlas.com/arkansas/little-rock/,https://icecreamatlas.com/stats/
+108,Amarillo,TX,Texas,35,https://icecreamatlas.com/texas/amarillo/,https://icecreamatlas.com/stats/
+109,Hollywood,FL,Florida,35,https://icecreamatlas.com/florida/hollywood/,https://icecreamatlas.com/stats/
+110,Irving,TX,Texas,35,https://icecreamatlas.com/texas/irving/,https://icecreamatlas.com/stats/
+111,Ocean City,MD,Maryland,35,https://icecreamatlas.com/maryland/ocean-city/,https://icecreamatlas.com/stats/
+112,Tallahassee,FL,Florida,35,https://icecreamatlas.com/florida/tallahassee/,https://icecreamatlas.com/stats/
+113,Waco,TX,Texas,35,https://icecreamatlas.com/texas/waco/,https://icecreamatlas.com/stats/
+114,Anchorage,AK,Alaska,34,https://icecreamatlas.com/alaska/anchorage/,https://icecreamatlas.com/stats/
+115,Arlington,VA,Virginia,34,https://icecreamatlas.com/virginia/arlington/,https://icecreamatlas.com/stats/
+116,Boise,ID,Idaho,34,https://icecreamatlas.com/idaho/boise/,https://icecreamatlas.com/stats/
+117,Buffalo,NY,New York,34,https://icecreamatlas.com/new-york/buffalo/,https://icecreamatlas.com/stats/
+118,Carrollton,TX,Texas,34,https://icecreamatlas.com/texas/carrollton/,https://icecreamatlas.com/stats/
+119,Cleveland,OH,Ohio,34,https://icecreamatlas.com/ohio/cleveland/,https://icecreamatlas.com/stats/
+120,Cypress,TX,Texas,34,https://icecreamatlas.com/texas/cypress/,https://icecreamatlas.com/stats/
+121,Frisco,TX,Texas,34,https://icecreamatlas.com/texas/frisco/,https://icecreamatlas.com/stats/
+122,Huntington Beach,CA,California,34,https://icecreamatlas.com/california/huntington-beach/,https://icecreamatlas.com/stats/
+123,Lincoln,NE,Nebraska,34,https://icecreamatlas.com/nebraska/lincoln/,https://icecreamatlas.com/stats/
+124,Alexandria,VA,Virginia,33,https://icecreamatlas.com/virginia/alexandria/,https://icecreamatlas.com/stats/
+125,Gainesville,FL,Florida,33,https://icecreamatlas.com/florida/gainesville/,https://icecreamatlas.com/stats/
+126,Ocala,FL,Florida,33,https://icecreamatlas.com/florida/ocala/,https://icecreamatlas.com/stats/
+127,Ocean City,NJ,New Jersey,33,https://icecreamatlas.com/new-jersey/ocean-city/,https://icecreamatlas.com/stats/
+128,Brownsville,TX,Texas,32,https://icecreamatlas.com/texas/brownsville/,https://icecreamatlas.com/stats/
+129,Glendale,CA,California,32,https://icecreamatlas.com/california/glendale/,https://icecreamatlas.com/stats/
+130,Pensacola,FL,Florida,32,https://icecreamatlas.com/florida/pensacola/,https://icecreamatlas.com/stats/
+131,Toledo,OH,Ohio,32,https://icecreamatlas.com/ohio/toledo/,https://icecreamatlas.com/stats/
+132,Alpharetta,GA,Georgia,31,https://icecreamatlas.com/georgia/alpharetta/,https://icecreamatlas.com/stats/
+133,Modesto,CA,California,31,https://icecreamatlas.com/california/modesto/,https://icecreamatlas.com/stats/
+134,San Bernardino,CA,California,31,https://icecreamatlas.com/california/san-bernardino/,https://icecreamatlas.com/stats/
+135,Santa Rosa,CA,California,31,https://icecreamatlas.com/california/santa-rosa/,https://icecreamatlas.com/stats/
+136,Springfield,MO,Missouri,31,https://icecreamatlas.com/missouri/springfield/,https://icecreamatlas.com/stats/
+137,Stockton,CA,California,31,https://icecreamatlas.com/california/stockton/,https://icecreamatlas.com/stats/
+138,Winston-Salem,NC,North Carolina,31,https://icecreamatlas.com/north-carolina/winston-salem/,https://icecreamatlas.com/stats/
+139,Aurora,IL,Illinois,30,https://icecreamatlas.com/illinois/aurora/,https://icecreamatlas.com/stats/
+140,Naperville,IL,Illinois,30,https://icecreamatlas.com/illinois/naperville/,https://icecreamatlas.com/stats/
+141,Savannah,GA,Georgia,30,https://icecreamatlas.com/georgia/savannah/,https://icecreamatlas.com/stats/
+142,West Palm Beach,FL,Florida,30,https://icecreamatlas.com/florida/west-palm-beach/,https://icecreamatlas.com/stats/
+143,Cary,NC,North Carolina,29,https://icecreamatlas.com/north-carolina/cary/,https://icecreamatlas.com/stats/
+144,Chattanooga,TN,Tennessee,29,https://icecreamatlas.com/tennessee/chattanooga/,https://icecreamatlas.com/stats/
+145,Garland,TX,Texas,29,https://icecreamatlas.com/texas/garland/,https://icecreamatlas.com/stats/
+146,McKinney,TX,Texas,29,https://icecreamatlas.com/texas/mckinney/,https://icecreamatlas.com/stats/
+147,Moreno Valley,CA,California,29,https://icecreamatlas.com/california/moreno-valley/,https://icecreamatlas.com/stats/
+148,North Myrtle Beach,SC,South Carolina,29,https://icecreamatlas.com/south-carolina/north-myrtle-beach/,https://icecreamatlas.com/stats/
+149,Overland Park,KS,Kansas,29,https://icecreamatlas.com/kansas/overland-park/,https://icecreamatlas.com/stats/
+150,Provo,UT,Utah,29,https://icecreamatlas.com/utah/provo/,https://icecreamatlas.com/stats/
+151,Sugar Land,TX,Texas,29,https://icecreamatlas.com/texas/sugar-land/,https://icecreamatlas.com/stats/
+152,Branson,MO,Missouri,28,https://icecreamatlas.com/missouri/branson/,https://icecreamatlas.com/stats/
+153,Coral Springs,FL,Florida,28,https://icecreamatlas.com/florida/coral-springs/,https://icecreamatlas.com/stats/
+154,Metairie,LA,Louisiana,28,https://icecreamatlas.com/louisiana/metairie/,https://icecreamatlas.com/stats/
+155,Midland,TX,Texas,28,https://icecreamatlas.com/texas/midland/,https://icecreamatlas.com/stats/
+156,Pembroke Pines,FL,Florida,28,https://icecreamatlas.com/florida/pembroke-pines/,https://icecreamatlas.com/stats/
+157,Santa Monica,CA,California,28,https://icecreamatlas.com/california/santa-monica/,https://icecreamatlas.com/stats/
+158,Spokane,WA,Washington,28,https://icecreamatlas.com/washington/spokane/,https://icecreamatlas.com/stats/
+159,St Petersburg,FL,Florida,28,https://icecreamatlas.com/florida/st-petersburg/,https://icecreamatlas.com/stats/
+160,Vancouver,WA,Washington,28,https://icecreamatlas.com/washington/vancouver/,https://icecreamatlas.com/stats/
+161,Lancaster,PA,Pennsylvania,27,https://icecreamatlas.com/pennsylvania/lancaster/,https://icecreamatlas.com/stats/
+162,Longview,TX,Texas,27,https://icecreamatlas.com/texas/longview/,https://icecreamatlas.com/stats/
+163,Mission,TX,Texas,27,https://icecreamatlas.com/texas/mission/,https://icecreamatlas.com/stats/
+164,Murfreesboro,TN,Tennessee,27,https://icecreamatlas.com/tennessee/murfreesboro/,https://icecreamatlas.com/stats/
+165,Toms River,NJ,New Jersey,27,https://icecreamatlas.com/new-jersey/toms-river/,https://icecreamatlas.com/stats/
+166,Tyler,TX,Texas,27,https://icecreamatlas.com/texas/tyler/,https://icecreamatlas.com/stats/
+167,Wilmington,DE,Delaware,27,https://icecreamatlas.com/delaware/wilmington/,https://icecreamatlas.com/stats/
+168,Akron,OH,Ohio,26,https://icecreamatlas.com/ohio/akron/,https://icecreamatlas.com/stats/
+169,Beaumont,TX,Texas,26,https://icecreamatlas.com/texas/beaumont/,https://icecreamatlas.com/stats/
+170,Fort Collins,CO,Colorado,26,https://icecreamatlas.com/colorado/fort-collins/,https://icecreamatlas.com/stats/
+171,Humble,TX,Texas,26,https://icecreamatlas.com/texas/humble/,https://icecreamatlas.com/stats/
+172,Lakeland,FL,Florida,26,https://icecreamatlas.com/florida/lakeland/,https://icecreamatlas.com/stats/
+173,Lawrenceville,GA,Georgia,26,https://icecreamatlas.com/georgia/lawrenceville/,https://icecreamatlas.com/stats/
+174,Murrieta,CA,California,26,https://icecreamatlas.com/california/murrieta/,https://icecreamatlas.com/stats/
+175,New Braunfels,TX,Texas,26,https://icecreamatlas.com/texas/new-braunfels/,https://icecreamatlas.com/stats/
+176,Ontario,CA,California,26,https://icecreamatlas.com/california/ontario/,https://icecreamatlas.com/stats/
+177,Pasadena,CA,California,26,https://icecreamatlas.com/california/pasadena/,https://icecreamatlas.com/stats/
+178,Saint Louis,MO,Missouri,26,https://icecreamatlas.com/missouri/saint-louis/,https://icecreamatlas.com/stats/
+179,Santa Fe,NM,New Mexico,26,https://icecreamatlas.com/new-mexico/santa-fe/,https://icecreamatlas.com/stats/
+180,Torrance,CA,California,26,https://icecreamatlas.com/california/torrance/,https://icecreamatlas.com/stats/
+181,Bellevue,WA,Washington,25,https://icecreamatlas.com/washington/bellevue/,https://icecreamatlas.com/stats/
+182,Bradenton,FL,Florida,25,https://icecreamatlas.com/florida/bradenton/,https://icecreamatlas.com/stats/
+183,Fairfax,VA,Virginia,25,https://icecreamatlas.com/virginia/fairfax/,https://icecreamatlas.com/stats/
+184,Huntsville,AL,Alabama,25,https://icecreamatlas.com/alabama/huntsville/,https://icecreamatlas.com/stats/
+185,Jersey City,NJ,New Jersey,25,https://icecreamatlas.com/new-jersey/jersey-city/,https://icecreamatlas.com/stats/
+186,Odessa,TX,Texas,25,https://icecreamatlas.com/texas/odessa/,https://icecreamatlas.com/stats/
+187,Providence,RI,Rhode Island,25,https://icecreamatlas.com/rhode-island/providence/,https://icecreamatlas.com/stats/
+188,Round Rock,TX,Texas,25,https://icecreamatlas.com/texas/round-rock/,https://icecreamatlas.com/stats/
+189,Tacoma,WA,Washington,25,https://icecreamatlas.com/washington/tacoma/,https://icecreamatlas.com/stats/
+190,York,PA,Pennsylvania,25,https://icecreamatlas.com/pennsylvania/york/,https://icecreamatlas.com/stats/
+191,Cambridge,MA,Massachusetts,24,https://icecreamatlas.com/massachusetts/cambridge/,https://icecreamatlas.com/stats/
+192,Carlsbad,CA,California,24,https://icecreamatlas.com/california/carlsbad/,https://icecreamatlas.com/stats/
+193,Clovis,CA,California,24,https://icecreamatlas.com/california/clovis/,https://icecreamatlas.com/stats/
+194,Des Moines,IA,Iowa,24,https://icecreamatlas.com/iowa/des-moines/,https://icecreamatlas.com/stats/
+195,Edmond,OK,Oklahoma,24,https://icecreamatlas.com/oklahoma/edmond/,https://icecreamatlas.com/stats/
+196,Manassas,VA,Virginia,24,https://icecreamatlas.com/virginia/manassas/,https://icecreamatlas.com/stats/
+197,Oxnard,CA,California,24,https://icecreamatlas.com/california/oxnard/,https://icecreamatlas.com/stats/
+198,Rockville,MD,Maryland,24,https://icecreamatlas.com/maryland/rockville/,https://icecreamatlas.com/stats/
+199,Santa Clarita,CA,California,24,https://icecreamatlas.com/california/santa-clarita/,https://icecreamatlas.com/stats/
+200,Shreveport,LA,Louisiana,24,https://icecreamatlas.com/louisiana/shreveport/,https://icecreamatlas.com/stats/
+201,Winchester,VA,Virginia,24,https://icecreamatlas.com/virginia/winchester/,https://icecreamatlas.com/stats/
+202,Cape Coral,FL,Florida,23,https://icecreamatlas.com/florida/cape-coral/,https://icecreamatlas.com/stats/
+203,Clarksville,TN,Tennessee,23,https://icecreamatlas.com/tennessee/clarksville/,https://icecreamatlas.com/stats/
+204,Conroe,TX,Texas,23,https://icecreamatlas.com/texas/conroe/,https://icecreamatlas.com/stats/
+205,Dayton,OH,Ohio,23,https://icecreamatlas.com/ohio/dayton/,https://icecreamatlas.com/stats/
+206,Elk Grove,CA,California,23,https://icecreamatlas.com/california/elk-grove/,https://icecreamatlas.com/stats/
+207,Franklin,TN,Tennessee,23,https://icecreamatlas.com/tennessee/franklin/,https://icecreamatlas.com/stats/
+208,Frederick,MD,Maryland,23,https://icecreamatlas.com/maryland/frederick/,https://icecreamatlas.com/stats/
+209,Fredericksburg,VA,Virginia,23,https://icecreamatlas.com/virginia/fredericksburg/,https://icecreamatlas.com/stats/
+210,Kennesaw,GA,Georgia,23,https://icecreamatlas.com/georgia/kennesaw/,https://icecreamatlas.com/stats/
+211,Lansing,MI,Michigan,23,https://icecreamatlas.com/michigan/lansing/,https://icecreamatlas.com/stats/
+212,Melbourne,FL,Florida,23,https://icecreamatlas.com/florida/melbourne/,https://icecreamatlas.com/stats/
+213,Pearland,TX,Texas,23,https://icecreamatlas.com/texas/pearland/,https://icecreamatlas.com/stats/
+214,Peoria,AZ,Arizona,23,https://icecreamatlas.com/arizona/peoria/,https://icecreamatlas.com/stats/
+215,Pigeon Forge,TN,Tennessee,23,https://icecreamatlas.com/tennessee/pigeon-forge/,https://icecreamatlas.com/stats/
+216,Rancho Cucamonga,CA,California,23,https://icecreamatlas.com/california/rancho-cucamonga/,https://icecreamatlas.com/stats/
+217,Roanoke,VA,Virginia,23,https://icecreamatlas.com/virginia/roanoke/,https://icecreamatlas.com/stats/
+218,Roseville,CA,California,23,https://icecreamatlas.com/california/roseville/,https://icecreamatlas.com/stats/
+219,Salem,OR,Oregon,23,https://icecreamatlas.com/oregon/salem/,https://icecreamatlas.com/stats/
+220,Allentown,PA,Pennsylvania,22,https://icecreamatlas.com/pennsylvania/allentown/,https://icecreamatlas.com/stats/
+221,Birmingham,AL,Alabama,22,https://icecreamatlas.com/alabama/birmingham/,https://icecreamatlas.com/stats/
+222,Corona,CA,California,22,https://icecreamatlas.com/california/corona/,https://icecreamatlas.com/stats/
+223,Costa Mesa,CA,California,22,https://icecreamatlas.com/california/costa-mesa/,https://icecreamatlas.com/stats/
+224,Erie,PA,Pennsylvania,22,https://icecreamatlas.com/pennsylvania/erie/,https://icecreamatlas.com/stats/
+225,Eugene,OR,Oregon,22,https://icecreamatlas.com/oregon/eugene/,https://icecreamatlas.com/stats/
+226,Fontana,CA,California,22,https://icecreamatlas.com/california/fontana/,https://icecreamatlas.com/stats/
+227,Hialeah,FL,Florida,22,https://icecreamatlas.com/florida/hialeah/,https://icecreamatlas.com/stats/
+228,Meridian,ID,Idaho,22,https://icecreamatlas.com/idaho/meridian/,https://icecreamatlas.com/stats/
+229,Mobile,AL,Alabama,22,https://icecreamatlas.com/alabama/mobile/,https://icecreamatlas.com/stats/
+230,Norwalk,CT,Connecticut,22,https://icecreamatlas.com/connecticut/norwalk/,https://icecreamatlas.com/stats/
+231,Port St Lucie,FL,Florida,22,https://icecreamatlas.com/florida/port-st-lucie/,https://icecreamatlas.com/stats/
+232,Richardson,TX,Texas,22,https://icecreamatlas.com/texas/richardson/,https://icecreamatlas.com/stats/
+233,Williamsburg,VA,Virginia,22,https://icecreamatlas.com/virginia/williamsburg/,https://icecreamatlas.com/stats/
+234,Abilene,TX,Texas,21,https://icecreamatlas.com/texas/abilene/,https://icecreamatlas.com/stats/
+235,Allen,TX,Texas,21,https://icecreamatlas.com/texas/allen/,https://icecreamatlas.com/stats/
+236,Chula Vista,CA,California,21,https://icecreamatlas.com/california/chula-vista/,https://icecreamatlas.com/stats/
+237,Concord,NC,North Carolina,21,https://icecreamatlas.com/north-carolina/concord/,https://icecreamatlas.com/stats/
+238,Edinburg,TX,Texas,21,https://icecreamatlas.com/texas/edinburg/,https://icecreamatlas.com/stats/
+239,Fayetteville,NC,North Carolina,21,https://icecreamatlas.com/north-carolina/fayetteville/,https://icecreamatlas.com/stats/
+240,Huntington,NY,New York,21,https://icecreamatlas.com/new-york/huntington/,https://icecreamatlas.com/stats/
+241,Las Cruces,NM,New Mexico,21,https://icecreamatlas.com/new-mexico/las-cruces/,https://icecreamatlas.com/stats/
+242,Lynchburg,VA,Virginia,21,https://icecreamatlas.com/virginia/lynchburg/,https://icecreamatlas.com/stats/
+243,Newport Beach,CA,California,21,https://icecreamatlas.com/california/newport-beach/,https://icecreamatlas.com/stats/
+244,Orange,CA,California,21,https://icecreamatlas.com/california/orange/,https://icecreamatlas.com/stats/
+245,Panama City Beach,FL,Florida,21,https://icecreamatlas.com/florida/panama-city-beach/,https://icecreamatlas.com/stats/
+246,Pharr,TX,Texas,21,https://icecreamatlas.com/texas/pharr/,https://icecreamatlas.com/stats/
+247,Santa Barbara,CA,California,21,https://icecreamatlas.com/california/santa-barbara/,https://icecreamatlas.com/stats/
+248,Syracuse,NY,New York,21,https://icecreamatlas.com/new-york/syracuse/,https://icecreamatlas.com/stats/
+249,Yonkers,NY,New York,21,https://icecreamatlas.com/new-york/yonkers/,https://icecreamatlas.com/stats/
+250,Athens,GA,Georgia,20,https://icecreamatlas.com/georgia/athens/,https://icecreamatlas.com/stats/

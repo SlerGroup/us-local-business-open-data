@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,17104,39431263,43.38,70.9,1.2,https://dentistsatlas.com/stats/
+TX,Texas,10340,31290831,33.04,78.1,1.2,https://dentistsatlas.com/stats/
+FL,Florida,7692,23372215,32.91,75.8,1.2,https://dentistsatlas.com/stats/
+NY,New York,7211,19867248,36.3,68.3,1.0,https://dentistsatlas.com/stats/
+IL,Illinois,4641,12710158,36.51,73.7,1.1,https://dentistsatlas.com/stats/
+PA,Pennsylvania,4043,13078751,30.91,70.0,1.0,https://dentistsatlas.com/stats/
+NJ,New Jersey,3821,9500851,40.22,75.3,1.5,https://dentistsatlas.com/stats/
+MI,Michigan,3428,10140459,33.81,73.8,1.3,https://dentistsatlas.com/stats/
+OH,Ohio,3300,11883304,27.77,74.5,1.7,https://dentistsatlas.com/stats/
+GA,Georgia,3245,11180878,29.02,75.6,1.1,https://dentistsatlas.com/stats/
+NC,North Carolina,2962,11046024,26.82,80.5,1.0,https://dentistsatlas.com/stats/
+WA,Washington,2942,7958180,36.97,80.9,1.8,https://dentistsatlas.com/stats/
+VA,Virginia,2872,8811195,32.59,77.6,1.5,https://dentistsatlas.com/stats/
+AZ,Arizona,2628,7582384,34.66,76.1,1.0,https://dentistsatlas.com/stats/
+MA,Massachusetts,2601,7136171,36.45,79.0,1.7,https://dentistsatlas.com/stats/
+CO,Colorado,2342,5957493,39.31,78.8,1.1,https://dentistsatlas.com/stats/
+MD,Maryland,2082,6263220,33.24,76.8,1.0,https://dentistsatlas.com/stats/
+TN,Tennessee,2063,7227750,28.54,73.0,1.4,https://dentistsatlas.com/stats/
+IN,Indiana,1996,6924275,28.83,78.0,1.6,https://dentistsatlas.com/stats/
+MN,Minnesota,1695,5793151,29.26,77.7,1.8,https://dentistsatlas.com/stats/
+WI,Wisconsin,1665,5960975,27.93,79.0,1.6,https://dentistsatlas.com/stats/
+OR,Oregon,1649,4272371,38.6,80.2,1.5,https://dentistsatlas.com/stats/
+MO,Missouri,1639,6245466,26.24,76.0,1.7,https://dentistsatlas.com/stats/
+SC,South Carolina,1517,5478831,27.69,78.5,1.7,https://dentistsatlas.com/stats/
+UT,Utah,1395,3503613,39.82,75.8,1.1,https://dentistsatlas.com/stats/
+CT,Connecticut,1347,3675069,36.65,76.8,1.5,https://dentistsatlas.com/stats/
+KY,Kentucky,1335,4588372,29.1,66.8,1.2,https://dentistsatlas.com/stats/
+AL,Alabama,1317,5157699,25.53,71.2,1.7,https://dentistsatlas.com/stats/
+LA,Louisiana,1271,4597740,27.64,68.5,0.9,https://dentistsatlas.com/stats/
+OK,Oklahoma,1197,4095393,29.23,73.1,1.8,https://dentistsatlas.com/stats/
+NV,Nevada,1160,3267467,35.5,78.3,0.9,https://dentistsatlas.com/stats/
+IA,Iowa,820,3241488,25.3,79.4,1.2,https://dentistsatlas.com/stats/
+AR,Arkansas,794,3088354,25.71,73.6,1.0,https://dentistsatlas.com/stats/
+KS,Kansas,783,2970606,26.36,77.4,2.2,https://dentistsatlas.com/stats/
+MS,Mississippi,743,2943045,25.25,65.8,2.0,https://dentistsatlas.com/stats/
+ID,Idaho,687,2001619,34.32,82.5,0.4,https://dentistsatlas.com/stats/
+NE,Nebraska,575,2005465,28.67,78.3,1.2,https://dentistsatlas.com/stats/
+NM,New Mexico,516,2130256,24.22,73.3,2.5,https://dentistsatlas.com/stats/
+HI,Hawaii,453,1446146,31.32,60.0,1.5,https://dentistsatlas.com/stats/
+NH,New Hampshire,440,1409032,31.23,80.5,0.5,https://dentistsatlas.com/stats/
+WV,West Virginia,440,1769979,24.86,64.1,0.5,https://dentistsatlas.com/stats/
+ME,Maine,408,1405012,29.04,77.9,2.2,https://dentistsatlas.com/stats/
+MT,Montana,369,1137233,32.45,77.8,3.3,https://dentistsatlas.com/stats/
+RI,Rhode Island,274,1112308,24.63,68.2,0.7,https://dentistsatlas.com/stats/
+DC,District of Columbia,267,702250,38.02,72.7,0.4,https://dentistsatlas.com/stats/
+AK,Alaska,249,740133,33.64,81.9,0.4,https://dentistsatlas.com/stats/
+SD,South Dakota,240,924669,25.96,83.3,1.2,https://dentistsatlas.com/stats/
+ND,North Dakota,222,796568,27.87,77.5,2.7,https://dentistsatlas.com/stats/
+DE,Delaware,217,1051917,20.63,84.8,2.3,https://dentistsatlas.com/stats/
+WY,Wyoming,189,587618,32.16,73.0,0.5,https://dentistsatlas.com/stats/
+VT,Vermont,174,648493,26.83,79.9,1.1,https://dentistsatlas.com/stats/

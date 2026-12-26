@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,253,https://dineratlas.com/new-york/new-york/,https://dineratlas.com/stats/
+2,Chicago,IL,Illinois,95,https://dineratlas.com/illinois/chicago/,https://dineratlas.com/stats/
+3,Brooklyn,NY,New York,84,https://dineratlas.com/new-york/brooklyn/,https://dineratlas.com/stats/
+4,Philadelphia,PA,Pennsylvania,75,https://dineratlas.com/pennsylvania/philadelphia/,https://dineratlas.com/stats/
+5,Detroit,MI,Michigan,73,https://dineratlas.com/michigan/detroit/,https://dineratlas.com/stats/
+6,Los Angeles,CA,California,65,https://dineratlas.com/california/los-angeles/,https://dineratlas.com/stats/
+7,Rochester,NY,New York,58,https://dineratlas.com/new-york/rochester/,https://dineratlas.com/stats/
+8,Houston,TX,Texas,54,https://dineratlas.com/texas/houston/,https://dineratlas.com/stats/
+9,Atlanta,GA,Georgia,51,https://dineratlas.com/georgia/atlanta/,https://dineratlas.com/stats/
+10,Pittsburgh,PA,Pennsylvania,51,https://dineratlas.com/pennsylvania/pittsburgh/,https://dineratlas.com/stats/
+11,San Francisco,CA,California,50,https://dineratlas.com/california/san-francisco/,https://dineratlas.com/stats/
+12,Dallas,TX,Texas,40,https://dineratlas.com/texas/dallas/,https://dineratlas.com/stats/
+13,Columbus,OH,Ohio,39,https://dineratlas.com/ohio/columbus/,https://dineratlas.com/stats/
+14,Orlando,FL,Florida,39,https://dineratlas.com/florida/orlando/,https://dineratlas.com/stats/
+15,Las Vegas,NV,Nevada,37,https://dineratlas.com/nevada/las-vegas/,https://dineratlas.com/stats/
+16,Jacksonville,FL,Florida,35,https://dineratlas.com/florida/jacksonville/,https://dineratlas.com/stats/
+17,Nashville,TN,Tennessee,35,https://dineratlas.com/tennessee/nashville/,https://dineratlas.com/stats/
+18,Charlotte,NC,North Carolina,34,https://dineratlas.com/north-carolina/charlotte/,https://dineratlas.com/stats/
+19,Tulsa,OK,Oklahoma,34,https://dineratlas.com/oklahoma/tulsa/,https://dineratlas.com/stats/
+20,Bronx,NY,New York,33,https://dineratlas.com/new-york/bronx/,https://dineratlas.com/stats/
+21,Louisville,KY,Kentucky,33,https://dineratlas.com/kentucky/louisville/,https://dineratlas.com/stats/
+22,Oklahoma City,OK,Oklahoma,33,https://dineratlas.com/oklahoma/oklahoma-city/,https://dineratlas.com/stats/
+23,Phoenix,AZ,Arizona,32,https://dineratlas.com/arizona/phoenix/,https://dineratlas.com/stats/
+24,San Antonio,TX,Texas,32,https://dineratlas.com/texas/san-antonio/,https://dineratlas.com/stats/
+25,Fort Worth,TX,Texas,30,https://dineratlas.com/texas/fort-worth/,https://dineratlas.com/stats/
+26,Toledo,OH,Ohio,30,https://dineratlas.com/ohio/toledo/,https://dineratlas.com/stats/
+27,Tucson,AZ,Arizona,30,https://dineratlas.com/arizona/tucson/,https://dineratlas.com/stats/
+28,Baltimore,MD,Maryland,29,https://dineratlas.com/maryland/baltimore/,https://dineratlas.com/stats/
+29,Cincinnati,OH,Ohio,29,https://dineratlas.com/ohio/cincinnati/,https://dineratlas.com/stats/
+30,Cleveland,OH,Ohio,29,https://dineratlas.com/ohio/cleveland/,https://dineratlas.com/stats/
+31,Portland,OR,Oregon,29,https://dineratlas.com/oregon/portland/,https://dineratlas.com/stats/
+32,Washington,DC,District of Columbia,29,https://dineratlas.com/district-of-columbia/washington/,https://dineratlas.com/stats/
+33,San Diego,CA,California,28,https://dineratlas.com/california/san-diego/,https://dineratlas.com/stats/
+34,St Louis,MO,Missouri,28,https://dineratlas.com/missouri/st-louis/,https://dineratlas.com/stats/
+35,Tampa,FL,Florida,27,https://dineratlas.com/florida/tampa/,https://dineratlas.com/stats/
+36,Austin,TX,Texas,25,https://dineratlas.com/texas/austin/,https://dineratlas.com/stats/
+37,Seattle,WA,Washington,25,https://dineratlas.com/washington/seattle/,https://dineratlas.com/stats/
+38,Syracuse,NY,New York,25,https://dineratlas.com/new-york/syracuse/,https://dineratlas.com/stats/
+39,Buffalo,NY,New York,24,https://dineratlas.com/new-york/buffalo/,https://dineratlas.com/stats/
+40,Milwaukee,WI,Wisconsin,24,https://dineratlas.com/wisconsin/milwaukee/,https://dineratlas.com/stats/
+41,Naples,FL,Florida,24,https://dineratlas.com/florida/naples/,https://dineratlas.com/stats/
+42,Honolulu,HI,Hawaii,23,https://dineratlas.com/hawaii/honolulu/,https://dineratlas.com/stats/
+43,Kansas City,MO,Missouri,23,https://dineratlas.com/missouri/kansas-city/,https://dineratlas.com/stats/
+44,Richmond,VA,Virginia,23,https://dineratlas.com/virginia/richmond/,https://dineratlas.com/stats/
+45,Boston,MA,Massachusetts,22,https://dineratlas.com/massachusetts/boston/,https://dineratlas.com/stats/
+46,Colorado Springs,CO,Colorado,22,https://dineratlas.com/colorado/colorado-springs/,https://dineratlas.com/stats/
+47,Greensboro,NC,North Carolina,22,https://dineratlas.com/north-carolina/greensboro/,https://dineratlas.com/stats/
+48,Memphis,TN,Tennessee,22,https://dineratlas.com/tennessee/memphis/,https://dineratlas.com/stats/
+49,Albuquerque,NM,New Mexico,21,https://dineratlas.com/new-mexico/albuquerque/,https://dineratlas.com/stats/
+50,Indianapolis,IN,Indiana,21,https://dineratlas.com/indiana/indianapolis/,https://dineratlas.com/stats/
+51,Ocala,FL,Florida,21,https://dineratlas.com/florida/ocala/,https://dineratlas.com/stats/
+52,Sacramento,CA,California,21,https://dineratlas.com/california/sacramento/,https://dineratlas.com/stats/
+53,Myrtle Beach,SC,South Carolina,20,https://dineratlas.com/south-carolina/myrtle-beach/,https://dineratlas.com/stats/
+54,New Orleans,LA,Louisiana,20,https://dineratlas.com/louisiana/new-orleans/,https://dineratlas.com/stats/
+55,Wilmington,DE,Delaware,20,https://dineratlas.com/delaware/wilmington/,https://dineratlas.com/stats/
+56,Bakersfield,CA,California,19,https://dineratlas.com/california/bakersfield/,https://dineratlas.com/stats/
+57,Denver,CO,Colorado,19,https://dineratlas.com/colorado/denver/,https://dineratlas.com/stats/
+58,Wichita,KS,Kansas,19,https://dineratlas.com/kansas/wichita/,https://dineratlas.com/stats/
+59,Omaha,NE,Nebraska,18,https://dineratlas.com/nebraska/omaha/,https://dineratlas.com/stats/
+60,Springfield,MO,Missouri,18,https://dineratlas.com/missouri/springfield/,https://dineratlas.com/stats/
+61,Virginia Beach,VA,Virginia,18,https://dineratlas.com/virginia/virginia-beach/,https://dineratlas.com/stats/
+62,Chesapeake,VA,Virginia,17,https://dineratlas.com/virginia/chesapeake/,https://dineratlas.com/stats/
+63,Columbia,SC,South Carolina,17,https://dineratlas.com/south-carolina/columbia/,https://dineratlas.com/stats/
+64,Marietta,GA,Georgia,17,https://dineratlas.com/georgia/marietta/,https://dineratlas.com/stats/
+65,Miami,FL,Florida,17,https://dineratlas.com/florida/miami/,https://dineratlas.com/stats/
+66,Minneapolis,MN,Minnesota,17,https://dineratlas.com/minnesota/minneapolis/,https://dineratlas.com/stats/
+67,Norfolk,VA,Virginia,17,https://dineratlas.com/virginia/norfolk/,https://dineratlas.com/stats/
+68,Pensacola,FL,Florida,17,https://dineratlas.com/florida/pensacola/,https://dineratlas.com/stats/
+69,Raleigh,NC,North Carolina,17,https://dineratlas.com/north-carolina/raleigh/,https://dineratlas.com/stats/
+70,Spokane,WA,Washington,17,https://dineratlas.com/washington/spokane/,https://dineratlas.com/stats/
+71,Akron,OH,Ohio,16,https://dineratlas.com/ohio/akron/,https://dineratlas.com/stats/
+72,Flint,MI,Michigan,16,https://dineratlas.com/michigan/flint/,https://dineratlas.com/stats/
+73,Greenville,SC,South Carolina,16,https://dineratlas.com/south-carolina/greenville/,https://dineratlas.com/stats/
+74,Huntsville,AL,Alabama,16,https://dineratlas.com/alabama/huntsville/,https://dineratlas.com/stats/
+75,Lancaster,CA,California,16,https://dineratlas.com/california/lancaster/,https://dineratlas.com/stats/
+76,Albany,NY,New York,15,https://dineratlas.com/new-york/albany/,https://dineratlas.com/stats/
+77,Anchorage,AK,Alaska,15,https://dineratlas.com/alaska/anchorage/,https://dineratlas.com/stats/
+78,Clearwater,FL,Florida,15,https://dineratlas.com/florida/clearwater/,https://dineratlas.com/stats/
+79,Grand Rapids,MI,Michigan,15,https://dineratlas.com/michigan/grand-rapids/,https://dineratlas.com/stats/
+80,Harrisburg,PA,Pennsylvania,15,https://dineratlas.com/pennsylvania/harrisburg/,https://dineratlas.com/stats/
+81,Knoxville,TN,Tennessee,15,https://dineratlas.com/tennessee/knoxville/,https://dineratlas.com/stats/
+82,Long Beach,CA,California,15,https://dineratlas.com/california/long-beach/,https://dineratlas.com/stats/
+83,Saint Louis,MO,Missouri,15,https://dineratlas.com/missouri/saint-louis/,https://dineratlas.com/stats/
+84,Sarasota,FL,Florida,15,https://dineratlas.com/florida/sarasota/,https://dineratlas.com/stats/
+85,Shawnee,OK,Oklahoma,15,https://dineratlas.com/oklahoma/shawnee/,https://dineratlas.com/stats/
+86,St Petersburg,FL,Florida,15,https://dineratlas.com/florida/st-petersburg/,https://dineratlas.com/stats/
+87,Yonkers,NY,New York,15,https://dineratlas.com/new-york/yonkers/,https://dineratlas.com/stats/
+88,York,PA,Pennsylvania,15,https://dineratlas.com/pennsylvania/york/,https://dineratlas.com/stats/
+89,Allentown,PA,Pennsylvania,14,https://dineratlas.com/pennsylvania/allentown/,https://dineratlas.com/stats/
+90,Chattanooga,TN,Tennessee,14,https://dineratlas.com/tennessee/chattanooga/,https://dineratlas.com/stats/
+91,Fort Lauderdale,FL,Florida,14,https://dineratlas.com/florida/fort-lauderdale/,https://dineratlas.com/stats/
+92,Fort Wayne,IN,Indiana,14,https://dineratlas.com/indiana/fort-wayne/,https://dineratlas.com/stats/
+93,Lakeland,FL,Florida,14,https://dineratlas.com/florida/lakeland/,https://dineratlas.com/stats/
+94,Lansing,MI,Michigan,14,https://dineratlas.com/michigan/lansing/,https://dineratlas.com/stats/
+95,Macon,GA,Georgia,14,https://dineratlas.com/georgia/macon/,https://dineratlas.com/stats/
+96,Manchester,NH,New Hampshire,14,https://dineratlas.com/new-hampshire/manchester/,https://dineratlas.com/stats/
+97,Staten Island,NY,New York,14,https://dineratlas.com/new-york/staten-island/,https://dineratlas.com/stats/
+98,Augusta,GA,Georgia,13,https://dineratlas.com/georgia/augusta/,https://dineratlas.com/stats/
+99,Binghamton,NY,New York,13,https://dineratlas.com/new-york/binghamton/,https://dineratlas.com/stats/
+100,Birmingham,AL,Alabama,13,https://dineratlas.com/alabama/birmingham/,https://dineratlas.com/stats/
+101,Clarksville,TN,Tennessee,13,https://dineratlas.com/tennessee/clarksville/,https://dineratlas.com/stats/
+102,Durham,NC,North Carolina,13,https://dineratlas.com/north-carolina/durham/,https://dineratlas.com/stats/
+103,Fayetteville,NC,North Carolina,13,https://dineratlas.com/north-carolina/fayetteville/,https://dineratlas.com/stats/
+104,Fredericksburg,VA,Virginia,13,https://dineratlas.com/virginia/fredericksburg/,https://dineratlas.com/stats/
+105,Lexington,KY,Kentucky,13,https://dineratlas.com/kentucky/lexington/,https://dineratlas.com/stats/
+106,Livonia,MI,Michigan,13,https://dineratlas.com/michigan/livonia/,https://dineratlas.com/stats/
+107,Mechanicsburg,PA,Pennsylvania,13,https://dineratlas.com/pennsylvania/mechanicsburg/,https://dineratlas.com/stats/
+108,Oceanside,CA,California,13,https://dineratlas.com/california/oceanside/,https://dineratlas.com/stats/
+109,San Jose,CA,California,13,https://dineratlas.com/california/san-jose/,https://dineratlas.com/stats/
+110,Savannah,GA,Georgia,13,https://dineratlas.com/georgia/savannah/,https://dineratlas.com/stats/
+111,Stamford,CT,Connecticut,13,https://dineratlas.com/connecticut/stamford/,https://dineratlas.com/stats/
+112,Toms River,NJ,New Jersey,13,https://dineratlas.com/new-jersey/toms-river/,https://dineratlas.com/stats/
+113,West Palm Beach,FL,Florida,13,https://dineratlas.com/florida/west-palm-beach/,https://dineratlas.com/stats/
+114,Wilmington,NC,North Carolina,13,https://dineratlas.com/north-carolina/wilmington/,https://dineratlas.com/stats/
+115,Worcester,MA,Massachusetts,13,https://dineratlas.com/massachusetts/worcester/,https://dineratlas.com/stats/
+116,Arlington,TX,Texas,12,https://dineratlas.com/texas/arlington/,https://dineratlas.com/stats/
+117,Des Moines,IA,Iowa,12,https://dineratlas.com/iowa/des-moines/,https://dineratlas.com/stats/
+118,El Paso,TX,Texas,12,https://dineratlas.com/texas/el-paso/,https://dineratlas.com/stats/
+119,Fremont,CA,California,12,https://dineratlas.com/california/fremont/,https://dineratlas.com/stats/
+120,Lancaster,PA,Pennsylvania,12,https://dineratlas.com/pennsylvania/lancaster/,https://dineratlas.com/stats/
+121,Madison,WI,Wisconsin,12,https://dineratlas.com/wisconsin/madison/,https://dineratlas.com/stats/
+122,Melbourne,FL,Florida,12,https://dineratlas.com/florida/melbourne/,https://dineratlas.com/stats/
+123,Muskogee,OK,Oklahoma,12,https://dineratlas.com/oklahoma/muskogee/,https://dineratlas.com/stats/
+124,Newark,NJ,New Jersey,12,https://dineratlas.com/new-jersey/newark/,https://dineratlas.com/stats/
+125,Owensboro,KY,Kentucky,12,https://dineratlas.com/kentucky/owensboro/,https://dineratlas.com/stats/
+126,Riverside,CA,California,12,https://dineratlas.com/california/riverside/,https://dineratlas.com/stats/
+127,Salt Lake City,UT,Utah,12,https://dineratlas.com/utah/salt-lake-city/,https://dineratlas.com/stats/
+128,Santa Rosa,CA,California,12,https://dineratlas.com/california/santa-rosa/,https://dineratlas.com/stats/
+129,Scranton,PA,Pennsylvania,12,https://dineratlas.com/pennsylvania/scranton/,https://dineratlas.com/stats/
+130,St Augustine,FL,Florida,12,https://dineratlas.com/florida/st-augustine/,https://dineratlas.com/stats/
+131,Waterbury,CT,Connecticut,12,https://dineratlas.com/connecticut/waterbury/,https://dineratlas.com/stats/
+132,Winston-Salem,NC,North Carolina,12,https://dineratlas.com/north-carolina/winston-salem/,https://dineratlas.com/stats/
+133,Asheville,NC,North Carolina,11,https://dineratlas.com/north-carolina/asheville/,https://dineratlas.com/stats/
+134,Boise,ID,Idaho,11,https://dineratlas.com/idaho/boise/,https://dineratlas.com/stats/
+135,Brunswick,GA,Georgia,11,https://dineratlas.com/georgia/brunswick/,https://dineratlas.com/stats/
+136,Erie,PA,Pennsylvania,11,https://dineratlas.com/pennsylvania/erie/,https://dineratlas.com/stats/
+137,Kissimmee,FL,Florida,11,https://dineratlas.com/florida/kissimmee/,https://dineratlas.com/stats/
+138,Little Rock,AR,Arkansas,11,https://dineratlas.com/arkansas/little-rock/,https://dineratlas.com/stats/
+139,Mesa,AZ,Arizona,11,https://dineratlas.com/arizona/mesa/,https://dineratlas.com/stats/
+140,Mobile,AL,Alabama,11,https://dineratlas.com/alabama/mobile/,https://dineratlas.com/stats/
+141,Providence,RI,Rhode Island,11,https://dineratlas.com/rhode-island/providence/,https://dineratlas.com/stats/
+142,Spartanburg,SC,South Carolina,11,https://dineratlas.com/south-carolina/spartanburg/,https://dineratlas.com/stats/
+143,Springfield,IL,Illinois,11,https://dineratlas.com/illinois/springfield/,https://dineratlas.com/stats/
+144,Sterling Heights,MI,Michigan,11,https://dineratlas.com/michigan/sterling-heights/,https://dineratlas.com/stats/
+145,Tallahassee,FL,Florida,11,https://dineratlas.com/florida/tallahassee/,https://dineratlas.com/stats/
+146,Taylor,MI,Michigan,11,https://dineratlas.com/michigan/taylor/,https://dineratlas.com/stats/
+147,Vancouver,WA,Washington,11,https://dineratlas.com/washington/vancouver/,https://dineratlas.com/stats/
+148,Warren,MI,Michigan,11,https://dineratlas.com/michigan/warren/,https://dineratlas.com/stats/
+149,Winchester,VA,Virginia,11,https://dineratlas.com/virginia/winchester/,https://dineratlas.com/stats/
+150,Amarillo,TX,Texas,10,https://dineratlas.com/texas/amarillo/,https://dineratlas.com/stats/
+151,Ann Arbor,MI,Michigan,10,https://dineratlas.com/michigan/ann-arbor/,https://dineratlas.com/stats/
+152,Appleton,WI,Wisconsin,10,https://dineratlas.com/wisconsin/appleton/,https://dineratlas.com/stats/
+153,Baton Rouge,LA,Louisiana,10,https://dineratlas.com/louisiana/baton-rouge/,https://dineratlas.com/stats/
+154,Bristol,CT,Connecticut,10,https://dineratlas.com/connecticut/bristol/,https://dineratlas.com/stats/
+155,Charlottesville,VA,Virginia,10,https://dineratlas.com/virginia/charlottesville/,https://dineratlas.com/stats/
+156,Columbus,GA,Georgia,10,https://dineratlas.com/georgia/columbus/,https://dineratlas.com/stats/
+157,Concord,NC,North Carolina,10,https://dineratlas.com/north-carolina/concord/,https://dineratlas.com/stats/
+158,Cranston,RI,Rhode Island,10,https://dineratlas.com/rhode-island/cranston/,https://dineratlas.com/stats/
+159,Daytona Beach,FL,Florida,10,https://dineratlas.com/florida/daytona-beach/,https://dineratlas.com/stats/
+160,Dothan,AL,Alabama,10,https://dineratlas.com/alabama/dothan/,https://dineratlas.com/stats/
+161,Eugene,OR,Oregon,10,https://dineratlas.com/oregon/eugene/,https://dineratlas.com/stats/
+162,Evansville,IN,Indiana,10,https://dineratlas.com/indiana/evansville/,https://dineratlas.com/stats/
+163,Fall River,MA,Massachusetts,10,https://dineratlas.com/massachusetts/fall-river/,https://dineratlas.com/stats/
+164,Fresno,CA,California,10,https://dineratlas.com/california/fresno/,https://dineratlas.com/stats/
+165,Irving,TX,Texas,10,https://dineratlas.com/texas/irving/,https://dineratlas.com/stats/
+166,Jersey City,NJ,New Jersey,10,https://dineratlas.com/new-jersey/jersey-city/,https://dineratlas.com/stats/
+167,Lafayette,LA,Louisiana,10,https://dineratlas.com/louisiana/lafayette/,https://dineratlas.com/stats/
+168,Largo,FL,Florida,10,https://dineratlas.com/florida/largo/,https://dineratlas.com/stats/
+169,Lincoln,NE,Nebraska,10,https://dineratlas.com/nebraska/lincoln/,https://dineratlas.com/stats/
+170,New Haven,CT,Connecticut,10,https://dineratlas.com/connecticut/new-haven/,https://dineratlas.com/stats/
+171,Newburgh,NY,New York,10,https://dineratlas.com/new-york/newburgh/,https://dineratlas.com/stats/
+172,Newport Beach,CA,California,10,https://dineratlas.com/california/newport-beach/,https://dineratlas.com/stats/
+173,Redding,CA,California,10,https://dineratlas.com/california/redding/,https://dineratlas.com/stats/
+174,Rock Hill,SC,South Carolina,10,https://dineratlas.com/south-carolina/rock-hill/,https://dineratlas.com/stats/
+175,South Bend,IN,Indiana,10,https://dineratlas.com/indiana/south-bend/,https://dineratlas.com/stats/
+176,Waterford,MI,Michigan,10,https://dineratlas.com/michigan/waterford/,https://dineratlas.com/stats/
+177,Westland,MI,Michigan,10,https://dineratlas.com/michigan/westland/,https://dineratlas.com/stats/
+178,Alexandria,VA,Virginia,9,https://dineratlas.com/virginia/alexandria/,https://dineratlas.com/stats/
+179,Asheboro,NC,North Carolina,9,https://dineratlas.com/north-carolina/asheboro/,https://dineratlas.com/stats/
+180,Buford,GA,Georgia,9,https://dineratlas.com/georgia/buford/,https://dineratlas.com/stats/
+181,Canton,OH,Ohio,9,https://dineratlas.com/ohio/canton/,https://dineratlas.com/stats/
+182,Cedar Rapids,IA,Iowa,9,https://dineratlas.com/iowa/cedar-rapids/,https://dineratlas.com/stats/
+183,Davenport,IA,Iowa,9,https://dineratlas.com/iowa/davenport/,https://dineratlas.com/stats/
+184,Decatur,GA,Georgia,9,https://dineratlas.com/georgia/decatur/,https://dineratlas.com/stats/
+185,Flagstaff,AZ,Arizona,9,https://dineratlas.com/arizona/flagstaff/,https://dineratlas.com/stats/
+186,Fort Myers,FL,Florida,9,https://dineratlas.com/florida/fort-myers/,https://dineratlas.com/stats/
+187,Frankfort,KY,Kentucky,9,https://dineratlas.com/kentucky/frankfort/,https://dineratlas.com/stats/
+188,Goldsboro,NC,North Carolina,9,https://dineratlas.com/north-carolina/goldsboro/,https://dineratlas.com/stats/
+189,Huntington Beach,CA,California,9,https://dineratlas.com/california/huntington-beach/,https://dineratlas.com/stats/
+190,Kalamazoo,MI,Michigan,9,https://dineratlas.com/michigan/kalamazoo/,https://dineratlas.com/stats/
+191,Miami Beach,FL,Florida,9,https://dineratlas.com/florida/miami-beach/,https://dineratlas.com/stats/
+192,Montgomery,AL,Alabama,9,https://dineratlas.com/alabama/montgomery/,https://dineratlas.com/stats/
+193,Newark,DE,Delaware,9,https://dineratlas.com/delaware/newark/,https://dineratlas.com/stats/
+194,Niagara Falls,NY,New York,9,https://dineratlas.com/new-york/niagara-falls/,https://dineratlas.com/stats/
+195,Norman,OK,Oklahoma,9,https://dineratlas.com/oklahoma/norman/,https://dineratlas.com/stats/
+196,North Little Rock,AR,Arkansas,9,https://dineratlas.com/arkansas/north-little-rock/,https://dineratlas.com/stats/
+197,Ocean City,MD,Maryland,9,https://dineratlas.com/maryland/ocean-city/,https://dineratlas.com/stats/
+198,Pawtucket,RI,Rhode Island,9,https://dineratlas.com/rhode-island/pawtucket/,https://dineratlas.com/stats/
+199,Plano,TX,Texas,9,https://dineratlas.com/texas/plano/,https://dineratlas.com/stats/
+200,Reno,NV,Nevada,9,https://dineratlas.com/nevada/reno/,https://dineratlas.com/stats/
+201,Santa Monica,CA,California,9,https://dineratlas.com/california/santa-monica/,https://dineratlas.com/stats/
+202,Shreveport,LA,Louisiana,9,https://dineratlas.com/louisiana/shreveport/,https://dineratlas.com/stats/
+203,Taunton,MA,Massachusetts,9,https://dineratlas.com/massachusetts/taunton/,https://dineratlas.com/stats/
+204,Batavia,NY,New York,8,https://dineratlas.com/new-york/batavia/,https://dineratlas.com/stats/
+205,Bay City,MI,Michigan,8,https://dineratlas.com/michigan/bay-city/,https://dineratlas.com/stats/
+206,Bridgeport,CT,Connecticut,8,https://dineratlas.com/connecticut/bridgeport/,https://dineratlas.com/stats/
+207,Burbank,CA,California,8,https://dineratlas.com/california/burbank/,https://dineratlas.com/stats/
+208,Burlington,NC,North Carolina,8,https://dineratlas.com/north-carolina/burlington/,https://dineratlas.com/stats/
+209,Cambridge,MA,Massachusetts,8,https://dineratlas.com/massachusetts/cambridge/,https://dineratlas.com/stats/
+210,Cocoa,FL,Florida,8,https://dineratlas.com/florida/cocoa/,https://dineratlas.com/stats/
+211,Corinth,MS,Mississippi,8,https://dineratlas.com/mississippi/corinth/,https://dineratlas.com/stats/
+212,Corpus Christi,TX,Texas,8,https://dineratlas.com/texas/corpus-christi/,https://dineratlas.com/stats/
+213,Danbury,CT,Connecticut,8,https://dineratlas.com/connecticut/danbury/,https://dineratlas.com/stats/
+214,Edison,NJ,New Jersey,8,https://dineratlas.com/new-jersey/edison/,https://dineratlas.com/stats/
+215,Edmond,OK,Oklahoma,8,https://dineratlas.com/oklahoma/edmond/,https://dineratlas.com/stats/
+216,Elizabeth,NJ,New Jersey,8,https://dineratlas.com/new-jersey/elizabeth/,https://dineratlas.com/stats/
+217,Farmington Hills,MI,Michigan,8,https://dineratlas.com/michigan/farmington-hills/,https://dineratlas.com/stats/
+218,Florence,SC,South Carolina,8,https://dineratlas.com/south-carolina/florence/,https://dineratlas.com/stats/
+219,Flushing,NY,New York,8,https://dineratlas.com/new-york/flushing/,https://dineratlas.com/stats/
+220,Fort Pierce,FL,Florida,8,https://dineratlas.com/florida/fort-pierce/,https://dineratlas.com/stats/
+221,Frederick,MD,Maryland,8,https://dineratlas.com/maryland/frederick/,https://dineratlas.com/stats/
+222,Greer,SC,South Carolina,8,https://dineratlas.com/south-carolina/greer/,https://dineratlas.com/stats/
+223,Henderson,NV,Nevada,8,https://dineratlas.com/nevada/henderson/,https://dineratlas.com/stats/
+224,Howell,MI,Michigan,8,https://dineratlas.com/michigan/howell/,https://dineratlas.com/stats/
+225,Kingman,AZ,Arizona,8,https://dineratlas.com/arizona/kingman/,https://dineratlas.com/stats/
+226,Leominster,MA,Massachusetts,8,https://dineratlas.com/massachusetts/leominster/,https://dineratlas.com/stats/
+227,Lumberton,NC,North Carolina,8,https://dineratlas.com/north-carolina/lumberton/,https://dineratlas.com/stats/
+228,Marion,NC,North Carolina,8,https://dineratlas.com/north-carolina/marion/,https://dineratlas.com/stats/
+229,Medford,OR,Oregon,8,https://dineratlas.com/oregon/medford/,https://dineratlas.com/stats/
+230,Monroe,NC,North Carolina,8,https://dineratlas.com/north-carolina/monroe/,https://dineratlas.com/stats/
+231,Orange,CA,California,8,https://dineratlas.com/california/orange/,https://dineratlas.com/stats/
+232,Pontiac,MI,Michigan,8,https://dineratlas.com/michigan/pontiac/,https://dineratlas.com/stats/
+233,Poughkeepsie,NY,New York,8,https://dineratlas.com/new-york/poughkeepsie/,https://dineratlas.com/stats/
+234,Rockford,IL,Illinois,8,https://dineratlas.com/illinois/rockford/,https://dineratlas.com/stats/
+235,Salem,OR,Oregon,8,https://dineratlas.com/oregon/salem/,https://dineratlas.com/stats/
+236,Santa Clarita,CA,California,8,https://dineratlas.com/california/santa-clarita/,https://dineratlas.com/stats/
+237,Sioux Falls,SD,South Dakota,8,https://dineratlas.com/south-dakota/sioux-falls/,https://dineratlas.com/stats/
+238,Tacoma,WA,Washington,8,https://dineratlas.com/washington/tacoma/,https://dineratlas.com/stats/
+239,Tempe,AZ,Arizona,8,https://dineratlas.com/arizona/tempe/,https://dineratlas.com/stats/
+240,Alpharetta,GA,Georgia,7,https://dineratlas.com/georgia/alpharetta/,https://dineratlas.com/stats/
+241,Anderson,SC,South Carolina,7,https://dineratlas.com/south-carolina/anderson/,https://dineratlas.com/stats/
+242,Arlington,VA,Virginia,7,https://dineratlas.com/virginia/arlington/,https://dineratlas.com/stats/
+243,Athens,GA,Georgia,7,https://dineratlas.com/georgia/athens/,https://dineratlas.com/stats/
+244,Bensalem,PA,Pennsylvania,7,https://dineratlas.com/pennsylvania/bensalem/,https://dineratlas.com/stats/
+245,Bloomfield,NJ,New Jersey,7,https://dineratlas.com/new-jersey/bloomfield/,https://dineratlas.com/stats/
+246,Boulder,CO,Colorado,7,https://dineratlas.com/colorado/boulder/,https://dineratlas.com/stats/
+247,Bowling Green,KY,Kentucky,7,https://dineratlas.com/kentucky/bowling-green/,https://dineratlas.com/stats/
+248,Bradenton,FL,Florida,7,https://dineratlas.com/florida/bradenton/,https://dineratlas.com/stats/
+249,Broken Arrow,OK,Oklahoma,7,https://dineratlas.com/oklahoma/broken-arrow/,https://dineratlas.com/stats/
+250,Charles Town,WV,West Virginia,7,https://dineratlas.com/west-virginia/charles-town/,https://dineratlas.com/stats/

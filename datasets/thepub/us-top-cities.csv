@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,338,https://thepubatlas.com/new-york/new-york/,https://thepubatlas.com/stats/
+2,Chicago,IL,Illinois,190,https://thepubatlas.com/illinois/chicago/,https://thepubatlas.com/stats/
+3,Philadelphia,PA,Pennsylvania,151,https://thepubatlas.com/pennsylvania/philadelphia/,https://thepubatlas.com/stats/
+4,Houston,TX,Texas,118,https://thepubatlas.com/texas/houston/,https://thepubatlas.com/stats/
+5,Las Vegas,NV,Nevada,112,https://thepubatlas.com/nevada/las-vegas/,https://thepubatlas.com/stats/
+6,Portland,OR,Oregon,110,https://thepubatlas.com/oregon/portland/,https://thepubatlas.com/stats/
+7,Seattle,WA,Washington,108,https://thepubatlas.com/washington/seattle/,https://thepubatlas.com/stats/
+8,Milwaukee,WI,Wisconsin,95,https://thepubatlas.com/wisconsin/milwaukee/,https://thepubatlas.com/stats/
+9,Indianapolis,IN,Indiana,74,https://thepubatlas.com/indiana/indianapolis/,https://thepubatlas.com/stats/
+10,San Francisco,CA,California,69,https://thepubatlas.com/california/san-francisco/,https://thepubatlas.com/stats/
+11,Boston,MA,Massachusetts,67,https://thepubatlas.com/massachusetts/boston/,https://thepubatlas.com/stats/
+12,Dallas,TX,Texas,64,https://thepubatlas.com/texas/dallas/,https://thepubatlas.com/stats/
+13,San Diego,CA,California,64,https://thepubatlas.com/california/san-diego/,https://thepubatlas.com/stats/
+14,Columbus,OH,Ohio,62,https://thepubatlas.com/ohio/columbus/,https://thepubatlas.com/stats/
+15,Pittsburgh,PA,Pennsylvania,62,https://thepubatlas.com/pennsylvania/pittsburgh/,https://thepubatlas.com/stats/
+16,Denver,CO,Colorado,60,https://thepubatlas.com/colorado/denver/,https://thepubatlas.com/stats/
+17,San Antonio,TX,Texas,60,https://thepubatlas.com/texas/san-antonio/,https://thepubatlas.com/stats/
+18,Brooklyn,NY,New York,59,https://thepubatlas.com/new-york/brooklyn/,https://thepubatlas.com/stats/
+19,Cleveland,OH,Ohio,59,https://thepubatlas.com/ohio/cleveland/,https://thepubatlas.com/stats/
+20,Baltimore,MD,Maryland,56,https://thepubatlas.com/maryland/baltimore/,https://thepubatlas.com/stats/
+21,Charlotte,NC,North Carolina,56,https://thepubatlas.com/north-carolina/charlotte/,https://thepubatlas.com/stats/
+22,Tampa,FL,Florida,56,https://thepubatlas.com/florida/tampa/,https://thepubatlas.com/stats/
+23,Atlanta,GA,Georgia,55,https://thepubatlas.com/georgia/atlanta/,https://thepubatlas.com/stats/
+24,Los Angeles,CA,California,55,https://thepubatlas.com/california/los-angeles/,https://thepubatlas.com/stats/
+25,Austin,TX,Texas,53,https://thepubatlas.com/texas/austin/,https://thepubatlas.com/stats/
+26,Omaha,NE,Nebraska,52,https://thepubatlas.com/nebraska/omaha/,https://thepubatlas.com/stats/
+27,Orlando,FL,Florida,51,https://thepubatlas.com/florida/orlando/,https://thepubatlas.com/stats/
+28,Rochester,NY,New York,50,https://thepubatlas.com/new-york/rochester/,https://thepubatlas.com/stats/
+29,New Orleans,LA,Louisiana,48,https://thepubatlas.com/louisiana/new-orleans/,https://thepubatlas.com/stats/
+30,Cincinnati,OH,Ohio,45,https://thepubatlas.com/ohio/cincinnati/,https://thepubatlas.com/stats/
+31,Washington,DC,District of Columbia,45,https://thepubatlas.com/district-of-columbia/washington/,https://thepubatlas.com/stats/
+32,Buffalo,NY,New York,43,https://thepubatlas.com/new-york/buffalo/,https://thepubatlas.com/stats/
+33,Nashville,TN,Tennessee,40,https://thepubatlas.com/tennessee/nashville/,https://thepubatlas.com/stats/
+34,Minneapolis,MN,Minnesota,39,https://thepubatlas.com/minnesota/minneapolis/,https://thepubatlas.com/stats/
+35,Fort Worth,TX,Texas,37,https://thepubatlas.com/texas/fort-worth/,https://thepubatlas.com/stats/
+36,St Louis,MO,Missouri,37,https://thepubatlas.com/missouri/st-louis/,https://thepubatlas.com/stats/
+37,Louisville,KY,Kentucky,36,https://thepubatlas.com/kentucky/louisville/,https://thepubatlas.com/stats/
+38,Phoenix,AZ,Arizona,35,https://thepubatlas.com/arizona/phoenix/,https://thepubatlas.com/stats/
+39,Akron,OH,Ohio,34,https://thepubatlas.com/ohio/akron/,https://thepubatlas.com/stats/
+40,Syracuse,NY,New York,34,https://thepubatlas.com/new-york/syracuse/,https://thepubatlas.com/stats/
+41,Spokane,WA,Washington,33,https://thepubatlas.com/washington/spokane/,https://thepubatlas.com/stats/
+42,Detroit,MI,Michigan,31,https://thepubatlas.com/michigan/detroit/,https://thepubatlas.com/stats/
+43,Raleigh,NC,North Carolina,31,https://thepubatlas.com/north-carolina/raleigh/,https://thepubatlas.com/stats/
+44,Toledo,OH,Ohio,30,https://thepubatlas.com/ohio/toledo/,https://thepubatlas.com/stats/
+45,Jacksonville,FL,Florida,28,https://thepubatlas.com/florida/jacksonville/,https://thepubatlas.com/stats/
+46,Green Bay,WI,Wisconsin,27,https://thepubatlas.com/wisconsin/green-bay/,https://thepubatlas.com/stats/
+47,St Paul,MN,Minnesota,27,https://thepubatlas.com/minnesota/st-paul/,https://thepubatlas.com/stats/
+48,El Paso,TX,Texas,26,https://thepubatlas.com/texas/el-paso/,https://thepubatlas.com/stats/
+49,Oklahoma City,OK,Oklahoma,26,https://thepubatlas.com/oklahoma/oklahoma-city/,https://thepubatlas.com/stats/
+50,Providence,RI,Rhode Island,26,https://thepubatlas.com/rhode-island/providence/,https://thepubatlas.com/stats/
+51,Springfield,IL,Illinois,26,https://thepubatlas.com/illinois/springfield/,https://thepubatlas.com/stats/
+52,Saint Louis,MO,Missouri,25,https://thepubatlas.com/missouri/saint-louis/,https://thepubatlas.com/stats/
+53,Worcester,MA,Massachusetts,25,https://thepubatlas.com/massachusetts/worcester/,https://thepubatlas.com/stats/
+54,Kansas City,MO,Missouri,24,https://thepubatlas.com/missouri/kansas-city/,https://thepubatlas.com/stats/
+55,Tucson,AZ,Arizona,24,https://thepubatlas.com/arizona/tucson/,https://thepubatlas.com/stats/
+56,Cedar Rapids,IA,Iowa,23,https://thepubatlas.com/iowa/cedar-rapids/,https://thepubatlas.com/stats/
+57,Colorado Springs,CO,Colorado,23,https://thepubatlas.com/colorado/colorado-springs/,https://thepubatlas.com/stats/
+58,Madison,WI,Wisconsin,23,https://thepubatlas.com/wisconsin/madison/,https://thepubatlas.com/stats/
+59,Miami,FL,Florida,23,https://thepubatlas.com/florida/miami/,https://thepubatlas.com/stats/
+60,Sarasota,FL,Florida,23,https://thepubatlas.com/florida/sarasota/,https://thepubatlas.com/stats/
+61,Fort Lauderdale,FL,Florida,22,https://thepubatlas.com/florida/fort-lauderdale/,https://thepubatlas.com/stats/
+62,Knoxville,TN,Tennessee,22,https://thepubatlas.com/tennessee/knoxville/,https://thepubatlas.com/stats/
+63,Salt Lake City,UT,Utah,22,https://thepubatlas.com/utah/salt-lake-city/,https://thepubatlas.com/stats/
+64,South Bend,IN,Indiana,22,https://thepubatlas.com/indiana/south-bend/,https://thepubatlas.com/stats/
+65,Virginia Beach,VA,Virginia,22,https://thepubatlas.com/virginia/virginia-beach/,https://thepubatlas.com/stats/
+66,Wilmington,NC,North Carolina,22,https://thepubatlas.com/north-carolina/wilmington/,https://thepubatlas.com/stats/
+67,Albany,NY,New York,21,https://thepubatlas.com/new-york/albany/,https://thepubatlas.com/stats/
+68,Charleston,SC,South Carolina,21,https://thepubatlas.com/south-carolina/charleston/,https://thepubatlas.com/stats/
+69,Savannah,GA,Georgia,21,https://thepubatlas.com/georgia/savannah/,https://thepubatlas.com/stats/
+70,Tacoma,WA,Washington,21,https://thepubatlas.com/washington/tacoma/,https://thepubatlas.com/stats/
+71,Appleton,WI,Wisconsin,20,https://thepubatlas.com/wisconsin/appleton/,https://thepubatlas.com/stats/
+72,Dayton,OH,Ohio,19,https://thepubatlas.com/ohio/dayton/,https://thepubatlas.com/stats/
+73,Des Moines,IA,Iowa,19,https://thepubatlas.com/iowa/des-moines/,https://thepubatlas.com/stats/
+74,Honolulu,HI,Hawaii,19,https://thepubatlas.com/hawaii/honolulu/,https://thepubatlas.com/stats/
+75,Portland,ME,Maine,19,https://thepubatlas.com/maine/portland/,https://thepubatlas.com/stats/
+76,Reno,NV,Nevada,19,https://thepubatlas.com/nevada/reno/,https://thepubatlas.com/stats/
+77,Yonkers,NY,New York,19,https://thepubatlas.com/new-york/yonkers/,https://thepubatlas.com/stats/
+78,Astoria,NY,New York,18,https://thepubatlas.com/new-york/astoria/,https://thepubatlas.com/stats/
+79,Memphis,TN,Tennessee,18,https://thepubatlas.com/tennessee/memphis/,https://thepubatlas.com/stats/
+80,Morgantown,WV,West Virginia,18,https://thepubatlas.com/west-virginia/morgantown/,https://thepubatlas.com/stats/
+81,Salem,OR,Oregon,18,https://thepubatlas.com/oregon/salem/,https://thepubatlas.com/stats/
+82,Scranton,PA,Pennsylvania,18,https://thepubatlas.com/pennsylvania/scranton/,https://thepubatlas.com/stats/
+83,Sioux Falls,SD,South Dakota,18,https://thepubatlas.com/south-dakota/sioux-falls/,https://thepubatlas.com/stats/
+84,Vancouver,WA,Washington,18,https://thepubatlas.com/washington/vancouver/,https://thepubatlas.com/stats/
+85,Wilmington,DE,Delaware,18,https://thepubatlas.com/delaware/wilmington/,https://thepubatlas.com/stats/
+86,Arlington,VA,Virginia,17,https://thepubatlas.com/virginia/arlington/,https://thepubatlas.com/stats/
+87,Bethlehem,PA,Pennsylvania,17,https://thepubatlas.com/pennsylvania/bethlehem/,https://thepubatlas.com/stats/
+88,Bradenton,FL,Florida,17,https://thepubatlas.com/florida/bradenton/,https://thepubatlas.com/stats/
+89,Bronx,NY,New York,17,https://thepubatlas.com/new-york/bronx/,https://thepubatlas.com/stats/
+90,Chattanooga,TN,Tennessee,17,https://thepubatlas.com/tennessee/chattanooga/,https://thepubatlas.com/stats/
+91,Key West,FL,Florida,17,https://thepubatlas.com/florida/key-west/,https://thepubatlas.com/stats/
+92,Lexington,KY,Kentucky,17,https://thepubatlas.com/kentucky/lexington/,https://thepubatlas.com/stats/
+93,Richmond,VA,Virginia,17,https://thepubatlas.com/virginia/richmond/,https://thepubatlas.com/stats/
+94,Rockford,IL,Illinois,17,https://thepubatlas.com/illinois/rockford/,https://thepubatlas.com/stats/
+95,Sacramento,CA,California,17,https://thepubatlas.com/california/sacramento/,https://thepubatlas.com/stats/
+96,Springfield,MO,Missouri,17,https://thepubatlas.com/missouri/springfield/,https://thepubatlas.com/stats/
+97,St Augustine,FL,Florida,17,https://thepubatlas.com/florida/st-augustine/,https://thepubatlas.com/stats/
+98,Tulsa,OK,Oklahoma,17,https://thepubatlas.com/oklahoma/tulsa/,https://thepubatlas.com/stats/
+99,Bend,OR,Oregon,16,https://thepubatlas.com/oregon/bend/,https://thepubatlas.com/stats/
+100,Boise,ID,Idaho,16,https://thepubatlas.com/idaho/boise/,https://thepubatlas.com/stats/
+101,Erie,PA,Pennsylvania,16,https://thepubatlas.com/pennsylvania/erie/,https://thepubatlas.com/stats/
+102,Oakland,CA,California,16,https://thepubatlas.com/california/oakland/,https://thepubatlas.com/stats/
+103,Clearwater,FL,Florida,15,https://thepubatlas.com/florida/clearwater/,https://thepubatlas.com/stats/
+104,Columbia,SC,South Carolina,15,https://thepubatlas.com/south-carolina/columbia/,https://thepubatlas.com/stats/
+105,Fort Myers,FL,Florida,15,https://thepubatlas.com/florida/fort-myers/,https://thepubatlas.com/stats/
+106,Fort Wayne,IN,Indiana,15,https://thepubatlas.com/indiana/fort-wayne/,https://thepubatlas.com/stats/
+107,Henderson,NV,Nevada,15,https://thepubatlas.com/nevada/henderson/,https://thepubatlas.com/stats/
+108,La Crosse,WI,Wisconsin,15,https://thepubatlas.com/wisconsin/la-crosse/,https://thepubatlas.com/stats/
+109,Long Beach,CA,California,15,https://thepubatlas.com/california/long-beach/,https://thepubatlas.com/stats/
+110,Peoria,IL,Illinois,15,https://thepubatlas.com/illinois/peoria/,https://thepubatlas.com/stats/
+111,Reading,PA,Pennsylvania,15,https://thepubatlas.com/pennsylvania/reading/,https://thepubatlas.com/stats/
+112,St Petersburg,FL,Florida,15,https://thepubatlas.com/florida/st-petersburg/,https://thepubatlas.com/stats/
+113,Wichita,KS,Kansas,15,https://thepubatlas.com/kansas/wichita/,https://thepubatlas.com/stats/
+114,Cambridge,MA,Massachusetts,14,https://thepubatlas.com/massachusetts/cambridge/,https://thepubatlas.com/stats/
+115,Grand Rapids,MI,Michigan,14,https://thepubatlas.com/michigan/grand-rapids/,https://thepubatlas.com/stats/
+116,Greensboro,NC,North Carolina,14,https://thepubatlas.com/north-carolina/greensboro/,https://thepubatlas.com/stats/
+117,Greenville,SC,South Carolina,14,https://thepubatlas.com/south-carolina/greenville/,https://thepubatlas.com/stats/
+118,Jersey City,NJ,New Jersey,14,https://thepubatlas.com/new-jersey/jersey-city/,https://thepubatlas.com/stats/
+119,Lancaster,PA,Pennsylvania,14,https://thepubatlas.com/pennsylvania/lancaster/,https://thepubatlas.com/stats/
+120,Lincoln,NE,Nebraska,14,https://thepubatlas.com/nebraska/lincoln/,https://thepubatlas.com/stats/
+121,Naples,FL,Florida,14,https://thepubatlas.com/florida/naples/,https://thepubatlas.com/stats/
+122,Newark,DE,Delaware,14,https://thepubatlas.com/delaware/newark/,https://thepubatlas.com/stats/
+123,Racine,WI,Wisconsin,14,https://thepubatlas.com/wisconsin/racine/,https://thepubatlas.com/stats/
+124,Somerville,MA,Massachusetts,14,https://thepubatlas.com/massachusetts/somerville/,https://thepubatlas.com/stats/
+125,Baton Rouge,LA,Louisiana,13,https://thepubatlas.com/louisiana/baton-rouge/,https://thepubatlas.com/stats/
+126,Birmingham,AL,Alabama,13,https://thepubatlas.com/alabama/birmingham/,https://thepubatlas.com/stats/
+127,Covington,KY,Kentucky,13,https://thepubatlas.com/kentucky/covington/,https://thepubatlas.com/stats/
+128,Davenport,IA,Iowa,13,https://thepubatlas.com/iowa/davenport/,https://thepubatlas.com/stats/
+129,Eau Claire,WI,Wisconsin,13,https://thepubatlas.com/wisconsin/eau-claire/,https://thepubatlas.com/stats/
+130,Gainesville,FL,Florida,13,https://thepubatlas.com/florida/gainesville/,https://thepubatlas.com/stats/
+131,Hoboken,NJ,New Jersey,13,https://thepubatlas.com/new-jersey/hoboken/,https://thepubatlas.com/stats/
+132,Huntington Beach,CA,California,13,https://thepubatlas.com/california/huntington-beach/,https://thepubatlas.com/stats/
+133,Huntsville,AL,Alabama,13,https://thepubatlas.com/alabama/huntsville/,https://thepubatlas.com/stats/
+134,Myrtle Beach,SC,South Carolina,13,https://thepubatlas.com/south-carolina/myrtle-beach/,https://thepubatlas.com/stats/
+135,Newark,NJ,New Jersey,13,https://thepubatlas.com/new-jersey/newark/,https://thepubatlas.com/stats/
+136,Oconomowoc,WI,Wisconsin,13,https://thepubatlas.com/wisconsin/oconomowoc/,https://thepubatlas.com/stats/
+137,Scottsdale,AZ,Arizona,13,https://thepubatlas.com/arizona/scottsdale/,https://thepubatlas.com/stats/
+138,Wausau,WI,Wisconsin,13,https://thepubatlas.com/wisconsin/wausau/,https://thepubatlas.com/stats/
+139,Winston-Salem,NC,North Carolina,13,https://thepubatlas.com/north-carolina/winston-salem/,https://thepubatlas.com/stats/
+140,Asheville,NC,North Carolina,12,https://thepubatlas.com/north-carolina/asheville/,https://thepubatlas.com/stats/
+141,Canton,OH,Ohio,12,https://thepubatlas.com/ohio/canton/,https://thepubatlas.com/stats/
+142,Charlottesville,VA,Virginia,12,https://thepubatlas.com/virginia/charlottesville/,https://thepubatlas.com/stats/
+143,Corpus Christi,TX,Texas,12,https://thepubatlas.com/texas/corpus-christi/,https://thepubatlas.com/stats/
+144,Daytona Beach,FL,Florida,12,https://thepubatlas.com/florida/daytona-beach/,https://thepubatlas.com/stats/
+145,Fayetteville,NC,North Carolina,12,https://thepubatlas.com/north-carolina/fayetteville/,https://thepubatlas.com/stats/
+146,Harrisburg,PA,Pennsylvania,12,https://thepubatlas.com/pennsylvania/harrisburg/,https://thepubatlas.com/stats/
+147,Kalamazoo,MI,Michigan,12,https://thepubatlas.com/michigan/kalamazoo/,https://thepubatlas.com/stats/
+148,Oshkosh,WI,Wisconsin,12,https://thepubatlas.com/wisconsin/oshkosh/,https://thepubatlas.com/stats/
+149,Pawtucket,RI,Rhode Island,12,https://thepubatlas.com/rhode-island/pawtucket/,https://thepubatlas.com/stats/
+150,Quincy,MA,Massachusetts,12,https://thepubatlas.com/massachusetts/quincy/,https://thepubatlas.com/stats/
+151,Schenectady,NY,New York,12,https://thepubatlas.com/new-york/schenectady/,https://thepubatlas.com/stats/
+152,Summerville,SC,South Carolina,12,https://thepubatlas.com/south-carolina/summerville/,https://thepubatlas.com/stats/
+153,Anchorage,AK,Alaska,11,https://thepubatlas.com/alaska/anchorage/,https://thepubatlas.com/stats/
+154,Bakersfield,CA,California,11,https://thepubatlas.com/california/bakersfield/,https://thepubatlas.com/stats/
+155,Bloomington,IL,Illinois,11,https://thepubatlas.com/illinois/bloomington/,https://thepubatlas.com/stats/
+156,Cary,NC,North Carolina,11,https://thepubatlas.com/north-carolina/cary/,https://thepubatlas.com/stats/
+157,Columbia,MO,Missouri,11,https://thepubatlas.com/missouri/columbia/,https://thepubatlas.com/stats/
+158,Eugene,OR,Oregon,11,https://thepubatlas.com/oregon/eugene/,https://thepubatlas.com/stats/
+159,Fort Collins,CO,Colorado,11,https://thepubatlas.com/colorado/fort-collins/,https://thepubatlas.com/stats/
+160,Hollywood,FL,Florida,11,https://thepubatlas.com/florida/hollywood/,https://thepubatlas.com/stats/
+161,Janesville,WI,Wisconsin,11,https://thepubatlas.com/wisconsin/janesville/,https://thepubatlas.com/stats/
+162,Joliet,IL,Illinois,11,https://thepubatlas.com/illinois/joliet/,https://thepubatlas.com/stats/
+163,Katy,TX,Texas,11,https://thepubatlas.com/texas/katy/,https://thepubatlas.com/stats/
+164,Lubbock,TX,Texas,11,https://thepubatlas.com/texas/lubbock/,https://thepubatlas.com/stats/
+165,O Fallon,MO,Missouri,11,https://thepubatlas.com/missouri/o-fallon/,https://thepubatlas.com/stats/
+166,Pompano Beach,FL,Florida,11,https://thepubatlas.com/florida/pompano-beach/,https://thepubatlas.com/stats/
+167,Sheboygan,WI,Wisconsin,11,https://thepubatlas.com/wisconsin/sheboygan/,https://thepubatlas.com/stats/
+168,Springfield,MA,Massachusetts,11,https://thepubatlas.com/massachusetts/springfield/,https://thepubatlas.com/stats/
+169,Warwick,RI,Rhode Island,11,https://thepubatlas.com/rhode-island/warwick/,https://thepubatlas.com/stats/
+170,Waterloo,IA,Iowa,11,https://thepubatlas.com/iowa/waterloo/,https://thepubatlas.com/stats/
+171,Waukesha,WI,Wisconsin,11,https://thepubatlas.com/wisconsin/waukesha/,https://thepubatlas.com/stats/
+172,West Palm Beach,FL,Florida,11,https://thepubatlas.com/florida/west-palm-beach/,https://thepubatlas.com/stats/
+173,Altoona,PA,Pennsylvania,10,https://thepubatlas.com/pennsylvania/altoona/,https://thepubatlas.com/stats/
+174,Bellingham,WA,Washington,10,https://thepubatlas.com/washington/bellingham/,https://thepubatlas.com/stats/
+175,Berkeley,CA,California,10,https://thepubatlas.com/california/berkeley/,https://thepubatlas.com/stats/
+176,Bremerton,WA,Washington,10,https://thepubatlas.com/washington/bremerton/,https://thepubatlas.com/stats/
+177,Hartford,CT,Connecticut,10,https://thepubatlas.com/connecticut/hartford/,https://thepubatlas.com/stats/
+178,Kenosha,WI,Wisconsin,10,https://thepubatlas.com/wisconsin/kenosha/,https://thepubatlas.com/stats/
+179,Lakeland,FL,Florida,10,https://thepubatlas.com/florida/lakeland/,https://thepubatlas.com/stats/
+180,McAllen,TX,Texas,10,https://thepubatlas.com/texas/mcallen/,https://thepubatlas.com/stats/
+181,Mobile,AL,Alabama,10,https://thepubatlas.com/alabama/mobile/,https://thepubatlas.com/stats/
+182,Norfolk,VA,Virginia,10,https://thepubatlas.com/virginia/norfolk/,https://thepubatlas.com/stats/
+183,Oak Forest,IL,Illinois,10,https://thepubatlas.com/illinois/oak-forest/,https://thepubatlas.com/stats/
+184,Ocala,FL,Florida,10,https://thepubatlas.com/florida/ocala/,https://thepubatlas.com/stats/
+185,Pensacola,FL,Florida,10,https://thepubatlas.com/florida/pensacola/,https://thepubatlas.com/stats/
+186,Poughkeepsie,NY,New York,10,https://thepubatlas.com/new-york/poughkeepsie/,https://thepubatlas.com/stats/
+187,Redmond,WA,Washington,10,https://thepubatlas.com/washington/redmond/,https://thepubatlas.com/stats/
+188,San Jose,CA,California,10,https://thepubatlas.com/california/san-jose/,https://thepubatlas.com/stats/
+189,Springfield,OH,Ohio,10,https://thepubatlas.com/ohio/springfield/,https://thepubatlas.com/stats/
+190,St Charles,IL,Illinois,10,https://thepubatlas.com/illinois/st-charles/,https://thepubatlas.com/stats/
+191,Troy,NY,New York,10,https://thepubatlas.com/new-york/troy/,https://thepubatlas.com/stats/
+192,West Allis,WI,Wisconsin,10,https://thepubatlas.com/wisconsin/west-allis/,https://thepubatlas.com/stats/
+193,Wisconsin Rapids,WI,Wisconsin,10,https://thepubatlas.com/wisconsin/wisconsin-rapids/,https://thepubatlas.com/stats/
+194,York,PA,Pennsylvania,10,https://thepubatlas.com/pennsylvania/york/,https://thepubatlas.com/stats/
+195,Anaheim,CA,California,9,https://thepubatlas.com/california/anaheim/,https://thepubatlas.com/stats/
+196,Apex,NC,North Carolina,9,https://thepubatlas.com/north-carolina/apex/,https://thepubatlas.com/stats/
+197,Arlington,TX,Texas,9,https://thepubatlas.com/texas/arlington/,https://thepubatlas.com/stats/
+198,Athens,GA,Georgia,9,https://thepubatlas.com/georgia/athens/,https://thepubatlas.com/stats/
+199,Bangor,ME,Maine,9,https://thepubatlas.com/maine/bangor/,https://thepubatlas.com/stats/
+200,Bay City,MI,Michigan,9,https://thepubatlas.com/michigan/bay-city/,https://thepubatlas.com/stats/
+201,Boulder,CO,Colorado,9,https://thepubatlas.com/colorado/boulder/,https://thepubatlas.com/stats/
+202,Butte,MT,Montana,9,https://thepubatlas.com/montana/butte/,https://thepubatlas.com/stats/
+203,Delray Beach,FL,Florida,9,https://thepubatlas.com/florida/delray-beach/,https://thepubatlas.com/stats/
+204,Denton,TX,Texas,9,https://thepubatlas.com/texas/denton/,https://thepubatlas.com/stats/
+205,Dublin,OH,Ohio,9,https://thepubatlas.com/ohio/dublin/,https://thepubatlas.com/stats/
+206,Evansville,IN,Indiana,9,https://thepubatlas.com/indiana/evansville/,https://thepubatlas.com/stats/
+207,Fall River,MA,Massachusetts,9,https://thepubatlas.com/massachusetts/fall-river/,https://thepubatlas.com/stats/
+208,Fargo,ND,North Dakota,9,https://thepubatlas.com/north-dakota/fargo/,https://thepubatlas.com/stats/
+209,Flint,MI,Michigan,9,https://thepubatlas.com/michigan/flint/,https://thepubatlas.com/stats/
+210,Fredericksburg,VA,Virginia,9,https://thepubatlas.com/virginia/fredericksburg/,https://thepubatlas.com/stats/
+211,Fresno,CA,California,9,https://thepubatlas.com/california/fresno/,https://thepubatlas.com/stats/
+212,Hillsboro,OR,Oregon,9,https://thepubatlas.com/oregon/hillsboro/,https://thepubatlas.com/stats/
+213,Jacksonville,NC,North Carolina,9,https://thepubatlas.com/north-carolina/jacksonville/,https://thepubatlas.com/stats/
+214,Lansing,MI,Michigan,9,https://thepubatlas.com/michigan/lansing/,https://thepubatlas.com/stats/
+215,Manchester,NH,New Hampshire,9,https://thepubatlas.com/new-hampshire/manchester/,https://thepubatlas.com/stats/
+216,Mansfield,OH,Ohio,9,https://thepubatlas.com/ohio/mansfield/,https://thepubatlas.com/stats/
+217,Massillon,OH,Ohio,9,https://thepubatlas.com/ohio/massillon/,https://thepubatlas.com/stats/
+218,McKinney,TX,Texas,9,https://thepubatlas.com/texas/mckinney/,https://thepubatlas.com/stats/
+219,Miami Beach,FL,Florida,9,https://thepubatlas.com/florida/miami-beach/,https://thepubatlas.com/stats/
+220,Mt Pleasant,SC,South Carolina,9,https://thepubatlas.com/south-carolina/mt-pleasant/,https://thepubatlas.com/stats/
+221,New Brunswick,NJ,New Jersey,9,https://thepubatlas.com/new-jersey/new-brunswick/,https://thepubatlas.com/stats/
+222,Ocean City,MD,Maryland,9,https://thepubatlas.com/maryland/ocean-city/,https://thepubatlas.com/stats/
+223,Salem,MA,Massachusetts,9,https://thepubatlas.com/massachusetts/salem/,https://thepubatlas.com/stats/
+224,Saratoga Springs,NY,New York,9,https://thepubatlas.com/new-york/saratoga-springs/,https://thepubatlas.com/stats/
+225,Staten Island,NY,New York,9,https://thepubatlas.com/new-york/staten-island/,https://thepubatlas.com/stats/
+226,Stevens Point,WI,Wisconsin,9,https://thepubatlas.com/wisconsin/stevens-point/,https://thepubatlas.com/stats/
+227,Trenton,NJ,New Jersey,9,https://thepubatlas.com/new-jersey/trenton/,https://thepubatlas.com/stats/
+228,Vero Beach,FL,Florida,9,https://thepubatlas.com/florida/vero-beach/,https://thepubatlas.com/stats/
+229,West Chester,OH,Ohio,9,https://thepubatlas.com/ohio/west-chester/,https://thepubatlas.com/stats/
+230,Albuquerque,NM,New Mexico,8,https://thepubatlas.com/new-mexico/albuquerque/,https://thepubatlas.com/stats/
+231,Anderson,IN,Indiana,8,https://thepubatlas.com/indiana/anderson/,https://thepubatlas.com/stats/
+232,Annapolis,MD,Maryland,8,https://thepubatlas.com/maryland/annapolis/,https://thepubatlas.com/stats/
+233,Bayonne,NJ,New Jersey,8,https://thepubatlas.com/new-jersey/bayonne/,https://thepubatlas.com/stats/
+234,Beaverton,OR,Oregon,8,https://thepubatlas.com/oregon/beaverton/,https://thepubatlas.com/stats/
+235,Binghamton,NY,New York,8,https://thepubatlas.com/new-york/binghamton/,https://thepubatlas.com/stats/
+236,Bloomington,IN,Indiana,8,https://thepubatlas.com/indiana/bloomington/,https://thepubatlas.com/stats/
+237,Brandon,FL,Florida,8,https://thepubatlas.com/florida/brandon/,https://thepubatlas.com/stats/
+238,Brookings,SD,South Dakota,8,https://thepubatlas.com/south-dakota/brookings/,https://thepubatlas.com/stats/
+239,Coeur D'Alene,ID,Idaho,8,https://thepubatlas.com/idaho/coeur-d-alene/,https://thepubatlas.com/stats/
+240,Cumberland,RI,Rhode Island,8,https://thepubatlas.com/rhode-island/cumberland/,https://thepubatlas.com/stats/
+241,Danbury,CT,Connecticut,8,https://thepubatlas.com/connecticut/danbury/,https://thepubatlas.com/stats/
+242,Fort Smith,AR,Arkansas,8,https://thepubatlas.com/arkansas/fort-smith/,https://thepubatlas.com/stats/
+243,Frederick,MD,Maryland,8,https://thepubatlas.com/maryland/frederick/,https://thepubatlas.com/stats/
+244,Fullerton,CA,California,8,https://thepubatlas.com/california/fullerton/,https://thepubatlas.com/stats/
+245,Glens Falls,NY,New York,8,https://thepubatlas.com/new-york/glens-falls/,https://thepubatlas.com/stats/
+246,Hood River,OR,Oregon,8,https://thepubatlas.com/oregon/hood-river/,https://thepubatlas.com/stats/
+247,Indiana,PA,Pennsylvania,8,https://thepubatlas.com/pennsylvania/indiana/,https://thepubatlas.com/stats/
+248,Iowa City,IA,Iowa,8,https://thepubatlas.com/iowa/iowa-city/,https://thepubatlas.com/stats/
+249,Johnson City,NY,New York,8,https://thepubatlas.com/new-york/johnson-city/,https://thepubatlas.com/stats/
+250,Kokomo,IN,Indiana,8,https://thepubatlas.com/indiana/kokomo/,https://thepubatlas.com/stats/

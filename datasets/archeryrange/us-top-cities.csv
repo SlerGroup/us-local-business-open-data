@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,258,https://archeryrangeatlas.com/texas/houston/,https://archeryrangeatlas.com/stats/
+2,New York,NY,New York,225,https://archeryrangeatlas.com/new-york/new-york/,https://archeryrangeatlas.com/stats/
+3,Los Angeles,CA,California,191,https://archeryrangeatlas.com/california/los-angeles/,https://archeryrangeatlas.com/stats/
+4,San Diego,CA,California,182,https://archeryrangeatlas.com/california/san-diego/,https://archeryrangeatlas.com/stats/
+5,Chicago,IL,Illinois,168,https://archeryrangeatlas.com/illinois/chicago/,https://archeryrangeatlas.com/stats/
+6,Las Vegas,NV,Nevada,159,https://archeryrangeatlas.com/nevada/las-vegas/,https://archeryrangeatlas.com/stats/
+7,Miami,FL,Florida,152,https://archeryrangeatlas.com/florida/miami/,https://archeryrangeatlas.com/stats/
+8,Austin,TX,Texas,141,https://archeryrangeatlas.com/texas/austin/,https://archeryrangeatlas.com/stats/
+9,San Antonio,TX,Texas,133,https://archeryrangeatlas.com/texas/san-antonio/,https://archeryrangeatlas.com/stats/
+10,Phoenix,AZ,Arizona,132,https://archeryrangeatlas.com/arizona/phoenix/,https://archeryrangeatlas.com/stats/
+11,Denver,CO,Colorado,125,https://archeryrangeatlas.com/colorado/denver/,https://archeryrangeatlas.com/stats/
+12,Orlando,FL,Florida,122,https://archeryrangeatlas.com/florida/orlando/,https://archeryrangeatlas.com/stats/
+13,Portland,OR,Oregon,119,https://archeryrangeatlas.com/oregon/portland/,https://archeryrangeatlas.com/stats/
+14,Dallas,TX,Texas,113,https://archeryrangeatlas.com/texas/dallas/,https://archeryrangeatlas.com/stats/
+15,Seattle,WA,Washington,105,https://archeryrangeatlas.com/washington/seattle/,https://archeryrangeatlas.com/stats/
+16,Jacksonville,FL,Florida,95,https://archeryrangeatlas.com/florida/jacksonville/,https://archeryrangeatlas.com/stats/
+17,Tampa,FL,Florida,92,https://archeryrangeatlas.com/florida/tampa/,https://archeryrangeatlas.com/stats/
+18,Fort Worth,TX,Texas,87,https://archeryrangeatlas.com/texas/fort-worth/,https://archeryrangeatlas.com/stats/
+19,Raleigh,NC,North Carolina,84,https://archeryrangeatlas.com/north-carolina/raleigh/,https://archeryrangeatlas.com/stats/
+20,Tucson,AZ,Arizona,83,https://archeryrangeatlas.com/arizona/tucson/,https://archeryrangeatlas.com/stats/
+21,Indianapolis,IN,Indiana,82,https://archeryrangeatlas.com/indiana/indianapolis/,https://archeryrangeatlas.com/stats/
+22,Charlotte,NC,North Carolina,79,https://archeryrangeatlas.com/north-carolina/charlotte/,https://archeryrangeatlas.com/stats/
+23,Columbus,OH,Ohio,79,https://archeryrangeatlas.com/ohio/columbus/,https://archeryrangeatlas.com/stats/
+24,Louisville,KY,Kentucky,78,https://archeryrangeatlas.com/kentucky/louisville/,https://archeryrangeatlas.com/stats/
+25,Atlanta,GA,Georgia,76,https://archeryrangeatlas.com/georgia/atlanta/,https://archeryrangeatlas.com/stats/
+26,Oklahoma City,OK,Oklahoma,76,https://archeryrangeatlas.com/oklahoma/oklahoma-city/,https://archeryrangeatlas.com/stats/
+27,Boulder,CO,Colorado,74,https://archeryrangeatlas.com/colorado/boulder/,https://archeryrangeatlas.com/stats/
+28,Colorado Springs,CO,Colorado,74,https://archeryrangeatlas.com/colorado/colorado-springs/,https://archeryrangeatlas.com/stats/
+29,Tulsa,OK,Oklahoma,72,https://archeryrangeatlas.com/oklahoma/tulsa/,https://archeryrangeatlas.com/stats/
+30,Anchorage,AK,Alaska,71,https://archeryrangeatlas.com/alaska/anchorage/,https://archeryrangeatlas.com/stats/
+31,Salt Lake City,UT,Utah,69,https://archeryrangeatlas.com/utah/salt-lake-city/,https://archeryrangeatlas.com/stats/
+32,Virginia Beach,VA,Virginia,69,https://archeryrangeatlas.com/virginia/virginia-beach/,https://archeryrangeatlas.com/stats/
+33,Brooklyn,NY,New York,66,https://archeryrangeatlas.com/new-york/brooklyn/,https://archeryrangeatlas.com/stats/
+34,Cincinnati,OH,Ohio,66,https://archeryrangeatlas.com/ohio/cincinnati/,https://archeryrangeatlas.com/stats/
+35,Honolulu,HI,Hawaii,66,https://archeryrangeatlas.com/hawaii/honolulu/,https://archeryrangeatlas.com/stats/
+36,Albuquerque,NM,New Mexico,64,https://archeryrangeatlas.com/new-mexico/albuquerque/,https://archeryrangeatlas.com/stats/
+37,San Jose,CA,California,64,https://archeryrangeatlas.com/california/san-jose/,https://archeryrangeatlas.com/stats/
+38,Scottsdale,AZ,Arizona,63,https://archeryrangeatlas.com/arizona/scottsdale/,https://archeryrangeatlas.com/stats/
+39,Boise,ID,Idaho,62,https://archeryrangeatlas.com/idaho/boise/,https://archeryrangeatlas.com/stats/
+40,Nashville,TN,Tennessee,62,https://archeryrangeatlas.com/tennessee/nashville/,https://archeryrangeatlas.com/stats/
+41,Bend,OR,Oregon,61,https://archeryrangeatlas.com/oregon/bend/,https://archeryrangeatlas.com/stats/
+42,Knoxville,TN,Tennessee,61,https://archeryrangeatlas.com/tennessee/knoxville/,https://archeryrangeatlas.com/stats/
+43,Mesa,AZ,Arizona,61,https://archeryrangeatlas.com/arizona/mesa/,https://archeryrangeatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,58,https://archeryrangeatlas.com/pennsylvania/pittsburgh/,https://archeryrangeatlas.com/stats/
+45,Sacramento,CA,California,57,https://archeryrangeatlas.com/california/sacramento/,https://archeryrangeatlas.com/stats/
+46,Wichita,KS,Kansas,57,https://archeryrangeatlas.com/kansas/wichita/,https://archeryrangeatlas.com/stats/
+47,El Paso,TX,Texas,56,https://archeryrangeatlas.com/texas/el-paso/,https://archeryrangeatlas.com/stats/
+48,Fresno,CA,California,56,https://archeryrangeatlas.com/california/fresno/,https://archeryrangeatlas.com/stats/
+49,Sarasota,FL,Florida,55,https://archeryrangeatlas.com/florida/sarasota/,https://archeryrangeatlas.com/stats/
+50,Greenville,SC,South Carolina,54,https://archeryrangeatlas.com/south-carolina/greenville/,https://archeryrangeatlas.com/stats/
+51,Omaha,NE,Nebraska,54,https://archeryrangeatlas.com/nebraska/omaha/,https://archeryrangeatlas.com/stats/
+52,Reno,NV,Nevada,54,https://archeryrangeatlas.com/nevada/reno/,https://archeryrangeatlas.com/stats/
+53,San Francisco,CA,California,54,https://archeryrangeatlas.com/california/san-francisco/,https://archeryrangeatlas.com/stats/
+54,Fort Collins,CO,Colorado,53,https://archeryrangeatlas.com/colorado/fort-collins/,https://archeryrangeatlas.com/stats/
+55,Lexington,KY,Kentucky,53,https://archeryrangeatlas.com/kentucky/lexington/,https://archeryrangeatlas.com/stats/
+56,Columbia,SC,South Carolina,52,https://archeryrangeatlas.com/south-carolina/columbia/,https://archeryrangeatlas.com/stats/
+57,Philadelphia,PA,Pennsylvania,52,https://archeryrangeatlas.com/pennsylvania/philadelphia/,https://archeryrangeatlas.com/stats/
+58,Springfield,MO,Missouri,50,https://archeryrangeatlas.com/missouri/springfield/,https://archeryrangeatlas.com/stats/
+59,Chattanooga,TN,Tennessee,49,https://archeryrangeatlas.com/tennessee/chattanooga/,https://archeryrangeatlas.com/stats/
+60,Memphis,TN,Tennessee,49,https://archeryrangeatlas.com/tennessee/memphis/,https://archeryrangeatlas.com/stats/
+61,Kansas City,MO,Missouri,48,https://archeryrangeatlas.com/missouri/kansas-city/,https://archeryrangeatlas.com/stats/
+62,Bozeman,MT,Montana,47,https://archeryrangeatlas.com/montana/bozeman/,https://archeryrangeatlas.com/stats/
+63,Fort Wayne,IN,Indiana,47,https://archeryrangeatlas.com/indiana/fort-wayne/,https://archeryrangeatlas.com/stats/
+64,Madison,WI,Wisconsin,46,https://archeryrangeatlas.com/wisconsin/madison/,https://archeryrangeatlas.com/stats/
+65,Huntsville,AL,Alabama,45,https://archeryrangeatlas.com/alabama/huntsville/,https://archeryrangeatlas.com/stats/
+66,Fort Myers,FL,Florida,44,https://archeryrangeatlas.com/florida/fort-myers/,https://archeryrangeatlas.com/stats/
+67,Lubbock,TX,Texas,44,https://archeryrangeatlas.com/texas/lubbock/,https://archeryrangeatlas.com/stats/
+68,Pensacola,FL,Florida,44,https://archeryrangeatlas.com/florida/pensacola/,https://archeryrangeatlas.com/stats/
+69,Greensboro,NC,North Carolina,43,https://archeryrangeatlas.com/north-carolina/greensboro/,https://archeryrangeatlas.com/stats/
+70,Naples,FL,Florida,43,https://archeryrangeatlas.com/florida/naples/,https://archeryrangeatlas.com/stats/
+71,Baton Rouge,LA,Louisiana,42,https://archeryrangeatlas.com/louisiana/baton-rouge/,https://archeryrangeatlas.com/stats/
+72,Chandler,AZ,Arizona,42,https://archeryrangeatlas.com/arizona/chandler/,https://archeryrangeatlas.com/stats/
+73,Huntington Beach,CA,California,42,https://archeryrangeatlas.com/california/huntington-beach/,https://archeryrangeatlas.com/stats/
+74,Irvine,CA,California,42,https://archeryrangeatlas.com/california/irvine/,https://archeryrangeatlas.com/stats/
+75,Minneapolis,MN,Minnesota,42,https://archeryrangeatlas.com/minnesota/minneapolis/,https://archeryrangeatlas.com/stats/
+76,Rochester,NY,New York,42,https://archeryrangeatlas.com/new-york/rochester/,https://archeryrangeatlas.com/stats/
+77,Spokane,WA,Washington,42,https://archeryrangeatlas.com/washington/spokane/,https://archeryrangeatlas.com/stats/
+78,Torrance,CA,California,42,https://archeryrangeatlas.com/california/torrance/,https://archeryrangeatlas.com/stats/
+79,Grand Rapids,MI,Michigan,41,https://archeryrangeatlas.com/michigan/grand-rapids/,https://archeryrangeatlas.com/stats/
+80,Corpus Christi,TX,Texas,40,https://archeryrangeatlas.com/texas/corpus-christi/,https://archeryrangeatlas.com/stats/
+81,Eugene,OR,Oregon,40,https://archeryrangeatlas.com/oregon/eugene/,https://archeryrangeatlas.com/stats/
+82,Santa Ana,CA,California,40,https://archeryrangeatlas.com/california/santa-ana/,https://archeryrangeatlas.com/stats/
+83,St Louis,MO,Missouri,40,https://archeryrangeatlas.com/missouri/st-louis/,https://archeryrangeatlas.com/stats/
+84,Alpharetta,GA,Georgia,39,https://archeryrangeatlas.com/georgia/alpharetta/,https://archeryrangeatlas.com/stats/
+85,Asheville,NC,North Carolina,39,https://archeryrangeatlas.com/north-carolina/asheville/,https://archeryrangeatlas.com/stats/
+86,Clearwater,FL,Florida,39,https://archeryrangeatlas.com/florida/clearwater/,https://archeryrangeatlas.com/stats/
+87,Little Rock,AR,Arkansas,39,https://archeryrangeatlas.com/arkansas/little-rock/,https://archeryrangeatlas.com/stats/
+88,Birmingham,AL,Alabama,38,https://archeryrangeatlas.com/alabama/birmingham/,https://archeryrangeatlas.com/stats/
+89,Carlsbad,CA,California,38,https://archeryrangeatlas.com/california/carlsbad/,https://archeryrangeatlas.com/stats/
+90,Henderson,NV,Nevada,38,https://archeryrangeatlas.com/nevada/henderson/,https://archeryrangeatlas.com/stats/
+91,Lincoln,NE,Nebraska,38,https://archeryrangeatlas.com/nebraska/lincoln/,https://archeryrangeatlas.com/stats/
+92,Lakeland,FL,Florida,37,https://archeryrangeatlas.com/florida/lakeland/,https://archeryrangeatlas.com/stats/
+93,Missoula,MT,Montana,37,https://archeryrangeatlas.com/montana/missoula/,https://archeryrangeatlas.com/stats/
+94,Park City,UT,Utah,37,https://archeryrangeatlas.com/utah/park-city/,https://archeryrangeatlas.com/stats/
+95,Sioux Falls,SD,South Dakota,37,https://archeryrangeatlas.com/south-dakota/sioux-falls/,https://archeryrangeatlas.com/stats/
+96,St Augustine,FL,Florida,37,https://archeryrangeatlas.com/florida/st-augustine/,https://archeryrangeatlas.com/stats/
+97,Katy,TX,Texas,36,https://archeryrangeatlas.com/texas/katy/,https://archeryrangeatlas.com/stats/
+98,Littleton,CO,Colorado,36,https://archeryrangeatlas.com/colorado/littleton/,https://archeryrangeatlas.com/stats/
+99,Vancouver,WA,Washington,36,https://archeryrangeatlas.com/washington/vancouver/,https://archeryrangeatlas.com/stats/
+100,Boston,MA,Massachusetts,35,https://archeryrangeatlas.com/massachusetts/boston/,https://archeryrangeatlas.com/stats/
+101,Costa Mesa,CA,California,35,https://archeryrangeatlas.com/california/costa-mesa/,https://archeryrangeatlas.com/stats/
+102,Dayton,OH,Ohio,35,https://archeryrangeatlas.com/ohio/dayton/,https://archeryrangeatlas.com/stats/
+103,Fayetteville,NC,North Carolina,35,https://archeryrangeatlas.com/north-carolina/fayetteville/,https://archeryrangeatlas.com/stats/
+104,Fort Lauderdale,FL,Florida,35,https://archeryrangeatlas.com/florida/fort-lauderdale/,https://archeryrangeatlas.com/stats/
+105,McAllen,TX,Texas,35,https://archeryrangeatlas.com/texas/mcallen/,https://archeryrangeatlas.com/stats/
+106,Plano,TX,Texas,35,https://archeryrangeatlas.com/texas/plano/,https://archeryrangeatlas.com/stats/
+107,Arlington,TX,Texas,34,https://archeryrangeatlas.com/texas/arlington/,https://archeryrangeatlas.com/stats/
+108,Bakersfield,CA,California,34,https://archeryrangeatlas.com/california/bakersfield/,https://archeryrangeatlas.com/stats/
+109,Billings,MT,Montana,34,https://archeryrangeatlas.com/montana/billings/,https://archeryrangeatlas.com/stats/
+110,Lafayette,LA,Louisiana,34,https://archeryrangeatlas.com/louisiana/lafayette/,https://archeryrangeatlas.com/stats/
+111,Marietta,GA,Georgia,34,https://archeryrangeatlas.com/georgia/marietta/,https://archeryrangeatlas.com/stats/
+112,Winston-Salem,NC,North Carolina,34,https://archeryrangeatlas.com/north-carolina/winston-salem/,https://archeryrangeatlas.com/stats/
+113,Doral,FL,Florida,33,https://archeryrangeatlas.com/florida/doral/,https://archeryrangeatlas.com/stats/
+114,Milwaukee,WI,Wisconsin,33,https://archeryrangeatlas.com/wisconsin/milwaukee/,https://archeryrangeatlas.com/stats/
+115,Myrtle Beach,SC,South Carolina,33,https://archeryrangeatlas.com/south-carolina/myrtle-beach/,https://archeryrangeatlas.com/stats/
+116,Wilmington,NC,North Carolina,33,https://archeryrangeatlas.com/north-carolina/wilmington/,https://archeryrangeatlas.com/stats/
+117,Anaheim,CA,California,32,https://archeryrangeatlas.com/california/anaheim/,https://archeryrangeatlas.com/stats/
+118,Boca Raton,FL,Florida,32,https://archeryrangeatlas.com/florida/boca-raton/,https://archeryrangeatlas.com/stats/
+119,Grand Junction,CO,Colorado,32,https://archeryrangeatlas.com/colorado/grand-junction/,https://archeryrangeatlas.com/stats/
+120,Ontario,CA,California,32,https://archeryrangeatlas.com/california/ontario/,https://archeryrangeatlas.com/stats/
+121,Orange,CA,California,32,https://archeryrangeatlas.com/california/orange/,https://archeryrangeatlas.com/stats/
+122,St George,UT,Utah,32,https://archeryrangeatlas.com/utah/st-george/,https://archeryrangeatlas.com/stats/
+123,Tacoma,WA,Washington,32,https://archeryrangeatlas.com/washington/tacoma/,https://archeryrangeatlas.com/stats/
+124,Bradenton,FL,Florida,31,https://archeryrangeatlas.com/florida/bradenton/,https://archeryrangeatlas.com/stats/
+125,Glendale,AZ,Arizona,31,https://archeryrangeatlas.com/arizona/glendale/,https://archeryrangeatlas.com/stats/
+126,Kalispell,MT,Montana,31,https://archeryrangeatlas.com/montana/kalispell/,https://archeryrangeatlas.com/stats/
+127,Sandy,UT,Utah,31,https://archeryrangeatlas.com/utah/sandy/,https://archeryrangeatlas.com/stats/
+128,Casper,WY,Wyoming,30,https://archeryrangeatlas.com/wyoming/casper/,https://archeryrangeatlas.com/stats/
+129,Idaho Falls,ID,Idaho,30,https://archeryrangeatlas.com/idaho/idaho-falls/,https://archeryrangeatlas.com/stats/
+130,Orem,UT,Utah,30,https://archeryrangeatlas.com/utah/orem/,https://archeryrangeatlas.com/stats/
+131,Overland Park,KS,Kansas,30,https://archeryrangeatlas.com/kansas/overland-park/,https://archeryrangeatlas.com/stats/
+132,Rapid City,SD,South Dakota,30,https://archeryrangeatlas.com/south-dakota/rapid-city/,https://archeryrangeatlas.com/stats/
+133,Sheridan,WY,Wyoming,30,https://archeryrangeatlas.com/wyoming/sheridan/,https://archeryrangeatlas.com/stats/
+134,Steamboat Springs,CO,Colorado,30,https://archeryrangeatlas.com/colorado/steamboat-springs/,https://archeryrangeatlas.com/stats/
+135,Tyler,TX,Texas,30,https://archeryrangeatlas.com/texas/tyler/,https://archeryrangeatlas.com/stats/
+136,West Palm Beach,FL,Florida,30,https://archeryrangeatlas.com/florida/west-palm-beach/,https://archeryrangeatlas.com/stats/
+137,Ann Arbor,MI,Michigan,29,https://archeryrangeatlas.com/michigan/ann-arbor/,https://archeryrangeatlas.com/stats/
+138,Augusta,GA,Georgia,29,https://archeryrangeatlas.com/georgia/augusta/,https://archeryrangeatlas.com/stats/
+139,Chino,CA,California,29,https://archeryrangeatlas.com/california/chino/,https://archeryrangeatlas.com/stats/
+140,Cleveland,OH,Ohio,29,https://archeryrangeatlas.com/ohio/cleveland/,https://archeryrangeatlas.com/stats/
+141,Columbia,MO,Missouri,29,https://archeryrangeatlas.com/missouri/columbia/,https://archeryrangeatlas.com/stats/
+142,Columbus,GA,Georgia,29,https://archeryrangeatlas.com/georgia/columbus/,https://archeryrangeatlas.com/stats/
+143,Evansville,IN,Indiana,29,https://archeryrangeatlas.com/indiana/evansville/,https://archeryrangeatlas.com/stats/
+144,Franklin,TN,Tennessee,29,https://archeryrangeatlas.com/tennessee/franklin/,https://archeryrangeatlas.com/stats/
+145,Green Bay,WI,Wisconsin,29,https://archeryrangeatlas.com/wisconsin/green-bay/,https://archeryrangeatlas.com/stats/
+146,Oceanside,CA,California,29,https://archeryrangeatlas.com/california/oceanside/,https://archeryrangeatlas.com/stats/
+147,Salem,OR,Oregon,29,https://archeryrangeatlas.com/oregon/salem/,https://archeryrangeatlas.com/stats/
+148,Spokane Valley,WA,Washington,29,https://archeryrangeatlas.com/washington/spokane-valley/,https://archeryrangeatlas.com/stats/
+149,Tallahassee,FL,Florida,29,https://archeryrangeatlas.com/florida/tallahassee/,https://archeryrangeatlas.com/stats/
+150,Aurora,CO,Colorado,28,https://archeryrangeatlas.com/colorado/aurora/,https://archeryrangeatlas.com/stats/
+151,Bellingham,WA,Washington,28,https://archeryrangeatlas.com/washington/bellingham/,https://archeryrangeatlas.com/stats/
+152,Daytona Beach,FL,Florida,28,https://archeryrangeatlas.com/florida/daytona-beach/,https://archeryrangeatlas.com/stats/
+153,Durham,NC,North Carolina,28,https://archeryrangeatlas.com/north-carolina/durham/,https://archeryrangeatlas.com/stats/
+154,Fairfax,VA,Virginia,28,https://archeryrangeatlas.com/virginia/fairfax/,https://archeryrangeatlas.com/stats/
+155,Fargo,ND,North Dakota,28,https://archeryrangeatlas.com/north-dakota/fargo/,https://archeryrangeatlas.com/stats/
+156,Mobile,AL,Alabama,28,https://archeryrangeatlas.com/alabama/mobile/,https://archeryrangeatlas.com/stats/
+157,Riverside,CA,California,28,https://archeryrangeatlas.com/california/riverside/,https://archeryrangeatlas.com/stats/
+158,Savannah,GA,Georgia,28,https://archeryrangeatlas.com/georgia/savannah/,https://archeryrangeatlas.com/stats/
+159,Temecula,CA,California,28,https://archeryrangeatlas.com/california/temecula/,https://archeryrangeatlas.com/stats/
+160,Frisco,TX,Texas,27,https://archeryrangeatlas.com/texas/frisco/,https://archeryrangeatlas.com/stats/
+161,Lancaster,PA,Pennsylvania,27,https://archeryrangeatlas.com/pennsylvania/lancaster/,https://archeryrangeatlas.com/stats/
+162,Logan,UT,Utah,27,https://archeryrangeatlas.com/utah/logan/,https://archeryrangeatlas.com/stats/
+163,Long Beach,CA,California,27,https://archeryrangeatlas.com/california/long-beach/,https://archeryrangeatlas.com/stats/
+164,Macon,GA,Georgia,27,https://archeryrangeatlas.com/georgia/macon/,https://archeryrangeatlas.com/stats/
+165,Redding,CA,California,27,https://archeryrangeatlas.com/california/redding/,https://archeryrangeatlas.com/stats/
+166,Tempe,AZ,Arizona,27,https://archeryrangeatlas.com/arizona/tempe/,https://archeryrangeatlas.com/stats/
+167,Ventura,CA,California,27,https://archeryrangeatlas.com/california/ventura/,https://archeryrangeatlas.com/stats/
+168,Vero Beach,FL,Florida,27,https://archeryrangeatlas.com/florida/vero-beach/,https://archeryrangeatlas.com/stats/
+169,Beaverton,OR,Oregon,26,https://archeryrangeatlas.com/oregon/beaverton/,https://archeryrangeatlas.com/stats/
+170,Charleston,SC,South Carolina,26,https://archeryrangeatlas.com/south-carolina/charleston/,https://archeryrangeatlas.com/stats/
+171,El Cajon,CA,California,26,https://archeryrangeatlas.com/california/el-cajon/,https://archeryrangeatlas.com/stats/
+172,Golden,CO,Colorado,26,https://archeryrangeatlas.com/colorado/golden/,https://archeryrangeatlas.com/stats/
+173,Ocala,FL,Florida,26,https://archeryrangeatlas.com/florida/ocala/,https://archeryrangeatlas.com/stats/
+174,Ogden,UT,Utah,26,https://archeryrangeatlas.com/utah/ogden/,https://archeryrangeatlas.com/stats/
+175,Richmond,VA,Virginia,26,https://archeryrangeatlas.com/virginia/richmond/,https://archeryrangeatlas.com/stats/
+176,Shreveport,LA,Louisiana,26,https://archeryrangeatlas.com/louisiana/shreveport/,https://archeryrangeatlas.com/stats/
+177,Spring,TX,Texas,26,https://archeryrangeatlas.com/texas/spring/,https://archeryrangeatlas.com/stats/
+178,Wilmington,DE,Delaware,26,https://archeryrangeatlas.com/delaware/wilmington/,https://archeryrangeatlas.com/stats/
+179,Appleton,WI,Wisconsin,25,https://archeryrangeatlas.com/wisconsin/appleton/,https://archeryrangeatlas.com/stats/
+180,Bellevue,WA,Washington,25,https://archeryrangeatlas.com/washington/bellevue/,https://archeryrangeatlas.com/stats/
+181,Durango,CO,Colorado,25,https://archeryrangeatlas.com/colorado/durango/,https://archeryrangeatlas.com/stats/
+182,Kennesaw,GA,Georgia,25,https://archeryrangeatlas.com/georgia/kennesaw/,https://archeryrangeatlas.com/stats/
+183,Oakland,CA,California,25,https://archeryrangeatlas.com/california/oakland/,https://archeryrangeatlas.com/stats/
+184,Rochester,MN,Minnesota,25,https://archeryrangeatlas.com/minnesota/rochester/,https://archeryrangeatlas.com/stats/
+185,Schaumburg,IL,Illinois,25,https://archeryrangeatlas.com/illinois/schaumburg/,https://archeryrangeatlas.com/stats/
+186,Toledo,OH,Ohio,25,https://archeryrangeatlas.com/ohio/toledo/,https://archeryrangeatlas.com/stats/
+187,Traverse City,MI,Michigan,25,https://archeryrangeatlas.com/michigan/traverse-city/,https://archeryrangeatlas.com/stats/
+188,Wellington,FL,Florida,25,https://archeryrangeatlas.com/florida/wellington/,https://archeryrangeatlas.com/stats/
+189,Baltimore,MD,Maryland,24,https://archeryrangeatlas.com/maryland/baltimore/,https://archeryrangeatlas.com/stats/
+190,Gainesville,FL,Florida,24,https://archeryrangeatlas.com/florida/gainesville/,https://archeryrangeatlas.com/stats/
+191,Gilbert,AZ,Arizona,24,https://archeryrangeatlas.com/arizona/gilbert/,https://archeryrangeatlas.com/stats/
+192,Kissimmee,FL,Florida,24,https://archeryrangeatlas.com/florida/kissimmee/,https://archeryrangeatlas.com/stats/
+193,Laredo,TX,Texas,24,https://archeryrangeatlas.com/texas/laredo/,https://archeryrangeatlas.com/stats/
+194,Lynnwood,WA,Washington,24,https://archeryrangeatlas.com/washington/lynnwood/,https://archeryrangeatlas.com/stats/
+195,Rockford,IL,Illinois,24,https://archeryrangeatlas.com/illinois/rockford/,https://archeryrangeatlas.com/stats/
+196,Sparks,NV,Nevada,24,https://archeryrangeatlas.com/nevada/sparks/,https://archeryrangeatlas.com/stats/
+197,Annapolis,MD,Maryland,23,https://archeryrangeatlas.com/maryland/annapolis/,https://archeryrangeatlas.com/stats/
+198,Breckenridge,CO,Colorado,23,https://archeryrangeatlas.com/colorado/breckenridge/,https://archeryrangeatlas.com/stats/
+199,Buffalo,NY,New York,23,https://archeryrangeatlas.com/new-york/buffalo/,https://archeryrangeatlas.com/stats/
+200,Clarksville,TN,Tennessee,23,https://archeryrangeatlas.com/tennessee/clarksville/,https://archeryrangeatlas.com/stats/
+201,Coeur D'Alene,ID,Idaho,23,https://archeryrangeatlas.com/idaho/coeur-d-alene/,https://archeryrangeatlas.com/stats/
+202,Duluth,MN,Minnesota,23,https://archeryrangeatlas.com/minnesota/duluth/,https://archeryrangeatlas.com/stats/
+203,Fort Smith,AR,Arkansas,23,https://archeryrangeatlas.com/arkansas/fort-smith/,https://archeryrangeatlas.com/stats/
+204,Hood River,OR,Oregon,23,https://archeryrangeatlas.com/oregon/hood-river/,https://archeryrangeatlas.com/stats/
+205,Lansing,MI,Michigan,23,https://archeryrangeatlas.com/michigan/lansing/,https://archeryrangeatlas.com/stats/
+206,Melbourne,FL,Florida,23,https://archeryrangeatlas.com/florida/melbourne/,https://archeryrangeatlas.com/stats/
+207,Miami Beach,FL,Florida,23,https://archeryrangeatlas.com/florida/miami-beach/,https://archeryrangeatlas.com/stats/
+208,Rancho Cucamonga,CA,California,23,https://archeryrangeatlas.com/california/rancho-cucamonga/,https://archeryrangeatlas.com/stats/
+209,San Clemente,CA,California,23,https://archeryrangeatlas.com/california/san-clemente/,https://archeryrangeatlas.com/stats/
+210,Santa Cruz,CA,California,23,https://archeryrangeatlas.com/california/santa-cruz/,https://archeryrangeatlas.com/stats/
+211,Santa Rosa,CA,California,23,https://archeryrangeatlas.com/california/santa-rosa/,https://archeryrangeatlas.com/stats/
+212,St Petersburg,FL,Florida,23,https://archeryrangeatlas.com/florida/st-petersburg/,https://archeryrangeatlas.com/stats/
+213,Valdosta,GA,Georgia,23,https://archeryrangeatlas.com/georgia/valdosta/,https://archeryrangeatlas.com/stats/
+214,Amarillo,TX,Texas,22,https://archeryrangeatlas.com/texas/amarillo/,https://archeryrangeatlas.com/stats/
+215,Brookfield,WI,Wisconsin,22,https://archeryrangeatlas.com/wisconsin/brookfield/,https://archeryrangeatlas.com/stats/
+216,Buford,GA,Georgia,22,https://archeryrangeatlas.com/georgia/buford/,https://archeryrangeatlas.com/stats/
+217,Cumming,GA,Georgia,22,https://archeryrangeatlas.com/georgia/cumming/,https://archeryrangeatlas.com/stats/
+218,Des Moines,IA,Iowa,22,https://archeryrangeatlas.com/iowa/des-moines/,https://archeryrangeatlas.com/stats/
+219,Great Falls,MT,Montana,22,https://archeryrangeatlas.com/montana/great-falls/,https://archeryrangeatlas.com/stats/
+220,Helena,MT,Montana,22,https://archeryrangeatlas.com/montana/helena/,https://archeryrangeatlas.com/stats/
+221,Lawrenceville,GA,Georgia,22,https://archeryrangeatlas.com/georgia/lawrenceville/,https://archeryrangeatlas.com/stats/
+222,Modesto,CA,California,22,https://archeryrangeatlas.com/california/modesto/,https://archeryrangeatlas.com/stats/
+223,Montgomery,AL,Alabama,22,https://archeryrangeatlas.com/alabama/montgomery/,https://archeryrangeatlas.com/stats/
+224,Naperville,IL,Illinois,22,https://archeryrangeatlas.com/illinois/naperville/,https://archeryrangeatlas.com/stats/
+225,San Luis Obispo,CA,California,22,https://archeryrangeatlas.com/california/san-luis-obispo/,https://archeryrangeatlas.com/stats/
+226,Santa Barbara,CA,California,22,https://archeryrangeatlas.com/california/santa-barbara/,https://archeryrangeatlas.com/stats/
+227,Syracuse,NY,New York,22,https://archeryrangeatlas.com/new-york/syracuse/,https://archeryrangeatlas.com/stats/
+228,Washington,DC,District of Columbia,22,https://archeryrangeatlas.com/district-of-columbia/washington/,https://archeryrangeatlas.com/stats/
+229,York,PA,Pennsylvania,22,https://archeryrangeatlas.com/pennsylvania/york/,https://archeryrangeatlas.com/stats/
+230,Albany,GA,Georgia,21,https://archeryrangeatlas.com/georgia/albany/,https://archeryrangeatlas.com/stats/
+231,Athens,GA,Georgia,21,https://archeryrangeatlas.com/georgia/athens/,https://archeryrangeatlas.com/stats/
+232,Beaumont,TX,Texas,21,https://archeryrangeatlas.com/texas/beaumont/,https://archeryrangeatlas.com/stats/
+233,Bloomington,MN,Minnesota,21,https://archeryrangeatlas.com/minnesota/bloomington/,https://archeryrangeatlas.com/stats/
+234,Bronx,NY,New York,21,https://archeryrangeatlas.com/new-york/bronx/,https://archeryrangeatlas.com/stats/
+235,Cedar Rapids,IA,Iowa,21,https://archeryrangeatlas.com/iowa/cedar-rapids/,https://archeryrangeatlas.com/stats/
+236,Chico,CA,California,21,https://archeryrangeatlas.com/california/chico/,https://archeryrangeatlas.com/stats/
+237,Chula Vista,CA,California,21,https://archeryrangeatlas.com/california/chula-vista/,https://archeryrangeatlas.com/stats/
+238,Fairbanks,AK,Alaska,21,https://archeryrangeatlas.com/alaska/fairbanks/,https://archeryrangeatlas.com/stats/
+239,Fayetteville,AR,Arkansas,21,https://archeryrangeatlas.com/arkansas/fayetteville/,https://archeryrangeatlas.com/stats/
+240,Hickory,NC,North Carolina,21,https://archeryrangeatlas.com/north-carolina/hickory/,https://archeryrangeatlas.com/stats/
+241,Meridian,ID,Idaho,21,https://archeryrangeatlas.com/idaho/meridian/,https://archeryrangeatlas.com/stats/
+242,Mooresville,NC,North Carolina,21,https://archeryrangeatlas.com/north-carolina/mooresville/,https://archeryrangeatlas.com/stats/
+243,Nampa,ID,Idaho,21,https://archeryrangeatlas.com/idaho/nampa/,https://archeryrangeatlas.com/stats/
+244,New Braunfels,TX,Texas,21,https://archeryrangeatlas.com/texas/new-braunfels/,https://archeryrangeatlas.com/stats/
+245,New Orleans,LA,Louisiana,21,https://archeryrangeatlas.com/louisiana/new-orleans/,https://archeryrangeatlas.com/stats/
+246,Newark,DE,Delaware,21,https://archeryrangeatlas.com/delaware/newark/,https://archeryrangeatlas.com/stats/
+247,Norman,OK,Oklahoma,21,https://archeryrangeatlas.com/oklahoma/norman/,https://archeryrangeatlas.com/stats/
+248,Olathe,KS,Kansas,21,https://archeryrangeatlas.com/kansas/olathe/,https://archeryrangeatlas.com/stats/
+249,Pompano Beach,FL,Florida,21,https://archeryrangeatlas.com/florida/pompano-beach/,https://archeryrangeatlas.com/stats/
+250,Redmond,WA,Washington,21,https://archeryrangeatlas.com/washington/redmond/,https://archeryrangeatlas.com/stats/

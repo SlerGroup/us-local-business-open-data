@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+FL,Florida,6094,23372215,26.07,62.8,19.3,https://boatdealersatlas.com/stats/
+CA,California,3559,39431263,9.03,65.6,21.4,https://boatdealersatlas.com/stats/
+TX,Texas,3543,31290831,11.32,64.8,22.5,https://boatdealersatlas.com/stats/
+NC,North Carolina,1483,11046024,13.43,62.0,21.6,https://boatdealersatlas.com/stats/
+MI,Michigan,1479,10140459,14.59,67.1,23.7,https://boatdealersatlas.com/stats/
+GA,Georgia,1311,11180878,11.73,65.8,23.5,https://boatdealersatlas.com/stats/
+NY,New York,1284,19867248,6.46,65.7,24.2,https://boatdealersatlas.com/stats/
+WA,Washington,1160,7958180,14.58,71.6,23.5,https://boatdealersatlas.com/stats/
+OH,Ohio,1152,11883304,9.69,67.3,21.5,https://boatdealersatlas.com/stats/
+AZ,Arizona,995,7582384,13.12,64.7,21.7,https://boatdealersatlas.com/stats/
+WI,Wisconsin,984,5960975,16.51,73.1,28.6,https://boatdealersatlas.com/stats/
+MO,Missouri,972,6245466,15.56,66.0,25.9,https://boatdealersatlas.com/stats/
+PA,Pennsylvania,971,13078751,7.42,69.7,24.1,https://boatdealersatlas.com/stats/
+IN,Indiana,962,6924275,13.89,66.7,21.7,https://boatdealersatlas.com/stats/
+TN,Tennessee,944,7227750,13.06,66.6,24.9,https://boatdealersatlas.com/stats/
+MN,Minnesota,902,5793151,15.57,73.3,26.9,https://boatdealersatlas.com/stats/
+SC,South Carolina,847,5478831,15.46,63.6,22.8,https://boatdealersatlas.com/stats/
+IL,Illinois,833,12710158,6.55,66.0,22.2,https://boatdealersatlas.com/stats/
+AL,Alabama,770,5157699,14.93,66.4,22.1,https://boatdealersatlas.com/stats/
+OR,Oregon,738,4272371,17.27,69.5,22.2,https://boatdealersatlas.com/stats/
+LA,Louisiana,724,4597740,15.75,58.4,22.0,https://boatdealersatlas.com/stats/
+VA,Virginia,703,8811195,7.98,63.2,24.8,https://boatdealersatlas.com/stats/
+CO,Colorado,657,5957493,11.03,69.1,27.9,https://boatdealersatlas.com/stats/
+MA,Massachusetts,654,7136171,9.16,69.7,23.4,https://boatdealersatlas.com/stats/
+OK,Oklahoma,615,4095393,15.02,61.6,21.5,https://boatdealersatlas.com/stats/
+KY,Kentucky,607,4588372,13.23,61.1,21.9,https://boatdealersatlas.com/stats/
+MD,Maryland,599,6263220,9.56,72.0,22.4,https://boatdealersatlas.com/stats/
+AR,Arkansas,542,3088354,17.55,59.0,20.1,https://boatdealersatlas.com/stats/
+NJ,New Jersey,542,9500851,5.7,69.7,21.6,https://boatdealersatlas.com/stats/
+UT,Utah,524,3503613,14.96,71.0,23.7,https://boatdealersatlas.com/stats/
+IA,Iowa,477,3241488,14.72,71.1,25.8,https://boatdealersatlas.com/stats/
+ID,Idaho,432,2001619,21.58,74.5,23.6,https://boatdealersatlas.com/stats/
+ME,Maine,377,1405012,26.83,67.1,21.0,https://boatdealersatlas.com/stats/
+MS,Mississippi,373,2943045,12.67,58.2,20.4,https://boatdealersatlas.com/stats/
+NV,Nevada,351,3267467,10.74,64.7,19.1,https://boatdealersatlas.com/stats/
+CT,Connecticut,341,3675069,9.28,68.9,25.5,https://boatdealersatlas.com/stats/
+KS,Kansas,330,2970606,11.11,61.5,24.2,https://boatdealersatlas.com/stats/
+NH,New Hampshire,314,1409032,22.28,76.4,29.6,https://boatdealersatlas.com/stats/
+MT,Montana,264,1137233,23.21,73.5,29.5,https://boatdealersatlas.com/stats/
+NE,Nebraska,261,2005465,13.01,69.0,26.8,https://boatdealersatlas.com/stats/
+SD,South Dakota,242,924669,26.17,72.3,33.1,https://boatdealersatlas.com/stats/
+RI,Rhode Island,215,1112308,19.33,71.6,20.0,https://boatdealersatlas.com/stats/
+NM,New Mexico,209,2130256,9.81,65.1,27.8,https://boatdealersatlas.com/stats/
+WV,West Virginia,181,1769979,10.23,60.2,18.2,https://boatdealersatlas.com/stats/
+AK,Alaska,163,740133,22.02,61.3,23.9,https://boatdealersatlas.com/stats/
+ND,North Dakota,138,796568,17.32,65.2,28.3,https://boatdealersatlas.com/stats/
+WY,Wyoming,125,587618,21.27,65.6,25.6,https://boatdealersatlas.com/stats/
+DE,Delaware,117,1051917,11.12,66.7,29.9,https://boatdealersatlas.com/stats/
+HI,Hawaii,110,1446146,7.61,66.4,23.6,https://boatdealersatlas.com/stats/
+VT,Vermont,94,648493,14.5,59.6,17.0,https://boatdealersatlas.com/stats/
+DC,District of Columbia,3,702250,0.43,66.7,0.0,https://boatdealersatlas.com/stats/

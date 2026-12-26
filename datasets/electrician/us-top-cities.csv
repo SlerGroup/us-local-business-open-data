@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,310,https://electricianatlas.com/texas/houston/,https://electricianatlas.com/stats/
+2,Brooklyn,NY,New York,195,https://electricianatlas.com/new-york/brooklyn/,https://electricianatlas.com/stats/
+3,New York,NY,New York,178,https://electricianatlas.com/new-york/new-york/,https://electricianatlas.com/stats/
+4,Los Angeles,CA,California,162,https://electricianatlas.com/california/los-angeles/,https://electricianatlas.com/stats/
+5,Chicago,IL,Illinois,153,https://electricianatlas.com/illinois/chicago/,https://electricianatlas.com/stats/
+6,Phoenix,AZ,Arizona,152,https://electricianatlas.com/arizona/phoenix/,https://electricianatlas.com/stats/
+7,Jacksonville,FL,Florida,150,https://electricianatlas.com/florida/jacksonville/,https://electricianatlas.com/stats/
+8,San Antonio,TX,Texas,140,https://electricianatlas.com/texas/san-antonio/,https://electricianatlas.com/stats/
+9,Miami,FL,Florida,136,https://electricianatlas.com/florida/miami/,https://electricianatlas.com/stats/
+10,Las Vegas,NV,Nevada,134,https://electricianatlas.com/nevada/las-vegas/,https://electricianatlas.com/stats/
+11,Austin,TX,Texas,129,https://electricianatlas.com/texas/austin/,https://electricianatlas.com/stats/
+12,San Diego,CA,California,109,https://electricianatlas.com/california/san-diego/,https://electricianatlas.com/stats/
+13,Dallas,TX,Texas,107,https://electricianatlas.com/texas/dallas/,https://electricianatlas.com/stats/
+14,Tampa,FL,Florida,106,https://electricianatlas.com/florida/tampa/,https://electricianatlas.com/stats/
+15,Albuquerque,NM,New Mexico,105,https://electricianatlas.com/new-mexico/albuquerque/,https://electricianatlas.com/stats/
+16,Charlotte,NC,North Carolina,100,https://electricianatlas.com/north-carolina/charlotte/,https://electricianatlas.com/stats/
+17,Fort Worth,TX,Texas,100,https://electricianatlas.com/texas/fort-worth/,https://electricianatlas.com/stats/
+18,Indianapolis,IN,Indiana,100,https://electricianatlas.com/indiana/indianapolis/,https://electricianatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,98,https://electricianatlas.com/pennsylvania/philadelphia/,https://electricianatlas.com/stats/
+20,Louisville,KY,Kentucky,95,https://electricianatlas.com/kentucky/louisville/,https://electricianatlas.com/stats/
+21,Denver,CO,Colorado,94,https://electricianatlas.com/colorado/denver/,https://electricianatlas.com/stats/
+22,Orlando,FL,Florida,94,https://electricianatlas.com/florida/orlando/,https://electricianatlas.com/stats/
+23,Sacramento,CA,California,93,https://electricianatlas.com/california/sacramento/,https://electricianatlas.com/stats/
+24,San Jose,CA,California,90,https://electricianatlas.com/california/san-jose/,https://electricianatlas.com/stats/
+25,Oklahoma City,OK,Oklahoma,87,https://electricianatlas.com/oklahoma/oklahoma-city/,https://electricianatlas.com/stats/
+26,Columbus,OH,Ohio,82,https://electricianatlas.com/ohio/columbus/,https://electricianatlas.com/stats/
+27,San Francisco,CA,California,82,https://electricianatlas.com/california/san-francisco/,https://electricianatlas.com/stats/
+28,Raleigh,NC,North Carolina,80,https://electricianatlas.com/north-carolina/raleigh/,https://electricianatlas.com/stats/
+29,Tulsa,OK,Oklahoma,78,https://electricianatlas.com/oklahoma/tulsa/,https://electricianatlas.com/stats/
+30,West Palm Beach,FL,Florida,76,https://electricianatlas.com/florida/west-palm-beach/,https://electricianatlas.com/stats/
+31,Cincinnati,OH,Ohio,73,https://electricianatlas.com/ohio/cincinnati/,https://electricianatlas.com/stats/
+32,Bronx,NY,New York,72,https://electricianatlas.com/new-york/bronx/,https://electricianatlas.com/stats/
+33,Fort Myers,FL,Florida,72,https://electricianatlas.com/florida/fort-myers/,https://electricianatlas.com/stats/
+34,Atlanta,GA,Georgia,70,https://electricianatlas.com/georgia/atlanta/,https://electricianatlas.com/stats/
+35,Omaha,NE,Nebraska,70,https://electricianatlas.com/nebraska/omaha/,https://electricianatlas.com/stats/
+36,Nashville,TN,Tennessee,68,https://electricianatlas.com/tennessee/nashville/,https://electricianatlas.com/stats/
+37,Seattle,WA,Washington,68,https://electricianatlas.com/washington/seattle/,https://electricianatlas.com/stats/
+38,Sarasota,FL,Florida,64,https://electricianatlas.com/florida/sarasota/,https://electricianatlas.com/stats/
+39,Colorado Springs,CO,Colorado,63,https://electricianatlas.com/colorado/colorado-springs/,https://electricianatlas.com/stats/
+40,Baltimore,MD,Maryland,62,https://electricianatlas.com/maryland/baltimore/,https://electricianatlas.com/stats/
+41,Naples,FL,Florida,59,https://electricianatlas.com/florida/naples/,https://electricianatlas.com/stats/
+42,Tucson,AZ,Arizona,59,https://electricianatlas.com/arizona/tucson/,https://electricianatlas.com/stats/
+43,Memphis,TN,Tennessee,58,https://electricianatlas.com/tennessee/memphis/,https://electricianatlas.com/stats/
+44,Virginia Beach,VA,Virginia,55,https://electricianatlas.com/virginia/virginia-beach/,https://electricianatlas.com/stats/
+45,Bakersfield,CA,California,54,https://electricianatlas.com/california/bakersfield/,https://electricianatlas.com/stats/
+46,Fresno,CA,California,54,https://electricianatlas.com/california/fresno/,https://electricianatlas.com/stats/
+47,Baton Rouge,LA,Louisiana,53,https://electricianatlas.com/louisiana/baton-rouge/,https://electricianatlas.com/stats/
+48,Fort Lauderdale,FL,Florida,53,https://electricianatlas.com/florida/fort-lauderdale/,https://electricianatlas.com/stats/
+49,Mesa,AZ,Arizona,53,https://electricianatlas.com/arizona/mesa/,https://electricianatlas.com/stats/
+50,Pittsburgh,PA,Pennsylvania,51,https://electricianatlas.com/pennsylvania/pittsburgh/,https://electricianatlas.com/stats/
+51,Portland,OR,Oregon,50,https://electricianatlas.com/oregon/portland/,https://electricianatlas.com/stats/
+52,Rochester,NY,New York,50,https://electricianatlas.com/new-york/rochester/,https://electricianatlas.com/stats/
+53,Lexington,KY,Kentucky,49,https://electricianatlas.com/kentucky/lexington/,https://electricianatlas.com/stats/
+54,Staten Island,NY,New York,49,https://electricianatlas.com/new-york/staten-island/,https://electricianatlas.com/stats/
+55,Anaheim,CA,California,47,https://electricianatlas.com/california/anaheim/,https://electricianatlas.com/stats/
+56,Vancouver,WA,Washington,47,https://electricianatlas.com/washington/vancouver/,https://electricianatlas.com/stats/
+57,Wichita,KS,Kansas,47,https://electricianatlas.com/kansas/wichita/,https://electricianatlas.com/stats/
+58,Knoxville,TN,Tennessee,46,https://electricianatlas.com/tennessee/knoxville/,https://electricianatlas.com/stats/
+59,Chesapeake,VA,Virginia,45,https://electricianatlas.com/virginia/chesapeake/,https://electricianatlas.com/stats/
+60,Fort Wayne,IN,Indiana,45,https://electricianatlas.com/indiana/fort-wayne/,https://electricianatlas.com/stats/
+61,Greenville,SC,South Carolina,45,https://electricianatlas.com/south-carolina/greenville/,https://electricianatlas.com/stats/
+62,El Paso,TX,Texas,44,https://electricianatlas.com/texas/el-paso/,https://electricianatlas.com/stats/
+63,Saint Louis,MO,Missouri,44,https://electricianatlas.com/missouri/saint-louis/,https://electricianatlas.com/stats/
+64,Tallahassee,FL,Florida,44,https://electricianatlas.com/florida/tallahassee/,https://electricianatlas.com/stats/
+65,Anchorage,AK,Alaska,43,https://electricianatlas.com/alaska/anchorage/,https://electricianatlas.com/stats/
+66,Boca Raton,FL,Florida,43,https://electricianatlas.com/florida/boca-raton/,https://electricianatlas.com/stats/
+67,Dayton,OH,Ohio,43,https://electricianatlas.com/ohio/dayton/,https://electricianatlas.com/stats/
+68,Honolulu,HI,Hawaii,43,https://electricianatlas.com/hawaii/honolulu/,https://electricianatlas.com/stats/
+69,Minneapolis,MN,Minnesota,43,https://electricianatlas.com/minnesota/minneapolis/,https://electricianatlas.com/stats/
+70,Riverside,CA,California,43,https://electricianatlas.com/california/riverside/,https://electricianatlas.com/stats/
+71,Santa Rosa,CA,California,43,https://electricianatlas.com/california/santa-rosa/,https://electricianatlas.com/stats/
+72,Richmond,VA,Virginia,42,https://electricianatlas.com/virginia/richmond/,https://electricianatlas.com/stats/
+73,Marietta,GA,Georgia,41,https://electricianatlas.com/georgia/marietta/,https://electricianatlas.com/stats/
+74,Tacoma,WA,Washington,41,https://electricianatlas.com/washington/tacoma/,https://electricianatlas.com/stats/
+75,Tempe,AZ,Arizona,41,https://electricianatlas.com/arizona/tempe/,https://electricianatlas.com/stats/
+76,Cleveland,OH,Ohio,40,https://electricianatlas.com/ohio/cleveland/,https://electricianatlas.com/stats/
+77,New Orleans,LA,Louisiana,40,https://electricianatlas.com/louisiana/new-orleans/,https://electricianatlas.com/stats/
+78,Salt Lake City,UT,Utah,40,https://electricianatlas.com/utah/salt-lake-city/,https://electricianatlas.com/stats/
+79,Clearwater,FL,Florida,39,https://electricianatlas.com/florida/clearwater/,https://electricianatlas.com/stats/
+80,Grand Rapids,MI,Michigan,38,https://electricianatlas.com/michigan/grand-rapids/,https://electricianatlas.com/stats/
+81,Kansas City,MO,Missouri,38,https://electricianatlas.com/missouri/kansas-city/,https://electricianatlas.com/stats/
+82,Pensacola,FL,Florida,37,https://electricianatlas.com/florida/pensacola/,https://electricianatlas.com/stats/
+83,Pompano Beach,FL,Florida,37,https://electricianatlas.com/florida/pompano-beach/,https://electricianatlas.com/stats/
+84,Spokane,WA,Washington,37,https://electricianatlas.com/washington/spokane/,https://electricianatlas.com/stats/
+85,Springfield,MO,Missouri,37,https://electricianatlas.com/missouri/springfield/,https://electricianatlas.com/stats/
+86,Wilmington,NC,North Carolina,37,https://electricianatlas.com/north-carolina/wilmington/,https://electricianatlas.com/stats/
+87,Boise,ID,Idaho,36,https://electricianatlas.com/idaho/boise/,https://electricianatlas.com/stats/
+88,Lubbock,TX,Texas,36,https://electricianatlas.com/texas/lubbock/,https://electricianatlas.com/stats/
+89,Cape Coral,FL,Florida,34,https://electricianatlas.com/florida/cape-coral/,https://electricianatlas.com/stats/
+90,Durham,NC,North Carolina,34,https://electricianatlas.com/north-carolina/durham/,https://electricianatlas.com/stats/
+91,Lakeland,FL,Florida,34,https://electricianatlas.com/florida/lakeland/,https://electricianatlas.com/stats/
+92,Lincoln,NE,Nebraska,34,https://electricianatlas.com/nebraska/lincoln/,https://electricianatlas.com/stats/
+93,Long Island City,NY,New York,34,https://electricianatlas.com/new-york/long-island-city/,https://electricianatlas.com/stats/
+94,Manassas,VA,Virginia,34,https://electricianatlas.com/virginia/manassas/,https://electricianatlas.com/stats/
+95,El Cajon,CA,California,33,https://electricianatlas.com/california/el-cajon/,https://electricianatlas.com/stats/
+96,Flushing,NY,New York,33,https://electricianatlas.com/new-york/flushing/,https://electricianatlas.com/stats/
+97,Fort Collins,CO,Colorado,33,https://electricianatlas.com/colorado/fort-collins/,https://electricianatlas.com/stats/
+98,Glendale,AZ,Arizona,33,https://electricianatlas.com/arizona/glendale/,https://electricianatlas.com/stats/
+99,Greensboro,NC,North Carolina,33,https://electricianatlas.com/north-carolina/greensboro/,https://electricianatlas.com/stats/
+100,Hialeah,FL,Florida,33,https://electricianatlas.com/florida/hialeah/,https://electricianatlas.com/stats/
+101,Huntington Beach,CA,California,33,https://electricianatlas.com/california/huntington-beach/,https://electricianatlas.com/stats/
+102,Sparks,NV,Nevada,33,https://electricianatlas.com/nevada/sparks/,https://electricianatlas.com/stats/
+103,York,PA,Pennsylvania,33,https://electricianatlas.com/pennsylvania/york/,https://electricianatlas.com/stats/
+104,Amarillo,TX,Texas,32,https://electricianatlas.com/texas/amarillo/,https://electricianatlas.com/stats/
+105,Littleton,CO,Colorado,32,https://electricianatlas.com/colorado/littleton/,https://electricianatlas.com/stats/
+106,Scottsdale,AZ,Arizona,32,https://electricianatlas.com/arizona/scottsdale/,https://electricianatlas.com/stats/
+107,Buffalo,NY,New York,31,https://electricianatlas.com/new-york/buffalo/,https://electricianatlas.com/stats/
+108,Henderson,NV,Nevada,31,https://electricianatlas.com/nevada/henderson/,https://electricianatlas.com/stats/
+109,Saint Paul,MN,Minnesota,31,https://electricianatlas.com/minnesota/saint-paul/,https://electricianatlas.com/stats/
+110,Gaithersburg,MD,Maryland,30,https://electricianatlas.com/maryland/gaithersburg/,https://electricianatlas.com/stats/
+111,Ocala,FL,Florida,30,https://electricianatlas.com/florida/ocala/,https://electricianatlas.com/stats/
+112,Alexandria,VA,Virginia,29,https://electricianatlas.com/virginia/alexandria/,https://electricianatlas.com/stats/
+113,Bradenton,FL,Florida,29,https://electricianatlas.com/florida/bradenton/,https://electricianatlas.com/stats/
+114,Des Moines,IA,Iowa,29,https://electricianatlas.com/iowa/des-moines/,https://electricianatlas.com/stats/
+115,Fayetteville,NC,North Carolina,29,https://electricianatlas.com/north-carolina/fayetteville/,https://electricianatlas.com/stats/
+116,Frederick,MD,Maryland,29,https://electricianatlas.com/maryland/frederick/,https://electricianatlas.com/stats/
+117,Huntsville,AL,Alabama,29,https://electricianatlas.com/alabama/huntsville/,https://electricianatlas.com/stats/
+118,Lawrenceville,GA,Georgia,29,https://electricianatlas.com/georgia/lawrenceville/,https://electricianatlas.com/stats/
+119,Oakland,CA,California,29,https://electricianatlas.com/california/oakland/,https://electricianatlas.com/stats/
+120,Arlington,TX,Texas,28,https://electricianatlas.com/texas/arlington/,https://electricianatlas.com/stats/
+121,Birmingham,AL,Alabama,28,https://electricianatlas.com/alabama/birmingham/,https://electricianatlas.com/stats/
+122,Detroit,MI,Michigan,28,https://electricianatlas.com/michigan/detroit/,https://electricianatlas.com/stats/
+123,Port St Lucie,FL,Florida,28,https://electricianatlas.com/florida/port-st-lucie/,https://electricianatlas.com/stats/
+124,Spring,TX,Texas,28,https://electricianatlas.com/texas/spring/,https://electricianatlas.com/stats/
+125,Augusta,GA,Georgia,27,https://electricianatlas.com/georgia/augusta/,https://electricianatlas.com/stats/
+126,Aurora,CO,Colorado,27,https://electricianatlas.com/colorado/aurora/,https://electricianatlas.com/stats/
+127,Boston,MA,Massachusetts,27,https://electricianatlas.com/massachusetts/boston/,https://electricianatlas.com/stats/
+128,Corona,CA,California,27,https://electricianatlas.com/california/corona/,https://electricianatlas.com/stats/
+129,Gainesville,FL,Florida,27,https://electricianatlas.com/florida/gainesville/,https://electricianatlas.com/stats/
+130,Garland,TX,Texas,27,https://electricianatlas.com/texas/garland/,https://electricianatlas.com/stats/
+131,Glendale,CA,California,27,https://electricianatlas.com/california/glendale/,https://electricianatlas.com/stats/
+132,Irvine,CA,California,27,https://electricianatlas.com/california/irvine/,https://electricianatlas.com/stats/
+133,Melbourne,FL,Florida,27,https://electricianatlas.com/florida/melbourne/,https://electricianatlas.com/stats/
+134,Mobile,AL,Alabama,27,https://electricianatlas.com/alabama/mobile/,https://electricianatlas.com/stats/
+135,Shreveport,LA,Louisiana,27,https://electricianatlas.com/louisiana/shreveport/,https://electricianatlas.com/stats/
+136,Chattanooga,TN,Tennessee,26,https://electricianatlas.com/tennessee/chattanooga/,https://electricianatlas.com/stats/
+137,Columbia,SC,South Carolina,26,https://electricianatlas.com/south-carolina/columbia/,https://electricianatlas.com/stats/
+138,Corpus Christi,TX,Texas,26,https://electricianatlas.com/texas/corpus-christi/,https://electricianatlas.com/stats/
+139,Elk Grove Village,IL,Illinois,26,https://electricianatlas.com/illinois/elk-grove-village/,https://electricianatlas.com/stats/
+140,Gilbert,AZ,Arizona,26,https://electricianatlas.com/arizona/gilbert/,https://electricianatlas.com/stats/
+141,Irving,TX,Texas,26,https://electricianatlas.com/texas/irving/,https://electricianatlas.com/stats/
+142,Milwaukee,WI,Wisconsin,26,https://electricianatlas.com/wisconsin/milwaukee/,https://electricianatlas.com/stats/
+143,Myrtle Beach,SC,South Carolina,26,https://electricianatlas.com/south-carolina/myrtle-beach/,https://electricianatlas.com/stats/
+144,Odessa,TX,Texas,26,https://electricianatlas.com/texas/odessa/,https://electricianatlas.com/stats/
+145,Temecula,CA,California,26,https://electricianatlas.com/california/temecula/,https://electricianatlas.com/stats/
+146,Ventura,CA,California,26,https://electricianatlas.com/california/ventura/,https://electricianatlas.com/stats/
+147,Wilmington,DE,Delaware,26,https://electricianatlas.com/delaware/wilmington/,https://electricianatlas.com/stats/
+148,Yakima,WA,Washington,26,https://electricianatlas.com/washington/yakima/,https://electricianatlas.com/stats/
+149,Allentown,PA,Pennsylvania,25,https://electricianatlas.com/pennsylvania/allentown/,https://electricianatlas.com/stats/
+150,Arvada,CO,Colorado,25,https://electricianatlas.com/colorado/arvada/,https://electricianatlas.com/stats/
+151,Mesquite,TX,Texas,25,https://electricianatlas.com/texas/mesquite/,https://electricianatlas.com/stats/
+152,Midland,TX,Texas,25,https://electricianatlas.com/texas/midland/,https://electricianatlas.com/stats/
+153,Plano,TX,Texas,25,https://electricianatlas.com/texas/plano/,https://electricianatlas.com/stats/
+154,Rapid City,SD,South Dakota,25,https://electricianatlas.com/south-dakota/rapid-city/,https://electricianatlas.com/stats/
+155,Tyler,TX,Texas,25,https://electricianatlas.com/texas/tyler/,https://electricianatlas.com/stats/
+156,Concord,CA,California,24,https://electricianatlas.com/california/concord/,https://electricianatlas.com/stats/
+157,Conroe,TX,Texas,24,https://electricianatlas.com/texas/conroe/,https://electricianatlas.com/stats/
+158,Englewood,CO,Colorado,24,https://electricianatlas.com/colorado/englewood/,https://electricianatlas.com/stats/
+159,Jamaica,NY,New York,24,https://electricianatlas.com/new-york/jamaica/,https://electricianatlas.com/stats/
+160,Kalamazoo,MI,Michigan,24,https://electricianatlas.com/michigan/kalamazoo/,https://electricianatlas.com/stats/
+161,Little Rock,AR,Arkansas,24,https://electricianatlas.com/arkansas/little-rock/,https://electricianatlas.com/stats/
+162,Meridian,ID,Idaho,24,https://electricianatlas.com/idaho/meridian/,https://electricianatlas.com/stats/
+163,Orange,CA,California,24,https://electricianatlas.com/california/orange/,https://electricianatlas.com/stats/
+164,Panama City,FL,Florida,24,https://electricianatlas.com/florida/panama-city/,https://electricianatlas.com/stats/
+165,Sioux Falls,SD,South Dakota,24,https://electricianatlas.com/south-dakota/sioux-falls/,https://electricianatlas.com/stats/
+166,Toledo,OH,Ohio,24,https://electricianatlas.com/ohio/toledo/,https://electricianatlas.com/stats/
+167,Chandler,AZ,Arizona,23,https://electricianatlas.com/arizona/chandler/,https://electricianatlas.com/stats/
+168,Fremont,CA,California,23,https://electricianatlas.com/california/fremont/,https://electricianatlas.com/stats/
+169,Largo,FL,Florida,23,https://electricianatlas.com/florida/largo/,https://electricianatlas.com/stats/
+170,Livermore,CA,California,23,https://electricianatlas.com/california/livermore/,https://electricianatlas.com/stats/
+171,Murrieta,CA,California,23,https://electricianatlas.com/california/murrieta/,https://electricianatlas.com/stats/
+172,Palm Desert,CA,California,23,https://electricianatlas.com/california/palm-desert/,https://electricianatlas.com/stats/
+173,Reno,NV,Nevada,23,https://electricianatlas.com/nevada/reno/,https://electricianatlas.com/stats/
+174,Santa Clara,CA,California,23,https://electricianatlas.com/california/santa-clara/,https://electricianatlas.com/stats/
+175,Silver Spring,MD,Maryland,23,https://electricianatlas.com/maryland/silver-spring/,https://electricianatlas.com/stats/
+176,Beaumont,TX,Texas,22,https://electricianatlas.com/texas/beaumont/,https://electricianatlas.com/stats/
+177,Billings,MT,Montana,22,https://electricianatlas.com/montana/billings/,https://electricianatlas.com/stats/
+178,Centennial,CO,Colorado,22,https://electricianatlas.com/colorado/centennial/,https://electricianatlas.com/stats/
+179,Clarksville,TN,Tennessee,22,https://electricianatlas.com/tennessee/clarksville/,https://electricianatlas.com/stats/
+180,Eugene,OR,Oregon,22,https://electricianatlas.com/oregon/eugene/,https://electricianatlas.com/stats/
+181,Kent,WA,Washington,22,https://electricianatlas.com/washington/kent/,https://electricianatlas.com/stats/
+182,Long Beach,CA,California,22,https://electricianatlas.com/california/long-beach/,https://electricianatlas.com/stats/
+183,Murfreesboro,TN,Tennessee,22,https://electricianatlas.com/tennessee/murfreesboro/,https://electricianatlas.com/stats/
+184,Naperville,IL,Illinois,22,https://electricianatlas.com/illinois/naperville/,https://electricianatlas.com/stats/
+185,North Charleston,SC,South Carolina,22,https://electricianatlas.com/south-carolina/north-charleston/,https://electricianatlas.com/stats/
+186,Norwalk,CT,Connecticut,22,https://electricianatlas.com/connecticut/norwalk/,https://electricianatlas.com/stats/
+187,Rancho Cucamonga,CA,California,22,https://electricianatlas.com/california/rancho-cucamonga/,https://electricianatlas.com/stats/
+188,Reading,PA,Pennsylvania,22,https://electricianatlas.com/pennsylvania/reading/,https://electricianatlas.com/stats/
+189,Round Rock,TX,Texas,22,https://electricianatlas.com/texas/round-rock/,https://electricianatlas.com/stats/
+190,Topeka,KS,Kansas,22,https://electricianatlas.com/kansas/topeka/,https://electricianatlas.com/stats/
+191,Washington,DC,District of Columbia,22,https://electricianatlas.com/district-of-columbia/washington/,https://electricianatlas.com/stats/
+192,Woodbridge,VA,Virginia,22,https://electricianatlas.com/virginia/woodbridge/,https://electricianatlas.com/stats/
+193,Bismarck,ND,North Dakota,21,https://electricianatlas.com/north-dakota/bismarck/,https://electricianatlas.com/stats/
+194,Casper,WY,Wyoming,21,https://electricianatlas.com/wyoming/casper/,https://electricianatlas.com/stats/
+195,Grand Junction,CO,Colorado,21,https://electricianatlas.com/colorado/grand-junction/,https://electricianatlas.com/stats/
+196,Kalispell,MT,Montana,21,https://electricianatlas.com/montana/kalispell/,https://electricianatlas.com/stats/
+197,Katy,TX,Texas,21,https://electricianatlas.com/texas/katy/,https://electricianatlas.com/stats/
+198,Lafayette,IN,Indiana,21,https://electricianatlas.com/indiana/lafayette/,https://electricianatlas.com/stats/
+199,Longmont,CO,Colorado,21,https://electricianatlas.com/colorado/longmont/,https://electricianatlas.com/stats/
+200,Norfolk,VA,Virginia,21,https://electricianatlas.com/virginia/norfolk/,https://electricianatlas.com/stats/
+201,North Hollywood,CA,California,21,https://electricianatlas.com/california/north-hollywood/,https://electricianatlas.com/stats/
+202,Ogden,UT,Utah,21,https://electricianatlas.com/utah/ogden/,https://electricianatlas.com/stats/
+203,Puyallup,WA,Washington,21,https://electricianatlas.com/washington/puyallup/,https://electricianatlas.com/stats/
+204,Savannah,GA,Georgia,21,https://electricianatlas.com/georgia/savannah/,https://electricianatlas.com/stats/
+205,Vero Beach,FL,Florida,21,https://electricianatlas.com/florida/vero-beach/,https://electricianatlas.com/stats/
+206,Abilene,TX,Texas,20,https://electricianatlas.com/texas/abilene/,https://electricianatlas.com/stats/
+207,Bayside,NY,New York,20,https://electricianatlas.com/new-york/bayside/,https://electricianatlas.com/stats/
+208,Bend,OR,Oregon,20,https://electricianatlas.com/oregon/bend/,https://electricianatlas.com/stats/
+209,Broken Arrow,OK,Oklahoma,20,https://electricianatlas.com/oklahoma/broken-arrow/,https://electricianatlas.com/stats/
+210,Cheyenne,WY,Wyoming,20,https://electricianatlas.com/wyoming/cheyenne/,https://electricianatlas.com/stats/
+211,Conway,SC,South Carolina,20,https://electricianatlas.com/south-carolina/conway/,https://electricianatlas.com/stats/
+212,Fredericksburg,VA,Virginia,20,https://electricianatlas.com/virginia/fredericksburg/,https://electricianatlas.com/stats/
+213,Green Bay,WI,Wisconsin,20,https://electricianatlas.com/wisconsin/green-bay/,https://electricianatlas.com/stats/
+214,Lake Charles,LA,Louisiana,20,https://electricianatlas.com/louisiana/lake-charles/,https://electricianatlas.com/stats/
+215,Laredo,TX,Texas,20,https://electricianatlas.com/texas/laredo/,https://electricianatlas.com/stats/
+216,Madison,WI,Wisconsin,20,https://electricianatlas.com/wisconsin/madison/,https://electricianatlas.com/stats/
+217,Missoula,MT,Montana,20,https://electricianatlas.com/montana/missoula/,https://electricianatlas.com/stats/
+218,Modesto,CA,California,20,https://electricianatlas.com/california/modesto/,https://electricianatlas.com/stats/
+219,Montgomery,AL,Alabama,20,https://electricianatlas.com/alabama/montgomery/,https://electricianatlas.com/stats/
+220,Owensboro,KY,Kentucky,20,https://electricianatlas.com/kentucky/owensboro/,https://electricianatlas.com/stats/
+221,Palm Bay,FL,Florida,20,https://electricianatlas.com/florida/palm-bay/,https://electricianatlas.com/stats/
+222,Santa Ana,CA,California,20,https://electricianatlas.com/california/santa-ana/,https://electricianatlas.com/stats/
+223,Santa Barbara,CA,California,20,https://electricianatlas.com/california/santa-barbara/,https://electricianatlas.com/stats/
+224,Santee,CA,California,20,https://electricianatlas.com/california/santee/,https://electricianatlas.com/stats/
+225,Schaumburg,IL,Illinois,20,https://electricianatlas.com/illinois/schaumburg/,https://electricianatlas.com/stats/
+226,St. Louis,MO,Missouri,20,https://electricianatlas.com/missouri/st-louis/,https://electricianatlas.com/stats/
+227,Upland,CA,California,20,https://electricianatlas.com/california/upland/,https://electricianatlas.com/stats/
+228,Ashland,VA,Virginia,19,https://electricianatlas.com/virginia/ashland/,https://electricianatlas.com/stats/
+229,Buford,GA,Georgia,19,https://electricianatlas.com/georgia/buford/,https://electricianatlas.com/stats/
+230,Burbank,CA,California,19,https://electricianatlas.com/california/burbank/,https://electricianatlas.com/stats/
+231,Cypress,TX,Texas,19,https://electricianatlas.com/texas/cypress/,https://electricianatlas.com/stats/
+232,Danbury,CT,Connecticut,19,https://electricianatlas.com/connecticut/danbury/,https://electricianatlas.com/stats/
+233,Erie,PA,Pennsylvania,19,https://electricianatlas.com/pennsylvania/erie/,https://electricianatlas.com/stats/
+234,Fairfax,VA,Virginia,19,https://electricianatlas.com/virginia/fairfax/,https://electricianatlas.com/stats/
+235,Fargo,ND,North Dakota,19,https://electricianatlas.com/north-dakota/fargo/,https://electricianatlas.com/stats/
+236,Lafayette,LA,Louisiana,19,https://electricianatlas.com/louisiana/lafayette/,https://electricianatlas.com/stats/
+237,Lansing,MI,Michigan,19,https://electricianatlas.com/michigan/lansing/,https://electricianatlas.com/stats/
+238,Loveland,CO,Colorado,19,https://electricianatlas.com/colorado/loveland/,https://electricianatlas.com/stats/
+239,Lynnwood,WA,Washington,19,https://electricianatlas.com/washington/lynnwood/,https://electricianatlas.com/stats/
+240,Macon,GA,Georgia,19,https://electricianatlas.com/georgia/macon/,https://electricianatlas.com/stats/
+241,Magnolia,TX,Texas,19,https://electricianatlas.com/texas/magnolia/,https://electricianatlas.com/stats/
+242,Northbrook,IL,Illinois,19,https://electricianatlas.com/illinois/northbrook/,https://electricianatlas.com/stats/
+243,Pueblo,CO,Colorado,19,https://electricianatlas.com/colorado/pueblo/,https://electricianatlas.com/stats/
+244,Salem,OR,Oregon,19,https://electricianatlas.com/oregon/salem/,https://electricianatlas.com/stats/
+245,Sterling,VA,Virginia,19,https://electricianatlas.com/virginia/sterling/,https://electricianatlas.com/stats/
+246,Traverse City,MI,Michigan,19,https://electricianatlas.com/michigan/traverse-city/,https://electricianatlas.com/stats/
+247,Waukesha,WI,Wisconsin,19,https://electricianatlas.com/wisconsin/waukesha/,https://electricianatlas.com/stats/
+248,Wichita Falls,TX,Texas,19,https://electricianatlas.com/texas/wichita-falls/,https://electricianatlas.com/stats/
+249,Winston Salem,NC,North Carolina,19,https://electricianatlas.com/north-carolina/winston-salem/,https://electricianatlas.com/stats/
+250,Woburn,MA,Massachusetts,19,https://electricianatlas.com/massachusetts/woburn/,https://electricianatlas.com/stats/

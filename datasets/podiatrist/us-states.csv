@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,963,19867248,4.85,64.8,2.9,https://podiatristatlas.com/stats/
+FL,Florida,862,23372215,3.69,66.4,5.8,https://podiatristatlas.com/stats/
+CA,California,853,39431263,2.16,65.3,2.7,https://podiatristatlas.com/stats/
+TX,Texas,678,31290831,2.17,72.6,4.1,https://podiatristatlas.com/stats/
+NJ,New Jersey,583,9500851,6.14,74.1,3.9,https://podiatristatlas.com/stats/
+IL,Illinois,575,12710158,4.52,70.8,3.8,https://podiatristatlas.com/stats/
+PA,Pennsylvania,513,13078751,3.92,62.4,3.1,https://podiatristatlas.com/stats/
+OH,Ohio,401,11883304,3.37,65.1,3.0,https://podiatristatlas.com/stats/
+MI,Michigan,358,10140459,3.53,64.0,5.3,https://podiatristatlas.com/stats/
+GA,Georgia,268,11180878,2.4,74.3,3.7,https://podiatristatlas.com/stats/
+MD,Maryland,221,6263220,3.53,64.3,5.9,https://podiatristatlas.com/stats/
+AZ,Arizona,206,7582384,2.72,76.2,7.8,https://podiatristatlas.com/stats/
+VA,Virginia,192,8811195,2.18,76.6,1.6,https://podiatristatlas.com/stats/
+IN,Indiana,188,6924275,2.72,69.1,0.5,https://podiatristatlas.com/stats/
+NC,North Carolina,170,11046024,1.54,68.2,1.8,https://podiatristatlas.com/stats/
+TN,Tennessee,170,7227750,2.35,65.9,1.2,https://podiatristatlas.com/stats/
+MA,Massachusetts,160,7136171,2.24,68.1,5.0,https://podiatristatlas.com/stats/
+WA,Washington,140,7958180,1.76,75.7,5.0,https://podiatristatlas.com/stats/
+KY,Kentucky,119,4588372,2.59,65.5,1.7,https://podiatristatlas.com/stats/
+MO,Missouri,119,6245466,1.91,68.9,3.4,https://podiatristatlas.com/stats/
+CT,Connecticut,115,3675069,3.13,63.5,2.6,https://podiatristatlas.com/stats/
+UT,Utah,112,3503613,3.2,77.7,3.6,https://podiatristatlas.com/stats/
+CO,Colorado,109,5957493,1.83,66.1,4.6,https://podiatristatlas.com/stats/
+AL,Alabama,94,5157699,1.82,72.3,1.1,https://podiatristatlas.com/stats/
+WI,Wisconsin,91,5960975,1.53,57.1,1.1,https://podiatristatlas.com/stats/
+LA,Louisiana,90,4597740,1.96,64.4,0.0,https://podiatristatlas.com/stats/
+SC,South Carolina,90,5478831,1.64,70.0,3.3,https://podiatristatlas.com/stats/
+OR,Oregon,85,4272371,1.99,71.8,4.7,https://podiatristatlas.com/stats/
+MN,Minnesota,74,5793151,1.28,73.0,2.7,https://podiatristatlas.com/stats/
+IA,Iowa,71,3241488,2.19,73.2,4.2,https://podiatristatlas.com/stats/
+OK,Oklahoma,67,4095393,1.64,74.6,1.5,https://podiatristatlas.com/stats/
+NV,Nevada,62,3267467,1.9,67.7,1.6,https://podiatristatlas.com/stats/
+ID,Idaho,47,2001619,2.35,78.7,0.0,https://podiatristatlas.com/stats/
+NE,Nebraska,47,2005465,2.34,78.7,2.1,https://podiatristatlas.com/stats/
+NM,New Mexico,47,2130256,2.21,74.5,2.1,https://podiatristatlas.com/stats/
+KS,Kansas,45,2970606,1.51,66.7,6.7,https://podiatristatlas.com/stats/
+AR,Arkansas,44,3088354,1.42,63.6,0.0,https://podiatristatlas.com/stats/
+MS,Mississippi,44,2943045,1.5,45.5,0.0,https://podiatristatlas.com/stats/
+WV,West Virginia,38,1769979,2.15,44.7,0.0,https://podiatristatlas.com/stats/
+RI,Rhode Island,35,1112308,3.15,65.7,0.0,https://podiatristatlas.com/stats/
+DE,Delaware,33,1051917,3.14,63.6,12.1,https://podiatristatlas.com/stats/
+NH,New Hampshire,28,1409032,1.99,67.9,7.1,https://podiatristatlas.com/stats/
+ME,Maine,21,1405012,1.49,66.7,0.0,https://podiatristatlas.com/stats/
+MT,Montana,21,1137233,1.85,81.0,14.3,https://podiatristatlas.com/stats/
+HI,Hawaii,18,1446146,1.24,50.0,0.0,https://podiatristatlas.com/stats/
+DC,District of Columbia,17,702250,2.42,64.7,17.6,https://podiatristatlas.com/stats/
+AK,Alaska,12,740133,1.62,66.7,0.0,https://podiatristatlas.com/stats/
+WY,Wyoming,12,587618,2.04,58.3,0.0,https://podiatristatlas.com/stats/
+SD,South Dakota,11,924669,1.19,81.8,0.0,https://podiatristatlas.com/stats/
+ND,North Dakota,9,796568,1.13,77.8,0.0,https://podiatristatlas.com/stats/
+VT,Vermont,3,648493,0.46,100.0,0.0,https://podiatristatlas.com/stats/

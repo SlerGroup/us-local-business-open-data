@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,206,https://thriftshopatlas.com/texas/houston/,https://thriftshopatlas.com/stats/
+2,New York,NY,New York,141,https://thriftshopatlas.com/new-york/new-york/,https://thriftshopatlas.com/stats/
+3,Los Angeles,CA,California,134,https://thriftshopatlas.com/california/los-angeles/,https://thriftshopatlas.com/stats/
+4,Phoenix,AZ,Arizona,125,https://thriftshopatlas.com/arizona/phoenix/,https://thriftshopatlas.com/stats/
+5,Chicago,IL,Illinois,123,https://thriftshopatlas.com/illinois/chicago/,https://thriftshopatlas.com/stats/
+6,San Antonio,TX,Texas,112,https://thriftshopatlas.com/texas/san-antonio/,https://thriftshopatlas.com/stats/
+7,Las Vegas,NV,Nevada,103,https://thriftshopatlas.com/nevada/las-vegas/,https://thriftshopatlas.com/stats/
+8,Jacksonville,FL,Florida,97,https://thriftshopatlas.com/florida/jacksonville/,https://thriftshopatlas.com/stats/
+9,Tucson,AZ,Arizona,94,https://thriftshopatlas.com/arizona/tucson/,https://thriftshopatlas.com/stats/
+10,Portland,OR,Oregon,86,https://thriftshopatlas.com/oregon/portland/,https://thriftshopatlas.com/stats/
+11,San Diego,CA,California,84,https://thriftshopatlas.com/california/san-diego/,https://thriftshopatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,83,https://thriftshopatlas.com/pennsylvania/philadelphia/,https://thriftshopatlas.com/stats/
+13,Dallas,TX,Texas,78,https://thriftshopatlas.com/texas/dallas/,https://thriftshopatlas.com/stats/
+14,Austin,TX,Texas,77,https://thriftshopatlas.com/texas/austin/,https://thriftshopatlas.com/stats/
+15,Charlotte,NC,North Carolina,76,https://thriftshopatlas.com/north-carolina/charlotte/,https://thriftshopatlas.com/stats/
+16,Indianapolis,IN,Indiana,74,https://thriftshopatlas.com/indiana/indianapolis/,https://thriftshopatlas.com/stats/
+17,Miami,FL,Florida,74,https://thriftshopatlas.com/florida/miami/,https://thriftshopatlas.com/stats/
+18,Omaha,NE,Nebraska,72,https://thriftshopatlas.com/nebraska/omaha/,https://thriftshopatlas.com/stats/
+19,Cincinnati,OH,Ohio,71,https://thriftshopatlas.com/ohio/cincinnati/,https://thriftshopatlas.com/stats/
+20,Louisville,KY,Kentucky,70,https://thriftshopatlas.com/kentucky/louisville/,https://thriftshopatlas.com/stats/
+21,Mesa,AZ,Arizona,66,https://thriftshopatlas.com/arizona/mesa/,https://thriftshopatlas.com/stats/
+22,Columbus,OH,Ohio,65,https://thriftshopatlas.com/ohio/columbus/,https://thriftshopatlas.com/stats/
+23,Albuquerque,NM,New Mexico,63,https://thriftshopatlas.com/new-mexico/albuquerque/,https://thriftshopatlas.com/stats/
+24,Oklahoma City,OK,Oklahoma,63,https://thriftshopatlas.com/oklahoma/oklahoma-city/,https://thriftshopatlas.com/stats/
+25,Sacramento,CA,California,63,https://thriftshopatlas.com/california/sacramento/,https://thriftshopatlas.com/stats/
+26,Brooklyn,NY,New York,61,https://thriftshopatlas.com/new-york/brooklyn/,https://thriftshopatlas.com/stats/
+27,Knoxville,TN,Tennessee,61,https://thriftshopatlas.com/tennessee/knoxville/,https://thriftshopatlas.com/stats/
+28,Ocala,FL,Florida,59,https://thriftshopatlas.com/florida/ocala/,https://thriftshopatlas.com/stats/
+29,Fort Worth,TX,Texas,58,https://thriftshopatlas.com/texas/fort-worth/,https://thriftshopatlas.com/stats/
+30,Orlando,FL,Florida,58,https://thriftshopatlas.com/florida/orlando/,https://thriftshopatlas.com/stats/
+31,Seattle,WA,Washington,58,https://thriftshopatlas.com/washington/seattle/,https://thriftshopatlas.com/stats/
+32,Pittsburgh,PA,Pennsylvania,57,https://thriftshopatlas.com/pennsylvania/pittsburgh/,https://thriftshopatlas.com/stats/
+33,Tampa,FL,Florida,57,https://thriftshopatlas.com/florida/tampa/,https://thriftshopatlas.com/stats/
+34,Atlanta,GA,Georgia,56,https://thriftshopatlas.com/georgia/atlanta/,https://thriftshopatlas.com/stats/
+35,Colorado Springs,CO,Colorado,53,https://thriftshopatlas.com/colorado/colorado-springs/,https://thriftshopatlas.com/stats/
+36,Kansas City,MO,Missouri,53,https://thriftshopatlas.com/missouri/kansas-city/,https://thriftshopatlas.com/stats/
+37,Richmond,VA,Virginia,53,https://thriftshopatlas.com/virginia/richmond/,https://thriftshopatlas.com/stats/
+38,Fort Myers,FL,Florida,52,https://thriftshopatlas.com/florida/fort-myers/,https://thriftshopatlas.com/stats/
+39,Sarasota,FL,Florida,52,https://thriftshopatlas.com/florida/sarasota/,https://thriftshopatlas.com/stats/
+40,Tulsa,OK,Oklahoma,52,https://thriftshopatlas.com/oklahoma/tulsa/,https://thriftshopatlas.com/stats/
+41,Wichita,KS,Kansas,52,https://thriftshopatlas.com/kansas/wichita/,https://thriftshopatlas.com/stats/
+42,Fresno,CA,California,51,https://thriftshopatlas.com/california/fresno/,https://thriftshopatlas.com/stats/
+43,Raleigh,NC,North Carolina,51,https://thriftshopatlas.com/north-carolina/raleigh/,https://thriftshopatlas.com/stats/
+44,Boise,ID,Idaho,50,https://thriftshopatlas.com/idaho/boise/,https://thriftshopatlas.com/stats/
+45,El Paso,TX,Texas,49,https://thriftshopatlas.com/texas/el-paso/,https://thriftshopatlas.com/stats/
+46,Tallahassee,FL,Florida,49,https://thriftshopatlas.com/florida/tallahassee/,https://thriftshopatlas.com/stats/
+47,Memphis,TN,Tennessee,47,https://thriftshopatlas.com/tennessee/memphis/,https://thriftshopatlas.com/stats/
+48,Naples,FL,Florida,47,https://thriftshopatlas.com/florida/naples/,https://thriftshopatlas.com/stats/
+49,Denver,CO,Colorado,46,https://thriftshopatlas.com/colorado/denver/,https://thriftshopatlas.com/stats/
+50,Huntsville,AL,Alabama,46,https://thriftshopatlas.com/alabama/huntsville/,https://thriftshopatlas.com/stats/
+51,Nashville,TN,Tennessee,46,https://thriftshopatlas.com/tennessee/nashville/,https://thriftshopatlas.com/stats/
+52,San Francisco,CA,California,46,https://thriftshopatlas.com/california/san-francisco/,https://thriftshopatlas.com/stats/
+53,St Petersburg,FL,Florida,46,https://thriftshopatlas.com/florida/st-petersburg/,https://thriftshopatlas.com/stats/
+54,Virginia Beach,VA,Virginia,46,https://thriftshopatlas.com/virginia/virginia-beach/,https://thriftshopatlas.com/stats/
+55,Chattanooga,TN,Tennessee,45,https://thriftshopatlas.com/tennessee/chattanooga/,https://thriftshopatlas.com/stats/
+56,Baltimore,MD,Maryland,44,https://thriftshopatlas.com/maryland/baltimore/,https://thriftshopatlas.com/stats/
+57,Corpus Christi,TX,Texas,44,https://thriftshopatlas.com/texas/corpus-christi/,https://thriftshopatlas.com/stats/
+58,Bakersfield,CA,California,43,https://thriftshopatlas.com/california/bakersfield/,https://thriftshopatlas.com/stats/
+59,Baton Rouge,LA,Louisiana,43,https://thriftshopatlas.com/louisiana/baton-rouge/,https://thriftshopatlas.com/stats/
+60,Greenville,SC,South Carolina,42,https://thriftshopatlas.com/south-carolina/greenville/,https://thriftshopatlas.com/stats/
+61,New Orleans,LA,Louisiana,42,https://thriftshopatlas.com/louisiana/new-orleans/,https://thriftshopatlas.com/stats/
+62,Reno,NV,Nevada,42,https://thriftshopatlas.com/nevada/reno/,https://thriftshopatlas.com/stats/
+63,Wilmington,NC,North Carolina,42,https://thriftshopatlas.com/north-carolina/wilmington/,https://thriftshopatlas.com/stats/
+64,Asheville,NC,North Carolina,41,https://thriftshopatlas.com/north-carolina/asheville/,https://thriftshopatlas.com/stats/
+65,Greensboro,NC,North Carolina,41,https://thriftshopatlas.com/north-carolina/greensboro/,https://thriftshopatlas.com/stats/
+66,Lubbock,TX,Texas,41,https://thriftshopatlas.com/texas/lubbock/,https://thriftshopatlas.com/stats/
+67,Fredericksburg,VA,Virginia,40,https://thriftshopatlas.com/virginia/fredericksburg/,https://thriftshopatlas.com/stats/
+68,Madison,WI,Wisconsin,40,https://thriftshopatlas.com/wisconsin/madison/,https://thriftshopatlas.com/stats/
+69,Minneapolis,MN,Minnesota,40,https://thriftshopatlas.com/minnesota/minneapolis/,https://thriftshopatlas.com/stats/
+70,Fort Wayne,IN,Indiana,39,https://thriftshopatlas.com/indiana/fort-wayne/,https://thriftshopatlas.com/stats/
+71,Mobile,AL,Alabama,39,https://thriftshopatlas.com/alabama/mobile/,https://thriftshopatlas.com/stats/
+72,Spokane,WA,Washington,39,https://thriftshopatlas.com/washington/spokane/,https://thriftshopatlas.com/stats/
+73,Springfield,MO,Missouri,39,https://thriftshopatlas.com/missouri/springfield/,https://thriftshopatlas.com/stats/
+74,Fayetteville,NC,North Carolina,38,https://thriftshopatlas.com/north-carolina/fayetteville/,https://thriftshopatlas.com/stats/
+75,Fort Smith,AR,Arkansas,38,https://thriftshopatlas.com/arkansas/fort-smith/,https://thriftshopatlas.com/stats/
+76,McAllen,TX,Texas,38,https://thriftshopatlas.com/texas/mcallen/,https://thriftshopatlas.com/stats/
+77,Des Moines,IA,Iowa,37,https://thriftshopatlas.com/iowa/des-moines/,https://thriftshopatlas.com/stats/
+78,Evansville,IN,Indiana,37,https://thriftshopatlas.com/indiana/evansville/,https://thriftshopatlas.com/stats/
+79,Grand Rapids,MI,Michigan,37,https://thriftshopatlas.com/michigan/grand-rapids/,https://thriftshopatlas.com/stats/
+80,Vero Beach,FL,Florida,37,https://thriftshopatlas.com/florida/vero-beach/,https://thriftshopatlas.com/stats/
+81,Winston-Salem,NC,North Carolina,37,https://thriftshopatlas.com/north-carolina/winston-salem/,https://thriftshopatlas.com/stats/
+82,Cleveland,OH,Ohio,36,https://thriftshopatlas.com/ohio/cleveland/,https://thriftshopatlas.com/stats/
+83,Pensacola,FL,Florida,36,https://thriftshopatlas.com/florida/pensacola/,https://thriftshopatlas.com/stats/
+84,Bradenton,FL,Florida,35,https://thriftshopatlas.com/florida/bradenton/,https://thriftshopatlas.com/stats/
+85,Buffalo,NY,New York,35,https://thriftshopatlas.com/new-york/buffalo/,https://thriftshopatlas.com/stats/
+86,Honolulu,HI,Hawaii,35,https://thriftshopatlas.com/hawaii/honolulu/,https://thriftshopatlas.com/stats/
+87,San Jose,CA,California,35,https://thriftshopatlas.com/california/san-jose/,https://thriftshopatlas.com/stats/
+88,Arlington,TX,Texas,34,https://thriftshopatlas.com/texas/arlington/,https://thriftshopatlas.com/stats/
+89,Dayton,OH,Ohio,34,https://thriftshopatlas.com/ohio/dayton/,https://thriftshopatlas.com/stats/
+90,Rochester,NY,New York,34,https://thriftshopatlas.com/new-york/rochester/,https://thriftshopatlas.com/stats/
+91,St Louis,MO,Missouri,34,https://thriftshopatlas.com/missouri/st-louis/,https://thriftshopatlas.com/stats/
+92,Tacoma,WA,Washington,34,https://thriftshopatlas.com/washington/tacoma/,https://thriftshopatlas.com/stats/
+93,Durham,NC,North Carolina,33,https://thriftshopatlas.com/north-carolina/durham/,https://thriftshopatlas.com/stats/
+94,Melbourne,FL,Florida,33,https://thriftshopatlas.com/florida/melbourne/,https://thriftshopatlas.com/stats/
+95,Vancouver,WA,Washington,33,https://thriftshopatlas.com/washington/vancouver/,https://thriftshopatlas.com/stats/
+96,Birmingham,AL,Alabama,32,https://thriftshopatlas.com/alabama/birmingham/,https://thriftshopatlas.com/stats/
+97,Columbia,SC,South Carolina,32,https://thriftshopatlas.com/south-carolina/columbia/,https://thriftshopatlas.com/stats/
+98,Columbus,GA,Georgia,32,https://thriftshopatlas.com/georgia/columbus/,https://thriftshopatlas.com/stats/
+99,Marietta,GA,Georgia,32,https://thriftshopatlas.com/georgia/marietta/,https://thriftshopatlas.com/stats/
+100,Milwaukee,WI,Wisconsin,32,https://thriftshopatlas.com/wisconsin/milwaukee/,https://thriftshopatlas.com/stats/
+101,Savannah,GA,Georgia,32,https://thriftshopatlas.com/georgia/savannah/,https://thriftshopatlas.com/stats/
+102,Bowling Green,KY,Kentucky,31,https://thriftshopatlas.com/kentucky/bowling-green/,https://thriftshopatlas.com/stats/
+103,Johnson City,TN,Tennessee,31,https://thriftshopatlas.com/tennessee/johnson-city/,https://thriftshopatlas.com/stats/
+104,Plano,TX,Texas,31,https://thriftshopatlas.com/texas/plano/,https://thriftshopatlas.com/stats/
+105,York,PA,Pennsylvania,31,https://thriftshopatlas.com/pennsylvania/york/,https://thriftshopatlas.com/stats/
+106,Anchorage,AK,Alaska,30,https://thriftshopatlas.com/alaska/anchorage/,https://thriftshopatlas.com/stats/
+107,Eugene,OR,Oregon,30,https://thriftshopatlas.com/oregon/eugene/,https://thriftshopatlas.com/stats/
+108,Scottsdale,AZ,Arizona,30,https://thriftshopatlas.com/arizona/scottsdale/,https://thriftshopatlas.com/stats/
+109,Augusta,GA,Georgia,29,https://thriftshopatlas.com/georgia/augusta/,https://thriftshopatlas.com/stats/
+110,Long Beach,CA,California,29,https://thriftshopatlas.com/california/long-beach/,https://thriftshopatlas.com/stats/
+111,Rockford,IL,Illinois,29,https://thriftshopatlas.com/illinois/rockford/,https://thriftshopatlas.com/stats/
+112,Salt Lake City,UT,Utah,29,https://thriftshopatlas.com/utah/salt-lake-city/,https://thriftshopatlas.com/stats/
+113,Tyler,TX,Texas,29,https://thriftshopatlas.com/texas/tyler/,https://thriftshopatlas.com/stats/
+114,Canton,OH,Ohio,28,https://thriftshopatlas.com/ohio/canton/,https://thriftshopatlas.com/stats/
+115,Chesapeake,VA,Virginia,28,https://thriftshopatlas.com/virginia/chesapeake/,https://thriftshopatlas.com/stats/
+116,Clearwater,FL,Florida,28,https://thriftshopatlas.com/florida/clearwater/,https://thriftshopatlas.com/stats/
+117,Muskegon,MI,Michigan,28,https://thriftshopatlas.com/michigan/muskegon/,https://thriftshopatlas.com/stats/
+118,Newport News,VA,Virginia,28,https://thriftshopatlas.com/virginia/newport-news/,https://thriftshopatlas.com/stats/
+119,Santa Rosa,CA,California,28,https://thriftshopatlas.com/california/santa-rosa/,https://thriftshopatlas.com/stats/
+120,Toledo,OH,Ohio,28,https://thriftshopatlas.com/ohio/toledo/,https://thriftshopatlas.com/stats/
+121,Akron,OH,Ohio,27,https://thriftshopatlas.com/ohio/akron/,https://thriftshopatlas.com/stats/
+122,Burlington,NC,North Carolina,27,https://thriftshopatlas.com/north-carolina/burlington/,https://thriftshopatlas.com/stats/
+123,Lakeland,FL,Florida,27,https://thriftshopatlas.com/florida/lakeland/,https://thriftshopatlas.com/stats/
+124,Lincoln,NE,Nebraska,27,https://thriftshopatlas.com/nebraska/lincoln/,https://thriftshopatlas.com/stats/
+125,Myrtle Beach,SC,South Carolina,27,https://thriftshopatlas.com/south-carolina/myrtle-beach/,https://thriftshopatlas.com/stats/
+126,West Palm Beach,FL,Florida,27,https://thriftshopatlas.com/florida/west-palm-beach/,https://thriftshopatlas.com/stats/
+127,Bellingham,WA,Washington,26,https://thriftshopatlas.com/washington/bellingham/,https://thriftshopatlas.com/stats/
+128,Erie,PA,Pennsylvania,26,https://thriftshopatlas.com/pennsylvania/erie/,https://thriftshopatlas.com/stats/
+129,Fargo,ND,North Dakota,26,https://thriftshopatlas.com/north-dakota/fargo/,https://thriftshopatlas.com/stats/
+130,Chico,CA,California,25,https://thriftshopatlas.com/california/chico/,https://thriftshopatlas.com/stats/
+131,Glendale,AZ,Arizona,25,https://thriftshopatlas.com/arizona/glendale/,https://thriftshopatlas.com/stats/
+132,Lancaster,PA,Pennsylvania,25,https://thriftshopatlas.com/pennsylvania/lancaster/,https://thriftshopatlas.com/stats/
+133,Little Rock,AR,Arkansas,25,https://thriftshopatlas.com/arkansas/little-rock/,https://thriftshopatlas.com/stats/
+134,Rochester,MN,Minnesota,25,https://thriftshopatlas.com/minnesota/rochester/,https://thriftshopatlas.com/stats/
+135,Amarillo,TX,Texas,24,https://thriftshopatlas.com/texas/amarillo/,https://thriftshopatlas.com/stats/
+136,Anderson,SC,South Carolina,24,https://thriftshopatlas.com/south-carolina/anderson/,https://thriftshopatlas.com/stats/
+137,Ann Arbor,MI,Michigan,24,https://thriftshopatlas.com/michigan/ann-arbor/,https://thriftshopatlas.com/stats/
+138,Charleston,SC,South Carolina,24,https://thriftshopatlas.com/south-carolina/charleston/,https://thriftshopatlas.com/stats/
+139,Dothan,AL,Alabama,24,https://thriftshopatlas.com/alabama/dothan/,https://thriftshopatlas.com/stats/
+140,Edmond,OK,Oklahoma,24,https://thriftshopatlas.com/oklahoma/edmond/,https://thriftshopatlas.com/stats/
+141,Lexington,KY,Kentucky,24,https://thriftshopatlas.com/kentucky/lexington/,https://thriftshopatlas.com/stats/
+142,Longview,TX,Texas,24,https://thriftshopatlas.com/texas/longview/,https://thriftshopatlas.com/stats/
+143,Rock Hill,SC,South Carolina,24,https://thriftshopatlas.com/south-carolina/rock-hill/,https://thriftshopatlas.com/stats/
+144,Spartanburg,SC,South Carolina,24,https://thriftshopatlas.com/south-carolina/spartanburg/,https://thriftshopatlas.com/stats/
+145,Cedar Rapids,IA,Iowa,23,https://thriftshopatlas.com/iowa/cedar-rapids/,https://thriftshopatlas.com/stats/
+146,Cumming,GA,Georgia,23,https://thriftshopatlas.com/georgia/cumming/,https://thriftshopatlas.com/stats/
+147,Everett,WA,Washington,23,https://thriftshopatlas.com/washington/everett/,https://thriftshopatlas.com/stats/
+148,Gulfport,MS,Mississippi,23,https://thriftshopatlas.com/mississippi/gulfport/,https://thriftshopatlas.com/stats/
+149,Kingsport,TN,Tennessee,23,https://thriftshopatlas.com/tennessee/kingsport/,https://thriftshopatlas.com/stats/
+150,Lansing,MI,Michigan,23,https://thriftshopatlas.com/michigan/lansing/,https://thriftshopatlas.com/stats/
+151,Las Cruces,NM,New Mexico,23,https://thriftshopatlas.com/new-mexico/las-cruces/,https://thriftshopatlas.com/stats/
+152,Littleton,CO,Colorado,23,https://thriftshopatlas.com/colorado/littleton/,https://thriftshopatlas.com/stats/
+153,Modesto,CA,California,23,https://thriftshopatlas.com/california/modesto/,https://thriftshopatlas.com/stats/
+154,Pasadena,CA,California,23,https://thriftshopatlas.com/california/pasadena/,https://thriftshopatlas.com/stats/
+155,Roanoke,VA,Virginia,23,https://thriftshopatlas.com/virginia/roanoke/,https://thriftshopatlas.com/stats/
+156,Stuart,FL,Florida,23,https://thriftshopatlas.com/florida/stuart/,https://thriftshopatlas.com/stats/
+157,Tempe,AZ,Arizona,23,https://thriftshopatlas.com/arizona/tempe/,https://thriftshopatlas.com/stats/
+158,Abilene,TX,Texas,22,https://thriftshopatlas.com/texas/abilene/,https://thriftshopatlas.com/stats/
+159,Aurora,CO,Colorado,22,https://thriftshopatlas.com/colorado/aurora/,https://thriftshopatlas.com/stats/
+160,Bonita Springs,FL,Florida,22,https://thriftshopatlas.com/florida/bonita-springs/,https://thriftshopatlas.com/stats/
+161,Conroe,TX,Texas,22,https://thriftshopatlas.com/texas/conroe/,https://thriftshopatlas.com/stats/
+162,Lafayette,LA,Louisiana,22,https://thriftshopatlas.com/louisiana/lafayette/,https://thriftshopatlas.com/stats/
+163,Newnan,GA,Georgia,22,https://thriftshopatlas.com/georgia/newnan/,https://thriftshopatlas.com/stats/
+164,Roseville,CA,California,22,https://thriftshopatlas.com/california/roseville/,https://thriftshopatlas.com/stats/
+165,Salem,OR,Oregon,22,https://thriftshopatlas.com/oregon/salem/,https://thriftshopatlas.com/stats/
+166,Shreveport,LA,Louisiana,22,https://thriftshopatlas.com/louisiana/shreveport/,https://thriftshopatlas.com/stats/
+167,Athens,GA,Georgia,21,https://thriftshopatlas.com/georgia/athens/,https://thriftshopatlas.com/stats/
+168,Beaumont,TX,Texas,21,https://thriftshopatlas.com/texas/beaumont/,https://thriftshopatlas.com/stats/
+169,Cape Coral,FL,Florida,21,https://thriftshopatlas.com/florida/cape-coral/,https://thriftshopatlas.com/stats/
+170,Chandler,AZ,Arizona,21,https://thriftshopatlas.com/arizona/chandler/,https://thriftshopatlas.com/stats/
+171,Denton,TX,Texas,21,https://thriftshopatlas.com/texas/denton/,https://thriftshopatlas.com/stats/
+172,Elkhart,IN,Indiana,21,https://thriftshopatlas.com/indiana/elkhart/,https://thriftshopatlas.com/stats/
+173,Flagstaff,AZ,Arizona,21,https://thriftshopatlas.com/arizona/flagstaff/,https://thriftshopatlas.com/stats/
+174,Gainesville,FL,Florida,21,https://thriftshopatlas.com/florida/gainesville/,https://thriftshopatlas.com/stats/
+175,Garland,TX,Texas,21,https://thriftshopatlas.com/texas/garland/,https://thriftshopatlas.com/stats/
+176,Green Bay,WI,Wisconsin,21,https://thriftshopatlas.com/wisconsin/green-bay/,https://thriftshopatlas.com/stats/
+177,Henrico,VA,Virginia,21,https://thriftshopatlas.com/virginia/henrico/,https://thriftshopatlas.com/stats/
+178,Hickory,NC,North Carolina,21,https://thriftshopatlas.com/north-carolina/hickory/,https://thriftshopatlas.com/stats/
+179,Holland,MI,Michigan,21,https://thriftshopatlas.com/michigan/holland/,https://thriftshopatlas.com/stats/
+180,Jackson,TN,Tennessee,21,https://thriftshopatlas.com/tennessee/jackson/,https://thriftshopatlas.com/stats/
+181,Jacksonville,NC,North Carolina,21,https://thriftshopatlas.com/north-carolina/jacksonville/,https://thriftshopatlas.com/stats/
+182,Medford,OR,Oregon,21,https://thriftshopatlas.com/oregon/medford/,https://thriftshopatlas.com/stats/
+183,Mission,TX,Texas,21,https://thriftshopatlas.com/texas/mission/,https://thriftshopatlas.com/stats/
+184,Norman,OK,Oklahoma,21,https://thriftshopatlas.com/oklahoma/norman/,https://thriftshopatlas.com/stats/
+185,Oakland,CA,California,21,https://thriftshopatlas.com/california/oakland/,https://thriftshopatlas.com/stats/
+186,Wichita Falls,TX,Texas,21,https://thriftshopatlas.com/texas/wichita-falls/,https://thriftshopatlas.com/stats/
+187,Alexandria,VA,Virginia,20,https://thriftshopatlas.com/virginia/alexandria/,https://thriftshopatlas.com/stats/
+188,Anaheim,CA,California,20,https://thriftshopatlas.com/california/anaheim/,https://thriftshopatlas.com/stats/
+189,Chambersburg,PA,Pennsylvania,20,https://thriftshopatlas.com/pennsylvania/chambersburg/,https://thriftshopatlas.com/stats/
+190,Clarksville,TN,Tennessee,20,https://thriftshopatlas.com/tennessee/clarksville/,https://thriftshopatlas.com/stats/
+191,Detroit,MI,Michigan,20,https://thriftshopatlas.com/michigan/detroit/,https://thriftshopatlas.com/stats/
+192,Fort Lauderdale,FL,Florida,20,https://thriftshopatlas.com/florida/fort-lauderdale/,https://thriftshopatlas.com/stats/
+193,Harrisonburg,VA,Virginia,20,https://thriftshopatlas.com/virginia/harrisonburg/,https://thriftshopatlas.com/stats/
+194,Henderson,NV,Nevada,20,https://thriftshopatlas.com/nevada/henderson/,https://thriftshopatlas.com/stats/
+195,Houma,LA,Louisiana,20,https://thriftshopatlas.com/louisiana/houma/,https://thriftshopatlas.com/stats/
+196,Katy,TX,Texas,20,https://thriftshopatlas.com/texas/katy/,https://thriftshopatlas.com/stats/
+197,Lafayette,IN,Indiana,20,https://thriftshopatlas.com/indiana/lafayette/,https://thriftshopatlas.com/stats/
+198,Largo,FL,Florida,20,https://thriftshopatlas.com/florida/largo/,https://thriftshopatlas.com/stats/
+199,Macon,GA,Georgia,20,https://thriftshopatlas.com/georgia/macon/,https://thriftshopatlas.com/stats/
+200,Montgomery,AL,Alabama,20,https://thriftshopatlas.com/alabama/montgomery/,https://thriftshopatlas.com/stats/
+201,Port Charlotte,FL,Florida,20,https://thriftshopatlas.com/florida/port-charlotte/,https://thriftshopatlas.com/stats/
+202,Port St Lucie,FL,Florida,20,https://thriftshopatlas.com/florida/port-st-lucie/,https://thriftshopatlas.com/stats/
+203,Redding,CA,California,20,https://thriftshopatlas.com/california/redding/,https://thriftshopatlas.com/stats/
+204,Sioux Falls,SD,South Dakota,20,https://thriftshopatlas.com/south-dakota/sioux-falls/,https://thriftshopatlas.com/stats/
+205,Spokane Valley,WA,Washington,20,https://thriftshopatlas.com/washington/spokane-valley/,https://thriftshopatlas.com/stats/
+206,Topeka,KS,Kansas,20,https://thriftshopatlas.com/kansas/topeka/,https://thriftshopatlas.com/stats/
+207,Venice,FL,Florida,20,https://thriftshopatlas.com/florida/venice/,https://thriftshopatlas.com/stats/
+208,Waco,TX,Texas,20,https://thriftshopatlas.com/texas/waco/,https://thriftshopatlas.com/stats/
+209,Washington,DC,District of Columbia,20,https://thriftshopatlas.com/district-of-columbia/washington/,https://thriftshopatlas.com/stats/
+210,Appleton,WI,Wisconsin,19,https://thriftshopatlas.com/wisconsin/appleton/,https://thriftshopatlas.com/stats/
+211,Billings,MT,Montana,19,https://thriftshopatlas.com/montana/billings/,https://thriftshopatlas.com/stats/
+212,Boca Raton,FL,Florida,19,https://thriftshopatlas.com/florida/boca-raton/,https://thriftshopatlas.com/stats/
+213,Charlottesville,VA,Virginia,19,https://thriftshopatlas.com/virginia/charlottesville/,https://thriftshopatlas.com/stats/
+214,Davenport,IA,Iowa,19,https://thriftshopatlas.com/iowa/davenport/,https://thriftshopatlas.com/stats/
+215,Flint,MI,Michigan,19,https://thriftshopatlas.com/michigan/flint/,https://thriftshopatlas.com/stats/
+216,Hattiesburg,MS,Mississippi,19,https://thriftshopatlas.com/mississippi/hattiesburg/,https://thriftshopatlas.com/stats/
+217,Lynchburg,VA,Virginia,19,https://thriftshopatlas.com/virginia/lynchburg/,https://thriftshopatlas.com/stats/
+218,Panama City,FL,Florida,19,https://thriftshopatlas.com/florida/panama-city/,https://thriftshopatlas.com/stats/
+219,San Luis Obispo,CA,California,19,https://thriftshopatlas.com/california/san-luis-obispo/,https://thriftshopatlas.com/stats/
+220,Santa Fe,NM,New Mexico,19,https://thriftshopatlas.com/new-mexico/santa-fe/,https://thriftshopatlas.com/stats/
+221,St Augustine,FL,Florida,19,https://thriftshopatlas.com/florida/st-augustine/,https://thriftshopatlas.com/stats/
+222,St Paul,MN,Minnesota,19,https://thriftshopatlas.com/minnesota/st-paul/,https://thriftshopatlas.com/stats/
+223,Stockton,CA,California,19,https://thriftshopatlas.com/california/stockton/,https://thriftshopatlas.com/stats/
+224,Ventura,CA,California,19,https://thriftshopatlas.com/california/ventura/,https://thriftshopatlas.com/stats/
+225,Yuma,AZ,Arizona,19,https://thriftshopatlas.com/arizona/yuma/,https://thriftshopatlas.com/stats/
+226,Beaverton,OR,Oregon,18,https://thriftshopatlas.com/oregon/beaverton/,https://thriftshopatlas.com/stats/
+227,Brownsville,TX,Texas,18,https://thriftshopatlas.com/texas/brownsville/,https://thriftshopatlas.com/stats/
+228,Bryan,TX,Texas,18,https://thriftshopatlas.com/texas/bryan/,https://thriftshopatlas.com/stats/
+229,Costa Mesa,CA,California,18,https://thriftshopatlas.com/california/costa-mesa/,https://thriftshopatlas.com/stats/
+230,Decatur,AL,Alabama,18,https://thriftshopatlas.com/alabama/decatur/,https://thriftshopatlas.com/stats/
+231,Fayetteville,AR,Arkansas,18,https://thriftshopatlas.com/arkansas/fayetteville/,https://thriftshopatlas.com/stats/
+232,Florence,SC,South Carolina,18,https://thriftshopatlas.com/south-carolina/florence/,https://thriftshopatlas.com/stats/
+233,Hialeah,FL,Florida,18,https://thriftshopatlas.com/florida/hialeah/,https://thriftshopatlas.com/stats/
+234,Kennewick,WA,Washington,18,https://thriftshopatlas.com/washington/kennewick/,https://thriftshopatlas.com/stats/
+235,Laredo,TX,Texas,18,https://thriftshopatlas.com/texas/laredo/,https://thriftshopatlas.com/stats/
+236,Nampa,ID,Idaho,18,https://thriftshopatlas.com/idaho/nampa/,https://thriftshopatlas.com/stats/
+237,Norfolk,VA,Virginia,18,https://thriftshopatlas.com/virginia/norfolk/,https://thriftshopatlas.com/stats/
+238,Owensboro,KY,Kentucky,18,https://thriftshopatlas.com/kentucky/owensboro/,https://thriftshopatlas.com/stats/
+239,Roswell,GA,Georgia,18,https://thriftshopatlas.com/georgia/roswell/,https://thriftshopatlas.com/stats/
+240,Saginaw,MI,Michigan,18,https://thriftshopatlas.com/michigan/saginaw/,https://thriftshopatlas.com/stats/
+241,Valdosta,GA,Georgia,18,https://thriftshopatlas.com/georgia/valdosta/,https://thriftshopatlas.com/stats/
+242,Battle Creek,MI,Michigan,17,https://thriftshopatlas.com/michigan/battle-creek/,https://thriftshopatlas.com/stats/
+243,Bronx,NY,New York,17,https://thriftshopatlas.com/new-york/bronx/,https://thriftshopatlas.com/stats/
+244,Canton,GA,Georgia,17,https://thriftshopatlas.com/georgia/canton/,https://thriftshopatlas.com/stats/
+245,Cary,NC,North Carolina,17,https://thriftshopatlas.com/north-carolina/cary/,https://thriftshopatlas.com/stats/
+246,Casper,WY,Wyoming,17,https://thriftshopatlas.com/wyoming/casper/,https://thriftshopatlas.com/stats/
+247,Cleveland,TN,Tennessee,17,https://thriftshopatlas.com/tennessee/cleveland/,https://thriftshopatlas.com/stats/
+248,Decatur,IL,Illinois,17,https://thriftshopatlas.com/illinois/decatur/,https://thriftshopatlas.com/stats/
+249,Fort Collins,CO,Colorado,17,https://thriftshopatlas.com/colorado/fort-collins/,https://thriftshopatlas.com/stats/
+250,Fort Pierce,FL,Florida,17,https://thriftshopatlas.com/florida/fort-pierce/,https://thriftshopatlas.com/stats/

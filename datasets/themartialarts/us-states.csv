@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,5488,39431263,13.92,72.8,18.5,https://themartialartsatlas.com/stats/
+TX,Texas,3687,31290831,11.78,67.8,16.8,https://themartialartsatlas.com/stats/
+FL,Florida,3054,23372215,13.07,68.7,16.4,https://themartialartsatlas.com/stats/
+NY,New York,2597,19867248,13.07,73.4,17.0,https://themartialartsatlas.com/stats/
+PA,Pennsylvania,1526,13078751,11.67,71.2,15.2,https://themartialartsatlas.com/stats/
+NJ,New Jersey,1513,9500851,15.92,75.0,17.4,https://themartialartsatlas.com/stats/
+IL,Illinois,1483,12710158,11.67,71.8,17.4,https://themartialartsatlas.com/stats/
+NC,North Carolina,1223,11046024,11.07,66.3,16.0,https://themartialartsatlas.com/stats/
+GA,Georgia,1112,11180878,9.95,69.3,16.5,https://themartialartsatlas.com/stats/
+OH,Ohio,1091,11883304,9.18,67.5,17.6,https://themartialartsatlas.com/stats/
+MA,Massachusetts,1087,7136171,15.23,74.3,16.7,https://themartialartsatlas.com/stats/
+VA,Virginia,1057,8811195,12.0,75.8,15.9,https://themartialartsatlas.com/stats/
+MI,Michigan,941,10140459,9.28,70.8,16.9,https://themartialartsatlas.com/stats/
+WA,Washington,937,7958180,11.77,73.9,15.9,https://themartialartsatlas.com/stats/
+CO,Colorado,909,5957493,15.26,75.0,16.0,https://themartialartsatlas.com/stats/
+AZ,Arizona,872,7582384,11.5,70.9,17.3,https://themartialartsatlas.com/stats/
+MD,Maryland,744,6263220,11.88,73.3,16.0,https://themartialartsatlas.com/stats/
+TN,Tennessee,701,7227750,9.7,66.6,16.7,https://themartialartsatlas.com/stats/
+MO,Missouri,663,6245466,10.62,66.7,15.1,https://themartialartsatlas.com/stats/
+WI,Wisconsin,633,5960975,10.62,71.6,18.0,https://themartialartsatlas.com/stats/
+CT,Connecticut,606,3675069,16.49,72.1,17.0,https://themartialartsatlas.com/stats/
+IN,Indiana,596,6924275,8.61,66.1,15.6,https://themartialartsatlas.com/stats/
+OR,Oregon,538,4272371,12.59,73.6,18.8,https://themartialartsatlas.com/stats/
+SC,South Carolina,538,5478831,9.82,65.8,14.9,https://themartialartsatlas.com/stats/
+MN,Minnesota,530,5793151,9.15,74.3,15.1,https://themartialartsatlas.com/stats/
+OK,Oklahoma,453,4095393,11.06,59.6,12.4,https://themartialartsatlas.com/stats/
+LA,Louisiana,451,4597740,9.81,62.5,12.9,https://themartialartsatlas.com/stats/
+NV,Nevada,422,3267467,12.92,69.4,14.5,https://themartialartsatlas.com/stats/
+UT,Utah,401,3503613,11.45,77.1,11.2,https://themartialartsatlas.com/stats/
+AL,Alabama,400,5157699,7.76,62.0,16.8,https://themartialartsatlas.com/stats/
+KY,Kentucky,381,4588372,8.3,60.6,14.4,https://themartialartsatlas.com/stats/
+AR,Arkansas,305,3088354,9.88,54.1,13.4,https://themartialartsatlas.com/stats/
+KS,Kansas,304,2970606,10.23,66.1,11.8,https://themartialartsatlas.com/stats/
+IA,Iowa,289,3241488,8.92,61.2,15.9,https://themartialartsatlas.com/stats/
+NH,New Hampshire,255,1409032,18.1,76.5,18.0,https://themartialartsatlas.com/stats/
+NM,New Mexico,254,2130256,11.92,62.2,14.6,https://themartialartsatlas.com/stats/
+HI,Hawaii,232,1446146,16.04,65.5,16.4,https://themartialartsatlas.com/stats/
+MS,Mississippi,232,2943045,7.88,56.5,12.9,https://themartialartsatlas.com/stats/
+ID,Idaho,229,2001619,11.44,72.9,24.5,https://themartialartsatlas.com/stats/
+RI,Rhode Island,190,1112308,17.08,73.2,13.7,https://themartialartsatlas.com/stats/
+NE,Nebraska,179,2005465,8.93,71.5,14.5,https://themartialartsatlas.com/stats/
+ME,Maine,160,1405012,11.39,56.9,13.1,https://themartialartsatlas.com/stats/
+WV,West Virginia,158,1769979,8.93,53.2,9.5,https://themartialartsatlas.com/stats/
+MT,Montana,134,1137233,11.78,67.2,18.7,https://themartialartsatlas.com/stats/
+DE,Delaware,111,1051917,10.55,74.8,9.9,https://themartialartsatlas.com/stats/
+AK,Alaska,101,740133,13.65,74.3,11.9,https://themartialartsatlas.com/stats/
+VT,Vermont,84,648493,12.95,67.9,11.9,https://themartialartsatlas.com/stats/
+ND,North Dakota,65,796568,8.16,72.3,12.3,https://themartialartsatlas.com/stats/
+SD,South Dakota,64,924669,6.92,59.4,21.9,https://themartialartsatlas.com/stats/
+WY,Wyoming,64,587618,10.89,56.2,14.1,https://themartialartsatlas.com/stats/
+DC,District of Columbia,52,702250,7.4,78.8,17.3,https://themartialartsatlas.com/stats/

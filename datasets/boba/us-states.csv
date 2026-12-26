@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1995,39431263,5.06,67.6,7.4,https://bobaatlas.com/stats/
+TX,Texas,816,31290831,2.61,65.0,9.3,https://bobaatlas.com/stats/
+NY,New York,497,19867248,2.5,69.0,10.3,https://bobaatlas.com/stats/
+FL,Florida,311,23372215,1.33,51.4,13.2,https://bobaatlas.com/stats/
+WA,Washington,266,7958180,3.34,63.5,9.8,https://bobaatlas.com/stats/
+IL,Illinois,199,12710158,1.57,66.3,13.6,https://bobaatlas.com/stats/
+GA,Georgia,166,11180878,1.48,63.9,6.6,https://bobaatlas.com/stats/
+NJ,New Jersey,163,9500851,1.72,69.9,10.4,https://bobaatlas.com/stats/
+OR,Oregon,157,4272371,3.67,59.2,12.1,https://bobaatlas.com/stats/
+MA,Massachusetts,156,7136171,2.19,62.8,12.2,https://bobaatlas.com/stats/
+AZ,Arizona,140,7582384,1.85,64.3,12.9,https://bobaatlas.com/stats/
+PA,Pennsylvania,140,13078751,1.07,66.4,16.4,https://bobaatlas.com/stats/
+VA,Virginia,140,8811195,1.59,71.4,7.9,https://bobaatlas.com/stats/
+NV,Nevada,125,3267467,3.83,68.0,6.4,https://bobaatlas.com/stats/
+OH,Ohio,124,11883304,1.04,63.7,13.7,https://bobaatlas.com/stats/
+NC,North Carolina,123,11046024,1.11,65.9,20.3,https://bobaatlas.com/stats/
+MI,Michigan,112,10140459,1.1,59.8,12.5,https://bobaatlas.com/stats/
+CO,Colorado,106,5957493,1.78,73.6,16.0,https://bobaatlas.com/stats/
+HI,Hawaii,104,1446146,7.19,44.2,6.7,https://bobaatlas.com/stats/
+MD,Maryland,92,6263220,1.47,73.9,12.0,https://bobaatlas.com/stats/
+MN,Minnesota,82,5793151,1.42,65.9,4.9,https://bobaatlas.com/stats/
+TN,Tennessee,66,7227750,0.91,59.1,12.1,https://bobaatlas.com/stats/
+IN,Indiana,63,6924275,0.91,61.9,12.7,https://bobaatlas.com/stats/
+MO,Missouri,60,6245466,0.96,65.0,25.0,https://bobaatlas.com/stats/
+UT,Utah,55,3503613,1.57,58.2,5.5,https://bobaatlas.com/stats/
+LA,Louisiana,54,4597740,1.17,51.9,11.1,https://bobaatlas.com/stats/
+NM,New Mexico,52,2130256,2.44,63.5,11.5,https://bobaatlas.com/stats/
+OK,Oklahoma,51,4095393,1.25,56.9,5.9,https://bobaatlas.com/stats/
+KS,Kansas,44,2970606,1.48,43.2,13.6,https://bobaatlas.com/stats/
+WI,Wisconsin,43,5960975,0.72,60.5,14.0,https://bobaatlas.com/stats/
+AR,Arkansas,39,3088354,1.26,30.8,7.7,https://bobaatlas.com/stats/
+SC,South Carolina,39,5478831,0.71,61.5,12.8,https://bobaatlas.com/stats/
+CT,Connecticut,38,3675069,1.03,60.5,10.5,https://bobaatlas.com/stats/
+AL,Alabama,28,5157699,0.54,53.6,14.3,https://bobaatlas.com/stats/
+IA,Iowa,28,3241488,0.86,46.4,14.3,https://bobaatlas.com/stats/
+KY,Kentucky,27,4588372,0.59,51.9,22.2,https://bobaatlas.com/stats/
+MS,Mississippi,24,2943045,0.82,37.5,12.5,https://bobaatlas.com/stats/
+ID,Idaho,20,2001619,1.0,50.0,30.0,https://bobaatlas.com/stats/
+NE,Nebraska,20,2005465,1.0,65.0,35.0,https://bobaatlas.com/stats/
+DC,District of Columbia,15,702250,2.14,60.0,20.0,https://bobaatlas.com/stats/
+RI,Rhode Island,14,1112308,1.26,57.1,7.1,https://bobaatlas.com/stats/
+DE,Delaware,10,1051917,0.95,70.0,10.0,https://bobaatlas.com/stats/
+NH,New Hampshire,10,1409032,0.71,70.0,40.0,https://bobaatlas.com/stats/
+SD,South Dakota,10,924669,1.08,50.0,10.0,https://bobaatlas.com/stats/
+MT,Montana,9,1137233,0.79,77.8,11.1,https://bobaatlas.com/stats/
+ME,Maine,8,1405012,0.57,50.0,25.0,https://bobaatlas.com/stats/
+WY,Wyoming,8,587618,1.36,50.0,0.0,https://bobaatlas.com/stats/
+WV,West Virginia,7,1769979,0.4,71.4,0.0,https://bobaatlas.com/stats/
+AK,Alaska,6,740133,0.81,50.0,33.3,https://bobaatlas.com/stats/
+ND,North Dakota,5,796568,0.63,80.0,0.0,https://bobaatlas.com/stats/
+VT,Vermont,5,648493,0.77,80.0,20.0,https://bobaatlas.com/stats/

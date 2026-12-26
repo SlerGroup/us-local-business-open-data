@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1563,https://coffeeshopatlas.com/new-york/new-york/,https://coffeeshopatlas.com/stats/
+2,Los Angeles,CA,California,850,https://coffeeshopatlas.com/california/los-angeles/,https://coffeeshopatlas.com/stats/
+3,Chicago,IL,Illinois,772,https://coffeeshopatlas.com/illinois/chicago/,https://coffeeshopatlas.com/stats/
+4,Seattle,WA,Washington,578,https://coffeeshopatlas.com/washington/seattle/,https://coffeeshopatlas.com/stats/
+5,San Diego,CA,California,558,https://coffeeshopatlas.com/california/san-diego/,https://coffeeshopatlas.com/stats/
+6,Portland,OR,Oregon,545,https://coffeeshopatlas.com/oregon/portland/,https://coffeeshopatlas.com/stats/
+7,Houston,TX,Texas,539,https://coffeeshopatlas.com/texas/houston/,https://coffeeshopatlas.com/stats/
+8,San Francisco,CA,California,532,https://coffeeshopatlas.com/california/san-francisco/,https://coffeeshopatlas.com/stats/
+9,Brooklyn,NY,New York,503,https://coffeeshopatlas.com/new-york/brooklyn/,https://coffeeshopatlas.com/stats/
+10,San Antonio,TX,Texas,423,https://coffeeshopatlas.com/texas/san-antonio/,https://coffeeshopatlas.com/stats/
+11,Las Vegas,NV,Nevada,405,https://coffeeshopatlas.com/nevada/las-vegas/,https://coffeeshopatlas.com/stats/
+12,Austin,TX,Texas,398,https://coffeeshopatlas.com/texas/austin/,https://coffeeshopatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,387,https://coffeeshopatlas.com/pennsylvania/philadelphia/,https://coffeeshopatlas.com/stats/
+14,Denver,CO,Colorado,364,https://coffeeshopatlas.com/colorado/denver/,https://coffeeshopatlas.com/stats/
+15,Phoenix,AZ,Arizona,353,https://coffeeshopatlas.com/arizona/phoenix/,https://coffeeshopatlas.com/stats/
+16,Washington,DC,District of Columbia,311,https://coffeeshopatlas.com/district-of-columbia/washington/,https://coffeeshopatlas.com/stats/
+17,Atlanta,GA,Georgia,293,https://coffeeshopatlas.com/georgia/atlanta/,https://coffeeshopatlas.com/stats/
+18,Miami,FL,Florida,292,https://coffeeshopatlas.com/florida/miami/,https://coffeeshopatlas.com/stats/
+19,Dallas,TX,Texas,287,https://coffeeshopatlas.com/texas/dallas/,https://coffeeshopatlas.com/stats/
+20,Boston,MA,Massachusetts,257,https://coffeeshopatlas.com/massachusetts/boston/,https://coffeeshopatlas.com/stats/
+21,Sacramento,CA,California,257,https://coffeeshopatlas.com/california/sacramento/,https://coffeeshopatlas.com/stats/
+22,Orlando,FL,Florida,249,https://coffeeshopatlas.com/florida/orlando/,https://coffeeshopatlas.com/stats/
+23,Minneapolis,MN,Minnesota,240,https://coffeeshopatlas.com/minnesota/minneapolis/,https://coffeeshopatlas.com/stats/
+24,Nashville,TN,Tennessee,231,https://coffeeshopatlas.com/tennessee/nashville/,https://coffeeshopatlas.com/stats/
+25,Colorado Springs,CO,Colorado,228,https://coffeeshopatlas.com/colorado/colorado-springs/,https://coffeeshopatlas.com/stats/
+26,Omaha,NE,Nebraska,228,https://coffeeshopatlas.com/nebraska/omaha/,https://coffeeshopatlas.com/stats/
+27,Columbus,OH,Ohio,224,https://coffeeshopatlas.com/ohio/columbus/,https://coffeeshopatlas.com/stats/
+28,Charlotte,NC,North Carolina,219,https://coffeeshopatlas.com/north-carolina/charlotte/,https://coffeeshopatlas.com/stats/
+29,Pittsburgh,PA,Pennsylvania,219,https://coffeeshopatlas.com/pennsylvania/pittsburgh/,https://coffeeshopatlas.com/stats/
+30,Indianapolis,IN,Indiana,203,https://coffeeshopatlas.com/indiana/indianapolis/,https://coffeeshopatlas.com/stats/
+31,San Jose,CA,California,203,https://coffeeshopatlas.com/california/san-jose/,https://coffeeshopatlas.com/stats/
+32,Tampa,FL,Florida,200,https://coffeeshopatlas.com/florida/tampa/,https://coffeeshopatlas.com/stats/
+33,Tucson,AZ,Arizona,200,https://coffeeshopatlas.com/arizona/tucson/,https://coffeeshopatlas.com/stats/
+34,Albuquerque,NM,New Mexico,198,https://coffeeshopatlas.com/new-mexico/albuquerque/,https://coffeeshopatlas.com/stats/
+35,New Orleans,LA,Louisiana,188,https://coffeeshopatlas.com/louisiana/new-orleans/,https://coffeeshopatlas.com/stats/
+36,Louisville,KY,Kentucky,183,https://coffeeshopatlas.com/kentucky/louisville/,https://coffeeshopatlas.com/stats/
+37,Jacksonville,FL,Florida,182,https://coffeeshopatlas.com/florida/jacksonville/,https://coffeeshopatlas.com/stats/
+38,Honolulu,HI,Hawaii,180,https://coffeeshopatlas.com/hawaii/honolulu/,https://coffeeshopatlas.com/stats/
+39,Spokane,WA,Washington,180,https://coffeeshopatlas.com/washington/spokane/,https://coffeeshopatlas.com/stats/
+40,Kansas City,MO,Missouri,171,https://coffeeshopatlas.com/missouri/kansas-city/,https://coffeeshopatlas.com/stats/
+41,Cincinnati,OH,Ohio,169,https://coffeeshopatlas.com/ohio/cincinnati/,https://coffeeshopatlas.com/stats/
+42,Fort Worth,TX,Texas,160,https://coffeeshopatlas.com/texas/fort-worth/,https://coffeeshopatlas.com/stats/
+43,Anchorage,AK,Alaska,159,https://coffeeshopatlas.com/alaska/anchorage/,https://coffeeshopatlas.com/stats/
+44,Vancouver,WA,Washington,154,https://coffeeshopatlas.com/washington/vancouver/,https://coffeeshopatlas.com/stats/
+45,Oakland,CA,California,152,https://coffeeshopatlas.com/california/oakland/,https://coffeeshopatlas.com/stats/
+46,Oklahoma City,OK,Oklahoma,149,https://coffeeshopatlas.com/oklahoma/oklahoma-city/,https://coffeeshopatlas.com/stats/
+47,Raleigh,NC,North Carolina,135,https://coffeeshopatlas.com/north-carolina/raleigh/,https://coffeeshopatlas.com/stats/
+48,Baltimore,MD,Maryland,131,https://coffeeshopatlas.com/maryland/baltimore/,https://coffeeshopatlas.com/stats/
+49,Long Beach,CA,California,131,https://coffeeshopatlas.com/california/long-beach/,https://coffeeshopatlas.com/stats/
+50,Salt Lake City,UT,Utah,131,https://coffeeshopatlas.com/utah/salt-lake-city/,https://coffeeshopatlas.com/stats/
+51,Mesa,AZ,Arizona,128,https://coffeeshopatlas.com/arizona/mesa/,https://coffeeshopatlas.com/stats/
+52,Tacoma,WA,Washington,128,https://coffeeshopatlas.com/washington/tacoma/,https://coffeeshopatlas.com/stats/
+53,El Paso,TX,Texas,127,https://coffeeshopatlas.com/texas/el-paso/,https://coffeeshopatlas.com/stats/
+54,Fresno,CA,California,125,https://coffeeshopatlas.com/california/fresno/,https://coffeeshopatlas.com/stats/
+55,Boise,ID,Idaho,123,https://coffeeshopatlas.com/idaho/boise/,https://coffeeshopatlas.com/stats/
+56,Reno,NV,Nevada,122,https://coffeeshopatlas.com/nevada/reno/,https://coffeeshopatlas.com/stats/
+57,Scottsdale,AZ,Arizona,122,https://coffeeshopatlas.com/arizona/scottsdale/,https://coffeeshopatlas.com/stats/
+58,Buffalo,NY,New York,120,https://coffeeshopatlas.com/new-york/buffalo/,https://coffeeshopatlas.com/stats/
+59,Tulsa,OK,Oklahoma,117,https://coffeeshopatlas.com/oklahoma/tulsa/,https://coffeeshopatlas.com/stats/
+60,Milwaukee,WI,Wisconsin,115,https://coffeeshopatlas.com/wisconsin/milwaukee/,https://coffeeshopatlas.com/stats/
+61,Grand Rapids,MI,Michigan,113,https://coffeeshopatlas.com/michigan/grand-rapids/,https://coffeeshopatlas.com/stats/
+62,Cleveland,OH,Ohio,111,https://coffeeshopatlas.com/ohio/cleveland/,https://coffeeshopatlas.com/stats/
+63,Bakersfield,CA,California,108,https://coffeeshopatlas.com/california/bakersfield/,https://coffeeshopatlas.com/stats/
+64,Eugene,OR,Oregon,108,https://coffeeshopatlas.com/oregon/eugene/,https://coffeeshopatlas.com/stats/
+65,Lincoln,NE,Nebraska,108,https://coffeeshopatlas.com/nebraska/lincoln/,https://coffeeshopatlas.com/stats/
+66,St Louis,MO,Missouri,108,https://coffeeshopatlas.com/missouri/st-louis/,https://coffeeshopatlas.com/stats/
+67,Knoxville,TN,Tennessee,107,https://coffeeshopatlas.com/tennessee/knoxville/,https://coffeeshopatlas.com/stats/
+68,Rochester,NY,New York,105,https://coffeeshopatlas.com/new-york/rochester/,https://coffeeshopatlas.com/stats/
+69,Tempe,AZ,Arizona,104,https://coffeeshopatlas.com/arizona/tempe/,https://coffeeshopatlas.com/stats/
+70,Richmond,VA,Virginia,103,https://coffeeshopatlas.com/virginia/richmond/,https://coffeeshopatlas.com/stats/
+71,Everett,WA,Washington,101,https://coffeeshopatlas.com/washington/everett/,https://coffeeshopatlas.com/stats/
+72,Madison,WI,Wisconsin,101,https://coffeeshopatlas.com/wisconsin/madison/,https://coffeeshopatlas.com/stats/
+73,Wichita,KS,Kansas,98,https://coffeeshopatlas.com/kansas/wichita/,https://coffeeshopatlas.com/stats/
+74,Detroit,MI,Michigan,95,https://coffeeshopatlas.com/michigan/detroit/,https://coffeeshopatlas.com/stats/
+75,Salem,OR,Oregon,94,https://coffeeshopatlas.com/oregon/salem/,https://coffeeshopatlas.com/stats/
+76,Santa Monica,CA,California,94,https://coffeeshopatlas.com/california/santa-monica/,https://coffeeshopatlas.com/stats/
+77,Greenville,SC,South Carolina,92,https://coffeeshopatlas.com/south-carolina/greenville/,https://coffeeshopatlas.com/stats/
+78,Memphis,TN,Tennessee,92,https://coffeeshopatlas.com/tennessee/memphis/,https://coffeeshopatlas.com/stats/
+79,Wilmington,NC,North Carolina,92,https://coffeeshopatlas.com/north-carolina/wilmington/,https://coffeeshopatlas.com/stats/
+80,Birmingham,AL,Alabama,89,https://coffeeshopatlas.com/alabama/birmingham/,https://coffeeshopatlas.com/stats/
+81,Lexington,KY,Kentucky,88,https://coffeeshopatlas.com/kentucky/lexington/,https://coffeeshopatlas.com/stats/
+82,Virginia Beach,VA,Virginia,88,https://coffeeshopatlas.com/virginia/virginia-beach/,https://coffeeshopatlas.com/stats/
+83,Berkeley,CA,California,87,https://coffeeshopatlas.com/california/berkeley/,https://coffeeshopatlas.com/stats/
+84,Bend,OR,Oregon,86,https://coffeeshopatlas.com/oregon/bend/,https://coffeeshopatlas.com/stats/
+85,Henderson,NV,Nevada,86,https://coffeeshopatlas.com/nevada/henderson/,https://coffeeshopatlas.com/stats/
+86,Sarasota,FL,Florida,86,https://coffeeshopatlas.com/florida/sarasota/,https://coffeeshopatlas.com/stats/
+87,Irvine,CA,California,85,https://coffeeshopatlas.com/california/irvine/,https://coffeeshopatlas.com/stats/
+88,Gilbert,AZ,Arizona,80,https://coffeeshopatlas.com/arizona/gilbert/,https://coffeeshopatlas.com/stats/
+89,Springfield,MO,Missouri,80,https://coffeeshopatlas.com/missouri/springfield/,https://coffeeshopatlas.com/stats/
+90,Asheville,NC,North Carolina,79,https://coffeeshopatlas.com/north-carolina/asheville/,https://coffeeshopatlas.com/stats/
+91,Bronx,NY,New York,79,https://coffeeshopatlas.com/new-york/bronx/,https://coffeeshopatlas.com/stats/
+92,Columbia,SC,South Carolina,79,https://coffeeshopatlas.com/south-carolina/columbia/,https://coffeeshopatlas.com/stats/
+93,Fort Myers,FL,Florida,79,https://coffeeshopatlas.com/florida/fort-myers/,https://coffeeshopatlas.com/stats/
+94,Fort Wayne,IN,Indiana,79,https://coffeeshopatlas.com/indiana/fort-wayne/,https://coffeeshopatlas.com/stats/
+95,Overland Park,KS,Kansas,79,https://coffeeshopatlas.com/kansas/overland-park/,https://coffeeshopatlas.com/stats/
+96,Arlington,VA,Virginia,77,https://coffeeshopatlas.com/virginia/arlington/,https://coffeeshopatlas.com/stats/
+97,Bellingham,WA,Washington,77,https://coffeeshopatlas.com/washington/bellingham/,https://coffeeshopatlas.com/stats/
+98,Billings,MT,Montana,77,https://coffeeshopatlas.com/montana/billings/,https://coffeeshopatlas.com/stats/
+99,Chandler,AZ,Arizona,77,https://coffeeshopatlas.com/arizona/chandler/,https://coffeeshopatlas.com/stats/
+100,Fort Lauderdale,FL,Florida,77,https://coffeeshopatlas.com/florida/fort-lauderdale/,https://coffeeshopatlas.com/stats/
+101,Chattanooga,TN,Tennessee,75,https://coffeeshopatlas.com/tennessee/chattanooga/,https://coffeeshopatlas.com/stats/
+102,Katy,TX,Texas,75,https://coffeeshopatlas.com/texas/katy/,https://coffeeshopatlas.com/stats/
+103,Olympia,WA,Washington,75,https://coffeeshopatlas.com/washington/olympia/,https://coffeeshopatlas.com/stats/
+104,Pasadena,CA,California,75,https://coffeeshopatlas.com/california/pasadena/,https://coffeeshopatlas.com/stats/
+105,St Petersburg,FL,Florida,75,https://coffeeshopatlas.com/florida/st-petersburg/,https://coffeeshopatlas.com/stats/
+106,Aurora,CO,Colorado,74,https://coffeeshopatlas.com/colorado/aurora/,https://coffeeshopatlas.com/stats/
+107,Yakima,WA,Washington,74,https://coffeeshopatlas.com/washington/yakima/,https://coffeeshopatlas.com/stats/
+108,Boulder,CO,Colorado,73,https://coffeeshopatlas.com/colorado/boulder/,https://coffeeshopatlas.com/stats/
+109,Lubbock,TX,Texas,73,https://coffeeshopatlas.com/texas/lubbock/,https://coffeeshopatlas.com/stats/
+110,Sioux Falls,SD,South Dakota,73,https://coffeeshopatlas.com/south-dakota/sioux-falls/,https://coffeeshopatlas.com/stats/
+111,Fort Collins,CO,Colorado,72,https://coffeeshopatlas.com/colorado/fort-collins/,https://coffeeshopatlas.com/stats/
+112,Baton Rouge,LA,Louisiana,71,https://coffeeshopatlas.com/louisiana/baton-rouge/,https://coffeeshopatlas.com/stats/
+113,Bellevue,WA,Washington,71,https://coffeeshopatlas.com/washington/bellevue/,https://coffeeshopatlas.com/stats/
+114,Pensacola,FL,Florida,71,https://coffeeshopatlas.com/florida/pensacola/,https://coffeeshopatlas.com/stats/
+115,Winston-Salem,NC,North Carolina,71,https://coffeeshopatlas.com/north-carolina/winston-salem/,https://coffeeshopatlas.com/stats/
+116,Anaheim,CA,California,70,https://coffeeshopatlas.com/california/anaheim/,https://coffeeshopatlas.com/stats/
+117,Durham,NC,North Carolina,70,https://coffeeshopatlas.com/north-carolina/durham/,https://coffeeshopatlas.com/stats/
+118,Plano,TX,Texas,69,https://coffeeshopatlas.com/texas/plano/,https://coffeeshopatlas.com/stats/
+119,Syracuse,NY,New York,69,https://coffeeshopatlas.com/new-york/syracuse/,https://coffeeshopatlas.com/stats/
+120,Amarillo,TX,Texas,68,https://coffeeshopatlas.com/texas/amarillo/,https://coffeeshopatlas.com/stats/
+121,Jersey City,NJ,New Jersey,68,https://coffeeshopatlas.com/new-jersey/jersey-city/,https://coffeeshopatlas.com/stats/
+122,Littleton,CO,Colorado,68,https://coffeeshopatlas.com/colorado/littleton/,https://coffeeshopatlas.com/stats/
+123,Providence,RI,Rhode Island,68,https://coffeeshopatlas.com/rhode-island/providence/,https://coffeeshopatlas.com/stats/
+124,Puyallup,WA,Washington,68,https://coffeeshopatlas.com/washington/puyallup/,https://coffeeshopatlas.com/stats/
+125,Alexandria,VA,Virginia,67,https://coffeeshopatlas.com/virginia/alexandria/,https://coffeeshopatlas.com/stats/
+126,Ann Arbor,MI,Michigan,67,https://coffeeshopatlas.com/michigan/ann-arbor/,https://coffeeshopatlas.com/stats/
+127,Beaverton,OR,Oregon,67,https://coffeeshopatlas.com/oregon/beaverton/,https://coffeeshopatlas.com/stats/
+128,Des Moines,IA,Iowa,67,https://coffeeshopatlas.com/iowa/des-moines/,https://coffeeshopatlas.com/stats/
+129,Huntsville,AL,Alabama,66,https://coffeeshopatlas.com/alabama/huntsville/,https://coffeeshopatlas.com/stats/
+130,Coeur d'Alene,ID,Idaho,65,https://coffeeshopatlas.com/idaho/coeur-d-alene/,https://coffeeshopatlas.com/stats/
+131,Dayton,OH,Ohio,65,https://coffeeshopatlas.com/ohio/dayton/,https://coffeeshopatlas.com/stats/
+132,Medford,OR,Oregon,65,https://coffeeshopatlas.com/oregon/medford/,https://coffeeshopatlas.com/stats/
+133,Modesto,CA,California,65,https://coffeeshopatlas.com/california/modesto/,https://coffeeshopatlas.com/stats/
+134,St Paul,MN,Minnesota,65,https://coffeeshopatlas.com/minnesota/st-paul/,https://coffeeshopatlas.com/stats/
+135,Greensboro,NC,North Carolina,64,https://coffeeshopatlas.com/north-carolina/greensboro/,https://coffeeshopatlas.com/stats/
+136,Riverside,CA,California,64,https://coffeeshopatlas.com/california/riverside/,https://coffeeshopatlas.com/stats/
+137,Santa Ana,CA,California,64,https://coffeeshopatlas.com/california/santa-ana/,https://coffeeshopatlas.com/stats/
+138,Spring,TX,Texas,64,https://coffeeshopatlas.com/texas/spring/,https://coffeeshopatlas.com/stats/
+139,Gainesville,FL,Florida,63,https://coffeeshopatlas.com/florida/gainesville/,https://coffeeshopatlas.com/stats/
+140,Huntington Beach,CA,California,63,https://coffeeshopatlas.com/california/huntington-beach/,https://coffeeshopatlas.com/stats/
+141,Tallahassee,FL,Florida,63,https://coffeeshopatlas.com/florida/tallahassee/,https://coffeeshopatlas.com/stats/
+142,Cambridge,MA,Massachusetts,62,https://coffeeshopatlas.com/massachusetts/cambridge/,https://coffeeshopatlas.com/stats/
+143,Charleston,SC,South Carolina,62,https://coffeeshopatlas.com/south-carolina/charleston/,https://coffeeshopatlas.com/stats/
+144,Fargo,ND,North Dakota,62,https://coffeeshopatlas.com/north-dakota/fargo/,https://coffeeshopatlas.com/stats/
+145,Glendale,AZ,Arizona,62,https://coffeeshopatlas.com/arizona/glendale/,https://coffeeshopatlas.com/stats/
+146,Spokane Valley,WA,Washington,62,https://coffeeshopatlas.com/washington/spokane-valley/,https://coffeeshopatlas.com/stats/
+147,Staten Island,NY,New York,62,https://coffeeshopatlas.com/new-york/staten-island/,https://coffeeshopatlas.com/stats/
+148,Frisco,TX,Texas,61,https://coffeeshopatlas.com/texas/frisco/,https://coffeeshopatlas.com/stats/
+149,Kent,WA,Washington,61,https://coffeeshopatlas.com/washington/kent/,https://coffeeshopatlas.com/stats/
+150,Oceanside,CA,California,61,https://coffeeshopatlas.com/california/oceanside/,https://coffeeshopatlas.com/stats/
+151,Toledo,OH,Ohio,61,https://coffeeshopatlas.com/ohio/toledo/,https://coffeeshopatlas.com/stats/
+152,Costa Mesa,CA,California,60,https://coffeeshopatlas.com/california/costa-mesa/,https://coffeeshopatlas.com/stats/
+153,Naples,FL,Florida,60,https://coffeeshopatlas.com/florida/naples/,https://coffeeshopatlas.com/stats/
+154,Roseville,CA,California,60,https://coffeeshopatlas.com/california/roseville/,https://coffeeshopatlas.com/stats/
+155,Savannah,GA,Georgia,60,https://coffeeshopatlas.com/georgia/savannah/,https://coffeeshopatlas.com/stats/
+156,Stockton,CA,California,60,https://coffeeshopatlas.com/california/stockton/,https://coffeeshopatlas.com/stats/
+157,McAllen,TX,Texas,59,https://coffeeshopatlas.com/texas/mcallen/,https://coffeeshopatlas.com/stats/
+158,Fullerton,CA,California,58,https://coffeeshopatlas.com/california/fullerton/,https://coffeeshopatlas.com/stats/
+159,Missoula,MT,Montana,58,https://coffeeshopatlas.com/montana/missoula/,https://coffeeshopatlas.com/stats/
+160,Clarksville,TN,Tennessee,57,https://coffeeshopatlas.com/tennessee/clarksville/,https://coffeeshopatlas.com/stats/
+161,Santa Fe,NM,New Mexico,57,https://coffeeshopatlas.com/new-mexico/santa-fe/,https://coffeeshopatlas.com/stats/
+162,Bozeman,MT,Montana,56,https://coffeeshopatlas.com/montana/bozeman/,https://coffeeshopatlas.com/stats/
+163,Redding,CA,California,56,https://coffeeshopatlas.com/california/redding/,https://coffeeshopatlas.com/stats/
+164,Santa Rosa,CA,California,56,https://coffeeshopatlas.com/california/santa-rosa/,https://coffeeshopatlas.com/stats/
+165,Lynnwood,WA,Washington,55,https://coffeeshopatlas.com/washington/lynnwood/,https://coffeeshopatlas.com/stats/
+166,Torrance,CA,California,55,https://coffeeshopatlas.com/california/torrance/,https://coffeeshopatlas.com/stats/
+167,Charlottesville,VA,Virginia,54,https://coffeeshopatlas.com/virginia/charlottesville/,https://coffeeshopatlas.com/stats/
+168,Corpus Christi,TX,Texas,54,https://coffeeshopatlas.com/texas/corpus-christi/,https://coffeeshopatlas.com/stats/
+169,Fayetteville,AR,Arkansas,54,https://coffeeshopatlas.com/arkansas/fayetteville/,https://coffeeshopatlas.com/stats/
+170,Glendale,CA,California,54,https://coffeeshopatlas.com/california/glendale/,https://coffeeshopatlas.com/stats/
+171,Little Rock,AR,Arkansas,54,https://coffeeshopatlas.com/arkansas/little-rock/,https://coffeeshopatlas.com/stats/
+172,Santa Clara,CA,California,54,https://coffeeshopatlas.com/california/santa-clara/,https://coffeeshopatlas.com/stats/
+173,West Palm Beach,FL,Florida,54,https://coffeeshopatlas.com/florida/west-palm-beach/,https://coffeeshopatlas.com/stats/
+174,Myrtle Beach,SC,South Carolina,53,https://coffeeshopatlas.com/south-carolina/myrtle-beach/,https://coffeeshopatlas.com/stats/
+175,Norfolk,VA,Virginia,53,https://coffeeshopatlas.com/virginia/norfolk/,https://coffeeshopatlas.com/stats/
+176,Boca Raton,FL,Florida,52,https://coffeeshopatlas.com/florida/boca-raton/,https://coffeeshopatlas.com/stats/
+177,Chico,CA,California,52,https://coffeeshopatlas.com/california/chico/,https://coffeeshopatlas.com/stats/
+178,Lakewood,CO,Colorado,52,https://coffeeshopatlas.com/colorado/lakewood/,https://coffeeshopatlas.com/stats/
+179,Alpharetta,GA,Georgia,51,https://coffeeshopatlas.com/georgia/alpharetta/,https://coffeeshopatlas.com/stats/
+180,Arlington,TX,Texas,51,https://coffeeshopatlas.com/texas/arlington/,https://coffeeshopatlas.com/stats/
+181,Bradenton,FL,Florida,51,https://coffeeshopatlas.com/florida/bradenton/,https://coffeeshopatlas.com/stats/
+182,Burbank,CA,California,51,https://coffeeshopatlas.com/california/burbank/,https://coffeeshopatlas.com/stats/
+183,Kennewick,WA,Washington,51,https://coffeeshopatlas.com/washington/kennewick/,https://coffeeshopatlas.com/stats/
+184,Newark,NJ,New Jersey,51,https://coffeeshopatlas.com/new-jersey/newark/,https://coffeeshopatlas.com/stats/
+185,Santa Barbara,CA,California,51,https://coffeeshopatlas.com/california/santa-barbara/,https://coffeeshopatlas.com/stats/
+186,Columbia,MO,Missouri,50,https://coffeeshopatlas.com/missouri/columbia/,https://coffeeshopatlas.com/stats/
+187,Lancaster,PA,Pennsylvania,50,https://coffeeshopatlas.com/pennsylvania/lancaster/,https://coffeeshopatlas.com/stats/
+188,McKinney,TX,Texas,50,https://coffeeshopatlas.com/texas/mckinney/,https://coffeeshopatlas.com/stats/
+189,Meridian,ID,Idaho,50,https://coffeeshopatlas.com/idaho/meridian/,https://coffeeshopatlas.com/stats/
+190,Murfreesboro,TN,Tennessee,50,https://coffeeshopatlas.com/tennessee/murfreesboro/,https://coffeeshopatlas.com/stats/
+191,Newport Beach,CA,California,50,https://coffeeshopatlas.com/california/newport-beach/,https://coffeeshopatlas.com/stats/
+192,Wilmington,DE,Delaware,50,https://coffeeshopatlas.com/delaware/wilmington/,https://coffeeshopatlas.com/stats/
+193,Akron,OH,Ohio,49,https://coffeeshopatlas.com/ohio/akron/,https://coffeeshopatlas.com/stats/
+194,Elk Grove,CA,California,48,https://coffeeshopatlas.com/california/elk-grove/,https://coffeeshopatlas.com/stats/
+195,Flagstaff,AZ,Arizona,48,https://coffeeshopatlas.com/arizona/flagstaff/,https://coffeeshopatlas.com/stats/
+196,Portland,ME,Maine,48,https://coffeeshopatlas.com/maine/portland/,https://coffeeshopatlas.com/stats/
+197,Rapid City,SD,South Dakota,48,https://coffeeshopatlas.com/south-dakota/rapid-city/,https://coffeeshopatlas.com/stats/
+198,Bremerton,WA,Washington,47,https://coffeeshopatlas.com/washington/bremerton/,https://coffeeshopatlas.com/stats/
+199,Corvallis,OR,Oregon,47,https://coffeeshopatlas.com/oregon/corvallis/,https://coffeeshopatlas.com/stats/
+200,Garden Grove,CA,California,47,https://coffeeshopatlas.com/california/garden-grove/,https://coffeeshopatlas.com/stats/
+201,Kirkland,WA,Washington,47,https://coffeeshopatlas.com/washington/kirkland/,https://coffeeshopatlas.com/stats/
+202,Lansing,MI,Michigan,47,https://coffeeshopatlas.com/michigan/lansing/,https://coffeeshopatlas.com/stats/
+203,Marietta,GA,Georgia,47,https://coffeeshopatlas.com/georgia/marietta/,https://coffeeshopatlas.com/stats/
+204,Miami Beach,FL,Florida,47,https://coffeeshopatlas.com/florida/miami-beach/,https://coffeeshopatlas.com/stats/
+205,Redmond,WA,Washington,47,https://coffeeshopatlas.com/washington/redmond/,https://coffeeshopatlas.com/stats/
+206,Rochester,MN,Minnesota,47,https://coffeeshopatlas.com/minnesota/rochester/,https://coffeeshopatlas.com/stats/
+207,Saint Louis,MO,Missouri,47,https://coffeeshopatlas.com/missouri/saint-louis/,https://coffeeshopatlas.com/stats/
+208,St Augustine,FL,Florida,47,https://coffeeshopatlas.com/florida/st-augustine/,https://coffeeshopatlas.com/stats/
+209,Tyler,TX,Texas,47,https://coffeeshopatlas.com/texas/tyler/,https://coffeeshopatlas.com/stats/
+210,Edmond,OK,Oklahoma,46,https://coffeeshopatlas.com/oklahoma/edmond/,https://coffeeshopatlas.com/stats/
+211,Renton,WA,Washington,46,https://coffeeshopatlas.com/washington/renton/,https://coffeeshopatlas.com/stats/
+212,Surprise,AZ,Arizona,46,https://coffeeshopatlas.com/arizona/surprise/,https://coffeeshopatlas.com/stats/
+213,Ventura,CA,California,46,https://coffeeshopatlas.com/california/ventura/,https://coffeeshopatlas.com/stats/
+214,West Hollywood,CA,California,46,https://coffeeshopatlas.com/california/west-hollywood/,https://coffeeshopatlas.com/stats/
+215,Athens,GA,Georgia,45,https://coffeeshopatlas.com/georgia/athens/,https://coffeeshopatlas.com/stats/
+216,Kalamazoo,MI,Michigan,45,https://coffeeshopatlas.com/michigan/kalamazoo/,https://coffeeshopatlas.com/stats/
+217,Melbourne,FL,Florida,45,https://coffeeshopatlas.com/florida/melbourne/,https://coffeeshopatlas.com/stats/
+218,Mobile,AL,Alabama,45,https://coffeeshopatlas.com/alabama/mobile/,https://coffeeshopatlas.com/stats/
+219,Waco,TX,Texas,45,https://coffeeshopatlas.com/texas/waco/,https://coffeeshopatlas.com/stats/
+220,Wasilla,AK,Alaska,45,https://coffeeshopatlas.com/alaska/wasilla/,https://coffeeshopatlas.com/stats/
+221,Albany,NY,New York,44,https://coffeeshopatlas.com/new-york/albany/,https://coffeeshopatlas.com/stats/
+222,Ocala,FL,Florida,44,https://coffeeshopatlas.com/florida/ocala/,https://coffeeshopatlas.com/stats/
+223,Auburn,WA,Washington,43,https://coffeeshopatlas.com/washington/auburn/,https://coffeeshopatlas.com/stats/
+224,Cedar Rapids,IA,Iowa,43,https://coffeeshopatlas.com/iowa/cedar-rapids/,https://coffeeshopatlas.com/stats/
+225,Grand Junction,CO,Colorado,43,https://coffeeshopatlas.com/colorado/grand-junction/,https://coffeeshopatlas.com/stats/
+226,Hillsboro,OR,Oregon,43,https://coffeeshopatlas.com/oregon/hillsboro/,https://coffeeshopatlas.com/stats/
+227,Hoboken,NJ,New Jersey,43,https://coffeeshopatlas.com/new-jersey/hoboken/,https://coffeeshopatlas.com/stats/
+228,Lafayette,LA,Louisiana,43,https://coffeeshopatlas.com/louisiana/lafayette/,https://coffeeshopatlas.com/stats/
+229,Lynchburg,VA,Virginia,43,https://coffeeshopatlas.com/virginia/lynchburg/,https://coffeeshopatlas.com/stats/
+230,San Luis Obispo,CA,California,43,https://coffeeshopatlas.com/california/san-luis-obispo/,https://coffeeshopatlas.com/stats/
+231,Silver Spring,MD,Maryland,43,https://coffeeshopatlas.com/maryland/silver-spring/,https://coffeeshopatlas.com/stats/
+232,Brownsville,TX,Texas,42,https://coffeeshopatlas.com/texas/brownsville/,https://coffeeshopatlas.com/stats/
+233,Carlsbad,CA,California,42,https://coffeeshopatlas.com/california/carlsbad/,https://coffeeshopatlas.com/stats/
+234,Fayetteville,NC,North Carolina,42,https://coffeeshopatlas.com/north-carolina/fayetteville/,https://coffeeshopatlas.com/stats/
+235,Marysville,WA,Washington,42,https://coffeeshopatlas.com/washington/marysville/,https://coffeeshopatlas.com/stats/
+236,Naperville,IL,Illinois,42,https://coffeeshopatlas.com/illinois/naperville/,https://coffeeshopatlas.com/stats/
+237,Orange,CA,California,42,https://coffeeshopatlas.com/california/orange/,https://coffeeshopatlas.com/stats/
+238,Round Rock,TX,Texas,42,https://coffeeshopatlas.com/texas/round-rock/,https://coffeeshopatlas.com/stats/
+239,Saint Paul,MN,Minnesota,42,https://coffeeshopatlas.com/minnesota/saint-paul/,https://coffeeshopatlas.com/stats/
+240,Santa Cruz,CA,California,42,https://coffeeshopatlas.com/california/santa-cruz/,https://coffeeshopatlas.com/stats/
+241,Delray Beach,FL,Florida,41,https://coffeeshopatlas.com/florida/delray-beach/,https://coffeeshopatlas.com/stats/
+242,Denton,TX,Texas,41,https://coffeeshopatlas.com/texas/denton/,https://coffeeshopatlas.com/stats/
+243,Lakeland,FL,Florida,41,https://coffeeshopatlas.com/florida/lakeland/,https://coffeeshopatlas.com/stats/
+244,Lawrence,KS,Kansas,41,https://coffeeshopatlas.com/kansas/lawrence/,https://coffeeshopatlas.com/stats/
+245,Metairie,LA,Louisiana,41,https://coffeeshopatlas.com/louisiana/metairie/,https://coffeeshopatlas.com/stats/
+246,New Haven,CT,Connecticut,41,https://coffeeshopatlas.com/connecticut/new-haven/,https://coffeeshopatlas.com/stats/
+247,Ontario,CA,California,41,https://coffeeshopatlas.com/california/ontario/,https://coffeeshopatlas.com/stats/
+248,Visalia,CA,California,41,https://coffeeshopatlas.com/california/visalia/,https://coffeeshopatlas.com/stats/
+249,Chula Vista,CA,California,40,https://coffeeshopatlas.com/california/chula-vista/,https://coffeeshopatlas.com/stats/
+250,El Cajon,CA,California,40,https://coffeeshopatlas.com/california/el-cajon/,https://coffeeshopatlas.com/stats/

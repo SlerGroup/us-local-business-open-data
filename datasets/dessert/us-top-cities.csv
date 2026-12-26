@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,204,https://dessertatlas.com/new-york/new-york/,https://dessertatlas.com/stats/
+2,Houston,TX,Texas,131,https://dessertatlas.com/texas/houston/,https://dessertatlas.com/stats/
+3,Los Angeles,CA,California,114,https://dessertatlas.com/california/los-angeles/,https://dessertatlas.com/stats/
+4,Las Vegas,NV,Nevada,107,https://dessertatlas.com/nevada/las-vegas/,https://dessertatlas.com/stats/
+5,Chicago,IL,Illinois,99,https://dessertatlas.com/illinois/chicago/,https://dessertatlas.com/stats/
+6,Miami,FL,Florida,84,https://dessertatlas.com/florida/miami/,https://dessertatlas.com/stats/
+7,San Antonio,TX,Texas,75,https://dessertatlas.com/texas/san-antonio/,https://dessertatlas.com/stats/
+8,San Diego,CA,California,71,https://dessertatlas.com/california/san-diego/,https://dessertatlas.com/stats/
+9,Brooklyn,NY,New York,68,https://dessertatlas.com/new-york/brooklyn/,https://dessertatlas.com/stats/
+10,Phoenix,AZ,Arizona,66,https://dessertatlas.com/arizona/phoenix/,https://dessertatlas.com/stats/
+11,San Francisco,CA,California,63,https://dessertatlas.com/california/san-francisco/,https://dessertatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,59,https://dessertatlas.com/pennsylvania/philadelphia/,https://dessertatlas.com/stats/
+13,Dallas,TX,Texas,55,https://dessertatlas.com/texas/dallas/,https://dessertatlas.com/stats/
+14,Atlanta,GA,Georgia,54,https://dessertatlas.com/georgia/atlanta/,https://dessertatlas.com/stats/
+15,Orlando,FL,Florida,53,https://dessertatlas.com/florida/orlando/,https://dessertatlas.com/stats/
+16,Austin,TX,Texas,51,https://dessertatlas.com/texas/austin/,https://dessertatlas.com/stats/
+17,Honolulu,HI,Hawaii,50,https://dessertatlas.com/hawaii/honolulu/,https://dessertatlas.com/stats/
+18,Seattle,WA,Washington,50,https://dessertatlas.com/washington/seattle/,https://dessertatlas.com/stats/
+19,Jacksonville,FL,Florida,49,https://dessertatlas.com/florida/jacksonville/,https://dessertatlas.com/stats/
+20,Tampa,FL,Florida,47,https://dessertatlas.com/florida/tampa/,https://dessertatlas.com/stats/
+21,San Jose,CA,California,43,https://dessertatlas.com/california/san-jose/,https://dessertatlas.com/stats/
+22,Charlotte,NC,North Carolina,40,https://dessertatlas.com/north-carolina/charlotte/,https://dessertatlas.com/stats/
+23,Fort Worth,TX,Texas,39,https://dessertatlas.com/texas/fort-worth/,https://dessertatlas.com/stats/
+24,Columbus,OH,Ohio,37,https://dessertatlas.com/ohio/columbus/,https://dessertatlas.com/stats/
+25,Nashville,TN,Tennessee,37,https://dessertatlas.com/tennessee/nashville/,https://dessertatlas.com/stats/
+26,El Paso,TX,Texas,36,https://dessertatlas.com/texas/el-paso/,https://dessertatlas.com/stats/
+27,Sacramento,CA,California,35,https://dessertatlas.com/california/sacramento/,https://dessertatlas.com/stats/
+28,Portland,OR,Oregon,34,https://dessertatlas.com/oregon/portland/,https://dessertatlas.com/stats/
+29,Katy,TX,Texas,32,https://dessertatlas.com/texas/katy/,https://dessertatlas.com/stats/
+30,Memphis,TN,Tennessee,31,https://dessertatlas.com/tennessee/memphis/,https://dessertatlas.com/stats/
+31,Tucson,AZ,Arizona,31,https://dessertatlas.com/arizona/tucson/,https://dessertatlas.com/stats/
+32,Albuquerque,NM,New Mexico,30,https://dessertatlas.com/new-mexico/albuquerque/,https://dessertatlas.com/stats/
+33,Baltimore,MD,Maryland,28,https://dessertatlas.com/maryland/baltimore/,https://dessertatlas.com/stats/
+34,Denver,CO,Colorado,27,https://dessertatlas.com/colorado/denver/,https://dessertatlas.com/stats/
+35,Louisville,KY,Kentucky,27,https://dessertatlas.com/kentucky/louisville/,https://dessertatlas.com/stats/
+36,Raleigh,NC,North Carolina,27,https://dessertatlas.com/north-carolina/raleigh/,https://dessertatlas.com/stats/
+37,Mesa,AZ,Arizona,26,https://dessertatlas.com/arizona/mesa/,https://dessertatlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,25,https://dessertatlas.com/oklahoma/oklahoma-city/,https://dessertatlas.com/stats/
+39,Cincinnati,OH,Ohio,24,https://dessertatlas.com/ohio/cincinnati/,https://dessertatlas.com/stats/
+40,Indianapolis,IN,Indiana,24,https://dessertatlas.com/indiana/indianapolis/,https://dessertatlas.com/stats/
+41,Washington,DC,District of Columbia,24,https://dessertatlas.com/district-of-columbia/washington/,https://dessertatlas.com/stats/
+42,Irvine,CA,California,23,https://dessertatlas.com/california/irvine/,https://dessertatlas.com/stats/
+43,Kansas City,MO,Missouri,23,https://dessertatlas.com/missouri/kansas-city/,https://dessertatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,23,https://dessertatlas.com/pennsylvania/pittsburgh/,https://dessertatlas.com/stats/
+45,Columbia,SC,South Carolina,22,https://dessertatlas.com/south-carolina/columbia/,https://dessertatlas.com/stats/
+46,Fresno,CA,California,22,https://dessertatlas.com/california/fresno/,https://dessertatlas.com/stats/
+47,Virginia Beach,VA,Virginia,22,https://dessertatlas.com/virginia/virginia-beach/,https://dessertatlas.com/stats/
+48,Wichita,KS,Kansas,22,https://dessertatlas.com/kansas/wichita/,https://dessertatlas.com/stats/
+49,Baton Rouge,LA,Louisiana,21,https://dessertatlas.com/louisiana/baton-rouge/,https://dessertatlas.com/stats/
+50,New Orleans,LA,Louisiana,21,https://dessertatlas.com/louisiana/new-orleans/,https://dessertatlas.com/stats/
+51,Anaheim,CA,California,20,https://dessertatlas.com/california/anaheim/,https://dessertatlas.com/stats/
+52,Bakersfield,CA,California,20,https://dessertatlas.com/california/bakersfield/,https://dessertatlas.com/stats/
+53,Boston,MA,Massachusetts,20,https://dessertatlas.com/massachusetts/boston/,https://dessertatlas.com/stats/
+54,Gilbert,AZ,Arizona,20,https://dessertatlas.com/arizona/gilbert/,https://dessertatlas.com/stats/
+55,Plano,TX,Texas,20,https://dessertatlas.com/texas/plano/,https://dessertatlas.com/stats/
+56,Sarasota,FL,Florida,20,https://dessertatlas.com/florida/sarasota/,https://dessertatlas.com/stats/
+57,Chandler,AZ,Arizona,19,https://dessertatlas.com/arizona/chandler/,https://dessertatlas.com/stats/
+58,Frisco,TX,Texas,19,https://dessertatlas.com/texas/frisco/,https://dessertatlas.com/stats/
+59,Minneapolis,MN,Minnesota,19,https://dessertatlas.com/minnesota/minneapolis/,https://dessertatlas.com/stats/
+60,Scottsdale,AZ,Arizona,19,https://dessertatlas.com/arizona/scottsdale/,https://dessertatlas.com/stats/
+61,Berkeley,CA,California,18,https://dessertatlas.com/california/berkeley/,https://dessertatlas.com/stats/
+62,Boca Raton,FL,Florida,18,https://dessertatlas.com/florida/boca-raton/,https://dessertatlas.com/stats/
+63,Long Beach,CA,California,18,https://dessertatlas.com/california/long-beach/,https://dessertatlas.com/stats/
+64,Milwaukee,WI,Wisconsin,18,https://dessertatlas.com/wisconsin/milwaukee/,https://dessertatlas.com/stats/
+65,Saint Louis,MO,Missouri,18,https://dessertatlas.com/missouri/saint-louis/,https://dessertatlas.com/stats/
+66,Arlington,TX,Texas,17,https://dessertatlas.com/texas/arlington/,https://dessertatlas.com/stats/
+67,Charleston,SC,South Carolina,17,https://dessertatlas.com/south-carolina/charleston/,https://dessertatlas.com/stats/
+68,Colorado Springs,CO,Colorado,17,https://dessertatlas.com/colorado/colorado-springs/,https://dessertatlas.com/stats/
+69,Flushing,NY,New York,17,https://dessertatlas.com/new-york/flushing/,https://dessertatlas.com/stats/
+70,Oakland,CA,California,17,https://dessertatlas.com/california/oakland/,https://dessertatlas.com/stats/
+71,Richmond,VA,Virginia,17,https://dessertatlas.com/virginia/richmond/,https://dessertatlas.com/stats/
+72,Sugar Land,TX,Texas,17,https://dessertatlas.com/texas/sugar-land/,https://dessertatlas.com/stats/
+73,Corpus Christi,TX,Texas,16,https://dessertatlas.com/texas/corpus-christi/,https://dessertatlas.com/stats/
+74,Garden Grove,CA,California,16,https://dessertatlas.com/california/garden-grove/,https://dessertatlas.com/stats/
+75,Rochester,NY,New York,16,https://dessertatlas.com/new-york/rochester/,https://dessertatlas.com/stats/
+76,Salt Lake City,UT,Utah,16,https://dessertatlas.com/utah/salt-lake-city/,https://dessertatlas.com/stats/
+77,Tulsa,OK,Oklahoma,16,https://dessertatlas.com/oklahoma/tulsa/,https://dessertatlas.com/stats/
+78,Westminster,CA,California,16,https://dessertatlas.com/california/westminster/,https://dessertatlas.com/stats/
+79,Aurora,CO,Colorado,15,https://dessertatlas.com/colorado/aurora/,https://dessertatlas.com/stats/
+80,Buffalo,NY,New York,15,https://dessertatlas.com/new-york/buffalo/,https://dessertatlas.com/stats/
+81,Costa Mesa,CA,California,15,https://dessertatlas.com/california/costa-mesa/,https://dessertatlas.com/stats/
+82,Glendale,AZ,Arizona,15,https://dessertatlas.com/arizona/glendale/,https://dessertatlas.com/stats/
+83,Grand Rapids,MI,Michigan,15,https://dessertatlas.com/michigan/grand-rapids/,https://dessertatlas.com/stats/
+84,Greensboro,NC,North Carolina,15,https://dessertatlas.com/north-carolina/greensboro/,https://dessertatlas.com/stats/
+85,Orem,UT,Utah,15,https://dessertatlas.com/utah/orem/,https://dessertatlas.com/stats/
+86,Overland Park,KS,Kansas,15,https://dessertatlas.com/kansas/overland-park/,https://dessertatlas.com/stats/
+87,Amarillo,TX,Texas,14,https://dessertatlas.com/texas/amarillo/,https://dessertatlas.com/stats/
+88,Birmingham,AL,Alabama,14,https://dessertatlas.com/alabama/birmingham/,https://dessertatlas.com/stats/
+89,Boise,ID,Idaho,14,https://dessertatlas.com/idaho/boise/,https://dessertatlas.com/stats/
+90,Cleveland,OH,Ohio,14,https://dessertatlas.com/ohio/cleveland/,https://dessertatlas.com/stats/
+91,Durham,NC,North Carolina,14,https://dessertatlas.com/north-carolina/durham/,https://dessertatlas.com/stats/
+92,Fort Myers,FL,Florida,14,https://dessertatlas.com/florida/fort-myers/,https://dessertatlas.com/stats/
+93,Greenville,SC,South Carolina,14,https://dessertatlas.com/south-carolina/greenville/,https://dessertatlas.com/stats/
+94,Henderson,NV,Nevada,14,https://dessertatlas.com/nevada/henderson/,https://dessertatlas.com/stats/
+95,Huntsville,AL,Alabama,14,https://dessertatlas.com/alabama/huntsville/,https://dessertatlas.com/stats/
+96,Little Rock,AR,Arkansas,14,https://dessertatlas.com/arkansas/little-rock/,https://dessertatlas.com/stats/
+97,Orange,CA,California,14,https://dessertatlas.com/california/orange/,https://dessertatlas.com/stats/
+98,San Mateo,CA,California,14,https://dessertatlas.com/california/san-mateo/,https://dessertatlas.com/stats/
+99,Vancouver,WA,Washington,14,https://dessertatlas.com/washington/vancouver/,https://dessertatlas.com/stats/
+100,Bronx,NY,New York,13,https://dessertatlas.com/new-york/bronx/,https://dessertatlas.com/stats/
+101,Carrollton,TX,Texas,13,https://dessertatlas.com/texas/carrollton/,https://dessertatlas.com/stats/
+102,Cypress,TX,Texas,13,https://dessertatlas.com/texas/cypress/,https://dessertatlas.com/stats/
+103,Fayetteville,NC,North Carolina,13,https://dessertatlas.com/north-carolina/fayetteville/,https://dessertatlas.com/stats/
+104,Miami Beach,FL,Florida,13,https://dessertatlas.com/florida/miami-beach/,https://dessertatlas.com/stats/
+105,Naples,FL,Florida,13,https://dessertatlas.com/florida/naples/,https://dessertatlas.com/stats/
+106,Provo,UT,Utah,13,https://dessertatlas.com/utah/provo/,https://dessertatlas.com/stats/
+107,Savannah,GA,Georgia,13,https://dessertatlas.com/georgia/savannah/,https://dessertatlas.com/stats/
+108,Alhambra,CA,California,12,https://dessertatlas.com/california/alhambra/,https://dessertatlas.com/stats/
+109,Arlington,VA,Virginia,12,https://dessertatlas.com/virginia/arlington/,https://dessertatlas.com/stats/
+110,Beaverton,OR,Oregon,12,https://dessertatlas.com/oregon/beaverton/,https://dessertatlas.com/stats/
+111,Bellevue,WA,Washington,12,https://dessertatlas.com/washington/bellevue/,https://dessertatlas.com/stats/
+112,Boynton Beach,FL,Florida,12,https://dessertatlas.com/florida/boynton-beach/,https://dessertatlas.com/stats/
+113,Fort Wayne,IN,Indiana,12,https://dessertatlas.com/indiana/fort-wayne/,https://dessertatlas.com/stats/
+114,Lafayette,LA,Louisiana,12,https://dessertatlas.com/louisiana/lafayette/,https://dessertatlas.com/stats/
+115,Laredo,TX,Texas,12,https://dessertatlas.com/texas/laredo/,https://dessertatlas.com/stats/
+116,Lewisville,TX,Texas,12,https://dessertatlas.com/texas/lewisville/,https://dessertatlas.com/stats/
+117,Lexington,KY,Kentucky,12,https://dessertatlas.com/kentucky/lexington/,https://dessertatlas.com/stats/
+118,Riverside,CA,California,12,https://dessertatlas.com/california/riverside/,https://dessertatlas.com/stats/
+119,Santa Monica,CA,California,12,https://dessertatlas.com/california/santa-monica/,https://dessertatlas.com/stats/
+120,Springfield,MO,Missouri,12,https://dessertatlas.com/missouri/springfield/,https://dessertatlas.com/stats/
+121,Arcadia,CA,California,11,https://dessertatlas.com/california/arcadia/,https://dessertatlas.com/stats/
+122,Buena Park,CA,California,11,https://dessertatlas.com/california/buena-park/,https://dessertatlas.com/stats/
+123,Dayton,OH,Ohio,11,https://dessertatlas.com/ohio/dayton/,https://dessertatlas.com/stats/
+124,Decatur,GA,Georgia,11,https://dessertatlas.com/georgia/decatur/,https://dessertatlas.com/stats/
+125,Detroit,MI,Michigan,11,https://dessertatlas.com/michigan/detroit/,https://dessertatlas.com/stats/
+126,Gaithersburg,MD,Maryland,11,https://dessertatlas.com/maryland/gaithersburg/,https://dessertatlas.com/stats/
+127,Irving,TX,Texas,11,https://dessertatlas.com/texas/irving/,https://dessertatlas.com/stats/
+128,Key West,FL,Florida,11,https://dessertatlas.com/florida/key-west/,https://dessertatlas.com/stats/
+129,Kissimmee,FL,Florida,11,https://dessertatlas.com/florida/kissimmee/,https://dessertatlas.com/stats/
+130,Knoxville,TN,Tennessee,11,https://dessertatlas.com/tennessee/knoxville/,https://dessertatlas.com/stats/
+131,Lancaster,PA,Pennsylvania,11,https://dessertatlas.com/pennsylvania/lancaster/,https://dessertatlas.com/stats/
+132,Lubbock,TX,Texas,11,https://dessertatlas.com/texas/lubbock/,https://dessertatlas.com/stats/
+133,McAllen,TX,Texas,11,https://dessertatlas.com/texas/mcallen/,https://dessertatlas.com/stats/
+134,Myrtle Beach,SC,South Carolina,11,https://dessertatlas.com/south-carolina/myrtle-beach/,https://dessertatlas.com/stats/
+135,Omaha,NE,Nebraska,11,https://dessertatlas.com/nebraska/omaha/,https://dessertatlas.com/stats/
+136,Peoria,AZ,Arizona,11,https://dessertatlas.com/arizona/peoria/,https://dessertatlas.com/stats/
+137,Santa Ana,CA,California,11,https://dessertatlas.com/california/santa-ana/,https://dessertatlas.com/stats/
+138,Santa Clara,CA,California,11,https://dessertatlas.com/california/santa-clara/,https://dessertatlas.com/stats/
+139,Shreveport,LA,Louisiana,11,https://dessertatlas.com/louisiana/shreveport/,https://dessertatlas.com/stats/
+140,Spring,TX,Texas,11,https://dessertatlas.com/texas/spring/,https://dessertatlas.com/stats/
+141,St Louis,MO,Missouri,11,https://dessertatlas.com/missouri/st-louis/,https://dessertatlas.com/stats/
+142,Syracuse,NY,New York,11,https://dessertatlas.com/new-york/syracuse/,https://dessertatlas.com/stats/
+143,Cape Coral,FL,Florida,10,https://dessertatlas.com/florida/cape-coral/,https://dessertatlas.com/stats/
+144,Chattanooga,TN,Tennessee,10,https://dessertatlas.com/tennessee/chattanooga/,https://dessertatlas.com/stats/
+145,Daly City,CA,California,10,https://dessertatlas.com/california/daly-city/,https://dessertatlas.com/stats/
+146,Edmond,OK,Oklahoma,10,https://dessertatlas.com/oklahoma/edmond/,https://dessertatlas.com/stats/
+147,Fort Lauderdale,FL,Florida,10,https://dessertatlas.com/florida/fort-lauderdale/,https://dessertatlas.com/stats/
+148,Hollywood,FL,Florida,10,https://dessertatlas.com/florida/hollywood/,https://dessertatlas.com/stats/
+149,Lakeland,FL,Florida,10,https://dessertatlas.com/florida/lakeland/,https://dessertatlas.com/stats/
+150,Lansing,MI,Michigan,10,https://dessertatlas.com/michigan/lansing/,https://dessertatlas.com/stats/
+151,Logan,UT,Utah,10,https://dessertatlas.com/utah/logan/,https://dessertatlas.com/stats/
+152,McKinney,TX,Texas,10,https://dessertatlas.com/texas/mckinney/,https://dessertatlas.com/stats/
+153,Monterey Park,CA,California,10,https://dessertatlas.com/california/monterey-park/,https://dessertatlas.com/stats/
+154,Naperville,IL,Illinois,10,https://dessertatlas.com/illinois/naperville/,https://dessertatlas.com/stats/
+155,Northridge,CA,California,10,https://dessertatlas.com/california/northridge/,https://dessertatlas.com/stats/
+156,Pasadena,CA,California,10,https://dessertatlas.com/california/pasadena/,https://dessertatlas.com/stats/
+157,Rancho Cucamonga,CA,California,10,https://dessertatlas.com/california/rancho-cucamonga/,https://dessertatlas.com/stats/
+158,Reno,NV,Nevada,10,https://dessertatlas.com/nevada/reno/,https://dessertatlas.com/stats/
+159,Richmond,TX,Texas,10,https://dessertatlas.com/texas/richmond/,https://dessertatlas.com/stats/
+160,St George,UT,Utah,10,https://dessertatlas.com/utah/st-george/,https://dessertatlas.com/stats/
+161,Torrance,CA,California,10,https://dessertatlas.com/california/torrance/,https://dessertatlas.com/stats/
+162,Winston-Salem,NC,North Carolina,10,https://dessertatlas.com/north-carolina/winston-salem/,https://dessertatlas.com/stats/
+163,Asheville,NC,North Carolina,9,https://dessertatlas.com/north-carolina/asheville/,https://dessertatlas.com/stats/
+164,Bowling Green,KY,Kentucky,9,https://dessertatlas.com/kentucky/bowling-green/,https://dessertatlas.com/stats/
+165,Cumming,GA,Georgia,9,https://dessertatlas.com/georgia/cumming/,https://dessertatlas.com/stats/
+166,Fullerton,CA,California,9,https://dessertatlas.com/california/fullerton/,https://dessertatlas.com/stats/
+167,Hialeah,FL,Florida,9,https://dessertatlas.com/florida/hialeah/,https://dessertatlas.com/stats/
+168,Huntington Beach,CA,California,9,https://dessertatlas.com/california/huntington-beach/,https://dessertatlas.com/stats/
+169,Lufkin,TX,Texas,9,https://dessertatlas.com/texas/lufkin/,https://dessertatlas.com/stats/
+170,Marietta,GA,Georgia,9,https://dessertatlas.com/georgia/marietta/,https://dessertatlas.com/stats/
+171,Newnan,GA,Georgia,9,https://dessertatlas.com/georgia/newnan/,https://dessertatlas.com/stats/
+172,Odessa,TX,Texas,9,https://dessertatlas.com/texas/odessa/,https://dessertatlas.com/stats/
+173,Ontario,CA,California,9,https://dessertatlas.com/california/ontario/,https://dessertatlas.com/stats/
+174,Pearland,TX,Texas,9,https://dessertatlas.com/texas/pearland/,https://dessertatlas.com/stats/
+175,Pembroke Pines,FL,Florida,9,https://dessertatlas.com/florida/pembroke-pines/,https://dessertatlas.com/stats/
+176,Richardson,TX,Texas,9,https://dessertatlas.com/texas/richardson/,https://dessertatlas.com/stats/
+177,Salem,OR,Oregon,9,https://dessertatlas.com/oregon/salem/,https://dessertatlas.com/stats/
+178,Santa Clarita,CA,California,9,https://dessertatlas.com/california/santa-clarita/,https://dessertatlas.com/stats/
+179,Tallahassee,FL,Florida,9,https://dessertatlas.com/florida/tallahassee/,https://dessertatlas.com/stats/
+180,Temecula,CA,California,9,https://dessertatlas.com/california/temecula/,https://dessertatlas.com/stats/
+181,Waxahachie,TX,Texas,9,https://dessertatlas.com/texas/waxahachie/,https://dessertatlas.com/stats/
+182,Alexandria,VA,Virginia,8,https://dessertatlas.com/virginia/alexandria/,https://dessertatlas.com/stats/
+183,Anchorage,AK,Alaska,8,https://dessertatlas.com/alaska/anchorage/,https://dessertatlas.com/stats/
+184,Appleton,WI,Wisconsin,8,https://dessertatlas.com/wisconsin/appleton/,https://dessertatlas.com/stats/
+185,Artesia,CA,California,8,https://dessertatlas.com/california/artesia/,https://dessertatlas.com/stats/
+186,Athens,GA,Georgia,8,https://dessertatlas.com/georgia/athens/,https://dessertatlas.com/stats/
+187,Burbank,CA,California,8,https://dessertatlas.com/california/burbank/,https://dessertatlas.com/stats/
+188,Cary,NC,North Carolina,8,https://dessertatlas.com/north-carolina/cary/,https://dessertatlas.com/stats/
+189,Chesapeake,VA,Virginia,8,https://dessertatlas.com/virginia/chesapeake/,https://dessertatlas.com/stats/
+190,Duluth,GA,Georgia,8,https://dessertatlas.com/georgia/duluth/,https://dessertatlas.com/stats/
+191,El Cajon,CA,California,8,https://dessertatlas.com/california/el-cajon/,https://dessertatlas.com/stats/
+192,Elgin,IL,Illinois,8,https://dessertatlas.com/illinois/elgin/,https://dessertatlas.com/stats/
+193,Fontana,CA,California,8,https://dessertatlas.com/california/fontana/,https://dessertatlas.com/stats/
+194,Fremont,CA,California,8,https://dessertatlas.com/california/fremont/,https://dessertatlas.com/stats/
+195,Garland,TX,Texas,8,https://dessertatlas.com/texas/garland/,https://dessertatlas.com/stats/
+196,Gatlinburg,TN,Tennessee,8,https://dessertatlas.com/tennessee/gatlinburg/,https://dessertatlas.com/stats/
+197,Grand Prairie,TX,Texas,8,https://dessertatlas.com/texas/grand-prairie/,https://dessertatlas.com/stats/
+198,Kennesaw,GA,Georgia,8,https://dessertatlas.com/georgia/kennesaw/,https://dessertatlas.com/stats/
+199,Lahaina,HI,Hawaii,8,https://dessertatlas.com/hawaii/lahaina/,https://dessertatlas.com/stats/
+200,Madison,WI,Wisconsin,8,https://dessertatlas.com/wisconsin/madison/,https://dessertatlas.com/stats/
+201,Mobile,AL,Alabama,8,https://dessertatlas.com/alabama/mobile/,https://dessertatlas.com/stats/
+202,National City,CA,California,8,https://dessertatlas.com/california/national-city/,https://dessertatlas.com/stats/
+203,Newport Beach,CA,California,8,https://dessertatlas.com/california/newport-beach/,https://dessertatlas.com/stats/
+204,Norcross,GA,Georgia,8,https://dessertatlas.com/georgia/norcross/,https://dessertatlas.com/stats/
+205,Norfolk,VA,Virginia,8,https://dessertatlas.com/virginia/norfolk/,https://dessertatlas.com/stats/
+206,North Hollywood,CA,California,8,https://dessertatlas.com/california/north-hollywood/,https://dessertatlas.com/stats/
+207,Paterson,NJ,New Jersey,8,https://dessertatlas.com/new-jersey/paterson/,https://dessertatlas.com/stats/
+208,Roseville,CA,California,8,https://dessertatlas.com/california/roseville/,https://dessertatlas.com/stats/
+209,San Gabriel,CA,California,8,https://dessertatlas.com/california/san-gabriel/,https://dessertatlas.com/stats/
+210,Santa Barbara,CA,California,8,https://dessertatlas.com/california/santa-barbara/,https://dessertatlas.com/stats/
+211,Santa Cruz,CA,California,8,https://dessertatlas.com/california/santa-cruz/,https://dessertatlas.com/stats/
+212,Southlake,TX,Texas,8,https://dessertatlas.com/texas/southlake/,https://dessertatlas.com/stats/
+213,Stockton,CA,California,8,https://dessertatlas.com/california/stockton/,https://dessertatlas.com/stats/
+214,Sunnyvale,CA,California,8,https://dessertatlas.com/california/sunnyvale/,https://dessertatlas.com/stats/
+215,Sunrise,FL,Florida,8,https://dessertatlas.com/florida/sunrise/,https://dessertatlas.com/stats/
+216,Suwanee,GA,Georgia,8,https://dessertatlas.com/georgia/suwanee/,https://dessertatlas.com/stats/
+217,Tempe,AZ,Arizona,8,https://dessertatlas.com/arizona/tempe/,https://dessertatlas.com/stats/
+218,The Woodlands,TX,Texas,8,https://dessertatlas.com/texas/the-woodlands/,https://dessertatlas.com/stats/
+219,West Palm Beach,FL,Florida,8,https://dessertatlas.com/florida/west-palm-beach/,https://dessertatlas.com/stats/
+220,Abilene,TX,Texas,7,https://dessertatlas.com/texas/abilene/,https://dessertatlas.com/stats/
+221,Albany,NY,New York,7,https://dessertatlas.com/new-york/albany/,https://dessertatlas.com/stats/
+222,American Fork,UT,Utah,7,https://dessertatlas.com/utah/american-fork/,https://dessertatlas.com/stats/
+223,Astoria,NY,New York,7,https://dessertatlas.com/new-york/astoria/,https://dessertatlas.com/stats/
+224,Beaumont,TX,Texas,7,https://dessertatlas.com/texas/beaumont/,https://dessertatlas.com/stats/
+225,Bethesda,MD,Maryland,7,https://dessertatlas.com/maryland/bethesda/,https://dessertatlas.com/stats/
+226,Beverly Hills,CA,California,7,https://dessertatlas.com/california/beverly-hills/,https://dessertatlas.com/stats/
+227,Boulder,CO,Colorado,7,https://dessertatlas.com/colorado/boulder/,https://dessertatlas.com/stats/
+228,Brandon,FL,Florida,7,https://dessertatlas.com/florida/brandon/,https://dessertatlas.com/stats/
+229,Brownsville,TX,Texas,7,https://dessertatlas.com/texas/brownsville/,https://dessertatlas.com/stats/
+230,Buford,GA,Georgia,7,https://dessertatlas.com/georgia/buford/,https://dessertatlas.com/stats/
+231,Carlsbad,CA,California,7,https://dessertatlas.com/california/carlsbad/,https://dessertatlas.com/stats/
+232,Chula Vista,CA,California,7,https://dessertatlas.com/california/chula-vista/,https://dessertatlas.com/stats/
+233,Columbus,GA,Georgia,7,https://dessertatlas.com/georgia/columbus/,https://dessertatlas.com/stats/
+234,Dearborn,MI,Michigan,7,https://dessertatlas.com/michigan/dearborn/,https://dessertatlas.com/stats/
+235,Delray Beach,FL,Florida,7,https://dessertatlas.com/florida/delray-beach/,https://dessertatlas.com/stats/
+236,Denton,TX,Texas,7,https://dessertatlas.com/texas/denton/,https://dessertatlas.com/stats/
+237,Draper,UT,Utah,7,https://dessertatlas.com/utah/draper/,https://dessertatlas.com/stats/
+238,Elk Grove,CA,California,7,https://dessertatlas.com/california/elk-grove/,https://dessertatlas.com/stats/
+239,Evansville,IN,Indiana,7,https://dessertatlas.com/indiana/evansville/,https://dessertatlas.com/stats/
+240,Fairfax,VA,Virginia,7,https://dessertatlas.com/virginia/fairfax/,https://dessertatlas.com/stats/
+241,Florence,SC,South Carolina,7,https://dessertatlas.com/south-carolina/florence/,https://dessertatlas.com/stats/
+242,Franklin,TN,Tennessee,7,https://dessertatlas.com/tennessee/franklin/,https://dessertatlas.com/stats/
+243,Grand Junction,CO,Colorado,7,https://dessertatlas.com/colorado/grand-junction/,https://dessertatlas.com/stats/
+244,Hattiesburg,MS,Mississippi,7,https://dessertatlas.com/mississippi/hattiesburg/,https://dessertatlas.com/stats/
+245,Lawrenceville,GA,Georgia,7,https://dessertatlas.com/georgia/lawrenceville/,https://dessertatlas.com/stats/
+246,Lynchburg,VA,Virginia,7,https://dessertatlas.com/virginia/lynchburg/,https://dessertatlas.com/stats/
+247,Macon,GA,Georgia,7,https://dessertatlas.com/georgia/macon/,https://dessertatlas.com/stats/
+248,Magnolia,TX,Texas,7,https://dessertatlas.com/texas/magnolia/,https://dessertatlas.com/stats/
+249,Modesto,CA,California,7,https://dessertatlas.com/california/modesto/,https://dessertatlas.com/stats/
+250,Newark,CA,California,7,https://dessertatlas.com/california/newark/,https://dessertatlas.com/stats/

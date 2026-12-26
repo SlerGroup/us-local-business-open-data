@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1776,39431263,4.5,73.1,15.1,https://catholicchurchatlas.com/stats/
+NY,New York,1711,19867248,8.61,72.8,10.0,https://catholicchurchatlas.com/stats/
+TX,Texas,1656,31290831,5.29,69.3,10.1,https://catholicchurchatlas.com/stats/
+PA,Pennsylvania,1341,13078751,10.25,73.6,11.6,https://catholicchurchatlas.com/stats/
+IL,Illinois,1090,12710158,8.58,79.8,11.7,https://catholicchurchatlas.com/stats/
+OH,Ohio,1004,11883304,8.45,75.6,12.2,https://catholicchurchatlas.com/stats/
+MI,Michigan,863,10140459,8.51,78.2,12.2,https://catholicchurchatlas.com/stats/
+NJ,New Jersey,856,9500851,9.01,79.0,12.5,https://catholicchurchatlas.com/stats/
+WI,Wisconsin,854,5960975,14.33,75.3,13.7,https://catholicchurchatlas.com/stats/
+FL,Florida,839,23372215,3.59,72.9,17.5,https://catholicchurchatlas.com/stats/
+MA,Massachusetts,720,7136171,10.09,74.7,9.9,https://catholicchurchatlas.com/stats/
+MN,Minnesota,662,5793151,11.43,76.4,13.0,https://catholicchurchatlas.com/stats/
+LA,Louisiana,635,4597740,13.81,72.8,11.8,https://catholicchurchatlas.com/stats/
+MO,Missouri,513,6245466,8.21,78.4,9.0,https://catholicchurchatlas.com/stats/
+IN,Indiana,484,6924275,6.99,76.9,9.3,https://catholicchurchatlas.com/stats/
+IA,Iowa,440,3241488,13.57,71.4,8.9,https://catholicchurchatlas.com/stats/
+CT,Connecticut,390,3675069,10.61,74.6,13.1,https://catholicchurchatlas.com/stats/
+MD,Maryland,373,6263220,5.96,76.4,8.6,https://catholicchurchatlas.com/stats/
+KY,Kentucky,344,4588372,7.5,75.9,13.1,https://catholicchurchatlas.com/stats/
+NE,Nebraska,337,2005465,16.8,68.2,7.4,https://catholicchurchatlas.com/stats/
+KS,Kansas,334,2970606,11.24,75.4,5.7,https://catholicchurchatlas.com/stats/
+AZ,Arizona,327,7582384,4.31,70.3,13.8,https://catholicchurchatlas.com/stats/
+WA,Washington,322,7958180,4.05,80.7,11.8,https://catholicchurchatlas.com/stats/
+VA,Virginia,318,8811195,3.61,79.6,14.8,https://catholicchurchatlas.com/stats/
+CO,Colorado,316,5957493,5.3,74.4,13.3,https://catholicchurchatlas.com/stats/
+NC,North Carolina,263,11046024,2.38,76.4,19.0,https://catholicchurchatlas.com/stats/
+NM,New Mexico,254,2130256,11.92,57.1,10.2,https://catholicchurchatlas.com/stats/
+GA,Georgia,250,11180878,2.24,76.8,12.8,https://catholicchurchatlas.com/stats/
+OK,Oklahoma,212,4095393,5.18,66.0,9.4,https://catholicchurchatlas.com/stats/
+AL,Alabama,203,5157699,3.94,79.3,10.8,https://catholicchurchatlas.com/stats/
+TN,Tennessee,198,7227750,2.74,77.3,11.1,https://catholicchurchatlas.com/stats/
+OR,Oregon,191,4272371,4.47,74.3,12.6,https://catholicchurchatlas.com/stats/
+ND,North Dakota,173,796568,21.72,72.8,5.2,https://catholicchurchatlas.com/stats/
+SD,South Dakota,168,924669,18.17,64.9,9.5,https://catholicchurchatlas.com/stats/
+MS,Mississippi,167,2943045,5.67,66.5,6.6,https://catholicchurchatlas.com/stats/
+RI,Rhode Island,157,1112308,14.11,79.0,19.1,https://catholicchurchatlas.com/stats/
+SC,South Carolina,143,5478831,2.61,73.4,20.3,https://catholicchurchatlas.com/stats/
+AR,Arkansas,139,3088354,4.5,70.5,16.5,https://catholicchurchatlas.com/stats/
+MT,Montana,139,1137233,12.22,59.0,12.2,https://catholicchurchatlas.com/stats/
+WV,West Virginia,138,1769979,7.8,70.3,19.6,https://catholicchurchatlas.com/stats/
+ME,Maine,132,1405012,9.39,70.5,3.0,https://catholicchurchatlas.com/stats/
+NH,New Hampshire,123,1409032,8.73,79.7,12.2,https://catholicchurchatlas.com/stats/
+HI,Hawaii,98,1446146,6.78,72.4,10.2,https://catholicchurchatlas.com/stats/
+NV,Nevada,95,3267467,2.91,73.7,20.0,https://catholicchurchatlas.com/stats/
+VT,Vermont,86,648493,13.26,72.1,2.3,https://catholicchurchatlas.com/stats/
+ID,Idaho,85,2001619,4.25,71.8,5.9,https://catholicchurchatlas.com/stats/
+DC,District of Columbia,73,702250,10.4,76.7,11.0,https://catholicchurchatlas.com/stats/
+UT,Utah,73,3503613,2.08,79.5,21.9,https://catholicchurchatlas.com/stats/
+DE,Delaware,59,1051917,5.61,74.6,13.6,https://catholicchurchatlas.com/stats/
+AK,Alaska,49,740133,6.62,75.5,4.1,https://catholicchurchatlas.com/stats/
+WY,Wyoming,49,587618,8.34,75.5,12.2,https://catholicchurchatlas.com/stats/

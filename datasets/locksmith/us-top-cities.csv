@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,342,https://locksmithatlas.com/texas/houston/,https://locksmithatlas.com/stats/
+2,New York,NY,New York,282,https://locksmithatlas.com/new-york/new-york/,https://locksmithatlas.com/stats/
+3,San Antonio,TX,Texas,238,https://locksmithatlas.com/texas/san-antonio/,https://locksmithatlas.com/stats/
+4,Los Angeles,CA,California,235,https://locksmithatlas.com/california/los-angeles/,https://locksmithatlas.com/stats/
+5,Chicago,IL,Illinois,232,https://locksmithatlas.com/illinois/chicago/,https://locksmithatlas.com/stats/
+6,Austin,TX,Texas,205,https://locksmithatlas.com/texas/austin/,https://locksmithatlas.com/stats/
+7,Dallas,TX,Texas,203,https://locksmithatlas.com/texas/dallas/,https://locksmithatlas.com/stats/
+8,Las Vegas,NV,Nevada,192,https://locksmithatlas.com/nevada/las-vegas/,https://locksmithatlas.com/stats/
+9,San Diego,CA,California,180,https://locksmithatlas.com/california/san-diego/,https://locksmithatlas.com/stats/
+10,Atlanta,GA,Georgia,179,https://locksmithatlas.com/georgia/atlanta/,https://locksmithatlas.com/stats/
+11,Phoenix,AZ,Arizona,179,https://locksmithatlas.com/arizona/phoenix/,https://locksmithatlas.com/stats/
+12,Seattle,WA,Washington,179,https://locksmithatlas.com/washington/seattle/,https://locksmithatlas.com/stats/
+13,Miami,FL,Florida,172,https://locksmithatlas.com/florida/miami/,https://locksmithatlas.com/stats/
+14,Indianapolis,IN,Indiana,168,https://locksmithatlas.com/indiana/indianapolis/,https://locksmithatlas.com/stats/
+15,Denver,CO,Colorado,151,https://locksmithatlas.com/colorado/denver/,https://locksmithatlas.com/stats/
+16,Orlando,FL,Florida,147,https://locksmithatlas.com/florida/orlando/,https://locksmithatlas.com/stats/
+17,Philadelphia,PA,Pennsylvania,138,https://locksmithatlas.com/pennsylvania/philadelphia/,https://locksmithatlas.com/stats/
+18,Tucson,AZ,Arizona,135,https://locksmithatlas.com/arizona/tucson/,https://locksmithatlas.com/stats/
+19,Brooklyn,NY,New York,125,https://locksmithatlas.com/new-york/brooklyn/,https://locksmithatlas.com/stats/
+20,San Jose,CA,California,111,https://locksmithatlas.com/california/san-jose/,https://locksmithatlas.com/stats/
+21,Jacksonville,FL,Florida,108,https://locksmithatlas.com/florida/jacksonville/,https://locksmithatlas.com/stats/
+22,Tampa,FL,Florida,108,https://locksmithatlas.com/florida/tampa/,https://locksmithatlas.com/stats/
+23,Columbus,OH,Ohio,100,https://locksmithatlas.com/ohio/columbus/,https://locksmithatlas.com/stats/
+24,Baltimore,MD,Maryland,99,https://locksmithatlas.com/maryland/baltimore/,https://locksmithatlas.com/stats/
+25,Fort Worth,TX,Texas,91,https://locksmithatlas.com/texas/fort-worth/,https://locksmithatlas.com/stats/
+26,Sacramento,CA,California,87,https://locksmithatlas.com/california/sacramento/,https://locksmithatlas.com/stats/
+27,Cincinnati,OH,Ohio,83,https://locksmithatlas.com/ohio/cincinnati/,https://locksmithatlas.com/stats/
+28,Washington,DC,District of Columbia,83,https://locksmithatlas.com/district-of-columbia/washington/,https://locksmithatlas.com/stats/
+29,Nashville,TN,Tennessee,82,https://locksmithatlas.com/tennessee/nashville/,https://locksmithatlas.com/stats/
+30,Charlotte,NC,North Carolina,78,https://locksmithatlas.com/north-carolina/charlotte/,https://locksmithatlas.com/stats/
+31,Portland,OR,Oregon,78,https://locksmithatlas.com/oregon/portland/,https://locksmithatlas.com/stats/
+32,San Francisco,CA,California,78,https://locksmithatlas.com/california/san-francisco/,https://locksmithatlas.com/stats/
+33,Oklahoma City,OK,Oklahoma,76,https://locksmithatlas.com/oklahoma/oklahoma-city/,https://locksmithatlas.com/stats/
+34,Mesa,AZ,Arizona,72,https://locksmithatlas.com/arizona/mesa/,https://locksmithatlas.com/stats/
+35,Plano,TX,Texas,70,https://locksmithatlas.com/texas/plano/,https://locksmithatlas.com/stats/
+36,Glendale,AZ,Arizona,69,https://locksmithatlas.com/arizona/glendale/,https://locksmithatlas.com/stats/
+37,Bronx,NY,New York,67,https://locksmithatlas.com/new-york/bronx/,https://locksmithatlas.com/stats/
+38,Aurora,CO,Colorado,66,https://locksmithatlas.com/colorado/aurora/,https://locksmithatlas.com/stats/
+39,Louisville,KY,Kentucky,66,https://locksmithatlas.com/kentucky/louisville/,https://locksmithatlas.com/stats/
+40,Colorado Springs,CO,Colorado,64,https://locksmithatlas.com/colorado/colorado-springs/,https://locksmithatlas.com/stats/
+41,Albuquerque,NM,New Mexico,63,https://locksmithatlas.com/new-mexico/albuquerque/,https://locksmithatlas.com/stats/
+42,Detroit,MI,Michigan,61,https://locksmithatlas.com/michigan/detroit/,https://locksmithatlas.com/stats/
+43,Arlington,TX,Texas,59,https://locksmithatlas.com/texas/arlington/,https://locksmithatlas.com/stats/
+44,Fresno,CA,California,58,https://locksmithatlas.com/california/fresno/,https://locksmithatlas.com/stats/
+45,Pittsburgh,PA,Pennsylvania,58,https://locksmithatlas.com/pennsylvania/pittsburgh/,https://locksmithatlas.com/stats/
+46,Omaha,NE,Nebraska,54,https://locksmithatlas.com/nebraska/omaha/,https://locksmithatlas.com/stats/
+47,Spring,TX,Texas,54,https://locksmithatlas.com/texas/spring/,https://locksmithatlas.com/stats/
+48,Fort Lauderdale,FL,Florida,53,https://locksmithatlas.com/florida/fort-lauderdale/,https://locksmithatlas.com/stats/
+49,Tacoma,WA,Washington,53,https://locksmithatlas.com/washington/tacoma/,https://locksmithatlas.com/stats/
+50,Scottsdale,AZ,Arizona,52,https://locksmithatlas.com/arizona/scottsdale/,https://locksmithatlas.com/stats/
+51,Boston,MA,Massachusetts,51,https://locksmithatlas.com/massachusetts/boston/,https://locksmithatlas.com/stats/
+52,Alexandria,VA,Virginia,50,https://locksmithatlas.com/virginia/alexandria/,https://locksmithatlas.com/stats/
+53,Marietta,GA,Georgia,50,https://locksmithatlas.com/georgia/marietta/,https://locksmithatlas.com/stats/
+54,Virginia Beach,VA,Virginia,48,https://locksmithatlas.com/virginia/virginia-beach/,https://locksmithatlas.com/stats/
+55,Cleveland,OH,Ohio,47,https://locksmithatlas.com/ohio/cleveland/,https://locksmithatlas.com/stats/
+56,El Paso,TX,Texas,46,https://locksmithatlas.com/texas/el-paso/,https://locksmithatlas.com/stats/
+57,Kansas City,MO,Missouri,45,https://locksmithatlas.com/missouri/kansas-city/,https://locksmithatlas.com/stats/
+58,Knoxville,TN,Tennessee,45,https://locksmithatlas.com/tennessee/knoxville/,https://locksmithatlas.com/stats/
+59,Katy,TX,Texas,44,https://locksmithatlas.com/texas/katy/,https://locksmithatlas.com/stats/
+60,Long Beach,CA,California,44,https://locksmithatlas.com/california/long-beach/,https://locksmithatlas.com/stats/
+61,Memphis,TN,Tennessee,42,https://locksmithatlas.com/tennessee/memphis/,https://locksmithatlas.com/stats/
+62,Milwaukee,WI,Wisconsin,42,https://locksmithatlas.com/wisconsin/milwaukee/,https://locksmithatlas.com/stats/
+63,Tulsa,OK,Oklahoma,42,https://locksmithatlas.com/oklahoma/tulsa/,https://locksmithatlas.com/stats/
+64,Alpharetta,GA,Georgia,41,https://locksmithatlas.com/georgia/alpharetta/,https://locksmithatlas.com/stats/
+65,Bakersfield,CA,California,40,https://locksmithatlas.com/california/bakersfield/,https://locksmithatlas.com/stats/
+66,Saint Louis,MO,Missouri,40,https://locksmithatlas.com/missouri/saint-louis/,https://locksmithatlas.com/stats/
+67,Chandler,AZ,Arizona,39,https://locksmithatlas.com/arizona/chandler/,https://locksmithatlas.com/stats/
+68,Irvine,CA,California,39,https://locksmithatlas.com/california/irvine/,https://locksmithatlas.com/stats/
+69,Raleigh,NC,North Carolina,39,https://locksmithatlas.com/north-carolina/raleigh/,https://locksmithatlas.com/stats/
+70,Staten Island,NY,New York,39,https://locksmithatlas.com/new-york/staten-island/,https://locksmithatlas.com/stats/
+71,Kissimmee,FL,Florida,38,https://locksmithatlas.com/florida/kissimmee/,https://locksmithatlas.com/stats/
+72,Richmond,VA,Virginia,38,https://locksmithatlas.com/virginia/richmond/,https://locksmithatlas.com/stats/
+73,Jersey City,NJ,New Jersey,37,https://locksmithatlas.com/new-jersey/jersey-city/,https://locksmithatlas.com/stats/
+74,Peoria,AZ,Arizona,37,https://locksmithatlas.com/arizona/peoria/,https://locksmithatlas.com/stats/
+75,Gilbert,AZ,Arizona,36,https://locksmithatlas.com/arizona/gilbert/,https://locksmithatlas.com/stats/
+76,Irving,TX,Texas,36,https://locksmithatlas.com/texas/irving/,https://locksmithatlas.com/stats/
+77,McKinney,TX,Texas,36,https://locksmithatlas.com/texas/mckinney/,https://locksmithatlas.com/stats/
+78,Oakland,CA,California,36,https://locksmithatlas.com/california/oakland/,https://locksmithatlas.com/stats/
+79,Salt Lake City,UT,Utah,36,https://locksmithatlas.com/utah/salt-lake-city/,https://locksmithatlas.com/stats/
+80,Tempe,AZ,Arizona,36,https://locksmithatlas.com/arizona/tempe/,https://locksmithatlas.com/stats/
+81,Arvada,CO,Colorado,35,https://locksmithatlas.com/colorado/arvada/,https://locksmithatlas.com/stats/
+82,Baton Rouge,LA,Louisiana,35,https://locksmithatlas.com/louisiana/baton-rouge/,https://locksmithatlas.com/stats/
+83,Bellevue,WA,Washington,35,https://locksmithatlas.com/washington/bellevue/,https://locksmithatlas.com/stats/
+84,Hialeah,FL,Florida,35,https://locksmithatlas.com/florida/hialeah/,https://locksmithatlas.com/stats/
+85,Anaheim,CA,California,34,https://locksmithatlas.com/california/anaheim/,https://locksmithatlas.com/stats/
+86,Garland,TX,Texas,34,https://locksmithatlas.com/texas/garland/,https://locksmithatlas.com/stats/
+87,Sarasota,FL,Florida,34,https://locksmithatlas.com/florida/sarasota/,https://locksmithatlas.com/stats/
+88,Providence,RI,Rhode Island,33,https://locksmithatlas.com/rhode-island/providence/,https://locksmithatlas.com/stats/
+89,Silver Spring,MD,Maryland,33,https://locksmithatlas.com/maryland/silver-spring/,https://locksmithatlas.com/stats/
+90,Chula Vista,CA,California,32,https://locksmithatlas.com/california/chula-vista/,https://locksmithatlas.com/stats/
+91,Dayton,OH,Ohio,32,https://locksmithatlas.com/ohio/dayton/,https://locksmithatlas.com/stats/
+92,Kent,WA,Washington,32,https://locksmithatlas.com/washington/kent/,https://locksmithatlas.com/stats/
+93,Rockville,MD,Maryland,32,https://locksmithatlas.com/maryland/rockville/,https://locksmithatlas.com/stats/
+94,Wichita,KS,Kansas,32,https://locksmithatlas.com/kansas/wichita/,https://locksmithatlas.com/stats/
+95,Decatur,GA,Georgia,31,https://locksmithatlas.com/georgia/decatur/,https://locksmithatlas.com/stats/
+96,Fort Myers,FL,Florida,31,https://locksmithatlas.com/florida/fort-myers/,https://locksmithatlas.com/stats/
+97,Lawrenceville,GA,Georgia,31,https://locksmithatlas.com/georgia/lawrenceville/,https://locksmithatlas.com/stats/
+98,Littleton,CO,Colorado,31,https://locksmithatlas.com/colorado/littleton/,https://locksmithatlas.com/stats/
+99,Vancouver,WA,Washington,31,https://locksmithatlas.com/washington/vancouver/,https://locksmithatlas.com/stats/
+100,West Palm Beach,FL,Florida,31,https://locksmithatlas.com/florida/west-palm-beach/,https://locksmithatlas.com/stats/
+101,Arlington,VA,Virginia,30,https://locksmithatlas.com/virginia/arlington/,https://locksmithatlas.com/stats/
+102,Denton,TX,Texas,30,https://locksmithatlas.com/texas/denton/,https://locksmithatlas.com/stats/
+103,Henderson,NV,Nevada,30,https://locksmithatlas.com/nevada/henderson/,https://locksmithatlas.com/stats/
+104,Hollywood,FL,Florida,30,https://locksmithatlas.com/florida/hollywood/,https://locksmithatlas.com/stats/
+105,Minneapolis,MN,Minnesota,30,https://locksmithatlas.com/minnesota/minneapolis/,https://locksmithatlas.com/stats/
+106,Reno,NV,Nevada,30,https://locksmithatlas.com/nevada/reno/,https://locksmithatlas.com/stats/
+107,Everett,WA,Washington,29,https://locksmithatlas.com/washington/everett/,https://locksmithatlas.com/stats/
+108,Naples,FL,Florida,29,https://locksmithatlas.com/florida/naples/,https://locksmithatlas.com/stats/
+109,Riverside,CA,California,28,https://locksmithatlas.com/california/riverside/,https://locksmithatlas.com/stats/
+110,Round Rock,TX,Texas,28,https://locksmithatlas.com/texas/round-rock/,https://locksmithatlas.com/stats/
+111,Torrance,CA,California,28,https://locksmithatlas.com/california/torrance/,https://locksmithatlas.com/stats/
+112,Boca Raton,FL,Florida,27,https://locksmithatlas.com/florida/boca-raton/,https://locksmithatlas.com/stats/
+113,Boise,ID,Idaho,27,https://locksmithatlas.com/idaho/boise/,https://locksmithatlas.com/stats/
+114,Boulder,CO,Colorado,27,https://locksmithatlas.com/colorado/boulder/,https://locksmithatlas.com/stats/
+115,Glendale,CA,California,27,https://locksmithatlas.com/california/glendale/,https://locksmithatlas.com/stats/
+116,Pompano Beach,FL,Florida,27,https://locksmithatlas.com/florida/pompano-beach/,https://locksmithatlas.com/stats/
+117,Richardson,TX,Texas,27,https://locksmithatlas.com/texas/richardson/,https://locksmithatlas.com/stats/
+118,Rochester,NY,New York,27,https://locksmithatlas.com/new-york/rochester/,https://locksmithatlas.com/stats/
+119,Tallahassee,FL,Florida,27,https://locksmithatlas.com/florida/tallahassee/,https://locksmithatlas.com/stats/
+120,Cypress,TX,Texas,26,https://locksmithatlas.com/texas/cypress/,https://locksmithatlas.com/stats/
+121,Fort Wayne,IN,Indiana,26,https://locksmithatlas.com/indiana/fort-wayne/,https://locksmithatlas.com/stats/
+122,Grand Rapids,MI,Michigan,26,https://locksmithatlas.com/michigan/grand-rapids/,https://locksmithatlas.com/stats/
+123,Lexington,KY,Kentucky,26,https://locksmithatlas.com/kentucky/lexington/,https://locksmithatlas.com/stats/
+124,Huntsville,AL,Alabama,25,https://locksmithatlas.com/alabama/huntsville/,https://locksmithatlas.com/stats/
+125,Lakewood,CO,Colorado,25,https://locksmithatlas.com/colorado/lakewood/,https://locksmithatlas.com/stats/
+126,New Orleans,LA,Louisiana,25,https://locksmithatlas.com/louisiana/new-orleans/,https://locksmithatlas.com/stats/
+127,Norfolk,VA,Virginia,25,https://locksmithatlas.com/virginia/norfolk/,https://locksmithatlas.com/stats/
+128,Renton,WA,Washington,25,https://locksmithatlas.com/washington/renton/,https://locksmithatlas.com/stats/
+129,Salem,OR,Oregon,25,https://locksmithatlas.com/oregon/salem/,https://locksmithatlas.com/stats/
+130,Savannah,GA,Georgia,25,https://locksmithatlas.com/georgia/savannah/,https://locksmithatlas.com/stats/
+131,Spokane,WA,Washington,25,https://locksmithatlas.com/washington/spokane/,https://locksmithatlas.com/stats/
+132,Fairfax,VA,Virginia,24,https://locksmithatlas.com/virginia/fairfax/,https://locksmithatlas.com/stats/
+133,Fremont,CA,California,24,https://locksmithatlas.com/california/fremont/,https://locksmithatlas.com/stats/
+134,Huntington Beach,CA,California,24,https://locksmithatlas.com/california/huntington-beach/,https://locksmithatlas.com/stats/
+135,Pearland,TX,Texas,24,https://locksmithatlas.com/texas/pearland/,https://locksmithatlas.com/stats/
+136,Redmond,WA,Washington,24,https://locksmithatlas.com/washington/redmond/,https://locksmithatlas.com/stats/
+137,Santa Ana,CA,California,24,https://locksmithatlas.com/california/santa-ana/,https://locksmithatlas.com/stats/
+138,Santa Clara,CA,California,24,https://locksmithatlas.com/california/santa-clara/,https://locksmithatlas.com/stats/
+139,Springfield,MO,Missouri,24,https://locksmithatlas.com/missouri/springfield/,https://locksmithatlas.com/stats/
+140,Toledo,OH,Ohio,24,https://locksmithatlas.com/ohio/toledo/,https://locksmithatlas.com/stats/
+141,Birmingham,AL,Alabama,23,https://locksmithatlas.com/alabama/birmingham/,https://locksmithatlas.com/stats/
+142,Buffalo,NY,New York,23,https://locksmithatlas.com/new-york/buffalo/,https://locksmithatlas.com/stats/
+143,Burbank,CA,California,23,https://locksmithatlas.com/california/burbank/,https://locksmithatlas.com/stats/
+144,Greensboro,NC,North Carolina,23,https://locksmithatlas.com/north-carolina/greensboro/,https://locksmithatlas.com/stats/
+145,Greenville,SC,South Carolina,23,https://locksmithatlas.com/south-carolina/greenville/,https://locksmithatlas.com/stats/
+146,Kirkland,WA,Washington,23,https://locksmithatlas.com/washington/kirkland/,https://locksmithatlas.com/stats/
+147,Surprise,AZ,Arizona,23,https://locksmithatlas.com/arizona/surprise/,https://locksmithatlas.com/stats/
+148,Bradenton,FL,Florida,22,https://locksmithatlas.com/florida/bradenton/,https://locksmithatlas.com/stats/
+149,Carrollton,TX,Texas,22,https://locksmithatlas.com/texas/carrollton/,https://locksmithatlas.com/stats/
+150,Clearwater,FL,Florida,22,https://locksmithatlas.com/florida/clearwater/,https://locksmithatlas.com/stats/
+151,Humble,TX,Texas,22,https://locksmithatlas.com/texas/humble/,https://locksmithatlas.com/stats/
+152,Lubbock,TX,Texas,22,https://locksmithatlas.com/texas/lubbock/,https://locksmithatlas.com/stats/
+153,Myrtle Beach,SC,South Carolina,22,https://locksmithatlas.com/south-carolina/myrtle-beach/,https://locksmithatlas.com/stats/
+154,Wilmington,NC,North Carolina,22,https://locksmithatlas.com/north-carolina/wilmington/,https://locksmithatlas.com/stats/
+155,Acworth,GA,Georgia,21,https://locksmithatlas.com/georgia/acworth/,https://locksmithatlas.com/stats/
+156,Anchorage,AK,Alaska,21,https://locksmithatlas.com/alaska/anchorage/,https://locksmithatlas.com/stats/
+157,Carmel,IN,Indiana,21,https://locksmithatlas.com/indiana/carmel/,https://locksmithatlas.com/stats/
+158,Centennial,CO,Colorado,21,https://locksmithatlas.com/colorado/centennial/,https://locksmithatlas.com/stats/
+159,Chesapeake,VA,Virginia,21,https://locksmithatlas.com/virginia/chesapeake/,https://locksmithatlas.com/stats/
+160,Coral Springs,FL,Florida,21,https://locksmithatlas.com/florida/coral-springs/,https://locksmithatlas.com/stats/
+161,Douglasville,GA,Georgia,21,https://locksmithatlas.com/georgia/douglasville/,https://locksmithatlas.com/stats/
+162,Flushing,NY,New York,21,https://locksmithatlas.com/new-york/flushing/,https://locksmithatlas.com/stats/
+163,Fort Collins,CO,Colorado,21,https://locksmithatlas.com/colorado/fort-collins/,https://locksmithatlas.com/stats/
+164,Gaithersburg,MD,Maryland,21,https://locksmithatlas.com/maryland/gaithersburg/,https://locksmithatlas.com/stats/
+165,Hyattsville,MD,Maryland,21,https://locksmithatlas.com/maryland/hyattsville/,https://locksmithatlas.com/stats/
+166,Lewisville,TX,Texas,21,https://locksmithatlas.com/texas/lewisville/,https://locksmithatlas.com/stats/
+167,Madison,WI,Wisconsin,21,https://locksmithatlas.com/wisconsin/madison/,https://locksmithatlas.com/stats/
+168,Mesquite,TX,Texas,21,https://locksmithatlas.com/texas/mesquite/,https://locksmithatlas.com/stats/
+169,Murfreesboro,TN,Tennessee,21,https://locksmithatlas.com/tennessee/murfreesboro/,https://locksmithatlas.com/stats/
+170,New Braunfels,TX,Texas,21,https://locksmithatlas.com/texas/new-braunfels/,https://locksmithatlas.com/stats/
+171,Pensacola,FL,Florida,21,https://locksmithatlas.com/florida/pensacola/,https://locksmithatlas.com/stats/
+172,Rancho Cucamonga,CA,California,21,https://locksmithatlas.com/california/rancho-cucamonga/,https://locksmithatlas.com/stats/
+173,Roseville,CA,California,21,https://locksmithatlas.com/california/roseville/,https://locksmithatlas.com/stats/
+174,Sherman Oaks,CA,California,21,https://locksmithatlas.com/california/sherman-oaks/,https://locksmithatlas.com/stats/
+175,Cumming,GA,Georgia,20,https://locksmithatlas.com/georgia/cumming/,https://locksmithatlas.com/stats/
+176,Federal Way,WA,Washington,20,https://locksmithatlas.com/washington/federal-way/,https://locksmithatlas.com/stats/
+177,Greenwood,IN,Indiana,20,https://locksmithatlas.com/indiana/greenwood/,https://locksmithatlas.com/stats/
+178,Hayward,CA,California,20,https://locksmithatlas.com/california/hayward/,https://locksmithatlas.com/stats/
+179,Lakeland,FL,Florida,20,https://locksmithatlas.com/florida/lakeland/,https://locksmithatlas.com/stats/
+180,Missouri City,TX,Texas,20,https://locksmithatlas.com/texas/missouri-city/,https://locksmithatlas.com/stats/
+181,North Richland Hills,TX,Texas,20,https://locksmithatlas.com/texas/north-richland-hills/,https://locksmithatlas.com/stats/
+182,Oceanside,CA,California,20,https://locksmithatlas.com/california/oceanside/,https://locksmithatlas.com/stats/
+183,Overland Park,KS,Kansas,20,https://locksmithatlas.com/kansas/overland-park/,https://locksmithatlas.com/stats/
+184,Santa Monica,CA,California,20,https://locksmithatlas.com/california/santa-monica/,https://locksmithatlas.com/stats/
+185,Simi Valley,CA,California,20,https://locksmithatlas.com/california/simi-valley/,https://locksmithatlas.com/stats/
+186,St. Louis,MO,Missouri,20,https://locksmithatlas.com/missouri/st-louis/,https://locksmithatlas.com/stats/
+187,Woodbridge,VA,Virginia,20,https://locksmithatlas.com/virginia/woodbridge/,https://locksmithatlas.com/stats/
+188,Augusta,GA,Georgia,19,https://locksmithatlas.com/georgia/augusta/,https://locksmithatlas.com/stats/
+189,Chico,CA,California,19,https://locksmithatlas.com/california/chico/,https://locksmithatlas.com/stats/
+190,Clarksville,TN,Tennessee,19,https://locksmithatlas.com/tennessee/clarksville/,https://locksmithatlas.com/stats/
+191,Columbus,GA,Georgia,19,https://locksmithatlas.com/georgia/columbus/,https://locksmithatlas.com/stats/
+192,Duluth,GA,Georgia,19,https://locksmithatlas.com/georgia/duluth/,https://locksmithatlas.com/stats/
+193,El Cajon,CA,California,19,https://locksmithatlas.com/california/el-cajon/,https://locksmithatlas.com/stats/
+194,Escondido,CA,California,19,https://locksmithatlas.com/california/escondido/,https://locksmithatlas.com/stats/
+195,Eugene,OR,Oregon,19,https://locksmithatlas.com/oregon/eugene/,https://locksmithatlas.com/stats/
+196,Frederick,MD,Maryland,19,https://locksmithatlas.com/maryland/frederick/,https://locksmithatlas.com/stats/
+197,Little Rock,AR,Arkansas,19,https://locksmithatlas.com/arkansas/little-rock/,https://locksmithatlas.com/stats/
+198,Mobile,AL,Alabama,19,https://locksmithatlas.com/alabama/mobile/,https://locksmithatlas.com/stats/
+199,North Las Vegas,NV,Nevada,19,https://locksmithatlas.com/nevada/north-las-vegas/,https://locksmithatlas.com/stats/
+200,Ocala,FL,Florida,19,https://locksmithatlas.com/florida/ocala/,https://locksmithatlas.com/stats/
+201,Pasadena,CA,California,19,https://locksmithatlas.com/california/pasadena/,https://locksmithatlas.com/stats/
+202,Snellville,GA,Georgia,19,https://locksmithatlas.com/georgia/snellville/,https://locksmithatlas.com/stats/
+203,Stockton,CA,California,19,https://locksmithatlas.com/california/stockton/,https://locksmithatlas.com/stats/
+204,Sugar Land,TX,Texas,19,https://locksmithatlas.com/texas/sugar-land/,https://locksmithatlas.com/stats/
+205,Annapolis,MD,Maryland,18,https://locksmithatlas.com/maryland/annapolis/,https://locksmithatlas.com/stats/
+206,Cape Coral,FL,Florida,18,https://locksmithatlas.com/florida/cape-coral/,https://locksmithatlas.com/stats/
+207,Chattanooga,TN,Tennessee,18,https://locksmithatlas.com/tennessee/chattanooga/,https://locksmithatlas.com/stats/
+208,Corpus Christi,TX,Texas,18,https://locksmithatlas.com/texas/corpus-christi/,https://locksmithatlas.com/stats/
+209,Edmond,OK,Oklahoma,18,https://locksmithatlas.com/oklahoma/edmond/,https://locksmithatlas.com/stats/
+210,Frisco,TX,Texas,18,https://locksmithatlas.com/texas/frisco/,https://locksmithatlas.com/stats/
+211,Gainesville,FL,Florida,18,https://locksmithatlas.com/florida/gainesville/,https://locksmithatlas.com/stats/
+212,Hillsboro,OR,Oregon,18,https://locksmithatlas.com/oregon/hillsboro/,https://locksmithatlas.com/stats/
+213,Lakewood,CA,California,18,https://locksmithatlas.com/california/lakewood/,https://locksmithatlas.com/stats/
+214,League City,TX,Texas,18,https://locksmithatlas.com/texas/league-city/,https://locksmithatlas.com/stats/
+215,Longmont,CO,Colorado,18,https://locksmithatlas.com/colorado/longmont/,https://locksmithatlas.com/stats/
+216,Norcross,GA,Georgia,18,https://locksmithatlas.com/georgia/norcross/,https://locksmithatlas.com/stats/
+217,Pflugerville,TX,Texas,18,https://locksmithatlas.com/texas/pflugerville/,https://locksmithatlas.com/stats/
+218,Richmond,TX,Texas,18,https://locksmithatlas.com/texas/richmond/,https://locksmithatlas.com/stats/
+219,Rochester,MN,Minnesota,18,https://locksmithatlas.com/minnesota/rochester/,https://locksmithatlas.com/stats/
+220,Wilmington,DE,Delaware,18,https://locksmithatlas.com/delaware/wilmington/,https://locksmithatlas.com/stats/
+221,Beaverton,OR,Oregon,17,https://locksmithatlas.com/oregon/beaverton/,https://locksmithatlas.com/stats/
+222,Bethesda,MD,Maryland,17,https://locksmithatlas.com/maryland/bethesda/,https://locksmithatlas.com/stats/
+223,Columbia,MD,Maryland,17,https://locksmithatlas.com/maryland/columbia/,https://locksmithatlas.com/stats/
+224,Columbia,SC,South Carolina,17,https://locksmithatlas.com/south-carolina/columbia/,https://locksmithatlas.com/stats/
+225,Davie,FL,Florida,17,https://locksmithatlas.com/florida/davie/,https://locksmithatlas.com/stats/
+226,Euless,TX,Texas,17,https://locksmithatlas.com/texas/euless/,https://locksmithatlas.com/stats/
+227,Evansville,IN,Indiana,17,https://locksmithatlas.com/indiana/evansville/,https://locksmithatlas.com/stats/
+228,Fayetteville,NC,North Carolina,17,https://locksmithatlas.com/north-carolina/fayetteville/,https://locksmithatlas.com/stats/
+229,Fredericksburg,VA,Virginia,17,https://locksmithatlas.com/virginia/fredericksburg/,https://locksmithatlas.com/stats/
+230,Grapevine,TX,Texas,17,https://locksmithatlas.com/texas/grapevine/,https://locksmithatlas.com/stats/
+231,Honolulu,HI,Hawaii,17,https://locksmithatlas.com/hawaii/honolulu/,https://locksmithatlas.com/stats/
+232,Inglewood,CA,California,17,https://locksmithatlas.com/california/inglewood/,https://locksmithatlas.com/stats/
+233,Keller,TX,Texas,17,https://locksmithatlas.com/texas/keller/,https://locksmithatlas.com/stats/
+234,Kennesaw,GA,Georgia,17,https://locksmithatlas.com/georgia/kennesaw/,https://locksmithatlas.com/stats/
+235,Largo,FL,Florida,17,https://locksmithatlas.com/florida/largo/,https://locksmithatlas.com/stats/
+236,Lincoln,NE,Nebraska,17,https://locksmithatlas.com/nebraska/lincoln/,https://locksmithatlas.com/stats/
+237,Lynnwood,WA,Washington,17,https://locksmithatlas.com/washington/lynnwood/,https://locksmithatlas.com/stats/
+238,Macon,GA,Georgia,17,https://locksmithatlas.com/georgia/macon/,https://locksmithatlas.com/stats/
+239,Mansfield,TX,Texas,17,https://locksmithatlas.com/texas/mansfield/,https://locksmithatlas.com/stats/
+240,Orange,CA,California,17,https://locksmithatlas.com/california/orange/,https://locksmithatlas.com/stats/
+241,Puyallup,WA,Washington,17,https://locksmithatlas.com/washington/puyallup/,https://locksmithatlas.com/stats/
+242,Saint Paul,MN,Minnesota,17,https://locksmithatlas.com/minnesota/saint-paul/,https://locksmithatlas.com/stats/
+243,Springfield,OH,Ohio,17,https://locksmithatlas.com/ohio/springfield/,https://locksmithatlas.com/stats/
+244,Westminster,CO,Colorado,17,https://locksmithatlas.com/colorado/westminster/,https://locksmithatlas.com/stats/
+245,Winston-Salem,NC,North Carolina,17,https://locksmithatlas.com/north-carolina/winston-salem/,https://locksmithatlas.com/stats/
+246,Woodstock,GA,Georgia,17,https://locksmithatlas.com/georgia/woodstock/,https://locksmithatlas.com/stats/
+247,Amarillo,TX,Texas,16,https://locksmithatlas.com/texas/amarillo/,https://locksmithatlas.com/stats/
+248,Apopka,FL,Florida,16,https://locksmithatlas.com/florida/apopka/,https://locksmithatlas.com/stats/
+249,Auburn,WA,Washington,16,https://locksmithatlas.com/washington/auburn/,https://locksmithatlas.com/stats/
+250,Avondale,AZ,Arizona,16,https://locksmithatlas.com/arizona/avondale/,https://locksmithatlas.com/stats/

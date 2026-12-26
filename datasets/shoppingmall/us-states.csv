@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,317,39431263,0.8,53.3,1.3,https://shoppingmallatlas.com/stats/
+FL,Florida,278,23372215,1.19,51.4,2.9,https://shoppingmallatlas.com/stats/
+TX,Texas,205,31290831,0.66,59.0,2.9,https://shoppingmallatlas.com/stats/
+NY,New York,180,19867248,0.91,56.7,4.4,https://shoppingmallatlas.com/stats/
+GA,Georgia,118,11180878,1.06,58.5,2.5,https://shoppingmallatlas.com/stats/
+PA,Pennsylvania,116,13078751,0.89,58.6,1.7,https://shoppingmallatlas.com/stats/
+NJ,New Jersey,115,9500851,1.21,60.9,1.7,https://shoppingmallatlas.com/stats/
+IL,Illinois,114,12710158,0.9,53.5,2.6,https://shoppingmallatlas.com/stats/
+OH,Ohio,90,11883304,0.76,73.3,4.4,https://shoppingmallatlas.com/stats/
+MI,Michigan,86,10140459,0.85,53.5,0.0,https://shoppingmallatlas.com/stats/
+NC,North Carolina,84,11046024,0.76,56.0,4.8,https://shoppingmallatlas.com/stats/
+MN,Minnesota,83,5793151,1.43,59.0,1.2,https://shoppingmallatlas.com/stats/
+MA,Massachusetts,69,7136171,0.97,59.4,4.3,https://shoppingmallatlas.com/stats/
+TN,Tennessee,67,7227750,0.93,53.7,3.0,https://shoppingmallatlas.com/stats/
+VA,Virginia,63,8811195,0.71,49.2,0.0,https://shoppingmallatlas.com/stats/
+MD,Maryland,54,6263220,0.86,59.3,7.4,https://shoppingmallatlas.com/stats/
+IN,Indiana,53,6924275,0.77,56.6,1.9,https://shoppingmallatlas.com/stats/
+WA,Washington,53,7958180,0.67,56.6,0.0,https://shoppingmallatlas.com/stats/
+AZ,Arizona,51,7582384,0.67,54.9,2.0,https://shoppingmallatlas.com/stats/
+MO,Missouri,50,6245466,0.8,60.0,4.0,https://shoppingmallatlas.com/stats/
+SC,South Carolina,47,5478831,0.86,51.1,8.5,https://shoppingmallatlas.com/stats/
+CO,Colorado,46,5957493,0.77,56.5,6.5,https://shoppingmallatlas.com/stats/
+WI,Wisconsin,43,5960975,0.72,62.8,2.3,https://shoppingmallatlas.com/stats/
+AL,Alabama,38,5157699,0.74,81.6,2.6,https://shoppingmallatlas.com/stats/
+KY,Kentucky,38,4588372,0.83,57.9,2.6,https://shoppingmallatlas.com/stats/
+IA,Iowa,36,3241488,1.11,72.2,5.6,https://shoppingmallatlas.com/stats/
+LA,Louisiana,36,4597740,0.78,55.6,2.8,https://shoppingmallatlas.com/stats/
+NV,Nevada,35,3267467,1.07,57.1,2.9,https://shoppingmallatlas.com/stats/
+OK,Oklahoma,30,4095393,0.73,50.0,3.3,https://shoppingmallatlas.com/stats/
+MS,Mississippi,27,2943045,0.92,55.6,7.4,https://shoppingmallatlas.com/stats/
+ME,Maine,26,1405012,1.85,65.4,7.7,https://shoppingmallatlas.com/stats/
+CT,Connecticut,24,3675069,0.65,45.8,8.3,https://shoppingmallatlas.com/stats/
+OR,Oregon,23,4272371,0.54,47.8,0.0,https://shoppingmallatlas.com/stats/
+AR,Arkansas,21,3088354,0.68,66.7,4.8,https://shoppingmallatlas.com/stats/
+WV,West Virginia,21,1769979,1.19,52.4,4.8,https://shoppingmallatlas.com/stats/
+NH,New Hampshire,20,1409032,1.42,50.0,0.0,https://shoppingmallatlas.com/stats/
+NM,New Mexico,19,2130256,0.89,73.7,15.8,https://shoppingmallatlas.com/stats/
+HI,Hawaii,17,1446146,1.18,29.4,5.9,https://shoppingmallatlas.com/stats/
+KS,Kansas,15,2970606,0.5,73.3,0.0,https://shoppingmallatlas.com/stats/
+UT,Utah,15,3503613,0.43,60.0,0.0,https://shoppingmallatlas.com/stats/
+AK,Alaska,13,740133,1.76,69.2,0.0,https://shoppingmallatlas.com/stats/
+ID,Idaho,13,2001619,0.65,69.2,7.7,https://shoppingmallatlas.com/stats/
+NE,Nebraska,13,2005465,0.65,53.8,15.4,https://shoppingmallatlas.com/stats/
+MT,Montana,12,1137233,1.06,83.3,0.0,https://shoppingmallatlas.com/stats/
+ND,North Dakota,10,796568,1.26,50.0,10.0,https://shoppingmallatlas.com/stats/
+DE,Delaware,9,1051917,0.86,88.9,22.2,https://shoppingmallatlas.com/stats/
+SD,South Dakota,8,924669,0.87,62.5,12.5,https://shoppingmallatlas.com/stats/
+VT,Vermont,7,648493,1.08,85.7,14.3,https://shoppingmallatlas.com/stats/
+RI,Rhode Island,4,1112308,0.36,100.0,0.0,https://shoppingmallatlas.com/stats/
+WY,Wyoming,4,587618,0.68,75.0,0.0,https://shoppingmallatlas.com/stats/
+DC,District of Columbia,2,702250,0.28,100.0,0.0,https://shoppingmallatlas.com/stats/

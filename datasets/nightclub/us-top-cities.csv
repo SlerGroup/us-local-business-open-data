@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,228,https://nightclubatlas.com/texas/houston/,https://nightclubatlas.com/stats/
+2,New York,NY,New York,214,https://nightclubatlas.com/new-york/new-york/,https://nightclubatlas.com/stats/
+3,Los Angeles,CA,California,166,https://nightclubatlas.com/california/los-angeles/,https://nightclubatlas.com/stats/
+4,Las Vegas,NV,Nevada,121,https://nightclubatlas.com/nevada/las-vegas/,https://nightclubatlas.com/stats/
+5,Dallas,TX,Texas,101,https://nightclubatlas.com/texas/dallas/,https://nightclubatlas.com/stats/
+6,Chicago,IL,Illinois,95,https://nightclubatlas.com/illinois/chicago/,https://nightclubatlas.com/stats/
+7,San Francisco,CA,California,95,https://nightclubatlas.com/california/san-francisco/,https://nightclubatlas.com/stats/
+8,Miami,FL,Florida,94,https://nightclubatlas.com/florida/miami/,https://nightclubatlas.com/stats/
+9,Austin,TX,Texas,76,https://nightclubatlas.com/texas/austin/,https://nightclubatlas.com/stats/
+10,Atlanta,GA,Georgia,72,https://nightclubatlas.com/georgia/atlanta/,https://nightclubatlas.com/stats/
+11,Denver,CO,Colorado,64,https://nightclubatlas.com/colorado/denver/,https://nightclubatlas.com/stats/
+12,San Antonio,TX,Texas,64,https://nightclubatlas.com/texas/san-antonio/,https://nightclubatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,60,https://nightclubatlas.com/pennsylvania/philadelphia/,https://nightclubatlas.com/stats/
+14,Detroit,MI,Michigan,58,https://nightclubatlas.com/michigan/detroit/,https://nightclubatlas.com/stats/
+15,Orlando,FL,Florida,56,https://nightclubatlas.com/florida/orlando/,https://nightclubatlas.com/stats/
+16,Miami Beach,FL,Florida,53,https://nightclubatlas.com/florida/miami-beach/,https://nightclubatlas.com/stats/
+17,New Orleans,LA,Louisiana,52,https://nightclubatlas.com/louisiana/new-orleans/,https://nightclubatlas.com/stats/
+18,Tampa,FL,Florida,52,https://nightclubatlas.com/florida/tampa/,https://nightclubatlas.com/stats/
+19,Fort Worth,TX,Texas,50,https://nightclubatlas.com/texas/fort-worth/,https://nightclubatlas.com/stats/
+20,Oklahoma City,OK,Oklahoma,50,https://nightclubatlas.com/oklahoma/oklahoma-city/,https://nightclubatlas.com/stats/
+21,Washington,DC,District of Columbia,50,https://nightclubatlas.com/district-of-columbia/washington/,https://nightclubatlas.com/stats/
+22,Brooklyn,NY,New York,44,https://nightclubatlas.com/new-york/brooklyn/,https://nightclubatlas.com/stats/
+23,Charlotte,NC,North Carolina,44,https://nightclubatlas.com/north-carolina/charlotte/,https://nightclubatlas.com/stats/
+24,Memphis,TN,Tennessee,43,https://nightclubatlas.com/tennessee/memphis/,https://nightclubatlas.com/stats/
+25,Phoenix,AZ,Arizona,42,https://nightclubatlas.com/arizona/phoenix/,https://nightclubatlas.com/stats/
+26,Baltimore,MD,Maryland,38,https://nightclubatlas.com/maryland/baltimore/,https://nightclubatlas.com/stats/
+27,Raleigh,NC,North Carolina,37,https://nightclubatlas.com/north-carolina/raleigh/,https://nightclubatlas.com/stats/
+28,San Diego,CA,California,37,https://nightclubatlas.com/california/san-diego/,https://nightclubatlas.com/stats/
+29,Portland,OR,Oregon,34,https://nightclubatlas.com/oregon/portland/,https://nightclubatlas.com/stats/
+30,Louisville,KY,Kentucky,32,https://nightclubatlas.com/kentucky/louisville/,https://nightclubatlas.com/stats/
+31,Seattle,WA,Washington,32,https://nightclubatlas.com/washington/seattle/,https://nightclubatlas.com/stats/
+32,Columbus,OH,Ohio,31,https://nightclubatlas.com/ohio/columbus/,https://nightclubatlas.com/stats/
+33,McAllen,TX,Texas,31,https://nightclubatlas.com/texas/mcallen/,https://nightclubatlas.com/stats/
+34,Milwaukee,WI,Wisconsin,31,https://nightclubatlas.com/wisconsin/milwaukee/,https://nightclubatlas.com/stats/
+35,Cleveland,OH,Ohio,30,https://nightclubatlas.com/ohio/cleveland/,https://nightclubatlas.com/stats/
+36,Fort Lauderdale,FL,Florida,30,https://nightclubatlas.com/florida/fort-lauderdale/,https://nightclubatlas.com/stats/
+37,Sacramento,CA,California,30,https://nightclubatlas.com/california/sacramento/,https://nightclubatlas.com/stats/
+38,Birmingham,AL,Alabama,28,https://nightclubatlas.com/alabama/birmingham/,https://nightclubatlas.com/stats/
+39,Boston,MA,Massachusetts,28,https://nightclubatlas.com/massachusetts/boston/,https://nightclubatlas.com/stats/
+40,El Paso,TX,Texas,27,https://nightclubatlas.com/texas/el-paso/,https://nightclubatlas.com/stats/
+41,Indianapolis,IN,Indiana,26,https://nightclubatlas.com/indiana/indianapolis/,https://nightclubatlas.com/stats/
+42,Laredo,TX,Texas,26,https://nightclubatlas.com/texas/laredo/,https://nightclubatlas.com/stats/
+43,Minneapolis,MN,Minnesota,25,https://nightclubatlas.com/minnesota/minneapolis/,https://nightclubatlas.com/stats/
+44,West Hollywood,CA,California,25,https://nightclubatlas.com/california/west-hollywood/,https://nightclubatlas.com/stats/
+45,Cincinnati,OH,Ohio,24,https://nightclubatlas.com/ohio/cincinnati/,https://nightclubatlas.com/stats/
+46,Jackson,MS,Mississippi,24,https://nightclubatlas.com/mississippi/jackson/,https://nightclubatlas.com/stats/
+47,Pittsburgh,PA,Pennsylvania,24,https://nightclubatlas.com/pennsylvania/pittsburgh/,https://nightclubatlas.com/stats/
+48,San Jose,CA,California,24,https://nightclubatlas.com/california/san-jose/,https://nightclubatlas.com/stats/
+49,Tulsa,OK,Oklahoma,24,https://nightclubatlas.com/oklahoma/tulsa/,https://nightclubatlas.com/stats/
+50,Corpus Christi,TX,Texas,23,https://nightclubatlas.com/texas/corpus-christi/,https://nightclubatlas.com/stats/
+51,Honolulu,HI,Hawaii,23,https://nightclubatlas.com/hawaii/honolulu/,https://nightclubatlas.com/stats/
+52,Jacksonville,FL,Florida,23,https://nightclubatlas.com/florida/jacksonville/,https://nightclubatlas.com/stats/
+53,Fresno,CA,California,22,https://nightclubatlas.com/california/fresno/,https://nightclubatlas.com/stats/
+54,Salt Lake City,UT,Utah,22,https://nightclubatlas.com/utah/salt-lake-city/,https://nightclubatlas.com/stats/
+55,Colorado Springs,CO,Colorado,21,https://nightclubatlas.com/colorado/colorado-springs/,https://nightclubatlas.com/stats/
+56,Richmond,VA,Virginia,21,https://nightclubatlas.com/virginia/richmond/,https://nightclubatlas.com/stats/
+57,Albuquerque,NM,New Mexico,20,https://nightclubatlas.com/new-mexico/albuquerque/,https://nightclubatlas.com/stats/
+58,Baton Rouge,LA,Louisiana,20,https://nightclubatlas.com/louisiana/baton-rouge/,https://nightclubatlas.com/stats/
+59,Long Beach,CA,California,20,https://nightclubatlas.com/california/long-beach/,https://nightclubatlas.com/stats/
+60,Kansas City,MO,Missouri,19,https://nightclubatlas.com/missouri/kansas-city/,https://nightclubatlas.com/stats/
+61,Lafayette,LA,Louisiana,19,https://nightclubatlas.com/louisiana/lafayette/,https://nightclubatlas.com/stats/
+62,Providence,RI,Rhode Island,19,https://nightclubatlas.com/rhode-island/providence/,https://nightclubatlas.com/stats/
+63,West Palm Beach,FL,Florida,19,https://nightclubatlas.com/florida/west-palm-beach/,https://nightclubatlas.com/stats/
+64,Greensboro,NC,North Carolina,18,https://nightclubatlas.com/north-carolina/greensboro/,https://nightclubatlas.com/stats/
+65,Nashville,TN,Tennessee,18,https://nightclubatlas.com/tennessee/nashville/,https://nightclubatlas.com/stats/
+66,Oakland,CA,California,18,https://nightclubatlas.com/california/oakland/,https://nightclubatlas.com/stats/
+67,Wichita,KS,Kansas,17,https://nightclubatlas.com/kansas/wichita/,https://nightclubatlas.com/stats/
+68,Anaheim,CA,California,16,https://nightclubatlas.com/california/anaheim/,https://nightclubatlas.com/stats/
+69,Buffalo,NY,New York,16,https://nightclubatlas.com/new-york/buffalo/,https://nightclubatlas.com/stats/
+70,Newark,NJ,New Jersey,16,https://nightclubatlas.com/new-jersey/newark/,https://nightclubatlas.com/stats/
+71,St Louis,MO,Missouri,16,https://nightclubatlas.com/missouri/st-louis/,https://nightclubatlas.com/stats/
+72,St Petersburg,FL,Florida,16,https://nightclubatlas.com/florida/st-petersburg/,https://nightclubatlas.com/stats/
+73,Toledo,OH,Ohio,16,https://nightclubatlas.com/ohio/toledo/,https://nightclubatlas.com/stats/
+74,Augusta,GA,Georgia,15,https://nightclubatlas.com/georgia/augusta/,https://nightclubatlas.com/stats/
+75,Bakersfield,CA,California,15,https://nightclubatlas.com/california/bakersfield/,https://nightclubatlas.com/stats/
+76,Lubbock,TX,Texas,15,https://nightclubatlas.com/texas/lubbock/,https://nightclubatlas.com/stats/
+77,Reno,NV,Nevada,15,https://nightclubatlas.com/nevada/reno/,https://nightclubatlas.com/stats/
+78,Santa Ana,CA,California,15,https://nightclubatlas.com/california/santa-ana/,https://nightclubatlas.com/stats/
+79,Tallahassee,FL,Florida,15,https://nightclubatlas.com/florida/tallahassee/,https://nightclubatlas.com/stats/
+80,Mobile,AL,Alabama,14,https://nightclubatlas.com/alabama/mobile/,https://nightclubatlas.com/stats/
+81,Scottsdale,AZ,Arizona,14,https://nightclubatlas.com/arizona/scottsdale/,https://nightclubatlas.com/stats/
+82,Winston-Salem,NC,North Carolina,14,https://nightclubatlas.com/north-carolina/winston-salem/,https://nightclubatlas.com/stats/
+83,Akron,OH,Ohio,13,https://nightclubatlas.com/ohio/akron/,https://nightclubatlas.com/stats/
+84,Atlantic City,NJ,New Jersey,13,https://nightclubatlas.com/new-jersey/atlantic-city/,https://nightclubatlas.com/stats/
+85,Columbia,SC,South Carolina,13,https://nightclubatlas.com/south-carolina/columbia/,https://nightclubatlas.com/stats/
+86,Lexington,KY,Kentucky,13,https://nightclubatlas.com/kentucky/lexington/,https://nightclubatlas.com/stats/
+87,Little Rock,AR,Arkansas,13,https://nightclubatlas.com/arkansas/little-rock/,https://nightclubatlas.com/stats/
+88,Omaha,NE,Nebraska,13,https://nightclubatlas.com/nebraska/omaha/,https://nightclubatlas.com/stats/
+89,Pensacola,FL,Florida,13,https://nightclubatlas.com/florida/pensacola/,https://nightclubatlas.com/stats/
+90,Riverside,CA,California,13,https://nightclubatlas.com/california/riverside/,https://nightclubatlas.com/stats/
+91,San Bernardino,CA,California,13,https://nightclubatlas.com/california/san-bernardino/,https://nightclubatlas.com/stats/
+92,Tacoma,WA,Washington,13,https://nightclubatlas.com/washington/tacoma/,https://nightclubatlas.com/stats/
+93,Beaumont,TX,Texas,12,https://nightclubatlas.com/texas/beaumont/,https://nightclubatlas.com/stats/
+94,Bronx,NY,New York,12,https://nightclubatlas.com/new-york/bronx/,https://nightclubatlas.com/stats/
+95,Charleston,SC,South Carolina,12,https://nightclubatlas.com/south-carolina/charleston/,https://nightclubatlas.com/stats/
+96,Fayetteville,NC,North Carolina,12,https://nightclubatlas.com/north-carolina/fayetteville/,https://nightclubatlas.com/stats/
+97,Greenville,SC,South Carolina,12,https://nightclubatlas.com/south-carolina/greenville/,https://nightclubatlas.com/stats/
+98,Hollywood,FL,Florida,12,https://nightclubatlas.com/florida/hollywood/,https://nightclubatlas.com/stats/
+99,Houma,LA,Louisiana,12,https://nightclubatlas.com/louisiana/houma/,https://nightclubatlas.com/stats/
+100,Odessa,TX,Texas,12,https://nightclubatlas.com/texas/odessa/,https://nightclubatlas.com/stats/
+101,Wilmington,NC,North Carolina,12,https://nightclubatlas.com/north-carolina/wilmington/,https://nightclubatlas.com/stats/
+102,Des Moines,IA,Iowa,11,https://nightclubatlas.com/iowa/des-moines/,https://nightclubatlas.com/stats/
+103,Durham,NC,North Carolina,11,https://nightclubatlas.com/north-carolina/durham/,https://nightclubatlas.com/stats/
+104,Lakeland,FL,Florida,11,https://nightclubatlas.com/florida/lakeland/,https://nightclubatlas.com/stats/
+105,Modesto,CA,California,11,https://nightclubatlas.com/california/modesto/,https://nightclubatlas.com/stats/
+106,Rochester,NY,New York,11,https://nightclubatlas.com/new-york/rochester/,https://nightclubatlas.com/stats/
+107,Stockton,CA,California,11,https://nightclubatlas.com/california/stockton/,https://nightclubatlas.com/stats/
+108,Tucson,AZ,Arizona,11,https://nightclubatlas.com/arizona/tucson/,https://nightclubatlas.com/stats/
+109,Worcester,MA,Massachusetts,11,https://nightclubatlas.com/massachusetts/worcester/,https://nightclubatlas.com/stats/
+110,Boise,ID,Idaho,10,https://nightclubatlas.com/idaho/boise/,https://nightclubatlas.com/stats/
+111,Fort Myers,FL,Florida,10,https://nightclubatlas.com/florida/fort-myers/,https://nightclubatlas.com/stats/
+112,Gainesville,FL,Florida,10,https://nightclubatlas.com/florida/gainesville/,https://nightclubatlas.com/stats/
+113,Hartford,CT,Connecticut,10,https://nightclubatlas.com/connecticut/hartford/,https://nightclubatlas.com/stats/
+114,Lawrence,MA,Massachusetts,10,https://nightclubatlas.com/massachusetts/lawrence/,https://nightclubatlas.com/stats/
+115,Madison,WI,Wisconsin,10,https://nightclubatlas.com/wisconsin/madison/,https://nightclubatlas.com/stats/
+116,Shreveport,LA,Louisiana,10,https://nightclubatlas.com/louisiana/shreveport/,https://nightclubatlas.com/stats/
+117,Waco,TX,Texas,10,https://nightclubatlas.com/texas/waco/,https://nightclubatlas.com/stats/
+118,Athens,GA,Georgia,9,https://nightclubatlas.com/georgia/athens/,https://nightclubatlas.com/stats/
+119,Brownsville,TX,Texas,9,https://nightclubatlas.com/texas/brownsville/,https://nightclubatlas.com/stats/
+120,Cambridge,MA,Massachusetts,9,https://nightclubatlas.com/massachusetts/cambridge/,https://nightclubatlas.com/stats/
+121,Chula Vista,CA,California,9,https://nightclubatlas.com/california/chula-vista/,https://nightclubatlas.com/stats/
+122,Columbus,GA,Georgia,9,https://nightclubatlas.com/georgia/columbus/,https://nightclubatlas.com/stats/
+123,Dayton,OH,Ohio,9,https://nightclubatlas.com/ohio/dayton/,https://nightclubatlas.com/stats/
+124,Grand Island,NE,Nebraska,9,https://nightclubatlas.com/nebraska/grand-island/,https://nightclubatlas.com/stats/
+125,Lincoln,NE,Nebraska,9,https://nightclubatlas.com/nebraska/lincoln/,https://nightclubatlas.com/stats/
+126,Midland,TX,Texas,9,https://nightclubatlas.com/texas/midland/,https://nightclubatlas.com/stats/
+127,Norfolk,VA,Virginia,9,https://nightclubatlas.com/virginia/norfolk/,https://nightclubatlas.com/stats/
+128,Pomona,CA,California,9,https://nightclubatlas.com/california/pomona/,https://nightclubatlas.com/stats/
+129,Springfield,MO,Missouri,9,https://nightclubatlas.com/missouri/springfield/,https://nightclubatlas.com/stats/
+130,Wichita Falls,TX,Texas,9,https://nightclubatlas.com/texas/wichita-falls/,https://nightclubatlas.com/stats/
+131,Abilene,TX,Texas,8,https://nightclubatlas.com/texas/abilene/,https://nightclubatlas.com/stats/
+132,Arlington,TX,Texas,8,https://nightclubatlas.com/texas/arlington/,https://nightclubatlas.com/stats/
+133,Bridgeport,CT,Connecticut,8,https://nightclubatlas.com/connecticut/bridgeport/,https://nightclubatlas.com/stats/
+134,Harrisburg,PA,Pennsylvania,8,https://nightclubatlas.com/pennsylvania/harrisburg/,https://nightclubatlas.com/stats/
+135,Huntsville,AL,Alabama,8,https://nightclubatlas.com/alabama/huntsville/,https://nightclubatlas.com/stats/
+136,Kissimmee,FL,Florida,8,https://nightclubatlas.com/florida/kissimmee/,https://nightclubatlas.com/stats/
+137,Knoxville,TN,Tennessee,8,https://nightclubatlas.com/tennessee/knoxville/,https://nightclubatlas.com/stats/
+138,Largo,FL,Florida,8,https://nightclubatlas.com/florida/largo/,https://nightclubatlas.com/stats/
+139,Myrtle Beach,SC,South Carolina,8,https://nightclubatlas.com/south-carolina/myrtle-beach/,https://nightclubatlas.com/stats/
+140,New Haven,CT,Connecticut,8,https://nightclubatlas.com/connecticut/new-haven/,https://nightclubatlas.com/stats/
+141,Portland,ME,Maine,8,https://nightclubatlas.com/maine/portland/,https://nightclubatlas.com/stats/
+142,Sarasota,FL,Florida,8,https://nightclubatlas.com/florida/sarasota/,https://nightclubatlas.com/stats/
+143,Savannah,GA,Georgia,8,https://nightclubatlas.com/georgia/savannah/,https://nightclubatlas.com/stats/
+144,Waukegan,IL,Illinois,8,https://nightclubatlas.com/illinois/waukegan/,https://nightclubatlas.com/stats/
+145,Albany,NY,New York,7,https://nightclubatlas.com/new-york/albany/,https://nightclubatlas.com/stats/
+146,Allentown,PA,Pennsylvania,7,https://nightclubatlas.com/pennsylvania/allentown/,https://nightclubatlas.com/stats/
+147,Bryan,TX,Texas,7,https://nightclubatlas.com/texas/bryan/,https://nightclubatlas.com/stats/
+148,Columbia,TN,Tennessee,7,https://nightclubatlas.com/tennessee/columbia/,https://nightclubatlas.com/stats/
+149,Costa Mesa,CA,California,7,https://nightclubatlas.com/california/costa-mesa/,https://nightclubatlas.com/stats/
+150,Daytona Beach,FL,Florida,7,https://nightclubatlas.com/florida/daytona-beach/,https://nightclubatlas.com/stats/
+151,Decatur,GA,Georgia,7,https://nightclubatlas.com/georgia/decatur/,https://nightclubatlas.com/stats/
+152,Enid,OK,Oklahoma,7,https://nightclubatlas.com/oklahoma/enid/,https://nightclubatlas.com/stats/
+153,Evansville,IN,Indiana,7,https://nightclubatlas.com/indiana/evansville/,https://nightclubatlas.com/stats/
+154,Flint,MI,Michigan,7,https://nightclubatlas.com/michigan/flint/,https://nightclubatlas.com/stats/
+155,Fort Smith,AR,Arkansas,7,https://nightclubatlas.com/arkansas/fort-smith/,https://nightclubatlas.com/stats/
+156,Greeley,CO,Colorado,7,https://nightclubatlas.com/colorado/greeley/,https://nightclubatlas.com/stats/
+157,Longview,TX,Texas,7,https://nightclubatlas.com/texas/longview/,https://nightclubatlas.com/stats/
+158,Macon,GA,Georgia,7,https://nightclubatlas.com/georgia/macon/,https://nightclubatlas.com/stats/
+159,Marietta,GA,Georgia,7,https://nightclubatlas.com/georgia/marietta/,https://nightclubatlas.com/stats/
+160,Mesa,AZ,Arizona,7,https://nightclubatlas.com/arizona/mesa/,https://nightclubatlas.com/stats/
+161,North Charleston,SC,South Carolina,7,https://nightclubatlas.com/south-carolina/north-charleston/,https://nightclubatlas.com/stats/
+162,Paterson,NJ,New Jersey,7,https://nightclubatlas.com/new-jersey/paterson/,https://nightclubatlas.com/stats/
+163,San Angelo,TX,Texas,7,https://nightclubatlas.com/texas/san-angelo/,https://nightclubatlas.com/stats/
+164,Spartanburg,SC,South Carolina,7,https://nightclubatlas.com/south-carolina/spartanburg/,https://nightclubatlas.com/stats/
+165,Staten Island,NY,New York,7,https://nightclubatlas.com/new-york/staten-island/,https://nightclubatlas.com/stats/
+166,Union City,NJ,New Jersey,7,https://nightclubatlas.com/new-jersey/union-city/,https://nightclubatlas.com/stats/
+167,Westminster,CA,California,7,https://nightclubatlas.com/california/westminster/,https://nightclubatlas.com/stats/
+168,Anchorage,AK,Alaska,6,https://nightclubatlas.com/alaska/anchorage/,https://nightclubatlas.com/stats/
+169,Aurora,CO,Colorado,6,https://nightclubatlas.com/colorado/aurora/,https://nightclubatlas.com/stats/
+170,Bradenton,FL,Florida,6,https://nightclubatlas.com/florida/bradenton/,https://nightclubatlas.com/stats/
+171,Chattanooga,TN,Tennessee,6,https://nightclubatlas.com/tennessee/chattanooga/,https://nightclubatlas.com/stats/
+172,Clarksville,TN,Tennessee,6,https://nightclubatlas.com/tennessee/clarksville/,https://nightclubatlas.com/stats/
+173,Clearwater,FL,Florida,6,https://nightclubatlas.com/florida/clearwater/,https://nightclubatlas.com/stats/
+174,Downey,CA,California,6,https://nightclubatlas.com/california/downey/,https://nightclubatlas.com/stats/
+175,East St Louis,IL,Illinois,6,https://nightclubatlas.com/illinois/east-st-louis/,https://nightclubatlas.com/stats/
+176,Edinburg,TX,Texas,6,https://nightclubatlas.com/texas/edinburg/,https://nightclubatlas.com/stats/
+177,Fort Wayne,IN,Indiana,6,https://nightclubatlas.com/indiana/fort-wayne/,https://nightclubatlas.com/stats/
+178,Gary,IN,Indiana,6,https://nightclubatlas.com/indiana/gary/,https://nightclubatlas.com/stats/
+179,Glendale,AZ,Arizona,6,https://nightclubatlas.com/arizona/glendale/,https://nightclubatlas.com/stats/
+180,Greenville,NC,North Carolina,6,https://nightclubatlas.com/north-carolina/greenville/,https://nightclubatlas.com/stats/
+181,Harker Heights,TX,Texas,6,https://nightclubatlas.com/texas/harker-heights/,https://nightclubatlas.com/stats/
+182,Lake Worth Beach,FL,Florida,6,https://nightclubatlas.com/florida/lake-worth-beach/,https://nightclubatlas.com/stats/
+183,Manchester,NH,New Hampshire,6,https://nightclubatlas.com/new-hampshire/manchester/,https://nightclubatlas.com/stats/
+184,Montgomery,AL,Alabama,6,https://nightclubatlas.com/alabama/montgomery/,https://nightclubatlas.com/stats/
+185,Morgantown,WV,West Virginia,6,https://nightclubatlas.com/west-virginia/morgantown/,https://nightclubatlas.com/stats/
+186,Naples,FL,Florida,6,https://nightclubatlas.com/florida/naples/,https://nightclubatlas.com/stats/
+187,Ocean City,MD,Maryland,6,https://nightclubatlas.com/maryland/ocean-city/,https://nightclubatlas.com/stats/
+188,Palm Springs,CA,California,6,https://nightclubatlas.com/california/palm-springs/,https://nightclubatlas.com/stats/
+189,Pasadena,TX,Texas,6,https://nightclubatlas.com/texas/pasadena/,https://nightclubatlas.com/stats/
+190,Pasco,WA,Washington,6,https://nightclubatlas.com/washington/pasco/,https://nightclubatlas.com/stats/
+191,Passaic,NJ,New Jersey,6,https://nightclubatlas.com/new-jersey/passaic/,https://nightclubatlas.com/stats/
+192,Peoria,IL,Illinois,6,https://nightclubatlas.com/illinois/peoria/,https://nightclubatlas.com/stats/
+193,Pompano Beach,FL,Florida,6,https://nightclubatlas.com/florida/pompano-beach/,https://nightclubatlas.com/stats/
+194,Saint Louis,MO,Missouri,6,https://nightclubatlas.com/missouri/saint-louis/,https://nightclubatlas.com/stats/
+195,Santa Barbara,CA,California,6,https://nightclubatlas.com/california/santa-barbara/,https://nightclubatlas.com/stats/
+196,Santa Monica,CA,California,6,https://nightclubatlas.com/california/santa-monica/,https://nightclubatlas.com/stats/
+197,Texarkana,AR,Arkansas,6,https://nightclubatlas.com/arkansas/texarkana/,https://nightclubatlas.com/stats/
+198,Valdosta,GA,Georgia,6,https://nightclubatlas.com/georgia/valdosta/,https://nightclubatlas.com/stats/
+199,Vancouver,WA,Washington,6,https://nightclubatlas.com/washington/vancouver/,https://nightclubatlas.com/stats/
+200,Virginia Beach,VA,Virginia,6,https://nightclubatlas.com/virginia/virginia-beach/,https://nightclubatlas.com/stats/
+201,Wilkes-Barre,PA,Pennsylvania,6,https://nightclubatlas.com/pennsylvania/wilkes-barre/,https://nightclubatlas.com/stats/
+202,Wilmington,DE,Delaware,6,https://nightclubatlas.com/delaware/wilmington/,https://nightclubatlas.com/stats/
+203,Youngstown,OH,Ohio,6,https://nightclubatlas.com/ohio/youngstown/,https://nightclubatlas.com/stats/
+204,Amarillo,TX,Texas,5,https://nightclubatlas.com/texas/amarillo/,https://nightclubatlas.com/stats/
+205,Ames,IA,Iowa,5,https://nightclubatlas.com/iowa/ames/,https://nightclubatlas.com/stats/
+206,Ann Arbor,MI,Michigan,5,https://nightclubatlas.com/michigan/ann-arbor/,https://nightclubatlas.com/stats/
+207,Appleton,WI,Wisconsin,5,https://nightclubatlas.com/wisconsin/appleton/,https://nightclubatlas.com/stats/
+208,Bowling Green,KY,Kentucky,5,https://nightclubatlas.com/kentucky/bowling-green/,https://nightclubatlas.com/stats/
+209,Cedar Rapids,IA,Iowa,5,https://nightclubatlas.com/iowa/cedar-rapids/,https://nightclubatlas.com/stats/
+210,College Station,TX,Texas,5,https://nightclubatlas.com/texas/college-station/,https://nightclubatlas.com/stats/
+211,Columbia,MO,Missouri,5,https://nightclubatlas.com/missouri/columbia/,https://nightclubatlas.com/stats/
+212,Concord,CA,California,5,https://nightclubatlas.com/california/concord/,https://nightclubatlas.com/stats/
+213,Elizabeth,NJ,New Jersey,5,https://nightclubatlas.com/new-jersey/elizabeth/,https://nightclubatlas.com/stats/
+214,Fayetteville,AR,Arkansas,5,https://nightclubatlas.com/arkansas/fayetteville/,https://nightclubatlas.com/stats/
+215,Florence,SC,South Carolina,5,https://nightclubatlas.com/south-carolina/florence/,https://nightclubatlas.com/stats/
+216,Fort Collins,CO,Colorado,5,https://nightclubatlas.com/colorado/fort-collins/,https://nightclubatlas.com/stats/
+217,Fort Walton Beach,FL,Florida,5,https://nightclubatlas.com/florida/fort-walton-beach/,https://nightclubatlas.com/stats/
+218,Fullerton,CA,California,5,https://nightclubatlas.com/california/fullerton/,https://nightclubatlas.com/stats/
+219,Grand Rapids,MI,Michigan,5,https://nightclubatlas.com/michigan/grand-rapids/,https://nightclubatlas.com/stats/
+220,Hallandale Beach,FL,Florida,5,https://nightclubatlas.com/florida/hallandale-beach/,https://nightclubatlas.com/stats/
+221,Hialeah,FL,Florida,5,https://nightclubatlas.com/florida/hialeah/,https://nightclubatlas.com/stats/
+222,Hickory,NC,North Carolina,5,https://nightclubatlas.com/north-carolina/hickory/,https://nightclubatlas.com/stats/
+223,Humble,TX,Texas,5,https://nightclubatlas.com/texas/humble/,https://nightclubatlas.com/stats/
+224,Idaho Falls,ID,Idaho,5,https://nightclubatlas.com/idaho/idaho-falls/,https://nightclubatlas.com/stats/
+225,Jackson Heights,NY,New York,5,https://nightclubatlas.com/new-york/jackson-heights/,https://nightclubatlas.com/stats/
+226,Katy,TX,Texas,5,https://nightclubatlas.com/texas/katy/,https://nightclubatlas.com/stats/
+227,Kennewick,WA,Washington,5,https://nightclubatlas.com/washington/kennewick/,https://nightclubatlas.com/stats/
+228,Killeen,TX,Texas,5,https://nightclubatlas.com/texas/killeen/,https://nightclubatlas.com/stats/
+229,La Puente,CA,California,5,https://nightclubatlas.com/california/la-puente/,https://nightclubatlas.com/stats/
+230,Lake Charles,LA,Louisiana,5,https://nightclubatlas.com/louisiana/lake-charles/,https://nightclubatlas.com/stats/
+231,North Las Vegas,NV,Nevada,5,https://nightclubatlas.com/nevada/north-las-vegas/,https://nightclubatlas.com/stats/
+232,Ocala,FL,Florida,5,https://nightclubatlas.com/florida/ocala/,https://nightclubatlas.com/stats/
+233,Ogden,UT,Utah,5,https://nightclubatlas.com/utah/ogden/,https://nightclubatlas.com/stats/
+234,Olympia,WA,Washington,5,https://nightclubatlas.com/washington/olympia/,https://nightclubatlas.com/stats/
+235,Ontario,CA,California,5,https://nightclubatlas.com/california/ontario/,https://nightclubatlas.com/stats/
+236,Oxnard,CA,California,5,https://nightclubatlas.com/california/oxnard/,https://nightclubatlas.com/stats/
+237,Pasadena,CA,California,5,https://nightclubatlas.com/california/pasadena/,https://nightclubatlas.com/stats/
+238,Provo,UT,Utah,5,https://nightclubatlas.com/utah/provo/,https://nightclubatlas.com/stats/
+239,Redwood City,CA,California,5,https://nightclubatlas.com/california/redwood-city/,https://nightclubatlas.com/stats/
+240,Seguin,TX,Texas,5,https://nightclubatlas.com/texas/seguin/,https://nightclubatlas.com/stats/
+241,Silver Spring,MD,Maryland,5,https://nightclubatlas.com/maryland/silver-spring/,https://nightclubatlas.com/stats/
+242,South Bend,IN,Indiana,5,https://nightclubatlas.com/indiana/south-bend/,https://nightclubatlas.com/stats/
+243,Spokane,WA,Washington,5,https://nightclubatlas.com/washington/spokane/,https://nightclubatlas.com/stats/
+244,Spring,TX,Texas,5,https://nightclubatlas.com/texas/spring/,https://nightclubatlas.com/stats/
+245,St Paul,MN,Minnesota,5,https://nightclubatlas.com/minnesota/st-paul/,https://nightclubatlas.com/stats/
+246,Syracuse,NY,New York,5,https://nightclubatlas.com/new-york/syracuse/,https://nightclubatlas.com/stats/
+247,Tyler,TX,Texas,5,https://nightclubatlas.com/texas/tyler/,https://nightclubatlas.com/stats/
+248,Yakima,WA,Washington,5,https://nightclubatlas.com/washington/yakima/,https://nightclubatlas.com/stats/
+249,Alhambra,CA,California,4,https://nightclubatlas.com/california/alhambra/,https://nightclubatlas.com/stats/
+250,Anderson,SC,South Carolina,4,https://nightclubatlas.com/south-carolina/anderson/,https://nightclubatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Milwaukee,WI,Wisconsin,19,https://bowlingalleyatlas.com/wisconsin/milwaukee/,https://bowlingalleyatlas.com/stats/
+2,Chicago,IL,Illinois,18,https://bowlingalleyatlas.com/illinois/chicago/,https://bowlingalleyatlas.com/stats/
+3,Pittsburgh,PA,Pennsylvania,15,https://bowlingalleyatlas.com/pennsylvania/pittsburgh/,https://bowlingalleyatlas.com/stats/
+4,Houston,TX,Texas,13,https://bowlingalleyatlas.com/texas/houston/,https://bowlingalleyatlas.com/stats/
+5,Las Vegas,NV,Nevada,12,https://bowlingalleyatlas.com/nevada/las-vegas/,https://bowlingalleyatlas.com/stats/
+6,Jacksonville,FL,Florida,11,https://bowlingalleyatlas.com/florida/jacksonville/,https://bowlingalleyatlas.com/stats/
+7,Los Angeles,CA,California,11,https://bowlingalleyatlas.com/california/los-angeles/,https://bowlingalleyatlas.com/stats/
+8,Louisville,KY,Kentucky,11,https://bowlingalleyatlas.com/kentucky/louisville/,https://bowlingalleyatlas.com/stats/
+9,Phoenix,AZ,Arizona,11,https://bowlingalleyatlas.com/arizona/phoenix/,https://bowlingalleyatlas.com/stats/
+10,Atlanta,GA,Georgia,10,https://bowlingalleyatlas.com/georgia/atlanta/,https://bowlingalleyatlas.com/stats/
+11,Buffalo,NY,New York,10,https://bowlingalleyatlas.com/new-york/buffalo/,https://bowlingalleyatlas.com/stats/
+12,Minneapolis,MN,Minnesota,10,https://bowlingalleyatlas.com/minnesota/minneapolis/,https://bowlingalleyatlas.com/stats/
+13,Oklahoma City,OK,Oklahoma,10,https://bowlingalleyatlas.com/oklahoma/oklahoma-city/,https://bowlingalleyatlas.com/stats/
+14,San Antonio,TX,Texas,10,https://bowlingalleyatlas.com/texas/san-antonio/,https://bowlingalleyatlas.com/stats/
+15,St. Louis,MO,Missouri,10,https://bowlingalleyatlas.com/missouri/st-louis/,https://bowlingalleyatlas.com/stats/
+16,Tampa,FL,Florida,10,https://bowlingalleyatlas.com/florida/tampa/,https://bowlingalleyatlas.com/stats/
+17,Cincinnati,OH,Ohio,9,https://bowlingalleyatlas.com/ohio/cincinnati/,https://bowlingalleyatlas.com/stats/
+18,Fort Wayne,IN,Indiana,9,https://bowlingalleyatlas.com/indiana/fort-wayne/,https://bowlingalleyatlas.com/stats/
+19,Indianapolis,IN,Indiana,9,https://bowlingalleyatlas.com/indiana/indianapolis/,https://bowlingalleyatlas.com/stats/
+20,Omaha,NE,Nebraska,9,https://bowlingalleyatlas.com/nebraska/omaha/,https://bowlingalleyatlas.com/stats/
+21,Philadelphia,PA,Pennsylvania,9,https://bowlingalleyatlas.com/pennsylvania/philadelphia/,https://bowlingalleyatlas.com/stats/
+22,Rochester,NY,New York,9,https://bowlingalleyatlas.com/new-york/rochester/,https://bowlingalleyatlas.com/stats/
+23,Colorado Springs,CO,Colorado,8,https://bowlingalleyatlas.com/colorado/colorado-springs/,https://bowlingalleyatlas.com/stats/
+24,Columbus,OH,Ohio,8,https://bowlingalleyatlas.com/ohio/columbus/,https://bowlingalleyatlas.com/stats/
+25,New York,NY,New York,8,https://bowlingalleyatlas.com/new-york/new-york/,https://bowlingalleyatlas.com/stats/
+26,Orlando,FL,Florida,8,https://bowlingalleyatlas.com/florida/orlando/,https://bowlingalleyatlas.com/stats/
+27,Toledo,OH,Ohio,8,https://bowlingalleyatlas.com/ohio/toledo/,https://bowlingalleyatlas.com/stats/
+28,Baltimore,MD,Maryland,7,https://bowlingalleyatlas.com/maryland/baltimore/,https://bowlingalleyatlas.com/stats/
+29,Cleveland,OH,Ohio,7,https://bowlingalleyatlas.com/ohio/cleveland/,https://bowlingalleyatlas.com/stats/
+30,Portland,OR,Oregon,7,https://bowlingalleyatlas.com/oregon/portland/,https://bowlingalleyatlas.com/stats/
+31,San Francisco,CA,California,7,https://bowlingalleyatlas.com/california/san-francisco/,https://bowlingalleyatlas.com/stats/
+32,Charlotte,NC,North Carolina,6,https://bowlingalleyatlas.com/north-carolina/charlotte/,https://bowlingalleyatlas.com/stats/
+33,Dallas,TX,Texas,6,https://bowlingalleyatlas.com/texas/dallas/,https://bowlingalleyatlas.com/stats/
+34,Davenport,IA,Iowa,6,https://bowlingalleyatlas.com/iowa/davenport/,https://bowlingalleyatlas.com/stats/
+35,Fort Worth,TX,Texas,6,https://bowlingalleyatlas.com/texas/fort-worth/,https://bowlingalleyatlas.com/stats/
+36,Grand Rapids,MI,Michigan,6,https://bowlingalleyatlas.com/michigan/grand-rapids/,https://bowlingalleyatlas.com/stats/
+37,Green Bay,WI,Wisconsin,6,https://bowlingalleyatlas.com/wisconsin/green-bay/,https://bowlingalleyatlas.com/stats/
+38,Lincoln,NE,Nebraska,6,https://bowlingalleyatlas.com/nebraska/lincoln/,https://bowlingalleyatlas.com/stats/
+39,New Braunfels,TX,Texas,6,https://bowlingalleyatlas.com/texas/new-braunfels/,https://bowlingalleyatlas.com/stats/
+40,Raleigh,NC,North Carolina,6,https://bowlingalleyatlas.com/north-carolina/raleigh/,https://bowlingalleyatlas.com/stats/
+41,Springfield,MO,Missouri,6,https://bowlingalleyatlas.com/missouri/springfield/,https://bowlingalleyatlas.com/stats/
+42,Tucson,AZ,Arizona,6,https://bowlingalleyatlas.com/arizona/tucson/,https://bowlingalleyatlas.com/stats/
+43,Wilmington,DE,Delaware,6,https://bowlingalleyatlas.com/delaware/wilmington/,https://bowlingalleyatlas.com/stats/
+44,Anaheim,CA,California,5,https://bowlingalleyatlas.com/california/anaheim/,https://bowlingalleyatlas.com/stats/
+45,Aurora,IL,Illinois,5,https://bowlingalleyatlas.com/illinois/aurora/,https://bowlingalleyatlas.com/stats/
+46,Bowling Green,KY,Kentucky,5,https://bowlingalleyatlas.com/kentucky/bowling-green/,https://bowlingalleyatlas.com/stats/
+47,Canton,OH,Ohio,5,https://bowlingalleyatlas.com/ohio/canton/,https://bowlingalleyatlas.com/stats/
+48,Cape Coral,FL,Florida,5,https://bowlingalleyatlas.com/florida/cape-coral/,https://bowlingalleyatlas.com/stats/
+49,Cedar Rapids,IA,Iowa,5,https://bowlingalleyatlas.com/iowa/cedar-rapids/,https://bowlingalleyatlas.com/stats/
+50,Chandler,AZ,Arizona,5,https://bowlingalleyatlas.com/arizona/chandler/,https://bowlingalleyatlas.com/stats/
+51,Denver,CO,Colorado,5,https://bowlingalleyatlas.com/colorado/denver/,https://bowlingalleyatlas.com/stats/
+52,Des Moines,IA,Iowa,5,https://bowlingalleyatlas.com/iowa/des-moines/,https://bowlingalleyatlas.com/stats/
+53,Fort Myers,FL,Florida,5,https://bowlingalleyatlas.com/florida/fort-myers/,https://bowlingalleyatlas.com/stats/
+54,Hendersonville,TN,Tennessee,5,https://bowlingalleyatlas.com/tennessee/hendersonville/,https://bowlingalleyatlas.com/stats/
+55,Honolulu,HI,Hawaii,5,https://bowlingalleyatlas.com/hawaii/honolulu/,https://bowlingalleyatlas.com/stats/
+56,Kansas City,MO,Missouri,5,https://bowlingalleyatlas.com/missouri/kansas-city/,https://bowlingalleyatlas.com/stats/
+57,Muskegon,MI,Michigan,5,https://bowlingalleyatlas.com/michigan/muskegon/,https://bowlingalleyatlas.com/stats/
+58,Myrtle Beach,SC,South Carolina,5,https://bowlingalleyatlas.com/south-carolina/myrtle-beach/,https://bowlingalleyatlas.com/stats/
+59,Nashville,TN,Tennessee,5,https://bowlingalleyatlas.com/tennessee/nashville/,https://bowlingalleyatlas.com/stats/
+60,Owensboro,KY,Kentucky,5,https://bowlingalleyatlas.com/kentucky/owensboro/,https://bowlingalleyatlas.com/stats/
+61,San Diego,CA,California,5,https://bowlingalleyatlas.com/california/san-diego/,https://bowlingalleyatlas.com/stats/
+62,Schenectady,NY,New York,5,https://bowlingalleyatlas.com/new-york/schenectady/,https://bowlingalleyatlas.com/stats/
+63,Spring Hill,FL,Florida,5,https://bowlingalleyatlas.com/florida/spring-hill/,https://bowlingalleyatlas.com/stats/
+64,Sterling Heights,MI,Michigan,5,https://bowlingalleyatlas.com/michigan/sterling-heights/,https://bowlingalleyatlas.com/stats/
+65,Tacoma,WA,Washington,5,https://bowlingalleyatlas.com/washington/tacoma/,https://bowlingalleyatlas.com/stats/
+66,Akron,OH,Ohio,4,https://bowlingalleyatlas.com/ohio/akron/,https://bowlingalleyatlas.com/stats/
+67,Alexandria,VA,Virginia,4,https://bowlingalleyatlas.com/virginia/alexandria/,https://bowlingalleyatlas.com/stats/
+68,Austin,TX,Texas,4,https://bowlingalleyatlas.com/texas/austin/,https://bowlingalleyatlas.com/stats/
+69,Boise,ID,Idaho,4,https://bowlingalleyatlas.com/idaho/boise/,https://bowlingalleyatlas.com/stats/
+70,Boston,MA,Massachusetts,4,https://bowlingalleyatlas.com/massachusetts/boston/,https://bowlingalleyatlas.com/stats/
+71,Bronx,NY,New York,4,https://bowlingalleyatlas.com/new-york/bronx/,https://bowlingalleyatlas.com/stats/
+72,Brooklyn,NY,New York,4,https://bowlingalleyatlas.com/new-york/brooklyn/,https://bowlingalleyatlas.com/stats/
+73,Concord,CA,California,4,https://bowlingalleyatlas.com/california/concord/,https://bowlingalleyatlas.com/stats/
+74,Cranston,RI,Rhode Island,4,https://bowlingalleyatlas.com/rhode-island/cranston/,https://bowlingalleyatlas.com/stats/
+75,Detroit,MI,Michigan,4,https://bowlingalleyatlas.com/michigan/detroit/,https://bowlingalleyatlas.com/stats/
+76,El Paso,TX,Texas,4,https://bowlingalleyatlas.com/texas/el-paso/,https://bowlingalleyatlas.com/stats/
+77,Erie,PA,Pennsylvania,4,https://bowlingalleyatlas.com/pennsylvania/erie/,https://bowlingalleyatlas.com/stats/
+78,Eugene,OR,Oregon,4,https://bowlingalleyatlas.com/oregon/eugene/,https://bowlingalleyatlas.com/stats/
+79,Evansville,IN,Indiana,4,https://bowlingalleyatlas.com/indiana/evansville/,https://bowlingalleyatlas.com/stats/
+80,Fayetteville,NC,North Carolina,4,https://bowlingalleyatlas.com/north-carolina/fayetteville/,https://bowlingalleyatlas.com/stats/
+81,Greensboro,NC,North Carolina,4,https://bowlingalleyatlas.com/north-carolina/greensboro/,https://bowlingalleyatlas.com/stats/
+82,Hampton,VA,Virginia,4,https://bowlingalleyatlas.com/virginia/hampton/,https://bowlingalleyatlas.com/stats/
+83,Harrisburg,PA,Pennsylvania,4,https://bowlingalleyatlas.com/pennsylvania/harrisburg/,https://bowlingalleyatlas.com/stats/
+84,Huntsville,AL,Alabama,4,https://bowlingalleyatlas.com/alabama/huntsville/,https://bowlingalleyatlas.com/stats/
+85,Juneau,AK,Alaska,4,https://bowlingalleyatlas.com/alaska/juneau/,https://bowlingalleyatlas.com/stats/
+86,Kingston,MA,Massachusetts,4,https://bowlingalleyatlas.com/massachusetts/kingston/,https://bowlingalleyatlas.com/stats/
+87,Lakewood,CO,Colorado,4,https://bowlingalleyatlas.com/colorado/lakewood/,https://bowlingalleyatlas.com/stats/
+88,Madison,WI,Wisconsin,4,https://bowlingalleyatlas.com/wisconsin/madison/,https://bowlingalleyatlas.com/stats/
+89,Montgomery,AL,Alabama,4,https://bowlingalleyatlas.com/alabama/montgomery/,https://bowlingalleyatlas.com/stats/
+90,Murfreesboro,TN,Tennessee,4,https://bowlingalleyatlas.com/tennessee/murfreesboro/,https://bowlingalleyatlas.com/stats/
+91,Ogden,UT,Utah,4,https://bowlingalleyatlas.com/utah/ogden/,https://bowlingalleyatlas.com/stats/
+92,Pensacola,FL,Florida,4,https://bowlingalleyatlas.com/florida/pensacola/,https://bowlingalleyatlas.com/stats/
+93,Port St Lucie,FL,Florida,4,https://bowlingalleyatlas.com/florida/port-st-lucie/,https://bowlingalleyatlas.com/stats/
+94,Reno,NV,Nevada,4,https://bowlingalleyatlas.com/nevada/reno/,https://bowlingalleyatlas.com/stats/
+95,Richmond,VA,Virginia,4,https://bowlingalleyatlas.com/virginia/richmond/,https://bowlingalleyatlas.com/stats/
+96,San Jose,CA,California,4,https://bowlingalleyatlas.com/california/san-jose/,https://bowlingalleyatlas.com/stats/
+97,Seattle,WA,Washington,4,https://bowlingalleyatlas.com/washington/seattle/,https://bowlingalleyatlas.com/stats/
+98,Towson,MD,Maryland,4,https://bowlingalleyatlas.com/maryland/towson/,https://bowlingalleyatlas.com/stats/
+99,Vancouver,WA,Washington,4,https://bowlingalleyatlas.com/washington/vancouver/,https://bowlingalleyatlas.com/stats/
+100,Warsaw,IN,Indiana,4,https://bowlingalleyatlas.com/indiana/warsaw/,https://bowlingalleyatlas.com/stats/
+101,Waterford,MI,Michigan,4,https://bowlingalleyatlas.com/michigan/waterford/,https://bowlingalleyatlas.com/stats/
+102,West Seneca,NY,New York,4,https://bowlingalleyatlas.com/new-york/west-seneca/,https://bowlingalleyatlas.com/stats/
+103,Albany,GA,Georgia,3,https://bowlingalleyatlas.com/georgia/albany/,https://bowlingalleyatlas.com/stats/
+104,Albany,NY,New York,3,https://bowlingalleyatlas.com/new-york/albany/,https://bowlingalleyatlas.com/stats/
+105,Alhambra,CA,California,3,https://bowlingalleyatlas.com/california/alhambra/,https://bowlingalleyatlas.com/stats/
+106,Allen,TX,Texas,3,https://bowlingalleyatlas.com/texas/allen/,https://bowlingalleyatlas.com/stats/
+107,Allentown,PA,Pennsylvania,3,https://bowlingalleyatlas.com/pennsylvania/allentown/,https://bowlingalleyatlas.com/stats/
+108,Anchorage,AK,Alaska,3,https://bowlingalleyatlas.com/alaska/anchorage/,https://bowlingalleyatlas.com/stats/
+109,Ann Arbor,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/ann-arbor/,https://bowlingalleyatlas.com/stats/
+110,Battle Creek,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/battle-creek/,https://bowlingalleyatlas.com/stats/
+111,Bay City,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/bay-city/,https://bowlingalleyatlas.com/stats/
+112,Bethlehem,PA,Pennsylvania,3,https://bowlingalleyatlas.com/pennsylvania/bethlehem/,https://bowlingalleyatlas.com/stats/
+113,Billings,MT,Montana,3,https://bowlingalleyatlas.com/montana/billings/,https://bowlingalleyatlas.com/stats/
+114,Boca Raton,FL,Florida,3,https://bowlingalleyatlas.com/florida/boca-raton/,https://bowlingalleyatlas.com/stats/
+115,Brandon,FL,Florida,3,https://bowlingalleyatlas.com/florida/brandon/,https://bowlingalleyatlas.com/stats/
+116,Chadron,NE,Nebraska,3,https://bowlingalleyatlas.com/nebraska/chadron/,https://bowlingalleyatlas.com/stats/
+117,Chattanooga,TN,Tennessee,3,https://bowlingalleyatlas.com/tennessee/chattanooga/,https://bowlingalleyatlas.com/stats/
+118,Cheektowaga,NY,New York,3,https://bowlingalleyatlas.com/new-york/cheektowaga/,https://bowlingalleyatlas.com/stats/
+119,Chesapeake,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/chesapeake/,https://bowlingalleyatlas.com/stats/
+120,Columbia,SC,South Carolina,3,https://bowlingalleyatlas.com/south-carolina/columbia/,https://bowlingalleyatlas.com/stats/
+121,Dayton,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/dayton/,https://bowlingalleyatlas.com/stats/
+122,Dearborn,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/dearborn/,https://bowlingalleyatlas.com/stats/
+123,Decatur,GA,Georgia,3,https://bowlingalleyatlas.com/georgia/decatur/,https://bowlingalleyatlas.com/stats/
+124,Decatur,IL,Illinois,3,https://bowlingalleyatlas.com/illinois/decatur/,https://bowlingalleyatlas.com/stats/
+125,Defiance,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/defiance/,https://bowlingalleyatlas.com/stats/
+126,Del Rio,TX,Texas,3,https://bowlingalleyatlas.com/texas/del-rio/,https://bowlingalleyatlas.com/stats/
+127,Dubuque,IA,Iowa,3,https://bowlingalleyatlas.com/iowa/dubuque/,https://bowlingalleyatlas.com/stats/
+128,Elkhart,IN,Indiana,3,https://bowlingalleyatlas.com/indiana/elkhart/,https://bowlingalleyatlas.com/stats/
+129,Fairfield,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/fairfield/,https://bowlingalleyatlas.com/stats/
+130,Fallon,NV,Nevada,3,https://bowlingalleyatlas.com/nevada/fallon/,https://bowlingalleyatlas.com/stats/
+131,Farmington Hills,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/farmington-hills/,https://bowlingalleyatlas.com/stats/
+132,Fitchburg,MA,Massachusetts,3,https://bowlingalleyatlas.com/massachusetts/fitchburg/,https://bowlingalleyatlas.com/stats/
+133,Flint,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/flint/,https://bowlingalleyatlas.com/stats/
+134,Fort Smith,AR,Arkansas,3,https://bowlingalleyatlas.com/arkansas/fort-smith/,https://bowlingalleyatlas.com/stats/
+135,Fresno,CA,California,3,https://bowlingalleyatlas.com/california/fresno/,https://bowlingalleyatlas.com/stats/
+136,Gastonia,NC,North Carolina,3,https://bowlingalleyatlas.com/north-carolina/gastonia/,https://bowlingalleyatlas.com/stats/
+137,Gillette,WY,Wyoming,3,https://bowlingalleyatlas.com/wyoming/gillette/,https://bowlingalleyatlas.com/stats/
+138,Greenville,PA,Pennsylvania,3,https://bowlingalleyatlas.com/pennsylvania/greenville/,https://bowlingalleyatlas.com/stats/
+139,Hagerstown,MD,Maryland,3,https://bowlingalleyatlas.com/maryland/hagerstown/,https://bowlingalleyatlas.com/stats/
+140,Hamburg,NY,New York,3,https://bowlingalleyatlas.com/new-york/hamburg/,https://bowlingalleyatlas.com/stats/
+141,Hopkinsville,KY,Kentucky,3,https://bowlingalleyatlas.com/kentucky/hopkinsville/,https://bowlingalleyatlas.com/stats/
+142,Hot Springs,AR,Arkansas,3,https://bowlingalleyatlas.com/arkansas/hot-springs/,https://bowlingalleyatlas.com/stats/
+143,Idaho Falls,ID,Idaho,3,https://bowlingalleyatlas.com/idaho/idaho-falls/,https://bowlingalleyatlas.com/stats/
+144,Independence,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/independence/,https://bowlingalleyatlas.com/stats/
+145,Inverness,FL,Florida,3,https://bowlingalleyatlas.com/florida/inverness/,https://bowlingalleyatlas.com/stats/
+146,Jefferson City,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/jefferson-city/,https://bowlingalleyatlas.com/stats/
+147,Joplin,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/joplin/,https://bowlingalleyatlas.com/stats/
+148,Keizer,OR,Oregon,3,https://bowlingalleyatlas.com/oregon/keizer/,https://bowlingalleyatlas.com/stats/
+149,Kendallville,IN,Indiana,3,https://bowlingalleyatlas.com/indiana/kendallville/,https://bowlingalleyatlas.com/stats/
+150,Kenner,LA,Louisiana,3,https://bowlingalleyatlas.com/louisiana/kenner/,https://bowlingalleyatlas.com/stats/
+151,Kent,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/kent/,https://bowlingalleyatlas.com/stats/
+152,Knoxville,TN,Tennessee,3,https://bowlingalleyatlas.com/tennessee/knoxville/,https://bowlingalleyatlas.com/stats/
+153,La Crosse,WI,Wisconsin,3,https://bowlingalleyatlas.com/wisconsin/la-crosse/,https://bowlingalleyatlas.com/stats/
+154,Lafayette,LA,Louisiana,3,https://bowlingalleyatlas.com/louisiana/lafayette/,https://bowlingalleyatlas.com/stats/
+155,Lake Wales,FL,Florida,3,https://bowlingalleyatlas.com/florida/lake-wales/,https://bowlingalleyatlas.com/stats/
+156,Lakewood,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/lakewood/,https://bowlingalleyatlas.com/stats/
+157,Lansing,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/lansing/,https://bowlingalleyatlas.com/stats/
+158,Lima,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/lima/,https://bowlingalleyatlas.com/stats/
+159,Littleton,CO,Colorado,3,https://bowlingalleyatlas.com/colorado/littleton/,https://bowlingalleyatlas.com/stats/
+160,Los Banos,CA,California,3,https://bowlingalleyatlas.com/california/los-banos/,https://bowlingalleyatlas.com/stats/
+161,Luxemburg,WI,Wisconsin,3,https://bowlingalleyatlas.com/wisconsin/luxemburg/,https://bowlingalleyatlas.com/stats/
+162,Lynchburg,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/lynchburg/,https://bowlingalleyatlas.com/stats/
+163,Macon,GA,Georgia,3,https://bowlingalleyatlas.com/georgia/macon/,https://bowlingalleyatlas.com/stats/
+164,Madison Heights,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/madison-heights/,https://bowlingalleyatlas.com/stats/
+165,Manassas,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/manassas/,https://bowlingalleyatlas.com/stats/
+166,Manchester,NH,New Hampshire,3,https://bowlingalleyatlas.com/new-hampshire/manchester/,https://bowlingalleyatlas.com/stats/
+167,Mandeville,LA,Louisiana,3,https://bowlingalleyatlas.com/louisiana/mandeville/,https://bowlingalleyatlas.com/stats/
+168,Manhattan,KS,Kansas,3,https://bowlingalleyatlas.com/kansas/manhattan/,https://bowlingalleyatlas.com/stats/
+169,Marietta,GA,Georgia,3,https://bowlingalleyatlas.com/georgia/marietta/,https://bowlingalleyatlas.com/stats/
+170,Mayfield,KY,Kentucky,3,https://bowlingalleyatlas.com/kentucky/mayfield/,https://bowlingalleyatlas.com/stats/
+171,Mechanicsburg,PA,Pennsylvania,3,https://bowlingalleyatlas.com/pennsylvania/mechanicsburg/,https://bowlingalleyatlas.com/stats/
+172,Memphis,TN,Tennessee,3,https://bowlingalleyatlas.com/tennessee/memphis/,https://bowlingalleyatlas.com/stats/
+173,Miami,FL,Florida,3,https://bowlingalleyatlas.com/florida/miami/,https://bowlingalleyatlas.com/stats/
+174,Monroe,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/monroe/,https://bowlingalleyatlas.com/stats/
+175,Moreno Valley,CA,California,3,https://bowlingalleyatlas.com/california/moreno-valley/,https://bowlingalleyatlas.com/stats/
+176,Morgan City,LA,Louisiana,3,https://bowlingalleyatlas.com/louisiana/morgan-city/,https://bowlingalleyatlas.com/stats/
+177,Morgantown,WV,West Virginia,3,https://bowlingalleyatlas.com/west-virginia/morgantown/,https://bowlingalleyatlas.com/stats/
+178,Muncie,IN,Indiana,3,https://bowlingalleyatlas.com/indiana/muncie/,https://bowlingalleyatlas.com/stats/
+179,Muskego,WI,Wisconsin,3,https://bowlingalleyatlas.com/wisconsin/muskego/,https://bowlingalleyatlas.com/stats/
+180,New Orleans,LA,Louisiana,3,https://bowlingalleyatlas.com/louisiana/new-orleans/,https://bowlingalleyatlas.com/stats/
+181,Newport,KY,Kentucky,3,https://bowlingalleyatlas.com/kentucky/newport/,https://bowlingalleyatlas.com/stats/
+182,Norfolk,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/norfolk/,https://bowlingalleyatlas.com/stats/
+183,Norman,OK,Oklahoma,3,https://bowlingalleyatlas.com/oklahoma/norman/,https://bowlingalleyatlas.com/stats/
+184,Oshkosh,WI,Wisconsin,3,https://bowlingalleyatlas.com/wisconsin/oshkosh/,https://bowlingalleyatlas.com/stats/
+185,Ottawa,IL,Illinois,3,https://bowlingalleyatlas.com/illinois/ottawa/,https://bowlingalleyatlas.com/stats/
+186,Pearl City,HI,Hawaii,3,https://bowlingalleyatlas.com/hawaii/pearl-city/,https://bowlingalleyatlas.com/stats/
+187,Port Huron,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/port-huron/,https://bowlingalleyatlas.com/stats/
+188,Poughkeepsie,NY,New York,3,https://bowlingalleyatlas.com/new-york/poughkeepsie/,https://bowlingalleyatlas.com/stats/
+189,Saginaw,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/saginaw/,https://bowlingalleyatlas.com/stats/
+190,Scottsdale,AZ,Arizona,3,https://bowlingalleyatlas.com/arizona/scottsdale/,https://bowlingalleyatlas.com/stats/
+191,Shallotte,NC,North Carolina,3,https://bowlingalleyatlas.com/north-carolina/shallotte/,https://bowlingalleyatlas.com/stats/
+192,Sioux City,IA,Iowa,3,https://bowlingalleyatlas.com/iowa/sioux-city/,https://bowlingalleyatlas.com/stats/
+193,Sioux Falls,SD,South Dakota,3,https://bowlingalleyatlas.com/south-dakota/sioux-falls/,https://bowlingalleyatlas.com/stats/
+194,Smithtown,NY,New York,3,https://bowlingalleyatlas.com/new-york/smithtown/,https://bowlingalleyatlas.com/stats/
+195,Spartanburg,SC,South Carolina,3,https://bowlingalleyatlas.com/south-carolina/spartanburg/,https://bowlingalleyatlas.com/stats/
+196,Spokane,WA,Washington,3,https://bowlingalleyatlas.com/washington/spokane/,https://bowlingalleyatlas.com/stats/
+197,Springfield,IL,Illinois,3,https://bowlingalleyatlas.com/illinois/springfield/,https://bowlingalleyatlas.com/stats/
+198,St Charles,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/st-charles/,https://bowlingalleyatlas.com/stats/
+199,St Clair Shores,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/st-clair-shores/,https://bowlingalleyatlas.com/stats/
+200,St Joseph,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/st-joseph/,https://bowlingalleyatlas.com/stats/
+201,Stockton,CA,California,3,https://bowlingalleyatlas.com/california/stockton/,https://bowlingalleyatlas.com/stats/
+202,Struthers,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/struthers/,https://bowlingalleyatlas.com/stats/
+203,Terre Haute,IN,Indiana,3,https://bowlingalleyatlas.com/indiana/terre-haute/,https://bowlingalleyatlas.com/stats/
+204,Tonawanda,NY,New York,3,https://bowlingalleyatlas.com/new-york/tonawanda/,https://bowlingalleyatlas.com/stats/
+205,Topeka,KS,Kansas,3,https://bowlingalleyatlas.com/kansas/topeka/,https://bowlingalleyatlas.com/stats/
+206,Virginia Beach,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/virginia-beach/,https://bowlingalleyatlas.com/stats/
+207,Waco,TX,Texas,3,https://bowlingalleyatlas.com/texas/waco/,https://bowlingalleyatlas.com/stats/
+208,Wahiawa,HI,Hawaii,3,https://bowlingalleyatlas.com/hawaii/wahiawa/,https://bowlingalleyatlas.com/stats/
+209,Wailuku,HI,Hawaii,3,https://bowlingalleyatlas.com/hawaii/wailuku/,https://bowlingalleyatlas.com/stats/
+210,Warren,OH,Ohio,3,https://bowlingalleyatlas.com/ohio/warren/,https://bowlingalleyatlas.com/stats/
+211,Warrensburg,MO,Missouri,3,https://bowlingalleyatlas.com/missouri/warrensburg/,https://bowlingalleyatlas.com/stats/
+212,Waukegan,IL,Illinois,3,https://bowlingalleyatlas.com/illinois/waukegan/,https://bowlingalleyatlas.com/stats/
+213,West Allis,WI,Wisconsin,3,https://bowlingalleyatlas.com/wisconsin/west-allis/,https://bowlingalleyatlas.com/stats/
+214,West Valley City,UT,Utah,3,https://bowlingalleyatlas.com/utah/west-valley-city/,https://bowlingalleyatlas.com/stats/
+215,Westland,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/westland/,https://bowlingalleyatlas.com/stats/
+216,Woodbridge,VA,Virginia,3,https://bowlingalleyatlas.com/virginia/woodbridge/,https://bowlingalleyatlas.com/stats/
+217,Wyandotte,MI,Michigan,3,https://bowlingalleyatlas.com/michigan/wyandotte/,https://bowlingalleyatlas.com/stats/
+218,Yakima,WA,Washington,3,https://bowlingalleyatlas.com/washington/yakima/,https://bowlingalleyatlas.com/stats/
+219,Aberdeen,SD,South Dakota,2,https://bowlingalleyatlas.com/south-dakota/aberdeen/,https://bowlingalleyatlas.com/stats/
+220,Abilene,TX,Texas,2,https://bowlingalleyatlas.com/texas/abilene/,https://bowlingalleyatlas.com/stats/
+221,Alamosa,CO,Colorado,2,https://bowlingalleyatlas.com/colorado/alamosa/,https://bowlingalleyatlas.com/stats/
+222,Albuquerque,NM,New Mexico,2,https://bowlingalleyatlas.com/new-mexico/albuquerque/,https://bowlingalleyatlas.com/stats/
+223,Alexandria,LA,Louisiana,2,https://bowlingalleyatlas.com/louisiana/alexandria/,https://bowlingalleyatlas.com/stats/
+224,Alexandria,MN,Minnesota,2,https://bowlingalleyatlas.com/minnesota/alexandria/,https://bowlingalleyatlas.com/stats/
+225,Algonac,MI,Michigan,2,https://bowlingalleyatlas.com/michigan/algonac/,https://bowlingalleyatlas.com/stats/
+226,Aliquippa,PA,Pennsylvania,2,https://bowlingalleyatlas.com/pennsylvania/aliquippa/,https://bowlingalleyatlas.com/stats/
+227,Allen Park,MI,Michigan,2,https://bowlingalleyatlas.com/michigan/allen-park/,https://bowlingalleyatlas.com/stats/
+228,Alton,IL,Illinois,2,https://bowlingalleyatlas.com/illinois/alton/,https://bowlingalleyatlas.com/stats/
+229,Altoona,PA,Pennsylvania,2,https://bowlingalleyatlas.com/pennsylvania/altoona/,https://bowlingalleyatlas.com/stats/
+230,Amarillo,TX,Texas,2,https://bowlingalleyatlas.com/texas/amarillo/,https://bowlingalleyatlas.com/stats/
+231,Ames,IA,Iowa,2,https://bowlingalleyatlas.com/iowa/ames/,https://bowlingalleyatlas.com/stats/
+232,Angleton,TX,Texas,2,https://bowlingalleyatlas.com/texas/angleton/,https://bowlingalleyatlas.com/stats/
+233,Appleton,WI,Wisconsin,2,https://bowlingalleyatlas.com/wisconsin/appleton/,https://bowlingalleyatlas.com/stats/
+234,Ardmore,OK,Oklahoma,2,https://bowlingalleyatlas.com/oklahoma/ardmore/,https://bowlingalleyatlas.com/stats/
+235,Arlington Heights,IL,Illinois,2,https://bowlingalleyatlas.com/illinois/arlington-heights/,https://bowlingalleyatlas.com/stats/
+236,Athens,GA,Georgia,2,https://bowlingalleyatlas.com/georgia/athens/,https://bowlingalleyatlas.com/stats/
+237,Athens,WI,Wisconsin,2,https://bowlingalleyatlas.com/wisconsin/athens/,https://bowlingalleyatlas.com/stats/
+238,Atkinson,NE,Nebraska,2,https://bowlingalleyatlas.com/nebraska/atkinson/,https://bowlingalleyatlas.com/stats/
+239,Auburn Hills,MI,Michigan,2,https://bowlingalleyatlas.com/michigan/auburn-hills/,https://bowlingalleyatlas.com/stats/
+240,Augusta,GA,Georgia,2,https://bowlingalleyatlas.com/georgia/augusta/,https://bowlingalleyatlas.com/stats/
+241,Augusta,ME,Maine,2,https://bowlingalleyatlas.com/maine/augusta/,https://bowlingalleyatlas.com/stats/
+242,Avondale,AZ,Arizona,2,https://bowlingalleyatlas.com/arizona/avondale/,https://bowlingalleyatlas.com/stats/
+243,Bakersfield,CA,California,2,https://bowlingalleyatlas.com/california/bakersfield/,https://bowlingalleyatlas.com/stats/
+244,Batavia,OH,Ohio,2,https://bowlingalleyatlas.com/ohio/batavia/,https://bowlingalleyatlas.com/stats/
+245,Batesville,AR,Arkansas,2,https://bowlingalleyatlas.com/arkansas/batesville/,https://bowlingalleyatlas.com/stats/
+246,Baton Rouge,LA,Louisiana,2,https://bowlingalleyatlas.com/louisiana/baton-rouge/,https://bowlingalleyatlas.com/stats/
+247,Baudette,MN,Minnesota,2,https://bowlingalleyatlas.com/minnesota/baudette/,https://bowlingalleyatlas.com/stats/
+248,Beatrice,NE,Nebraska,2,https://bowlingalleyatlas.com/nebraska/beatrice/,https://bowlingalleyatlas.com/stats/
+249,Beaufort,SC,South Carolina,2,https://bowlingalleyatlas.com/south-carolina/beaufort/,https://bowlingalleyatlas.com/stats/
+250,Beaver Falls,PA,Pennsylvania,2,https://bowlingalleyatlas.com/pennsylvania/beaver-falls/,https://bowlingalleyatlas.com/stats/

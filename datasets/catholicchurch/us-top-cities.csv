@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,351,https://catholicchurchatlas.com/new-york/new-york/,https://catholicchurchatlas.com/stats/
+2,Chicago,IL,Illinois,231,https://catholicchurchatlas.com/illinois/chicago/,https://catholicchurchatlas.com/stats/
+3,Los Angeles,CA,California,165,https://catholicchurchatlas.com/california/los-angeles/,https://catholicchurchatlas.com/stats/
+4,San Antonio,TX,Texas,136,https://catholicchurchatlas.com/texas/san-antonio/,https://catholicchurchatlas.com/stats/
+5,Philadelphia,PA,Pennsylvania,128,https://catholicchurchatlas.com/pennsylvania/philadelphia/,https://catholicchurchatlas.com/stats/
+6,Houston,TX,Texas,124,https://catholicchurchatlas.com/texas/houston/,https://catholicchurchatlas.com/stats/
+7,St Louis,MO,Missouri,82,https://catholicchurchatlas.com/missouri/st-louis/,https://catholicchurchatlas.com/stats/
+8,Milwaukee,WI,Wisconsin,81,https://catholicchurchatlas.com/wisconsin/milwaukee/,https://catholicchurchatlas.com/stats/
+9,Cincinnati,OH,Ohio,79,https://catholicchurchatlas.com/ohio/cincinnati/,https://catholicchurchatlas.com/stats/
+10,New Orleans,LA,Louisiana,79,https://catholicchurchatlas.com/louisiana/new-orleans/,https://catholicchurchatlas.com/stats/
+11,Brooklyn,NY,New York,77,https://catholicchurchatlas.com/new-york/brooklyn/,https://catholicchurchatlas.com/stats/
+12,Cleveland,OH,Ohio,77,https://catholicchurchatlas.com/ohio/cleveland/,https://catholicchurchatlas.com/stats/
+13,Miami,FL,Florida,75,https://catholicchurchatlas.com/florida/miami/,https://catholicchurchatlas.com/stats/
+14,Louisville,KY,Kentucky,74,https://catholicchurchatlas.com/kentucky/louisville/,https://catholicchurchatlas.com/stats/
+15,Detroit,MI,Michigan,73,https://catholicchurchatlas.com/michigan/detroit/,https://catholicchurchatlas.com/stats/
+16,Washington,DC,District of Columbia,73,https://catholicchurchatlas.com/district-of-columbia/washington/,https://catholicchurchatlas.com/stats/
+17,Pittsburgh,PA,Pennsylvania,72,https://catholicchurchatlas.com/pennsylvania/pittsburgh/,https://catholicchurchatlas.com/stats/
+18,Baltimore,MD,Maryland,70,https://catholicchurchatlas.com/maryland/baltimore/,https://catholicchurchatlas.com/stats/
+19,El Paso,TX,Texas,69,https://catholicchurchatlas.com/texas/el-paso/,https://catholicchurchatlas.com/stats/
+20,Boston,MA,Massachusetts,68,https://catholicchurchatlas.com/massachusetts/boston/,https://catholicchurchatlas.com/stats/
+21,Phoenix,AZ,Arizona,67,https://catholicchurchatlas.com/arizona/phoenix/,https://catholicchurchatlas.com/stats/
+22,San Diego,CA,California,67,https://catholicchurchatlas.com/california/san-diego/,https://catholicchurchatlas.com/stats/
+23,San Francisco,CA,California,64,https://catholicchurchatlas.com/california/san-francisco/,https://catholicchurchatlas.com/stats/
+24,Buffalo,NY,New York,58,https://catholicchurchatlas.com/new-york/buffalo/,https://catholicchurchatlas.com/stats/
+25,Columbus,OH,Ohio,55,https://catholicchurchatlas.com/ohio/columbus/,https://catholicchurchatlas.com/stats/
+26,Omaha,NE,Nebraska,55,https://catholicchurchatlas.com/nebraska/omaha/,https://catholicchurchatlas.com/stats/
+27,Denver,CO,Colorado,52,https://catholicchurchatlas.com/colorado/denver/,https://catholicchurchatlas.com/stats/
+28,Indianapolis,IN,Indiana,48,https://catholicchurchatlas.com/indiana/indianapolis/,https://catholicchurchatlas.com/stats/
+29,Sacramento,CA,California,48,https://catholicchurchatlas.com/california/sacramento/,https://catholicchurchatlas.com/stats/
+30,Albuquerque,NM,New Mexico,47,https://catholicchurchatlas.com/new-mexico/albuquerque/,https://catholicchurchatlas.com/stats/
+31,Minneapolis,MN,Minnesota,47,https://catholicchurchatlas.com/minnesota/minneapolis/,https://catholicchurchatlas.com/stats/
+32,Dallas,TX,Texas,46,https://catholicchurchatlas.com/texas/dallas/,https://catholicchurchatlas.com/stats/
+33,Portland,OR,Oregon,46,https://catholicchurchatlas.com/oregon/portland/,https://catholicchurchatlas.com/stats/
+34,San Jose,CA,California,46,https://catholicchurchatlas.com/california/san-jose/,https://catholicchurchatlas.com/stats/
+35,Kansas City,MO,Missouri,44,https://catholicchurchatlas.com/missouri/kansas-city/,https://catholicchurchatlas.com/stats/
+36,Rochester,NY,New York,44,https://catholicchurchatlas.com/new-york/rochester/,https://catholicchurchatlas.com/stats/
+37,Tucson,AZ,Arizona,44,https://catholicchurchatlas.com/arizona/tucson/,https://catholicchurchatlas.com/stats/
+38,Jacksonville,FL,Florida,42,https://catholicchurchatlas.com/florida/jacksonville/,https://catholicchurchatlas.com/stats/
+39,St Paul,MN,Minnesota,42,https://catholicchurchatlas.com/minnesota/st-paul/,https://catholicchurchatlas.com/stats/
+40,Las Vegas,NV,Nevada,40,https://catholicchurchatlas.com/nevada/las-vegas/,https://catholicchurchatlas.com/stats/
+41,Newark,NJ,New Jersey,40,https://catholicchurchatlas.com/new-jersey/newark/,https://catholicchurchatlas.com/stats/
+42,Austin,TX,Texas,38,https://catholicchurchatlas.com/texas/austin/,https://catholicchurchatlas.com/stats/
+43,Corpus Christi,TX,Texas,38,https://catholicchurchatlas.com/texas/corpus-christi/,https://catholicchurchatlas.com/stats/
+44,Fort Worth,TX,Texas,38,https://catholicchurchatlas.com/texas/fort-worth/,https://catholicchurchatlas.com/stats/
+45,Seattle,WA,Washington,37,https://catholicchurchatlas.com/washington/seattle/,https://catholicchurchatlas.com/stats/
+46,Providence,RI,Rhode Island,34,https://catholicchurchatlas.com/rhode-island/providence/,https://catholicchurchatlas.com/stats/
+47,Mobile,AL,Alabama,33,https://catholicchurchatlas.com/alabama/mobile/,https://catholicchurchatlas.com/stats/
+48,Baton Rouge,LA,Louisiana,32,https://catholicchurchatlas.com/louisiana/baton-rouge/,https://catholicchurchatlas.com/stats/
+49,Erie,PA,Pennsylvania,32,https://catholicchurchatlas.com/pennsylvania/erie/,https://catholicchurchatlas.com/stats/
+50,Laredo,TX,Texas,32,https://catholicchurchatlas.com/texas/laredo/,https://catholicchurchatlas.com/stats/
+51,Toledo,OH,Ohio,32,https://catholicchurchatlas.com/ohio/toledo/,https://catholicchurchatlas.com/stats/
+52,Syracuse,NY,New York,31,https://catholicchurchatlas.com/new-york/syracuse/,https://catholicchurchatlas.com/stats/
+53,Bronx,NY,New York,30,https://catholicchurchatlas.com/new-york/bronx/,https://catholicchurchatlas.com/stats/
+54,Colorado Springs,CO,Colorado,30,https://catholicchurchatlas.com/colorado/colorado-springs/,https://catholicchurchatlas.com/stats/
+55,Jersey City,NJ,New Jersey,30,https://catholicchurchatlas.com/new-jersey/jersey-city/,https://catholicchurchatlas.com/stats/
+56,Memphis,TN,Tennessee,30,https://catholicchurchatlas.com/tennessee/memphis/,https://catholicchurchatlas.com/stats/
+57,Worcester,MA,Massachusetts,30,https://catholicchurchatlas.com/massachusetts/worcester/,https://catholicchurchatlas.com/stats/
+58,Youngstown,OH,Ohio,30,https://catholicchurchatlas.com/ohio/youngstown/,https://catholicchurchatlas.com/stats/
+59,Fort Wayne,IN,Indiana,29,https://catholicchurchatlas.com/indiana/fort-wayne/,https://catholicchurchatlas.com/stats/
+60,Orlando,FL,Florida,29,https://catholicchurchatlas.com/florida/orlando/,https://catholicchurchatlas.com/stats/
+61,Dayton,OH,Ohio,28,https://catholicchurchatlas.com/ohio/dayton/,https://catholicchurchatlas.com/stats/
+62,Honolulu,HI,Hawaii,28,https://catholicchurchatlas.com/hawaii/honolulu/,https://catholicchurchatlas.com/stats/
+63,Birmingham,AL,Alabama,27,https://catholicchurchatlas.com/alabama/birmingham/,https://catholicchurchatlas.com/stats/
+64,Tampa,FL,Florida,27,https://catholicchurchatlas.com/florida/tampa/,https://catholicchurchatlas.com/stats/
+65,Wichita,KS,Kansas,27,https://catholicchurchatlas.com/kansas/wichita/,https://catholicchurchatlas.com/stats/
+66,Scranton,PA,Pennsylvania,26,https://catholicchurchatlas.com/pennsylvania/scranton/,https://catholicchurchatlas.com/stats/
+67,Tulsa,OK,Oklahoma,26,https://catholicchurchatlas.com/oklahoma/tulsa/,https://catholicchurchatlas.com/stats/
+68,Wilmington,DE,Delaware,26,https://catholicchurchatlas.com/delaware/wilmington/,https://catholicchurchatlas.com/stats/
+69,Evansville,IN,Indiana,25,https://catholicchurchatlas.com/indiana/evansville/,https://catholicchurchatlas.com/stats/
+70,Fresno,CA,California,25,https://catholicchurchatlas.com/california/fresno/,https://catholicchurchatlas.com/stats/
+71,Charlotte,NC,North Carolina,24,https://catholicchurchatlas.com/north-carolina/charlotte/,https://catholicchurchatlas.com/stats/
+72,Oklahoma City,OK,Oklahoma,24,https://catholicchurchatlas.com/oklahoma/oklahoma-city/,https://catholicchurchatlas.com/stats/
+73,Akron,OH,Ohio,23,https://catholicchurchatlas.com/ohio/akron/,https://catholicchurchatlas.com/stats/
+74,Grand Rapids,MI,Michigan,23,https://catholicchurchatlas.com/michigan/grand-rapids/,https://catholicchurchatlas.com/stats/
+75,Oakland,CA,California,23,https://catholicchurchatlas.com/california/oakland/,https://catholicchurchatlas.com/stats/
+76,Atlanta,GA,Georgia,22,https://catholicchurchatlas.com/georgia/atlanta/,https://catholicchurchatlas.com/stats/
+77,Des Moines,IA,Iowa,22,https://catholicchurchatlas.com/iowa/des-moines/,https://catholicchurchatlas.com/stats/
+78,Green Bay,WI,Wisconsin,22,https://catholicchurchatlas.com/wisconsin/green-bay/,https://catholicchurchatlas.com/stats/
+79,Spokane,WA,Washington,22,https://catholicchurchatlas.com/washington/spokane/,https://catholicchurchatlas.com/stats/
+80,Albany,NY,New York,21,https://catholicchurchatlas.com/new-york/albany/,https://catholicchurchatlas.com/stats/
+81,Bridgeport,CT,Connecticut,21,https://catholicchurchatlas.com/connecticut/bridgeport/,https://catholicchurchatlas.com/stats/
+82,Long Beach,CA,California,21,https://catholicchurchatlas.com/california/long-beach/,https://catholicchurchatlas.com/stats/
+83,Nashville,TN,Tennessee,21,https://catholicchurchatlas.com/tennessee/nashville/,https://catholicchurchatlas.com/stats/
+84,Paterson,NJ,New Jersey,21,https://catholicchurchatlas.com/new-jersey/paterson/,https://catholicchurchatlas.com/stats/
+85,Santa Ana,CA,California,21,https://catholicchurchatlas.com/california/santa-ana/,https://catholicchurchatlas.com/stats/
+86,Silver Spring,MD,Maryland,21,https://catholicchurchatlas.com/maryland/silver-spring/,https://catholicchurchatlas.com/stats/
+87,Lafayette,LA,Louisiana,20,https://catholicchurchatlas.com/louisiana/lafayette/,https://catholicchurchatlas.com/stats/
+88,Madison,WI,Wisconsin,20,https://catholicchurchatlas.com/wisconsin/madison/,https://catholicchurchatlas.com/stats/
+89,Pensacola,FL,Florida,20,https://catholicchurchatlas.com/florida/pensacola/,https://catholicchurchatlas.com/stats/
+90,Richmond,VA,Virginia,20,https://catholicchurchatlas.com/virginia/richmond/,https://catholicchurchatlas.com/stats/
+91,Brownsville,TX,Texas,19,https://catholicchurchatlas.com/texas/brownsville/,https://catholicchurchatlas.com/stats/
+92,Lincoln,NE,Nebraska,19,https://catholicchurchatlas.com/nebraska/lincoln/,https://catholicchurchatlas.com/stats/
+93,Bakersfield,CA,California,18,https://catholicchurchatlas.com/california/bakersfield/,https://catholicchurchatlas.com/stats/
+94,Bay City,MI,Michigan,18,https://catholicchurchatlas.com/michigan/bay-city/,https://catholicchurchatlas.com/stats/
+95,Metairie,LA,Louisiana,18,https://catholicchurchatlas.com/louisiana/metairie/,https://catholicchurchatlas.com/stats/
+96,New Haven,CT,Connecticut,18,https://catholicchurchatlas.com/connecticut/new-haven/,https://catholicchurchatlas.com/stats/
+97,South Bend,IN,Indiana,18,https://catholicchurchatlas.com/indiana/south-bend/,https://catholicchurchatlas.com/stats/
+98,Springfield,MA,Massachusetts,18,https://catholicchurchatlas.com/massachusetts/springfield/,https://catholicchurchatlas.com/stats/
+99,Staten Island,NY,New York,18,https://catholicchurchatlas.com/new-york/staten-island/,https://catholicchurchatlas.com/stats/
+100,Stockton,CA,California,18,https://catholicchurchatlas.com/california/stockton/,https://catholicchurchatlas.com/stats/
+101,Trenton,NJ,New Jersey,18,https://catholicchurchatlas.com/new-jersey/trenton/,https://catholicchurchatlas.com/stats/
+102,Yonkers,NY,New York,18,https://catholicchurchatlas.com/new-york/yonkers/,https://catholicchurchatlas.com/stats/
+103,Dubuque,IA,Iowa,17,https://catholicchurchatlas.com/iowa/dubuque/,https://catholicchurchatlas.com/stats/
+104,Duluth,MN,Minnesota,17,https://catholicchurchatlas.com/minnesota/duluth/,https://catholicchurchatlas.com/stats/
+105,Elizabeth,NJ,New Jersey,17,https://catholicchurchatlas.com/new-jersey/elizabeth/,https://catholicchurchatlas.com/stats/
+106,Johnstown,PA,Pennsylvania,17,https://catholicchurchatlas.com/pennsylvania/johnstown/,https://catholicchurchatlas.com/stats/
+107,Peoria,IL,Illinois,17,https://catholicchurchatlas.com/illinois/peoria/,https://catholicchurchatlas.com/stats/
+108,Perth Amboy,NJ,New Jersey,17,https://catholicchurchatlas.com/new-jersey/perth-amboy/,https://catholicchurchatlas.com/stats/
+109,Pueblo,CO,Colorado,17,https://catholicchurchatlas.com/colorado/pueblo/,https://catholicchurchatlas.com/stats/
+110,Tacoma,WA,Washington,17,https://catholicchurchatlas.com/washington/tacoma/,https://catholicchurchatlas.com/stats/
+111,Fall River,MA,Massachusetts,16,https://catholicchurchatlas.com/massachusetts/fall-river/,https://catholicchurchatlas.com/stats/
+112,Lake Charles,LA,Louisiana,16,https://catholicchurchatlas.com/louisiana/lake-charles/,https://catholicchurchatlas.com/stats/
+113,Reading,PA,Pennsylvania,16,https://catholicchurchatlas.com/pennsylvania/reading/,https://catholicchurchatlas.com/stats/
+114,Saginaw,MI,Michigan,16,https://catholicchurchatlas.com/michigan/saginaw/,https://catholicchurchatlas.com/stats/
+115,Santa Fe,NM,New Mexico,16,https://catholicchurchatlas.com/new-mexico/santa-fe/,https://catholicchurchatlas.com/stats/
+116,Savannah,GA,Georgia,16,https://catholicchurchatlas.com/georgia/savannah/,https://catholicchurchatlas.com/stats/
+117,Schenectady,NY,New York,16,https://catholicchurchatlas.com/new-york/schenectady/,https://catholicchurchatlas.com/stats/
+118,Stamford,CT,Connecticut,16,https://catholicchurchatlas.com/connecticut/stamford/,https://catholicchurchatlas.com/stats/
+119,Utica,NY,New York,16,https://catholicchurchatlas.com/new-york/utica/,https://catholicchurchatlas.com/stats/
+120,Warren,MI,Michigan,16,https://catholicchurchatlas.com/michigan/warren/,https://catholicchurchatlas.com/stats/
+121,Bethlehem,PA,Pennsylvania,15,https://catholicchurchatlas.com/pennsylvania/bethlehem/,https://catholicchurchatlas.com/stats/
+122,Kansas City,KS,Kansas,15,https://catholicchurchatlas.com/kansas/kansas-city/,https://catholicchurchatlas.com/stats/
+123,Lansing,MI,Michigan,15,https://catholicchurchatlas.com/michigan/lansing/,https://catholicchurchatlas.com/stats/
+124,Lubbock,TX,Texas,15,https://catholicchurchatlas.com/texas/lubbock/,https://catholicchurchatlas.com/stats/
+125,Raleigh,NC,North Carolina,15,https://catholicchurchatlas.com/north-carolina/raleigh/,https://catholicchurchatlas.com/stats/
+126,Riverside,CA,California,15,https://catholicchurchatlas.com/california/riverside/,https://catholicchurchatlas.com/stats/
+127,Springfield,IL,Illinois,15,https://catholicchurchatlas.com/illinois/springfield/,https://catholicchurchatlas.com/stats/
+128,St Petersburg,FL,Florida,15,https://catholicchurchatlas.com/florida/st-petersburg/,https://catholicchurchatlas.com/stats/
+129,Waterbury,CT,Connecticut,15,https://catholicchurchatlas.com/connecticut/waterbury/,https://catholicchurchatlas.com/stats/
+130,Anchorage,AK,Alaska,14,https://catholicchurchatlas.com/alaska/anchorage/,https://catholicchurchatlas.com/stats/
+131,Canton,OH,Ohio,14,https://catholicchurchatlas.com/ohio/canton/,https://catholicchurchatlas.com/stats/
+132,Charleston,SC,South Carolina,14,https://catholicchurchatlas.com/south-carolina/charleston/,https://catholicchurchatlas.com/stats/
+133,Hartford,CT,Connecticut,14,https://catholicchurchatlas.com/connecticut/hartford/,https://catholicchurchatlas.com/stats/
+134,Irving,TX,Texas,14,https://catholicchurchatlas.com/texas/irving/,https://catholicchurchatlas.com/stats/
+135,Kenosha,WI,Wisconsin,14,https://catholicchurchatlas.com/wisconsin/kenosha/,https://catholicchurchatlas.com/stats/
+136,Las Cruces,NM,New Mexico,14,https://catholicchurchatlas.com/new-mexico/las-cruces/,https://catholicchurchatlas.com/stats/
+137,Owensboro,KY,Kentucky,14,https://catholicchurchatlas.com/kentucky/owensboro/,https://catholicchurchatlas.com/stats/
+138,Sterling Heights,MI,Michigan,14,https://catholicchurchatlas.com/michigan/sterling-heights/,https://catholicchurchatlas.com/stats/
+139,Topeka,KS,Kansas,14,https://catholicchurchatlas.com/kansas/topeka/,https://catholicchurchatlas.com/stats/
+140,Alexandria,VA,Virginia,13,https://catholicchurchatlas.com/virginia/alexandria/,https://catholicchurchatlas.com/stats/
+141,Allentown,PA,Pennsylvania,13,https://catholicchurchatlas.com/pennsylvania/allentown/,https://catholicchurchatlas.com/stats/
+142,Anaheim,CA,California,13,https://catholicchurchatlas.com/california/anaheim/,https://catholicchurchatlas.com/stats/
+143,Aurora,CO,Colorado,13,https://catholicchurchatlas.com/colorado/aurora/,https://catholicchurchatlas.com/stats/
+144,Aurora,IL,Illinois,13,https://catholicchurchatlas.com/illinois/aurora/,https://catholicchurchatlas.com/stats/
+145,Covington,KY,Kentucky,13,https://catholicchurchatlas.com/kentucky/covington/,https://catholicchurchatlas.com/stats/
+146,Fredericksburg,VA,Virginia,13,https://catholicchurchatlas.com/virginia/fredericksburg/,https://catholicchurchatlas.com/stats/
+147,Hialeah,FL,Florida,13,https://catholicchurchatlas.com/florida/hialeah/,https://catholicchurchatlas.com/stats/
+148,Joliet,IL,Illinois,13,https://catholicchurchatlas.com/illinois/joliet/,https://catholicchurchatlas.com/stats/
+149,Little Rock,AR,Arkansas,13,https://catholicchurchatlas.com/arkansas/little-rock/,https://catholicchurchatlas.com/stats/
+150,Manchester,NH,New Hampshire,13,https://catholicchurchatlas.com/new-hampshire/manchester/,https://catholicchurchatlas.com/stats/
+151,Mission,TX,Texas,13,https://catholicchurchatlas.com/texas/mission/,https://catholicchurchatlas.com/stats/
+152,New Brunswick,NJ,New Jersey,13,https://catholicchurchatlas.com/new-jersey/new-brunswick/,https://catholicchurchatlas.com/stats/
+153,Parma,OH,Ohio,13,https://catholicchurchatlas.com/ohio/parma/,https://catholicchurchatlas.com/stats/
+154,Pompano Beach,FL,Florida,13,https://catholicchurchatlas.com/florida/pompano-beach/,https://catholicchurchatlas.com/stats/
+155,Salt Lake City,UT,Utah,13,https://catholicchurchatlas.com/utah/salt-lake-city/,https://catholicchurchatlas.com/stats/
+156,Sarasota,FL,Florida,13,https://catholicchurchatlas.com/florida/sarasota/,https://catholicchurchatlas.com/stats/
+157,Scottsdale,AZ,Arizona,13,https://catholicchurchatlas.com/arizona/scottsdale/,https://catholicchurchatlas.com/stats/
+158,Sioux Falls,SD,South Dakota,13,https://catholicchurchatlas.com/south-dakota/sioux-falls/,https://catholicchurchatlas.com/stats/
+159,Troy,NY,New York,13,https://catholicchurchatlas.com/new-york/troy/,https://catholicchurchatlas.com/stats/
+160,Virginia Beach,VA,Virginia,13,https://catholicchurchatlas.com/virginia/virginia-beach/,https://catholicchurchatlas.com/stats/
+161,Wilkes-Barre,PA,Pennsylvania,13,https://catholicchurchatlas.com/pennsylvania/wilkes-barre/,https://catholicchurchatlas.com/stats/
+162,Woonsocket,RI,Rhode Island,13,https://catholicchurchatlas.com/rhode-island/woonsocket/,https://catholicchurchatlas.com/stats/
+163,Altoona,PA,Pennsylvania,12,https://catholicchurchatlas.com/pennsylvania/altoona/,https://catholicchurchatlas.com/stats/
+164,Beaumont,TX,Texas,12,https://catholicchurchatlas.com/texas/beaumont/,https://catholicchurchatlas.com/stats/
+165,Belleville,IL,Illinois,12,https://catholicchurchatlas.com/illinois/belleville/,https://catholicchurchatlas.com/stats/
+166,Biloxi,MS,Mississippi,12,https://catholicchurchatlas.com/mississippi/biloxi/,https://catholicchurchatlas.com/stats/
+167,Edinburg,TX,Texas,12,https://catholicchurchatlas.com/texas/edinburg/,https://catholicchurchatlas.com/stats/
+168,Glendale,AZ,Arizona,12,https://catholicchurchatlas.com/arizona/glendale/,https://catholicchurchatlas.com/stats/
+169,Houma,LA,Louisiana,12,https://catholicchurchatlas.com/louisiana/houma/,https://catholicchurchatlas.com/stats/
+170,La Crosse,WI,Wisconsin,12,https://catholicchurchatlas.com/wisconsin/la-crosse/,https://catholicchurchatlas.com/stats/
+171,Lowell,MA,Massachusetts,12,https://catholicchurchatlas.com/massachusetts/lowell/,https://catholicchurchatlas.com/stats/
+172,New Britain,CT,Connecticut,12,https://catholicchurchatlas.com/connecticut/new-britain/,https://catholicchurchatlas.com/stats/
+173,Oshkosh,WI,Wisconsin,12,https://catholicchurchatlas.com/wisconsin/oshkosh/,https://catholicchurchatlas.com/stats/
+174,San Bernardino,CA,California,12,https://catholicchurchatlas.com/california/san-bernardino/,https://catholicchurchatlas.com/stats/
+175,St Cloud,MN,Minnesota,12,https://catholicchurchatlas.com/minnesota/st-cloud/,https://catholicchurchatlas.com/stats/
+176,Cambridge,MA,Massachusetts,11,https://catholicchurchatlas.com/massachusetts/cambridge/,https://catholicchurchatlas.com/stats/
+177,Chesapeake,VA,Virginia,11,https://catholicchurchatlas.com/virginia/chesapeake/,https://catholicchurchatlas.com/stats/
+178,Clearwater,FL,Florida,11,https://catholicchurchatlas.com/florida/clearwater/,https://catholicchurchatlas.com/stats/
+179,Fort Lauderdale,FL,Florida,11,https://catholicchurchatlas.com/florida/fort-lauderdale/,https://catholicchurchatlas.com/stats/
+180,Fort Myers,FL,Florida,11,https://catholicchurchatlas.com/florida/fort-myers/,https://catholicchurchatlas.com/stats/
+181,Hyattsville,MD,Maryland,11,https://catholicchurchatlas.com/maryland/hyattsville/,https://catholicchurchatlas.com/stats/
+182,Knoxville,TN,Tennessee,11,https://catholicchurchatlas.com/tennessee/knoxville/,https://catholicchurchatlas.com/stats/
+183,Lancaster,PA,Pennsylvania,11,https://catholicchurchatlas.com/pennsylvania/lancaster/,https://catholicchurchatlas.com/stats/
+184,Lexington,KY,Kentucky,11,https://catholicchurchatlas.com/kentucky/lexington/,https://catholicchurchatlas.com/stats/
+185,Nashua,NH,New Hampshire,11,https://catholicchurchatlas.com/new-hampshire/nashua/,https://catholicchurchatlas.com/stats/
+186,New Bedford,MA,Massachusetts,11,https://catholicchurchatlas.com/massachusetts/new-bedford/,https://catholicchurchatlas.com/stats/
+187,Niagara Falls,NY,New York,11,https://catholicchurchatlas.com/new-york/niagara-falls/,https://catholicchurchatlas.com/stats/
+188,Opelousas,LA,Louisiana,11,https://catholicchurchatlas.com/louisiana/opelousas/,https://catholicchurchatlas.com/stats/
+189,Passaic,NJ,New Jersey,11,https://catholicchurchatlas.com/new-jersey/passaic/,https://catholicchurchatlas.com/stats/
+190,Portland,ME,Maine,11,https://catholicchurchatlas.com/maine/portland/,https://catholicchurchatlas.com/stats/
+191,Reno,NV,Nevada,11,https://catholicchurchatlas.com/nevada/reno/,https://catholicchurchatlas.com/stats/
+192,Rockford,IL,Illinois,11,https://catholicchurchatlas.com/illinois/rockford/,https://catholicchurchatlas.com/stats/
+193,Shreveport,LA,Louisiana,11,https://catholicchurchatlas.com/louisiana/shreveport/,https://catholicchurchatlas.com/stats/
+194,Springfield,MO,Missouri,11,https://catholicchurchatlas.com/missouri/springfield/,https://catholicchurchatlas.com/stats/
+195,Tallahassee,FL,Florida,11,https://catholicchurchatlas.com/florida/tallahassee/,https://catholicchurchatlas.com/stats/
+196,Tyler,TX,Texas,11,https://catholicchurchatlas.com/texas/tyler/,https://catholicchurchatlas.com/stats/
+197,Waco,TX,Texas,11,https://catholicchurchatlas.com/texas/waco/,https://catholicchurchatlas.com/stats/
+198,Arlington,VA,Virginia,10,https://catholicchurchatlas.com/virginia/arlington/,https://catholicchurchatlas.com/stats/
+199,Binghamton,NY,New York,10,https://catholicchurchatlas.com/new-york/binghamton/,https://catholicchurchatlas.com/stats/
+200,Boise,ID,Idaho,10,https://catholicchurchatlas.com/idaho/boise/,https://catholicchurchatlas.com/stats/
+201,Brockton,MA,Massachusetts,10,https://catholicchurchatlas.com/massachusetts/brockton/,https://catholicchurchatlas.com/stats/
+202,Cranston,RI,Rhode Island,10,https://catholicchurchatlas.com/rhode-island/cranston/,https://catholicchurchatlas.com/stats/
+203,Dearborn,MI,Michigan,10,https://catholicchurchatlas.com/michigan/dearborn/,https://catholicchurchatlas.com/stats/
+204,El Cajon,CA,California,10,https://catholicchurchatlas.com/california/el-cajon/,https://catholicchurchatlas.com/stats/
+205,Harrisburg,PA,Pennsylvania,10,https://catholicchurchatlas.com/pennsylvania/harrisburg/,https://catholicchurchatlas.com/stats/
+206,Lawrence,MA,Massachusetts,10,https://catholicchurchatlas.com/massachusetts/lawrence/,https://catholicchurchatlas.com/stats/
+207,Naples,FL,Florida,10,https://catholicchurchatlas.com/florida/naples/,https://catholicchurchatlas.com/stats/
+208,Norfolk,VA,Virginia,10,https://catholicchurchatlas.com/virginia/norfolk/,https://catholicchurchatlas.com/stats/
+209,Norwich,CT,Connecticut,10,https://catholicchurchatlas.com/connecticut/norwich/,https://catholicchurchatlas.com/stats/
+210,Ocala,FL,Florida,10,https://catholicchurchatlas.com/florida/ocala/,https://catholicchurchatlas.com/stats/
+211,Orange,CA,California,10,https://catholicchurchatlas.com/california/orange/,https://catholicchurchatlas.com/stats/
+212,Oxnard,CA,California,10,https://catholicchurchatlas.com/california/oxnard/,https://catholicchurchatlas.com/stats/
+213,Perryville,MO,Missouri,10,https://catholicchurchatlas.com/missouri/perryville/,https://catholicchurchatlas.com/stats/
+214,Port Arthur,TX,Texas,10,https://catholicchurchatlas.com/texas/port-arthur/,https://catholicchurchatlas.com/stats/
+215,San Mateo,CA,California,10,https://catholicchurchatlas.com/california/san-mateo/,https://catholicchurchatlas.com/stats/
+216,Santa Clara,CA,California,10,https://catholicchurchatlas.com/california/santa-clara/,https://catholicchurchatlas.com/stats/
+217,Sheboygan,WI,Wisconsin,10,https://catholicchurchatlas.com/wisconsin/sheboygan/,https://catholicchurchatlas.com/stats/
+218,St Augustine,FL,Florida,10,https://catholicchurchatlas.com/florida/st-augustine/,https://catholicchurchatlas.com/stats/
+219,Steubenville,OH,Ohio,10,https://catholicchurchatlas.com/ohio/steubenville/,https://catholicchurchatlas.com/stats/
+220,Thibodaux,LA,Louisiana,10,https://catholicchurchatlas.com/louisiana/thibodaux/,https://catholicchurchatlas.com/stats/
+221,Wheeling,WV,West Virginia,10,https://catholicchurchatlas.com/west-virginia/wheeling/,https://catholicchurchatlas.com/stats/
+222,Yuma,AZ,Arizona,10,https://catholicchurchatlas.com/arizona/yuma/,https://catholicchurchatlas.com/stats/
+223,Alexandria,LA,Louisiana,9,https://catholicchurchatlas.com/louisiana/alexandria/,https://catholicchurchatlas.com/stats/
+224,Amarillo,TX,Texas,9,https://catholicchurchatlas.com/texas/amarillo/,https://catholicchurchatlas.com/stats/
+225,Appleton,WI,Wisconsin,9,https://catholicchurchatlas.com/wisconsin/appleton/,https://catholicchurchatlas.com/stats/
+226,Arlington,TX,Texas,9,https://catholicchurchatlas.com/texas/arlington/,https://catholicchurchatlas.com/stats/
+227,Bayonne,NJ,New Jersey,9,https://catholicchurchatlas.com/new-jersey/bayonne/,https://catholicchurchatlas.com/stats/
+228,Bismarck,ND,North Dakota,9,https://catholicchurchatlas.com/north-dakota/bismarck/,https://catholicchurchatlas.com/stats/
+229,Columbia,SC,South Carolina,9,https://catholicchurchatlas.com/south-carolina/columbia/,https://catholicchurchatlas.com/stats/
+230,Compton,CA,California,9,https://catholicchurchatlas.com/california/compton/,https://catholicchurchatlas.com/stats/
+231,Corona,CA,California,9,https://catholicchurchatlas.com/california/corona/,https://catholicchurchatlas.com/stats/
+232,Covina,CA,California,9,https://catholicchurchatlas.com/california/covina/,https://catholicchurchatlas.com/stats/
+233,Covington,LA,Louisiana,9,https://catholicchurchatlas.com/louisiana/covington/,https://catholicchurchatlas.com/stats/
+234,Enfield,CT,Connecticut,9,https://catholicchurchatlas.com/connecticut/enfield/,https://catholicchurchatlas.com/stats/
+235,Euclid,OH,Ohio,9,https://catholicchurchatlas.com/ohio/euclid/,https://catholicchurchatlas.com/stats/
+236,Flint,MI,Michigan,9,https://catholicchurchatlas.com/michigan/flint/,https://catholicchurchatlas.com/stats/
+237,Fort Pierce,FL,Florida,9,https://catholicchurchatlas.com/florida/fort-pierce/,https://catholicchurchatlas.com/stats/
+238,Hazleton,PA,Pennsylvania,9,https://catholicchurchatlas.com/pennsylvania/hazleton/,https://catholicchurchatlas.com/stats/
+239,Hempstead,NY,New York,9,https://catholicchurchatlas.com/new-york/hempstead/,https://catholicchurchatlas.com/stats/
+240,Henrico,VA,Virginia,9,https://catholicchurchatlas.com/virginia/henrico/,https://catholicchurchatlas.com/stats/
+241,Holyoke,MA,Massachusetts,9,https://catholicchurchatlas.com/massachusetts/holyoke/,https://catholicchurchatlas.com/stats/
+242,Jackson,MI,Michigan,9,https://catholicchurchatlas.com/michigan/jackson/,https://catholicchurchatlas.com/stats/
+243,Jackson,MS,Mississippi,9,https://catholicchurchatlas.com/mississippi/jackson/,https://catholicchurchatlas.com/stats/
+244,Kenner,LA,Louisiana,9,https://catholicchurchatlas.com/louisiana/kenner/,https://catholicchurchatlas.com/stats/
+245,Livonia,MI,Michigan,9,https://catholicchurchatlas.com/michigan/livonia/,https://catholicchurchatlas.com/stats/
+246,Lorain,OH,Ohio,9,https://catholicchurchatlas.com/ohio/lorain/,https://catholicchurchatlas.com/stats/
+247,McKeesport,PA,Pennsylvania,9,https://catholicchurchatlas.com/pennsylvania/mckeesport/,https://catholicchurchatlas.com/stats/
+248,Montgomery,AL,Alabama,9,https://catholicchurchatlas.com/alabama/montgomery/,https://catholicchurchatlas.com/stats/
+249,New Iberia,LA,Louisiana,9,https://catholicchurchatlas.com/louisiana/new-iberia/,https://catholicchurchatlas.com/stats/
+250,Newark,DE,Delaware,9,https://catholicchurchatlas.com/delaware/newark/,https://catholicchurchatlas.com/stats/

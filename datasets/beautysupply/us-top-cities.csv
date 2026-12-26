@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,274,https://beautysupplyatlas.com/texas/houston/,https://beautysupplyatlas.com/stats/
+2,New York,NY,New York,227,https://beautysupplyatlas.com/new-york/new-york/,https://beautysupplyatlas.com/stats/
+3,Los Angeles,CA,California,199,https://beautysupplyatlas.com/california/los-angeles/,https://beautysupplyatlas.com/stats/
+4,Chicago,IL,Illinois,184,https://beautysupplyatlas.com/illinois/chicago/,https://beautysupplyatlas.com/stats/
+5,Atlanta,GA,Georgia,125,https://beautysupplyatlas.com/georgia/atlanta/,https://beautysupplyatlas.com/stats/
+6,Brooklyn,NY,New York,122,https://beautysupplyatlas.com/new-york/brooklyn/,https://beautysupplyatlas.com/stats/
+7,Miami,FL,Florida,108,https://beautysupplyatlas.com/florida/miami/,https://beautysupplyatlas.com/stats/
+8,Las Vegas,NV,Nevada,107,https://beautysupplyatlas.com/nevada/las-vegas/,https://beautysupplyatlas.com/stats/
+9,Dallas,TX,Texas,95,https://beautysupplyatlas.com/texas/dallas/,https://beautysupplyatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,91,https://beautysupplyatlas.com/pennsylvania/philadelphia/,https://beautysupplyatlas.com/stats/
+11,Orlando,FL,Florida,83,https://beautysupplyatlas.com/florida/orlando/,https://beautysupplyatlas.com/stats/
+12,Charlotte,NC,North Carolina,82,https://beautysupplyatlas.com/north-carolina/charlotte/,https://beautysupplyatlas.com/stats/
+13,Tampa,FL,Florida,78,https://beautysupplyatlas.com/florida/tampa/,https://beautysupplyatlas.com/stats/
+14,Jacksonville,FL,Florida,75,https://beautysupplyatlas.com/florida/jacksonville/,https://beautysupplyatlas.com/stats/
+15,Memphis,TN,Tennessee,75,https://beautysupplyatlas.com/tennessee/memphis/,https://beautysupplyatlas.com/stats/
+16,San Antonio,TX,Texas,75,https://beautysupplyatlas.com/texas/san-antonio/,https://beautysupplyatlas.com/stats/
+17,Detroit,MI,Michigan,73,https://beautysupplyatlas.com/michigan/detroit/,https://beautysupplyatlas.com/stats/
+18,Indianapolis,IN,Indiana,70,https://beautysupplyatlas.com/indiana/indianapolis/,https://beautysupplyatlas.com/stats/
+19,Phoenix,AZ,Arizona,66,https://beautysupplyatlas.com/arizona/phoenix/,https://beautysupplyatlas.com/stats/
+20,San Diego,CA,California,56,https://beautysupplyatlas.com/california/san-diego/,https://beautysupplyatlas.com/stats/
+21,Milwaukee,WI,Wisconsin,55,https://beautysupplyatlas.com/wisconsin/milwaukee/,https://beautysupplyatlas.com/stats/
+22,Baltimore,MD,Maryland,53,https://beautysupplyatlas.com/maryland/baltimore/,https://beautysupplyatlas.com/stats/
+23,Sacramento,CA,California,52,https://beautysupplyatlas.com/california/sacramento/,https://beautysupplyatlas.com/stats/
+24,Columbus,OH,Ohio,50,https://beautysupplyatlas.com/ohio/columbus/,https://beautysupplyatlas.com/stats/
+25,Cincinnati,OH,Ohio,47,https://beautysupplyatlas.com/ohio/cincinnati/,https://beautysupplyatlas.com/stats/
+26,Austin,TX,Texas,46,https://beautysupplyatlas.com/texas/austin/,https://beautysupplyatlas.com/stats/
+27,Fort Worth,TX,Texas,45,https://beautysupplyatlas.com/texas/fort-worth/,https://beautysupplyatlas.com/stats/
+28,Bronx,NY,New York,44,https://beautysupplyatlas.com/new-york/bronx/,https://beautysupplyatlas.com/stats/
+29,Cleveland,OH,Ohio,43,https://beautysupplyatlas.com/ohio/cleveland/,https://beautysupplyatlas.com/stats/
+30,Baton Rouge,LA,Louisiana,41,https://beautysupplyatlas.com/louisiana/baton-rouge/,https://beautysupplyatlas.com/stats/
+31,Arlington,TX,Texas,39,https://beautysupplyatlas.com/texas/arlington/,https://beautysupplyatlas.com/stats/
+32,Kansas City,MO,Missouri,39,https://beautysupplyatlas.com/missouri/kansas-city/,https://beautysupplyatlas.com/stats/
+33,Louisville,KY,Kentucky,39,https://beautysupplyatlas.com/kentucky/louisville/,https://beautysupplyatlas.com/stats/
+34,Columbia,SC,South Carolina,37,https://beautysupplyatlas.com/south-carolina/columbia/,https://beautysupplyatlas.com/stats/
+35,Greensboro,NC,North Carolina,37,https://beautysupplyatlas.com/north-carolina/greensboro/,https://beautysupplyatlas.com/stats/
+36,New Orleans,LA,Louisiana,37,https://beautysupplyatlas.com/louisiana/new-orleans/,https://beautysupplyatlas.com/stats/
+37,Mobile,AL,Alabama,36,https://beautysupplyatlas.com/alabama/mobile/,https://beautysupplyatlas.com/stats/
+38,Nashville,TN,Tennessee,36,https://beautysupplyatlas.com/tennessee/nashville/,https://beautysupplyatlas.com/stats/
+39,San Jose,CA,California,36,https://beautysupplyatlas.com/california/san-jose/,https://beautysupplyatlas.com/stats/
+40,Birmingham,AL,Alabama,35,https://beautysupplyatlas.com/alabama/birmingham/,https://beautysupplyatlas.com/stats/
+41,El Paso,TX,Texas,34,https://beautysupplyatlas.com/texas/el-paso/,https://beautysupplyatlas.com/stats/
+42,Raleigh,NC,North Carolina,34,https://beautysupplyatlas.com/north-carolina/raleigh/,https://beautysupplyatlas.com/stats/
+43,St Louis,MO,Missouri,34,https://beautysupplyatlas.com/missouri/st-louis/,https://beautysupplyatlas.com/stats/
+44,Oklahoma City,OK,Oklahoma,33,https://beautysupplyatlas.com/oklahoma/oklahoma-city/,https://beautysupplyatlas.com/stats/
+45,Albuquerque,NM,New Mexico,32,https://beautysupplyatlas.com/new-mexico/albuquerque/,https://beautysupplyatlas.com/stats/
+46,Mesa,AZ,Arizona,31,https://beautysupplyatlas.com/arizona/mesa/,https://beautysupplyatlas.com/stats/
+47,Rochester,NY,New York,31,https://beautysupplyatlas.com/new-york/rochester/,https://beautysupplyatlas.com/stats/
+48,Tucson,AZ,Arizona,31,https://beautysupplyatlas.com/arizona/tucson/,https://beautysupplyatlas.com/stats/
+49,Richmond,VA,Virginia,30,https://beautysupplyatlas.com/virginia/richmond/,https://beautysupplyatlas.com/stats/
+50,West Palm Beach,FL,Florida,30,https://beautysupplyatlas.com/florida/west-palm-beach/,https://beautysupplyatlas.com/stats/
+51,Savannah,GA,Georgia,29,https://beautysupplyatlas.com/georgia/savannah/,https://beautysupplyatlas.com/stats/
+52,Fort Lauderdale,FL,Florida,28,https://beautysupplyatlas.com/florida/fort-lauderdale/,https://beautysupplyatlas.com/stats/
+53,Hialeah,FL,Florida,28,https://beautysupplyatlas.com/florida/hialeah/,https://beautysupplyatlas.com/stats/
+54,Tulsa,OK,Oklahoma,28,https://beautysupplyatlas.com/oklahoma/tulsa/,https://beautysupplyatlas.com/stats/
+55,Aurora,CO,Colorado,27,https://beautysupplyatlas.com/colorado/aurora/,https://beautysupplyatlas.com/stats/
+56,Lawrenceville,GA,Georgia,27,https://beautysupplyatlas.com/georgia/lawrenceville/,https://beautysupplyatlas.com/stats/
+57,Long Beach,CA,California,27,https://beautysupplyatlas.com/california/long-beach/,https://beautysupplyatlas.com/stats/
+58,Macon,GA,Georgia,27,https://beautysupplyatlas.com/georgia/macon/,https://beautysupplyatlas.com/stats/
+59,Montgomery,AL,Alabama,27,https://beautysupplyatlas.com/alabama/montgomery/,https://beautysupplyatlas.com/stats/
+60,Pittsburgh,PA,Pennsylvania,27,https://beautysupplyatlas.com/pennsylvania/pittsburgh/,https://beautysupplyatlas.com/stats/
+61,Portland,OR,Oregon,27,https://beautysupplyatlas.com/oregon/portland/,https://beautysupplyatlas.com/stats/
+62,San Francisco,CA,California,27,https://beautysupplyatlas.com/california/san-francisco/,https://beautysupplyatlas.com/stats/
+63,Washington,DC,District of Columbia,27,https://beautysupplyatlas.com/district-of-columbia/washington/,https://beautysupplyatlas.com/stats/
+64,Augusta,GA,Georgia,26,https://beautysupplyatlas.com/georgia/augusta/,https://beautysupplyatlas.com/stats/
+65,Denver,CO,Colorado,26,https://beautysupplyatlas.com/colorado/denver/,https://beautysupplyatlas.com/stats/
+66,Fresno,CA,California,26,https://beautysupplyatlas.com/california/fresno/,https://beautysupplyatlas.com/stats/
+67,Garden Grove,CA,California,26,https://beautysupplyatlas.com/california/garden-grove/,https://beautysupplyatlas.com/stats/
+68,Fayetteville,NC,North Carolina,25,https://beautysupplyatlas.com/north-carolina/fayetteville/,https://beautysupplyatlas.com/stats/
+69,Marietta,GA,Georgia,25,https://beautysupplyatlas.com/georgia/marietta/,https://beautysupplyatlas.com/stats/
+70,Omaha,NE,Nebraska,25,https://beautysupplyatlas.com/nebraska/omaha/,https://beautysupplyatlas.com/stats/
+71,Seattle,WA,Washington,25,https://beautysupplyatlas.com/washington/seattle/,https://beautysupplyatlas.com/stats/
+72,Toledo,OH,Ohio,25,https://beautysupplyatlas.com/ohio/toledo/,https://beautysupplyatlas.com/stats/
+73,Virginia Beach,VA,Virginia,25,https://beautysupplyatlas.com/virginia/virginia-beach/,https://beautysupplyatlas.com/stats/
+74,Bakersfield,CA,California,24,https://beautysupplyatlas.com/california/bakersfield/,https://beautysupplyatlas.com/stats/
+75,Boston,MA,Massachusetts,24,https://beautysupplyatlas.com/massachusetts/boston/,https://beautysupplyatlas.com/stats/
+76,Buffalo,NY,New York,24,https://beautysupplyatlas.com/new-york/buffalo/,https://beautysupplyatlas.com/stats/
+77,Colorado Springs,CO,Colorado,24,https://beautysupplyatlas.com/colorado/colorado-springs/,https://beautysupplyatlas.com/stats/
+78,Greenville,SC,South Carolina,24,https://beautysupplyatlas.com/south-carolina/greenville/,https://beautysupplyatlas.com/stats/
+79,Riverside,CA,California,24,https://beautysupplyatlas.com/california/riverside/,https://beautysupplyatlas.com/stats/
+80,Southfield,MI,Michigan,24,https://beautysupplyatlas.com/michigan/southfield/,https://beautysupplyatlas.com/stats/
+81,Fort Myers,FL,Florida,23,https://beautysupplyatlas.com/florida/fort-myers/,https://beautysupplyatlas.com/stats/
+82,Garland,TX,Texas,23,https://beautysupplyatlas.com/texas/garland/,https://beautysupplyatlas.com/stats/
+83,Jamaica,NY,New York,23,https://beautysupplyatlas.com/new-york/jamaica/,https://beautysupplyatlas.com/stats/
+84,Little Rock,AR,Arkansas,23,https://beautysupplyatlas.com/arkansas/little-rock/,https://beautysupplyatlas.com/stats/
+85,Oakland,CA,California,23,https://beautysupplyatlas.com/california/oakland/,https://beautysupplyatlas.com/stats/
+86,Saint Louis,MO,Missouri,23,https://beautysupplyatlas.com/missouri/saint-louis/,https://beautysupplyatlas.com/stats/
+87,Shreveport,LA,Louisiana,23,https://beautysupplyatlas.com/louisiana/shreveport/,https://beautysupplyatlas.com/stats/
+88,Tallahassee,FL,Florida,23,https://beautysupplyatlas.com/florida/tallahassee/,https://beautysupplyatlas.com/stats/
+89,Columbus,GA,Georgia,22,https://beautysupplyatlas.com/georgia/columbus/,https://beautysupplyatlas.com/stats/
+90,Inglewood,CA,California,22,https://beautysupplyatlas.com/california/inglewood/,https://beautysupplyatlas.com/stats/
+91,Knoxville,TN,Tennessee,22,https://beautysupplyatlas.com/tennessee/knoxville/,https://beautysupplyatlas.com/stats/
+92,Hollywood,FL,Florida,21,https://beautysupplyatlas.com/florida/hollywood/,https://beautysupplyatlas.com/stats/
+93,Jackson,MS,Mississippi,21,https://beautysupplyatlas.com/mississippi/jackson/,https://beautysupplyatlas.com/stats/
+94,Minneapolis,MN,Minnesota,21,https://beautysupplyatlas.com/minnesota/minneapolis/,https://beautysupplyatlas.com/stats/
+95,Norfolk,VA,Virginia,21,https://beautysupplyatlas.com/virginia/norfolk/,https://beautysupplyatlas.com/stats/
+96,Pensacola,FL,Florida,21,https://beautysupplyatlas.com/florida/pensacola/,https://beautysupplyatlas.com/stats/
+97,St Petersburg,FL,Florida,21,https://beautysupplyatlas.com/florida/st-petersburg/,https://beautysupplyatlas.com/stats/
+98,Winston-Salem,NC,North Carolina,21,https://beautysupplyatlas.com/north-carolina/winston-salem/,https://beautysupplyatlas.com/stats/
+99,Chandler,AZ,Arizona,20,https://beautysupplyatlas.com/arizona/chandler/,https://beautysupplyatlas.com/stats/
+100,Norcross,GA,Georgia,20,https://beautysupplyatlas.com/georgia/norcross/,https://beautysupplyatlas.com/stats/
+101,Plano,TX,Texas,20,https://beautysupplyatlas.com/texas/plano/,https://beautysupplyatlas.com/stats/
+102,Wichita,KS,Kansas,20,https://beautysupplyatlas.com/kansas/wichita/,https://beautysupplyatlas.com/stats/
+103,Flushing,NY,New York,19,https://beautysupplyatlas.com/new-york/flushing/,https://beautysupplyatlas.com/stats/
+104,Kissimmee,FL,Florida,19,https://beautysupplyatlas.com/florida/kissimmee/,https://beautysupplyatlas.com/stats/
+105,Lafayette,LA,Louisiana,19,https://beautysupplyatlas.com/louisiana/lafayette/,https://beautysupplyatlas.com/stats/
+106,Pompano Beach,FL,Florida,19,https://beautysupplyatlas.com/florida/pompano-beach/,https://beautysupplyatlas.com/stats/
+107,Rockford,IL,Illinois,19,https://beautysupplyatlas.com/illinois/rockford/,https://beautysupplyatlas.com/stats/
+108,Conyers,GA,Georgia,18,https://beautysupplyatlas.com/georgia/conyers/,https://beautysupplyatlas.com/stats/
+109,Dayton,OH,Ohio,18,https://beautysupplyatlas.com/ohio/dayton/,https://beautysupplyatlas.com/stats/
+110,Fort Wayne,IN,Indiana,18,https://beautysupplyatlas.com/indiana/fort-wayne/,https://beautysupplyatlas.com/stats/
+111,Henderson,NV,Nevada,18,https://beautysupplyatlas.com/nevada/henderson/,https://beautysupplyatlas.com/stats/
+112,Lexington,KY,Kentucky,18,https://beautysupplyatlas.com/kentucky/lexington/,https://beautysupplyatlas.com/stats/
+113,Merrillville,IN,Indiana,18,https://beautysupplyatlas.com/indiana/merrillville/,https://beautysupplyatlas.com/stats/
+114,Scottsdale,AZ,Arizona,18,https://beautysupplyatlas.com/arizona/scottsdale/,https://beautysupplyatlas.com/stats/
+115,Anchorage,AK,Alaska,17,https://beautysupplyatlas.com/alaska/anchorage/,https://beautysupplyatlas.com/stats/
+116,Beaumont,TX,Texas,17,https://beautysupplyatlas.com/texas/beaumont/,https://beautysupplyatlas.com/stats/
+117,Decatur,GA,Georgia,17,https://beautysupplyatlas.com/georgia/decatur/,https://beautysupplyatlas.com/stats/
+118,Durham,NC,North Carolina,17,https://beautysupplyatlas.com/north-carolina/durham/,https://beautysupplyatlas.com/stats/
+119,Fargo,ND,North Dakota,17,https://beautysupplyatlas.com/north-dakota/fargo/,https://beautysupplyatlas.com/stats/
+120,Flint,MI,Michigan,17,https://beautysupplyatlas.com/michigan/flint/,https://beautysupplyatlas.com/stats/
+121,Huntsville,AL,Alabama,17,https://beautysupplyatlas.com/alabama/huntsville/,https://beautysupplyatlas.com/stats/
+122,Jonesboro,GA,Georgia,17,https://beautysupplyatlas.com/georgia/jonesboro/,https://beautysupplyatlas.com/stats/
+123,Miami Gardens,FL,Florida,17,https://beautysupplyatlas.com/florida/miami-gardens/,https://beautysupplyatlas.com/stats/
+124,Saginaw,MI,Michigan,17,https://beautysupplyatlas.com/michigan/saginaw/,https://beautysupplyatlas.com/stats/
+125,Spartanburg,SC,South Carolina,17,https://beautysupplyatlas.com/south-carolina/spartanburg/,https://beautysupplyatlas.com/stats/
+126,Stockton,CA,California,17,https://beautysupplyatlas.com/california/stockton/,https://beautysupplyatlas.com/stats/
+127,Albany,NY,New York,16,https://beautysupplyatlas.com/new-york/albany/,https://beautysupplyatlas.com/stats/
+128,Katy,TX,Texas,16,https://beautysupplyatlas.com/texas/katy/,https://beautysupplyatlas.com/stats/
+129,Lancaster,CA,California,16,https://beautysupplyatlas.com/california/lancaster/,https://beautysupplyatlas.com/stats/
+130,McDonough,GA,Georgia,16,https://beautysupplyatlas.com/georgia/mcdonough/,https://beautysupplyatlas.com/stats/
+131,Newark,NJ,New Jersey,16,https://beautysupplyatlas.com/new-jersey/newark/,https://beautysupplyatlas.com/stats/
+132,Pembroke Pines,FL,Florida,16,https://beautysupplyatlas.com/florida/pembroke-pines/,https://beautysupplyatlas.com/stats/
+133,Port St Lucie,FL,Florida,16,https://beautysupplyatlas.com/florida/port-st-lucie/,https://beautysupplyatlas.com/stats/
+134,Spring,TX,Texas,16,https://beautysupplyatlas.com/texas/spring/,https://beautysupplyatlas.com/stats/
+135,Springfield,MO,Missouri,16,https://beautysupplyatlas.com/missouri/springfield/,https://beautysupplyatlas.com/stats/
+136,Torrance,CA,California,16,https://beautysupplyatlas.com/california/torrance/,https://beautysupplyatlas.com/stats/
+137,Anaheim,CA,California,15,https://beautysupplyatlas.com/california/anaheim/,https://beautysupplyatlas.com/stats/
+138,Bradenton,FL,Florida,15,https://beautysupplyatlas.com/florida/bradenton/,https://beautysupplyatlas.com/stats/
+139,Compton,CA,California,15,https://beautysupplyatlas.com/california/compton/,https://beautysupplyatlas.com/stats/
+140,Doral,FL,Florida,15,https://beautysupplyatlas.com/florida/doral/,https://beautysupplyatlas.com/stats/
+141,Gainesville,FL,Florida,15,https://beautysupplyatlas.com/florida/gainesville/,https://beautysupplyatlas.com/stats/
+142,Hartford,CT,Connecticut,15,https://beautysupplyatlas.com/connecticut/hartford/,https://beautysupplyatlas.com/stats/
+143,Jackson,TN,Tennessee,15,https://beautysupplyatlas.com/tennessee/jackson/,https://beautysupplyatlas.com/stats/
+144,Madison,WI,Wisconsin,15,https://beautysupplyatlas.com/wisconsin/madison/,https://beautysupplyatlas.com/stats/
+145,McAllen,TX,Texas,15,https://beautysupplyatlas.com/texas/mcallen/,https://beautysupplyatlas.com/stats/
+146,Mesquite,TX,Texas,15,https://beautysupplyatlas.com/texas/mesquite/,https://beautysupplyatlas.com/stats/
+147,Newport News,VA,Virginia,15,https://beautysupplyatlas.com/virginia/newport-news/,https://beautysupplyatlas.com/stats/
+148,North Charleston,SC,South Carolina,15,https://beautysupplyatlas.com/south-carolina/north-charleston/,https://beautysupplyatlas.com/stats/
+149,Stone Mountain,GA,Georgia,15,https://beautysupplyatlas.com/georgia/stone-mountain/,https://beautysupplyatlas.com/stats/
+150,Westminster,CA,California,15,https://beautysupplyatlas.com/california/westminster/,https://beautysupplyatlas.com/stats/
+151,Akron,OH,Ohio,14,https://beautysupplyatlas.com/ohio/akron/,https://beautysupplyatlas.com/stats/
+152,Beverly Hills,CA,California,14,https://beautysupplyatlas.com/california/beverly-hills/,https://beautysupplyatlas.com/stats/
+153,Boca Raton,FL,Florida,14,https://beautysupplyatlas.com/florida/boca-raton/,https://beautysupplyatlas.com/stats/
+154,Coral Springs,FL,Florida,14,https://beautysupplyatlas.com/florida/coral-springs/,https://beautysupplyatlas.com/stats/
+155,Gardena,CA,California,14,https://beautysupplyatlas.com/california/gardena/,https://beautysupplyatlas.com/stats/
+156,Hampton,VA,Virginia,14,https://beautysupplyatlas.com/virginia/hampton/,https://beautysupplyatlas.com/stats/
+157,Harrisburg,PA,Pennsylvania,14,https://beautysupplyatlas.com/pennsylvania/harrisburg/,https://beautysupplyatlas.com/stats/
+158,Humble,TX,Texas,14,https://beautysupplyatlas.com/texas/humble/,https://beautysupplyatlas.com/stats/
+159,Lewisville,TX,Texas,14,https://beautysupplyatlas.com/texas/lewisville/,https://beautysupplyatlas.com/stats/
+160,North Las Vegas,NV,Nevada,14,https://beautysupplyatlas.com/nevada/north-las-vegas/,https://beautysupplyatlas.com/stats/
+161,Palmdale,CA,California,14,https://beautysupplyatlas.com/california/palmdale/,https://beautysupplyatlas.com/stats/
+162,Rancho Cucamonga,CA,California,14,https://beautysupplyatlas.com/california/rancho-cucamonga/,https://beautysupplyatlas.com/stats/
+163,Reno,NV,Nevada,14,https://beautysupplyatlas.com/nevada/reno/,https://beautysupplyatlas.com/stats/
+164,Staten Island,NY,New York,14,https://beautysupplyatlas.com/new-york/staten-island/,https://beautysupplyatlas.com/stats/
+165,Tuscaloosa,AL,Alabama,14,https://beautysupplyatlas.com/alabama/tuscaloosa/,https://beautysupplyatlas.com/stats/
+166,Boynton Beach,FL,Florida,13,https://beautysupplyatlas.com/florida/boynton-beach/,https://beautysupplyatlas.com/stats/
+167,Chesapeake,VA,Virginia,13,https://beautysupplyatlas.com/virginia/chesapeake/,https://beautysupplyatlas.com/stats/
+168,Cranston,RI,Rhode Island,13,https://beautysupplyatlas.com/rhode-island/cranston/,https://beautysupplyatlas.com/stats/
+169,Douglasville,GA,Georgia,13,https://beautysupplyatlas.com/georgia/douglasville/,https://beautysupplyatlas.com/stats/
+170,Duluth,GA,Georgia,13,https://beautysupplyatlas.com/georgia/duluth/,https://beautysupplyatlas.com/stats/
+171,Glendale,AZ,Arizona,13,https://beautysupplyatlas.com/arizona/glendale/,https://beautysupplyatlas.com/stats/
+172,Grand Rapids,MI,Michigan,13,https://beautysupplyatlas.com/michigan/grand-rapids/,https://beautysupplyatlas.com/stats/
+173,Killeen,TX,Texas,13,https://beautysupplyatlas.com/texas/killeen/,https://beautysupplyatlas.com/stats/
+174,Laredo,TX,Texas,13,https://beautysupplyatlas.com/texas/laredo/,https://beautysupplyatlas.com/stats/
+175,Naples,FL,Florida,13,https://beautysupplyatlas.com/florida/naples/,https://beautysupplyatlas.com/stats/
+176,Ocala,FL,Florida,13,https://beautysupplyatlas.com/florida/ocala/,https://beautysupplyatlas.com/stats/
+177,Paterson,NJ,New Jersey,13,https://beautysupplyatlas.com/new-jersey/paterson/,https://beautysupplyatlas.com/stats/
+178,Silver Spring,MD,Maryland,13,https://beautysupplyatlas.com/maryland/silver-spring/,https://beautysupplyatlas.com/stats/
+179,Worcester,MA,Massachusetts,13,https://beautysupplyatlas.com/massachusetts/worcester/,https://beautysupplyatlas.com/stats/
+180,York,PA,Pennsylvania,13,https://beautysupplyatlas.com/pennsylvania/york/,https://beautysupplyatlas.com/stats/
+181,Alexandria,LA,Louisiana,12,https://beautysupplyatlas.com/louisiana/alexandria/,https://beautysupplyatlas.com/stats/
+182,Boise,ID,Idaho,12,https://beautysupplyatlas.com/idaho/boise/,https://beautysupplyatlas.com/stats/
+183,Brownsville,TX,Texas,12,https://beautysupplyatlas.com/texas/brownsville/,https://beautysupplyatlas.com/stats/
+184,Canton,OH,Ohio,12,https://beautysupplyatlas.com/ohio/canton/,https://beautysupplyatlas.com/stats/
+185,Carrollton,TX,Texas,12,https://beautysupplyatlas.com/texas/carrollton/,https://beautysupplyatlas.com/stats/
+186,Chattanooga,TN,Tennessee,12,https://beautysupplyatlas.com/tennessee/chattanooga/,https://beautysupplyatlas.com/stats/
+187,Davenport,IA,Iowa,12,https://beautysupplyatlas.com/iowa/davenport/,https://beautysupplyatlas.com/stats/
+188,Delray Beach,FL,Florida,12,https://beautysupplyatlas.com/florida/delray-beach/,https://beautysupplyatlas.com/stats/
+189,Florence,SC,South Carolina,12,https://beautysupplyatlas.com/south-carolina/florence/,https://beautysupplyatlas.com/stats/
+190,Grand Prairie,TX,Texas,12,https://beautysupplyatlas.com/texas/grand-prairie/,https://beautysupplyatlas.com/stats/
+191,Hempstead,NY,New York,12,https://beautysupplyatlas.com/new-york/hempstead/,https://beautysupplyatlas.com/stats/
+192,Irvine,CA,California,12,https://beautysupplyatlas.com/california/irvine/,https://beautysupplyatlas.com/stats/
+193,Lakeland,FL,Florida,12,https://beautysupplyatlas.com/florida/lakeland/,https://beautysupplyatlas.com/stats/
+194,Largo,FL,Florida,12,https://beautysupplyatlas.com/florida/largo/,https://beautysupplyatlas.com/stats/
+195,Longview,TX,Texas,12,https://beautysupplyatlas.com/texas/longview/,https://beautysupplyatlas.com/stats/
+196,Peoria,IL,Illinois,12,https://beautysupplyatlas.com/illinois/peoria/,https://beautysupplyatlas.com/stats/
+197,Roanoke,VA,Virginia,12,https://beautysupplyatlas.com/virginia/roanoke/,https://beautysupplyatlas.com/stats/
+198,Salt Lake City,UT,Utah,12,https://beautysupplyatlas.com/utah/salt-lake-city/,https://beautysupplyatlas.com/stats/
+199,Sioux Falls,SD,South Dakota,12,https://beautysupplyatlas.com/south-dakota/sioux-falls/,https://beautysupplyatlas.com/stats/
+200,Smyrna,GA,Georgia,12,https://beautysupplyatlas.com/georgia/smyrna/,https://beautysupplyatlas.com/stats/
+201,St Paul,MN,Minnesota,12,https://beautysupplyatlas.com/minnesota/st-paul/,https://beautysupplyatlas.com/stats/
+202,Tacoma,WA,Washington,12,https://beautysupplyatlas.com/washington/tacoma/,https://beautysupplyatlas.com/stats/
+203,Tyler,TX,Texas,12,https://beautysupplyatlas.com/texas/tyler/,https://beautysupplyatlas.com/stats/
+204,Victorville,CA,California,12,https://beautysupplyatlas.com/california/victorville/,https://beautysupplyatlas.com/stats/
+205,Westminster,CO,Colorado,12,https://beautysupplyatlas.com/colorado/westminster/,https://beautysupplyatlas.com/stats/
+206,Wilmington,DE,Delaware,12,https://beautysupplyatlas.com/delaware/wilmington/,https://beautysupplyatlas.com/stats/
+207,Wilmington,NC,North Carolina,12,https://beautysupplyatlas.com/north-carolina/wilmington/,https://beautysupplyatlas.com/stats/
+208,Alexandria,VA,Virginia,11,https://beautysupplyatlas.com/virginia/alexandria/,https://beautysupplyatlas.com/stats/
+209,Athens,GA,Georgia,11,https://beautysupplyatlas.com/georgia/athens/,https://beautysupplyatlas.com/stats/
+210,Cedar Rapids,IA,Iowa,11,https://beautysupplyatlas.com/iowa/cedar-rapids/,https://beautysupplyatlas.com/stats/
+211,Clarksville,TN,Tennessee,11,https://beautysupplyatlas.com/tennessee/clarksville/,https://beautysupplyatlas.com/stats/
+212,Costa Mesa,CA,California,11,https://beautysupplyatlas.com/california/costa-mesa/,https://beautysupplyatlas.com/stats/
+213,Doraville,GA,Georgia,11,https://beautysupplyatlas.com/georgia/doraville/,https://beautysupplyatlas.com/stats/
+214,Frisco,TX,Texas,11,https://beautysupplyatlas.com/texas/frisco/,https://beautysupplyatlas.com/stats/
+215,Gilbert,AZ,Arizona,11,https://beautysupplyatlas.com/arizona/gilbert/,https://beautysupplyatlas.com/stats/
+216,Glendale,CA,California,11,https://beautysupplyatlas.com/california/glendale/,https://beautysupplyatlas.com/stats/
+217,Huntington Beach,CA,California,11,https://beautysupplyatlas.com/california/huntington-beach/,https://beautysupplyatlas.com/stats/
+218,Jersey City,NJ,New Jersey,11,https://beautysupplyatlas.com/new-jersey/jersey-city/,https://beautysupplyatlas.com/stats/
+219,Lawrence,MA,Massachusetts,11,https://beautysupplyatlas.com/massachusetts/lawrence/,https://beautysupplyatlas.com/stats/
+220,Lincoln,NE,Nebraska,11,https://beautysupplyatlas.com/nebraska/lincoln/,https://beautysupplyatlas.com/stats/
+221,Margate,FL,Florida,11,https://beautysupplyatlas.com/florida/margate/,https://beautysupplyatlas.com/stats/
+222,Morrow,GA,Georgia,11,https://beautysupplyatlas.com/georgia/morrow/,https://beautysupplyatlas.com/stats/
+223,North Little Rock,AR,Arkansas,11,https://beautysupplyatlas.com/arkansas/north-little-rock/,https://beautysupplyatlas.com/stats/
+224,North Miami Beach,FL,Florida,11,https://beautysupplyatlas.com/florida/north-miami-beach/,https://beautysupplyatlas.com/stats/
+225,Roseville,CA,California,11,https://beautysupplyatlas.com/california/roseville/,https://beautysupplyatlas.com/stats/
+226,Santa Ana,CA,California,11,https://beautysupplyatlas.com/california/santa-ana/,https://beautysupplyatlas.com/stats/
+227,Snellville,GA,Georgia,11,https://beautysupplyatlas.com/georgia/snellville/,https://beautysupplyatlas.com/stats/
+228,Spokane,WA,Washington,11,https://beautysupplyatlas.com/washington/spokane/,https://beautysupplyatlas.com/stats/
+229,Springfield,MA,Massachusetts,11,https://beautysupplyatlas.com/massachusetts/springfield/,https://beautysupplyatlas.com/stats/
+230,Sumter,SC,South Carolina,11,https://beautysupplyatlas.com/south-carolina/sumter/,https://beautysupplyatlas.com/stats/
+231,Tempe,AZ,Arizona,11,https://beautysupplyatlas.com/arizona/tempe/,https://beautysupplyatlas.com/stats/
+232,Warner Robins,GA,Georgia,11,https://beautysupplyatlas.com/georgia/warner-robins/,https://beautysupplyatlas.com/stats/
+233,Youngstown,OH,Ohio,11,https://beautysupplyatlas.com/ohio/youngstown/,https://beautysupplyatlas.com/stats/
+234,Appleton,WI,Wisconsin,10,https://beautysupplyatlas.com/wisconsin/appleton/,https://beautysupplyatlas.com/stats/
+235,Charleston,SC,South Carolina,10,https://beautysupplyatlas.com/south-carolina/charleston/,https://beautysupplyatlas.com/stats/
+236,Clearwater,FL,Florida,10,https://beautysupplyatlas.com/florida/clearwater/,https://beautysupplyatlas.com/stats/
+237,Dearborn,MI,Michigan,10,https://beautysupplyatlas.com/michigan/dearborn/,https://beautysupplyatlas.com/stats/
+238,Dothan,AL,Alabama,10,https://beautysupplyatlas.com/alabama/dothan/,https://beautysupplyatlas.com/stats/
+239,Falls Church,VA,Virginia,10,https://beautysupplyatlas.com/virginia/falls-church/,https://beautysupplyatlas.com/stats/
+240,Fayetteville,GA,Georgia,10,https://beautysupplyatlas.com/georgia/fayetteville/,https://beautysupplyatlas.com/stats/
+241,Florissant,MO,Missouri,10,https://beautysupplyatlas.com/missouri/florissant/,https://beautysupplyatlas.com/stats/
+242,Fontana,CA,California,10,https://beautysupplyatlas.com/california/fontana/,https://beautysupplyatlas.com/stats/
+243,Frederick,MD,Maryland,10,https://beautysupplyatlas.com/maryland/frederick/,https://beautysupplyatlas.com/stats/
+244,Fredericksburg,VA,Virginia,10,https://beautysupplyatlas.com/virginia/fredericksburg/,https://beautysupplyatlas.com/stats/
+245,Greenville,NC,North Carolina,10,https://beautysupplyatlas.com/north-carolina/greenville/,https://beautysupplyatlas.com/stats/
+246,Gulfport,MS,Mississippi,10,https://beautysupplyatlas.com/mississippi/gulfport/,https://beautysupplyatlas.com/stats/
+247,Hagerstown,MD,Maryland,10,https://beautysupplyatlas.com/maryland/hagerstown/,https://beautysupplyatlas.com/stats/
+248,High Point,NC,North Carolina,10,https://beautysupplyatlas.com/north-carolina/high-point/,https://beautysupplyatlas.com/stats/
+249,Homestead,FL,Florida,10,https://beautysupplyatlas.com/florida/homestead/,https://beautysupplyatlas.com/stats/
+250,Honolulu,HI,Hawaii,10,https://beautysupplyatlas.com/hawaii/honolulu/,https://beautysupplyatlas.com/stats/

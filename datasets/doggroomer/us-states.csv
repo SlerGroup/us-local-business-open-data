@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2633,39431263,6.68,45.7,11.8,https://doggroomeratlas.com/stats/
+FL,Florida,2251,23372215,9.63,46.7,12.4,https://doggroomeratlas.com/stats/
+TX,Texas,2249,31290831,7.19,43.7,10.2,https://doggroomeratlas.com/stats/
+NY,New York,1447,19867248,7.28,41.0,8.0,https://doggroomeratlas.com/stats/
+PA,Pennsylvania,1365,13078751,10.44,38.2,7.4,https://doggroomeratlas.com/stats/
+OH,Ohio,1248,11883304,10.5,37.7,7.9,https://doggroomeratlas.com/stats/
+IL,Illinois,1149,12710158,9.04,39.5,8.5,https://doggroomeratlas.com/stats/
+MI,Michigan,1097,10140459,10.82,36.5,7.7,https://doggroomeratlas.com/stats/
+NC,North Carolina,1062,11046024,9.61,39.5,9.7,https://doggroomeratlas.com/stats/
+GA,Georgia,816,11180878,7.3,43.1,9.6,https://doggroomeratlas.com/stats/
+IN,Indiana,794,6924275,11.47,33.2,9.4,https://doggroomeratlas.com/stats/
+NJ,New Jersey,738,9500851,7.77,50.0,11.9,https://doggroomeratlas.com/stats/
+TN,Tennessee,714,7227750,9.88,34.9,8.5,https://doggroomeratlas.com/stats/
+MO,Missouri,672,6245466,10.76,36.3,7.1,https://doggroomeratlas.com/stats/
+WI,Wisconsin,654,5960975,10.97,37.0,8.3,https://doggroomeratlas.com/stats/
+VA,Virginia,639,8811195,7.25,42.9,11.3,https://doggroomeratlas.com/stats/
+WA,Washington,627,7958180,7.88,41.9,12.1,https://doggroomeratlas.com/stats/
+AZ,Arizona,621,7582384,8.19,52.8,11.8,https://doggroomeratlas.com/stats/
+KY,Kentucky,581,4588372,12.66,30.8,5.3,https://doggroomeratlas.com/stats/
+SC,South Carolina,580,5478831,10.59,37.2,8.1,https://doggroomeratlas.com/stats/
+MA,Massachusetts,579,7136171,8.11,49.6,12.3,https://doggroomeratlas.com/stats/
+CO,Colorado,570,5957493,9.57,44.7,10.2,https://doggroomeratlas.com/stats/
+AL,Alabama,523,5157699,10.14,31.9,8.6,https://doggroomeratlas.com/stats/
+MN,Minnesota,514,5793151,8.87,45.9,8.4,https://doggroomeratlas.com/stats/
+OK,Oklahoma,494,4095393,12.06,31.8,5.5,https://doggroomeratlas.com/stats/
+LA,Louisiana,432,4597740,9.4,29.4,7.6,https://doggroomeratlas.com/stats/
+OR,Oregon,429,4272371,10.04,40.3,7.0,https://doggroomeratlas.com/stats/
+AR,Arkansas,368,3088354,11.92,29.9,6.8,https://doggroomeratlas.com/stats/
+IA,Iowa,365,3241488,11.26,33.7,5.8,https://doggroomeratlas.com/stats/
+UT,Utah,362,3503613,10.33,42.8,10.5,https://doggroomeratlas.com/stats/
+CT,Connecticut,332,3675069,9.03,50.3,9.9,https://doggroomeratlas.com/stats/
+MD,Maryland,314,6263220,5.01,41.7,9.6,https://doggroomeratlas.com/stats/
+KS,Kansas,302,2970606,10.17,32.1,3.6,https://doggroomeratlas.com/stats/
+NV,Nevada,275,3267467,8.42,48.7,8.4,https://doggroomeratlas.com/stats/
+ID,Idaho,259,2001619,12.94,35.5,5.8,https://doggroomeratlas.com/stats/
+MS,Mississippi,241,2943045,8.19,26.6,5.4,https://doggroomeratlas.com/stats/
+NM,New Mexico,209,2130256,9.81,32.5,9.6,https://doggroomeratlas.com/stats/
+NE,Nebraska,206,2005465,10.27,34.0,5.3,https://doggroomeratlas.com/stats/
+ME,Maine,203,1405012,14.45,32.0,5.4,https://doggroomeratlas.com/stats/
+NH,New Hampshire,193,1409032,13.7,47.2,8.3,https://doggroomeratlas.com/stats/
+WV,West Virginia,186,1769979,10.51,24.2,6.5,https://doggroomeratlas.com/stats/
+MT,Montana,144,1137233,12.66,39.6,8.3,https://doggroomeratlas.com/stats/
+RI,Rhode Island,143,1112308,12.86,44.1,9.1,https://doggroomeratlas.com/stats/
+SD,South Dakota,96,924669,10.38,34.4,11.5,https://doggroomeratlas.com/stats/
+ND,North Dakota,91,796568,11.42,37.4,14.3,https://doggroomeratlas.com/stats/
+DE,Delaware,81,1051917,7.7,55.6,17.3,https://doggroomeratlas.com/stats/
+WY,Wyoming,79,587618,13.44,32.9,5.1,https://doggroomeratlas.com/stats/
+VT,Vermont,77,648493,11.87,36.4,3.9,https://doggroomeratlas.com/stats/
+HI,Hawaii,68,1446146,4.7,45.6,13.2,https://doggroomeratlas.com/stats/
+AK,Alaska,60,740133,8.11,38.3,3.3,https://doggroomeratlas.com/stats/
+DC,District of Columbia,15,702250,2.14,60.0,13.3,https://doggroomeratlas.com/stats/

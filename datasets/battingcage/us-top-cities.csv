@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,68,https://battingcageatlas.com/texas/houston/,https://battingcageatlas.com/stats/
+2,Chicago,IL,Illinois,48,https://battingcageatlas.com/illinois/chicago/,https://battingcageatlas.com/stats/
+3,San Diego,CA,California,43,https://battingcageatlas.com/california/san-diego/,https://battingcageatlas.com/stats/
+4,Los Angeles,CA,California,34,https://battingcageatlas.com/california/los-angeles/,https://battingcageatlas.com/stats/
+5,San Antonio,TX,Texas,32,https://battingcageatlas.com/texas/san-antonio/,https://battingcageatlas.com/stats/
+6,New York,NY,New York,29,https://battingcageatlas.com/new-york/new-york/,https://battingcageatlas.com/stats/
+7,Louisville,KY,Kentucky,28,https://battingcageatlas.com/kentucky/louisville/,https://battingcageatlas.com/stats/
+8,Miami,FL,Florida,28,https://battingcageatlas.com/florida/miami/,https://battingcageatlas.com/stats/
+9,Tampa,FL,Florida,28,https://battingcageatlas.com/florida/tampa/,https://battingcageatlas.com/stats/
+10,Indianapolis,IN,Indiana,27,https://battingcageatlas.com/indiana/indianapolis/,https://battingcageatlas.com/stats/
+11,Austin,TX,Texas,26,https://battingcageatlas.com/texas/austin/,https://battingcageatlas.com/stats/
+12,Fort Worth,TX,Texas,26,https://battingcageatlas.com/texas/fort-worth/,https://battingcageatlas.com/stats/
+13,Albuquerque,NM,New Mexico,23,https://battingcageatlas.com/new-mexico/albuquerque/,https://battingcageatlas.com/stats/
+14,Corpus Christi,TX,Texas,22,https://battingcageatlas.com/texas/corpus-christi/,https://battingcageatlas.com/stats/
+15,Jacksonville,FL,Florida,21,https://battingcageatlas.com/florida/jacksonville/,https://battingcageatlas.com/stats/
+16,Las Vegas,NV,Nevada,21,https://battingcageatlas.com/nevada/las-vegas/,https://battingcageatlas.com/stats/
+17,Phoenix,AZ,Arizona,20,https://battingcageatlas.com/arizona/phoenix/,https://battingcageatlas.com/stats/
+18,San Jose,CA,California,20,https://battingcageatlas.com/california/san-jose/,https://battingcageatlas.com/stats/
+19,Oklahoma City,OK,Oklahoma,18,https://battingcageatlas.com/oklahoma/oklahoma-city/,https://battingcageatlas.com/stats/
+20,Orlando,FL,Florida,18,https://battingcageatlas.com/florida/orlando/,https://battingcageatlas.com/stats/
+21,Sacramento,CA,California,18,https://battingcageatlas.com/california/sacramento/,https://battingcageatlas.com/stats/
+22,Spring,TX,Texas,17,https://battingcageatlas.com/texas/spring/,https://battingcageatlas.com/stats/
+23,Portland,OR,Oregon,16,https://battingcageatlas.com/oregon/portland/,https://battingcageatlas.com/stats/
+24,Tucson,AZ,Arizona,16,https://battingcageatlas.com/arizona/tucson/,https://battingcageatlas.com/stats/
+25,Chula Vista,CA,California,14,https://battingcageatlas.com/california/chula-vista/,https://battingcageatlas.com/stats/
+26,Denver,CO,Colorado,14,https://battingcageatlas.com/colorado/denver/,https://battingcageatlas.com/stats/
+27,Fort Wayne,IN,Indiana,14,https://battingcageatlas.com/indiana/fort-wayne/,https://battingcageatlas.com/stats/
+28,Katy,TX,Texas,14,https://battingcageatlas.com/texas/katy/,https://battingcageatlas.com/stats/
+29,Lakeland,FL,Florida,14,https://battingcageatlas.com/florida/lakeland/,https://battingcageatlas.com/stats/
+30,Vancouver,WA,Washington,14,https://battingcageatlas.com/washington/vancouver/,https://battingcageatlas.com/stats/
+31,Charlotte,NC,North Carolina,13,https://battingcageatlas.com/north-carolina/charlotte/,https://battingcageatlas.com/stats/
+32,El Paso,TX,Texas,13,https://battingcageatlas.com/texas/el-paso/,https://battingcageatlas.com/stats/
+33,Mesa,AZ,Arizona,13,https://battingcageatlas.com/arizona/mesa/,https://battingcageatlas.com/stats/
+34,Raleigh,NC,North Carolina,13,https://battingcageatlas.com/north-carolina/raleigh/,https://battingcageatlas.com/stats/
+35,Sarasota,FL,Florida,13,https://battingcageatlas.com/florida/sarasota/,https://battingcageatlas.com/stats/
+36,Virginia Beach,VA,Virginia,13,https://battingcageatlas.com/virginia/virginia-beach/,https://battingcageatlas.com/stats/
+37,Des Moines,IA,Iowa,12,https://battingcageatlas.com/iowa/des-moines/,https://battingcageatlas.com/stats/
+38,Hialeah,FL,Florida,12,https://battingcageatlas.com/florida/hialeah/,https://battingcageatlas.com/stats/
+39,Kansas City,MO,Missouri,12,https://battingcageatlas.com/missouri/kansas-city/,https://battingcageatlas.com/stats/
+40,Lubbock,TX,Texas,12,https://battingcageatlas.com/texas/lubbock/,https://battingcageatlas.com/stats/
+41,Riverside,CA,California,12,https://battingcageatlas.com/california/riverside/,https://battingcageatlas.com/stats/
+42,Simi Valley,CA,California,12,https://battingcageatlas.com/california/simi-valley/,https://battingcageatlas.com/stats/
+43,St Petersburg,FL,Florida,12,https://battingcageatlas.com/florida/st-petersburg/,https://battingcageatlas.com/stats/
+44,Alpharetta,GA,Georgia,11,https://battingcageatlas.com/georgia/alpharetta/,https://battingcageatlas.com/stats/
+45,Bronx,NY,New York,11,https://battingcageatlas.com/new-york/bronx/,https://battingcageatlas.com/stats/
+46,Colorado Springs,CO,Colorado,11,https://battingcageatlas.com/colorado/colorado-springs/,https://battingcageatlas.com/stats/
+47,Fort Myers,FL,Florida,11,https://battingcageatlas.com/florida/fort-myers/,https://battingcageatlas.com/stats/
+48,Fresno,CA,California,11,https://battingcageatlas.com/california/fresno/,https://battingcageatlas.com/stats/
+49,Honolulu,HI,Hawaii,11,https://battingcageatlas.com/hawaii/honolulu/,https://battingcageatlas.com/stats/
+50,Humble,TX,Texas,11,https://battingcageatlas.com/texas/humble/,https://battingcageatlas.com/stats/
+51,Omaha,NE,Nebraska,11,https://battingcageatlas.com/nebraska/omaha/,https://battingcageatlas.com/stats/
+52,Richmond,VA,Virginia,11,https://battingcageatlas.com/virginia/richmond/,https://battingcageatlas.com/stats/
+53,Scranton,PA,Pennsylvania,11,https://battingcageatlas.com/pennsylvania/scranton/,https://battingcageatlas.com/stats/
+54,Seattle,WA,Washington,11,https://battingcageatlas.com/washington/seattle/,https://battingcageatlas.com/stats/
+55,Tomball,TX,Texas,11,https://battingcageatlas.com/texas/tomball/,https://battingcageatlas.com/stats/
+56,Arlington,TX,Texas,10,https://battingcageatlas.com/texas/arlington/,https://battingcageatlas.com/stats/
+57,Atlanta,GA,Georgia,10,https://battingcageatlas.com/georgia/atlanta/,https://battingcageatlas.com/stats/
+58,Bakersfield,CA,California,10,https://battingcageatlas.com/california/bakersfield/,https://battingcageatlas.com/stats/
+59,Columbus,OH,Ohio,10,https://battingcageatlas.com/ohio/columbus/,https://battingcageatlas.com/stats/
+60,Cypress,TX,Texas,10,https://battingcageatlas.com/texas/cypress/,https://battingcageatlas.com/stats/
+61,Hagerstown,MD,Maryland,10,https://battingcageatlas.com/maryland/hagerstown/,https://battingcageatlas.com/stats/
+62,Lexington,KY,Kentucky,10,https://battingcageatlas.com/kentucky/lexington/,https://battingcageatlas.com/stats/
+63,Murrieta,CA,California,10,https://battingcageatlas.com/california/murrieta/,https://battingcageatlas.com/stats/
+64,Nashville,TN,Tennessee,10,https://battingcageatlas.com/tennessee/nashville/,https://battingcageatlas.com/stats/
+65,Olathe,KS,Kansas,10,https://battingcageatlas.com/kansas/olathe/,https://battingcageatlas.com/stats/
+66,Philadelphia,PA,Pennsylvania,10,https://battingcageatlas.com/pennsylvania/philadelphia/,https://battingcageatlas.com/stats/
+67,Pittsburgh,PA,Pennsylvania,10,https://battingcageatlas.com/pennsylvania/pittsburgh/,https://battingcageatlas.com/stats/
+68,Torrance,CA,California,10,https://battingcageatlas.com/california/torrance/,https://battingcageatlas.com/stats/
+69,Abilene,TX,Texas,9,https://battingcageatlas.com/texas/abilene/,https://battingcageatlas.com/stats/
+70,Anaheim,CA,California,9,https://battingcageatlas.com/california/anaheim/,https://battingcageatlas.com/stats/
+71,Baytown,TX,Texas,9,https://battingcageatlas.com/texas/baytown/,https://battingcageatlas.com/stats/
+72,Bradenton,FL,Florida,9,https://battingcageatlas.com/florida/bradenton/,https://battingcageatlas.com/stats/
+73,Clearwater,FL,Florida,9,https://battingcageatlas.com/florida/clearwater/,https://battingcageatlas.com/stats/
+74,Corona,CA,California,9,https://battingcageatlas.com/california/corona/,https://battingcageatlas.com/stats/
+75,Frisco,TX,Texas,9,https://battingcageatlas.com/texas/frisco/,https://battingcageatlas.com/stats/
+76,Huntsville,AL,Alabama,9,https://battingcageatlas.com/alabama/huntsville/,https://battingcageatlas.com/stats/
+77,Knoxville,TN,Tennessee,9,https://battingcageatlas.com/tennessee/knoxville/,https://battingcageatlas.com/stats/
+78,Marietta,GA,Georgia,9,https://battingcageatlas.com/georgia/marietta/,https://battingcageatlas.com/stats/
+79,Melbourne,FL,Florida,9,https://battingcageatlas.com/florida/melbourne/,https://battingcageatlas.com/stats/
+80,Milwaukee,WI,Wisconsin,9,https://battingcageatlas.com/wisconsin/milwaukee/,https://battingcageatlas.com/stats/
+81,Pearland,TX,Texas,9,https://battingcageatlas.com/texas/pearland/,https://battingcageatlas.com/stats/
+82,Santee,CA,California,9,https://battingcageatlas.com/california/santee/,https://battingcageatlas.com/stats/
+83,Scottsdale,AZ,Arizona,9,https://battingcageatlas.com/arizona/scottsdale/,https://battingcageatlas.com/stats/
+84,Shreveport,LA,Louisiana,9,https://battingcageatlas.com/louisiana/shreveport/,https://battingcageatlas.com/stats/
+85,Sioux Falls,SD,South Dakota,9,https://battingcageatlas.com/south-dakota/sioux-falls/,https://battingcageatlas.com/stats/
+86,Stockton,CA,California,9,https://battingcageatlas.com/california/stockton/,https://battingcageatlas.com/stats/
+87,Tallahassee,FL,Florida,9,https://battingcageatlas.com/florida/tallahassee/,https://battingcageatlas.com/stats/
+88,Warwick,RI,Rhode Island,9,https://battingcageatlas.com/rhode-island/warwick/,https://battingcageatlas.com/stats/
+89,Wichita,KS,Kansas,9,https://battingcageatlas.com/kansas/wichita/,https://battingcageatlas.com/stats/
+90,Anchorage,AK,Alaska,8,https://battingcageatlas.com/alaska/anchorage/,https://battingcageatlas.com/stats/
+91,Ashburn,VA,Virginia,8,https://battingcageatlas.com/virginia/ashburn/,https://battingcageatlas.com/stats/
+92,Baton Rouge,LA,Louisiana,8,https://battingcageatlas.com/louisiana/baton-rouge/,https://battingcageatlas.com/stats/
+93,Columbus,GA,Georgia,8,https://battingcageatlas.com/georgia/columbus/,https://battingcageatlas.com/stats/
+94,Denton,TX,Texas,8,https://battingcageatlas.com/texas/denton/,https://battingcageatlas.com/stats/
+95,Escondido,CA,California,8,https://battingcageatlas.com/california/escondido/,https://battingcageatlas.com/stats/
+96,Joliet,IL,Illinois,8,https://battingcageatlas.com/illinois/joliet/,https://battingcageatlas.com/stats/
+97,Kalamazoo,MI,Michigan,8,https://battingcageatlas.com/michigan/kalamazoo/,https://battingcageatlas.com/stats/
+98,Littleton,CO,Colorado,8,https://battingcageatlas.com/colorado/littleton/,https://battingcageatlas.com/stats/
+99,Long Beach,CA,California,8,https://battingcageatlas.com/california/long-beach/,https://battingcageatlas.com/stats/
+100,Modesto,CA,California,8,https://battingcageatlas.com/california/modesto/,https://battingcageatlas.com/stats/
+101,New Braunfels,TX,Texas,8,https://battingcageatlas.com/texas/new-braunfels/,https://battingcageatlas.com/stats/
+102,Norman,OK,Oklahoma,8,https://battingcageatlas.com/oklahoma/norman/,https://battingcageatlas.com/stats/
+103,Northbrook,IL,Illinois,8,https://battingcageatlas.com/illinois/northbrook/,https://battingcageatlas.com/stats/
+104,San Bernardino,CA,California,8,https://battingcageatlas.com/california/san-bernardino/,https://battingcageatlas.com/stats/
+105,South Bend,IN,Indiana,8,https://battingcageatlas.com/indiana/south-bend/,https://battingcageatlas.com/stats/
+106,Springfield,MO,Missouri,8,https://battingcageatlas.com/missouri/springfield/,https://battingcageatlas.com/stats/
+107,Sterling,VA,Virginia,8,https://battingcageatlas.com/virginia/sterling/,https://battingcageatlas.com/stats/
+108,Tulsa,OK,Oklahoma,8,https://battingcageatlas.com/oklahoma/tulsa/,https://battingcageatlas.com/stats/
+109,Woodstock,GA,Georgia,8,https://battingcageatlas.com/georgia/woodstock/,https://battingcageatlas.com/stats/
+110,Worcester,MA,Massachusetts,8,https://battingcageatlas.com/massachusetts/worcester/,https://battingcageatlas.com/stats/
+111,Alvin,TX,Texas,7,https://battingcageatlas.com/texas/alvin/,https://battingcageatlas.com/stats/
+112,Birmingham,AL,Alabama,7,https://battingcageatlas.com/alabama/birmingham/,https://battingcageatlas.com/stats/
+113,Bridgewater,MA,Massachusetts,7,https://battingcageatlas.com/massachusetts/bridgewater/,https://battingcageatlas.com/stats/
+114,Chandler,AZ,Arizona,7,https://battingcageatlas.com/arizona/chandler/,https://battingcageatlas.com/stats/
+115,Chesapeake,VA,Virginia,7,https://battingcageatlas.com/virginia/chesapeake/,https://battingcageatlas.com/stats/
+116,Cincinnati,OH,Ohio,7,https://battingcageatlas.com/ohio/cincinnati/,https://battingcageatlas.com/stats/
+117,Clayton,NC,North Carolina,7,https://battingcageatlas.com/north-carolina/clayton/,https://battingcageatlas.com/stats/
+118,Columbia,SC,South Carolina,7,https://battingcageatlas.com/south-carolina/columbia/,https://battingcageatlas.com/stats/
+119,Conroe,TX,Texas,7,https://battingcageatlas.com/texas/conroe/,https://battingcageatlas.com/stats/
+120,Conway,AR,Arkansas,7,https://battingcageatlas.com/arkansas/conway/,https://battingcageatlas.com/stats/
+121,Englewood,CO,Colorado,7,https://battingcageatlas.com/colorado/englewood/,https://battingcageatlas.com/stats/
+122,Henrico,VA,Virginia,7,https://battingcageatlas.com/virginia/henrico/,https://battingcageatlas.com/stats/
+123,Kennesaw,GA,Georgia,7,https://battingcageatlas.com/georgia/kennesaw/,https://battingcageatlas.com/stats/
+124,Lancaster,CA,California,7,https://battingcageatlas.com/california/lancaster/,https://battingcageatlas.com/stats/
+125,Laredo,TX,Texas,7,https://battingcageatlas.com/texas/laredo/,https://battingcageatlas.com/stats/
+126,Leander,TX,Texas,7,https://battingcageatlas.com/texas/leander/,https://battingcageatlas.com/stats/
+127,Lee's Summit,MO,Missouri,7,https://battingcageatlas.com/missouri/lee-s-summit/,https://battingcageatlas.com/stats/
+128,Mansfield,TX,Texas,7,https://battingcageatlas.com/texas/mansfield/,https://battingcageatlas.com/stats/
+129,Midlothian,VA,Virginia,7,https://battingcageatlas.com/virginia/midlothian/,https://battingcageatlas.com/stats/
+130,Newark,DE,Delaware,7,https://battingcageatlas.com/delaware/newark/,https://battingcageatlas.com/stats/
+131,Noblesville,IN,Indiana,7,https://battingcageatlas.com/indiana/noblesville/,https://battingcageatlas.com/stats/
+132,Ocala,FL,Florida,7,https://battingcageatlas.com/florida/ocala/,https://battingcageatlas.com/stats/
+133,Pasadena,TX,Texas,7,https://battingcageatlas.com/texas/pasadena/,https://battingcageatlas.com/stats/
+134,Pembroke Pines,FL,Florida,7,https://battingcageatlas.com/florida/pembroke-pines/,https://battingcageatlas.com/stats/
+135,Pensacola,FL,Florida,7,https://battingcageatlas.com/florida/pensacola/,https://battingcageatlas.com/stats/
+136,Plano,TX,Texas,7,https://battingcageatlas.com/texas/plano/,https://battingcageatlas.com/stats/
+137,Rancho Cucamonga,CA,California,7,https://battingcageatlas.com/california/rancho-cucamonga/,https://battingcageatlas.com/stats/
+138,Rapid City,SD,South Dakota,7,https://battingcageatlas.com/south-dakota/rapid-city/,https://battingcageatlas.com/stats/
+139,Salem,OR,Oregon,7,https://battingcageatlas.com/oregon/salem/,https://battingcageatlas.com/stats/
+140,Staten Island,NY,New York,7,https://battingcageatlas.com/new-york/staten-island/,https://battingcageatlas.com/stats/
+141,Topeka,KS,Kansas,7,https://battingcageatlas.com/kansas/topeka/,https://battingcageatlas.com/stats/
+142,Tyler,TX,Texas,7,https://battingcageatlas.com/texas/tyler/,https://battingcageatlas.com/stats/
+143,Wilmington,DE,Delaware,7,https://battingcageatlas.com/delaware/wilmington/,https://battingcageatlas.com/stats/
+144,Woburn,MA,Massachusetts,7,https://battingcageatlas.com/massachusetts/woburn/,https://battingcageatlas.com/stats/
+145,Alexandria,VA,Virginia,6,https://battingcageatlas.com/virginia/alexandria/,https://battingcageatlas.com/stats/
+146,Bay City,MI,Michigan,6,https://battingcageatlas.com/michigan/bay-city/,https://battingcageatlas.com/stats/
+147,Beaumont,TX,Texas,6,https://battingcageatlas.com/texas/beaumont/,https://battingcageatlas.com/stats/
+148,Bellevue,WA,Washington,6,https://battingcageatlas.com/washington/bellevue/,https://battingcageatlas.com/stats/
+149,Billings,MT,Montana,6,https://battingcageatlas.com/montana/billings/,https://battingcageatlas.com/stats/
+150,Brooklyn,NY,New York,6,https://battingcageatlas.com/new-york/brooklyn/,https://battingcageatlas.com/stats/
+151,Bryan,TX,Texas,6,https://battingcageatlas.com/texas/bryan/,https://battingcageatlas.com/stats/
+152,Buffalo,NY,New York,6,https://battingcageatlas.com/new-york/buffalo/,https://battingcageatlas.com/stats/
+153,Cape Coral,FL,Florida,6,https://battingcageatlas.com/florida/cape-coral/,https://battingcageatlas.com/stats/
+154,Cherry Hill,NJ,New Jersey,6,https://battingcageatlas.com/new-jersey/cherry-hill/,https://battingcageatlas.com/stats/
+155,Chesterfield,MO,Missouri,6,https://battingcageatlas.com/missouri/chesterfield/,https://battingcageatlas.com/stats/
+156,Cleburne,TX,Texas,6,https://battingcageatlas.com/texas/cleburne/,https://battingcageatlas.com/stats/
+157,Columbia,MO,Missouri,6,https://battingcageatlas.com/missouri/columbia/,https://battingcageatlas.com/stats/
+158,Columbus,IN,Indiana,6,https://battingcageatlas.com/indiana/columbus/,https://battingcageatlas.com/stats/
+159,Concord,NC,North Carolina,6,https://battingcageatlas.com/north-carolina/concord/,https://battingcageatlas.com/stats/
+160,Conway,SC,South Carolina,6,https://battingcageatlas.com/south-carolina/conway/,https://battingcageatlas.com/stats/
+161,Dallas,GA,Georgia,6,https://battingcageatlas.com/georgia/dallas/,https://battingcageatlas.com/stats/
+162,Dickinson,TX,Texas,6,https://battingcageatlas.com/texas/dickinson/,https://battingcageatlas.com/stats/
+163,Durham,NC,North Carolina,6,https://battingcageatlas.com/north-carolina/durham/,https://battingcageatlas.com/stats/
+164,Fargo,ND,North Dakota,6,https://battingcageatlas.com/north-dakota/fargo/,https://battingcageatlas.com/stats/
+165,Fayetteville,AR,Arkansas,6,https://battingcageatlas.com/arkansas/fayetteville/,https://battingcageatlas.com/stats/
+166,Grand Rapids,MI,Michigan,6,https://battingcageatlas.com/michigan/grand-rapids/,https://battingcageatlas.com/stats/
+167,Greensboro,NC,North Carolina,6,https://battingcageatlas.com/north-carolina/greensboro/,https://battingcageatlas.com/stats/
+168,Hamilton,OH,Ohio,6,https://battingcageatlas.com/ohio/hamilton/,https://battingcageatlas.com/stats/
+169,Hattiesburg,MS,Mississippi,6,https://battingcageatlas.com/mississippi/hattiesburg/,https://battingcageatlas.com/stats/
+170,Huntington Beach,CA,California,6,https://battingcageatlas.com/california/huntington-beach/,https://battingcageatlas.com/stats/
+171,Lake Forest,CA,California,6,https://battingcageatlas.com/california/lake-forest/,https://battingcageatlas.com/stats/
+172,Leominster,MA,Massachusetts,6,https://battingcageatlas.com/massachusetts/leominster/,https://battingcageatlas.com/stats/
+173,Lexington,SC,South Carolina,6,https://battingcageatlas.com/south-carolina/lexington/,https://battingcageatlas.com/stats/
+174,Manteca,CA,California,6,https://battingcageatlas.com/california/manteca/,https://battingcageatlas.com/stats/
+175,McKinney,TX,Texas,6,https://battingcageatlas.com/texas/mckinney/,https://battingcageatlas.com/stats/
+176,Medford,OR,Oregon,6,https://battingcageatlas.com/oregon/medford/,https://battingcageatlas.com/stats/
+177,Memphis,TN,Tennessee,6,https://battingcageatlas.com/tennessee/memphis/,https://battingcageatlas.com/stats/
+178,Midland,TX,Texas,6,https://battingcageatlas.com/texas/midland/,https://battingcageatlas.com/stats/
+179,Millville,NJ,New Jersey,6,https://battingcageatlas.com/new-jersey/millville/,https://battingcageatlas.com/stats/
+180,Missouri City,TX,Texas,6,https://battingcageatlas.com/texas/missouri-city/,https://battingcageatlas.com/stats/
+181,Montgomery,AL,Alabama,6,https://battingcageatlas.com/alabama/montgomery/,https://battingcageatlas.com/stats/
+182,Murfreesboro,TN,Tennessee,6,https://battingcageatlas.com/tennessee/murfreesboro/,https://battingcageatlas.com/stats/
+183,New Bedford,MA,Massachusetts,6,https://battingcageatlas.com/massachusetts/new-bedford/,https://battingcageatlas.com/stats/
+184,Orange,CA,California,6,https://battingcageatlas.com/california/orange/,https://battingcageatlas.com/stats/
+185,Ottumwa,IA,Iowa,6,https://battingcageatlas.com/iowa/ottumwa/,https://battingcageatlas.com/stats/
+186,Oviedo,FL,Florida,6,https://battingcageatlas.com/florida/oviedo/,https://battingcageatlas.com/stats/
+187,Oxford,AL,Alabama,6,https://battingcageatlas.com/alabama/oxford/,https://battingcageatlas.com/stats/
+188,Paducah,KY,Kentucky,6,https://battingcageatlas.com/kentucky/paducah/,https://battingcageatlas.com/stats/
+189,Plainfield,IL,Illinois,6,https://battingcageatlas.com/illinois/plainfield/,https://battingcageatlas.com/stats/
+190,Ramsey,NJ,New Jersey,6,https://battingcageatlas.com/new-jersey/ramsey/,https://battingcageatlas.com/stats/
+191,Reading,PA,Pennsylvania,6,https://battingcageatlas.com/pennsylvania/reading/,https://battingcageatlas.com/stats/
+192,Rocklin,CA,California,6,https://battingcageatlas.com/california/rocklin/,https://battingcageatlas.com/stats/
+193,Roseville,CA,California,6,https://battingcageatlas.com/california/roseville/,https://battingcageatlas.com/stats/
+194,Salinas,CA,California,6,https://battingcageatlas.com/california/salinas/,https://battingcageatlas.com/stats/
+195,San Angelo,TX,Texas,6,https://battingcageatlas.com/texas/san-angelo/,https://battingcageatlas.com/stats/
+196,Santa Fe,TX,Texas,6,https://battingcageatlas.com/texas/santa-fe/,https://battingcageatlas.com/stats/
+197,St Augustine,FL,Florida,6,https://battingcageatlas.com/florida/st-augustine/,https://battingcageatlas.com/stats/
+198,Taunton,MA,Massachusetts,6,https://battingcageatlas.com/massachusetts/taunton/,https://battingcageatlas.com/stats/
+199,Urbandale,IA,Iowa,6,https://battingcageatlas.com/iowa/urbandale/,https://battingcageatlas.com/stats/
+200,Vacaville,CA,California,6,https://battingcageatlas.com/california/vacaville/,https://battingcageatlas.com/stats/
+201,Valparaiso,IN,Indiana,6,https://battingcageatlas.com/indiana/valparaiso/,https://battingcageatlas.com/stats/
+202,Victorville,CA,California,6,https://battingcageatlas.com/california/victorville/,https://battingcageatlas.com/stats/
+203,Waco,TX,Texas,6,https://battingcageatlas.com/texas/waco/,https://battingcageatlas.com/stats/
+204,Washington,DC,District of Columbia,6,https://battingcageatlas.com/district-of-columbia/washington/,https://battingcageatlas.com/stats/
+205,Altoona,PA,Pennsylvania,5,https://battingcageatlas.com/pennsylvania/altoona/,https://battingcageatlas.com/stats/
+206,Amarillo,TX,Texas,5,https://battingcageatlas.com/texas/amarillo/,https://battingcageatlas.com/stats/
+207,Appleton,WI,Wisconsin,5,https://battingcageatlas.com/wisconsin/appleton/,https://battingcageatlas.com/stats/
+208,Auburn,AL,Alabama,5,https://battingcageatlas.com/alabama/auburn/,https://battingcageatlas.com/stats/
+209,Belmont,CA,California,5,https://battingcageatlas.com/california/belmont/,https://battingcageatlas.com/stats/
+210,Benton,AR,Arkansas,5,https://battingcageatlas.com/arkansas/benton/,https://battingcageatlas.com/stats/
+211,Bethlehem,PA,Pennsylvania,5,https://battingcageatlas.com/pennsylvania/bethlehem/,https://battingcageatlas.com/stats/
+212,Bismarck,ND,North Dakota,5,https://battingcageatlas.com/north-dakota/bismarck/,https://battingcageatlas.com/stats/
+213,Bloomington,IL,Illinois,5,https://battingcageatlas.com/illinois/bloomington/,https://battingcageatlas.com/stats/
+214,Boca Raton,FL,Florida,5,https://battingcageatlas.com/florida/boca-raton/,https://battingcageatlas.com/stats/
+215,Boise,ID,Idaho,5,https://battingcageatlas.com/idaho/boise/,https://battingcageatlas.com/stats/
+216,Bourbonnais,IL,Illinois,5,https://battingcageatlas.com/illinois/bourbonnais/,https://battingcageatlas.com/stats/
+217,Broken Arrow,OK,Oklahoma,5,https://battingcageatlas.com/oklahoma/broken-arrow/,https://battingcageatlas.com/stats/
+218,Brookfield,WI,Wisconsin,5,https://battingcageatlas.com/wisconsin/brookfield/,https://battingcageatlas.com/stats/
+219,Buford,GA,Georgia,5,https://battingcageatlas.com/georgia/buford/,https://battingcageatlas.com/stats/
+220,Burnsville,MN,Minnesota,5,https://battingcageatlas.com/minnesota/burnsville/,https://battingcageatlas.com/stats/
+221,Campbell,CA,California,5,https://battingcageatlas.com/california/campbell/,https://battingcageatlas.com/stats/
+222,Canton,GA,Georgia,5,https://battingcageatlas.com/georgia/canton/,https://battingcageatlas.com/stats/
+223,Carlsbad,CA,California,5,https://battingcageatlas.com/california/carlsbad/,https://battingcageatlas.com/stats/
+224,Clermont,FL,Florida,5,https://battingcageatlas.com/florida/clermont/,https://battingcageatlas.com/stats/
+225,Clinton Twp,MI,Michigan,5,https://battingcageatlas.com/michigan/clinton-twp/,https://battingcageatlas.com/stats/
+226,Colonie,NY,New York,5,https://battingcageatlas.com/new-york/colonie/,https://battingcageatlas.com/stats/
+227,Concord,CA,California,5,https://battingcageatlas.com/california/concord/,https://battingcageatlas.com/stats/
+228,Covington,LA,Louisiana,5,https://battingcageatlas.com/louisiana/covington/,https://battingcageatlas.com/stats/
+229,Crown Point,IN,Indiana,5,https://battingcageatlas.com/indiana/crown-point/,https://battingcageatlas.com/stats/
+230,Doral,FL,Florida,5,https://battingcageatlas.com/florida/doral/,https://battingcageatlas.com/stats/
+231,Eau Claire,WI,Wisconsin,5,https://battingcageatlas.com/wisconsin/eau-claire/,https://battingcageatlas.com/stats/
+232,El Cajon,CA,California,5,https://battingcageatlas.com/california/el-cajon/,https://battingcageatlas.com/stats/
+233,El Dorado Hills,CA,California,5,https://battingcageatlas.com/california/el-dorado-hills/,https://battingcageatlas.com/stats/
+234,Elk Grove,CA,California,5,https://battingcageatlas.com/california/elk-grove/,https://battingcageatlas.com/stats/
+235,Erie,PA,Pennsylvania,5,https://battingcageatlas.com/pennsylvania/erie/,https://battingcageatlas.com/stats/
+236,Fall River,MA,Massachusetts,5,https://battingcageatlas.com/massachusetts/fall-river/,https://battingcageatlas.com/stats/
+237,Farmingdale,NY,New York,5,https://battingcageatlas.com/new-york/farmingdale/,https://battingcageatlas.com/stats/
+238,Fayetteville,NC,North Carolina,5,https://battingcageatlas.com/north-carolina/fayetteville/,https://battingcageatlas.com/stats/
+239,Fort Collins,CO,Colorado,5,https://battingcageatlas.com/colorado/fort-collins/,https://battingcageatlas.com/stats/
+240,Fullerton,CA,California,5,https://battingcageatlas.com/california/fullerton/,https://battingcageatlas.com/stats/
+241,Gaithersburg,MD,Maryland,5,https://battingcageatlas.com/maryland/gaithersburg/,https://battingcageatlas.com/stats/
+242,Garland,TX,Texas,5,https://battingcageatlas.com/texas/garland/,https://battingcageatlas.com/stats/
+243,Glendale,AZ,Arizona,5,https://battingcageatlas.com/arizona/glendale/,https://battingcageatlas.com/stats/
+244,Grand Junction,CO,Colorado,5,https://battingcageatlas.com/colorado/grand-junction/,https://battingcageatlas.com/stats/
+245,Hampton,VA,Virginia,5,https://battingcageatlas.com/virginia/hampton/,https://battingcageatlas.com/stats/
+246,Henderson,NV,Nevada,5,https://battingcageatlas.com/nevada/henderson/,https://battingcageatlas.com/stats/
+247,Huntington,NY,New York,5,https://battingcageatlas.com/new-york/huntington/,https://battingcageatlas.com/stats/
+248,Indianola,IA,Iowa,5,https://battingcageatlas.com/iowa/indianola/,https://battingcageatlas.com/stats/
+249,Kenosha,WI,Wisconsin,5,https://battingcageatlas.com/wisconsin/kenosha/,https://battingcageatlas.com/stats/
+250,Kissimmee,FL,Florida,5,https://battingcageatlas.com/florida/kissimmee/,https://battingcageatlas.com/stats/

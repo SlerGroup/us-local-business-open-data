@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,1120,https://taqueriaatlas.com/texas/houston/,https://taqueriaatlas.com/stats/
+2,Los Angeles,CA,California,667,https://taqueriaatlas.com/california/los-angeles/,https://taqueriaatlas.com/stats/
+3,San Antonio,TX,Texas,648,https://taqueriaatlas.com/texas/san-antonio/,https://taqueriaatlas.com/stats/
+4,Chicago,IL,Illinois,505,https://taqueriaatlas.com/illinois/chicago/,https://taqueriaatlas.com/stats/
+5,Dallas,TX,Texas,470,https://taqueriaatlas.com/texas/dallas/,https://taqueriaatlas.com/stats/
+6,Austin,TX,Texas,461,https://taqueriaatlas.com/texas/austin/,https://taqueriaatlas.com/stats/
+7,New York,NY,New York,409,https://taqueriaatlas.com/new-york/new-york/,https://taqueriaatlas.com/stats/
+8,Las Vegas,NV,Nevada,373,https://taqueriaatlas.com/nevada/las-vegas/,https://taqueriaatlas.com/stats/
+9,Phoenix,AZ,Arizona,292,https://taqueriaatlas.com/arizona/phoenix/,https://taqueriaatlas.com/stats/
+10,Fort Worth,TX,Texas,280,https://taqueriaatlas.com/texas/fort-worth/,https://taqueriaatlas.com/stats/
+11,San Diego,CA,California,256,https://taqueriaatlas.com/california/san-diego/,https://taqueriaatlas.com/stats/
+12,Denver,CO,Colorado,213,https://taqueriaatlas.com/colorado/denver/,https://taqueriaatlas.com/stats/
+13,Oklahoma City,OK,Oklahoma,198,https://taqueriaatlas.com/oklahoma/oklahoma-city/,https://taqueriaatlas.com/stats/
+14,San Jose,CA,California,193,https://taqueriaatlas.com/california/san-jose/,https://taqueriaatlas.com/stats/
+15,Portland,OR,Oregon,184,https://taqueriaatlas.com/oregon/portland/,https://taqueriaatlas.com/stats/
+16,Fresno,CA,California,176,https://taqueriaatlas.com/california/fresno/,https://taqueriaatlas.com/stats/
+17,Sacramento,CA,California,165,https://taqueriaatlas.com/california/sacramento/,https://taqueriaatlas.com/stats/
+18,Indianapolis,IN,Indiana,162,https://taqueriaatlas.com/indiana/indianapolis/,https://taqueriaatlas.com/stats/
+19,Bakersfield,CA,California,160,https://taqueriaatlas.com/california/bakersfield/,https://taqueriaatlas.com/stats/
+20,Laredo,TX,Texas,153,https://taqueriaatlas.com/texas/laredo/,https://taqueriaatlas.com/stats/
+21,Nashville,TN,Tennessee,153,https://taqueriaatlas.com/tennessee/nashville/,https://taqueriaatlas.com/stats/
+22,Brooklyn,NY,New York,145,https://taqueriaatlas.com/new-york/brooklyn/,https://taqueriaatlas.com/stats/
+23,Miami,FL,Florida,145,https://taqueriaatlas.com/florida/miami/,https://taqueriaatlas.com/stats/
+24,El Paso,TX,Texas,139,https://taqueriaatlas.com/texas/el-paso/,https://taqueriaatlas.com/stats/
+25,San Francisco,CA,California,135,https://taqueriaatlas.com/california/san-francisco/,https://taqueriaatlas.com/stats/
+26,Seattle,WA,Washington,134,https://taqueriaatlas.com/washington/seattle/,https://taqueriaatlas.com/stats/
+27,Tucson,AZ,Arizona,133,https://taqueriaatlas.com/arizona/tucson/,https://taqueriaatlas.com/stats/
+28,Columbus,OH,Ohio,131,https://taqueriaatlas.com/ohio/columbus/,https://taqueriaatlas.com/stats/
+29,Brownsville,TX,Texas,129,https://taqueriaatlas.com/texas/brownsville/,https://taqueriaatlas.com/stats/
+30,Santa Ana,CA,California,123,https://taqueriaatlas.com/california/santa-ana/,https://taqueriaatlas.com/stats/
+31,Tulsa,OK,Oklahoma,122,https://taqueriaatlas.com/oklahoma/tulsa/,https://taqueriaatlas.com/stats/
+32,Corpus Christi,TX,Texas,120,https://taqueriaatlas.com/texas/corpus-christi/,https://taqueriaatlas.com/stats/
+33,Tampa,FL,Florida,119,https://taqueriaatlas.com/florida/tampa/,https://taqueriaatlas.com/stats/
+34,Orlando,FL,Florida,117,https://taqueriaatlas.com/florida/orlando/,https://taqueriaatlas.com/stats/
+35,Charlotte,NC,North Carolina,116,https://taqueriaatlas.com/north-carolina/charlotte/,https://taqueriaatlas.com/stats/
+36,Mission,TX,Texas,111,https://taqueriaatlas.com/texas/mission/,https://taqueriaatlas.com/stats/
+37,Atlanta,GA,Georgia,105,https://taqueriaatlas.com/georgia/atlanta/,https://taqueriaatlas.com/stats/
+38,McAllen,TX,Texas,105,https://taqueriaatlas.com/texas/mcallen/,https://taqueriaatlas.com/stats/
+39,Albuquerque,NM,New Mexico,104,https://taqueriaatlas.com/new-mexico/albuquerque/,https://taqueriaatlas.com/stats/
+40,Milwaukee,WI,Wisconsin,103,https://taqueriaatlas.com/wisconsin/milwaukee/,https://taqueriaatlas.com/stats/
+41,Colorado Springs,CO,Colorado,101,https://taqueriaatlas.com/colorado/colorado-springs/,https://taqueriaatlas.com/stats/
+42,Memphis,TN,Tennessee,101,https://taqueriaatlas.com/tennessee/memphis/,https://taqueriaatlas.com/stats/
+43,Wichita,KS,Kansas,96,https://taqueriaatlas.com/kansas/wichita/,https://taqueriaatlas.com/stats/
+44,Louisville,KY,Kentucky,92,https://taqueriaatlas.com/kentucky/louisville/,https://taqueriaatlas.com/stats/
+45,Kansas City,MO,Missouri,88,https://taqueriaatlas.com/missouri/kansas-city/,https://taqueriaatlas.com/stats/
+46,Anaheim,CA,California,87,https://taqueriaatlas.com/california/anaheim/,https://taqueriaatlas.com/stats/
+47,Oakland,CA,California,87,https://taqueriaatlas.com/california/oakland/,https://taqueriaatlas.com/stats/
+48,Arlington,TX,Texas,86,https://taqueriaatlas.com/texas/arlington/,https://taqueriaatlas.com/stats/
+49,Omaha,NE,Nebraska,86,https://taqueriaatlas.com/nebraska/omaha/,https://taqueriaatlas.com/stats/
+50,Long Beach,CA,California,85,https://taqueriaatlas.com/california/long-beach/,https://taqueriaatlas.com/stats/
+51,Mesa,AZ,Arizona,84,https://taqueriaatlas.com/arizona/mesa/,https://taqueriaatlas.com/stats/
+52,Modesto,CA,California,83,https://taqueriaatlas.com/california/modesto/,https://taqueriaatlas.com/stats/
+53,Raleigh,NC,North Carolina,82,https://taqueriaatlas.com/north-carolina/raleigh/,https://taqueriaatlas.com/stats/
+54,Pasadena,TX,Texas,80,https://taqueriaatlas.com/texas/pasadena/,https://taqueriaatlas.com/stats/
+55,Stockton,CA,California,80,https://taqueriaatlas.com/california/stockton/,https://taqueriaatlas.com/stats/
+56,Jacksonville,FL,Florida,79,https://taqueriaatlas.com/florida/jacksonville/,https://taqueriaatlas.com/stats/
+57,Aurora,CO,Colorado,77,https://taqueriaatlas.com/colorado/aurora/,https://taqueriaatlas.com/stats/
+58,Philadelphia,PA,Pennsylvania,77,https://taqueriaatlas.com/pennsylvania/philadelphia/,https://taqueriaatlas.com/stats/
+59,Garland,TX,Texas,74,https://taqueriaatlas.com/texas/garland/,https://taqueriaatlas.com/stats/
+60,Spring,TX,Texas,73,https://taqueriaatlas.com/texas/spring/,https://taqueriaatlas.com/stats/
+61,Cincinnati,OH,Ohio,72,https://taqueriaatlas.com/ohio/cincinnati/,https://taqueriaatlas.com/stats/
+62,Irving,TX,Texas,72,https://taqueriaatlas.com/texas/irving/,https://taqueriaatlas.com/stats/
+63,Washington,DC,District of Columbia,71,https://taqueriaatlas.com/district-of-columbia/washington/,https://taqueriaatlas.com/stats/
+64,Edinburg,TX,Texas,70,https://taqueriaatlas.com/texas/edinburg/,https://taqueriaatlas.com/stats/
+65,Pharr,TX,Texas,70,https://taqueriaatlas.com/texas/pharr/,https://taqueriaatlas.com/stats/
+66,Katy,TX,Texas,67,https://taqueriaatlas.com/texas/katy/,https://taqueriaatlas.com/stats/
+67,Little Rock,AR,Arkansas,67,https://taqueriaatlas.com/arkansas/little-rock/,https://taqueriaatlas.com/stats/
+68,Lubbock,TX,Texas,67,https://taqueriaatlas.com/texas/lubbock/,https://taqueriaatlas.com/stats/
+69,Reno,NV,Nevada,64,https://taqueriaatlas.com/nevada/reno/,https://taqueriaatlas.com/stats/
+70,Oxnard,CA,California,63,https://taqueriaatlas.com/california/oxnard/,https://taqueriaatlas.com/stats/
+71,Conroe,TX,Texas,62,https://taqueriaatlas.com/texas/conroe/,https://taqueriaatlas.com/stats/
+72,Glendale,AZ,Arizona,61,https://taqueriaatlas.com/arizona/glendale/,https://taqueriaatlas.com/stats/
+73,Minneapolis,MN,Minnesota,60,https://taqueriaatlas.com/minnesota/minneapolis/,https://taqueriaatlas.com/stats/
+74,Riverside,CA,California,60,https://taqueriaatlas.com/california/riverside/,https://taqueriaatlas.com/stats/
+75,Greenville,SC,South Carolina,59,https://taqueriaatlas.com/south-carolina/greenville/,https://taqueriaatlas.com/stats/
+76,Salt Lake City,UT,Utah,59,https://taqueriaatlas.com/utah/salt-lake-city/,https://taqueriaatlas.com/stats/
+77,Bronx,NY,New York,58,https://taqueriaatlas.com/new-york/bronx/,https://taqueriaatlas.com/stats/
+78,Detroit,MI,Michigan,57,https://taqueriaatlas.com/michigan/detroit/,https://taqueriaatlas.com/stats/
+79,Bryan,TX,Texas,56,https://taqueriaatlas.com/texas/bryan/,https://taqueriaatlas.com/stats/
+80,Salem,OR,Oregon,56,https://taqueriaatlas.com/oregon/salem/,https://taqueriaatlas.com/stats/
+81,Lexington,KY,Kentucky,54,https://taqueriaatlas.com/kentucky/lexington/,https://taqueriaatlas.com/stats/
+82,San Bernardino,CA,California,54,https://taqueriaatlas.com/california/san-bernardino/,https://taqueriaatlas.com/stats/
+83,Baton Rouge,LA,Louisiana,53,https://taqueriaatlas.com/louisiana/baton-rouge/,https://taqueriaatlas.com/stats/
+84,Chula Vista,CA,California,53,https://taqueriaatlas.com/california/chula-vista/,https://taqueriaatlas.com/stats/
+85,Plano,TX,Texas,53,https://taqueriaatlas.com/texas/plano/,https://taqueriaatlas.com/stats/
+86,Des Moines,IA,Iowa,52,https://taqueriaatlas.com/iowa/des-moines/,https://taqueriaatlas.com/stats/
+87,Odessa,TX,Texas,52,https://taqueriaatlas.com/texas/odessa/,https://taqueriaatlas.com/stats/
+88,Vancouver,WA,Washington,52,https://taqueriaatlas.com/washington/vancouver/,https://taqueriaatlas.com/stats/
+89,Visalia,CA,California,52,https://taqueriaatlas.com/california/visalia/,https://taqueriaatlas.com/stats/
+90,Waco,TX,Texas,52,https://taqueriaatlas.com/texas/waco/,https://taqueriaatlas.com/stats/
+91,Boston,MA,Massachusetts,51,https://taqueriaatlas.com/massachusetts/boston/,https://taqueriaatlas.com/stats/
+92,Hayward,CA,California,51,https://taqueriaatlas.com/california/hayward/,https://taqueriaatlas.com/stats/
+93,New Orleans,LA,Louisiana,51,https://taqueriaatlas.com/louisiana/new-orleans/,https://taqueriaatlas.com/stats/
+94,Baytown,TX,Texas,49,https://taqueriaatlas.com/texas/baytown/,https://taqueriaatlas.com/stats/
+95,Grand Prairie,TX,Texas,49,https://taqueriaatlas.com/texas/grand-prairie/,https://taqueriaatlas.com/stats/
+96,Knoxville,TN,Tennessee,49,https://taqueriaatlas.com/tennessee/knoxville/,https://taqueriaatlas.com/stats/
+97,Amarillo,TX,Texas,48,https://taqueriaatlas.com/texas/amarillo/,https://taqueriaatlas.com/stats/
+98,Pittsburgh,PA,Pennsylvania,48,https://taqueriaatlas.com/pennsylvania/pittsburgh/,https://taqueriaatlas.com/stats/
+99,Salinas,CA,California,48,https://taqueriaatlas.com/california/salinas/,https://taqueriaatlas.com/stats/
+100,West Palm Beach,FL,Florida,48,https://taqueriaatlas.com/florida/west-palm-beach/,https://taqueriaatlas.com/stats/
+101,Yuma,AZ,Arizona,48,https://taqueriaatlas.com/arizona/yuma/,https://taqueriaatlas.com/stats/
+102,Tacoma,WA,Washington,47,https://taqueriaatlas.com/washington/tacoma/,https://taqueriaatlas.com/stats/
+103,Weslaco,TX,Texas,47,https://taqueriaatlas.com/texas/weslaco/,https://taqueriaatlas.com/stats/
+104,Whittier,CA,California,47,https://taqueriaatlas.com/california/whittier/,https://taqueriaatlas.com/stats/
+105,Bradenton,FL,Florida,46,https://taqueriaatlas.com/florida/bradenton/,https://taqueriaatlas.com/stats/
+106,Marietta,GA,Georgia,46,https://taqueriaatlas.com/georgia/marietta/,https://taqueriaatlas.com/stats/
+107,Eugene,OR,Oregon,44,https://taqueriaatlas.com/oregon/eugene/,https://taqueriaatlas.com/stats/
+108,Tempe,AZ,Arizona,44,https://taqueriaatlas.com/arizona/tempe/,https://taqueriaatlas.com/stats/
+109,Birmingham,AL,Alabama,43,https://taqueriaatlas.com/alabama/birmingham/,https://taqueriaatlas.com/stats/
+110,Donna,TX,Texas,43,https://taqueriaatlas.com/texas/donna/,https://taqueriaatlas.com/stats/
+111,Fontana,CA,California,43,https://taqueriaatlas.com/california/fontana/,https://taqueriaatlas.com/stats/
+112,Midland,TX,Texas,43,https://taqueriaatlas.com/texas/midland/,https://taqueriaatlas.com/stats/
+113,New Braunfels,TX,Texas,43,https://taqueriaatlas.com/texas/new-braunfels/,https://taqueriaatlas.com/stats/
+114,Baltimore,MD,Maryland,42,https://taqueriaatlas.com/maryland/baltimore/,https://taqueriaatlas.com/stats/
+115,Corona,CA,California,42,https://taqueriaatlas.com/california/corona/,https://taqueriaatlas.com/stats/
+116,Denton,TX,Texas,42,https://taqueriaatlas.com/texas/denton/,https://taqueriaatlas.com/stats/
+117,Grand Rapids,MI,Michigan,42,https://taqueriaatlas.com/michigan/grand-rapids/,https://taqueriaatlas.com/stats/
+118,Pensacola,FL,Florida,42,https://taqueriaatlas.com/florida/pensacola/,https://taqueriaatlas.com/stats/
+119,Richmond,VA,Virginia,42,https://taqueriaatlas.com/virginia/richmond/,https://taqueriaatlas.com/stats/
+120,Santa Rosa,CA,California,42,https://taqueriaatlas.com/california/santa-rosa/,https://taqueriaatlas.com/stats/
+121,St Louis,MO,Missouri,42,https://taqueriaatlas.com/missouri/st-louis/,https://taqueriaatlas.com/stats/
+122,Boise,ID,Idaho,41,https://taqueriaatlas.com/idaho/boise/,https://taqueriaatlas.com/stats/
+123,Mesquite,TX,Texas,41,https://taqueriaatlas.com/texas/mesquite/,https://taqueriaatlas.com/stats/
+124,North Las Vegas,NV,Nevada,41,https://taqueriaatlas.com/nevada/north-las-vegas/,https://taqueriaatlas.com/stats/
+125,Tyler,TX,Texas,41,https://taqueriaatlas.com/texas/tyler/,https://taqueriaatlas.com/stats/
+126,Durham,NC,North Carolina,40,https://taqueriaatlas.com/north-carolina/durham/,https://taqueriaatlas.com/stats/
+127,Honolulu,HI,Hawaii,40,https://taqueriaatlas.com/hawaii/honolulu/,https://taqueriaatlas.com/stats/
+128,Ontario,CA,California,40,https://taqueriaatlas.com/california/ontario/,https://taqueriaatlas.com/stats/
+129,Pomona,CA,California,40,https://taqueriaatlas.com/california/pomona/,https://taqueriaatlas.com/stats/
+130,Orange,CA,California,39,https://taqueriaatlas.com/california/orange/,https://taqueriaatlas.com/stats/
+131,Fort Wayne,IN,Indiana,38,https://taqueriaatlas.com/indiana/fort-wayne/,https://taqueriaatlas.com/stats/
+132,Huntington Beach,CA,California,38,https://taqueriaatlas.com/california/huntington-beach/,https://taqueriaatlas.com/stats/
+133,Kansas City,KS,Kansas,38,https://taqueriaatlas.com/kansas/kansas-city/,https://taqueriaatlas.com/stats/
+134,Spokane,WA,Washington,38,https://taqueriaatlas.com/washington/spokane/,https://taqueriaatlas.com/stats/
+135,Chandler,AZ,Arizona,37,https://taqueriaatlas.com/arizona/chandler/,https://taqueriaatlas.com/stats/
+136,Chico,CA,California,37,https://taqueriaatlas.com/california/chico/,https://taqueriaatlas.com/stats/
+137,Costa Mesa,CA,California,37,https://taqueriaatlas.com/california/costa-mesa/,https://taqueriaatlas.com/stats/
+138,Fort Myers,FL,Florida,37,https://taqueriaatlas.com/florida/fort-myers/,https://taqueriaatlas.com/stats/
+139,Humble,TX,Texas,37,https://taqueriaatlas.com/texas/humble/,https://taqueriaatlas.com/stats/
+140,Merced,CA,California,37,https://taqueriaatlas.com/california/merced/,https://taqueriaatlas.com/stats/
+141,Scottsdale,AZ,Arizona,37,https://taqueriaatlas.com/arizona/scottsdale/,https://taqueriaatlas.com/stats/
+142,Alamo,TX,Texas,36,https://taqueriaatlas.com/texas/alamo/,https://taqueriaatlas.com/stats/
+143,Aurora,IL,Illinois,36,https://taqueriaatlas.com/illinois/aurora/,https://taqueriaatlas.com/stats/
+144,Chattanooga,TN,Tennessee,36,https://taqueriaatlas.com/tennessee/chattanooga/,https://taqueriaatlas.com/stats/
+145,Greensboro,NC,North Carolina,36,https://taqueriaatlas.com/north-carolina/greensboro/,https://taqueriaatlas.com/stats/
+146,Lincoln,NE,Nebraska,36,https://taqueriaatlas.com/nebraska/lincoln/,https://taqueriaatlas.com/stats/
+147,Pasadena,CA,California,36,https://taqueriaatlas.com/california/pasadena/,https://taqueriaatlas.com/stats/
+148,Toledo,OH,Ohio,36,https://taqueriaatlas.com/ohio/toledo/,https://taqueriaatlas.com/stats/
+149,Cypress,TX,Texas,35,https://taqueriaatlas.com/texas/cypress/,https://taqueriaatlas.com/stats/
+150,Huntsville,AL,Alabama,35,https://taqueriaatlas.com/alabama/huntsville/,https://taqueriaatlas.com/stats/
+151,Killeen,TX,Texas,35,https://taqueriaatlas.com/texas/killeen/,https://taqueriaatlas.com/stats/
+152,Santa Maria,CA,California,35,https://taqueriaatlas.com/california/santa-maria/,https://taqueriaatlas.com/stats/
+153,Virginia Beach,VA,Virginia,35,https://taqueriaatlas.com/virginia/virginia-beach/,https://taqueriaatlas.com/stats/
+154,Henderson,NV,Nevada,34,https://taqueriaatlas.com/nevada/henderson/,https://taqueriaatlas.com/stats/
+155,Lakeland,FL,Florida,34,https://taqueriaatlas.com/florida/lakeland/,https://taqueriaatlas.com/stats/
+156,Lawrenceville,GA,Georgia,34,https://taqueriaatlas.com/georgia/lawrenceville/,https://taqueriaatlas.com/stats/
+157,Lewisville,TX,Texas,34,https://taqueriaatlas.com/texas/lewisville/,https://taqueriaatlas.com/stats/
+158,McKinney,TX,Texas,34,https://taqueriaatlas.com/texas/mckinney/,https://taqueriaatlas.com/stats/
+159,Gilbert,AZ,Arizona,33,https://taqueriaatlas.com/arizona/gilbert/,https://taqueriaatlas.com/stats/
+160,Longview,TX,Texas,33,https://taqueriaatlas.com/texas/longview/,https://taqueriaatlas.com/stats/
+161,Madera,CA,California,33,https://taqueriaatlas.com/california/madera/,https://taqueriaatlas.com/stats/
+162,Rio Grande City,TX,Texas,33,https://taqueriaatlas.com/texas/rio-grande-city/,https://taqueriaatlas.com/stats/
+163,Round Rock,TX,Texas,33,https://taqueriaatlas.com/texas/round-rock/,https://taqueriaatlas.com/stats/
+164,College Station,TX,Texas,32,https://taqueriaatlas.com/texas/college-station/,https://taqueriaatlas.com/stats/
+165,Dayton,OH,Ohio,32,https://taqueriaatlas.com/ohio/dayton/,https://taqueriaatlas.com/stats/
+166,Eagle Pass,TX,Texas,32,https://taqueriaatlas.com/texas/eagle-pass/,https://taqueriaatlas.com/stats/
+167,Harlingen,TX,Texas,32,https://taqueriaatlas.com/texas/harlingen/,https://taqueriaatlas.com/stats/
+168,Kennewick,WA,Washington,32,https://taqueriaatlas.com/washington/kennewick/,https://taqueriaatlas.com/stats/
+169,Perris,CA,California,32,https://taqueriaatlas.com/california/perris/,https://taqueriaatlas.com/stats/
+170,Yakima,WA,Washington,32,https://taqueriaatlas.com/washington/yakima/,https://taqueriaatlas.com/stats/
+171,Pasco,WA,Washington,31,https://taqueriaatlas.com/washington/pasco/,https://taqueriaatlas.com/stats/
+172,Springfield,MO,Missouri,31,https://taqueriaatlas.com/missouri/springfield/,https://taqueriaatlas.com/stats/
+173,Tallahassee,FL,Florida,31,https://taqueriaatlas.com/florida/tallahassee/,https://taqueriaatlas.com/stats/
+174,Turlock,CA,California,31,https://taqueriaatlas.com/california/turlock/,https://taqueriaatlas.com/stats/
+175,Fort Smith,AR,Arkansas,30,https://taqueriaatlas.com/arkansas/fort-smith/,https://taqueriaatlas.com/stats/
+176,Kent,WA,Washington,30,https://taqueriaatlas.com/washington/kent/,https://taqueriaatlas.com/stats/
+177,Miami Beach,FL,Florida,30,https://taqueriaatlas.com/florida/miami-beach/,https://taqueriaatlas.com/stats/
+178,Moreno Valley,CA,California,30,https://taqueriaatlas.com/california/moreno-valley/,https://taqueriaatlas.com/stats/
+179,Murfreesboro,TN,Tennessee,30,https://taqueriaatlas.com/tennessee/murfreesboro/,https://taqueriaatlas.com/stats/
+180,Sioux Falls,SD,South Dakota,30,https://taqueriaatlas.com/south-dakota/sioux-falls/,https://taqueriaatlas.com/stats/
+181,El Cajon,CA,California,29,https://taqueriaatlas.com/california/el-cajon/,https://taqueriaatlas.com/stats/
+182,Everett,WA,Washington,29,https://taqueriaatlas.com/washington/everett/,https://taqueriaatlas.com/stats/
+183,Naples,FL,Florida,29,https://taqueriaatlas.com/florida/naples/,https://taqueriaatlas.com/stats/
+184,Pearland,TX,Texas,29,https://taqueriaatlas.com/texas/pearland/,https://taqueriaatlas.com/stats/
+185,Rosenberg,TX,Texas,29,https://taqueriaatlas.com/texas/rosenberg/,https://taqueriaatlas.com/stats/
+186,San Mateo,CA,California,29,https://taqueriaatlas.com/california/san-mateo/,https://taqueriaatlas.com/stats/
+187,Sarasota,FL,Florida,29,https://taqueriaatlas.com/florida/sarasota/,https://taqueriaatlas.com/stats/
+188,Sunnyvale,CA,California,29,https://taqueriaatlas.com/california/sunnyvale/,https://taqueriaatlas.com/stats/
+189,Alexandria,VA,Virginia,28,https://taqueriaatlas.com/virginia/alexandria/,https://taqueriaatlas.com/stats/
+190,Buffalo,NY,New York,28,https://taqueriaatlas.com/new-york/buffalo/,https://taqueriaatlas.com/stats/
+191,Cleveland,OH,Ohio,28,https://taqueriaatlas.com/ohio/cleveland/,https://taqueriaatlas.com/stats/
+192,Columbia,SC,South Carolina,28,https://taqueriaatlas.com/south-carolina/columbia/,https://taqueriaatlas.com/stats/
+193,Compton,CA,California,28,https://taqueriaatlas.com/california/compton/,https://taqueriaatlas.com/stats/
+194,Concord,CA,California,28,https://taqueriaatlas.com/california/concord/,https://taqueriaatlas.com/stats/
+195,Fayetteville,AR,Arkansas,28,https://taqueriaatlas.com/arkansas/fayetteville/,https://taqueriaatlas.com/stats/
+196,Frisco,TX,Texas,28,https://taqueriaatlas.com/texas/frisco/,https://taqueriaatlas.com/stats/
+197,Longmont,CO,Colorado,28,https://taqueriaatlas.com/colorado/longmont/,https://taqueriaatlas.com/stats/
+198,Napa,CA,California,28,https://taqueriaatlas.com/california/napa/,https://taqueriaatlas.com/stats/
+199,Norcross,GA,Georgia,28,https://taqueriaatlas.com/georgia/norcross/,https://taqueriaatlas.com/stats/
+200,Oceanside,CA,California,28,https://taqueriaatlas.com/california/oceanside/,https://taqueriaatlas.com/stats/
+201,Redwood City,CA,California,28,https://taqueriaatlas.com/california/redwood-city/,https://taqueriaatlas.com/stats/
+202,Alpharetta,GA,Georgia,27,https://taqueriaatlas.com/georgia/alpharetta/,https://taqueriaatlas.com/stats/
+203,Gardena,CA,California,27,https://taqueriaatlas.com/california/gardena/,https://taqueriaatlas.com/stats/
+204,Inglewood,CA,California,27,https://taqueriaatlas.com/california/inglewood/,https://taqueriaatlas.com/stats/
+205,Kissimmee,FL,Florida,27,https://taqueriaatlas.com/florida/kissimmee/,https://taqueriaatlas.com/stats/
+206,Richardson,TX,Texas,27,https://taqueriaatlas.com/texas/richardson/,https://taqueriaatlas.com/stats/
+207,Roseville,CA,California,27,https://taqueriaatlas.com/california/roseville/,https://taqueriaatlas.com/stats/
+208,San Juan,TX,Texas,27,https://taqueriaatlas.com/texas/san-juan/,https://taqueriaatlas.com/stats/
+209,San Marcos,TX,Texas,27,https://taqueriaatlas.com/texas/san-marcos/,https://taqueriaatlas.com/stats/
+210,Staten Island,NY,New York,27,https://taqueriaatlas.com/new-york/staten-island/,https://taqueriaatlas.com/stats/
+211,Thornton,CO,Colorado,27,https://taqueriaatlas.com/colorado/thornton/,https://taqueriaatlas.com/stats/
+212,Beaverton,OR,Oregon,26,https://taqueriaatlas.com/oregon/beaverton/,https://taqueriaatlas.com/stats/
+213,El Monte,CA,California,26,https://taqueriaatlas.com/california/el-monte/,https://taqueriaatlas.com/stats/
+214,Fort Lauderdale,FL,Florida,26,https://taqueriaatlas.com/florida/fort-lauderdale/,https://taqueriaatlas.com/stats/
+215,Garden Grove,CA,California,26,https://taqueriaatlas.com/california/garden-grove/,https://taqueriaatlas.com/stats/
+216,Hesperia,CA,California,26,https://taqueriaatlas.com/california/hesperia/,https://taqueriaatlas.com/stats/
+217,Medford,OR,Oregon,26,https://taqueriaatlas.com/oregon/medford/,https://taqueriaatlas.com/stats/
+218,Mercedes,TX,Texas,26,https://taqueriaatlas.com/texas/mercedes/,https://taqueriaatlas.com/stats/
+219,Norman,OK,Oklahoma,26,https://taqueriaatlas.com/oklahoma/norman/,https://taqueriaatlas.com/stats/
+220,Ocala,FL,Florida,26,https://taqueriaatlas.com/florida/ocala/,https://taqueriaatlas.com/stats/
+221,Olathe,KS,Kansas,26,https://taqueriaatlas.com/kansas/olathe/,https://taqueriaatlas.com/stats/
+222,Palmdale,CA,California,26,https://taqueriaatlas.com/california/palmdale/,https://taqueriaatlas.com/stats/
+223,Richmond,CA,California,26,https://taqueriaatlas.com/california/richmond/,https://taqueriaatlas.com/stats/
+224,San Angelo,TX,Texas,26,https://taqueriaatlas.com/texas/san-angelo/,https://taqueriaatlas.com/stats/
+225,Ventura,CA,California,26,https://taqueriaatlas.com/california/ventura/,https://taqueriaatlas.com/stats/
+226,Watsonville,CA,California,26,https://taqueriaatlas.com/california/watsonville/,https://taqueriaatlas.com/stats/
+227,Winston-Salem,NC,North Carolina,26,https://taqueriaatlas.com/north-carolina/winston-salem/,https://taqueriaatlas.com/stats/
+228,Athens,GA,Georgia,25,https://taqueriaatlas.com/georgia/athens/,https://taqueriaatlas.com/stats/
+229,Bellflower,CA,California,25,https://taqueriaatlas.com/california/bellflower/,https://taqueriaatlas.com/stats/
+230,Carrollton,TX,Texas,25,https://taqueriaatlas.com/texas/carrollton/,https://taqueriaatlas.com/stats/
+231,Dalton,GA,Georgia,25,https://taqueriaatlas.com/georgia/dalton/,https://taqueriaatlas.com/stats/
+232,Fort Collins,CO,Colorado,25,https://taqueriaatlas.com/colorado/fort-collins/,https://taqueriaatlas.com/stats/
+233,Lancaster,CA,California,25,https://taqueriaatlas.com/california/lancaster/,https://taqueriaatlas.com/stats/
+234,Madison,WI,Wisconsin,25,https://taqueriaatlas.com/wisconsin/madison/,https://taqueriaatlas.com/stats/
+235,Mobile,AL,Alabama,25,https://taqueriaatlas.com/alabama/mobile/,https://taqueriaatlas.com/stats/
+236,St Paul,MN,Minnesota,25,https://taqueriaatlas.com/minnesota/st-paul/,https://taqueriaatlas.com/stats/
+237,Temple,TX,Texas,25,https://taqueriaatlas.com/texas/temple/,https://taqueriaatlas.com/stats/
+238,Vallejo,CA,California,25,https://taqueriaatlas.com/california/vallejo/,https://taqueriaatlas.com/stats/
+239,Victoria,TX,Texas,25,https://taqueriaatlas.com/texas/victoria/,https://taqueriaatlas.com/stats/
+240,Wilmington,DE,Delaware,25,https://taqueriaatlas.com/delaware/wilmington/,https://taqueriaatlas.com/stats/
+241,Wilmington,NC,North Carolina,25,https://taqueriaatlas.com/north-carolina/wilmington/,https://taqueriaatlas.com/stats/
+242,Arlington,VA,Virginia,24,https://taqueriaatlas.com/virginia/arlington/,https://taqueriaatlas.com/stats/
+243,Asheville,NC,North Carolina,24,https://taqueriaatlas.com/north-carolina/asheville/,https://taqueriaatlas.com/stats/
+244,Bend,OR,Oregon,24,https://taqueriaatlas.com/oregon/bend/,https://taqueriaatlas.com/stats/
+245,Downey,CA,California,24,https://taqueriaatlas.com/california/downey/,https://taqueriaatlas.com/stats/
+246,Elk Grove,CA,California,24,https://taqueriaatlas.com/california/elk-grove/,https://taqueriaatlas.com/stats/
+247,Fullerton,CA,California,24,https://taqueriaatlas.com/california/fullerton/,https://taqueriaatlas.com/stats/
+248,Lafayette,LA,Louisiana,24,https://taqueriaatlas.com/louisiana/lafayette/,https://taqueriaatlas.com/stats/
+249,Lakewood,CO,Colorado,24,https://taqueriaatlas.com/colorado/lakewood/,https://taqueriaatlas.com/stats/
+250,Manteca,CA,California,24,https://taqueriaatlas.com/california/manteca/,https://taqueriaatlas.com/stats/

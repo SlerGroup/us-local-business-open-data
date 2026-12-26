@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,242,https://winebaratlas.com/new-york/new-york/,https://winebaratlas.com/stats/
+2,San Francisco,CA,California,120,https://winebaratlas.com/california/san-francisco/,https://winebaratlas.com/stats/
+3,Houston,TX,Texas,75,https://winebaratlas.com/texas/houston/,https://winebaratlas.com/stats/
+4,Portland,OR,Oregon,73,https://winebaratlas.com/oregon/portland/,https://winebaratlas.com/stats/
+5,Chicago,IL,Illinois,67,https://winebaratlas.com/illinois/chicago/,https://winebaratlas.com/stats/
+6,Brooklyn,NY,New York,62,https://winebaratlas.com/new-york/brooklyn/,https://winebaratlas.com/stats/
+7,Los Angeles,CA,California,61,https://winebaratlas.com/california/los-angeles/,https://winebaratlas.com/stats/
+8,San Diego,CA,California,59,https://winebaratlas.com/california/san-diego/,https://winebaratlas.com/stats/
+9,Seattle,WA,Washington,57,https://winebaratlas.com/washington/seattle/,https://winebaratlas.com/stats/
+10,Denver,CO,Colorado,47,https://winebaratlas.com/colorado/denver/,https://winebaratlas.com/stats/
+11,Dallas,TX,Texas,42,https://winebaratlas.com/texas/dallas/,https://winebaratlas.com/stats/
+12,Austin,TX,Texas,40,https://winebaratlas.com/texas/austin/,https://winebaratlas.com/stats/
+13,Washington,DC,District of Columbia,38,https://winebaratlas.com/district-of-columbia/washington/,https://winebaratlas.com/stats/
+14,Miami,FL,Florida,36,https://winebaratlas.com/florida/miami/,https://winebaratlas.com/stats/
+15,Orlando,FL,Florida,33,https://winebaratlas.com/florida/orlando/,https://winebaratlas.com/stats/
+16,Philadelphia,PA,Pennsylvania,31,https://winebaratlas.com/pennsylvania/philadelphia/,https://winebaratlas.com/stats/
+17,Charlotte,NC,North Carolina,29,https://winebaratlas.com/north-carolina/charlotte/,https://winebaratlas.com/stats/
+18,Napa,CA,California,28,https://winebaratlas.com/california/napa/,https://winebaratlas.com/stats/
+19,New Orleans,LA,Louisiana,26,https://winebaratlas.com/louisiana/new-orleans/,https://winebaratlas.com/stats/
+20,Phoenix,AZ,Arizona,26,https://winebaratlas.com/arizona/phoenix/,https://winebaratlas.com/stats/
+21,Las Vegas,NV,Nevada,24,https://winebaratlas.com/nevada/las-vegas/,https://winebaratlas.com/stats/
+22,Sacramento,CA,California,24,https://winebaratlas.com/california/sacramento/,https://winebaratlas.com/stats/
+23,Santa Barbara,CA,California,23,https://winebaratlas.com/california/santa-barbara/,https://winebaratlas.com/stats/
+24,Tampa,FL,Florida,23,https://winebaratlas.com/florida/tampa/,https://winebaratlas.com/stats/
+25,Atlanta,GA,Georgia,22,https://winebaratlas.com/georgia/atlanta/,https://winebaratlas.com/stats/
+26,San Antonio,TX,Texas,22,https://winebaratlas.com/texas/san-antonio/,https://winebaratlas.com/stats/
+27,Scottsdale,AZ,Arizona,22,https://winebaratlas.com/arizona/scottsdale/,https://winebaratlas.com/stats/
+28,Cincinnati,OH,Ohio,21,https://winebaratlas.com/ohio/cincinnati/,https://winebaratlas.com/stats/
+29,Boston,MA,Massachusetts,18,https://winebaratlas.com/massachusetts/boston/,https://winebaratlas.com/stats/
+30,St Petersburg,FL,Florida,18,https://winebaratlas.com/florida/st-petersburg/,https://winebaratlas.com/stats/
+31,Fort Lauderdale,FL,Florida,17,https://winebaratlas.com/florida/fort-lauderdale/,https://winebaratlas.com/stats/
+32,Omaha,NE,Nebraska,17,https://winebaratlas.com/nebraska/omaha/,https://winebaratlas.com/stats/
+33,Reno,NV,Nevada,17,https://winebaratlas.com/nevada/reno/,https://winebaratlas.com/stats/
+34,Louisville,KY,Kentucky,16,https://winebaratlas.com/kentucky/louisville/,https://winebaratlas.com/stats/
+35,St Louis,MO,Missouri,16,https://winebaratlas.com/missouri/st-louis/,https://winebaratlas.com/stats/
+36,Baltimore,MD,Maryland,15,https://winebaratlas.com/maryland/baltimore/,https://winebaratlas.com/stats/
+37,Cleveland,OH,Ohio,15,https://winebaratlas.com/ohio/cleveland/,https://winebaratlas.com/stats/
+38,Jacksonville,FL,Florida,15,https://winebaratlas.com/florida/jacksonville/,https://winebaratlas.com/stats/
+39,Raleigh,NC,North Carolina,15,https://winebaratlas.com/north-carolina/raleigh/,https://winebaratlas.com/stats/
+40,San Jose,CA,California,15,https://winebaratlas.com/california/san-jose/,https://winebaratlas.com/stats/
+41,Asheville,NC,North Carolina,14,https://winebaratlas.com/north-carolina/asheville/,https://winebaratlas.com/stats/
+42,Charleston,SC,South Carolina,14,https://winebaratlas.com/south-carolina/charleston/,https://winebaratlas.com/stats/
+43,Minneapolis,MN,Minnesota,14,https://winebaratlas.com/minnesota/minneapolis/,https://winebaratlas.com/stats/
+44,Nashville,TN,Tennessee,14,https://winebaratlas.com/tennessee/nashville/,https://winebaratlas.com/stats/
+45,Richmond,VA,Virginia,14,https://winebaratlas.com/virginia/richmond/,https://winebaratlas.com/stats/
+46,Columbus,OH,Ohio,13,https://winebaratlas.com/ohio/columbus/,https://winebaratlas.com/stats/
+47,Long Beach,CA,California,13,https://winebaratlas.com/california/long-beach/,https://winebaratlas.com/stats/
+48,Oakland,CA,California,13,https://winebaratlas.com/california/oakland/,https://winebaratlas.com/stats/
+49,Honolulu,HI,Hawaii,12,https://winebaratlas.com/hawaii/honolulu/,https://winebaratlas.com/stats/
+50,Rochester,NY,New York,12,https://winebaratlas.com/new-york/rochester/,https://winebaratlas.com/stats/
+51,Spokane,WA,Washington,12,https://winebaratlas.com/washington/spokane/,https://winebaratlas.com/stats/
+52,Fort Worth,TX,Texas,11,https://winebaratlas.com/texas/fort-worth/,https://winebaratlas.com/stats/
+53,Milwaukee,WI,Wisconsin,11,https://winebaratlas.com/wisconsin/milwaukee/,https://winebaratlas.com/stats/
+54,Pasadena,CA,California,11,https://winebaratlas.com/california/pasadena/,https://winebaratlas.com/stats/
+55,Santa Monica,CA,California,11,https://winebaratlas.com/california/santa-monica/,https://winebaratlas.com/stats/
+56,Sonoma,CA,California,11,https://winebaratlas.com/california/sonoma/,https://winebaratlas.com/stats/
+57,Arlington,VA,Virginia,10,https://winebaratlas.com/virginia/arlington/,https://winebaratlas.com/stats/
+58,Dayton,OH,Ohio,10,https://winebaratlas.com/ohio/dayton/,https://winebaratlas.com/stats/
+59,Detroit,MI,Michigan,10,https://winebaratlas.com/michigan/detroit/,https://winebaratlas.com/stats/
+60,Durham,NC,North Carolina,10,https://winebaratlas.com/north-carolina/durham/,https://winebaratlas.com/stats/
+61,Fredericksburg,TX,Texas,10,https://winebaratlas.com/texas/fredericksburg/,https://winebaratlas.com/stats/
+62,Indianapolis,IN,Indiana,10,https://winebaratlas.com/indiana/indianapolis/,https://winebaratlas.com/stats/
+63,Pittsburgh,PA,Pennsylvania,10,https://winebaratlas.com/pennsylvania/pittsburgh/,https://winebaratlas.com/stats/
+64,Tucson,AZ,Arizona,10,https://winebaratlas.com/arizona/tucson/,https://winebaratlas.com/stats/
+65,Healdsburg,CA,California,9,https://winebaratlas.com/california/healdsburg/,https://winebaratlas.com/stats/
+66,Kansas City,MO,Missouri,9,https://winebaratlas.com/missouri/kansas-city/,https://winebaratlas.com/stats/
+67,Los Gatos,CA,California,9,https://winebaratlas.com/california/los-gatos/,https://winebaratlas.com/stats/
+68,Naples,FL,Florida,9,https://winebaratlas.com/florida/naples/,https://winebaratlas.com/stats/
+69,Oklahoma City,OK,Oklahoma,9,https://winebaratlas.com/oklahoma/oklahoma-city/,https://winebaratlas.com/stats/
+70,Tallahassee,FL,Florida,9,https://winebaratlas.com/florida/tallahassee/,https://winebaratlas.com/stats/
+71,Winter Park,FL,Florida,9,https://winebaratlas.com/florida/winter-park/,https://winebaratlas.com/stats/
+72,Albuquerque,NM,New Mexico,8,https://winebaratlas.com/new-mexico/albuquerque/,https://winebaratlas.com/stats/
+73,Bend,OR,Oregon,8,https://winebaratlas.com/oregon/bend/,https://winebaratlas.com/stats/
+74,Carlsbad,CA,California,8,https://winebaratlas.com/california/carlsbad/,https://winebaratlas.com/stats/
+75,Coeur D'Alene,ID,Idaho,8,https://winebaratlas.com/idaho/coeur-d-alene/,https://winebaratlas.com/stats/
+76,Columbia,SC,South Carolina,8,https://winebaratlas.com/south-carolina/columbia/,https://winebaratlas.com/stats/
+77,Grand Rapids,MI,Michigan,8,https://winebaratlas.com/michigan/grand-rapids/,https://winebaratlas.com/stats/
+78,Greensboro,NC,North Carolina,8,https://winebaratlas.com/north-carolina/greensboro/,https://winebaratlas.com/stats/
+79,Greenville,SC,South Carolina,8,https://winebaratlas.com/south-carolina/greenville/,https://winebaratlas.com/stats/
+80,Livermore,CA,California,8,https://winebaratlas.com/california/livermore/,https://winebaratlas.com/stats/
+81,McMinnville,OR,Oregon,8,https://winebaratlas.com/oregon/mcminnville/,https://winebaratlas.com/stats/
+82,Paso Robles,CA,California,8,https://winebaratlas.com/california/paso-robles/,https://winebaratlas.com/stats/
+83,San Luis Obispo,CA,California,8,https://winebaratlas.com/california/san-luis-obispo/,https://winebaratlas.com/stats/
+84,Santa Rosa,CA,California,8,https://winebaratlas.com/california/santa-rosa/,https://winebaratlas.com/stats/
+85,Spring,TX,Texas,8,https://winebaratlas.com/texas/spring/,https://winebaratlas.com/stats/
+86,Temecula,CA,California,8,https://winebaratlas.com/california/temecula/,https://winebaratlas.com/stats/
+87,Aspen,CO,Colorado,7,https://winebaratlas.com/colorado/aspen/,https://winebaratlas.com/stats/
+88,Boise,ID,Idaho,7,https://winebaratlas.com/idaho/boise/,https://winebaratlas.com/stats/
+89,Buffalo,NY,New York,7,https://winebaratlas.com/new-york/buffalo/,https://winebaratlas.com/stats/
+90,Charlottesville,VA,Virginia,7,https://winebaratlas.com/virginia/charlottesville/,https://winebaratlas.com/stats/
+91,Delray Beach,FL,Florida,7,https://winebaratlas.com/florida/delray-beach/,https://winebaratlas.com/stats/
+92,El Paso,TX,Texas,7,https://winebaratlas.com/texas/el-paso/,https://winebaratlas.com/stats/
+93,Fort Collins,CO,Colorado,7,https://winebaratlas.com/colorado/fort-collins/,https://winebaratlas.com/stats/
+94,Key West,FL,Florida,7,https://winebaratlas.com/florida/key-west/,https://winebaratlas.com/stats/
+95,Miami Beach,FL,Florida,7,https://winebaratlas.com/florida/miami-beach/,https://winebaratlas.com/stats/
+96,Olympia,WA,Washington,7,https://winebaratlas.com/washington/olympia/,https://winebaratlas.com/stats/
+97,Palo Alto,CA,California,7,https://winebaratlas.com/california/palo-alto/,https://winebaratlas.com/stats/
+98,Portland,ME,Maine,7,https://winebaratlas.com/maine/portland/,https://winebaratlas.com/stats/
+99,Saint Louis,MO,Missouri,7,https://winebaratlas.com/missouri/saint-louis/,https://winebaratlas.com/stats/
+100,Sarasota,FL,Florida,7,https://winebaratlas.com/florida/sarasota/,https://winebaratlas.com/stats/
+101,Savannah,GA,Georgia,7,https://winebaratlas.com/georgia/savannah/,https://winebaratlas.com/stats/
+102,St Augustine,FL,Florida,7,https://winebaratlas.com/florida/st-augustine/,https://winebaratlas.com/stats/
+103,The Woodlands,TX,Texas,7,https://winebaratlas.com/texas/the-woodlands/,https://winebaratlas.com/stats/
+104,Walnut Creek,CA,California,7,https://winebaratlas.com/california/walnut-creek/,https://winebaratlas.com/stats/
+105,Wilmington,NC,North Carolina,7,https://winebaratlas.com/north-carolina/wilmington/,https://winebaratlas.com/stats/
+106,Yountville,CA,California,7,https://winebaratlas.com/california/yountville/,https://winebaratlas.com/stats/
+107,Albany,NY,New York,6,https://winebaratlas.com/new-york/albany/,https://winebaratlas.com/stats/
+108,Alexandria,VA,Virginia,6,https://winebaratlas.com/virginia/alexandria/,https://winebaratlas.com/stats/
+109,Bellevue,WA,Washington,6,https://winebaratlas.com/washington/bellevue/,https://winebaratlas.com/stats/
+110,Boca Raton,FL,Florida,6,https://winebaratlas.com/florida/boca-raton/,https://winebaratlas.com/stats/
+111,Bradenton,FL,Florida,6,https://winebaratlas.com/florida/bradenton/,https://winebaratlas.com/stats/
+112,Cambridge,MA,Massachusetts,6,https://winebaratlas.com/massachusetts/cambridge/,https://winebaratlas.com/stats/
+113,Carmel Valley,CA,California,6,https://winebaratlas.com/california/carmel-valley/,https://winebaratlas.com/stats/
+114,Cary,NC,North Carolina,6,https://winebaratlas.com/north-carolina/cary/,https://winebaratlas.com/stats/
+115,Chandler,AZ,Arizona,6,https://winebaratlas.com/arizona/chandler/,https://winebaratlas.com/stats/
+116,Cocoa,FL,Florida,6,https://winebaratlas.com/florida/cocoa/,https://winebaratlas.com/stats/
+117,Folsom,CA,California,6,https://winebaratlas.com/california/folsom/,https://winebaratlas.com/stats/
+118,Gainesville,FL,Florida,6,https://winebaratlas.com/florida/gainesville/,https://winebaratlas.com/stats/
+119,Georgetown,TX,Texas,6,https://winebaratlas.com/texas/georgetown/,https://winebaratlas.com/stats/
+120,Henderson,NV,Nevada,6,https://winebaratlas.com/nevada/henderson/,https://winebaratlas.com/stats/
+121,Huntington Beach,CA,California,6,https://winebaratlas.com/california/huntington-beach/,https://winebaratlas.com/stats/
+122,Huntsville,AL,Alabama,6,https://winebaratlas.com/alabama/huntsville/,https://winebaratlas.com/stats/
+123,Kirkland,WA,Washington,6,https://winebaratlas.com/washington/kirkland/,https://winebaratlas.com/stats/
+124,Knoxville,TN,Tennessee,6,https://winebaratlas.com/tennessee/knoxville/,https://winebaratlas.com/stats/
+125,Lexington,KY,Kentucky,6,https://winebaratlas.com/kentucky/lexington/,https://winebaratlas.com/stats/
+126,Los Olivos,CA,California,6,https://winebaratlas.com/california/los-olivos/,https://winebaratlas.com/stats/
+127,Memphis,TN,Tennessee,6,https://winebaratlas.com/tennessee/memphis/,https://winebaratlas.com/stats/
+128,Mesa,AZ,Arizona,6,https://winebaratlas.com/arizona/mesa/,https://winebaratlas.com/stats/
+129,Mt Pleasant,SC,South Carolina,6,https://winebaratlas.com/south-carolina/mt-pleasant/,https://winebaratlas.com/stats/
+130,Pensacola,FL,Florida,6,https://winebaratlas.com/florida/pensacola/,https://winebaratlas.com/stats/
+131,Salem,OR,Oregon,6,https://winebaratlas.com/oregon/salem/,https://winebaratlas.com/stats/
+132,Salt Lake City,UT,Utah,6,https://winebaratlas.com/utah/salt-lake-city/,https://winebaratlas.com/stats/
+133,Sebastopol,CA,California,6,https://winebaratlas.com/california/sebastopol/,https://winebaratlas.com/stats/
+134,Sioux Falls,SD,South Dakota,6,https://winebaratlas.com/south-dakota/sioux-falls/,https://winebaratlas.com/stats/
+135,Vancouver,WA,Washington,6,https://winebaratlas.com/washington/vancouver/,https://winebaratlas.com/stats/
+136,Westlake Village,CA,California,6,https://winebaratlas.com/california/westlake-village/,https://winebaratlas.com/stats/
+137,Woodinville,WA,Washington,6,https://winebaratlas.com/washington/woodinville/,https://winebaratlas.com/stats/
+138,Alameda,CA,California,5,https://winebaratlas.com/california/alameda/,https://winebaratlas.com/stats/
+139,Anaheim,CA,California,5,https://winebaratlas.com/california/anaheim/,https://winebaratlas.com/stats/
+140,Bakersfield,CA,California,5,https://winebaratlas.com/california/bakersfield/,https://winebaratlas.com/stats/
+141,Bentonville,AR,Arkansas,5,https://winebaratlas.com/arkansas/bentonville/,https://winebaratlas.com/stats/
+142,Cape Coral,FL,Florida,5,https://winebaratlas.com/florida/cape-coral/,https://winebaratlas.com/stats/
+143,Carmel,IN,Indiana,5,https://winebaratlas.com/indiana/carmel/,https://winebaratlas.com/stats/
+144,Cypress,TX,Texas,5,https://winebaratlas.com/texas/cypress/,https://winebaratlas.com/stats/
+145,Escondido,CA,California,5,https://winebaratlas.com/california/escondido/,https://winebaratlas.com/stats/
+146,Fort Myers,FL,Florida,5,https://winebaratlas.com/florida/fort-myers/,https://winebaratlas.com/stats/
+147,Hollywood,FL,Florida,5,https://winebaratlas.com/florida/hollywood/,https://winebaratlas.com/stats/
+148,Jersey City,NJ,New Jersey,5,https://winebaratlas.com/new-jersey/jersey-city/,https://winebaratlas.com/stats/
+149,Katy,TX,Texas,5,https://winebaratlas.com/texas/katy/,https://winebaratlas.com/stats/
+150,Marietta,GA,Georgia,5,https://winebaratlas.com/georgia/marietta/,https://winebaratlas.com/stats/
+151,Melbourne,FL,Florida,5,https://winebaratlas.com/florida/melbourne/,https://winebaratlas.com/stats/
+152,Missouri City,TX,Texas,5,https://winebaratlas.com/texas/missouri-city/,https://winebaratlas.com/stats/
+153,Mukilteo,WA,Washington,5,https://winebaratlas.com/washington/mukilteo/,https://winebaratlas.com/stats/
+154,New Haven,CT,Connecticut,5,https://winebaratlas.com/connecticut/new-haven/,https://winebaratlas.com/stats/
+155,Redondo Beach,CA,California,5,https://winebaratlas.com/california/redondo-beach/,https://winebaratlas.com/stats/
+156,Renton,WA,Washington,5,https://winebaratlas.com/washington/renton/,https://winebaratlas.com/stats/
+157,Saratoga Springs,NY,New York,5,https://winebaratlas.com/new-york/saratoga-springs/,https://winebaratlas.com/stats/
+158,Sedona,AZ,Arizona,5,https://winebaratlas.com/arizona/sedona/,https://winebaratlas.com/stats/
+159,St Charles,MO,Missouri,5,https://winebaratlas.com/missouri/st-charles/,https://winebaratlas.com/stats/
+160,Stamford,CT,Connecticut,5,https://winebaratlas.com/connecticut/stamford/,https://winebaratlas.com/stats/
+161,Tulsa,OK,Oklahoma,5,https://winebaratlas.com/oklahoma/tulsa/,https://winebaratlas.com/stats/
+162,Venice,FL,Florida,5,https://winebaratlas.com/florida/venice/,https://winebaratlas.com/stats/
+163,Waco,TX,Texas,5,https://winebaratlas.com/texas/waco/,https://winebaratlas.com/stats/
+164,Walla Walla,WA,Washington,5,https://winebaratlas.com/washington/walla-walla/,https://winebaratlas.com/stats/
+165,Wichita,KS,Kansas,5,https://winebaratlas.com/kansas/wichita/,https://winebaratlas.com/stats/
+166,Winchester,VA,Virginia,5,https://winebaratlas.com/virginia/winchester/,https://winebaratlas.com/stats/
+167,Winston-Salem,NC,North Carolina,5,https://winebaratlas.com/north-carolina/winston-salem/,https://winebaratlas.com/stats/
+168,Arcata,CA,California,4,https://winebaratlas.com/california/arcata/,https://winebaratlas.com/stats/
+169,Avon,OH,Ohio,4,https://winebaratlas.com/ohio/avon/,https://winebaratlas.com/stats/
+170,Belleville,IL,Illinois,4,https://winebaratlas.com/illinois/belleville/,https://winebaratlas.com/stats/
+171,Berkeley,CA,California,4,https://winebaratlas.com/california/berkeley/,https://winebaratlas.com/stats/
+172,Birmingham,AL,Alabama,4,https://winebaratlas.com/alabama/birmingham/,https://winebaratlas.com/stats/
+173,Calistoga,CA,California,4,https://winebaratlas.com/california/calistoga/,https://winebaratlas.com/stats/
+174,Camarillo,CA,California,4,https://winebaratlas.com/california/camarillo/,https://winebaratlas.com/stats/
+175,College Station,TX,Texas,4,https://winebaratlas.com/texas/college-station/,https://winebaratlas.com/stats/
+176,Colorado Springs,CO,Colorado,4,https://winebaratlas.com/colorado/colorado-springs/,https://winebaratlas.com/stats/
+177,Columbia,MD,Maryland,4,https://winebaratlas.com/maryland/columbia/,https://winebaratlas.com/stats/
+178,Coral Gables,FL,Florida,4,https://winebaratlas.com/florida/coral-gables/,https://winebaratlas.com/stats/
+179,Costa Mesa,CA,California,4,https://winebaratlas.com/california/costa-mesa/,https://winebaratlas.com/stats/
+180,Des Moines,IA,Iowa,4,https://winebaratlas.com/iowa/des-moines/,https://winebaratlas.com/stats/
+181,Dothan,AL,Alabama,4,https://winebaratlas.com/alabama/dothan/,https://winebaratlas.com/stats/
+182,Eugene,OR,Oregon,4,https://winebaratlas.com/oregon/eugene/,https://winebaratlas.com/stats/
+183,Fort Mill,SC,South Carolina,4,https://winebaratlas.com/south-carolina/fort-mill/,https://winebaratlas.com/stats/
+184,Front Royal,VA,Virginia,4,https://winebaratlas.com/virginia/front-royal/,https://winebaratlas.com/stats/
+185,Grapevine,TX,Texas,4,https://winebaratlas.com/texas/grapevine/,https://winebaratlas.com/stats/
+186,Grass Valley,CA,California,4,https://winebaratlas.com/california/grass-valley/,https://winebaratlas.com/stats/
+187,Green Bay,WI,Wisconsin,4,https://winebaratlas.com/wisconsin/green-bay/,https://winebaratlas.com/stats/
+188,Highlands,NC,North Carolina,4,https://winebaratlas.com/north-carolina/highlands/,https://winebaratlas.com/stats/
+189,Hilton Head Island,SC,South Carolina,4,https://winebaratlas.com/south-carolina/hilton-head-island/,https://winebaratlas.com/stats/
+190,Kissimmee,FL,Florida,4,https://winebaratlas.com/florida/kissimmee/,https://winebaratlas.com/stats/
+191,Lake Oswego,OR,Oregon,4,https://winebaratlas.com/oregon/lake-oswego/,https://winebaratlas.com/stats/
+192,Lawrence,KS,Kansas,4,https://winebaratlas.com/kansas/lawrence/,https://winebaratlas.com/stats/
+193,Lodi,CA,California,4,https://winebaratlas.com/california/lodi/,https://winebaratlas.com/stats/
+194,Meridian,ID,Idaho,4,https://winebaratlas.com/idaho/meridian/,https://winebaratlas.com/stats/
+195,Midlothian,VA,Virginia,4,https://winebaratlas.com/virginia/midlothian/,https://winebaratlas.com/stats/
+196,Mount Pleasant,SC,South Carolina,4,https://winebaratlas.com/south-carolina/mount-pleasant/,https://winebaratlas.com/stats/
+197,Myrtle Beach,SC,South Carolina,4,https://winebaratlas.com/south-carolina/myrtle-beach/,https://winebaratlas.com/stats/
+198,New Smyrna Beach,FL,Florida,4,https://winebaratlas.com/florida/new-smyrna-beach/,https://winebaratlas.com/stats/
+199,Oceanside,CA,California,4,https://winebaratlas.com/california/oceanside/,https://winebaratlas.com/stats/
+200,Ojai,CA,California,4,https://winebaratlas.com/california/ojai/,https://winebaratlas.com/stats/
+201,Ormond Beach,FL,Florida,4,https://winebaratlas.com/florida/ormond-beach/,https://winebaratlas.com/stats/
+202,Poughkeepsie,NY,New York,4,https://winebaratlas.com/new-york/poughkeepsie/,https://winebaratlas.com/stats/
+203,Prescott,AZ,Arizona,4,https://winebaratlas.com/arizona/prescott/,https://winebaratlas.com/stats/
+204,Redmond,OR,Oregon,4,https://winebaratlas.com/oregon/redmond/,https://winebaratlas.com/stats/
+205,Richmond,CA,California,4,https://winebaratlas.com/california/richmond/,https://winebaratlas.com/stats/
+206,Rockville,MD,Maryland,4,https://winebaratlas.com/maryland/rockville/,https://winebaratlas.com/stats/
+207,Romulus,MI,Michigan,4,https://winebaratlas.com/michigan/romulus/,https://winebaratlas.com/stats/
+208,Round Rock,TX,Texas,4,https://winebaratlas.com/texas/round-rock/,https://winebaratlas.com/stats/
+209,Slidell,LA,Louisiana,4,https://winebaratlas.com/louisiana/slidell/,https://winebaratlas.com/stats/
+210,Solana Beach,CA,California,4,https://winebaratlas.com/california/solana-beach/,https://winebaratlas.com/stats/
+211,Solvang,CA,California,4,https://winebaratlas.com/california/solvang/,https://winebaratlas.com/stats/
+212,Southport,NC,North Carolina,4,https://winebaratlas.com/north-carolina/southport/,https://winebaratlas.com/stats/
+213,Staunton,VA,Virginia,4,https://winebaratlas.com/virginia/staunton/,https://winebaratlas.com/stats/
+214,Sugar Land,TX,Texas,4,https://winebaratlas.com/texas/sugar-land/,https://winebaratlas.com/stats/
+215,Summerville,SC,South Carolina,4,https://winebaratlas.com/south-carolina/summerville/,https://winebaratlas.com/stats/
+216,Syracuse,NY,New York,4,https://winebaratlas.com/new-york/syracuse/,https://winebaratlas.com/stats/
+217,Tacoma,WA,Washington,4,https://winebaratlas.com/washington/tacoma/,https://winebaratlas.com/stats/
+218,Waunakee,WI,Wisconsin,4,https://winebaratlas.com/wisconsin/waunakee/,https://winebaratlas.com/stats/
+219,Waynesville,NC,North Carolina,4,https://winebaratlas.com/north-carolina/waynesville/,https://winebaratlas.com/stats/
+220,Akron,OH,Ohio,3,https://winebaratlas.com/ohio/akron/,https://winebaratlas.com/stats/
+221,Anderson,SC,South Carolina,3,https://winebaratlas.com/south-carolina/anderson/,https://winebaratlas.com/stats/
+222,Angels Camp,CA,California,3,https://winebaratlas.com/california/angels-camp/,https://winebaratlas.com/stats/
+223,Ann Arbor,MI,Michigan,3,https://winebaratlas.com/michigan/ann-arbor/,https://winebaratlas.com/stats/
+224,Annapolis,MD,Maryland,3,https://winebaratlas.com/maryland/annapolis/,https://winebaratlas.com/stats/
+225,Appleton,WI,Wisconsin,3,https://winebaratlas.com/wisconsin/appleton/,https://winebaratlas.com/stats/
+226,Astoria,OR,Oregon,3,https://winebaratlas.com/oregon/astoria/,https://winebaratlas.com/stats/
+227,Atlantic City,NJ,New Jersey,3,https://winebaratlas.com/new-jersey/atlantic-city/,https://winebaratlas.com/stats/
+228,Baraboo,WI,Wisconsin,3,https://winebaratlas.com/wisconsin/baraboo/,https://winebaratlas.com/stats/
+229,Baton Rouge,LA,Louisiana,3,https://winebaratlas.com/louisiana/baton-rouge/,https://winebaratlas.com/stats/
+230,Beacon,NY,New York,3,https://winebaratlas.com/new-york/beacon/,https://winebaratlas.com/stats/
+231,Bedford,NH,New Hampshire,3,https://winebaratlas.com/new-hampshire/bedford/,https://winebaratlas.com/stats/
+232,Bellingham,WA,Washington,3,https://winebaratlas.com/washington/bellingham/,https://winebaratlas.com/stats/
+233,Bettendorf,IA,Iowa,3,https://winebaratlas.com/iowa/bettendorf/,https://winebaratlas.com/stats/
+234,Big Bear Lake,CA,California,3,https://winebaratlas.com/california/big-bear-lake/,https://winebaratlas.com/stats/
+235,Birmingham,MI,Michigan,3,https://winebaratlas.com/michigan/birmingham/,https://winebaratlas.com/stats/
+236,Blacksburg,VA,Virginia,3,https://winebaratlas.com/virginia/blacksburg/,https://winebaratlas.com/stats/
+237,Bluffton,SC,South Carolina,3,https://winebaratlas.com/south-carolina/bluffton/,https://winebaratlas.com/stats/
+238,Bonita Springs,FL,Florida,3,https://winebaratlas.com/florida/bonita-springs/,https://winebaratlas.com/stats/
+239,Bronx,NY,New York,3,https://winebaratlas.com/new-york/bronx/,https://winebaratlas.com/stats/
+240,Brooksville,FL,Florida,3,https://winebaratlas.com/florida/brooksville/,https://winebaratlas.com/stats/
+241,Bulverde,TX,Texas,3,https://winebaratlas.com/texas/bulverde/,https://winebaratlas.com/stats/
+242,Burien,WA,Washington,3,https://winebaratlas.com/washington/burien/,https://winebaratlas.com/stats/
+243,Burlington,NC,North Carolina,3,https://winebaratlas.com/north-carolina/burlington/,https://winebaratlas.com/stats/
+244,Caldwell,ID,Idaho,3,https://winebaratlas.com/idaho/caldwell/,https://winebaratlas.com/stats/
+245,Cambria,CA,California,3,https://winebaratlas.com/california/cambria/,https://winebaratlas.com/stats/
+246,Canton,OH,Ohio,3,https://winebaratlas.com/ohio/canton/,https://winebaratlas.com/stats/
+247,Capitola,CA,California,3,https://winebaratlas.com/california/capitola/,https://winebaratlas.com/stats/
+248,Carlton,OR,Oregon,3,https://winebaratlas.com/oregon/carlton/,https://winebaratlas.com/stats/
+249,Carmel,CA,California,3,https://winebaratlas.com/california/carmel/,https://winebaratlas.com/stats/
+250,Carmel By The Sea,CA,California,3,https://winebaratlas.com/california/carmel-by-the-sea/,https://winebaratlas.com/stats/

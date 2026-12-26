@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1692,https://barbershopatlas.com/new-york/new-york/,https://barbershopatlas.com/stats/
+2,Houston,TX,Texas,1240,https://barbershopatlas.com/texas/houston/,https://barbershopatlas.com/stats/
+3,Chicago,IL,Illinois,815,https://barbershopatlas.com/illinois/chicago/,https://barbershopatlas.com/stats/
+4,Los Angeles,CA,California,804,https://barbershopatlas.com/california/los-angeles/,https://barbershopatlas.com/stats/
+5,San Antonio,TX,Texas,625,https://barbershopatlas.com/texas/san-antonio/,https://barbershopatlas.com/stats/
+6,Miami,FL,Florida,551,https://barbershopatlas.com/florida/miami/,https://barbershopatlas.com/stats/
+7,Phoenix,AZ,Arizona,520,https://barbershopatlas.com/arizona/phoenix/,https://barbershopatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,477,https://barbershopatlas.com/pennsylvania/philadelphia/,https://barbershopatlas.com/stats/
+9,Dallas,TX,Texas,461,https://barbershopatlas.com/texas/dallas/,https://barbershopatlas.com/stats/
+10,Orlando,FL,Florida,459,https://barbershopatlas.com/florida/orlando/,https://barbershopatlas.com/stats/
+11,Tampa,FL,Florida,449,https://barbershopatlas.com/florida/tampa/,https://barbershopatlas.com/stats/
+12,Jacksonville,FL,Florida,410,https://barbershopatlas.com/florida/jacksonville/,https://barbershopatlas.com/stats/
+13,Atlanta,GA,Georgia,386,https://barbershopatlas.com/georgia/atlanta/,https://barbershopatlas.com/stats/
+14,San Diego,CA,California,368,https://barbershopatlas.com/california/san-diego/,https://barbershopatlas.com/stats/
+15,Las Vegas,NV,Nevada,347,https://barbershopatlas.com/nevada/las-vegas/,https://barbershopatlas.com/stats/
+16,Charlotte,NC,North Carolina,345,https://barbershopatlas.com/north-carolina/charlotte/,https://barbershopatlas.com/stats/
+17,Indianapolis,IN,Indiana,334,https://barbershopatlas.com/indiana/indianapolis/,https://barbershopatlas.com/stats/
+18,Brooklyn,NY,New York,330,https://barbershopatlas.com/new-york/brooklyn/,https://barbershopatlas.com/stats/
+19,Austin,TX,Texas,301,https://barbershopatlas.com/texas/austin/,https://barbershopatlas.com/stats/
+20,Baltimore,MD,Maryland,277,https://barbershopatlas.com/maryland/baltimore/,https://barbershopatlas.com/stats/
+21,Columbus,OH,Ohio,276,https://barbershopatlas.com/ohio/columbus/,https://barbershopatlas.com/stats/
+22,Memphis,TN,Tennessee,273,https://barbershopatlas.com/tennessee/memphis/,https://barbershopatlas.com/stats/
+23,Fort Worth,TX,Texas,259,https://barbershopatlas.com/texas/fort-worth/,https://barbershopatlas.com/stats/
+24,Detroit,MI,Michigan,254,https://barbershopatlas.com/michigan/detroit/,https://barbershopatlas.com/stats/
+25,Louisville,KY,Kentucky,242,https://barbershopatlas.com/kentucky/louisville/,https://barbershopatlas.com/stats/
+26,El Paso,TX,Texas,238,https://barbershopatlas.com/texas/el-paso/,https://barbershopatlas.com/stats/
+27,Tucson,AZ,Arizona,235,https://barbershopatlas.com/arizona/tucson/,https://barbershopatlas.com/stats/
+28,Nashville,TN,Tennessee,231,https://barbershopatlas.com/tennessee/nashville/,https://barbershopatlas.com/stats/
+29,Kansas City,MO,Missouri,222,https://barbershopatlas.com/missouri/kansas-city/,https://barbershopatlas.com/stats/
+30,Milwaukee,WI,Wisconsin,218,https://barbershopatlas.com/wisconsin/milwaukee/,https://barbershopatlas.com/stats/
+31,Albuquerque,NM,New Mexico,215,https://barbershopatlas.com/new-mexico/albuquerque/,https://barbershopatlas.com/stats/
+32,Colorado Springs,CO,Colorado,212,https://barbershopatlas.com/colorado/colorado-springs/,https://barbershopatlas.com/stats/
+33,Sacramento,CA,California,211,https://barbershopatlas.com/california/sacramento/,https://barbershopatlas.com/stats/
+34,Boston,MA,Massachusetts,204,https://barbershopatlas.com/massachusetts/boston/,https://barbershopatlas.com/stats/
+35,Denver,CO,Colorado,202,https://barbershopatlas.com/colorado/denver/,https://barbershopatlas.com/stats/
+36,Cleveland,OH,Ohio,197,https://barbershopatlas.com/ohio/cleveland/,https://barbershopatlas.com/stats/
+37,San Francisco,CA,California,197,https://barbershopatlas.com/california/san-francisco/,https://barbershopatlas.com/stats/
+38,Columbia,SC,South Carolina,196,https://barbershopatlas.com/south-carolina/columbia/,https://barbershopatlas.com/stats/
+39,Bronx,NY,New York,195,https://barbershopatlas.com/new-york/bronx/,https://barbershopatlas.com/stats/
+40,Rochester,NY,New York,188,https://barbershopatlas.com/new-york/rochester/,https://barbershopatlas.com/stats/
+41,Raleigh,NC,North Carolina,183,https://barbershopatlas.com/north-carolina/raleigh/,https://barbershopatlas.com/stats/
+42,Oklahoma City,OK,Oklahoma,180,https://barbershopatlas.com/oklahoma/oklahoma-city/,https://barbershopatlas.com/stats/
+43,Cincinnati,OH,Ohio,178,https://barbershopatlas.com/ohio/cincinnati/,https://barbershopatlas.com/stats/
+44,Baton Rouge,LA,Louisiana,176,https://barbershopatlas.com/louisiana/baton-rouge/,https://barbershopatlas.com/stats/
+45,Fresno,CA,California,169,https://barbershopatlas.com/california/fresno/,https://barbershopatlas.com/stats/
+46,Mesa,AZ,Arizona,165,https://barbershopatlas.com/arizona/mesa/,https://barbershopatlas.com/stats/
+47,San Jose,CA,California,164,https://barbershopatlas.com/california/san-jose/,https://barbershopatlas.com/stats/
+48,Buffalo,NY,New York,163,https://barbershopatlas.com/new-york/buffalo/,https://barbershopatlas.com/stats/
+49,Seattle,WA,Washington,162,https://barbershopatlas.com/washington/seattle/,https://barbershopatlas.com/stats/
+50,Portland,OR,Oregon,159,https://barbershopatlas.com/oregon/portland/,https://barbershopatlas.com/stats/
+51,Birmingham,AL,Alabama,158,https://barbershopatlas.com/alabama/birmingham/,https://barbershopatlas.com/stats/
+52,Hialeah,FL,Florida,156,https://barbershopatlas.com/florida/hialeah/,https://barbershopatlas.com/stats/
+53,Bakersfield,CA,California,154,https://barbershopatlas.com/california/bakersfield/,https://barbershopatlas.com/stats/
+54,New Orleans,LA,Louisiana,151,https://barbershopatlas.com/louisiana/new-orleans/,https://barbershopatlas.com/stats/
+55,Pittsburgh,PA,Pennsylvania,151,https://barbershopatlas.com/pennsylvania/pittsburgh/,https://barbershopatlas.com/stats/
+56,Fayetteville,NC,North Carolina,150,https://barbershopatlas.com/north-carolina/fayetteville/,https://barbershopatlas.com/stats/
+57,St Louis,MO,Missouri,149,https://barbershopatlas.com/missouri/st-louis/,https://barbershopatlas.com/stats/
+58,Tulsa,OK,Oklahoma,149,https://barbershopatlas.com/oklahoma/tulsa/,https://barbershopatlas.com/stats/
+59,Arlington,TX,Texas,147,https://barbershopatlas.com/texas/arlington/,https://barbershopatlas.com/stats/
+60,Kissimmee,FL,Florida,145,https://barbershopatlas.com/florida/kissimmee/,https://barbershopatlas.com/stats/
+61,Minneapolis,MN,Minnesota,144,https://barbershopatlas.com/minnesota/minneapolis/,https://barbershopatlas.com/stats/
+62,Washington,DC,District of Columbia,143,https://barbershopatlas.com/district-of-columbia/washington/,https://barbershopatlas.com/stats/
+63,Wichita,KS,Kansas,137,https://barbershopatlas.com/kansas/wichita/,https://barbershopatlas.com/stats/
+64,Greenville,SC,South Carolina,135,https://barbershopatlas.com/south-carolina/greenville/,https://barbershopatlas.com/stats/
+65,Greensboro,NC,North Carolina,134,https://barbershopatlas.com/north-carolina/greensboro/,https://barbershopatlas.com/stats/
+66,Glendale,AZ,Arizona,133,https://barbershopatlas.com/arizona/glendale/,https://barbershopatlas.com/stats/
+67,Knoxville,TN,Tennessee,131,https://barbershopatlas.com/tennessee/knoxville/,https://barbershopatlas.com/stats/
+68,Omaha,NE,Nebraska,130,https://barbershopatlas.com/nebraska/omaha/,https://barbershopatlas.com/stats/
+69,Mobile,AL,Alabama,127,https://barbershopatlas.com/alabama/mobile/,https://barbershopatlas.com/stats/
+70,Long Beach,CA,California,126,https://barbershopatlas.com/california/long-beach/,https://barbershopatlas.com/stats/
+71,Richmond,VA,Virginia,125,https://barbershopatlas.com/virginia/richmond/,https://barbershopatlas.com/stats/
+72,Virginia Beach,VA,Virginia,122,https://barbershopatlas.com/virginia/virginia-beach/,https://barbershopatlas.com/stats/
+73,Fort Lauderdale,FL,Florida,121,https://barbershopatlas.com/florida/fort-lauderdale/,https://barbershopatlas.com/stats/
+74,Marietta,GA,Georgia,119,https://barbershopatlas.com/georgia/marietta/,https://barbershopatlas.com/stats/
+75,Pensacola,FL,Florida,119,https://barbershopatlas.com/florida/pensacola/,https://barbershopatlas.com/stats/
+76,Katy,TX,Texas,118,https://barbershopatlas.com/texas/katy/,https://barbershopatlas.com/stats/
+77,Aurora,CO,Colorado,116,https://barbershopatlas.com/colorado/aurora/,https://barbershopatlas.com/stats/
+78,Corpus Christi,TX,Texas,116,https://barbershopatlas.com/texas/corpus-christi/,https://barbershopatlas.com/stats/
+79,Lubbock,TX,Texas,116,https://barbershopatlas.com/texas/lubbock/,https://barbershopatlas.com/stats/
+80,West Palm Beach,FL,Florida,114,https://barbershopatlas.com/florida/west-palm-beach/,https://barbershopatlas.com/stats/
+81,Oakland,CA,California,113,https://barbershopatlas.com/california/oakland/,https://barbershopatlas.com/stats/
+82,Sarasota,FL,Florida,113,https://barbershopatlas.com/florida/sarasota/,https://barbershopatlas.com/stats/
+83,St Petersburg,FL,Florida,113,https://barbershopatlas.com/florida/st-petersburg/,https://barbershopatlas.com/stats/
+84,Lakeland,FL,Florida,112,https://barbershopatlas.com/florida/lakeland/,https://barbershopatlas.com/stats/
+85,Tallahassee,FL,Florida,112,https://barbershopatlas.com/florida/tallahassee/,https://barbershopatlas.com/stats/
+86,Huntsville,AL,Alabama,110,https://barbershopatlas.com/alabama/huntsville/,https://barbershopatlas.com/stats/
+87,Fort Myers,FL,Florida,109,https://barbershopatlas.com/florida/fort-myers/,https://barbershopatlas.com/stats/
+88,Riverside,CA,California,107,https://barbershopatlas.com/california/riverside/,https://barbershopatlas.com/stats/
+89,Durham,NC,North Carolina,106,https://barbershopatlas.com/north-carolina/durham/,https://barbershopatlas.com/stats/
+90,Little Rock,AR,Arkansas,105,https://barbershopatlas.com/arkansas/little-rock/,https://barbershopatlas.com/stats/
+91,Killeen,TX,Texas,104,https://barbershopatlas.com/texas/killeen/,https://barbershopatlas.com/stats/
+92,Montgomery,AL,Alabama,102,https://barbershopatlas.com/alabama/montgomery/,https://barbershopatlas.com/stats/
+93,Ocala,FL,Florida,101,https://barbershopatlas.com/florida/ocala/,https://barbershopatlas.com/stats/
+94,Columbus,GA,Georgia,100,https://barbershopatlas.com/georgia/columbus/,https://barbershopatlas.com/stats/
+95,Irving,TX,Texas,100,https://barbershopatlas.com/texas/irving/,https://barbershopatlas.com/stats/
+96,Laredo,TX,Texas,100,https://barbershopatlas.com/texas/laredo/,https://barbershopatlas.com/stats/
+97,Shreveport,LA,Louisiana,100,https://barbershopatlas.com/louisiana/shreveport/,https://barbershopatlas.com/stats/
+98,Chandler,AZ,Arizona,99,https://barbershopatlas.com/arizona/chandler/,https://barbershopatlas.com/stats/
+99,Newark,NJ,New Jersey,99,https://barbershopatlas.com/new-jersey/newark/,https://barbershopatlas.com/stats/
+100,Plano,TX,Texas,99,https://barbershopatlas.com/texas/plano/,https://barbershopatlas.com/stats/
+101,Scottsdale,AZ,Arizona,98,https://barbershopatlas.com/arizona/scottsdale/,https://barbershopatlas.com/stats/
+102,Hartford,CT,Connecticut,97,https://barbershopatlas.com/connecticut/hartford/,https://barbershopatlas.com/stats/
+103,Hempstead,NY,New York,97,https://barbershopatlas.com/new-york/hempstead/,https://barbershopatlas.com/stats/
+104,Norfolk,VA,Virginia,95,https://barbershopatlas.com/virginia/norfolk/,https://barbershopatlas.com/stats/
+105,Salt Lake City,UT,Utah,95,https://barbershopatlas.com/utah/salt-lake-city/,https://barbershopatlas.com/stats/
+106,Worcester,MA,Massachusetts,94,https://barbershopatlas.com/massachusetts/worcester/,https://barbershopatlas.com/stats/
+107,Fort Wayne,IN,Indiana,93,https://barbershopatlas.com/indiana/fort-wayne/,https://barbershopatlas.com/stats/
+108,Tempe,AZ,Arizona,93,https://barbershopatlas.com/arizona/tempe/,https://barbershopatlas.com/stats/
+109,Toledo,OH,Ohio,93,https://barbershopatlas.com/ohio/toledo/,https://barbershopatlas.com/stats/
+110,Augusta,GA,Georgia,92,https://barbershopatlas.com/georgia/augusta/,https://barbershopatlas.com/stats/
+111,Lawrenceville,GA,Georgia,92,https://barbershopatlas.com/georgia/lawrenceville/,https://barbershopatlas.com/stats/
+112,McAllen,TX,Texas,92,https://barbershopatlas.com/texas/mcallen/,https://barbershopatlas.com/stats/
+113,Lafayette,LA,Louisiana,91,https://barbershopatlas.com/louisiana/lafayette/,https://barbershopatlas.com/stats/
+114,Winston-Salem,NC,North Carolina,91,https://barbershopatlas.com/north-carolina/winston-salem/,https://barbershopatlas.com/stats/
+115,Brownsville,TX,Texas,89,https://barbershopatlas.com/texas/brownsville/,https://barbershopatlas.com/stats/
+116,Lexington,KY,Kentucky,89,https://barbershopatlas.com/kentucky/lexington/,https://barbershopatlas.com/stats/
+117,Decatur,GA,Georgia,88,https://barbershopatlas.com/georgia/decatur/,https://barbershopatlas.com/stats/
+118,Jackson,MS,Mississippi,88,https://barbershopatlas.com/mississippi/jackson/,https://barbershopatlas.com/stats/
+119,Tacoma,WA,Washington,87,https://barbershopatlas.com/washington/tacoma/,https://barbershopatlas.com/stats/
+120,Chattanooga,TN,Tennessee,86,https://barbershopatlas.com/tennessee/chattanooga/,https://barbershopatlas.com/stats/
+121,Savannah,GA,Georgia,86,https://barbershopatlas.com/georgia/savannah/,https://barbershopatlas.com/stats/
+122,Newport News,VA,Virginia,83,https://barbershopatlas.com/virginia/newport-news/,https://barbershopatlas.com/stats/
+123,Dayton,OH,Ohio,82,https://barbershopatlas.com/ohio/dayton/,https://barbershopatlas.com/stats/
+124,Clarksville,TN,Tennessee,81,https://barbershopatlas.com/tennessee/clarksville/,https://barbershopatlas.com/stats/
+125,Anaheim,CA,California,80,https://barbershopatlas.com/california/anaheim/,https://barbershopatlas.com/stats/
+126,Bradenton,FL,Florida,80,https://barbershopatlas.com/florida/bradenton/,https://barbershopatlas.com/stats/
+127,Grand Rapids,MI,Michigan,80,https://barbershopatlas.com/michigan/grand-rapids/,https://barbershopatlas.com/stats/
+128,Springfield,MO,Missouri,80,https://barbershopatlas.com/missouri/springfield/,https://barbershopatlas.com/stats/
+129,Alexandria,VA,Virginia,79,https://barbershopatlas.com/virginia/alexandria/,https://barbershopatlas.com/stats/
+130,Garland,TX,Texas,79,https://barbershopatlas.com/texas/garland/,https://barbershopatlas.com/stats/
+131,Akron,OH,Ohio,78,https://barbershopatlas.com/ohio/akron/,https://barbershopatlas.com/stats/
+132,Allentown,PA,Pennsylvania,78,https://barbershopatlas.com/pennsylvania/allentown/,https://barbershopatlas.com/stats/
+133,Rockford,IL,Illinois,78,https://barbershopatlas.com/illinois/rockford/,https://barbershopatlas.com/stats/
+134,Frisco,TX,Texas,77,https://barbershopatlas.com/texas/frisco/,https://barbershopatlas.com/stats/
+135,Stockton,CA,California,76,https://barbershopatlas.com/california/stockton/,https://barbershopatlas.com/stats/
+136,Naples,FL,Florida,75,https://barbershopatlas.com/florida/naples/,https://barbershopatlas.com/stats/
+137,Fontana,CA,California,74,https://barbershopatlas.com/california/fontana/,https://barbershopatlas.com/stats/
+138,Providence,RI,Rhode Island,74,https://barbershopatlas.com/rhode-island/providence/,https://barbershopatlas.com/stats/
+139,Amarillo,TX,Texas,72,https://barbershopatlas.com/texas/amarillo/,https://barbershopatlas.com/stats/
+140,Grand Prairie,TX,Texas,72,https://barbershopatlas.com/texas/grand-prairie/,https://barbershopatlas.com/stats/
+141,Humble,TX,Texas,72,https://barbershopatlas.com/texas/humble/,https://barbershopatlas.com/stats/
+142,Pembroke Pines,FL,Florida,72,https://barbershopatlas.com/florida/pembroke-pines/,https://barbershopatlas.com/stats/
+143,Spring,TX,Texas,71,https://barbershopatlas.com/texas/spring/,https://barbershopatlas.com/stats/
+144,St Paul,MN,Minnesota,71,https://barbershopatlas.com/minnesota/st-paul/,https://barbershopatlas.com/stats/
+145,Trenton,NJ,New Jersey,71,https://barbershopatlas.com/new-jersey/trenton/,https://barbershopatlas.com/stats/
+146,Boise,ID,Idaho,70,https://barbershopatlas.com/idaho/boise/,https://barbershopatlas.com/stats/
+147,Gainesville,FL,Florida,70,https://barbershopatlas.com/florida/gainesville/,https://barbershopatlas.com/stats/
+148,San Bernardino,CA,California,70,https://barbershopatlas.com/california/san-bernardino/,https://barbershopatlas.com/stats/
+149,Wilmington,NC,North Carolina,70,https://barbershopatlas.com/north-carolina/wilmington/,https://barbershopatlas.com/stats/
+150,Boca Raton,FL,Florida,69,https://barbershopatlas.com/florida/boca-raton/,https://barbershopatlas.com/stats/
+151,Mesquite,TX,Texas,69,https://barbershopatlas.com/texas/mesquite/,https://barbershopatlas.com/stats/
+152,Vancouver,WA,Washington,69,https://barbershopatlas.com/washington/vancouver/,https://barbershopatlas.com/stats/
+153,Wilmington,DE,Delaware,69,https://barbershopatlas.com/delaware/wilmington/,https://barbershopatlas.com/stats/
+154,Chula Vista,CA,California,68,https://barbershopatlas.com/california/chula-vista/,https://barbershopatlas.com/stats/
+155,Mission,TX,Texas,68,https://barbershopatlas.com/texas/mission/,https://barbershopatlas.com/stats/
+156,Springfield,MA,Massachusetts,68,https://barbershopatlas.com/massachusetts/springfield/,https://barbershopatlas.com/stats/
+157,Modesto,CA,California,67,https://barbershopatlas.com/california/modesto/,https://barbershopatlas.com/stats/
+158,Paterson,NJ,New Jersey,67,https://barbershopatlas.com/new-jersey/paterson/,https://barbershopatlas.com/stats/
+159,Fredericksburg,VA,Virginia,66,https://barbershopatlas.com/virginia/fredericksburg/,https://barbershopatlas.com/stats/
+160,Jersey City,NJ,New Jersey,66,https://barbershopatlas.com/new-jersey/jersey-city/,https://barbershopatlas.com/stats/
+161,Reading,PA,Pennsylvania,66,https://barbershopatlas.com/pennsylvania/reading/,https://barbershopatlas.com/stats/
+162,Cape Coral,FL,Florida,65,https://barbershopatlas.com/florida/cape-coral/,https://barbershopatlas.com/stats/
+163,Des Moines,IA,Iowa,65,https://barbershopatlas.com/iowa/des-moines/,https://barbershopatlas.com/stats/
+164,Murfreesboro,TN,Tennessee,65,https://barbershopatlas.com/tennessee/murfreesboro/,https://barbershopatlas.com/stats/
+165,North Charleston,SC,South Carolina,65,https://barbershopatlas.com/south-carolina/north-charleston/,https://barbershopatlas.com/stats/
+166,Salem,OR,Oregon,65,https://barbershopatlas.com/oregon/salem/,https://barbershopatlas.com/stats/
+167,Spokane,WA,Washington,65,https://barbershopatlas.com/washington/spokane/,https://barbershopatlas.com/stats/
+168,Jacksonville,NC,North Carolina,64,https://barbershopatlas.com/north-carolina/jacksonville/,https://barbershopatlas.com/stats/
+169,Port St Lucie,FL,Florida,64,https://barbershopatlas.com/florida/port-st-lucie/,https://barbershopatlas.com/stats/
+170,Honolulu,HI,Hawaii,63,https://barbershopatlas.com/hawaii/honolulu/,https://barbershopatlas.com/stats/
+171,Madison,WI,Wisconsin,62,https://barbershopatlas.com/wisconsin/madison/,https://barbershopatlas.com/stats/
+172,Woodbridge,VA,Virginia,62,https://barbershopatlas.com/virginia/woodbridge/,https://barbershopatlas.com/stats/
+173,Oceanside,CA,California,61,https://barbershopatlas.com/california/oceanside/,https://barbershopatlas.com/stats/
+174,Inglewood,CA,California,60,https://barbershopatlas.com/california/inglewood/,https://barbershopatlas.com/stats/
+175,Round Rock,TX,Texas,60,https://barbershopatlas.com/texas/round-rock/,https://barbershopatlas.com/stats/
+176,Clearwater,FL,Florida,59,https://barbershopatlas.com/florida/clearwater/,https://barbershopatlas.com/stats/
+177,Gilbert,AZ,Arizona,59,https://barbershopatlas.com/arizona/gilbert/,https://barbershopatlas.com/stats/
+178,Jonesboro,GA,Georgia,59,https://barbershopatlas.com/georgia/jonesboro/,https://barbershopatlas.com/stats/
+179,Lincoln,NE,Nebraska,59,https://barbershopatlas.com/nebraska/lincoln/,https://barbershopatlas.com/stats/
+180,Tyler,TX,Texas,59,https://barbershopatlas.com/texas/tyler/,https://barbershopatlas.com/stats/
+181,Lancaster,PA,Pennsylvania,58,https://barbershopatlas.com/pennsylvania/lancaster/,https://barbershopatlas.com/stats/
+182,Pomona,CA,California,58,https://barbershopatlas.com/california/pomona/,https://barbershopatlas.com/stats/
+183,Silver Spring,MD,Maryland,58,https://barbershopatlas.com/maryland/silver-spring/,https://barbershopatlas.com/stats/
+184,Brandon,FL,Florida,57,https://barbershopatlas.com/florida/brandon/,https://barbershopatlas.com/stats/
+185,Bridgeport,CT,Connecticut,57,https://barbershopatlas.com/connecticut/bridgeport/,https://barbershopatlas.com/stats/
+186,Chesapeake,VA,Virginia,57,https://barbershopatlas.com/virginia/chesapeake/,https://barbershopatlas.com/stats/
+187,Lakewood,CO,Colorado,56,https://barbershopatlas.com/colorado/lakewood/,https://barbershopatlas.com/stats/
+188,Melbourne,FL,Florida,56,https://barbershopatlas.com/florida/melbourne/,https://barbershopatlas.com/stats/
+189,Odessa,TX,Texas,56,https://barbershopatlas.com/texas/odessa/,https://barbershopatlas.com/stats/
+190,Pearland,TX,Texas,56,https://barbershopatlas.com/texas/pearland/,https://barbershopatlas.com/stats/
+191,Yonkers,NY,New York,56,https://barbershopatlas.com/new-york/yonkers/,https://barbershopatlas.com/stats/
+192,Albany,NY,New York,55,https://barbershopatlas.com/new-york/albany/,https://barbershopatlas.com/stats/
+193,Hampton,VA,Virginia,55,https://barbershopatlas.com/virginia/hampton/,https://barbershopatlas.com/stats/
+194,Hollywood,FL,Florida,55,https://barbershopatlas.com/florida/hollywood/,https://barbershopatlas.com/stats/
+195,Macon,GA,Georgia,55,https://barbershopatlas.com/georgia/macon/,https://barbershopatlas.com/stats/
+196,North Little Rock,AR,Arkansas,55,https://barbershopatlas.com/arkansas/north-little-rock/,https://barbershopatlas.com/stats/
+197,Roanoke,VA,Virginia,55,https://barbershopatlas.com/virginia/roanoke/,https://barbershopatlas.com/stats/
+198,Whittier,CA,California,55,https://barbershopatlas.com/california/whittier/,https://barbershopatlas.com/stats/
+199,Lake Worth Beach,FL,Florida,54,https://barbershopatlas.com/florida/lake-worth-beach/,https://barbershopatlas.com/stats/
+200,Largo,FL,Florida,54,https://barbershopatlas.com/florida/largo/,https://barbershopatlas.com/stats/
+201,Rancho Cucamonga,CA,California,54,https://barbershopatlas.com/california/rancho-cucamonga/,https://barbershopatlas.com/stats/
+202,Richardson,TX,Texas,54,https://barbershopatlas.com/texas/richardson/,https://barbershopatlas.com/stats/
+203,Santa Ana,CA,California,54,https://barbershopatlas.com/california/santa-ana/,https://barbershopatlas.com/stats/
+204,Arlington,VA,Virginia,53,https://barbershopatlas.com/virginia/arlington/,https://barbershopatlas.com/stats/
+205,Aurora,IL,Illinois,53,https://barbershopatlas.com/illinois/aurora/,https://barbershopatlas.com/stats/
+206,Greenville,NC,North Carolina,53,https://barbershopatlas.com/north-carolina/greenville/,https://barbershopatlas.com/stats/
+207,Ontario,CA,California,53,https://barbershopatlas.com/california/ontario/,https://barbershopatlas.com/stats/
+208,South Gate,CA,California,53,https://barbershopatlas.com/california/south-gate/,https://barbershopatlas.com/stats/
+209,Waco,TX,Texas,53,https://barbershopatlas.com/texas/waco/,https://barbershopatlas.com/stats/
+210,Abilene,TX,Texas,52,https://barbershopatlas.com/texas/abilene/,https://barbershopatlas.com/stats/
+211,El Cajon,CA,California,52,https://barbershopatlas.com/california/el-cajon/,https://barbershopatlas.com/stats/
+212,Elizabeth,NJ,New Jersey,52,https://barbershopatlas.com/new-jersey/elizabeth/,https://barbershopatlas.com/stats/
+213,Lansing,MI,Michigan,52,https://barbershopatlas.com/michigan/lansing/,https://barbershopatlas.com/stats/
+214,Las Cruces,NM,New Mexico,52,https://barbershopatlas.com/new-mexico/las-cruces/,https://barbershopatlas.com/stats/
+215,Peoria,AZ,Arizona,52,https://barbershopatlas.com/arizona/peoria/,https://barbershopatlas.com/stats/
+216,Visalia,CA,California,52,https://barbershopatlas.com/california/visalia/,https://barbershopatlas.com/stats/
+217,Baytown,TX,Texas,51,https://barbershopatlas.com/texas/baytown/,https://barbershopatlas.com/stats/
+218,Charleston,SC,South Carolina,51,https://barbershopatlas.com/south-carolina/charleston/,https://barbershopatlas.com/stats/
+219,Hyattsville,MD,Maryland,51,https://barbershopatlas.com/maryland/hyattsville/,https://barbershopatlas.com/stats/
+220,Lake Charles,LA,Louisiana,51,https://barbershopatlas.com/louisiana/lake-charles/,https://barbershopatlas.com/stats/
+221,Midland,TX,Texas,51,https://barbershopatlas.com/texas/midland/,https://barbershopatlas.com/stats/
+222,Summerville,SC,South Carolina,51,https://barbershopatlas.com/south-carolina/summerville/,https://barbershopatlas.com/stats/
+223,Syracuse,NY,New York,51,https://barbershopatlas.com/new-york/syracuse/,https://barbershopatlas.com/stats/
+224,Pompano Beach,FL,Florida,50,https://barbershopatlas.com/florida/pompano-beach/,https://barbershopatlas.com/stats/
+225,Reno,NV,Nevada,50,https://barbershopatlas.com/nevada/reno/,https://barbershopatlas.com/stats/
+226,Staten Island,NY,New York,50,https://barbershopatlas.com/new-york/staten-island/,https://barbershopatlas.com/stats/
+227,Yuma,AZ,Arizona,50,https://barbershopatlas.com/arizona/yuma/,https://barbershopatlas.com/stats/
+228,Coral Springs,FL,Florida,49,https://barbershopatlas.com/florida/coral-springs/,https://barbershopatlas.com/stats/
+229,Evansville,IN,Indiana,49,https://barbershopatlas.com/indiana/evansville/,https://barbershopatlas.com/stats/
+230,Lancaster,CA,California,49,https://barbershopatlas.com/california/lancaster/,https://barbershopatlas.com/stats/
+231,Myrtle Beach,SC,South Carolina,49,https://barbershopatlas.com/south-carolina/myrtle-beach/,https://barbershopatlas.com/stats/
+232,National City,CA,California,49,https://barbershopatlas.com/california/national-city/,https://barbershopatlas.com/stats/
+233,Anchorage,AK,Alaska,48,https://barbershopatlas.com/alaska/anchorage/,https://barbershopatlas.com/stats/
+234,Dothan,AL,Alabama,48,https://barbershopatlas.com/alabama/dothan/,https://barbershopatlas.com/stats/
+235,Orange,CA,California,48,https://barbershopatlas.com/california/orange/,https://barbershopatlas.com/stats/
+236,Snellville,GA,Georgia,48,https://barbershopatlas.com/georgia/snellville/,https://barbershopatlas.com/stats/
+237,Albany,GA,Georgia,47,https://barbershopatlas.com/georgia/albany/,https://barbershopatlas.com/stats/
+238,Edinburg,TX,Texas,47,https://barbershopatlas.com/texas/edinburg/,https://barbershopatlas.com/stats/
+239,Eugene,OR,Oregon,47,https://barbershopatlas.com/oregon/eugene/,https://barbershopatlas.com/stats/
+240,Flint,MI,Michigan,47,https://barbershopatlas.com/michigan/flint/,https://barbershopatlas.com/stats/
+241,Fort Collins,CO,Colorado,47,https://barbershopatlas.com/colorado/fort-collins/,https://barbershopatlas.com/stats/
+242,Harrisburg,PA,Pennsylvania,47,https://barbershopatlas.com/pennsylvania/harrisburg/,https://barbershopatlas.com/stats/
+243,Kansas City,KS,Kansas,47,https://barbershopatlas.com/kansas/kansas-city/,https://barbershopatlas.com/stats/
+244,Lawrence,MA,Massachusetts,47,https://barbershopatlas.com/massachusetts/lawrence/,https://barbershopatlas.com/stats/
+245,McKinney,TX,Texas,47,https://barbershopatlas.com/texas/mckinney/,https://barbershopatlas.com/stats/
+246,Pasadena,CA,California,47,https://barbershopatlas.com/california/pasadena/,https://barbershopatlas.com/stats/
+247,Stamford,CT,Connecticut,47,https://barbershopatlas.com/connecticut/stamford/,https://barbershopatlas.com/stats/
+248,Duluth,GA,Georgia,46,https://barbershopatlas.com/georgia/duluth/,https://barbershopatlas.com/stats/
+249,Moreno Valley,CA,California,46,https://barbershopatlas.com/california/moreno-valley/,https://barbershopatlas.com/stats/
+250,New Haven,CT,Connecticut,46,https://barbershopatlas.com/connecticut/new-haven/,https://barbershopatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,4111,31290831,13.14,82.9,8.6,https://chickenwingsatlas.com/stats/
+CA,California,2961,39431263,7.51,82.8,7.5,https://chickenwingsatlas.com/stats/
+FL,Florida,2068,23372215,8.85,74.0,5.9,https://chickenwingsatlas.com/stats/
+GA,Georgia,2026,11180878,18.12,66.2,6.7,https://chickenwingsatlas.com/stats/
+NY,New York,1469,19867248,7.39,69.4,4.2,https://chickenwingsatlas.com/stats/
+IL,Illinois,1114,12710158,8.76,75.7,4.8,https://chickenwingsatlas.com/stats/
+TN,Tennessee,903,7227750,12.49,63.7,6.0,https://chickenwingsatlas.com/stats/
+AL,Alabama,870,5157699,16.87,71.4,6.4,https://chickenwingsatlas.com/stats/
+NC,North Carolina,843,11046024,7.63,66.7,7.0,https://chickenwingsatlas.com/stats/
+OH,Ohio,832,11883304,7.0,82.3,7.2,https://chickenwingsatlas.com/stats/
+LA,Louisiana,789,4597740,17.16,79.2,8.0,https://chickenwingsatlas.com/stats/
+VA,Virginia,731,8811195,8.3,73.9,8.9,https://chickenwingsatlas.com/stats/
+NJ,New Jersey,720,9500851,7.58,70.4,4.7,https://chickenwingsatlas.com/stats/
+MI,Michigan,717,10140459,7.07,83.3,5.0,https://chickenwingsatlas.com/stats/
+PA,Pennsylvania,683,13078751,5.22,74.5,6.0,https://chickenwingsatlas.com/stats/
+MD,Maryland,599,6263220,9.56,68.1,5.3,https://chickenwingsatlas.com/stats/
+SC,South Carolina,594,5478831,10.84,68.0,6.9,https://chickenwingsatlas.com/stats/
+MS,Mississippi,522,2943045,17.74,77.6,7.7,https://chickenwingsatlas.com/stats/
+AZ,Arizona,507,7582384,6.69,79.3,10.7,https://chickenwingsatlas.com/stats/
+AR,Arkansas,486,3088354,15.74,82.9,6.0,https://chickenwingsatlas.com/stats/
+IN,Indiana,485,6924275,7.0,81.4,6.0,https://chickenwingsatlas.com/stats/
+MO,Missouri,483,6245466,7.73,84.7,8.3,https://chickenwingsatlas.com/stats/
+OK,Oklahoma,446,4095393,10.89,80.0,5.8,https://chickenwingsatlas.com/stats/
+KY,Kentucky,411,4588372,8.96,78.8,5.6,https://chickenwingsatlas.com/stats/
+CO,Colorado,400,5957493,6.71,85.2,4.5,https://chickenwingsatlas.com/stats/
+WA,Washington,318,7958180,4.0,85.2,9.1,https://chickenwingsatlas.com/stats/
+MA,Massachusetts,313,7136171,4.39,75.7,10.9,https://chickenwingsatlas.com/stats/
+WI,Wisconsin,283,5960975,4.75,77.7,4.2,https://chickenwingsatlas.com/stats/
+OR,Oregon,264,4272371,6.18,84.5,9.8,https://chickenwingsatlas.com/stats/
+NV,Nevada,261,3267467,7.99,75.9,3.8,https://chickenwingsatlas.com/stats/
+CT,Connecticut,225,3675069,6.12,75.6,4.0,https://chickenwingsatlas.com/stats/
+KS,Kansas,224,2970606,7.54,87.5,9.4,https://chickenwingsatlas.com/stats/
+UT,Utah,208,3503613,5.94,80.3,7.7,https://chickenwingsatlas.com/stats/
+MN,Minnesota,192,5793151,3.31,82.3,5.7,https://chickenwingsatlas.com/stats/
+IA,Iowa,139,3241488,4.29,82.7,6.5,https://chickenwingsatlas.com/stats/
+NM,New Mexico,132,2130256,6.2,84.8,10.6,https://chickenwingsatlas.com/stats/
+NE,Nebraska,122,2005465,6.08,86.1,5.7,https://chickenwingsatlas.com/stats/
+ID,Idaho,97,2001619,4.85,86.6,5.2,https://chickenwingsatlas.com/stats/
+DE,Delaware,88,1051917,8.37,77.3,8.0,https://chickenwingsatlas.com/stats/
+DC,District of Columbia,84,702250,11.96,65.5,4.8,https://chickenwingsatlas.com/stats/
+NH,New Hampshire,69,1409032,4.9,84.1,5.8,https://chickenwingsatlas.com/stats/
+ME,Maine,60,1405012,4.27,88.3,6.7,https://chickenwingsatlas.com/stats/
+RI,Rhode Island,60,1112308,5.39,68.3,1.7,https://chickenwingsatlas.com/stats/
+HI,Hawaii,59,1446146,4.08,71.2,0.0,https://chickenwingsatlas.com/stats/
+WV,West Virginia,56,1769979,3.16,80.4,5.4,https://chickenwingsatlas.com/stats/
+WY,Wyoming,49,587618,8.34,89.8,6.1,https://chickenwingsatlas.com/stats/
+SD,South Dakota,46,924669,4.97,89.1,6.5,https://chickenwingsatlas.com/stats/
+MT,Montana,44,1137233,3.87,84.1,4.5,https://chickenwingsatlas.com/stats/
+ND,North Dakota,44,796568,5.52,90.9,6.8,https://chickenwingsatlas.com/stats/
+AK,Alaska,27,740133,3.65,55.6,0.0,https://chickenwingsatlas.com/stats/
+VT,Vermont,13,648493,2.0,69.2,0.0,https://chickenwingsatlas.com/stats/

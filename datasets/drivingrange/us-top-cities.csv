@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Naples,FL,Florida,112,https://drivingrangeatlas.com/florida/naples/,https://drivingrangeatlas.com/stats/
+2,Scottsdale,AZ,Arizona,112,https://drivingrangeatlas.com/arizona/scottsdale/,https://drivingrangeatlas.com/stats/
+3,Orlando,FL,Florida,99,https://drivingrangeatlas.com/florida/orlando/,https://drivingrangeatlas.com/stats/
+4,Myrtle Beach,SC,South Carolina,98,https://drivingrangeatlas.com/south-carolina/myrtle-beach/,https://drivingrangeatlas.com/stats/
+5,Las Vegas,NV,Nevada,97,https://drivingrangeatlas.com/nevada/las-vegas/,https://drivingrangeatlas.com/stats/
+6,Phoenix,AZ,Arizona,84,https://drivingrangeatlas.com/arizona/phoenix/,https://drivingrangeatlas.com/stats/
+7,Houston,TX,Texas,81,https://drivingrangeatlas.com/texas/houston/,https://drivingrangeatlas.com/stats/
+8,San Diego,CA,California,81,https://drivingrangeatlas.com/california/san-diego/,https://drivingrangeatlas.com/stats/
+9,Fort Myers,FL,Florida,80,https://drivingrangeatlas.com/florida/fort-myers/,https://drivingrangeatlas.com/stats/
+10,San Antonio,TX,Texas,78,https://drivingrangeatlas.com/texas/san-antonio/,https://drivingrangeatlas.com/stats/
+11,Jacksonville,FL,Florida,76,https://drivingrangeatlas.com/florida/jacksonville/,https://drivingrangeatlas.com/stats/
+12,Austin,TX,Texas,72,https://drivingrangeatlas.com/texas/austin/,https://drivingrangeatlas.com/stats/
+13,Mesa,AZ,Arizona,72,https://drivingrangeatlas.com/arizona/mesa/,https://drivingrangeatlas.com/stats/
+14,Sarasota,FL,Florida,71,https://drivingrangeatlas.com/florida/sarasota/,https://drivingrangeatlas.com/stats/
+15,The Villages,FL,Florida,67,https://drivingrangeatlas.com/florida/the-villages/,https://drivingrangeatlas.com/stats/
+16,Bradenton,FL,Florida,66,https://drivingrangeatlas.com/florida/bradenton/,https://drivingrangeatlas.com/stats/
+17,Chicago,IL,Illinois,66,https://drivingrangeatlas.com/illinois/chicago/,https://drivingrangeatlas.com/stats/
+18,Charlotte,NC,North Carolina,65,https://drivingrangeatlas.com/north-carolina/charlotte/,https://drivingrangeatlas.com/stats/
+19,New York,NY,New York,63,https://drivingrangeatlas.com/new-york/new-york/,https://drivingrangeatlas.com/stats/
+20,Dallas,TX,Texas,62,https://drivingrangeatlas.com/texas/dallas/,https://drivingrangeatlas.com/stats/
+21,Los Angeles,CA,California,62,https://drivingrangeatlas.com/california/los-angeles/,https://drivingrangeatlas.com/stats/
+22,Tucson,AZ,Arizona,59,https://drivingrangeatlas.com/arizona/tucson/,https://drivingrangeatlas.com/stats/
+23,Palm Desert,CA,California,56,https://drivingrangeatlas.com/california/palm-desert/,https://drivingrangeatlas.com/stats/
+24,Raleigh,NC,North Carolina,56,https://drivingrangeatlas.com/north-carolina/raleigh/,https://drivingrangeatlas.com/stats/
+25,Denver,CO,Colorado,55,https://drivingrangeatlas.com/colorado/denver/,https://drivingrangeatlas.com/stats/
+26,Miami,FL,Florida,55,https://drivingrangeatlas.com/florida/miami/,https://drivingrangeatlas.com/stats/
+27,Atlanta,GA,Georgia,52,https://drivingrangeatlas.com/georgia/atlanta/,https://drivingrangeatlas.com/stats/
+28,Indianapolis,IN,Indiana,52,https://drivingrangeatlas.com/indiana/indianapolis/,https://drivingrangeatlas.com/stats/
+29,Tampa,FL,Florida,48,https://drivingrangeatlas.com/florida/tampa/,https://drivingrangeatlas.com/stats/
+30,Ocala,FL,Florida,47,https://drivingrangeatlas.com/florida/ocala/,https://drivingrangeatlas.com/stats/
+31,Hilton Head Island,SC,South Carolina,46,https://drivingrangeatlas.com/south-carolina/hilton-head-island/,https://drivingrangeatlas.com/stats/
+32,Louisville,KY,Kentucky,46,https://drivingrangeatlas.com/kentucky/louisville/,https://drivingrangeatlas.com/stats/
+33,Henderson,NV,Nevada,45,https://drivingrangeatlas.com/nevada/henderson/,https://drivingrangeatlas.com/stats/
+34,Cincinnati,OH,Ohio,44,https://drivingrangeatlas.com/ohio/cincinnati/,https://drivingrangeatlas.com/stats/
+35,Fort Worth,TX,Texas,44,https://drivingrangeatlas.com/texas/fort-worth/,https://drivingrangeatlas.com/stats/
+36,Kissimmee,FL,Florida,43,https://drivingrangeatlas.com/florida/kissimmee/,https://drivingrangeatlas.com/stats/
+37,North Myrtle Beach,SC,South Carolina,41,https://drivingrangeatlas.com/south-carolina/north-myrtle-beach/,https://drivingrangeatlas.com/stats/
+38,Virginia Beach,VA,Virginia,41,https://drivingrangeatlas.com/virginia/virginia-beach/,https://drivingrangeatlas.com/stats/
+39,Boca Raton,FL,Florida,39,https://drivingrangeatlas.com/florida/boca-raton/,https://drivingrangeatlas.com/stats/
+40,Portland,OR,Oregon,38,https://drivingrangeatlas.com/oregon/portland/,https://drivingrangeatlas.com/stats/
+41,West Palm Beach,FL,Florida,38,https://drivingrangeatlas.com/florida/west-palm-beach/,https://drivingrangeatlas.com/stats/
+42,Omaha,NE,Nebraska,36,https://drivingrangeatlas.com/nebraska/omaha/,https://drivingrangeatlas.com/stats/
+43,Memphis,TN,Tennessee,35,https://drivingrangeatlas.com/tennessee/memphis/,https://drivingrangeatlas.com/stats/
+44,Honolulu,HI,Hawaii,34,https://drivingrangeatlas.com/hawaii/honolulu/,https://drivingrangeatlas.com/stats/
+45,Albuquerque,NM,New Mexico,33,https://drivingrangeatlas.com/new-mexico/albuquerque/,https://drivingrangeatlas.com/stats/
+46,Bluffton,SC,South Carolina,33,https://drivingrangeatlas.com/south-carolina/bluffton/,https://drivingrangeatlas.com/stats/
+47,Delray Beach,FL,Florida,33,https://drivingrangeatlas.com/florida/delray-beach/,https://drivingrangeatlas.com/stats/
+48,Greenville,SC,South Carolina,32,https://drivingrangeatlas.com/south-carolina/greenville/,https://drivingrangeatlas.com/stats/
+49,Irvine,CA,California,32,https://drivingrangeatlas.com/california/irvine/,https://drivingrangeatlas.com/stats/
+50,Reno,NV,Nevada,32,https://drivingrangeatlas.com/nevada/reno/,https://drivingrangeatlas.com/stats/
+51,San Jose,CA,California,32,https://drivingrangeatlas.com/california/san-jose/,https://drivingrangeatlas.com/stats/
+52,Jupiter,FL,Florida,31,https://drivingrangeatlas.com/florida/jupiter/,https://drivingrangeatlas.com/stats/
+53,Nashville,TN,Tennessee,31,https://drivingrangeatlas.com/tennessee/nashville/,https://drivingrangeatlas.com/stats/
+54,Oklahoma City,OK,Oklahoma,31,https://drivingrangeatlas.com/oklahoma/oklahoma-city/,https://drivingrangeatlas.com/stats/
+55,Augusta,GA,Georgia,30,https://drivingrangeatlas.com/georgia/augusta/,https://drivingrangeatlas.com/stats/
+56,Stuart,FL,Florida,30,https://drivingrangeatlas.com/florida/stuart/,https://drivingrangeatlas.com/stats/
+57,Charleston,SC,South Carolina,29,https://drivingrangeatlas.com/south-carolina/charleston/,https://drivingrangeatlas.com/stats/
+58,Columbia,SC,South Carolina,29,https://drivingrangeatlas.com/south-carolina/columbia/,https://drivingrangeatlas.com/stats/
+59,La Quinta,CA,California,29,https://drivingrangeatlas.com/california/la-quinta/,https://drivingrangeatlas.com/stats/
+60,Vero Beach,FL,Florida,29,https://drivingrangeatlas.com/florida/vero-beach/,https://drivingrangeatlas.com/stats/
+61,Wichita,KS,Kansas,29,https://drivingrangeatlas.com/kansas/wichita/,https://drivingrangeatlas.com/stats/
+62,Colorado Springs,CO,Colorado,28,https://drivingrangeatlas.com/colorado/colorado-springs/,https://drivingrangeatlas.com/stats/
+63,Columbus,OH,Ohio,28,https://drivingrangeatlas.com/ohio/columbus/,https://drivingrangeatlas.com/stats/
+64,Lady Lake,FL,Florida,28,https://drivingrangeatlas.com/florida/lady-lake/,https://drivingrangeatlas.com/stats/
+65,Pompano Beach,FL,Florida,28,https://drivingrangeatlas.com/florida/pompano-beach/,https://drivingrangeatlas.com/stats/
+66,San Francisco,CA,California,28,https://drivingrangeatlas.com/california/san-francisco/,https://drivingrangeatlas.com/stats/
+67,Venice,FL,Florida,28,https://drivingrangeatlas.com/florida/venice/,https://drivingrangeatlas.com/stats/
+68,Bonita Springs,FL,Florida,27,https://drivingrangeatlas.com/florida/bonita-springs/,https://drivingrangeatlas.com/stats/
+69,Lakeland,FL,Florida,27,https://drivingrangeatlas.com/florida/lakeland/,https://drivingrangeatlas.com/stats/
+70,Lincoln,NE,Nebraska,27,https://drivingrangeatlas.com/nebraska/lincoln/,https://drivingrangeatlas.com/stats/
+71,Panama City Beach,FL,Florida,27,https://drivingrangeatlas.com/florida/panama-city-beach/,https://drivingrangeatlas.com/stats/
+72,Philadelphia,PA,Pennsylvania,27,https://drivingrangeatlas.com/pennsylvania/philadelphia/,https://drivingrangeatlas.com/stats/
+73,Pittsburgh,PA,Pennsylvania,27,https://drivingrangeatlas.com/pennsylvania/pittsburgh/,https://drivingrangeatlas.com/stats/
+74,Port St Lucie,FL,Florida,27,https://drivingrangeatlas.com/florida/port-st-lucie/,https://drivingrangeatlas.com/stats/
+75,Sacramento,CA,California,27,https://drivingrangeatlas.com/california/sacramento/,https://drivingrangeatlas.com/stats/
+76,Birmingham,AL,Alabama,26,https://drivingrangeatlas.com/alabama/birmingham/,https://drivingrangeatlas.com/stats/
+77,Chattanooga,TN,Tennessee,26,https://drivingrangeatlas.com/tennessee/chattanooga/,https://drivingrangeatlas.com/stats/
+78,Mt Pleasant,SC,South Carolina,26,https://drivingrangeatlas.com/south-carolina/mt-pleasant/,https://drivingrangeatlas.com/stats/
+79,Pinehurst,NC,North Carolina,26,https://drivingrangeatlas.com/north-carolina/pinehurst/,https://drivingrangeatlas.com/stats/
+80,Savannah,GA,Georgia,26,https://drivingrangeatlas.com/georgia/savannah/,https://drivingrangeatlas.com/stats/
+81,Baton Rouge,LA,Louisiana,25,https://drivingrangeatlas.com/louisiana/baton-rouge/,https://drivingrangeatlas.com/stats/
+82,Carlsbad,CA,California,25,https://drivingrangeatlas.com/california/carlsbad/,https://drivingrangeatlas.com/stats/
+83,Chandler,AZ,Arizona,25,https://drivingrangeatlas.com/arizona/chandler/,https://drivingrangeatlas.com/stats/
+84,Fort Wayne,IN,Indiana,25,https://drivingrangeatlas.com/indiana/fort-wayne/,https://drivingrangeatlas.com/stats/
+85,Lexington,KY,Kentucky,25,https://drivingrangeatlas.com/kentucky/lexington/,https://drivingrangeatlas.com/stats/
+86,Irving,TX,Texas,24,https://drivingrangeatlas.com/texas/irving/,https://drivingrangeatlas.com/stats/
+87,Kansas City,MO,Missouri,24,https://drivingrangeatlas.com/missouri/kansas-city/,https://drivingrangeatlas.com/stats/
+88,Knoxville,TN,Tennessee,24,https://drivingrangeatlas.com/tennessee/knoxville/,https://drivingrangeatlas.com/stats/
+89,Melbourne,FL,Florida,24,https://drivingrangeatlas.com/florida/melbourne/,https://drivingrangeatlas.com/stats/
+90,Murrells Inlet,SC,South Carolina,24,https://drivingrangeatlas.com/south-carolina/murrells-inlet/,https://drivingrangeatlas.com/stats/
+91,Peachtree City,GA,Georgia,24,https://drivingrangeatlas.com/georgia/peachtree-city/,https://drivingrangeatlas.com/stats/
+92,Pensacola,FL,Florida,24,https://drivingrangeatlas.com/florida/pensacola/,https://drivingrangeatlas.com/stats/
+93,Springfield,MO,Missouri,24,https://drivingrangeatlas.com/missouri/springfield/,https://drivingrangeatlas.com/stats/
+94,St Augustine,FL,Florida,24,https://drivingrangeatlas.com/florida/st-augustine/,https://drivingrangeatlas.com/stats/
+95,Tulsa,OK,Oklahoma,24,https://drivingrangeatlas.com/oklahoma/tulsa/,https://drivingrangeatlas.com/stats/
+96,Wildwood,FL,Florida,24,https://drivingrangeatlas.com/florida/wildwood/,https://drivingrangeatlas.com/stats/
+97,Clearwater,FL,Florida,23,https://drivingrangeatlas.com/florida/clearwater/,https://drivingrangeatlas.com/stats/
+98,Escondido,CA,California,23,https://drivingrangeatlas.com/california/escondido/,https://drivingrangeatlas.com/stats/
+99,Fort Collins,CO,Colorado,23,https://drivingrangeatlas.com/colorado/fort-collins/,https://drivingrangeatlas.com/stats/
+100,Fresno,CA,California,23,https://drivingrangeatlas.com/california/fresno/,https://drivingrangeatlas.com/stats/
+101,Frisco,TX,Texas,23,https://drivingrangeatlas.com/texas/frisco/,https://drivingrangeatlas.com/stats/
+102,Indio,CA,California,23,https://drivingrangeatlas.com/california/indio/,https://drivingrangeatlas.com/stats/
+103,Madison,WI,Wisconsin,23,https://drivingrangeatlas.com/wisconsin/madison/,https://drivingrangeatlas.com/stats/
+104,Santa Rosa Beach,FL,Florida,23,https://drivingrangeatlas.com/florida/santa-rosa-beach/,https://drivingrangeatlas.com/stats/
+105,Spring,TX,Texas,23,https://drivingrangeatlas.com/texas/spring/,https://drivingrangeatlas.com/stats/
+106,Wilmington,NC,North Carolina,23,https://drivingrangeatlas.com/north-carolina/wilmington/,https://drivingrangeatlas.com/stats/
+107,Winter Garden,FL,Florida,23,https://drivingrangeatlas.com/florida/winter-garden/,https://drivingrangeatlas.com/stats/
+108,Brooksville,FL,Florida,22,https://drivingrangeatlas.com/florida/brooksville/,https://drivingrangeatlas.com/stats/
+109,Destin,FL,Florida,22,https://drivingrangeatlas.com/florida/destin/,https://drivingrangeatlas.com/stats/
+110,Katy,TX,Texas,22,https://drivingrangeatlas.com/texas/katy/,https://drivingrangeatlas.com/stats/
+111,Littleton,CO,Colorado,22,https://drivingrangeatlas.com/colorado/littleton/,https://drivingrangeatlas.com/stats/
+112,Minneapolis,MN,Minnesota,22,https://drivingrangeatlas.com/minnesota/minneapolis/,https://drivingrangeatlas.com/stats/
+113,Palm Beach Gardens,FL,Florida,22,https://drivingrangeatlas.com/florida/palm-beach-gardens/,https://drivingrangeatlas.com/stats/
+114,Ponte Vedra Beach,FL,Florida,22,https://drivingrangeatlas.com/florida/ponte-vedra-beach/,https://drivingrangeatlas.com/stats/
+115,Salt Lake City,UT,Utah,22,https://drivingrangeatlas.com/utah/salt-lake-city/,https://drivingrangeatlas.com/stats/
+116,St George,UT,Utah,22,https://drivingrangeatlas.com/utah/st-george/,https://drivingrangeatlas.com/stats/
+117,Williamsburg,VA,Virginia,22,https://drivingrangeatlas.com/virginia/williamsburg/,https://drivingrangeatlas.com/stats/
+118,Estero,FL,Florida,21,https://drivingrangeatlas.com/florida/estero/,https://drivingrangeatlas.com/stats/
+119,Gilbert,AZ,Arizona,21,https://drivingrangeatlas.com/arizona/gilbert/,https://drivingrangeatlas.com/stats/
+120,Greensboro,NC,North Carolina,21,https://drivingrangeatlas.com/north-carolina/greensboro/,https://drivingrangeatlas.com/stats/
+121,Richmond,VA,Virginia,21,https://drivingrangeatlas.com/virginia/richmond/,https://drivingrangeatlas.com/stats/
+122,Rochester,NY,New York,21,https://drivingrangeatlas.com/new-york/rochester/,https://drivingrangeatlas.com/stats/
+123,Seattle,WA,Washington,21,https://drivingrangeatlas.com/washington/seattle/,https://drivingrangeatlas.com/stats/
+124,St Louis,MO,Missouri,21,https://drivingrangeatlas.com/missouri/st-louis/,https://drivingrangeatlas.com/stats/
+125,Tempe,AZ,Arizona,21,https://drivingrangeatlas.com/arizona/tempe/,https://drivingrangeatlas.com/stats/
+126,Alpharetta,GA,Georgia,20,https://drivingrangeatlas.com/georgia/alpharetta/,https://drivingrangeatlas.com/stats/
+127,Ann Arbor,MI,Michigan,20,https://drivingrangeatlas.com/michigan/ann-arbor/,https://drivingrangeatlas.com/stats/
+128,Bend,OR,Oregon,20,https://drivingrangeatlas.com/oregon/bend/,https://drivingrangeatlas.com/stats/
+129,Boise,ID,Idaho,20,https://drivingrangeatlas.com/idaho/boise/,https://drivingrangeatlas.com/stats/
+130,Branson,MO,Missouri,20,https://drivingrangeatlas.com/missouri/branson/,https://drivingrangeatlas.com/stats/
+131,Buffalo,NY,New York,20,https://drivingrangeatlas.com/new-york/buffalo/,https://drivingrangeatlas.com/stats/
+132,Daytona Beach,FL,Florida,20,https://drivingrangeatlas.com/florida/daytona-beach/,https://drivingrangeatlas.com/stats/
+133,Fort Lauderdale,FL,Florida,20,https://drivingrangeatlas.com/florida/fort-lauderdale/,https://drivingrangeatlas.com/stats/
+134,Franklin,TN,Tennessee,20,https://drivingrangeatlas.com/tennessee/franklin/,https://drivingrangeatlas.com/stats/
+135,Largo,FL,Florida,20,https://drivingrangeatlas.com/florida/largo/,https://drivingrangeatlas.com/stats/
+136,Miramar Beach,FL,Florida,20,https://drivingrangeatlas.com/florida/miramar-beach/,https://drivingrangeatlas.com/stats/
+137,Ormond Beach,FL,Florida,20,https://drivingrangeatlas.com/florida/ormond-beach/,https://drivingrangeatlas.com/stats/
+138,Sebring,FL,Florida,20,https://drivingrangeatlas.com/florida/sebring/,https://drivingrangeatlas.com/stats/
+139,St Petersburg,FL,Florida,20,https://drivingrangeatlas.com/florida/st-petersburg/,https://drivingrangeatlas.com/stats/
+140,Winston-Salem,NC,North Carolina,20,https://drivingrangeatlas.com/north-carolina/winston-salem/,https://drivingrangeatlas.com/stats/
+141,Aurora,CO,Colorado,19,https://drivingrangeatlas.com/colorado/aurora/,https://drivingrangeatlas.com/stats/
+142,Brookfield,WI,Wisconsin,19,https://drivingrangeatlas.com/wisconsin/brookfield/,https://drivingrangeatlas.com/stats/
+143,Duluth,GA,Georgia,19,https://drivingrangeatlas.com/georgia/duluth/,https://drivingrangeatlas.com/stats/
+144,Galveston,TX,Texas,19,https://drivingrangeatlas.com/texas/galveston/,https://drivingrangeatlas.com/stats/
+145,Huntsville,AL,Alabama,19,https://drivingrangeatlas.com/alabama/huntsville/,https://drivingrangeatlas.com/stats/
+146,Sun City West,AZ,Arizona,19,https://drivingrangeatlas.com/arizona/sun-city-west/,https://drivingrangeatlas.com/stats/
+147,Toledo,OH,Ohio,19,https://drivingrangeatlas.com/ohio/toledo/,https://drivingrangeatlas.com/stats/
+148,Baltimore,MD,Maryland,18,https://drivingrangeatlas.com/maryland/baltimore/,https://drivingrangeatlas.com/stats/
+149,Fernandina Beach,FL,Florida,18,https://drivingrangeatlas.com/florida/fernandina-beach/,https://drivingrangeatlas.com/stats/
+150,Ocean City,MD,Maryland,18,https://drivingrangeatlas.com/maryland/ocean-city/,https://drivingrangeatlas.com/stats/
+151,Pawleys Island,SC,South Carolina,18,https://drivingrangeatlas.com/south-carolina/pawleys-island/,https://drivingrangeatlas.com/stats/
+152,Punta Gorda,FL,Florida,18,https://drivingrangeatlas.com/florida/punta-gorda/,https://drivingrangeatlas.com/stats/
+153,Sioux Falls,SD,South Dakota,18,https://drivingrangeatlas.com/south-dakota/sioux-falls/,https://drivingrangeatlas.com/stats/
+154,Washington,DC,District of Columbia,18,https://drivingrangeatlas.com/district-of-columbia/washington/,https://drivingrangeatlas.com/stats/
+155,Arlington,TX,Texas,17,https://drivingrangeatlas.com/texas/arlington/,https://drivingrangeatlas.com/stats/
+156,Boston,MA,Massachusetts,17,https://drivingrangeatlas.com/massachusetts/boston/,https://drivingrangeatlas.com/stats/
+157,Carmel,IN,Indiana,17,https://drivingrangeatlas.com/indiana/carmel/,https://drivingrangeatlas.com/stats/
+158,Centennial,CO,Colorado,17,https://drivingrangeatlas.com/colorado/centennial/,https://drivingrangeatlas.com/stats/
+159,Columbus,GA,Georgia,17,https://drivingrangeatlas.com/georgia/columbus/,https://drivingrangeatlas.com/stats/
+160,Durham,NC,North Carolina,17,https://drivingrangeatlas.com/north-carolina/durham/,https://drivingrangeatlas.com/stats/
+161,Erie,PA,Pennsylvania,17,https://drivingrangeatlas.com/pennsylvania/erie/,https://drivingrangeatlas.com/stats/
+162,Grand Rapids,MI,Michigan,17,https://drivingrangeatlas.com/michigan/grand-rapids/,https://drivingrangeatlas.com/stats/
+163,Lancaster,PA,Pennsylvania,17,https://drivingrangeatlas.com/pennsylvania/lancaster/,https://drivingrangeatlas.com/stats/
+164,Mooresville,NC,North Carolina,17,https://drivingrangeatlas.com/north-carolina/mooresville/,https://drivingrangeatlas.com/stats/
+165,Nicholasville,KY,Kentucky,17,https://drivingrangeatlas.com/kentucky/nicholasville/,https://drivingrangeatlas.com/stats/
+166,Ocean Isle Beach,NC,North Carolina,17,https://drivingrangeatlas.com/north-carolina/ocean-isle-beach/,https://drivingrangeatlas.com/stats/
+167,Pembroke Pines,FL,Florida,17,https://drivingrangeatlas.com/florida/pembroke-pines/,https://drivingrangeatlas.com/stats/
+168,Plano,TX,Texas,17,https://drivingrangeatlas.com/texas/plano/,https://drivingrangeatlas.com/stats/
+169,Spokane,WA,Washington,17,https://drivingrangeatlas.com/washington/spokane/,https://drivingrangeatlas.com/stats/
+170,St Simons Island,GA,Georgia,17,https://drivingrangeatlas.com/georgia/st-simons-island/,https://drivingrangeatlas.com/stats/
+171,Summerfield,FL,Florida,17,https://drivingrangeatlas.com/florida/summerfield/,https://drivingrangeatlas.com/stats/
+172,Abilene,TX,Texas,16,https://drivingrangeatlas.com/texas/abilene/,https://drivingrangeatlas.com/stats/
+173,Akron,OH,Ohio,16,https://drivingrangeatlas.com/ohio/akron/,https://drivingrangeatlas.com/stats/
+174,Amarillo,TX,Texas,16,https://drivingrangeatlas.com/texas/amarillo/,https://drivingrangeatlas.com/stats/
+175,Boynton Beach,FL,Florida,16,https://drivingrangeatlas.com/florida/boynton-beach/,https://drivingrangeatlas.com/stats/
+176,Corpus Christi,TX,Texas,16,https://drivingrangeatlas.com/texas/corpus-christi/,https://drivingrangeatlas.com/stats/
+177,Costa Mesa,CA,California,16,https://drivingrangeatlas.com/california/costa-mesa/,https://drivingrangeatlas.com/stats/
+178,Des Moines,IA,Iowa,16,https://drivingrangeatlas.com/iowa/des-moines/,https://drivingrangeatlas.com/stats/
+179,Dublin,OH,Ohio,16,https://drivingrangeatlas.com/ohio/dublin/,https://drivingrangeatlas.com/stats/
+180,Fort Pierce,FL,Florida,16,https://drivingrangeatlas.com/florida/fort-pierce/,https://drivingrangeatlas.com/stats/
+181,Fredericksburg,VA,Virginia,16,https://drivingrangeatlas.com/virginia/fredericksburg/,https://drivingrangeatlas.com/stats/
+182,Glendale,AZ,Arizona,16,https://drivingrangeatlas.com/arizona/glendale/,https://drivingrangeatlas.com/stats/
+183,Greensboro,GA,Georgia,16,https://drivingrangeatlas.com/georgia/greensboro/,https://drivingrangeatlas.com/stats/
+184,Jackson,MI,Michigan,16,https://drivingrangeatlas.com/michigan/jackson/,https://drivingrangeatlas.com/stats/
+185,Kihei,HI,Hawaii,16,https://drivingrangeatlas.com/hawaii/kihei/,https://drivingrangeatlas.com/stats/
+186,Kingsport,TN,Tennessee,16,https://drivingrangeatlas.com/tennessee/kingsport/,https://drivingrangeatlas.com/stats/
+187,Long Beach,CA,California,16,https://drivingrangeatlas.com/california/long-beach/,https://drivingrangeatlas.com/stats/
+188,Longview,TX,Texas,16,https://drivingrangeatlas.com/texas/longview/,https://drivingrangeatlas.com/stats/
+189,McKinney,TX,Texas,16,https://drivingrangeatlas.com/texas/mckinney/,https://drivingrangeatlas.com/stats/
+190,Mesquite,NV,Nevada,16,https://drivingrangeatlas.com/nevada/mesquite/,https://drivingrangeatlas.com/stats/
+191,Palm City,FL,Florida,16,https://drivingrangeatlas.com/florida/palm-city/,https://drivingrangeatlas.com/stats/
+192,Port Aransas,TX,Texas,16,https://drivingrangeatlas.com/texas/port-aransas/,https://drivingrangeatlas.com/stats/
+193,Rochester,MN,Minnesota,16,https://drivingrangeatlas.com/minnesota/rochester/,https://drivingrangeatlas.com/stats/
+194,Surprise,AZ,Arizona,16,https://drivingrangeatlas.com/arizona/surprise/,https://drivingrangeatlas.com/stats/
+195,Temecula,CA,California,16,https://drivingrangeatlas.com/california/temecula/,https://drivingrangeatlas.com/stats/
+196,Vancouver,WA,Washington,16,https://drivingrangeatlas.com/washington/vancouver/,https://drivingrangeatlas.com/stats/
+197,Westminster,CO,Colorado,16,https://drivingrangeatlas.com/colorado/westminster/,https://drivingrangeatlas.com/stats/
+198,Bellevue,WA,Washington,15,https://drivingrangeatlas.com/washington/bellevue/,https://drivingrangeatlas.com/stats/
+199,Cape Coral,FL,Florida,15,https://drivingrangeatlas.com/florida/cape-coral/,https://drivingrangeatlas.com/stats/
+200,Clermont,FL,Florida,15,https://drivingrangeatlas.com/florida/clermont/,https://drivingrangeatlas.com/stats/
+201,Conroe,TX,Texas,15,https://drivingrangeatlas.com/texas/conroe/,https://drivingrangeatlas.com/stats/
+202,Dayton,OH,Ohio,15,https://drivingrangeatlas.com/ohio/dayton/,https://drivingrangeatlas.com/stats/
+203,El Paso,TX,Texas,15,https://drivingrangeatlas.com/texas/el-paso/,https://drivingrangeatlas.com/stats/
+204,Evansville,IN,Indiana,15,https://drivingrangeatlas.com/indiana/evansville/,https://drivingrangeatlas.com/stats/
+205,Goodyear,AZ,Arizona,15,https://drivingrangeatlas.com/arizona/goodyear/,https://drivingrangeatlas.com/stats/
+206,Humble,TX,Texas,15,https://drivingrangeatlas.com/texas/humble/,https://drivingrangeatlas.com/stats/
+207,Kalamazoo,MI,Michigan,15,https://drivingrangeatlas.com/michigan/kalamazoo/,https://drivingrangeatlas.com/stats/
+208,Milwaukee,WI,Wisconsin,15,https://drivingrangeatlas.com/wisconsin/milwaukee/,https://drivingrangeatlas.com/stats/
+209,Montgomery,AL,Alabama,15,https://drivingrangeatlas.com/alabama/montgomery/,https://drivingrangeatlas.com/stats/
+210,Murfreesboro,TN,Tennessee,15,https://drivingrangeatlas.com/tennessee/murfreesboro/,https://drivingrangeatlas.com/stats/
+211,Noblesville,IN,Indiana,15,https://drivingrangeatlas.com/indiana/noblesville/,https://drivingrangeatlas.com/stats/
+212,Palm Coast,FL,Florida,15,https://drivingrangeatlas.com/florida/palm-coast/,https://drivingrangeatlas.com/stats/
+213,Palm Harbor,FL,Florida,15,https://drivingrangeatlas.com/florida/palm-harbor/,https://drivingrangeatlas.com/stats/
+214,Rockford,IL,Illinois,15,https://drivingrangeatlas.com/illinois/rockford/,https://drivingrangeatlas.com/stats/
+215,Saint Louis,MO,Missouri,15,https://drivingrangeatlas.com/missouri/saint-louis/,https://drivingrangeatlas.com/stats/
+216,Springfield,IL,Illinois,15,https://drivingrangeatlas.com/illinois/springfield/,https://drivingrangeatlas.com/stats/
+217,Tacoma,WA,Washington,15,https://drivingrangeatlas.com/washington/tacoma/,https://drivingrangeatlas.com/stats/
+218,Traverse City,MI,Michigan,15,https://drivingrangeatlas.com/michigan/traverse-city/,https://drivingrangeatlas.com/stats/
+219,Walnut Creek,CA,California,15,https://drivingrangeatlas.com/california/walnut-creek/,https://drivingrangeatlas.com/stats/
+220,Wilmington,DE,Delaware,15,https://drivingrangeatlas.com/delaware/wilmington/,https://drivingrangeatlas.com/stats/
+221,Winter Haven,FL,Florida,15,https://drivingrangeatlas.com/florida/winter-haven/,https://drivingrangeatlas.com/stats/
+222,Yuma,AZ,Arizona,15,https://drivingrangeatlas.com/arizona/yuma/,https://drivingrangeatlas.com/stats/
+223,Bakersfield,CA,California,14,https://drivingrangeatlas.com/california/bakersfield/,https://drivingrangeatlas.com/stats/
+224,Butler,PA,Pennsylvania,14,https://drivingrangeatlas.com/pennsylvania/butler/,https://drivingrangeatlas.com/stats/
+225,Carrollton,TX,Texas,14,https://drivingrangeatlas.com/texas/carrollton/,https://drivingrangeatlas.com/stats/
+226,Davenport,FL,Florida,14,https://drivingrangeatlas.com/florida/davenport/,https://drivingrangeatlas.com/stats/
+227,Edmond,OK,Oklahoma,14,https://drivingrangeatlas.com/oklahoma/edmond/,https://drivingrangeatlas.com/stats/
+228,Eugene,OR,Oregon,14,https://drivingrangeatlas.com/oregon/eugene/,https://drivingrangeatlas.com/stats/
+229,Fort Mill,SC,South Carolina,14,https://drivingrangeatlas.com/south-carolina/fort-mill/,https://drivingrangeatlas.com/stats/
+230,Gainesville,FL,Florida,14,https://drivingrangeatlas.com/florida/gainesville/,https://drivingrangeatlas.com/stats/
+231,Granbury,TX,Texas,14,https://drivingrangeatlas.com/texas/granbury/,https://drivingrangeatlas.com/stats/
+232,Hempstead,NY,New York,14,https://drivingrangeatlas.com/new-york/hempstead/,https://drivingrangeatlas.com/stats/
+233,Hendersonville,NC,North Carolina,14,https://drivingrangeatlas.com/north-carolina/hendersonville/,https://drivingrangeatlas.com/stats/
+234,Holland,MI,Michigan,14,https://drivingrangeatlas.com/michigan/holland/,https://drivingrangeatlas.com/stats/
+235,Lafayette,LA,Louisiana,14,https://drivingrangeatlas.com/louisiana/lafayette/,https://drivingrangeatlas.com/stats/
+236,Lubbock,TX,Texas,14,https://drivingrangeatlas.com/texas/lubbock/,https://drivingrangeatlas.com/stats/
+237,Marietta,GA,Georgia,14,https://drivingrangeatlas.com/georgia/marietta/,https://drivingrangeatlas.com/stats/
+238,Medina,OH,Ohio,14,https://drivingrangeatlas.com/ohio/medina/,https://drivingrangeatlas.com/stats/
+239,Midlothian,VA,Virginia,14,https://drivingrangeatlas.com/virginia/midlothian/,https://drivingrangeatlas.com/stats/
+240,Mobile,AL,Alabama,14,https://drivingrangeatlas.com/alabama/mobile/,https://drivingrangeatlas.com/stats/
+241,Newport Beach,CA,California,14,https://drivingrangeatlas.com/california/newport-beach/,https://drivingrangeatlas.com/stats/
+242,Rancho Mirage,CA,California,14,https://drivingrangeatlas.com/california/rancho-mirage/,https://drivingrangeatlas.com/stats/
+243,Riverhead,NY,New York,14,https://drivingrangeatlas.com/new-york/riverhead/,https://drivingrangeatlas.com/stats/
+244,Riverside,CA,California,14,https://drivingrangeatlas.com/california/riverside/,https://drivingrangeatlas.com/stats/
+245,Southern Pines,NC,North Carolina,14,https://drivingrangeatlas.com/north-carolina/southern-pines/,https://drivingrangeatlas.com/stats/
+246,Sun City,AZ,Arizona,14,https://drivingrangeatlas.com/arizona/sun-city/,https://drivingrangeatlas.com/stats/
+247,Surfside Beach,SC,South Carolina,14,https://drivingrangeatlas.com/south-carolina/surfside-beach/,https://drivingrangeatlas.com/stats/
+248,Tallahassee,FL,Florida,14,https://drivingrangeatlas.com/florida/tallahassee/,https://drivingrangeatlas.com/stats/
+249,White Plains,NY,New York,14,https://drivingrangeatlas.com/new-york/white-plains/,https://drivingrangeatlas.com/stats/
+250,Beaumont,TX,Texas,13,https://drivingrangeatlas.com/texas/beaumont/,https://drivingrangeatlas.com/stats/

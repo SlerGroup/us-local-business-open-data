@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,780,https://furniturestoreatlas.com/new-york/new-york/,https://furniturestoreatlas.com/stats/
+2,Houston,TX,Texas,777,https://furniturestoreatlas.com/texas/houston/,https://furniturestoreatlas.com/stats/
+3,Los Angeles,CA,California,528,https://furniturestoreatlas.com/california/los-angeles/,https://furniturestoreatlas.com/stats/
+4,Chicago,IL,Illinois,493,https://furniturestoreatlas.com/illinois/chicago/,https://furniturestoreatlas.com/stats/
+5,Miami,FL,Florida,399,https://furniturestoreatlas.com/florida/miami/,https://furniturestoreatlas.com/stats/
+6,Dallas,TX,Texas,373,https://furniturestoreatlas.com/texas/dallas/,https://furniturestoreatlas.com/stats/
+7,Brooklyn,NY,New York,330,https://furniturestoreatlas.com/new-york/brooklyn/,https://furniturestoreatlas.com/stats/
+8,Las Vegas,NV,Nevada,258,https://furniturestoreatlas.com/nevada/las-vegas/,https://furniturestoreatlas.com/stats/
+9,Atlanta,GA,Georgia,257,https://furniturestoreatlas.com/georgia/atlanta/,https://furniturestoreatlas.com/stats/
+10,High Point,NC,North Carolina,248,https://furniturestoreatlas.com/north-carolina/high-point/,https://furniturestoreatlas.com/stats/
+11,Phoenix,AZ,Arizona,240,https://furniturestoreatlas.com/arizona/phoenix/,https://furniturestoreatlas.com/stats/
+12,Austin,TX,Texas,219,https://furniturestoreatlas.com/texas/austin/,https://furniturestoreatlas.com/stats/
+13,San Francisco,CA,California,206,https://furniturestoreatlas.com/california/san-francisco/,https://furniturestoreatlas.com/stats/
+14,San Antonio,TX,Texas,205,https://furniturestoreatlas.com/texas/san-antonio/,https://furniturestoreatlas.com/stats/
+15,Philadelphia,PA,Pennsylvania,200,https://furniturestoreatlas.com/pennsylvania/philadelphia/,https://furniturestoreatlas.com/stats/
+16,Orlando,FL,Florida,196,https://furniturestoreatlas.com/florida/orlando/,https://furniturestoreatlas.com/stats/
+17,Jacksonville,FL,Florida,194,https://furniturestoreatlas.com/florida/jacksonville/,https://furniturestoreatlas.com/stats/
+18,Charlotte,NC,North Carolina,193,https://furniturestoreatlas.com/north-carolina/charlotte/,https://furniturestoreatlas.com/stats/
+19,Indianapolis,IN,Indiana,182,https://furniturestoreatlas.com/indiana/indianapolis/,https://furniturestoreatlas.com/stats/
+20,Tampa,FL,Florida,181,https://furniturestoreatlas.com/florida/tampa/,https://furniturestoreatlas.com/stats/
+21,Portland,OR,Oregon,174,https://furniturestoreatlas.com/oregon/portland/,https://furniturestoreatlas.com/stats/
+22,Denver,CO,Colorado,172,https://furniturestoreatlas.com/colorado/denver/,https://furniturestoreatlas.com/stats/
+23,San Diego,CA,California,165,https://furniturestoreatlas.com/california/san-diego/,https://furniturestoreatlas.com/stats/
+24,Columbus,OH,Ohio,141,https://furniturestoreatlas.com/ohio/columbus/,https://furniturestoreatlas.com/stats/
+25,Nashville,TN,Tennessee,141,https://furniturestoreatlas.com/tennessee/nashville/,https://furniturestoreatlas.com/stats/
+26,Seattle,WA,Washington,140,https://furniturestoreatlas.com/washington/seattle/,https://furniturestoreatlas.com/stats/
+27,Tucson,AZ,Arizona,139,https://furniturestoreatlas.com/arizona/tucson/,https://furniturestoreatlas.com/stats/
+28,Raleigh,NC,North Carolina,129,https://furniturestoreatlas.com/north-carolina/raleigh/,https://furniturestoreatlas.com/stats/
+29,Fort Worth,TX,Texas,128,https://furniturestoreatlas.com/texas/fort-worth/,https://furniturestoreatlas.com/stats/
+30,Memphis,TN,Tennessee,120,https://furniturestoreatlas.com/tennessee/memphis/,https://furniturestoreatlas.com/stats/
+31,San Jose,CA,California,118,https://furniturestoreatlas.com/california/san-jose/,https://furniturestoreatlas.com/stats/
+32,Cincinnati,OH,Ohio,117,https://furniturestoreatlas.com/ohio/cincinnati/,https://furniturestoreatlas.com/stats/
+33,Scottsdale,AZ,Arizona,117,https://furniturestoreatlas.com/arizona/scottsdale/,https://furniturestoreatlas.com/stats/
+34,El Paso,TX,Texas,116,https://furniturestoreatlas.com/texas/el-paso/,https://furniturestoreatlas.com/stats/
+35,Sarasota,FL,Florida,110,https://furniturestoreatlas.com/florida/sarasota/,https://furniturestoreatlas.com/stats/
+36,Louisville,KY,Kentucky,109,https://furniturestoreatlas.com/kentucky/louisville/,https://furniturestoreatlas.com/stats/
+37,Fresno,CA,California,106,https://furniturestoreatlas.com/california/fresno/,https://furniturestoreatlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,104,https://furniturestoreatlas.com/oklahoma/oklahoma-city/,https://furniturestoreatlas.com/stats/
+39,Bronx,NY,New York,103,https://furniturestoreatlas.com/new-york/bronx/,https://furniturestoreatlas.com/stats/
+40,Sacramento,CA,California,100,https://furniturestoreatlas.com/california/sacramento/,https://furniturestoreatlas.com/stats/
+41,Naples,FL,Florida,98,https://furniturestoreatlas.com/florida/naples/,https://furniturestoreatlas.com/stats/
+42,Albuquerque,NM,New Mexico,93,https://furniturestoreatlas.com/new-mexico/albuquerque/,https://furniturestoreatlas.com/stats/
+43,Hialeah,FL,Florida,93,https://furniturestoreatlas.com/florida/hialeah/,https://furniturestoreatlas.com/stats/
+44,Tulsa,OK,Oklahoma,93,https://furniturestoreatlas.com/oklahoma/tulsa/,https://furniturestoreatlas.com/stats/
+45,Mesa,AZ,Arizona,88,https://furniturestoreatlas.com/arizona/mesa/,https://furniturestoreatlas.com/stats/
+46,Baltimore,MD,Maryland,86,https://furniturestoreatlas.com/maryland/baltimore/,https://furniturestoreatlas.com/stats/
+47,Boston,MA,Massachusetts,83,https://furniturestoreatlas.com/massachusetts/boston/,https://furniturestoreatlas.com/stats/
+48,Fort Lauderdale,FL,Florida,83,https://furniturestoreatlas.com/florida/fort-lauderdale/,https://furniturestoreatlas.com/stats/
+49,Milwaukee,WI,Wisconsin,82,https://furniturestoreatlas.com/wisconsin/milwaukee/,https://furniturestoreatlas.com/stats/
+50,Greensboro,NC,North Carolina,81,https://furniturestoreatlas.com/north-carolina/greensboro/,https://furniturestoreatlas.com/stats/
+51,Minneapolis,MN,Minnesota,81,https://furniturestoreatlas.com/minnesota/minneapolis/,https://furniturestoreatlas.com/stats/
+52,Bakersfield,CA,California,80,https://furniturestoreatlas.com/california/bakersfield/,https://furniturestoreatlas.com/stats/
+53,Pittsburgh,PA,Pennsylvania,80,https://furniturestoreatlas.com/pennsylvania/pittsburgh/,https://furniturestoreatlas.com/stats/
+54,Richmond,VA,Virginia,77,https://furniturestoreatlas.com/virginia/richmond/,https://furniturestoreatlas.com/stats/
+55,Washington,DC,District of Columbia,77,https://furniturestoreatlas.com/district-of-columbia/washington/,https://furniturestoreatlas.com/stats/
+56,Boca Raton,FL,Florida,76,https://furniturestoreatlas.com/florida/boca-raton/,https://furniturestoreatlas.com/stats/
+57,Knoxville,TN,Tennessee,75,https://furniturestoreatlas.com/tennessee/knoxville/,https://furniturestoreatlas.com/stats/
+58,Plano,TX,Texas,75,https://furniturestoreatlas.com/texas/plano/,https://furniturestoreatlas.com/stats/
+59,West Palm Beach,FL,Florida,75,https://furniturestoreatlas.com/florida/west-palm-beach/,https://furniturestoreatlas.com/stats/
+60,Kansas City,MO,Missouri,72,https://furniturestoreatlas.com/missouri/kansas-city/,https://furniturestoreatlas.com/stats/
+61,Salt Lake City,UT,Utah,72,https://furniturestoreatlas.com/utah/salt-lake-city/,https://furniturestoreatlas.com/stats/
+62,Grand Rapids,MI,Michigan,71,https://furniturestoreatlas.com/michigan/grand-rapids/,https://furniturestoreatlas.com/stats/
+63,Hickory,NC,North Carolina,71,https://furniturestoreatlas.com/north-carolina/hickory/,https://furniturestoreatlas.com/stats/
+64,Honolulu,HI,Hawaii,69,https://furniturestoreatlas.com/hawaii/honolulu/,https://furniturestoreatlas.com/stats/
+65,Birmingham,AL,Alabama,68,https://furniturestoreatlas.com/alabama/birmingham/,https://furniturestoreatlas.com/stats/
+66,Omaha,NE,Nebraska,68,https://furniturestoreatlas.com/nebraska/omaha/,https://furniturestoreatlas.com/stats/
+67,Baton Rouge,LA,Louisiana,67,https://furniturestoreatlas.com/louisiana/baton-rouge/,https://furniturestoreatlas.com/stats/
+68,Lexington,KY,Kentucky,67,https://furniturestoreatlas.com/kentucky/lexington/,https://furniturestoreatlas.com/stats/
+69,West Hollywood,CA,California,67,https://furniturestoreatlas.com/california/west-hollywood/,https://furniturestoreatlas.com/stats/
+70,Colorado Springs,CO,Colorado,65,https://furniturestoreatlas.com/colorado/colorado-springs/,https://furniturestoreatlas.com/stats/
+71,Wichita,KS,Kansas,65,https://furniturestoreatlas.com/kansas/wichita/,https://furniturestoreatlas.com/stats/
+72,Wilmington,NC,North Carolina,64,https://furniturestoreatlas.com/north-carolina/wilmington/,https://furniturestoreatlas.com/stats/
+73,Greenville,SC,South Carolina,62,https://furniturestoreatlas.com/south-carolina/greenville/,https://furniturestoreatlas.com/stats/
+74,Clearwater,FL,Florida,61,https://furniturestoreatlas.com/florida/clearwater/,https://furniturestoreatlas.com/stats/
+75,Cleveland,OH,Ohio,61,https://furniturestoreatlas.com/ohio/cleveland/,https://furniturestoreatlas.com/stats/
+76,Columbia,SC,South Carolina,60,https://furniturestoreatlas.com/south-carolina/columbia/,https://furniturestoreatlas.com/stats/
+77,Costa Mesa,CA,California,60,https://furniturestoreatlas.com/california/costa-mesa/,https://furniturestoreatlas.com/stats/
+78,Little Rock,AR,Arkansas,60,https://furniturestoreatlas.com/arkansas/little-rock/,https://furniturestoreatlas.com/stats/
+79,Buffalo,NY,New York,59,https://furniturestoreatlas.com/new-york/buffalo/,https://furniturestoreatlas.com/stats/
+80,Santa Ana,CA,California,59,https://furniturestoreatlas.com/california/santa-ana/,https://furniturestoreatlas.com/stats/
+81,Arlington,TX,Texas,58,https://furniturestoreatlas.com/texas/arlington/,https://furniturestoreatlas.com/stats/
+82,Virginia Beach,VA,Virginia,57,https://furniturestoreatlas.com/virginia/virginia-beach/,https://furniturestoreatlas.com/stats/
+83,Fort Myers,FL,Florida,56,https://furniturestoreatlas.com/florida/fort-myers/,https://furniturestoreatlas.com/stats/
+84,Pompano Beach,FL,Florida,56,https://furniturestoreatlas.com/florida/pompano-beach/,https://furniturestoreatlas.com/stats/
+85,Alpharetta,GA,Georgia,55,https://furniturestoreatlas.com/georgia/alpharetta/,https://furniturestoreatlas.com/stats/
+86,Glendale,AZ,Arizona,54,https://furniturestoreatlas.com/arizona/glendale/,https://furniturestoreatlas.com/stats/
+87,Winston-Salem,NC,North Carolina,54,https://furniturestoreatlas.com/north-carolina/winston-salem/,https://furniturestoreatlas.com/stats/
+88,Irvine,CA,California,53,https://furniturestoreatlas.com/california/irvine/,https://furniturestoreatlas.com/stats/
+89,Rochester,NY,New York,53,https://furniturestoreatlas.com/new-york/rochester/,https://furniturestoreatlas.com/stats/
+90,Boise,ID,Idaho,52,https://furniturestoreatlas.com/idaho/boise/,https://furniturestoreatlas.com/stats/
+91,Marietta,GA,Georgia,52,https://furniturestoreatlas.com/georgia/marietta/,https://furniturestoreatlas.com/stats/
+92,Lubbock,TX,Texas,51,https://furniturestoreatlas.com/texas/lubbock/,https://furniturestoreatlas.com/stats/
+93,Norcross,GA,Georgia,51,https://furniturestoreatlas.com/georgia/norcross/,https://furniturestoreatlas.com/stats/
+94,Corpus Christi,TX,Texas,49,https://furniturestoreatlas.com/texas/corpus-christi/,https://furniturestoreatlas.com/stats/
+95,New Orleans,LA,Louisiana,49,https://furniturestoreatlas.com/louisiana/new-orleans/,https://furniturestoreatlas.com/stats/
+96,St Louis,MO,Missouri,49,https://furniturestoreatlas.com/missouri/st-louis/,https://furniturestoreatlas.com/stats/
+97,Fort Wayne,IN,Indiana,48,https://furniturestoreatlas.com/indiana/fort-wayne/,https://furniturestoreatlas.com/stats/
+98,McAllen,TX,Texas,48,https://furniturestoreatlas.com/texas/mcallen/,https://furniturestoreatlas.com/stats/
+99,Savannah,GA,Georgia,48,https://furniturestoreatlas.com/georgia/savannah/,https://furniturestoreatlas.com/stats/
+100,Spokane,WA,Washington,48,https://furniturestoreatlas.com/washington/spokane/,https://furniturestoreatlas.com/stats/
+101,Rockville,MD,Maryland,47,https://furniturestoreatlas.com/maryland/rockville/,https://furniturestoreatlas.com/stats/
+102,Ontario,CA,California,46,https://furniturestoreatlas.com/california/ontario/,https://furniturestoreatlas.com/stats/
+103,Paramus,NJ,New Jersey,46,https://furniturestoreatlas.com/new-jersey/paramus/,https://furniturestoreatlas.com/stats/
+104,Waco,TX,Texas,46,https://furniturestoreatlas.com/texas/waco/,https://furniturestoreatlas.com/stats/
+105,Augusta,GA,Georgia,45,https://furniturestoreatlas.com/georgia/augusta/,https://furniturestoreatlas.com/stats/
+106,Chattanooga,TN,Tennessee,45,https://furniturestoreatlas.com/tennessee/chattanooga/,https://furniturestoreatlas.com/stats/
+107,Detroit,MI,Michigan,45,https://furniturestoreatlas.com/michigan/detroit/,https://furniturestoreatlas.com/stats/
+108,Fayetteville,NC,North Carolina,45,https://furniturestoreatlas.com/north-carolina/fayetteville/,https://furniturestoreatlas.com/stats/
+109,Katy,TX,Texas,45,https://furniturestoreatlas.com/texas/katy/,https://furniturestoreatlas.com/stats/
+110,Pasadena,CA,California,45,https://furniturestoreatlas.com/california/pasadena/,https://furniturestoreatlas.com/stats/
+111,Tyler,TX,Texas,45,https://furniturestoreatlas.com/texas/tyler/,https://furniturestoreatlas.com/stats/
+112,Madison,WI,Wisconsin,44,https://furniturestoreatlas.com/wisconsin/madison/,https://furniturestoreatlas.com/stats/
+113,Shreveport,LA,Louisiana,44,https://furniturestoreatlas.com/louisiana/shreveport/,https://furniturestoreatlas.com/stats/
+114,Lafayette,LA,Louisiana,43,https://furniturestoreatlas.com/louisiana/lafayette/,https://furniturestoreatlas.com/stats/
+115,Mobile,AL,Alabama,43,https://furniturestoreatlas.com/alabama/mobile/,https://furniturestoreatlas.com/stats/
+116,Lakeland,FL,Florida,42,https://furniturestoreatlas.com/florida/lakeland/,https://furniturestoreatlas.com/stats/
+117,Pensacola,FL,Florida,42,https://furniturestoreatlas.com/florida/pensacola/,https://furniturestoreatlas.com/stats/
+118,Riverside,CA,California,42,https://furniturestoreatlas.com/california/riverside/,https://furniturestoreatlas.com/stats/
+119,Asheville,NC,North Carolina,41,https://furniturestoreatlas.com/north-carolina/asheville/,https://furniturestoreatlas.com/stats/
+120,Durham,NC,North Carolina,41,https://furniturestoreatlas.com/north-carolina/durham/,https://furniturestoreatlas.com/stats/
+121,Fredericksburg,VA,Virginia,41,https://furniturestoreatlas.com/virginia/fredericksburg/,https://furniturestoreatlas.com/stats/
+122,Melbourne,FL,Florida,41,https://furniturestoreatlas.com/florida/melbourne/,https://furniturestoreatlas.com/stats/
+123,Oakland,CA,California,41,https://furniturestoreatlas.com/california/oakland/,https://furniturestoreatlas.com/stats/
+124,Wilmington,DE,Delaware,41,https://furniturestoreatlas.com/delaware/wilmington/,https://furniturestoreatlas.com/stats/
+125,Amarillo,TX,Texas,40,https://furniturestoreatlas.com/texas/amarillo/,https://furniturestoreatlas.com/stats/
+126,Chandler,AZ,Arizona,40,https://furniturestoreatlas.com/arizona/chandler/,https://furniturestoreatlas.com/stats/
+127,Myrtle Beach,SC,South Carolina,40,https://furniturestoreatlas.com/south-carolina/myrtle-beach/,https://furniturestoreatlas.com/stats/
+128,Santa Fe,NM,New Mexico,40,https://furniturestoreatlas.com/new-mexico/santa-fe/,https://furniturestoreatlas.com/stats/
+129,Torrance,CA,California,40,https://furniturestoreatlas.com/california/torrance/,https://furniturestoreatlas.com/stats/
+130,Huntsville,AL,Alabama,39,https://furniturestoreatlas.com/alabama/huntsville/,https://furniturestoreatlas.com/stats/
+131,Laredo,TX,Texas,39,https://furniturestoreatlas.com/texas/laredo/,https://furniturestoreatlas.com/stats/
+132,Bradenton,FL,Florida,38,https://furniturestoreatlas.com/florida/bradenton/,https://furniturestoreatlas.com/stats/
+133,Dayton,OH,Ohio,38,https://furniturestoreatlas.com/ohio/dayton/,https://furniturestoreatlas.com/stats/
+134,Doral,FL,Florida,38,https://furniturestoreatlas.com/florida/doral/,https://furniturestoreatlas.com/stats/
+135,Harrisburg,PA,Pennsylvania,38,https://furniturestoreatlas.com/pennsylvania/harrisburg/,https://furniturestoreatlas.com/stats/
+136,Hollywood,FL,Florida,38,https://furniturestoreatlas.com/florida/hollywood/,https://furniturestoreatlas.com/stats/
+137,Modesto,CA,California,38,https://furniturestoreatlas.com/california/modesto/,https://furniturestoreatlas.com/stats/
+138,Saint Louis,MO,Missouri,38,https://furniturestoreatlas.com/missouri/saint-louis/,https://furniturestoreatlas.com/stats/
+139,Santa Rosa,CA,California,38,https://furniturestoreatlas.com/california/santa-rosa/,https://furniturestoreatlas.com/stats/
+140,Tallahassee,FL,Florida,38,https://furniturestoreatlas.com/florida/tallahassee/,https://furniturestoreatlas.com/stats/
+141,Vero Beach,FL,Florida,38,https://furniturestoreatlas.com/florida/vero-beach/,https://furniturestoreatlas.com/stats/
+142,Alexandria,VA,Virginia,37,https://furniturestoreatlas.com/virginia/alexandria/,https://furniturestoreatlas.com/stats/
+143,Gainesville,FL,Florida,37,https://furniturestoreatlas.com/florida/gainesville/,https://furniturestoreatlas.com/stats/
+144,Lancaster,PA,Pennsylvania,37,https://furniturestoreatlas.com/pennsylvania/lancaster/,https://furniturestoreatlas.com/stats/
+145,Reno,NV,Nevada,37,https://furniturestoreatlas.com/nevada/reno/,https://furniturestoreatlas.com/stats/
+146,Springfield,MO,Missouri,37,https://furniturestoreatlas.com/missouri/springfield/,https://furniturestoreatlas.com/stats/
+147,Tempe,AZ,Arizona,37,https://furniturestoreatlas.com/arizona/tempe/,https://furniturestoreatlas.com/stats/
+148,City of Industry,CA,California,36,https://furniturestoreatlas.com/california/city-of-industry/,https://furniturestoreatlas.com/stats/
+149,Garland,TX,Texas,36,https://furniturestoreatlas.com/texas/garland/,https://furniturestoreatlas.com/stats/
+150,Gilbert,AZ,Arizona,36,https://furniturestoreatlas.com/arizona/gilbert/,https://furniturestoreatlas.com/stats/
+151,Montgomery,AL,Alabama,36,https://furniturestoreatlas.com/alabama/montgomery/,https://furniturestoreatlas.com/stats/
+152,Newark,NJ,New Jersey,36,https://furniturestoreatlas.com/new-jersey/newark/,https://furniturestoreatlas.com/stats/
+153,Stockton,CA,California,36,https://furniturestoreatlas.com/california/stockton/,https://furniturestoreatlas.com/stats/
+154,Charleston,SC,South Carolina,35,https://furniturestoreatlas.com/south-carolina/charleston/,https://furniturestoreatlas.com/stats/
+155,Irving,TX,Texas,35,https://furniturestoreatlas.com/texas/irving/,https://furniturestoreatlas.com/stats/
+156,Kennesaw,GA,Georgia,35,https://furniturestoreatlas.com/georgia/kennesaw/,https://furniturestoreatlas.com/stats/
+157,Kent,WA,Washington,35,https://furniturestoreatlas.com/washington/kent/,https://furniturestoreatlas.com/stats/
+158,Longview,TX,Texas,35,https://furniturestoreatlas.com/texas/longview/,https://furniturestoreatlas.com/stats/
+159,Ocala,FL,Florida,35,https://furniturestoreatlas.com/florida/ocala/,https://furniturestoreatlas.com/stats/
+160,Rancho Cucamonga,CA,California,35,https://furniturestoreatlas.com/california/rancho-cucamonga/,https://furniturestoreatlas.com/stats/
+161,Kissimmee,FL,Florida,34,https://furniturestoreatlas.com/florida/kissimmee/,https://furniturestoreatlas.com/stats/
+162,Tacoma,WA,Washington,34,https://furniturestoreatlas.com/washington/tacoma/,https://furniturestoreatlas.com/stats/
+163,Tupelo,MS,Mississippi,34,https://furniturestoreatlas.com/mississippi/tupelo/,https://furniturestoreatlas.com/stats/
+164,Altamonte Springs,FL,Florida,33,https://furniturestoreatlas.com/florida/altamonte-springs/,https://furniturestoreatlas.com/stats/
+165,Duluth,GA,Georgia,33,https://furniturestoreatlas.com/georgia/duluth/,https://furniturestoreatlas.com/stats/
+166,Evansville,IN,Indiana,33,https://furniturestoreatlas.com/indiana/evansville/,https://furniturestoreatlas.com/stats/
+167,Henderson,NV,Nevada,33,https://furniturestoreatlas.com/nevada/henderson/,https://furniturestoreatlas.com/stats/
+168,Macon,GA,Georgia,33,https://furniturestoreatlas.com/georgia/macon/,https://furniturestoreatlas.com/stats/
+169,Murfreesboro,TN,Tennessee,33,https://furniturestoreatlas.com/tennessee/murfreesboro/,https://furniturestoreatlas.com/stats/
+170,Salem,OR,Oregon,33,https://furniturestoreatlas.com/oregon/salem/,https://furniturestoreatlas.com/stats/
+171,St Augustine,FL,Florida,33,https://furniturestoreatlas.com/florida/st-augustine/,https://furniturestoreatlas.com/stats/
+172,Stuart,FL,Florida,33,https://furniturestoreatlas.com/florida/stuart/,https://furniturestoreatlas.com/stats/
+173,Aurora,IL,Illinois,32,https://furniturestoreatlas.com/illinois/aurora/,https://furniturestoreatlas.com/stats/
+174,Coral Gables,FL,Florida,32,https://furniturestoreatlas.com/florida/coral-gables/,https://furniturestoreatlas.com/stats/
+175,Dothan,AL,Alabama,32,https://furniturestoreatlas.com/alabama/dothan/,https://furniturestoreatlas.com/stats/
+176,Frisco,TX,Texas,32,https://furniturestoreatlas.com/texas/frisco/,https://furniturestoreatlas.com/stats/
+177,Long Beach,CA,California,32,https://furniturestoreatlas.com/california/long-beach/,https://furniturestoreatlas.com/stats/
+178,Missoula,MT,Montana,32,https://furniturestoreatlas.com/montana/missoula/,https://furniturestoreatlas.com/stats/
+179,Palm Springs,CA,California,32,https://furniturestoreatlas.com/california/palm-springs/,https://furniturestoreatlas.com/stats/
+180,Pasadena,TX,Texas,32,https://furniturestoreatlas.com/texas/pasadena/,https://furniturestoreatlas.com/stats/
+181,Sioux Falls,SD,South Dakota,32,https://furniturestoreatlas.com/south-dakota/sioux-falls/,https://furniturestoreatlas.com/stats/
+182,Anaheim,CA,California,31,https://furniturestoreatlas.com/california/anaheim/,https://furniturestoreatlas.com/stats/
+183,Anchorage,AK,Alaska,31,https://furniturestoreatlas.com/alaska/anchorage/,https://furniturestoreatlas.com/stats/
+184,Annapolis,MD,Maryland,31,https://furniturestoreatlas.com/maryland/annapolis/,https://furniturestoreatlas.com/stats/
+185,Bend,OR,Oregon,31,https://furniturestoreatlas.com/oregon/bend/,https://furniturestoreatlas.com/stats/
+186,Bozeman,MT,Montana,31,https://furniturestoreatlas.com/montana/bozeman/,https://furniturestoreatlas.com/stats/
+187,Carrollton,TX,Texas,31,https://furniturestoreatlas.com/texas/carrollton/,https://furniturestoreatlas.com/stats/
+188,Columbus,GA,Georgia,31,https://furniturestoreatlas.com/georgia/columbus/,https://furniturestoreatlas.com/stats/
+189,Corona,CA,California,31,https://furniturestoreatlas.com/california/corona/,https://furniturestoreatlas.com/stats/
+190,Grand Prairie,TX,Texas,31,https://furniturestoreatlas.com/texas/grand-prairie/,https://furniturestoreatlas.com/stats/
+191,Lincoln,NE,Nebraska,31,https://furniturestoreatlas.com/nebraska/lincoln/,https://furniturestoreatlas.com/stats/
+192,Manassas,VA,Virginia,31,https://furniturestoreatlas.com/virginia/manassas/,https://furniturestoreatlas.com/stats/
+193,Naperville,IL,Illinois,31,https://furniturestoreatlas.com/illinois/naperville/,https://furniturestoreatlas.com/stats/
+194,Norfolk,VA,Virginia,31,https://furniturestoreatlas.com/virginia/norfolk/,https://furniturestoreatlas.com/stats/
+195,Roseville,CA,California,31,https://furniturestoreatlas.com/california/roseville/,https://furniturestoreatlas.com/stats/
+196,St Petersburg,FL,Florida,31,https://furniturestoreatlas.com/florida/st-petersburg/,https://furniturestoreatlas.com/stats/
+197,Vancouver,WA,Washington,31,https://furniturestoreatlas.com/washington/vancouver/,https://furniturestoreatlas.com/stats/
+198,Cape Coral,FL,Florida,30,https://furniturestoreatlas.com/florida/cape-coral/,https://furniturestoreatlas.com/stats/
+199,Farmingdale,NY,New York,30,https://furniturestoreatlas.com/new-york/farmingdale/,https://furniturestoreatlas.com/stats/
+200,Fort Smith,AR,Arkansas,30,https://furniturestoreatlas.com/arkansas/fort-smith/,https://furniturestoreatlas.com/stats/
+201,Fountain Valley,CA,California,30,https://furniturestoreatlas.com/california/fountain-valley/,https://furniturestoreatlas.com/stats/
+202,Overland Park,KS,Kansas,30,https://furniturestoreatlas.com/kansas/overland-park/,https://furniturestoreatlas.com/stats/
+203,Rockford,IL,Illinois,30,https://furniturestoreatlas.com/illinois/rockford/,https://furniturestoreatlas.com/stats/
+204,San Bernardino,CA,California,30,https://furniturestoreatlas.com/california/san-bernardino/,https://furniturestoreatlas.com/stats/
+205,Traverse City,MI,Michigan,30,https://furniturestoreatlas.com/michigan/traverse-city/,https://furniturestoreatlas.com/stats/
+206,York,PA,Pennsylvania,30,https://furniturestoreatlas.com/pennsylvania/york/,https://furniturestoreatlas.com/stats/
+207,Allentown,PA,Pennsylvania,29,https://furniturestoreatlas.com/pennsylvania/allentown/,https://furniturestoreatlas.com/stats/
+208,Franklin,TN,Tennessee,29,https://furniturestoreatlas.com/tennessee/franklin/,https://furniturestoreatlas.com/stats/
+209,Green Bay,WI,Wisconsin,29,https://furniturestoreatlas.com/wisconsin/green-bay/,https://furniturestoreatlas.com/stats/
+210,Henrico,VA,Virginia,29,https://furniturestoreatlas.com/virginia/henrico/,https://furniturestoreatlas.com/stats/
+211,Oxnard,CA,California,29,https://furniturestoreatlas.com/california/oxnard/,https://furniturestoreatlas.com/stats/
+212,Springdale,AR,Arkansas,29,https://furniturestoreatlas.com/arkansas/springdale/,https://furniturestoreatlas.com/stats/
+213,Springfield,IL,Illinois,29,https://furniturestoreatlas.com/illinois/springfield/,https://furniturestoreatlas.com/stats/
+214,Stamford,CT,Connecticut,29,https://furniturestoreatlas.com/connecticut/stamford/,https://furniturestoreatlas.com/stats/
+215,Toledo,OH,Ohio,29,https://furniturestoreatlas.com/ohio/toledo/,https://furniturestoreatlas.com/stats/
+216,Aurora,CO,Colorado,28,https://furniturestoreatlas.com/colorado/aurora/,https://furniturestoreatlas.com/stats/
+217,Bellevue,WA,Washington,28,https://furniturestoreatlas.com/washington/bellevue/,https://furniturestoreatlas.com/stats/
+218,Berkeley,CA,California,28,https://furniturestoreatlas.com/california/berkeley/,https://furniturestoreatlas.com/stats/
+219,Gainesville,GA,Georgia,28,https://furniturestoreatlas.com/georgia/gainesville/,https://furniturestoreatlas.com/stats/
+220,Gardena,CA,California,28,https://furniturestoreatlas.com/california/gardena/,https://furniturestoreatlas.com/stats/
+221,North Charleston,SC,South Carolina,28,https://furniturestoreatlas.com/south-carolina/north-charleston/,https://furniturestoreatlas.com/stats/
+222,Paterson,NJ,New Jersey,28,https://furniturestoreatlas.com/new-jersey/paterson/,https://furniturestoreatlas.com/stats/
+223,Staten Island,NY,New York,28,https://furniturestoreatlas.com/new-york/staten-island/,https://furniturestoreatlas.com/stats/
+224,Troy,MI,Michigan,28,https://furniturestoreatlas.com/michigan/troy/,https://furniturestoreatlas.com/stats/
+225,Appleton,WI,Wisconsin,27,https://furniturestoreatlas.com/wisconsin/appleton/,https://furniturestoreatlas.com/stats/
+226,Chesapeake,VA,Virginia,27,https://furniturestoreatlas.com/virginia/chesapeake/,https://furniturestoreatlas.com/stats/
+227,Cumming,GA,Georgia,27,https://furniturestoreatlas.com/georgia/cumming/,https://furniturestoreatlas.com/stats/
+228,Glendale,CA,California,27,https://furniturestoreatlas.com/california/glendale/,https://furniturestoreatlas.com/stats/
+229,Hagerstown,MD,Maryland,27,https://furniturestoreatlas.com/maryland/hagerstown/,https://furniturestoreatlas.com/stats/
+230,Jonesboro,AR,Arkansas,27,https://furniturestoreatlas.com/arkansas/jonesboro/,https://furniturestoreatlas.com/stats/
+231,Metairie,LA,Louisiana,27,https://furniturestoreatlas.com/louisiana/metairie/,https://furniturestoreatlas.com/stats/
+232,Mt Pleasant,SC,South Carolina,27,https://furniturestoreatlas.com/south-carolina/mt-pleasant/,https://furniturestoreatlas.com/stats/
+233,San Marcos,CA,California,27,https://furniturestoreatlas.com/california/san-marcos/,https://furniturestoreatlas.com/stats/
+234,Santa Barbara,CA,California,27,https://furniturestoreatlas.com/california/santa-barbara/,https://furniturestoreatlas.com/stats/
+235,Santa Fe Springs,CA,California,27,https://furniturestoreatlas.com/california/santa-fe-springs/,https://furniturestoreatlas.com/stats/
+236,Winter Park,FL,Florida,27,https://furniturestoreatlas.com/florida/winter-park/,https://furniturestoreatlas.com/stats/
+237,Boulder,CO,Colorado,26,https://furniturestoreatlas.com/colorado/boulder/,https://furniturestoreatlas.com/stats/
+238,Clarksville,TN,Tennessee,26,https://furniturestoreatlas.com/tennessee/clarksville/,https://furniturestoreatlas.com/stats/
+239,Dania Beach,FL,Florida,26,https://furniturestoreatlas.com/florida/dania-beach/,https://furniturestoreatlas.com/stats/
+240,Dubuque,IA,Iowa,26,https://furniturestoreatlas.com/iowa/dubuque/,https://furniturestoreatlas.com/stats/
+241,Edmond,OK,Oklahoma,26,https://furniturestoreatlas.com/oklahoma/edmond/,https://furniturestoreatlas.com/stats/
+242,Elizabeth,NJ,New Jersey,26,https://furniturestoreatlas.com/new-jersey/elizabeth/,https://furniturestoreatlas.com/stats/
+243,Eugene,OR,Oregon,26,https://furniturestoreatlas.com/oregon/eugene/,https://furniturestoreatlas.com/stats/
+244,Fort Collins,CO,Colorado,26,https://furniturestoreatlas.com/colorado/fort-collins/,https://furniturestoreatlas.com/stats/
+245,Huntington Beach,CA,California,26,https://furniturestoreatlas.com/california/huntington-beach/,https://furniturestoreatlas.com/stats/
+246,Jackson,MS,Mississippi,26,https://furniturestoreatlas.com/mississippi/jackson/,https://furniturestoreatlas.com/stats/
+247,Laguna Hills,CA,California,26,https://furniturestoreatlas.com/california/laguna-hills/,https://furniturestoreatlas.com/stats/
+248,Newport News,VA,Virginia,26,https://furniturestoreatlas.com/virginia/newport-news/,https://furniturestoreatlas.com/stats/
+249,Rancho Cordova,CA,California,26,https://furniturestoreatlas.com/california/rancho-cordova/,https://furniturestoreatlas.com/stats/
+250,Redding,CA,California,26,https://furniturestoreatlas.com/california/redding/,https://furniturestoreatlas.com/stats/

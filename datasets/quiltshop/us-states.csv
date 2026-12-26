@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,4558,39431263,11.56,50.6,17.0,https://quiltshopatlas.com/stats/
+FL,Florida,3375,23372215,14.44,49.8,16.5,https://quiltshopatlas.com/stats/
+TX,Texas,3129,31290831,10.0,48.0,16.4,https://quiltshopatlas.com/stats/
+NY,New York,2308,19867248,11.62,50.5,17.7,https://quiltshopatlas.com/stats/
+IL,Illinois,1332,12710158,10.48,49.1,13.2,https://quiltshopatlas.com/stats/
+NC,North Carolina,1318,11046024,11.93,46.7,17.1,https://quiltshopatlas.com/stats/
+GA,Georgia,1225,11180878,10.96,45.9,12.1,https://quiltshopatlas.com/stats/
+PA,Pennsylvania,1218,13078751,9.31,52.2,16.4,https://quiltshopatlas.com/stats/
+MI,Michigan,1193,10140459,11.76,49.3,17.8,https://quiltshopatlas.com/stats/
+OH,Ohio,1117,11883304,9.4,51.5,15.4,https://quiltshopatlas.com/stats/
+NJ,New Jersey,901,9500851,9.48,51.7,19.0,https://quiltshopatlas.com/stats/
+MA,Massachusetts,877,7136171,12.29,54.6,18.7,https://quiltshopatlas.com/stats/
+VA,Virginia,875,8811195,9.93,49.7,18.7,https://quiltshopatlas.com/stats/
+WA,Washington,855,7958180,10.74,59.5,19.9,https://quiltshopatlas.com/stats/
+AZ,Arizona,802,7582384,10.58,51.7,19.8,https://quiltshopatlas.com/stats/
+MN,Minnesota,800,5793151,13.81,54.4,15.9,https://quiltshopatlas.com/stats/
+MO,Missouri,754,6245466,12.07,48.4,15.3,https://quiltshopatlas.com/stats/
+WI,Wisconsin,742,5960975,12.45,55.4,15.8,https://quiltshopatlas.com/stats/
+CO,Colorado,725,5957493,12.17,60.7,22.8,https://quiltshopatlas.com/stats/
+IN,Indiana,719,6924275,10.38,46.5,13.9,https://quiltshopatlas.com/stats/
+TN,Tennessee,712,7227750,9.85,49.9,16.4,https://quiltshopatlas.com/stats/
+SC,South Carolina,613,5478831,11.19,44.4,13.5,https://quiltshopatlas.com/stats/
+OR,Oregon,606,4272371,14.18,57.9,18.3,https://quiltshopatlas.com/stats/
+MD,Maryland,518,6263220,8.27,53.1,19.3,https://quiltshopatlas.com/stats/
+AL,Alabama,512,5157699,9.93,38.5,9.6,https://quiltshopatlas.com/stats/
+CT,Connecticut,511,3675069,13.9,48.7,17.6,https://quiltshopatlas.com/stats/
+KY,Kentucky,456,4588372,9.94,42.3,11.2,https://quiltshopatlas.com/stats/
+IA,Iowa,449,3241488,13.85,51.4,17.6,https://quiltshopatlas.com/stats/
+LA,Louisiana,447,4597740,9.72,40.5,14.3,https://quiltshopatlas.com/stats/
+OK,Oklahoma,421,4095393,10.28,41.8,13.1,https://quiltshopatlas.com/stats/
+UT,Utah,418,3503613,11.93,60.8,16.0,https://quiltshopatlas.com/stats/
+KS,Kansas,395,2970606,13.3,50.1,19.7,https://quiltshopatlas.com/stats/
+NV,Nevada,350,3267467,10.71,52.6,14.0,https://quiltshopatlas.com/stats/
+AR,Arkansas,348,3088354,11.27,40.2,12.1,https://quiltshopatlas.com/stats/
+MS,Mississippi,286,2943045,9.72,37.1,11.5,https://quiltshopatlas.com/stats/
+ID,Idaho,253,2001619,12.64,55.7,15.4,https://quiltshopatlas.com/stats/
+NE,Nebraska,249,2005465,12.42,55.4,19.3,https://quiltshopatlas.com/stats/
+ME,Maine,234,1405012,16.65,54.7,19.7,https://quiltshopatlas.com/stats/
+NM,New Mexico,229,2130256,10.75,55.5,26.2,https://quiltshopatlas.com/stats/
+MT,Montana,221,1137233,19.43,59.3,14.5,https://quiltshopatlas.com/stats/
+NH,New Hampshire,178,1409032,12.63,62.9,16.9,https://quiltshopatlas.com/stats/
+RI,Rhode Island,170,1112308,15.28,43.5,15.9,https://quiltshopatlas.com/stats/
+HI,Hawaii,155,1446146,10.72,54.8,20.0,https://quiltshopatlas.com/stats/
+WV,West Virginia,148,1769979,8.36,39.2,12.2,https://quiltshopatlas.com/stats/
+AK,Alaska,127,740133,17.16,60.6,20.5,https://quiltshopatlas.com/stats/
+SD,South Dakota,127,924669,13.73,59.1,26.0,https://quiltshopatlas.com/stats/
+VT,Vermont,105,648493,16.19,65.7,23.8,https://quiltshopatlas.com/stats/
+ND,North Dakota,104,796568,13.06,53.8,17.3,https://quiltshopatlas.com/stats/
+DE,Delaware,102,1051917,9.7,52.9,16.7,https://quiltshopatlas.com/stats/
+WY,Wyoming,97,587618,16.51,42.3,10.3,https://quiltshopatlas.com/stats/
+DC,District of Columbia,51,702250,7.26,56.9,23.5,https://quiltshopatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2108,39431263,5.35,67.9,12.3,https://breakfastatlas.com/stats/
+FL,Florida,1665,23372215,7.12,71.8,17.5,https://breakfastatlas.com/stats/
+TX,Texas,1517,31290831,4.85,71.1,14.2,https://breakfastatlas.com/stats/
+GA,Georgia,930,11180878,8.32,74.6,13.1,https://breakfastatlas.com/stats/
+IL,Illinois,872,12710158,6.86,70.3,14.9,https://breakfastatlas.com/stats/
+NY,New York,747,19867248,3.76,56.5,9.1,https://breakfastatlas.com/stats/
+NC,North Carolina,679,11046024,6.15,76.4,17.4,https://breakfastatlas.com/stats/
+OH,Ohio,599,11883304,5.04,73.3,15.5,https://breakfastatlas.com/stats/
+PA,Pennsylvania,523,13078751,4.0,66.9,11.3,https://breakfastatlas.com/stats/
+SC,South Carolina,489,5478831,8.93,76.3,20.4,https://breakfastatlas.com/stats/
+AZ,Arizona,487,7582384,6.42,75.2,24.0,https://breakfastatlas.com/stats/
+CO,Colorado,470,5957493,7.89,75.5,16.2,https://breakfastatlas.com/stats/
+MI,Michigan,470,10140459,4.63,64.9,14.3,https://breakfastatlas.com/stats/
+TN,Tennessee,456,7227750,6.31,78.3,22.8,https://breakfastatlas.com/stats/
+VA,Virginia,443,8811195,5.03,66.6,15.8,https://breakfastatlas.com/stats/
+NJ,New Jersey,438,9500851,4.61,65.3,16.0,https://breakfastatlas.com/stats/
+MA,Massachusetts,398,7136171,5.58,57.5,11.1,https://breakfastatlas.com/stats/
+IN,Indiana,392,6924275,5.66,66.1,16.3,https://breakfastatlas.com/stats/
+WA,Washington,322,7958180,4.05,66.8,14.0,https://breakfastatlas.com/stats/
+MO,Missouri,321,6245466,5.14,72.9,18.4,https://breakfastatlas.com/stats/
+WI,Wisconsin,285,5960975,4.78,60.4,11.9,https://breakfastatlas.com/stats/
+OR,Oregon,268,4272371,6.27,65.3,14.6,https://breakfastatlas.com/stats/
+AL,Alabama,267,5157699,5.18,82.4,14.6,https://breakfastatlas.com/stats/
+MD,Maryland,255,6263220,4.07,71.8,16.5,https://breakfastatlas.com/stats/
+LA,Louisiana,242,4597740,5.26,70.2,14.5,https://breakfastatlas.com/stats/
+NV,Nevada,226,3267467,6.92,71.7,13.3,https://breakfastatlas.com/stats/
+OK,Oklahoma,211,4095393,5.15,69.7,12.3,https://breakfastatlas.com/stats/
+CT,Connecticut,202,3675069,5.5,59.9,11.9,https://breakfastatlas.com/stats/
+KY,Kentucky,196,4588372,4.27,78.1,12.8,https://breakfastatlas.com/stats/
+KS,Kansas,180,2970606,6.06,71.1,15.0,https://breakfastatlas.com/stats/
+MN,Minnesota,174,5793151,3.0,70.7,10.3,https://breakfastatlas.com/stats/
+UT,Utah,160,3503613,4.57,70.6,13.8,https://breakfastatlas.com/stats/
+MS,Mississippi,159,2943045,5.4,73.6,10.7,https://breakfastatlas.com/stats/
+AR,Arkansas,143,3088354,4.63,65.0,12.6,https://breakfastatlas.com/stats/
+NM,New Mexico,119,2130256,5.59,67.2,9.2,https://breakfastatlas.com/stats/
+IA,Iowa,107,3241488,3.3,52.3,8.4,https://breakfastatlas.com/stats/
+HI,Hawaii,106,1446146,7.33,65.1,16.0,https://breakfastatlas.com/stats/
+ID,Idaho,97,2001619,4.85,66.0,14.4,https://breakfastatlas.com/stats/
+NE,Nebraska,97,2005465,4.84,73.2,19.6,https://breakfastatlas.com/stats/
+NH,New Hampshire,94,1409032,6.67,61.7,13.8,https://breakfastatlas.com/stats/
+RI,Rhode Island,94,1112308,8.45,63.8,11.7,https://breakfastatlas.com/stats/
+ME,Maine,92,1405012,6.55,66.3,5.4,https://breakfastatlas.com/stats/
+WV,West Virginia,86,1769979,4.86,73.3,7.0,https://breakfastatlas.com/stats/
+MT,Montana,54,1137233,4.75,59.3,7.4,https://breakfastatlas.com/stats/
+VT,Vermont,53,648493,8.17,67.9,5.7,https://breakfastatlas.com/stats/
+DC,District of Columbia,49,702250,6.98,75.5,6.1,https://breakfastatlas.com/stats/
+AK,Alaska,46,740133,6.22,56.5,13.0,https://breakfastatlas.com/stats/
+DE,Delaware,41,1051917,3.9,73.2,12.2,https://breakfastatlas.com/stats/
+WY,Wyoming,29,587618,4.94,44.8,10.3,https://breakfastatlas.com/stats/
+SD,South Dakota,28,924669,3.03,64.3,7.1,https://breakfastatlas.com/stats/
+ND,North Dakota,23,796568,2.89,65.2,13.0,https://breakfastatlas.com/stats/

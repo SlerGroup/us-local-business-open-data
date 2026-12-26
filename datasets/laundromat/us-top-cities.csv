@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,910,https://laundromatatlas.com/new-york/new-york/,https://laundromatatlas.com/stats/
+2,Los Angeles,CA,California,466,https://laundromatatlas.com/california/los-angeles/,https://laundromatatlas.com/stats/
+3,Brooklyn,NY,New York,449,https://laundromatatlas.com/new-york/brooklyn/,https://laundromatatlas.com/stats/
+4,Houston,TX,Texas,420,https://laundromatatlas.com/texas/houston/,https://laundromatatlas.com/stats/
+5,Chicago,IL,Illinois,302,https://laundromatatlas.com/illinois/chicago/,https://laundromatatlas.com/stats/
+6,Bronx,NY,New York,190,https://laundromatatlas.com/new-york/bronx/,https://laundromatatlas.com/stats/
+7,Philadelphia,PA,Pennsylvania,184,https://laundromatatlas.com/pennsylvania/philadelphia/,https://laundromatatlas.com/stats/
+8,San Francisco,CA,California,169,https://laundromatatlas.com/california/san-francisco/,https://laundromatatlas.com/stats/
+9,Dallas,TX,Texas,164,https://laundromatatlas.com/texas/dallas/,https://laundromatatlas.com/stats/
+10,San Antonio,TX,Texas,162,https://laundromatatlas.com/texas/san-antonio/,https://laundromatatlas.com/stats/
+11,Miami,FL,Florida,158,https://laundromatatlas.com/florida/miami/,https://laundromatatlas.com/stats/
+12,San Diego,CA,California,139,https://laundromatatlas.com/california/san-diego/,https://laundromatatlas.com/stats/
+13,Phoenix,AZ,Arizona,103,https://laundromatatlas.com/arizona/phoenix/,https://laundromatatlas.com/stats/
+14,San Jose,CA,California,96,https://laundromatatlas.com/california/san-jose/,https://laundromatatlas.com/stats/
+15,Jacksonville,FL,Florida,95,https://laundromatatlas.com/florida/jacksonville/,https://laundromatatlas.com/stats/
+16,Long Beach,CA,California,92,https://laundromatatlas.com/california/long-beach/,https://laundromatatlas.com/stats/
+17,Tampa,FL,Florida,91,https://laundromatatlas.com/florida/tampa/,https://laundromatatlas.com/stats/
+18,Austin,TX,Texas,89,https://laundromatatlas.com/texas/austin/,https://laundromatatlas.com/stats/
+19,Las Vegas,NV,Nevada,83,https://laundromatatlas.com/nevada/las-vegas/,https://laundromatatlas.com/stats/
+20,Fort Worth,TX,Texas,76,https://laundromatatlas.com/texas/fort-worth/,https://laundromatatlas.com/stats/
+21,Newark,NJ,New Jersey,70,https://laundromatatlas.com/new-jersey/newark/,https://laundromatatlas.com/stats/
+22,Sacramento,CA,California,70,https://laundromatatlas.com/california/sacramento/,https://laundromatatlas.com/stats/
+23,Boston,MA,Massachusetts,66,https://laundromatatlas.com/massachusetts/boston/,https://laundromatatlas.com/stats/
+24,Orlando,FL,Florida,66,https://laundromatatlas.com/florida/orlando/,https://laundromatatlas.com/stats/
+25,El Paso,TX,Texas,64,https://laundromatatlas.com/texas/el-paso/,https://laundromatatlas.com/stats/
+26,Atlanta,GA,Georgia,63,https://laundromatatlas.com/georgia/atlanta/,https://laundromatatlas.com/stats/
+27,Jersey City,NJ,New Jersey,62,https://laundromatatlas.com/new-jersey/jersey-city/,https://laundromatatlas.com/stats/
+28,Oklahoma City,OK,Oklahoma,62,https://laundromatatlas.com/oklahoma/oklahoma-city/,https://laundromatatlas.com/stats/
+29,Memphis,TN,Tennessee,61,https://laundromatatlas.com/tennessee/memphis/,https://laundromatatlas.com/stats/
+30,Oakland,CA,California,61,https://laundromatatlas.com/california/oakland/,https://laundromatatlas.com/stats/
+31,Baltimore,MD,Maryland,60,https://laundromatatlas.com/maryland/baltimore/,https://laundromatatlas.com/stats/
+32,Charlotte,NC,North Carolina,60,https://laundromatatlas.com/north-carolina/charlotte/,https://laundromatatlas.com/stats/
+33,Hialeah,FL,Florida,60,https://laundromatatlas.com/florida/hialeah/,https://laundromatatlas.com/stats/
+34,Milwaukee,WI,Wisconsin,60,https://laundromatatlas.com/wisconsin/milwaukee/,https://laundromatatlas.com/stats/
+35,Anaheim,CA,California,56,https://laundromatatlas.com/california/anaheim/,https://laundromatatlas.com/stats/
+36,Fresno,CA,California,55,https://laundromatatlas.com/california/fresno/,https://laundromatatlas.com/stats/
+37,Tucson,AZ,Arizona,54,https://laundromatatlas.com/arizona/tucson/,https://laundromatatlas.com/stats/
+38,Indianapolis,IN,Indiana,53,https://laundromatatlas.com/indiana/indianapolis/,https://laundromatatlas.com/stats/
+39,Louisville,KY,Kentucky,52,https://laundromatatlas.com/kentucky/louisville/,https://laundromatatlas.com/stats/
+40,Astoria,NY,New York,49,https://laundromatatlas.com/new-york/astoria/,https://laundromatatlas.com/stats/
+41,Kansas City,MO,Missouri,49,https://laundromatatlas.com/missouri/kansas-city/,https://laundromatatlas.com/stats/
+42,Denver,CO,Colorado,48,https://laundromatatlas.com/colorado/denver/,https://laundromatatlas.com/stats/
+43,Portland,OR,Oregon,48,https://laundromatatlas.com/oregon/portland/,https://laundromatatlas.com/stats/
+44,Colorado Springs,CO,Colorado,46,https://laundromatatlas.com/colorado/colorado-springs/,https://laundromatatlas.com/stats/
+45,Columbus,OH,Ohio,46,https://laundromatatlas.com/ohio/columbus/,https://laundromatatlas.com/stats/
+46,Detroit,MI,Michigan,46,https://laundromatatlas.com/michigan/detroit/,https://laundromatatlas.com/stats/
+47,Jamaica,NY,New York,46,https://laundromatatlas.com/new-york/jamaica/,https://laundromatatlas.com/stats/
+48,Nashville,TN,Tennessee,46,https://laundromatatlas.com/tennessee/nashville/,https://laundromatatlas.com/stats/
+49,St Petersburg,FL,Florida,46,https://laundromatatlas.com/florida/st-petersburg/,https://laundromatatlas.com/stats/
+50,Albuquerque,NM,New Mexico,45,https://laundromatatlas.com/new-mexico/albuquerque/,https://laundromatatlas.com/stats/
+51,St Louis,MO,Missouri,45,https://laundromatatlas.com/missouri/st-louis/,https://laundromatatlas.com/stats/
+52,Richmond,VA,Virginia,44,https://laundromatatlas.com/virginia/richmond/,https://laundromatatlas.com/stats/
+53,Paterson,NJ,New Jersey,43,https://laundromatatlas.com/new-jersey/paterson/,https://laundromatatlas.com/stats/
+54,Pittsburgh,PA,Pennsylvania,43,https://laundromatatlas.com/pennsylvania/pittsburgh/,https://laundromatatlas.com/stats/
+55,Tulsa,OK,Oklahoma,41,https://laundromatatlas.com/oklahoma/tulsa/,https://laundromatatlas.com/stats/
+56,Elizabeth,NJ,New Jersey,40,https://laundromatatlas.com/new-jersey/elizabeth/,https://laundromatatlas.com/stats/
+57,Baton Rouge,LA,Louisiana,39,https://laundromatatlas.com/louisiana/baton-rouge/,https://laundromatatlas.com/stats/
+58,Santa Ana,CA,California,39,https://laundromatatlas.com/california/santa-ana/,https://laundromatatlas.com/stats/
+59,Staten Island,NY,New York,39,https://laundromatatlas.com/new-york/staten-island/,https://laundromatatlas.com/stats/
+60,Buffalo,NY,New York,38,https://laundromatatlas.com/new-york/buffalo/,https://laundromatatlas.com/stats/
+61,Cleveland,OH,Ohio,38,https://laundromatatlas.com/ohio/cleveland/,https://laundromatatlas.com/stats/
+62,Flushing,NY,New York,38,https://laundromatatlas.com/new-york/flushing/,https://laundromatatlas.com/stats/
+63,Minneapolis,MN,Minnesota,38,https://laundromatatlas.com/minnesota/minneapolis/,https://laundromatatlas.com/stats/
+64,Yonkers,NY,New York,38,https://laundromatatlas.com/new-york/yonkers/,https://laundromatatlas.com/stats/
+65,Bakersfield,CA,California,37,https://laundromatatlas.com/california/bakersfield/,https://laundromatatlas.com/stats/
+66,Corpus Christi,TX,Texas,37,https://laundromatatlas.com/texas/corpus-christi/,https://laundromatatlas.com/stats/
+67,New Orleans,LA,Louisiana,36,https://laundromatatlas.com/louisiana/new-orleans/,https://laundromatatlas.com/stats/
+68,Rochester,NY,New York,36,https://laundromatatlas.com/new-york/rochester/,https://laundromatatlas.com/stats/
+69,Omaha,NE,Nebraska,35,https://laundromatatlas.com/nebraska/omaha/,https://laundromatatlas.com/stats/
+70,Wichita,KS,Kansas,35,https://laundromatatlas.com/kansas/wichita/,https://laundromatatlas.com/stats/
+71,Cincinnati,OH,Ohio,34,https://laundromatatlas.com/ohio/cincinnati/,https://laundromatatlas.com/stats/
+72,Mesa,AZ,Arizona,34,https://laundromatatlas.com/arizona/mesa/,https://laundromatatlas.com/stats/
+73,Arlington,TX,Texas,33,https://laundromatatlas.com/texas/arlington/,https://laundromatatlas.com/stats/
+74,Akron,OH,Ohio,32,https://laundromatatlas.com/ohio/akron/,https://laundromatatlas.com/stats/
+75,Providence,RI,Rhode Island,32,https://laundromatatlas.com/rhode-island/providence/,https://laundromatatlas.com/stats/
+76,Raleigh,NC,North Carolina,32,https://laundromatatlas.com/north-carolina/raleigh/,https://laundromatatlas.com/stats/
+77,West Palm Beach,FL,Florida,32,https://laundromatatlas.com/florida/west-palm-beach/,https://laundromatatlas.com/stats/
+78,Hempstead,NY,New York,31,https://laundromatatlas.com/new-york/hempstead/,https://laundromatatlas.com/stats/
+79,Honolulu,HI,Hawaii,31,https://laundromatatlas.com/hawaii/honolulu/,https://laundromatatlas.com/stats/
+80,Pasadena,TX,Texas,31,https://laundromatatlas.com/texas/pasadena/,https://laundromatatlas.com/stats/
+81,Seattle,WA,Washington,31,https://laundromatatlas.com/washington/seattle/,https://laundromatatlas.com/stats/
+82,Garland,TX,Texas,30,https://laundromatatlas.com/texas/garland/,https://laundromatatlas.com/stats/
+83,Hyattsville,MD,Maryland,30,https://laundromatatlas.com/maryland/hyattsville/,https://laundromatatlas.com/stats/
+84,Inglewood,CA,California,30,https://laundromatatlas.com/california/inglewood/,https://laundromatatlas.com/stats/
+85,Knoxville,TN,Tennessee,30,https://laundromatatlas.com/tennessee/knoxville/,https://laundromatatlas.com/stats/
+86,Reading,PA,Pennsylvania,30,https://laundromatatlas.com/pennsylvania/reading/,https://laundromatatlas.com/stats/
+87,Salt Lake City,UT,Utah,30,https://laundromatatlas.com/utah/salt-lake-city/,https://laundromatatlas.com/stats/
+88,Bridgeport,CT,Connecticut,29,https://laundromatatlas.com/connecticut/bridgeport/,https://laundromatatlas.com/stats/
+89,Brownsville,TX,Texas,29,https://laundromatatlas.com/texas/brownsville/,https://laundromatatlas.com/stats/
+90,Des Moines,IA,Iowa,29,https://laundromatatlas.com/iowa/des-moines/,https://laundromatatlas.com/stats/
+91,Lexington,KY,Kentucky,29,https://laundromatatlas.com/kentucky/lexington/,https://laundromatatlas.com/stats/
+92,Washington,DC,District of Columbia,29,https://laundromatatlas.com/district-of-columbia/washington/,https://laundromatatlas.com/stats/
+93,Compton,CA,California,28,https://laundromatatlas.com/california/compton/,https://laundromatatlas.com/stats/
+94,Dayton,OH,Ohio,28,https://laundromatatlas.com/ohio/dayton/,https://laundromatatlas.com/stats/
+95,Marietta,GA,Georgia,28,https://laundromatatlas.com/georgia/marietta/,https://laundromatatlas.com/stats/
+96,Mobile,AL,Alabama,28,https://laundromatatlas.com/alabama/mobile/,https://laundromatatlas.com/stats/
+97,North Hollywood,CA,California,28,https://laundromatatlas.com/california/north-hollywood/,https://laundromatatlas.com/stats/
+98,Riverside,CA,California,28,https://laundromatatlas.com/california/riverside/,https://laundromatatlas.com/stats/
+99,Bradenton,FL,Florida,27,https://laundromatatlas.com/florida/bradenton/,https://laundromatatlas.com/stats/
+100,St Paul,MN,Minnesota,27,https://laundromatatlas.com/minnesota/st-paul/,https://laundromatatlas.com/stats/
+101,Tacoma,WA,Washington,27,https://laundromatatlas.com/washington/tacoma/,https://laundromatatlas.com/stats/
+102,Chula Vista,CA,California,26,https://laundromatatlas.com/california/chula-vista/,https://laundromatatlas.com/stats/
+103,Columbia,SC,South Carolina,26,https://laundromatatlas.com/south-carolina/columbia/,https://laundromatatlas.com/stats/
+104,Greensboro,NC,North Carolina,26,https://laundromatatlas.com/north-carolina/greensboro/,https://laundromatatlas.com/stats/
+105,Irving,TX,Texas,26,https://laundromatatlas.com/texas/irving/,https://laundromatatlas.com/stats/
+106,Oxnard,CA,California,26,https://laundromatatlas.com/california/oxnard/,https://laundromatatlas.com/stats/
+107,Pensacola,FL,Florida,26,https://laundromatatlas.com/florida/pensacola/,https://laundromatatlas.com/stats/
+108,Aurora,CO,Colorado,25,https://laundromatatlas.com/colorado/aurora/,https://laundromatatlas.com/stats/
+109,Ridgewood,NY,New York,25,https://laundromatatlas.com/new-york/ridgewood/,https://laundromatatlas.com/stats/
+110,San Bernardino,CA,California,25,https://laundromatatlas.com/california/san-bernardino/,https://laundromatatlas.com/stats/
+111,Stockton,CA,California,25,https://laundromatatlas.com/california/stockton/,https://laundromatatlas.com/stats/
+112,Union City,NJ,New Jersey,25,https://laundromatatlas.com/new-jersey/union-city/,https://laundromatatlas.com/stats/
+113,Decatur,GA,Georgia,24,https://laundromatatlas.com/georgia/decatur/,https://laundromatatlas.com/stats/
+114,Glendale,CA,California,24,https://laundromatatlas.com/california/glendale/,https://laundromatatlas.com/stats/
+115,Huntington Park,CA,California,24,https://laundromatatlas.com/california/huntington-park/,https://laundromatatlas.com/stats/
+116,New Haven,CT,Connecticut,24,https://laundromatatlas.com/connecticut/new-haven/,https://laundromatatlas.com/stats/
+117,Norfolk,VA,Virginia,24,https://laundromatatlas.com/virginia/norfolk/,https://laundromatatlas.com/stats/
+118,Virginia Beach,VA,Virginia,24,https://laundromatatlas.com/virginia/virginia-beach/,https://laundromatatlas.com/stats/
+119,Wilmington,DE,Delaware,24,https://laundromatatlas.com/delaware/wilmington/,https://laundromatatlas.com/stats/
+120,Winston-Salem,NC,North Carolina,24,https://laundromatatlas.com/north-carolina/winston-salem/,https://laundromatatlas.com/stats/
+121,Amarillo,TX,Texas,23,https://laundromatatlas.com/texas/amarillo/,https://laundromatatlas.com/stats/
+122,Brockton,MA,Massachusetts,23,https://laundromatatlas.com/massachusetts/brockton/,https://laundromatatlas.com/stats/
+123,Hayward,CA,California,23,https://laundromatatlas.com/california/hayward/,https://laundromatatlas.com/stats/
+124,Orange,CA,California,23,https://laundromatatlas.com/california/orange/,https://laundromatatlas.com/stats/
+125,Toledo,OH,Ohio,23,https://laundromatatlas.com/ohio/toledo/,https://laundromatatlas.com/stats/
+126,Albany,NY,New York,22,https://laundromatatlas.com/new-york/albany/,https://laundromatatlas.com/stats/
+127,Downey,CA,California,22,https://laundromatatlas.com/california/downey/,https://laundromatatlas.com/stats/
+128,Durham,NC,North Carolina,22,https://laundromatatlas.com/north-carolina/durham/,https://laundromatatlas.com/stats/
+129,Fall River,MA,Massachusetts,22,https://laundromatatlas.com/massachusetts/fall-river/,https://laundromatatlas.com/stats/
+130,Grand Rapids,MI,Michigan,22,https://laundromatatlas.com/michigan/grand-rapids/,https://laundromatatlas.com/stats/
+131,Jackson Heights,NY,New York,22,https://laundromatatlas.com/new-york/jackson-heights/,https://laundromatatlas.com/stats/
+132,Passaic,NJ,New Jersey,22,https://laundromatatlas.com/new-jersey/passaic/,https://laundromatatlas.com/stats/
+133,Salinas,CA,California,22,https://laundromatatlas.com/california/salinas/,https://laundromatatlas.com/stats/
+134,Springfield,MA,Massachusetts,22,https://laundromatatlas.com/massachusetts/springfield/,https://laundromatatlas.com/stats/
+135,Allentown,PA,Pennsylvania,21,https://laundromatatlas.com/pennsylvania/allentown/,https://laundromatatlas.com/stats/
+136,Erie,PA,Pennsylvania,21,https://laundromatatlas.com/pennsylvania/erie/,https://laundromatatlas.com/stats/
+137,Glendale,AZ,Arizona,21,https://laundromatatlas.com/arizona/glendale/,https://laundromatatlas.com/stats/
+138,Laredo,TX,Texas,21,https://laundromatatlas.com/texas/laredo/,https://laundromatatlas.com/stats/
+139,Madison,WI,Wisconsin,21,https://laundromatatlas.com/wisconsin/madison/,https://laundromatatlas.com/stats/
+140,New Bedford,MA,Massachusetts,21,https://laundromatatlas.com/massachusetts/new-bedford/,https://laundromatatlas.com/stats/
+141,Savannah,GA,Georgia,21,https://laundromatatlas.com/georgia/savannah/,https://laundromatatlas.com/stats/
+142,Syracuse,NY,New York,21,https://laundromatatlas.com/new-york/syracuse/,https://laundromatatlas.com/stats/
+143,Whittier,CA,California,21,https://laundromatatlas.com/california/whittier/,https://laundromatatlas.com/stats/
+144,Fort Wayne,IN,Indiana,20,https://laundromatatlas.com/indiana/fort-wayne/,https://laundromatatlas.com/stats/
+145,Hollywood,FL,Florida,20,https://laundromatatlas.com/florida/hollywood/,https://laundromatatlas.com/stats/
+146,Lincoln,NE,Nebraska,20,https://laundromatatlas.com/nebraska/lincoln/,https://laundromatatlas.com/stats/
+147,Stamford,CT,Connecticut,20,https://laundromatatlas.com/connecticut/stamford/,https://laundromatatlas.com/stats/
+148,Anchorage,AK,Alaska,19,https://laundromatatlas.com/alaska/anchorage/,https://laundromatatlas.com/stats/
+149,Boise,ID,Idaho,19,https://laundromatatlas.com/idaho/boise/,https://laundromatatlas.com/stats/
+150,El Monte,CA,California,19,https://laundromatatlas.com/california/el-monte/,https://laundromatatlas.com/stats/
+151,Fort Lauderdale,FL,Florida,19,https://laundromatatlas.com/florida/fort-lauderdale/,https://laundromatatlas.com/stats/
+152,Fullerton,CA,California,19,https://laundromatatlas.com/california/fullerton/,https://laundromatatlas.com/stats/
+153,Gardena,CA,California,19,https://laundromatatlas.com/california/gardena/,https://laundromatatlas.com/stats/
+154,Montgomery,AL,Alabama,19,https://laundromatatlas.com/alabama/montgomery/,https://laundromatatlas.com/stats/
+155,Pompano Beach,FL,Florida,19,https://laundromatatlas.com/florida/pompano-beach/,https://laundromatatlas.com/stats/
+156,Reno,NV,Nevada,19,https://laundromatatlas.com/nevada/reno/,https://laundromatatlas.com/stats/
+157,Springfield,MO,Missouri,19,https://laundromatatlas.com/missouri/springfield/,https://laundromatatlas.com/stats/
+158,Trenton,NJ,New Jersey,19,https://laundromatatlas.com/new-jersey/trenton/,https://laundromatatlas.com/stats/
+159,Van Nuys,CA,California,19,https://laundromatatlas.com/california/van-nuys/,https://laundromatatlas.com/stats/
+160,Waukegan,IL,Illinois,19,https://laundromatatlas.com/illinois/waukegan/,https://laundromatatlas.com/stats/
+161,Woodside,NY,New York,19,https://laundromatatlas.com/new-york/woodside/,https://laundromatatlas.com/stats/
+162,Alexandria,VA,Virginia,18,https://laundromatatlas.com/virginia/alexandria/,https://laundromatatlas.com/stats/
+163,Birmingham,AL,Alabama,18,https://laundromatatlas.com/alabama/birmingham/,https://laundromatatlas.com/stats/
+164,Chattanooga,TN,Tennessee,18,https://laundromatatlas.com/tennessee/chattanooga/,https://laundromatatlas.com/stats/
+165,Clearwater,FL,Florida,18,https://laundromatatlas.com/florida/clearwater/,https://laundromatatlas.com/stats/
+166,Cranston,RI,Rhode Island,18,https://laundromatatlas.com/rhode-island/cranston/,https://laundromatatlas.com/stats/
+167,Escondido,CA,California,18,https://laundromatatlas.com/california/escondido/,https://laundromatatlas.com/stats/
+168,Hartford,CT,Connecticut,18,https://laundromatatlas.com/connecticut/hartford/,https://laundromatatlas.com/stats/
+169,Joliet,IL,Illinois,18,https://laundromatatlas.com/illinois/joliet/,https://laundromatatlas.com/stats/
+170,Lowell,MA,Massachusetts,18,https://laundromatatlas.com/massachusetts/lowell/,https://laundromatatlas.com/stats/
+171,National City,CA,California,18,https://laundromatatlas.com/california/national-city/,https://laundromatatlas.com/stats/
+172,Newport News,VA,Virginia,18,https://laundromatatlas.com/virginia/newport-news/,https://laundromatatlas.com/stats/
+173,Ocala,FL,Florida,18,https://laundromatatlas.com/florida/ocala/,https://laundromatatlas.com/stats/
+174,Ozone Park,NY,New York,18,https://laundromatatlas.com/new-york/ozone-park/,https://laundromatatlas.com/stats/
+175,Pomona,CA,California,18,https://laundromatatlas.com/california/pomona/,https://laundromatatlas.com/stats/
+176,Shreveport,LA,Louisiana,18,https://laundromatatlas.com/louisiana/shreveport/,https://laundromatatlas.com/stats/
+177,Augusta,GA,Georgia,17,https://laundromatatlas.com/georgia/augusta/,https://laundromatatlas.com/stats/
+178,Baytown,TX,Texas,17,https://laundromatatlas.com/texas/baytown/,https://laundromatatlas.com/stats/
+179,Daly City,CA,California,17,https://laundromatatlas.com/california/daly-city/,https://laundromatatlas.com/stats/
+180,Fayetteville,NC,North Carolina,17,https://laundromatatlas.com/north-carolina/fayetteville/,https://laundromatatlas.com/stats/
+181,Gainesville,FL,Florida,17,https://laundromatatlas.com/florida/gainesville/,https://laundromatatlas.com/stats/
+182,Grand Prairie,TX,Texas,17,https://laundromatatlas.com/texas/grand-prairie/,https://laundromatatlas.com/stats/
+183,Jackson,MS,Mississippi,17,https://laundromatatlas.com/mississippi/jackson/,https://laundromatatlas.com/stats/
+184,Kansas City,KS,Kansas,17,https://laundromatatlas.com/kansas/kansas-city/,https://laundromatatlas.com/stats/
+185,Kissimmee,FL,Florida,17,https://laundromatatlas.com/florida/kissimmee/,https://laundromatatlas.com/stats/
+186,Lubbock,TX,Texas,17,https://laundromatatlas.com/texas/lubbock/,https://laundromatatlas.com/stats/
+187,Modesto,CA,California,17,https://laundromatatlas.com/california/modesto/,https://laundromatatlas.com/stats/
+188,Mountain View,CA,California,17,https://laundromatatlas.com/california/mountain-view/,https://laundromatatlas.com/stats/
+189,Poughkeepsie,NY,New York,17,https://laundromatatlas.com/new-york/poughkeepsie/,https://laundromatatlas.com/stats/
+190,Santa Maria,CA,California,17,https://laundromatatlas.com/california/santa-maria/,https://laundromatatlas.com/stats/
+191,Schenectady,NY,New York,17,https://laundromatatlas.com/new-york/schenectady/,https://laundromatatlas.com/stats/
+192,Spokane,WA,Washington,17,https://laundromatatlas.com/washington/spokane/,https://laundromatatlas.com/stats/
+193,Waterbury,CT,Connecticut,17,https://laundromatatlas.com/connecticut/waterbury/,https://laundromatatlas.com/stats/
+194,Worcester,MA,Massachusetts,17,https://laundromatatlas.com/massachusetts/worcester/,https://laundromatatlas.com/stats/
+195,Bay Shore,NY,New York,16,https://laundromatatlas.com/new-york/bay-shore/,https://laundromatatlas.com/stats/
+196,Clifton,NJ,New Jersey,16,https://laundromatatlas.com/new-jersey/clifton/,https://laundromatatlas.com/stats/
+197,Elgin,IL,Illinois,16,https://laundromatatlas.com/illinois/elgin/,https://laundromatatlas.com/stats/
+198,Gallup,NM,New Mexico,16,https://laundromatatlas.com/new-mexico/gallup/,https://laundromatatlas.com/stats/
+199,Lake Worth Beach,FL,Florida,16,https://laundromatatlas.com/florida/lake-worth-beach/,https://laundromatatlas.com/stats/
+200,Lakeland,FL,Florida,16,https://laundromatatlas.com/florida/lakeland/,https://laundromatatlas.com/stats/
+201,Largo,FL,Florida,16,https://laundromatatlas.com/florida/largo/,https://laundromatatlas.com/stats/
+202,Little Rock,AR,Arkansas,16,https://laundromatatlas.com/arkansas/little-rock/,https://laundromatatlas.com/stats/
+203,Mesquite,TX,Texas,16,https://laundromatatlas.com/texas/mesquite/,https://laundromatatlas.com/stats/
+204,Mission,TX,Texas,16,https://laundromatatlas.com/texas/mission/,https://laundromatatlas.com/stats/
+205,North Charleston,SC,South Carolina,16,https://laundromatatlas.com/south-carolina/north-charleston/,https://laundromatatlas.com/stats/
+206,Oceanside,CA,California,16,https://laundromatatlas.com/california/oceanside/,https://laundromatatlas.com/stats/
+207,Ontario,CA,California,16,https://laundromatatlas.com/california/ontario/,https://laundromatatlas.com/stats/
+208,Sarasota,FL,Florida,16,https://laundromatatlas.com/florida/sarasota/,https://laundromatatlas.com/stats/
+209,Somerville,MA,Massachusetts,16,https://laundromatatlas.com/massachusetts/somerville/,https://laundromatatlas.com/stats/
+210,South Gate,CA,California,16,https://laundromatatlas.com/california/south-gate/,https://laundromatatlas.com/stats/
+211,Albany,GA,Georgia,15,https://laundromatatlas.com/georgia/albany/,https://laundromatatlas.com/stats/
+212,Aurora,IL,Illinois,15,https://laundromatatlas.com/illinois/aurora/,https://laundromatatlas.com/stats/
+213,Brookhaven,NY,New York,15,https://laundromatatlas.com/new-york/brookhaven/,https://laundromatatlas.com/stats/
+214,Charleston,SC,South Carolina,15,https://laundromatatlas.com/south-carolina/charleston/,https://laundromatatlas.com/stats/
+215,Danbury,CT,Connecticut,15,https://laundromatatlas.com/connecticut/danbury/,https://laundromatatlas.com/stats/
+216,Fort Smith,AR,Arkansas,15,https://laundromatatlas.com/arkansas/fort-smith/,https://laundromatatlas.com/stats/
+217,Fort Walton Beach,FL,Florida,15,https://laundromatatlas.com/florida/fort-walton-beach/,https://laundromatatlas.com/stats/
+218,Fredericksburg,VA,Virginia,15,https://laundromatatlas.com/virginia/fredericksburg/,https://laundromatatlas.com/stats/
+219,Greenville,SC,South Carolina,15,https://laundromatatlas.com/south-carolina/greenville/,https://laundromatatlas.com/stats/
+220,Homestead,FL,Florida,15,https://laundromatatlas.com/florida/homestead/,https://laundromatatlas.com/stats/
+221,Irvington,NJ,New Jersey,15,https://laundromatatlas.com/new-jersey/irvington/,https://laundromatatlas.com/stats/
+222,Long Island City,NY,New York,15,https://laundromatatlas.com/new-york/long-island-city/,https://laundromatatlas.com/stats/
+223,Manchester,NH,New Hampshire,15,https://laundromatatlas.com/new-hampshire/manchester/,https://laundromatatlas.com/stats/
+224,Miami Beach,FL,Florida,15,https://laundromatatlas.com/florida/miami-beach/,https://laundromatatlas.com/stats/
+225,Mt Vernon,NY,New York,15,https://laundromatatlas.com/new-york/mt-vernon/,https://laundromatatlas.com/stats/
+226,Odessa,TX,Texas,15,https://laundromatatlas.com/texas/odessa/,https://laundromatatlas.com/stats/
+227,Pasadena,CA,California,15,https://laundromatatlas.com/california/pasadena/,https://laundromatatlas.com/stats/
+228,Pawtucket,RI,Rhode Island,15,https://laundromatatlas.com/rhode-island/pawtucket/,https://laundromatatlas.com/stats/
+229,Perth Amboy,NJ,New Jersey,15,https://laundromatatlas.com/new-jersey/perth-amboy/,https://laundromatatlas.com/stats/
+230,Torrance,CA,California,15,https://laundromatatlas.com/california/torrance/,https://laundromatatlas.com/stats/
+231,Troy,NY,New York,15,https://laundromatatlas.com/new-york/troy/,https://laundromatatlas.com/stats/
+232,Vancouver,WA,Washington,15,https://laundromatatlas.com/washington/vancouver/,https://laundromatatlas.com/stats/
+233,Ventura,CA,California,15,https://laundromatatlas.com/california/ventura/,https://laundromatatlas.com/stats/
+234,Waco,TX,Texas,15,https://laundromatatlas.com/texas/waco/,https://laundromatatlas.com/stats/
+235,West New York,NJ,New Jersey,15,https://laundromatatlas.com/new-jersey/west-new-york/,https://laundromatatlas.com/stats/
+236,Bayonne,NJ,New Jersey,14,https://laundromatatlas.com/new-jersey/bayonne/,https://laundromatatlas.com/stats/
+237,Columbus,GA,Georgia,14,https://laundromatatlas.com/georgia/columbus/,https://laundromatatlas.com/stats/
+238,Costa Mesa,CA,California,14,https://laundromatatlas.com/california/costa-mesa/,https://laundromatatlas.com/stats/
+239,East Orange,NJ,New Jersey,14,https://laundromatatlas.com/new-jersey/east-orange/,https://laundromatatlas.com/stats/
+240,Hagerstown,MD,Maryland,14,https://laundromatatlas.com/maryland/hagerstown/,https://laundromatatlas.com/stats/
+241,Lancaster,PA,Pennsylvania,14,https://laundromatatlas.com/pennsylvania/lancaster/,https://laundromatatlas.com/stats/
+242,Lewisville,TX,Texas,14,https://laundromatatlas.com/texas/lewisville/,https://laundromatatlas.com/stats/
+243,McAllen,TX,Texas,14,https://laundromatatlas.com/texas/mcallen/,https://laundromatatlas.com/stats/
+244,Melbourne,FL,Florida,14,https://laundromatatlas.com/florida/melbourne/,https://laundromatatlas.com/stats/
+245,Naples,FL,Florida,14,https://laundromatatlas.com/florida/naples/,https://laundromatatlas.com/stats/
+246,Salem,OR,Oregon,14,https://laundromatatlas.com/oregon/salem/,https://laundromatatlas.com/stats/
+247,Westminster,CA,California,14,https://laundromatatlas.com/california/westminster/,https://laundromatatlas.com/stats/
+248,Woodbridge,VA,Virginia,14,https://laundromatatlas.com/virginia/woodbridge/,https://laundromatatlas.com/stats/
+249,York,PA,Pennsylvania,14,https://laundromatatlas.com/pennsylvania/york/,https://laundromatatlas.com/stats/
+250,Atlantic City,NJ,New Jersey,13,https://laundromatatlas.com/new-jersey/atlantic-city/,https://laundromatatlas.com/stats/

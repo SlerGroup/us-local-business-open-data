@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Miami,FL,Florida,227,https://plantnurseryatlas.com/florida/miami/,https://plantnurseryatlas.com/stats/
+2,Homestead,FL,Florida,139,https://plantnurseryatlas.com/florida/homestead/,https://plantnurseryatlas.com/stats/
+3,Houston,TX,Texas,124,https://plantnurseryatlas.com/texas/houston/,https://plantnurseryatlas.com/stats/
+4,Los Angeles,CA,California,118,https://plantnurseryatlas.com/california/los-angeles/,https://plantnurseryatlas.com/stats/
+5,Portland,OR,Oregon,80,https://plantnurseryatlas.com/oregon/portland/,https://plantnurseryatlas.com/stats/
+6,Phoenix,AZ,Arizona,75,https://plantnurseryatlas.com/arizona/phoenix/,https://plantnurseryatlas.com/stats/
+7,New York,NY,New York,72,https://plantnurseryatlas.com/new-york/new-york/,https://plantnurseryatlas.com/stats/
+8,Apopka,FL,Florida,67,https://plantnurseryatlas.com/florida/apopka/,https://plantnurseryatlas.com/stats/
+9,Dallas,TX,Texas,65,https://plantnurseryatlas.com/texas/dallas/,https://plantnurseryatlas.com/stats/
+10,McMinnville,TN,Tennessee,65,https://plantnurseryatlas.com/tennessee/mcminnville/,https://plantnurseryatlas.com/stats/
+11,Denver,CO,Colorado,61,https://plantnurseryatlas.com/colorado/denver/,https://plantnurseryatlas.com/stats/
+12,Tucson,AZ,Arizona,56,https://plantnurseryatlas.com/arizona/tucson/,https://plantnurseryatlas.com/stats/
+13,San Antonio,TX,Texas,55,https://plantnurseryatlas.com/texas/san-antonio/,https://plantnurseryatlas.com/stats/
+14,Austin,TX,Texas,51,https://plantnurseryatlas.com/texas/austin/,https://plantnurseryatlas.com/stats/
+15,Fort Worth,TX,Texas,51,https://plantnurseryatlas.com/texas/fort-worth/,https://plantnurseryatlas.com/stats/
+16,Jacksonville,FL,Florida,51,https://plantnurseryatlas.com/florida/jacksonville/,https://plantnurseryatlas.com/stats/
+17,Oklahoma City,OK,Oklahoma,51,https://plantnurseryatlas.com/oklahoma/oklahoma-city/,https://plantnurseryatlas.com/stats/
+18,Salem,OR,Oregon,51,https://plantnurseryatlas.com/oregon/salem/,https://plantnurseryatlas.com/stats/
+19,Vista,CA,California,51,https://plantnurseryatlas.com/california/vista/,https://plantnurseryatlas.com/stats/
+20,Orlando,FL,Florida,50,https://plantnurseryatlas.com/florida/orlando/,https://plantnurseryatlas.com/stats/
+21,Fallbrook,CA,California,49,https://plantnurseryatlas.com/california/fallbrook/,https://plantnurseryatlas.com/stats/
+22,Tampa,FL,Florida,49,https://plantnurseryatlas.com/florida/tampa/,https://plantnurseryatlas.com/stats/
+23,Las Vegas,NV,Nevada,48,https://plantnurseryatlas.com/nevada/las-vegas/,https://plantnurseryatlas.com/stats/
+24,Chicago,IL,Illinois,46,https://plantnurseryatlas.com/illinois/chicago/,https://plantnurseryatlas.com/stats/
+25,Cincinnati,OH,Ohio,46,https://plantnurseryatlas.com/ohio/cincinnati/,https://plantnurseryatlas.com/stats/
+26,Forest Hill,LA,Louisiana,46,https://plantnurseryatlas.com/louisiana/forest-hill/,https://plantnurseryatlas.com/stats/
+27,Indianapolis,IN,Indiana,44,https://plantnurseryatlas.com/indiana/indianapolis/,https://plantnurseryatlas.com/stats/
+28,Loxahatchee,FL,Florida,44,https://plantnurseryatlas.com/florida/loxahatchee/,https://plantnurseryatlas.com/stats/
+29,Sacramento,CA,California,44,https://plantnurseryatlas.com/california/sacramento/,https://plantnurseryatlas.com/stats/
+30,Seattle,WA,Washington,44,https://plantnurseryatlas.com/washington/seattle/,https://plantnurseryatlas.com/stats/
+31,Colorado Springs,CO,Colorado,43,https://plantnurseryatlas.com/colorado/colorado-springs/,https://plantnurseryatlas.com/stats/
+32,San Diego,CA,California,42,https://plantnurseryatlas.com/california/san-diego/,https://plantnurseryatlas.com/stats/
+33,San Francisco,CA,California,42,https://plantnurseryatlas.com/california/san-francisco/,https://plantnurseryatlas.com/stats/
+34,Louisville,KY,Kentucky,40,https://plantnurseryatlas.com/kentucky/louisville/,https://plantnurseryatlas.com/stats/
+35,Naples,FL,Florida,40,https://plantnurseryatlas.com/florida/naples/,https://plantnurseryatlas.com/stats/
+36,San Jose,CA,California,39,https://plantnurseryatlas.com/california/san-jose/,https://plantnurseryatlas.com/stats/
+37,Davie,FL,Florida,38,https://plantnurseryatlas.com/florida/davie/,https://plantnurseryatlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,38,https://plantnurseryatlas.com/pennsylvania/pittsburgh/,https://plantnurseryatlas.com/stats/
+39,Brooklyn,NY,New York,36,https://plantnurseryatlas.com/new-york/brooklyn/,https://plantnurseryatlas.com/stats/
+40,Fresno,CA,California,36,https://plantnurseryatlas.com/california/fresno/,https://plantnurseryatlas.com/stats/
+41,Bridgeton,NJ,New Jersey,35,https://plantnurseryatlas.com/new-jersey/bridgeton/,https://plantnurseryatlas.com/stats/
+42,Charlotte,NC,North Carolina,35,https://plantnurseryatlas.com/north-carolina/charlotte/,https://plantnurseryatlas.com/stats/
+43,Columbus,OH,Ohio,35,https://plantnurseryatlas.com/ohio/columbus/,https://plantnurseryatlas.com/stats/
+44,Fort Myers,FL,Florida,35,https://plantnurseryatlas.com/florida/fort-myers/,https://plantnurseryatlas.com/stats/
+45,Kansas City,MO,Missouri,35,https://plantnurseryatlas.com/missouri/kansas-city/,https://plantnurseryatlas.com/stats/
+46,Santa Rosa,CA,California,35,https://plantnurseryatlas.com/california/santa-rosa/,https://plantnurseryatlas.com/stats/
+47,Riverside,CA,California,34,https://plantnurseryatlas.com/california/riverside/,https://plantnurseryatlas.com/stats/
+48,Eugene,OR,Oregon,33,https://plantnurseryatlas.com/oregon/eugene/,https://plantnurseryatlas.com/stats/
+49,Omaha,NE,Nebraska,33,https://plantnurseryatlas.com/nebraska/omaha/,https://plantnurseryatlas.com/stats/
+50,Wichita,KS,Kansas,31,https://plantnurseryatlas.com/kansas/wichita/,https://plantnurseryatlas.com/stats/
+51,Albuquerque,NM,New Mexico,30,https://plantnurseryatlas.com/new-mexico/albuquerque/,https://plantnurseryatlas.com/stats/
+52,Atlanta,GA,Georgia,29,https://plantnurseryatlas.com/georgia/atlanta/,https://plantnurseryatlas.com/stats/
+53,Knoxville,TN,Tennessee,29,https://plantnurseryatlas.com/tennessee/knoxville/,https://plantnurseryatlas.com/stats/
+54,Spokane,WA,Washington,29,https://plantnurseryatlas.com/washington/spokane/,https://plantnurseryatlas.com/stats/
+55,Bakersfield,CA,California,28,https://plantnurseryatlas.com/california/bakersfield/,https://plantnurseryatlas.com/stats/
+56,Kalamazoo,MI,Michigan,28,https://plantnurseryatlas.com/michigan/kalamazoo/,https://plantnurseryatlas.com/stats/
+57,Nashville,TN,Tennessee,28,https://plantnurseryatlas.com/tennessee/nashville/,https://plantnurseryatlas.com/stats/
+58,Raleigh,NC,North Carolina,28,https://plantnurseryatlas.com/north-carolina/raleigh/,https://plantnurseryatlas.com/stats/
+59,Sarasota,FL,Florida,28,https://plantnurseryatlas.com/florida/sarasota/,https://plantnurseryatlas.com/stats/
+60,Southwest Ranches,FL,Florida,28,https://plantnurseryatlas.com/florida/southwest-ranches/,https://plantnurseryatlas.com/stats/
+61,St Petersburg,FL,Florida,27,https://plantnurseryatlas.com/florida/st-petersburg/,https://plantnurseryatlas.com/stats/
+62,Virginia Beach,VA,Virginia,27,https://plantnurseryatlas.com/virginia/virginia-beach/,https://plantnurseryatlas.com/stats/
+63,Bend,OR,Oregon,26,https://plantnurseryatlas.com/oregon/bend/,https://plantnurseryatlas.com/stats/
+64,Delray Beach,FL,Florida,26,https://plantnurseryatlas.com/florida/delray-beach/,https://plantnurseryatlas.com/stats/
+65,Greensboro,NC,North Carolina,26,https://plantnurseryatlas.com/north-carolina/greensboro/,https://plantnurseryatlas.com/stats/
+66,Plant City,FL,Florida,26,https://plantnurseryatlas.com/florida/plant-city/,https://plantnurseryatlas.com/stats/
+67,Encinitas,CA,California,25,https://plantnurseryatlas.com/california/encinitas/,https://plantnurseryatlas.com/stats/
+68,Escondido,CA,California,25,https://plantnurseryatlas.com/california/escondido/,https://plantnurseryatlas.com/stats/
+69,St Louis,MO,Missouri,25,https://plantnurseryatlas.com/missouri/st-louis/,https://plantnurseryatlas.com/stats/
+70,Watsonville,CA,California,25,https://plantnurseryatlas.com/california/watsonville/,https://plantnurseryatlas.com/stats/
+71,Hillsboro,OR,Oregon,24,https://plantnurseryatlas.com/oregon/hillsboro/,https://plantnurseryatlas.com/stats/
+72,Lakeland,FL,Florida,24,https://plantnurseryatlas.com/florida/lakeland/,https://plantnurseryatlas.com/stats/
+73,Lexington,KY,Kentucky,24,https://plantnurseryatlas.com/kentucky/lexington/,https://plantnurseryatlas.com/stats/
+74,Pensacola,FL,Florida,24,https://plantnurseryatlas.com/florida/pensacola/,https://plantnurseryatlas.com/stats/
+75,Santa Barbara,CA,California,24,https://plantnurseryatlas.com/california/santa-barbara/,https://plantnurseryatlas.com/stats/
+76,Tyler,TX,Texas,24,https://plantnurseryatlas.com/texas/tyler/,https://plantnurseryatlas.com/stats/
+77,Bellingham,WA,Washington,23,https://plantnurseryatlas.com/washington/bellingham/,https://plantnurseryatlas.com/stats/
+78,Boring,OR,Oregon,23,https://plantnurseryatlas.com/oregon/boring/,https://plantnurseryatlas.com/stats/
+79,Cumming,GA,Georgia,23,https://plantnurseryatlas.com/georgia/cumming/,https://plantnurseryatlas.com/stats/
+80,Grand Rapids,MI,Michigan,23,https://plantnurseryatlas.com/michigan/grand-rapids/,https://plantnurseryatlas.com/stats/
+81,Honolulu,HI,Hawaii,23,https://plantnurseryatlas.com/hawaii/honolulu/,https://plantnurseryatlas.com/stats/
+82,Minneapolis,MN,Minnesota,23,https://plantnurseryatlas.com/minnesota/minneapolis/,https://plantnurseryatlas.com/stats/
+83,Tacoma,WA,Washington,23,https://plantnurseryatlas.com/washington/tacoma/,https://plantnurseryatlas.com/stats/
+84,Tulsa,OK,Oklahoma,23,https://plantnurseryatlas.com/oklahoma/tulsa/,https://plantnurseryatlas.com/stats/
+85,Visalia,CA,California,23,https://plantnurseryatlas.com/california/visalia/,https://plantnurseryatlas.com/stats/
+86,Winter Garden,FL,Florida,23,https://plantnurseryatlas.com/florida/winter-garden/,https://plantnurseryatlas.com/stats/
+87,Asheville,NC,North Carolina,22,https://plantnurseryatlas.com/north-carolina/asheville/,https://plantnurseryatlas.com/stats/
+88,Boynton Beach,FL,Florida,22,https://plantnurseryatlas.com/florida/boynton-beach/,https://plantnurseryatlas.com/stats/
+89,Canby,OR,Oregon,22,https://plantnurseryatlas.com/oregon/canby/,https://plantnurseryatlas.com/stats/
+90,Columbia,SC,South Carolina,22,https://plantnurseryatlas.com/south-carolina/columbia/,https://plantnurseryatlas.com/stats/
+91,Fort Wayne,IN,Indiana,22,https://plantnurseryatlas.com/indiana/fort-wayne/,https://plantnurseryatlas.com/stats/
+92,Lancaster,PA,Pennsylvania,22,https://plantnurseryatlas.com/pennsylvania/lancaster/,https://plantnurseryatlas.com/stats/
+93,Lincoln,NE,Nebraska,22,https://plantnurseryatlas.com/nebraska/lincoln/,https://plantnurseryatlas.com/stats/
+94,Long Beach,CA,California,22,https://plantnurseryatlas.com/california/long-beach/,https://plantnurseryatlas.com/stats/
+95,Oakland,CA,California,22,https://plantnurseryatlas.com/california/oakland/,https://plantnurseryatlas.com/stats/
+96,Ocala,FL,Florida,22,https://plantnurseryatlas.com/florida/ocala/,https://plantnurseryatlas.com/stats/
+97,Orange,CA,California,22,https://plantnurseryatlas.com/california/orange/,https://plantnurseryatlas.com/stats/
+98,Richmond,VA,Virginia,22,https://plantnurseryatlas.com/virginia/richmond/,https://plantnurseryatlas.com/stats/
+99,Salt Lake City,UT,Utah,22,https://plantnurseryatlas.com/utah/salt-lake-city/,https://plantnurseryatlas.com/stats/
+100,San Marcos,CA,California,22,https://plantnurseryatlas.com/california/san-marcos/,https://plantnurseryatlas.com/stats/
+101,Snohomish,WA,Washington,22,https://plantnurseryatlas.com/washington/snohomish/,https://plantnurseryatlas.com/stats/
+102,Waimanalo,HI,Hawaii,22,https://plantnurseryatlas.com/hawaii/waimanalo/,https://plantnurseryatlas.com/stats/
+103,West Palm Beach,FL,Florida,22,https://plantnurseryatlas.com/florida/west-palm-beach/,https://plantnurseryatlas.com/stats/
+104,Baton Rouge,LA,Louisiana,21,https://plantnurseryatlas.com/louisiana/baton-rouge/,https://plantnurseryatlas.com/stats/
+105,Fort Collins,CO,Colorado,21,https://plantnurseryatlas.com/colorado/fort-collins/,https://plantnurseryatlas.com/stats/
+106,Lake Worth Beach,FL,Florida,21,https://plantnurseryatlas.com/florida/lake-worth-beach/,https://plantnurseryatlas.com/stats/
+107,Pasadena,CA,California,21,https://plantnurseryatlas.com/california/pasadena/,https://plantnurseryatlas.com/stats/
+108,Tallahassee,FL,Florida,21,https://plantnurseryatlas.com/florida/tallahassee/,https://plantnurseryatlas.com/stats/
+109,Wilmington,NC,North Carolina,21,https://plantnurseryatlas.com/north-carolina/wilmington/,https://plantnurseryatlas.com/stats/
+110,York,PA,Pennsylvania,21,https://plantnurseryatlas.com/pennsylvania/york/,https://plantnurseryatlas.com/stats/
+111,Anchorage,AK,Alaska,20,https://plantnurseryatlas.com/alaska/anchorage/,https://plantnurseryatlas.com/stats/
+112,Brookhaven,NY,New York,20,https://plantnurseryatlas.com/new-york/brookhaven/,https://plantnurseryatlas.com/stats/
+113,Greenville,SC,South Carolina,20,https://plantnurseryatlas.com/south-carolina/greenville/,https://plantnurseryatlas.com/stats/
+114,Hudsonville,MI,Michigan,20,https://plantnurseryatlas.com/michigan/hudsonville/,https://plantnurseryatlas.com/stats/
+115,Milwaukee,WI,Wisconsin,20,https://plantnurseryatlas.com/wisconsin/milwaukee/,https://plantnurseryatlas.com/stats/
+116,Olympia,WA,Washington,20,https://plantnurseryatlas.com/washington/olympia/,https://plantnurseryatlas.com/stats/
+117,Ontario,CA,California,20,https://plantnurseryatlas.com/california/ontario/,https://plantnurseryatlas.com/stats/
+118,Palm City,FL,Florida,20,https://plantnurseryatlas.com/florida/palm-city/,https://plantnurseryatlas.com/stats/
+119,Philadelphia,PA,Pennsylvania,20,https://plantnurseryatlas.com/pennsylvania/philadelphia/,https://plantnurseryatlas.com/stats/
+120,Stockton,CA,California,20,https://plantnurseryatlas.com/california/stockton/,https://plantnurseryatlas.com/stats/
+121,Baltimore,MD,Maryland,19,https://plantnurseryatlas.com/maryland/baltimore/,https://plantnurseryatlas.com/stats/
+122,Billings,MT,Montana,19,https://plantnurseryatlas.com/montana/billings/,https://plantnurseryatlas.com/stats/
+123,Cleveland,OH,Ohio,19,https://plantnurseryatlas.com/ohio/cleveland/,https://plantnurseryatlas.com/stats/
+124,Detroit,MI,Michigan,19,https://plantnurseryatlas.com/michigan/detroit/,https://plantnurseryatlas.com/stats/
+125,Eustis,FL,Florida,19,https://plantnurseryatlas.com/florida/eustis/,https://plantnurseryatlas.com/stats/
+126,Holland,MI,Michigan,19,https://plantnurseryatlas.com/michigan/holland/,https://plantnurseryatlas.com/stats/
+127,Madison,OH,Ohio,19,https://plantnurseryatlas.com/ohio/madison/,https://plantnurseryatlas.com/stats/
+128,Marietta,GA,Georgia,19,https://plantnurseryatlas.com/georgia/marietta/,https://plantnurseryatlas.com/stats/
+129,Salinas,CA,California,19,https://plantnurseryatlas.com/california/salinas/,https://plantnurseryatlas.com/stats/
+130,Santa Fe,NM,New Mexico,19,https://plantnurseryatlas.com/new-mexico/santa-fe/,https://plantnurseryatlas.com/stats/
+131,Vero Beach,FL,Florida,19,https://plantnurseryatlas.com/florida/vero-beach/,https://plantnurseryatlas.com/stats/
+132,Woodburn,OR,Oregon,19,https://plantnurseryatlas.com/oregon/woodburn/,https://plantnurseryatlas.com/stats/
+133,Arlington,TX,Texas,18,https://plantnurseryatlas.com/texas/arlington/,https://plantnurseryatlas.com/stats/
+134,Boise,ID,Idaho,18,https://plantnurseryatlas.com/idaho/boise/,https://plantnurseryatlas.com/stats/
+135,Chattanooga,TN,Tennessee,18,https://plantnurseryatlas.com/tennessee/chattanooga/,https://plantnurseryatlas.com/stats/
+136,Grants Pass,OR,Oregon,18,https://plantnurseryatlas.com/oregon/grants-pass/,https://plantnurseryatlas.com/stats/
+137,Green Bay,WI,Wisconsin,18,https://plantnurseryatlas.com/wisconsin/green-bay/,https://plantnurseryatlas.com/stats/
+138,Perris,CA,California,18,https://plantnurseryatlas.com/california/perris/,https://plantnurseryatlas.com/stats/
+139,Smithville,TN,Tennessee,18,https://plantnurseryatlas.com/tennessee/smithville/,https://plantnurseryatlas.com/stats/
+140,Toledo,OH,Ohio,18,https://plantnurseryatlas.com/ohio/toledo/,https://plantnurseryatlas.com/stats/
+141,Traverse City,MI,Michigan,18,https://plantnurseryatlas.com/michigan/traverse-city/,https://plantnurseryatlas.com/stats/
+142,Valley Center,CA,California,18,https://plantnurseryatlas.com/california/valley-center/,https://plantnurseryatlas.com/stats/
+143,Amarillo,TX,Texas,17,https://plantnurseryatlas.com/texas/amarillo/,https://plantnurseryatlas.com/stats/
+144,Carpinteria,CA,California,17,https://plantnurseryatlas.com/california/carpinteria/,https://plantnurseryatlas.com/stats/
+145,Charleston,SC,South Carolina,17,https://plantnurseryatlas.com/south-carolina/charleston/,https://plantnurseryatlas.com/stats/
+146,Corpus Christi,TX,Texas,17,https://plantnurseryatlas.com/texas/corpus-christi/,https://plantnurseryatlas.com/stats/
+147,Gainesville,FL,Florida,17,https://plantnurseryatlas.com/florida/gainesville/,https://plantnurseryatlas.com/stats/
+148,Gresham,OR,Oregon,17,https://plantnurseryatlas.com/oregon/gresham/,https://plantnurseryatlas.com/stats/
+149,Hilo,HI,Hawaii,17,https://plantnurseryatlas.com/hawaii/hilo/,https://plantnurseryatlas.com/stats/
+150,Kailua Kona,HI,Hawaii,17,https://plantnurseryatlas.com/hawaii/kailua-kona/,https://plantnurseryatlas.com/stats/
+151,Morganton,NC,North Carolina,17,https://plantnurseryatlas.com/north-carolina/morganton/,https://plantnurseryatlas.com/stats/
+152,Newland,NC,North Carolina,17,https://plantnurseryatlas.com/north-carolina/newland/,https://plantnurseryatlas.com/stats/
+153,Riverhead,NY,New York,17,https://plantnurseryatlas.com/new-york/riverhead/,https://plantnurseryatlas.com/stats/
+154,Santa Ana,CA,California,17,https://plantnurseryatlas.com/california/santa-ana/,https://plantnurseryatlas.com/stats/
+155,Sebastopol,CA,California,17,https://plantnurseryatlas.com/california/sebastopol/,https://plantnurseryatlas.com/stats/
+156,Silverton,OR,Oregon,17,https://plantnurseryatlas.com/oregon/silverton/,https://plantnurseryatlas.com/stats/
+157,Spring,TX,Texas,17,https://plantnurseryatlas.com/texas/spring/,https://plantnurseryatlas.com/stats/
+158,Springfield,MO,Missouri,17,https://plantnurseryatlas.com/missouri/springfield/,https://plantnurseryatlas.com/stats/
+159,St Augustine,FL,Florida,17,https://plantnurseryatlas.com/florida/st-augustine/,https://plantnurseryatlas.com/stats/
+160,Stuart,FL,Florida,17,https://plantnurseryatlas.com/florida/stuart/,https://plantnurseryatlas.com/stats/
+161,Winter Haven,FL,Florida,17,https://plantnurseryatlas.com/florida/winter-haven/,https://plantnurseryatlas.com/stats/
+162,Akron,OH,Ohio,16,https://plantnurseryatlas.com/ohio/akron/,https://plantnurseryatlas.com/stats/
+163,Bloomington,IL,Illinois,16,https://plantnurseryatlas.com/illinois/bloomington/,https://plantnurseryatlas.com/stats/
+164,Bradenton,FL,Florida,16,https://plantnurseryatlas.com/florida/bradenton/,https://plantnurseryatlas.com/stats/
+165,Chino,CA,California,16,https://plantnurseryatlas.com/california/chino/,https://plantnurseryatlas.com/stats/
+166,Clermont,FL,Florida,16,https://plantnurseryatlas.com/florida/clermont/,https://plantnurseryatlas.com/stats/
+167,Conroe,TX,Texas,16,https://plantnurseryatlas.com/texas/conroe/,https://plantnurseryatlas.com/stats/
+168,DeLand,FL,Florida,16,https://plantnurseryatlas.com/florida/deland/,https://plantnurseryatlas.com/stats/
+169,El Cajon,CA,California,16,https://plantnurseryatlas.com/california/el-cajon/,https://plantnurseryatlas.com/stats/
+170,Fort Pierce,FL,Florida,16,https://plantnurseryatlas.com/florida/fort-pierce/,https://plantnurseryatlas.com/stats/
+171,Half Moon Bay,CA,California,16,https://plantnurseryatlas.com/california/half-moon-bay/,https://plantnurseryatlas.com/stats/
+172,Hubbard,OR,Oregon,16,https://plantnurseryatlas.com/oregon/hubbard/,https://plantnurseryatlas.com/stats/
+173,Lafayette,LA,Louisiana,16,https://plantnurseryatlas.com/louisiana/lafayette/,https://plantnurseryatlas.com/stats/
+174,Lubbock,TX,Texas,16,https://plantnurseryatlas.com/texas/lubbock/,https://plantnurseryatlas.com/stats/
+175,New Orleans,LA,Louisiana,16,https://plantnurseryatlas.com/louisiana/new-orleans/,https://plantnurseryatlas.com/stats/
+176,Palmer,AK,Alaska,16,https://plantnurseryatlas.com/alaska/palmer/,https://plantnurseryatlas.com/stats/
+177,Perry,OH,Ohio,16,https://plantnurseryatlas.com/ohio/perry/,https://plantnurseryatlas.com/stats/
+178,Sebring,FL,Florida,16,https://plantnurseryatlas.com/florida/sebring/,https://plantnurseryatlas.com/stats/
+179,Sequim,WA,Washington,16,https://plantnurseryatlas.com/washington/sequim/,https://plantnurseryatlas.com/stats/
+180,Washington,DC,District of Columbia,16,https://plantnurseryatlas.com/district-of-columbia/washington/,https://plantnurseryatlas.com/stats/
+181,Wilmington,DE,Delaware,16,https://plantnurseryatlas.com/delaware/wilmington/,https://plantnurseryatlas.com/stats/
+182,Brooksville,FL,Florida,15,https://plantnurseryatlas.com/florida/brooksville/,https://plantnurseryatlas.com/stats/
+183,Chico,CA,California,15,https://plantnurseryatlas.com/california/chico/,https://plantnurseryatlas.com/stats/
+184,Desert Hot Springs,CA,California,15,https://plantnurseryatlas.com/california/desert-hot-springs/,https://plantnurseryatlas.com/stats/
+185,Durham,NC,North Carolina,15,https://plantnurseryatlas.com/north-carolina/durham/,https://plantnurseryatlas.com/stats/
+186,Fort Lauderdale,FL,Florida,15,https://plantnurseryatlas.com/florida/fort-lauderdale/,https://plantnurseryatlas.com/stats/
+187,Jacksonville,TX,Texas,15,https://plantnurseryatlas.com/texas/jacksonville/,https://plantnurseryatlas.com/stats/
+188,Lenoir,NC,North Carolina,15,https://plantnurseryatlas.com/north-carolina/lenoir/,https://plantnurseryatlas.com/stats/
+189,Mesa,AZ,Arizona,15,https://plantnurseryatlas.com/arizona/mesa/,https://plantnurseryatlas.com/stats/
+190,Monroe,NC,North Carolina,15,https://plantnurseryatlas.com/north-carolina/monroe/,https://plantnurseryatlas.com/stats/
+191,Mt Vernon,WA,Washington,15,https://plantnurseryatlas.com/washington/mt-vernon/,https://plantnurseryatlas.com/stats/
+192,Redding,CA,California,15,https://plantnurseryatlas.com/california/redding/,https://plantnurseryatlas.com/stats/
+193,Reno,NV,Nevada,15,https://plantnurseryatlas.com/nevada/reno/,https://plantnurseryatlas.com/stats/
+194,Rochester,NY,New York,15,https://plantnurseryatlas.com/new-york/rochester/,https://plantnurseryatlas.com/stats/
+195,Semmes,AL,Alabama,15,https://plantnurseryatlas.com/alabama/semmes/,https://plantnurseryatlas.com/stats/
+196,Somis,CA,California,15,https://plantnurseryatlas.com/california/somis/,https://plantnurseryatlas.com/stats/
+197,Aurora,OR,Oregon,14,https://plantnurseryatlas.com/oregon/aurora/,https://plantnurseryatlas.com/stats/
+198,Birmingham,AL,Alabama,14,https://plantnurseryatlas.com/alabama/birmingham/,https://plantnurseryatlas.com/stats/
+199,Bloomington,IN,Indiana,14,https://plantnurseryatlas.com/indiana/bloomington/,https://plantnurseryatlas.com/stats/
+200,Bowling Green,KY,Kentucky,14,https://plantnurseryatlas.com/kentucky/bowling-green/,https://plantnurseryatlas.com/stats/
+201,Buffalo,NY,New York,14,https://plantnurseryatlas.com/new-york/buffalo/,https://plantnurseryatlas.com/stats/
+202,Chesapeake,VA,Virginia,14,https://plantnurseryatlas.com/virginia/chesapeake/,https://plantnurseryatlas.com/stats/
+203,Edinburg,TX,Texas,14,https://plantnurseryatlas.com/texas/edinburg/,https://plantnurseryatlas.com/stats/
+204,Edmond,OK,Oklahoma,14,https://plantnurseryatlas.com/oklahoma/edmond/,https://plantnurseryatlas.com/stats/
+205,El Paso,TX,Texas,14,https://plantnurseryatlas.com/texas/el-paso/,https://plantnurseryatlas.com/stats/
+206,Groveland,FL,Florida,14,https://plantnurseryatlas.com/florida/groveland/,https://plantnurseryatlas.com/stats/
+207,Jupiter,FL,Florida,14,https://plantnurseryatlas.com/florida/jupiter/,https://plantnurseryatlas.com/stats/
+208,Jurupa Valley,CA,California,14,https://plantnurseryatlas.com/california/jurupa-valley/,https://plantnurseryatlas.com/stats/
+209,Laredo,TX,Texas,14,https://plantnurseryatlas.com/texas/laredo/,https://plantnurseryatlas.com/stats/
+210,Lodi,CA,California,14,https://plantnurseryatlas.com/california/lodi/,https://plantnurseryatlas.com/stats/
+211,Melbourne,FL,Florida,14,https://plantnurseryatlas.com/florida/melbourne/,https://plantnurseryatlas.com/stats/
+212,Memphis,TN,Tennessee,14,https://plantnurseryatlas.com/tennessee/memphis/,https://plantnurseryatlas.com/stats/
+213,Mission,TX,Texas,14,https://plantnurseryatlas.com/texas/mission/,https://plantnurseryatlas.com/stats/
+214,Mobile,AL,Alabama,14,https://plantnurseryatlas.com/alabama/mobile/,https://plantnurseryatlas.com/stats/
+215,Montgomery,AL,Alabama,14,https://plantnurseryatlas.com/alabama/montgomery/,https://plantnurseryatlas.com/stats/
+216,Murfreesboro,TN,Tennessee,14,https://plantnurseryatlas.com/tennessee/murfreesboro/,https://plantnurseryatlas.com/stats/
+217,Oregon City,OR,Oregon,14,https://plantnurseryatlas.com/oregon/oregon-city/,https://plantnurseryatlas.com/stats/
+218,Pueblo,CO,Colorado,14,https://plantnurseryatlas.com/colorado/pueblo/,https://plantnurseryatlas.com/stats/
+219,Puyallup,WA,Washington,14,https://plantnurseryatlas.com/washington/puyallup/,https://plantnurseryatlas.com/stats/
+220,Saginaw,MI,Michigan,14,https://plantnurseryatlas.com/michigan/saginaw/,https://plantnurseryatlas.com/stats/
+221,Savannah,GA,Georgia,14,https://plantnurseryatlas.com/georgia/savannah/,https://plantnurseryatlas.com/stats/
+222,Spokane Valley,WA,Washington,14,https://plantnurseryatlas.com/washington/spokane-valley/,https://plantnurseryatlas.com/stats/
+223,Springfield,IL,Illinois,14,https://plantnurseryatlas.com/illinois/springfield/,https://plantnurseryatlas.com/stats/
+224,St Cloud,FL,Florida,14,https://plantnurseryatlas.com/florida/st-cloud/,https://plantnurseryatlas.com/stats/
+225,Suffolk,VA,Virginia,14,https://plantnurseryatlas.com/virginia/suffolk/,https://plantnurseryatlas.com/stats/
+226,Vancouver,WA,Washington,14,https://plantnurseryatlas.com/washington/vancouver/,https://plantnurseryatlas.com/stats/
+227,Ventura,CA,California,14,https://plantnurseryatlas.com/california/ventura/,https://plantnurseryatlas.com/stats/
+228,Winston-Salem,NC,North Carolina,14,https://plantnurseryatlas.com/north-carolina/winston-salem/,https://plantnurseryatlas.com/stats/
+229,Allendale,MI,Michigan,13,https://plantnurseryatlas.com/michigan/allendale/,https://plantnurseryatlas.com/stats/
+230,Alpharetta,GA,Georgia,13,https://plantnurseryatlas.com/georgia/alpharetta/,https://plantnurseryatlas.com/stats/
+231,Anaheim,CA,California,13,https://plantnurseryatlas.com/california/anaheim/,https://plantnurseryatlas.com/stats/
+232,Arlington,WA,Washington,13,https://plantnurseryatlas.com/washington/arlington/,https://plantnurseryatlas.com/stats/
+233,Canton,OH,Ohio,13,https://plantnurseryatlas.com/ohio/canton/,https://plantnurseryatlas.com/stats/
+234,Charlottesville,VA,Virginia,13,https://plantnurseryatlas.com/virginia/charlottesville/,https://plantnurseryatlas.com/stats/
+235,Corvallis,OR,Oregon,13,https://plantnurseryatlas.com/oregon/corvallis/,https://plantnurseryatlas.com/stats/
+236,Gilroy,CA,California,13,https://plantnurseryatlas.com/california/gilroy/,https://plantnurseryatlas.com/stats/
+237,Glenmora,LA,Louisiana,13,https://plantnurseryatlas.com/louisiana/glenmora/,https://plantnurseryatlas.com/stats/
+238,Grand Junction,CO,Colorado,13,https://plantnurseryatlas.com/colorado/grand-junction/,https://plantnurseryatlas.com/stats/
+239,Henderson,NV,Nevada,13,https://plantnurseryatlas.com/nevada/henderson/,https://plantnurseryatlas.com/stats/
+240,Katy,TX,Texas,13,https://plantnurseryatlas.com/texas/katy/,https://plantnurseryatlas.com/stats/
+241,Little Rock,AR,Arkansas,13,https://plantnurseryatlas.com/arkansas/little-rock/,https://plantnurseryatlas.com/stats/
+242,Longmont,CO,Colorado,13,https://plantnurseryatlas.com/colorado/longmont/,https://plantnurseryatlas.com/stats/
+243,Madison,WI,Wisconsin,13,https://plantnurseryatlas.com/wisconsin/madison/,https://plantnurseryatlas.com/stats/
+244,McMinnville,OR,Oregon,13,https://plantnurseryatlas.com/oregon/mcminnville/,https://plantnurseryatlas.com/stats/
+245,Medford,OR,Oregon,13,https://plantnurseryatlas.com/oregon/medford/,https://plantnurseryatlas.com/stats/
+246,Nampa,ID,Idaho,13,https://plantnurseryatlas.com/idaho/nampa/,https://plantnurseryatlas.com/stats/
+247,Panama City,FL,Florida,13,https://plantnurseryatlas.com/florida/panama-city/,https://plantnurseryatlas.com/stats/
+248,Rockford,IL,Illinois,13,https://plantnurseryatlas.com/illinois/rockford/,https://plantnurseryatlas.com/stats/
+249,Sanford,FL,Florida,13,https://plantnurseryatlas.com/florida/sanford/,https://plantnurseryatlas.com/stats/
+250,Sorrento,FL,Florida,13,https://plantnurseryatlas.com/florida/sorrento/,https://plantnurseryatlas.com/stats/

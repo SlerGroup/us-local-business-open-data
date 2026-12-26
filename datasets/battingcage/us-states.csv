@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,938,31290831,3.0,55.5,21.1,https://battingcageatlas.com/stats/
+CA,California,926,39431263,2.35,64.1,14.1,https://battingcageatlas.com/stats/
+FL,Florida,542,23372215,2.32,57.4,16.4,https://battingcageatlas.com/stats/
+IL,Illinois,358,12710158,2.82,60.1,13.7,https://battingcageatlas.com/stats/
+NY,New York,351,19867248,1.77,58.7,14.0,https://battingcageatlas.com/stats/
+PA,Pennsylvania,347,13078751,2.65,57.1,12.1,https://battingcageatlas.com/stats/
+NJ,New Jersey,303,9500851,3.19,58.7,8.9,https://battingcageatlas.com/stats/
+OH,Ohio,285,11883304,2.4,58.9,17.9,https://battingcageatlas.com/stats/
+IN,Indiana,249,6924275,3.6,53.4,11.2,https://battingcageatlas.com/stats/
+GA,Georgia,235,11180878,2.1,56.6,15.7,https://battingcageatlas.com/stats/
+VA,Virginia,215,8811195,2.44,64.7,14.0,https://battingcageatlas.com/stats/
+NC,North Carolina,208,11046024,1.88,57.7,22.1,https://battingcageatlas.com/stats/
+MI,Michigan,207,10140459,2.04,58.0,11.6,https://battingcageatlas.com/stats/
+MA,Massachusetts,205,7136171,2.87,60.0,12.2,https://battingcageatlas.com/stats/
+MO,Missouri,163,6245466,2.61,55.8,18.4,https://battingcageatlas.com/stats/
+OK,Oklahoma,157,4095393,3.83,32.5,14.6,https://battingcageatlas.com/stats/
+WI,Wisconsin,156,5960975,2.62,60.9,12.2,https://battingcageatlas.com/stats/
+AL,Alabama,145,5157699,2.81,44.8,11.0,https://battingcageatlas.com/stats/
+WA,Washington,142,7958180,1.78,58.5,18.3,https://battingcageatlas.com/stats/
+TN,Tennessee,137,7227750,1.9,54.0,13.1,https://battingcageatlas.com/stats/
+KY,Kentucky,119,4588372,2.59,59.7,19.3,https://battingcageatlas.com/stats/
+IA,Iowa,118,3241488,3.64,60.2,19.5,https://battingcageatlas.com/stats/
+MD,Maryland,116,6263220,1.85,66.4,16.4,https://battingcageatlas.com/stats/
+AZ,Arizona,107,7582384,1.41,60.7,23.4,https://battingcageatlas.com/stats/
+CO,Colorado,106,5957493,1.78,73.6,22.6,https://battingcageatlas.com/stats/
+CT,Connecticut,99,3675069,2.69,71.7,9.1,https://battingcageatlas.com/stats/
+MN,Minnesota,98,5793151,1.69,72.4,23.5,https://battingcageatlas.com/stats/
+SC,South Carolina,94,5478831,1.72,52.1,13.8,https://battingcageatlas.com/stats/
+LA,Louisiana,93,4597740,2.02,55.9,14.0,https://battingcageatlas.com/stats/
+AR,Arkansas,87,3088354,2.82,46.0,16.1,https://battingcageatlas.com/stats/
+OR,Oregon,82,4272371,1.92,54.9,17.1,https://battingcageatlas.com/stats/
+KS,Kansas,76,2970606,2.56,48.7,19.7,https://battingcageatlas.com/stats/
+MS,Mississippi,75,2943045,2.55,40.0,6.7,https://battingcageatlas.com/stats/
+NE,Nebraska,51,2005465,2.54,66.7,9.8,https://battingcageatlas.com/stats/
+NM,New Mexico,47,2130256,2.21,61.7,19.1,https://battingcageatlas.com/stats/
+WV,West Virginia,46,1769979,2.6,32.6,8.7,https://battingcageatlas.com/stats/
+RI,Rhode Island,45,1112308,4.05,71.1,8.9,https://battingcageatlas.com/stats/
+NV,Nevada,42,3267467,1.29,54.8,9.5,https://battingcageatlas.com/stats/
+UT,Utah,39,3503613,1.11,64.1,28.2,https://battingcageatlas.com/stats/
+DE,Delaware,32,1051917,3.04,68.8,9.4,https://battingcageatlas.com/stats/
+MT,Montana,28,1137233,2.46,53.6,14.3,https://battingcageatlas.com/stats/
+NH,New Hampshire,28,1409032,1.99,67.9,3.6,https://battingcageatlas.com/stats/
+ID,Idaho,26,2001619,1.3,46.2,11.5,https://battingcageatlas.com/stats/
+SD,South Dakota,25,924669,2.7,52.0,12.0,https://battingcageatlas.com/stats/
+AK,Alaska,24,740133,3.24,75.0,4.2,https://battingcageatlas.com/stats/
+ME,Maine,24,1405012,1.71,54.2,8.3,https://battingcageatlas.com/stats/
+ND,North Dakota,24,796568,3.01,45.8,16.7,https://battingcageatlas.com/stats/
+HI,Hawaii,21,1446146,1.45,38.1,19.0,https://battingcageatlas.com/stats/
+WY,Wyoming,13,587618,2.21,61.5,0.0,https://battingcageatlas.com/stats/
+VT,Vermont,7,648493,1.08,85.7,42.9,https://battingcageatlas.com/stats/
+DC,District of Columbia,6,702250,0.85,83.3,16.7,https://battingcageatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,11567,39431263,29.33,62.8,1.4,https://mexicanrestaurantatlas.com/stats/
+TX,Texas,11094,31290831,35.45,54.5,1.2,https://mexicanrestaurantatlas.com/stats/
+FL,Florida,3132,23372215,13.4,67.7,1.5,https://mexicanrestaurantatlas.com/stats/
+IL,Illinois,2963,12710158,23.31,63.7,1.5,https://mexicanrestaurantatlas.com/stats/
+NY,New York,2872,19867248,14.46,63.2,0.9,https://mexicanrestaurantatlas.com/stats/
+AZ,Arizona,2389,7582384,31.51,63.8,1.4,https://mexicanrestaurantatlas.com/stats/
+GA,Georgia,2188,11180878,19.57,65.1,1.9,https://mexicanrestaurantatlas.com/stats/
+NC,North Carolina,1904,11046024,17.24,68.3,1.8,https://mexicanrestaurantatlas.com/stats/
+CO,Colorado,1869,5957493,31.37,66.0,1.3,https://mexicanrestaurantatlas.com/stats/
+OH,Ohio,1603,11883304,13.49,77.4,1.5,https://mexicanrestaurantatlas.com/stats/
+TN,Tennessee,1545,7227750,21.38,62.4,1.5,https://mexicanrestaurantatlas.com/stats/
+WA,Washington,1522,7958180,19.12,66.8,1.4,https://mexicanrestaurantatlas.com/stats/
+IN,Indiana,1427,6924275,20.61,61.7,1.6,https://mexicanrestaurantatlas.com/stats/
+VA,Virginia,1422,8811195,16.14,73.4,1.9,https://mexicanrestaurantatlas.com/stats/
+NJ,New Jersey,1417,9500851,14.91,62.5,1.8,https://mexicanrestaurantatlas.com/stats/
+PA,Pennsylvania,1300,13078751,9.94,72.5,1.2,https://mexicanrestaurantatlas.com/stats/
+MO,Missouri,1238,6245466,19.82,65.9,2.2,https://mexicanrestaurantatlas.com/stats/
+OR,Oregon,1171,4272371,27.41,61.2,2.0,https://mexicanrestaurantatlas.com/stats/
+MI,Michigan,1087,10140459,10.72,70.7,1.8,https://mexicanrestaurantatlas.com/stats/
+OK,Oklahoma,1049,4095393,25.61,55.6,1.6,https://mexicanrestaurantatlas.com/stats/
+SC,South Carolina,1012,5478831,18.47,66.0,1.8,https://mexicanrestaurantatlas.com/stats/
+AL,Alabama,1006,5157699,19.5,58.1,2.8,https://mexicanrestaurantatlas.com/stats/
+KY,Kentucky,941,4588372,20.51,65.0,1.5,https://mexicanrestaurantatlas.com/stats/
+NM,New Mexico,928,2130256,43.56,55.1,1.9,https://mexicanrestaurantatlas.com/stats/
+WI,Wisconsin,926,5960975,15.53,62.5,1.9,https://mexicanrestaurantatlas.com/stats/
+NV,Nevada,840,3267467,25.71,64.5,1.3,https://mexicanrestaurantatlas.com/stats/
+UT,Utah,838,3503613,23.92,66.0,3.1,https://mexicanrestaurantatlas.com/stats/
+KS,Kansas,812,2970606,27.33,55.7,3.2,https://mexicanrestaurantatlas.com/stats/
+AR,Arkansas,791,3088354,25.61,52.3,2.1,https://mexicanrestaurantatlas.com/stats/
+MD,Maryland,783,6263220,12.5,77.4,2.6,https://mexicanrestaurantatlas.com/stats/
+LA,Louisiana,741,4597740,16.12,60.9,2.4,https://mexicanrestaurantatlas.com/stats/
+MN,Minnesota,738,5793151,12.74,74.5,0.9,https://mexicanrestaurantatlas.com/stats/
+IA,Iowa,713,3241488,22.0,60.3,2.0,https://mexicanrestaurantatlas.com/stats/
+MA,Massachusetts,710,7136171,9.95,78.6,1.4,https://mexicanrestaurantatlas.com/stats/
+MS,Mississippi,552,2943045,18.76,49.1,3.8,https://mexicanrestaurantatlas.com/stats/
+NE,Nebraska,467,2005465,23.29,64.2,1.7,https://mexicanrestaurantatlas.com/stats/
+CT,Connecticut,460,3675069,12.52,66.7,1.1,https://mexicanrestaurantatlas.com/stats/
+ID,Idaho,414,2001619,20.68,62.6,0.7,https://mexicanrestaurantatlas.com/stats/
+WV,West Virginia,211,1769979,11.92,62.1,1.9,https://mexicanrestaurantatlas.com/stats/
+DE,Delaware,190,1051917,18.06,62.1,0.5,https://mexicanrestaurantatlas.com/stats/
+NH,New Hampshire,166,1409032,11.78,77.1,0.0,https://mexicanrestaurantatlas.com/stats/
+DC,District of Columbia,158,702250,22.5,79.7,1.3,https://mexicanrestaurantatlas.com/stats/
+MT,Montana,155,1137233,13.63,59.4,3.2,https://mexicanrestaurantatlas.com/stats/
+HI,Hawaii,145,1446146,10.03,68.3,2.8,https://mexicanrestaurantatlas.com/stats/
+WY,Wyoming,145,587618,24.68,57.9,0.7,https://mexicanrestaurantatlas.com/stats/
+RI,Rhode Island,142,1112308,12.77,71.8,0.7,https://mexicanrestaurantatlas.com/stats/
+SD,South Dakota,130,924669,14.06,68.5,3.1,https://mexicanrestaurantatlas.com/stats/
+ME,Maine,110,1405012,7.83,67.3,0.0,https://mexicanrestaurantatlas.com/stats/
+ND,North Dakota,97,796568,12.18,70.1,3.1,https://mexicanrestaurantatlas.com/stats/
+AK,Alaska,88,740133,11.89,68.2,2.3,https://mexicanrestaurantatlas.com/stats/
+VT,Vermont,54,648493,8.33,74.1,1.9,https://mexicanrestaurantatlas.com/stats/

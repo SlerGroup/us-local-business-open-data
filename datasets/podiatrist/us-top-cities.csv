@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,266,https://podiatristatlas.com/new-york/new-york/,https://podiatristatlas.com/stats/
+2,Chicago,IL,Illinois,123,https://podiatristatlas.com/illinois/chicago/,https://podiatristatlas.com/stats/
+3,Brooklyn,NY,New York,109,https://podiatristatlas.com/new-york/brooklyn/,https://podiatristatlas.com/stats/
+4,Houston,TX,Texas,74,https://podiatristatlas.com/texas/houston/,https://podiatristatlas.com/stats/
+5,Philadelphia,PA,Pennsylvania,53,https://podiatristatlas.com/pennsylvania/philadelphia/,https://podiatristatlas.com/stats/
+6,Los Angeles,CA,California,46,https://podiatristatlas.com/california/los-angeles/,https://podiatristatlas.com/stats/
+7,Miami,FL,Florida,46,https://podiatristatlas.com/florida/miami/,https://podiatristatlas.com/stats/
+8,San Antonio,TX,Texas,42,https://podiatristatlas.com/texas/san-antonio/,https://podiatristatlas.com/stats/
+9,Phoenix,AZ,Arizona,41,https://podiatristatlas.com/arizona/phoenix/,https://podiatristatlas.com/stats/
+10,Dallas,TX,Texas,34,https://podiatristatlas.com/texas/dallas/,https://podiatristatlas.com/stats/
+11,San Francisco,CA,California,32,https://podiatristatlas.com/california/san-francisco/,https://podiatristatlas.com/stats/
+12,Orlando,FL,Florida,30,https://podiatristatlas.com/florida/orlando/,https://podiatristatlas.com/stats/
+13,Scottsdale,AZ,Arizona,29,https://podiatristatlas.com/arizona/scottsdale/,https://podiatristatlas.com/stats/
+14,Fort Worth,TX,Texas,28,https://podiatristatlas.com/texas/fort-worth/,https://podiatristatlas.com/stats/
+15,Jacksonville,FL,Florida,28,https://podiatristatlas.com/florida/jacksonville/,https://podiatristatlas.com/stats/
+16,Louisville,KY,Kentucky,27,https://podiatristatlas.com/kentucky/louisville/,https://podiatristatlas.com/stats/
+17,Tampa,FL,Florida,27,https://podiatristatlas.com/florida/tampa/,https://podiatristatlas.com/stats/
+18,Las Vegas,NV,Nevada,26,https://podiatristatlas.com/nevada/las-vegas/,https://podiatristatlas.com/stats/
+19,Indianapolis,IN,Indiana,25,https://podiatristatlas.com/indiana/indianapolis/,https://podiatristatlas.com/stats/
+20,Naples,FL,Florida,24,https://podiatristatlas.com/florida/naples/,https://podiatristatlas.com/stats/
+21,Cincinnati,OH,Ohio,23,https://podiatristatlas.com/ohio/cincinnati/,https://podiatristatlas.com/stats/
+22,Columbus,OH,Ohio,23,https://podiatristatlas.com/ohio/columbus/,https://podiatristatlas.com/stats/
+23,El Paso,TX,Texas,23,https://podiatristatlas.com/texas/el-paso/,https://podiatristatlas.com/stats/
+24,Austin,TX,Texas,22,https://podiatristatlas.com/texas/austin/,https://podiatristatlas.com/stats/
+25,Oklahoma City,OK,Oklahoma,22,https://podiatristatlas.com/oklahoma/oklahoma-city/,https://podiatristatlas.com/stats/
+26,San Diego,CA,California,22,https://podiatristatlas.com/california/san-diego/,https://podiatristatlas.com/stats/
+27,Sugar Land,TX,Texas,22,https://podiatristatlas.com/texas/sugar-land/,https://podiatristatlas.com/stats/
+28,Portland,OR,Oregon,21,https://podiatristatlas.com/oregon/portland/,https://podiatristatlas.com/stats/
+29,Omaha,NE,Nebraska,20,https://podiatristatlas.com/nebraska/omaha/,https://podiatristatlas.com/stats/
+30,Pittsburgh,PA,Pennsylvania,20,https://podiatristatlas.com/pennsylvania/pittsburgh/,https://podiatristatlas.com/stats/
+31,San Jose,CA,California,20,https://podiatristatlas.com/california/san-jose/,https://podiatristatlas.com/stats/
+32,Bronx,NY,New York,19,https://podiatristatlas.com/new-york/bronx/,https://podiatristatlas.com/stats/
+33,Staten Island,NY,New York,19,https://podiatristatlas.com/new-york/staten-island/,https://podiatristatlas.com/stats/
+34,Baltimore,MD,Maryland,18,https://podiatristatlas.com/maryland/baltimore/,https://podiatristatlas.com/stats/
+35,Gilbert,AZ,Arizona,18,https://podiatristatlas.com/arizona/gilbert/,https://podiatristatlas.com/stats/
+36,Plano,TX,Texas,18,https://podiatristatlas.com/texas/plano/,https://podiatristatlas.com/stats/
+37,Charlotte,NC,North Carolina,17,https://podiatristatlas.com/north-carolina/charlotte/,https://podiatristatlas.com/stats/
+38,Fort Myers,FL,Florida,17,https://podiatristatlas.com/florida/fort-myers/,https://podiatristatlas.com/stats/
+39,Mesa,AZ,Arizona,17,https://podiatristatlas.com/arizona/mesa/,https://podiatristatlas.com/stats/
+40,Washington,DC,District of Columbia,17,https://podiatristatlas.com/district-of-columbia/washington/,https://podiatristatlas.com/stats/
+41,Albuquerque,NM,New Mexico,16,https://podiatristatlas.com/new-mexico/albuquerque/,https://podiatristatlas.com/stats/
+42,Boca Raton,FL,Florida,16,https://podiatristatlas.com/florida/boca-raton/,https://podiatristatlas.com/stats/
+43,Colorado Springs,CO,Colorado,16,https://podiatristatlas.com/colorado/colorado-springs/,https://podiatristatlas.com/stats/
+44,Hialeah,FL,Florida,16,https://podiatristatlas.com/florida/hialeah/,https://podiatristatlas.com/stats/
+45,Seattle,WA,Washington,16,https://podiatristatlas.com/washington/seattle/,https://podiatristatlas.com/stats/
+46,Atlanta,GA,Georgia,15,https://podiatristatlas.com/georgia/atlanta/,https://podiatristatlas.com/stats/
+47,Clifton,NJ,New Jersey,14,https://podiatristatlas.com/new-jersey/clifton/,https://podiatristatlas.com/stats/
+48,Encino,CA,California,14,https://podiatristatlas.com/california/encino/,https://podiatristatlas.com/stats/
+49,Hempstead,NY,New York,14,https://podiatristatlas.com/new-york/hempstead/,https://podiatristatlas.com/stats/
+50,Jersey City,NJ,New Jersey,14,https://podiatristatlas.com/new-jersey/jersey-city/,https://podiatristatlas.com/stats/
+51,Long Beach,CA,California,14,https://podiatristatlas.com/california/long-beach/,https://podiatristatlas.com/stats/
+52,Memphis,TN,Tennessee,14,https://podiatristatlas.com/tennessee/memphis/,https://podiatristatlas.com/stats/
+53,Nashville,TN,Tennessee,14,https://podiatristatlas.com/tennessee/nashville/,https://podiatristatlas.com/stats/
+54,Beverly Hills,CA,California,13,https://podiatristatlas.com/california/beverly-hills/,https://podiatristatlas.com/stats/
+55,Chattanooga,TN,Tennessee,13,https://podiatristatlas.com/tennessee/chattanooga/,https://podiatristatlas.com/stats/
+56,Denver,CO,Colorado,13,https://podiatristatlas.com/colorado/denver/,https://podiatristatlas.com/stats/
+57,Jupiter,FL,Florida,13,https://podiatristatlas.com/florida/jupiter/,https://podiatristatlas.com/stats/
+58,Marietta,GA,Georgia,13,https://podiatristatlas.com/georgia/marietta/,https://podiatristatlas.com/stats/
+59,Miami Beach,FL,Florida,13,https://podiatristatlas.com/florida/miami-beach/,https://podiatristatlas.com/stats/
+60,Richmond,VA,Virginia,13,https://podiatristatlas.com/virginia/richmond/,https://podiatristatlas.com/stats/
+61,Sarasota,FL,Florida,13,https://podiatristatlas.com/florida/sarasota/,https://podiatristatlas.com/stats/
+62,Savannah,GA,Georgia,13,https://podiatristatlas.com/georgia/savannah/,https://podiatristatlas.com/stats/
+63,St Petersburg,FL,Florida,13,https://podiatristatlas.com/florida/st-petersburg/,https://podiatristatlas.com/stats/
+64,Sterling Heights,MI,Michigan,13,https://podiatristatlas.com/michigan/sterling-heights/,https://podiatristatlas.com/stats/
+65,Wayne,NJ,New Jersey,13,https://podiatristatlas.com/new-jersey/wayne/,https://podiatristatlas.com/stats/
+66,Birmingham,AL,Alabama,12,https://podiatristatlas.com/alabama/birmingham/,https://podiatristatlas.com/stats/
+67,Detroit,MI,Michigan,12,https://podiatristatlas.com/michigan/detroit/,https://podiatristatlas.com/stats/
+68,Flushing,NY,New York,12,https://podiatristatlas.com/new-york/flushing/,https://podiatristatlas.com/stats/
+69,Kissimmee,FL,Florida,12,https://podiatristatlas.com/florida/kissimmee/,https://podiatristatlas.com/stats/
+70,Naperville,IL,Illinois,12,https://podiatristatlas.com/illinois/naperville/,https://podiatristatlas.com/stats/
+71,Toms River,NJ,New Jersey,12,https://podiatristatlas.com/new-jersey/toms-river/,https://podiatristatlas.com/stats/
+72,Tucson,AZ,Arizona,12,https://podiatristatlas.com/arizona/tucson/,https://podiatristatlas.com/stats/
+73,White Plains,NY,New York,12,https://podiatristatlas.com/new-york/white-plains/,https://podiatristatlas.com/stats/
+74,Arlington Heights,IL,Illinois,11,https://podiatristatlas.com/illinois/arlington-heights/,https://podiatristatlas.com/stats/
+75,Bayonne,NJ,New Jersey,11,https://podiatristatlas.com/new-jersey/bayonne/,https://podiatristatlas.com/stats/
+76,Coral Springs,FL,Florida,11,https://podiatristatlas.com/florida/coral-springs/,https://podiatristatlas.com/stats/
+77,Delray Beach,FL,Florida,11,https://podiatristatlas.com/florida/delray-beach/,https://podiatristatlas.com/stats/
+78,Kansas City,MO,Missouri,11,https://podiatristatlas.com/missouri/kansas-city/,https://podiatristatlas.com/stats/
+79,Metairie,LA,Louisiana,11,https://podiatristatlas.com/louisiana/metairie/,https://podiatristatlas.com/stats/
+80,Milwaukee,WI,Wisconsin,11,https://podiatristatlas.com/wisconsin/milwaukee/,https://podiatristatlas.com/stats/
+81,Port St Lucie,FL,Florida,11,https://podiatristatlas.com/florida/port-st-lucie/,https://podiatristatlas.com/stats/
+82,Reno,NV,Nevada,11,https://podiatristatlas.com/nevada/reno/,https://podiatristatlas.com/stats/
+83,Riverside,CA,California,11,https://podiatristatlas.com/california/riverside/,https://podiatristatlas.com/stats/
+84,Saint Louis,MO,Missouri,11,https://podiatristatlas.com/missouri/saint-louis/,https://podiatristatlas.com/stats/
+85,St Augustine,FL,Florida,11,https://podiatristatlas.com/florida/st-augustine/,https://podiatristatlas.com/stats/
+86,Boynton Beach,FL,Florida,10,https://podiatristatlas.com/florida/boynton-beach/,https://podiatristatlas.com/stats/
+87,Chandler,AZ,Arizona,10,https://podiatristatlas.com/arizona/chandler/,https://podiatristatlas.com/stats/
+88,Fresno,CA,California,10,https://podiatristatlas.com/california/fresno/,https://podiatristatlas.com/stats/
+89,Glendale,CA,California,10,https://podiatristatlas.com/california/glendale/,https://podiatristatlas.com/stats/
+90,Huntington Beach,CA,California,10,https://podiatristatlas.com/california/huntington-beach/,https://podiatristatlas.com/stats/
+91,Knoxville,TN,Tennessee,10,https://podiatristatlas.com/tennessee/knoxville/,https://podiatristatlas.com/stats/
+92,McKinney,TX,Texas,10,https://podiatristatlas.com/texas/mckinney/,https://podiatristatlas.com/stats/
+93,Oakland,CA,California,10,https://podiatristatlas.com/california/oakland/,https://podiatristatlas.com/stats/
+94,Pembroke Pines,FL,Florida,10,https://podiatristatlas.com/florida/pembroke-pines/,https://podiatristatlas.com/stats/
+95,Plantation,FL,Florida,10,https://podiatristatlas.com/florida/plantation/,https://podiatristatlas.com/stats/
+96,Rochester,NY,New York,10,https://podiatristatlas.com/new-york/rochester/,https://podiatristatlas.com/stats/
+97,Silver Spring,MD,Maryland,10,https://podiatristatlas.com/maryland/silver-spring/,https://podiatristatlas.com/stats/
+98,Southfield,MI,Michigan,10,https://podiatristatlas.com/michigan/southfield/,https://podiatristatlas.com/stats/
+99,Tulsa,OK,Oklahoma,10,https://podiatristatlas.com/oklahoma/tulsa/,https://podiatristatlas.com/stats/
+100,Virginia Beach,VA,Virginia,10,https://podiatristatlas.com/virginia/virginia-beach/,https://podiatristatlas.com/stats/
+101,Warren,MI,Michigan,10,https://podiatristatlas.com/michigan/warren/,https://podiatristatlas.com/stats/
+102,Yonkers,NY,New York,10,https://podiatristatlas.com/new-york/yonkers/,https://podiatristatlas.com/stats/
+103,Allentown,PA,Pennsylvania,9,https://podiatristatlas.com/pennsylvania/allentown/,https://podiatristatlas.com/stats/
+104,Bradenton,FL,Florida,9,https://podiatristatlas.com/florida/bradenton/,https://podiatristatlas.com/stats/
+105,Brandon,FL,Florida,9,https://podiatristatlas.com/florida/brandon/,https://podiatristatlas.com/stats/
+106,Clearwater,FL,Florida,9,https://podiatristatlas.com/florida/clearwater/,https://podiatristatlas.com/stats/
+107,Cleveland,OH,Ohio,9,https://podiatristatlas.com/ohio/cleveland/,https://podiatristatlas.com/stats/
+108,Dayton,OH,Ohio,9,https://podiatristatlas.com/ohio/dayton/,https://podiatristatlas.com/stats/
+109,Elgin,IL,Illinois,9,https://podiatristatlas.com/illinois/elgin/,https://podiatristatlas.com/stats/
+110,Fort Lauderdale,FL,Florida,9,https://podiatristatlas.com/florida/fort-lauderdale/,https://podiatristatlas.com/stats/
+111,Freehold,NJ,New Jersey,9,https://podiatristatlas.com/new-jersey/freehold/,https://podiatristatlas.com/stats/
+112,Henderson,NV,Nevada,9,https://podiatristatlas.com/nevada/henderson/,https://podiatristatlas.com/stats/
+113,Idaho Falls,ID,Idaho,9,https://podiatristatlas.com/idaho/idaho-falls/,https://podiatristatlas.com/stats/
+114,Littleton,CO,Colorado,9,https://podiatristatlas.com/colorado/littleton/,https://podiatristatlas.com/stats/
+115,Marlton,NJ,New Jersey,9,https://podiatristatlas.com/new-jersey/marlton/,https://podiatristatlas.com/stats/
+116,Montgomery,AL,Alabama,9,https://podiatristatlas.com/alabama/montgomery/,https://podiatristatlas.com/stats/
+117,Newark,NJ,New Jersey,9,https://podiatristatlas.com/new-jersey/newark/,https://podiatristatlas.com/stats/
+118,Overland Park,KS,Kansas,9,https://podiatristatlas.com/kansas/overland-park/,https://podiatristatlas.com/stats/
+119,Oyster Bay,NY,New York,9,https://podiatristatlas.com/new-york/oyster-bay/,https://podiatristatlas.com/stats/
+120,Pensacola,FL,Florida,9,https://podiatristatlas.com/florida/pensacola/,https://podiatristatlas.com/stats/
+121,Santa Monica,CA,California,9,https://podiatristatlas.com/california/santa-monica/,https://podiatristatlas.com/stats/
+122,Torrance,CA,California,9,https://podiatristatlas.com/california/torrance/,https://podiatristatlas.com/stats/
+123,Troy,MI,Michigan,9,https://podiatristatlas.com/michigan/troy/,https://podiatristatlas.com/stats/
+124,Vancouver,WA,Washington,9,https://podiatristatlas.com/washington/vancouver/,https://podiatristatlas.com/stats/
+125,Venice,FL,Florida,9,https://podiatristatlas.com/florida/venice/,https://podiatristatlas.com/stats/
+126,Walnut Creek,CA,California,9,https://podiatristatlas.com/california/walnut-creek/,https://podiatristatlas.com/stats/
+127,Akron,OH,Ohio,8,https://podiatristatlas.com/ohio/akron/,https://podiatristatlas.com/stats/
+128,Alexandria,VA,Virginia,8,https://podiatristatlas.com/virginia/alexandria/,https://podiatristatlas.com/stats/
+129,Annapolis,MD,Maryland,8,https://podiatristatlas.com/maryland/annapolis/,https://podiatristatlas.com/stats/
+130,Bakersfield,CA,California,8,https://podiatristatlas.com/california/bakersfield/,https://podiatristatlas.com/stats/
+131,Bensalem,PA,Pennsylvania,8,https://podiatristatlas.com/pennsylvania/bensalem/,https://podiatristatlas.com/stats/
+132,Cape Coral,FL,Florida,8,https://podiatristatlas.com/florida/cape-coral/,https://podiatristatlas.com/stats/
+133,Carrollton,TX,Texas,8,https://podiatristatlas.com/texas/carrollton/,https://podiatristatlas.com/stats/
+134,Clinton Twp,MI,Michigan,8,https://podiatristatlas.com/michigan/clinton-twp/,https://podiatristatlas.com/stats/
+135,Des Plaines,IL,Illinois,8,https://podiatristatlas.com/illinois/des-plaines/,https://podiatristatlas.com/stats/
+136,Edison,NJ,New Jersey,8,https://podiatristatlas.com/new-jersey/edison/,https://podiatristatlas.com/stats/
+137,Englewood,NJ,New Jersey,8,https://podiatristatlas.com/new-jersey/englewood/,https://podiatristatlas.com/stats/
+138,Fort Wayne,IN,Indiana,8,https://podiatristatlas.com/indiana/fort-wayne/,https://podiatristatlas.com/stats/
+139,Hallandale Beach,FL,Florida,8,https://podiatristatlas.com/florida/hallandale-beach/,https://podiatristatlas.com/stats/
+140,Irvine,CA,California,8,https://podiatristatlas.com/california/irvine/,https://podiatristatlas.com/stats/
+141,Joliet,IL,Illinois,8,https://podiatristatlas.com/illinois/joliet/,https://podiatristatlas.com/stats/
+142,Livonia,MI,Michigan,8,https://podiatristatlas.com/michigan/livonia/,https://podiatristatlas.com/stats/
+143,Los Gatos,CA,California,8,https://podiatristatlas.com/california/los-gatos/,https://podiatristatlas.com/stats/
+144,Mission Viejo,CA,California,8,https://podiatristatlas.com/california/mission-viejo/,https://podiatristatlas.com/stats/
+145,Paterson,NJ,New Jersey,8,https://podiatristatlas.com/new-jersey/paterson/,https://podiatristatlas.com/stats/
+146,Rockford,IL,Illinois,8,https://podiatristatlas.com/illinois/rockford/,https://podiatristatlas.com/stats/
+147,Rockville,MD,Maryland,8,https://podiatristatlas.com/maryland/rockville/,https://podiatristatlas.com/stats/
+148,Salt Lake City,UT,Utah,8,https://podiatristatlas.com/utah/salt-lake-city/,https://podiatristatlas.com/stats/
+149,Santa Barbara,CA,California,8,https://podiatristatlas.com/california/santa-barbara/,https://podiatristatlas.com/stats/
+150,St Louis,MO,Missouri,8,https://podiatristatlas.com/missouri/st-louis/,https://podiatristatlas.com/stats/
+151,Warren,OH,Ohio,8,https://podiatristatlas.com/ohio/warren/,https://podiatristatlas.com/stats/
+152,Wilmington,NC,North Carolina,8,https://podiatristatlas.com/north-carolina/wilmington/,https://podiatristatlas.com/stats/
+153,Winston Salem,NC,North Carolina,8,https://podiatristatlas.com/north-carolina/winston-salem/,https://podiatristatlas.com/stats/
+154,Youngstown,OH,Ohio,8,https://podiatristatlas.com/ohio/youngstown/,https://podiatristatlas.com/stats/
+155,Allen,TX,Texas,7,https://podiatristatlas.com/texas/allen/,https://podiatristatlas.com/stats/
+156,Arlington,TX,Texas,7,https://podiatristatlas.com/texas/arlington/,https://podiatristatlas.com/stats/
+157,Augusta,GA,Georgia,7,https://podiatristatlas.com/georgia/augusta/,https://podiatristatlas.com/stats/
+158,Baton Rouge,LA,Louisiana,7,https://podiatristatlas.com/louisiana/baton-rouge/,https://podiatristatlas.com/stats/
+159,Buffalo Grove,IL,Illinois,7,https://podiatristatlas.com/illinois/buffalo-grove/,https://podiatristatlas.com/stats/
+160,Cherry Hill,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/cherry-hill/,https://podiatristatlas.com/stats/
+161,Chesapeake,VA,Virginia,7,https://podiatristatlas.com/virginia/chesapeake/,https://podiatristatlas.com/stats/
+162,Columbia,SC,South Carolina,7,https://podiatristatlas.com/south-carolina/columbia/,https://podiatristatlas.com/stats/
+163,Columbus,IN,Indiana,7,https://podiatristatlas.com/indiana/columbus/,https://podiatristatlas.com/stats/
+164,Concord,CA,California,7,https://podiatristatlas.com/california/concord/,https://podiatristatlas.com/stats/
+165,Corpus Christi,TX,Texas,7,https://podiatristatlas.com/texas/corpus-christi/,https://podiatristatlas.com/stats/
+166,Cumming,GA,Georgia,7,https://podiatristatlas.com/georgia/cumming/,https://podiatristatlas.com/stats/
+167,Deerfield Beach,FL,Florida,7,https://podiatristatlas.com/florida/deerfield-beach/,https://podiatristatlas.com/stats/
+168,Dublin,OH,Ohio,7,https://podiatristatlas.com/ohio/dublin/,https://podiatristatlas.com/stats/
+169,East Brunswick,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/east-brunswick/,https://podiatristatlas.com/stats/
+170,Elizabeth,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/elizabeth/,https://podiatristatlas.com/stats/
+171,Erie,PA,Pennsylvania,7,https://podiatristatlas.com/pennsylvania/erie/,https://podiatristatlas.com/stats/
+172,Farmington,NM,New Mexico,7,https://podiatristatlas.com/new-mexico/farmington/,https://podiatristatlas.com/stats/
+173,Farmington Hills,MI,Michigan,7,https://podiatristatlas.com/michigan/farmington-hills/,https://podiatristatlas.com/stats/
+174,Frisco,TX,Texas,7,https://podiatristatlas.com/texas/frisco/,https://podiatristatlas.com/stats/
+175,Glen Burnie,MD,Maryland,7,https://podiatristatlas.com/maryland/glen-burnie/,https://podiatristatlas.com/stats/
+176,Glendale,AZ,Arizona,7,https://podiatristatlas.com/arizona/glendale/,https://podiatristatlas.com/stats/
+177,Grand Rapids,MI,Michigan,7,https://podiatristatlas.com/michigan/grand-rapids/,https://podiatristatlas.com/stats/
+178,Gurnee,IL,Illinois,7,https://podiatristatlas.com/illinois/gurnee/,https://podiatristatlas.com/stats/
+179,Hinsdale,IL,Illinois,7,https://podiatristatlas.com/illinois/hinsdale/,https://podiatristatlas.com/stats/
+180,Humble,TX,Texas,7,https://podiatristatlas.com/texas/humble/,https://podiatristatlas.com/stats/
+181,Irving,TX,Texas,7,https://podiatristatlas.com/texas/irving/,https://podiatristatlas.com/stats/
+182,Islip,NY,New York,7,https://podiatristatlas.com/new-york/islip/,https://podiatristatlas.com/stats/
+183,Laguna Hills,CA,California,7,https://podiatristatlas.com/california/laguna-hills/,https://podiatristatlas.com/stats/
+184,Lakeland,FL,Florida,7,https://podiatristatlas.com/florida/lakeland/,https://podiatristatlas.com/stats/
+185,Lancaster,PA,Pennsylvania,7,https://podiatristatlas.com/pennsylvania/lancaster/,https://podiatristatlas.com/stats/
+186,Lawrenceville,GA,Georgia,7,https://podiatristatlas.com/georgia/lawrenceville/,https://podiatristatlas.com/stats/
+187,Livingston,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/livingston/,https://podiatristatlas.com/stats/
+188,Longmont,CO,Colorado,7,https://podiatristatlas.com/colorado/longmont/,https://podiatristatlas.com/stats/
+189,Lubbock,TX,Texas,7,https://podiatristatlas.com/texas/lubbock/,https://podiatristatlas.com/stats/
+190,Manalapan Twp,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/manalapan-twp/,https://podiatristatlas.com/stats/
+191,Mechanicsville,VA,Virginia,7,https://podiatristatlas.com/virginia/mechanicsville/,https://podiatristatlas.com/stats/
+192,Melbourne,FL,Florida,7,https://podiatristatlas.com/florida/melbourne/,https://podiatristatlas.com/stats/
+193,Meridian,ID,Idaho,7,https://podiatristatlas.com/idaho/meridian/,https://podiatristatlas.com/stats/
+194,New Orleans,LA,Louisiana,7,https://podiatristatlas.com/louisiana/new-orleans/,https://podiatristatlas.com/stats/
+195,Newark,DE,Delaware,7,https://podiatristatlas.com/delaware/newark/,https://podiatristatlas.com/stats/
+196,Newport Beach,CA,California,7,https://podiatristatlas.com/california/newport-beach/,https://podiatristatlas.com/stats/
+197,Oak Park,IL,Illinois,7,https://podiatristatlas.com/illinois/oak-park/,https://podiatristatlas.com/stats/
+198,Ocoee,FL,Florida,7,https://podiatristatlas.com/florida/ocoee/,https://podiatristatlas.com/stats/
+199,Orange,CA,California,7,https://podiatristatlas.com/california/orange/,https://podiatristatlas.com/stats/
+200,Orange City,FL,Florida,7,https://podiatristatlas.com/florida/orange-city/,https://podiatristatlas.com/stats/
+201,Perth Amboy,NJ,New Jersey,7,https://podiatristatlas.com/new-jersey/perth-amboy/,https://podiatristatlas.com/stats/
+202,Rockwall,TX,Texas,7,https://podiatristatlas.com/texas/rockwall/,https://podiatristatlas.com/stats/
+203,Smithtown,NY,New York,7,https://podiatristatlas.com/new-york/smithtown/,https://podiatristatlas.com/stats/
+204,Stockton,CA,California,7,https://podiatristatlas.com/california/stockton/,https://podiatristatlas.com/stats/
+205,Stuart,FL,Florida,7,https://podiatristatlas.com/florida/stuart/,https://podiatristatlas.com/stats/
+206,Tacoma,WA,Washington,7,https://podiatristatlas.com/washington/tacoma/,https://podiatristatlas.com/stats/
+207,Tarzana,CA,California,7,https://podiatristatlas.com/california/tarzana/,https://podiatristatlas.com/stats/
+208,Tinley Park,IL,Illinois,7,https://podiatristatlas.com/illinois/tinley-park/,https://podiatristatlas.com/stats/
+209,Traverse City,MI,Michigan,7,https://podiatristatlas.com/michigan/traverse-city/,https://podiatristatlas.com/stats/
+210,Tustin,CA,California,7,https://podiatristatlas.com/california/tustin/,https://podiatristatlas.com/stats/
+211,Tyler,TX,Texas,7,https://podiatristatlas.com/texas/tyler/,https://podiatristatlas.com/stats/
+212,Wesley Chapel,FL,Florida,7,https://podiatristatlas.com/florida/wesley-chapel/,https://podiatristatlas.com/stats/
+213,West Covina,CA,California,7,https://podiatristatlas.com/california/west-covina/,https://podiatristatlas.com/stats/
+214,Wilmington,DE,Delaware,7,https://podiatristatlas.com/delaware/wilmington/,https://podiatristatlas.com/stats/
+215,Abilene,TX,Texas,6,https://podiatristatlas.com/texas/abilene/,https://podiatristatlas.com/stats/
+216,Alpharetta,GA,Georgia,6,https://podiatristatlas.com/georgia/alpharetta/,https://podiatristatlas.com/stats/
+217,Altamonte Springs,FL,Florida,6,https://podiatristatlas.com/florida/altamonte-springs/,https://podiatristatlas.com/stats/
+218,Anaheim,CA,California,6,https://podiatristatlas.com/california/anaheim/,https://podiatristatlas.com/stats/
+219,Arcadia,CA,California,6,https://podiatristatlas.com/california/arcadia/,https://podiatristatlas.com/stats/
+220,Aurora,IL,Illinois,6,https://podiatristatlas.com/illinois/aurora/,https://podiatristatlas.com/stats/
+221,Aventura,FL,Florida,6,https://podiatristatlas.com/florida/aventura/,https://podiatristatlas.com/stats/
+222,Beachwood,OH,Ohio,6,https://podiatristatlas.com/ohio/beachwood/,https://podiatristatlas.com/stats/
+223,Bethlehem,PA,Pennsylvania,6,https://podiatristatlas.com/pennsylvania/bethlehem/,https://podiatristatlas.com/stats/
+224,Bowie,MD,Maryland,6,https://podiatristatlas.com/maryland/bowie/,https://podiatristatlas.com/stats/
+225,Bowling Green,KY,Kentucky,6,https://podiatristatlas.com/kentucky/bowling-green/,https://podiatristatlas.com/stats/
+226,Brookhaven,NY,New York,6,https://podiatristatlas.com/new-york/brookhaven/,https://podiatristatlas.com/stats/
+227,Buffalo,NY,New York,6,https://podiatristatlas.com/new-york/buffalo/,https://podiatristatlas.com/stats/
+228,Burbank,CA,California,6,https://podiatristatlas.com/california/burbank/,https://podiatristatlas.com/stats/
+229,Cedar Park,TX,Texas,6,https://podiatristatlas.com/texas/cedar-park/,https://podiatristatlas.com/stats/
+230,Clarkston,MI,Michigan,6,https://podiatristatlas.com/michigan/clarkston/,https://podiatristatlas.com/stats/
+231,Clermont,FL,Florida,6,https://podiatristatlas.com/florida/clermont/,https://podiatristatlas.com/stats/
+232,Columbus,GA,Georgia,6,https://podiatristatlas.com/georgia/columbus/,https://podiatristatlas.com/stats/
+233,Corona,CA,California,6,https://podiatristatlas.com/california/corona/,https://podiatristatlas.com/stats/
+234,Cypress,TX,Texas,6,https://podiatristatlas.com/texas/cypress/,https://podiatristatlas.com/stats/
+235,Dearborn,MI,Michigan,6,https://podiatristatlas.com/michigan/dearborn/,https://podiatristatlas.com/stats/
+236,Encinitas,CA,California,6,https://podiatristatlas.com/california/encinitas/,https://podiatristatlas.com/stats/
+237,Fair Lawn,NJ,New Jersey,6,https://podiatristatlas.com/new-jersey/fair-lawn/,https://podiatristatlas.com/stats/
+238,Fort Lee,NJ,New Jersey,6,https://podiatristatlas.com/new-jersey/fort-lee/,https://podiatristatlas.com/stats/
+239,Glenview,IL,Illinois,6,https://podiatristatlas.com/illinois/glenview/,https://podiatristatlas.com/stats/
+240,Hamilton Twp,NJ,New Jersey,6,https://podiatristatlas.com/new-jersey/hamilton-twp/,https://podiatristatlas.com/stats/
+241,Hillsborough,NJ,New Jersey,6,https://podiatristatlas.com/new-jersey/hillsborough/,https://podiatristatlas.com/stats/
+242,Hoffman Estates,IL,Illinois,6,https://podiatristatlas.com/illinois/hoffman-estates/,https://podiatristatlas.com/stats/
+243,Hollywood,FL,Florida,6,https://podiatristatlas.com/florida/hollywood/,https://podiatristatlas.com/stats/
+244,Huntsville,AL,Alabama,6,https://podiatristatlas.com/alabama/huntsville/,https://podiatristatlas.com/stats/
+245,Jamaica,NY,New York,6,https://podiatristatlas.com/new-york/jamaica/,https://podiatristatlas.com/stats/
+246,Kalispell,MT,Montana,6,https://podiatristatlas.com/montana/kalispell/,https://podiatristatlas.com/stats/
+247,Katy,TX,Texas,6,https://podiatristatlas.com/texas/katy/,https://podiatristatlas.com/stats/
+248,Kenosha,WI,Wisconsin,6,https://podiatristatlas.com/wisconsin/kenosha/,https://podiatristatlas.com/stats/
+249,Kingston,PA,Pennsylvania,6,https://podiatristatlas.com/pennsylvania/kingston/,https://podiatristatlas.com/stats/
+250,Lake Worth Beach,FL,Florida,6,https://podiatristatlas.com/florida/lake-worth-beach/,https://podiatristatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1912,39431263,4.85,72.9,26.8,https://thebreweryatlas.com/stats/
+NY,New York,1031,19867248,5.19,72.4,28.7,https://thebreweryatlas.com/stats/
+PA,Pennsylvania,1015,13078751,7.76,72.9,25.7,https://thebreweryatlas.com/stats/
+TX,Texas,874,31290831,2.79,68.8,26.1,https://thebreweryatlas.com/stats/
+FL,Florida,870,23372215,3.72,71.1,25.2,https://thebreweryatlas.com/stats/
+CO,Colorado,774,5957493,12.99,73.0,30.7,https://thebreweryatlas.com/stats/
+NC,North Carolina,765,11046024,6.93,75.4,31.8,https://thebreweryatlas.com/stats/
+WA,Washington,729,7958180,9.16,74.8,32.6,https://thebreweryatlas.com/stats/
+OH,Ohio,645,11883304,5.43,73.5,28.4,https://thebreweryatlas.com/stats/
+MI,Michigan,589,10140459,5.81,72.0,31.1,https://thebreweryatlas.com/stats/
+IL,Illinois,550,12710158,4.33,69.8,26.0,https://thebreweryatlas.com/stats/
+OR,Oregon,550,4272371,12.87,74.5,32.7,https://thebreweryatlas.com/stats/
+VA,Virginia,490,8811195,5.56,79.0,32.4,https://thebreweryatlas.com/stats/
+WI,Wisconsin,471,5960975,7.9,70.7,29.9,https://thebreweryatlas.com/stats/
+MA,Massachusetts,376,7136171,5.27,73.7,30.1,https://thebreweryatlas.com/stats/
+MN,Minnesota,350,5793151,6.04,78.0,33.7,https://thebreweryatlas.com/stats/
+IN,Indiana,343,6924275,4.95,70.6,25.4,https://thebreweryatlas.com/stats/
+TN,Tennessee,326,7227750,4.51,70.6,29.1,https://thebreweryatlas.com/stats/
+GA,Georgia,313,11180878,2.8,75.1,28.8,https://thebreweryatlas.com/stats/
+AZ,Arizona,305,7582384,4.02,71.1,23.9,https://thebreweryatlas.com/stats/
+MO,Missouri,266,6245466,4.26,66.9,24.8,https://thebreweryatlas.com/stats/
+NJ,New Jersey,263,9500851,2.77,78.3,29.3,https://thebreweryatlas.com/stats/
+MD,Maryland,240,6263220,3.83,72.9,28.7,https://thebreweryatlas.com/stats/
+SC,South Carolina,231,5478831,4.22,75.3,33.3,https://thebreweryatlas.com/stats/
+ME,Maine,227,1405012,16.16,76.2,33.5,https://thebreweryatlas.com/stats/
+CT,Connecticut,215,3675069,5.85,70.2,26.0,https://thebreweryatlas.com/stats/
+NM,New Mexico,187,2130256,8.78,78.1,25.7,https://thebreweryatlas.com/stats/
+IA,Iowa,184,3241488,5.68,71.2,28.8,https://thebreweryatlas.com/stats/
+KY,Kentucky,158,4588372,3.44,71.5,19.6,https://thebreweryatlas.com/stats/
+ID,Idaho,150,2001619,7.49,70.7,30.0,https://thebreweryatlas.com/stats/
+NH,New Hampshire,150,1409032,10.65,78.7,38.7,https://thebreweryatlas.com/stats/
+MT,Montana,144,1137233,12.66,79.9,39.6,https://thebreweryatlas.com/stats/
+KS,Kansas,136,2970606,4.58,74.3,34.6,https://thebreweryatlas.com/stats/
+OK,Oklahoma,133,4095393,3.25,70.7,22.6,https://thebreweryatlas.com/stats/
+NE,Nebraska,118,2005465,5.88,82.2,35.6,https://thebreweryatlas.com/stats/
+NV,Nevada,116,3267467,3.55,70.7,28.4,https://thebreweryatlas.com/stats/
+AL,Alabama,115,5157699,2.23,69.6,31.3,https://thebreweryatlas.com/stats/
+VT,Vermont,107,648493,16.5,78.5,34.6,https://thebreweryatlas.com/stats/
+AR,Arkansas,102,3088354,3.3,74.5,24.5,https://thebreweryatlas.com/stats/
+LA,Louisiana,101,4597740,2.2,71.3,25.7,https://thebreweryatlas.com/stats/
+AK,Alaska,82,740133,11.08,78.0,35.4,https://thebreweryatlas.com/stats/
+UT,Utah,76,3503613,2.17,72.4,30.3,https://thebreweryatlas.com/stats/
+SD,South Dakota,72,924669,7.79,68.1,29.2,https://thebreweryatlas.com/stats/
+RI,Rhode Island,66,1112308,5.93,74.2,31.8,https://thebreweryatlas.com/stats/
+HI,Hawaii,63,1446146,4.36,79.4,28.6,https://thebreweryatlas.com/stats/
+WY,Wyoming,60,587618,10.21,68.3,20.0,https://thebreweryatlas.com/stats/
+WV,West Virginia,58,1769979,3.28,74.1,20.7,https://thebreweryatlas.com/stats/
+DE,Delaware,54,1051917,5.13,74.1,33.3,https://thebreweryatlas.com/stats/
+MS,Mississippi,42,2943045,1.43,52.4,16.7,https://thebreweryatlas.com/stats/
+ND,North Dakota,33,796568,4.14,54.5,18.2,https://thebreweryatlas.com/stats/
+DC,District of Columbia,31,702250,4.41,71.0,32.3,https://thebreweryatlas.com/stats/

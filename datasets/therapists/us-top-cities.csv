@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1723,https://therapistsatlas.com/new-york/new-york/,https://therapistsatlas.com/stats/
+2,Chicago,IL,Illinois,1168,https://therapistsatlas.com/illinois/chicago/,https://therapistsatlas.com/stats/
+3,Houston,TX,Texas,1085,https://therapistsatlas.com/texas/houston/,https://therapistsatlas.com/stats/
+4,Los Angeles,CA,California,1071,https://therapistsatlas.com/california/los-angeles/,https://therapistsatlas.com/stats/
+5,Denver,CO,Colorado,995,https://therapistsatlas.com/colorado/denver/,https://therapistsatlas.com/stats/
+6,Seattle,WA,Washington,881,https://therapistsatlas.com/washington/seattle/,https://therapistsatlas.com/stats/
+7,Austin,TX,Texas,874,https://therapistsatlas.com/texas/austin/,https://therapistsatlas.com/stats/
+8,San Francisco,CA,California,733,https://therapistsatlas.com/california/san-francisco/,https://therapistsatlas.com/stats/
+9,San Diego,CA,California,687,https://therapistsatlas.com/california/san-diego/,https://therapistsatlas.com/stats/
+10,Dallas,TX,Texas,649,https://therapistsatlas.com/texas/dallas/,https://therapistsatlas.com/stats/
+11,Las Vegas,NV,Nevada,632,https://therapistsatlas.com/nevada/las-vegas/,https://therapistsatlas.com/stats/
+12,Phoenix,AZ,Arizona,608,https://therapistsatlas.com/arizona/phoenix/,https://therapistsatlas.com/stats/
+13,Charlotte,NC,North Carolina,600,https://therapistsatlas.com/north-carolina/charlotte/,https://therapistsatlas.com/stats/
+14,Atlanta,GA,Georgia,597,https://therapistsatlas.com/georgia/atlanta/,https://therapistsatlas.com/stats/
+15,Portland,OR,Oregon,566,https://therapistsatlas.com/oregon/portland/,https://therapistsatlas.com/stats/
+16,Colorado Springs,CO,Colorado,550,https://therapistsatlas.com/colorado/colorado-springs/,https://therapistsatlas.com/stats/
+17,Miami,FL,Florida,540,https://therapistsatlas.com/florida/miami/,https://therapistsatlas.com/stats/
+18,San Antonio,TX,Texas,523,https://therapistsatlas.com/texas/san-antonio/,https://therapistsatlas.com/stats/
+19,Tampa,FL,Florida,467,https://therapistsatlas.com/florida/tampa/,https://therapistsatlas.com/stats/
+20,Philadelphia,PA,Pennsylvania,429,https://therapistsatlas.com/pennsylvania/philadelphia/,https://therapistsatlas.com/stats/
+21,Washington,DC,District of Columbia,424,https://therapistsatlas.com/district-of-columbia/washington/,https://therapistsatlas.com/stats/
+22,Raleigh,NC,North Carolina,423,https://therapistsatlas.com/north-carolina/raleigh/,https://therapistsatlas.com/stats/
+23,Boulder,CO,Colorado,415,https://therapistsatlas.com/colorado/boulder/,https://therapistsatlas.com/stats/
+24,Baltimore,MD,Maryland,397,https://therapistsatlas.com/maryland/baltimore/,https://therapistsatlas.com/stats/
+25,Orlando,FL,Florida,394,https://therapistsatlas.com/florida/orlando/,https://therapistsatlas.com/stats/
+26,Jacksonville,FL,Florida,359,https://therapistsatlas.com/florida/jacksonville/,https://therapistsatlas.com/stats/
+27,Louisville,KY,Kentucky,347,https://therapistsatlas.com/kentucky/louisville/,https://therapistsatlas.com/stats/
+28,Indianapolis,IN,Indiana,339,https://therapistsatlas.com/indiana/indianapolis/,https://therapistsatlas.com/stats/
+29,Minneapolis,MN,Minnesota,339,https://therapistsatlas.com/minnesota/minneapolis/,https://therapistsatlas.com/stats/
+30,Boca Raton,FL,Florida,330,https://therapistsatlas.com/florida/boca-raton/,https://therapistsatlas.com/stats/
+31,Nashville,TN,Tennessee,322,https://therapistsatlas.com/tennessee/nashville/,https://therapistsatlas.com/stats/
+32,Columbus,OH,Ohio,315,https://therapistsatlas.com/ohio/columbus/,https://therapistsatlas.com/stats/
+33,Oklahoma City,OK,Oklahoma,310,https://therapistsatlas.com/oklahoma/oklahoma-city/,https://therapistsatlas.com/stats/
+34,Scottsdale,AZ,Arizona,308,https://therapistsatlas.com/arizona/scottsdale/,https://therapistsatlas.com/stats/
+35,Tucson,AZ,Arizona,306,https://therapistsatlas.com/arizona/tucson/,https://therapistsatlas.com/stats/
+36,Albuquerque,NM,New Mexico,302,https://therapistsatlas.com/new-mexico/albuquerque/,https://therapistsatlas.com/stats/
+37,Boise,ID,Idaho,295,https://therapistsatlas.com/idaho/boise/,https://therapistsatlas.com/stats/
+38,Sacramento,CA,California,295,https://therapistsatlas.com/california/sacramento/,https://therapistsatlas.com/stats/
+39,Omaha,NE,Nebraska,282,https://therapistsatlas.com/nebraska/omaha/,https://therapistsatlas.com/stats/
+40,Fort Worth,TX,Texas,272,https://therapistsatlas.com/texas/fort-worth/,https://therapistsatlas.com/stats/
+41,Richmond,VA,Virginia,272,https://therapistsatlas.com/virginia/richmond/,https://therapistsatlas.com/stats/
+42,Brooklyn,NY,New York,268,https://therapistsatlas.com/new-york/brooklyn/,https://therapistsatlas.com/stats/
+43,Fort Collins,CO,Colorado,264,https://therapistsatlas.com/colorado/fort-collins/,https://therapistsatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,264,https://therapistsatlas.com/pennsylvania/pittsburgh/,https://therapistsatlas.com/stats/
+45,Cincinnati,OH,Ohio,263,https://therapistsatlas.com/ohio/cincinnati/,https://therapistsatlas.com/stats/
+46,Oakland,CA,California,257,https://therapistsatlas.com/california/oakland/,https://therapistsatlas.com/stats/
+47,Mesa,AZ,Arizona,248,https://therapistsatlas.com/arizona/mesa/,https://therapistsatlas.com/stats/
+48,Pasadena,CA,California,245,https://therapistsatlas.com/california/pasadena/,https://therapistsatlas.com/stats/
+49,Tulsa,OK,Oklahoma,242,https://therapistsatlas.com/oklahoma/tulsa/,https://therapistsatlas.com/stats/
+50,Durham,NC,North Carolina,241,https://therapistsatlas.com/north-carolina/durham/,https://therapistsatlas.com/stats/
+51,Marietta,GA,Georgia,232,https://therapistsatlas.com/georgia/marietta/,https://therapistsatlas.com/stats/
+52,Grand Rapids,MI,Michigan,231,https://therapistsatlas.com/michigan/grand-rapids/,https://therapistsatlas.com/stats/
+53,Newport Beach,CA,California,227,https://therapistsatlas.com/california/newport-beach/,https://therapistsatlas.com/stats/
+54,Kansas City,MO,Missouri,224,https://therapistsatlas.com/missouri/kansas-city/,https://therapistsatlas.com/stats/
+55,Baton Rouge,LA,Louisiana,222,https://therapistsatlas.com/louisiana/baton-rouge/,https://therapistsatlas.com/stats/
+56,Greensboro,NC,North Carolina,222,https://therapistsatlas.com/north-carolina/greensboro/,https://therapistsatlas.com/stats/
+57,Greenville,SC,South Carolina,221,https://therapistsatlas.com/south-carolina/greenville/,https://therapistsatlas.com/stats/
+58,Plano,TX,Texas,218,https://therapistsatlas.com/texas/plano/,https://therapistsatlas.com/stats/
+59,Asheville,NC,North Carolina,217,https://therapistsatlas.com/north-carolina/asheville/,https://therapistsatlas.com/stats/
+60,San Jose,CA,California,213,https://therapistsatlas.com/california/san-jose/,https://therapistsatlas.com/stats/
+61,Madison,WI,Wisconsin,212,https://therapistsatlas.com/wisconsin/madison/,https://therapistsatlas.com/stats/
+62,Saint Louis,MO,Missouri,210,https://therapistsatlas.com/missouri/saint-louis/,https://therapistsatlas.com/stats/
+63,Wichita,KS,Kansas,210,https://therapistsatlas.com/kansas/wichita/,https://therapistsatlas.com/stats/
+64,Overland Park,KS,Kansas,202,https://therapistsatlas.com/kansas/overland-park/,https://therapistsatlas.com/stats/
+65,Salt Lake City,UT,Utah,202,https://therapistsatlas.com/utah/salt-lake-city/,https://therapistsatlas.com/stats/
+66,Beverly Hills,CA,California,196,https://therapistsatlas.com/california/beverly-hills/,https://therapistsatlas.com/stats/
+67,Virginia Beach,VA,Virginia,196,https://therapistsatlas.com/virginia/virginia-beach/,https://therapistsatlas.com/stats/
+68,Milwaukee,WI,Wisconsin,194,https://therapistsatlas.com/wisconsin/milwaukee/,https://therapistsatlas.com/stats/
+69,Ann Arbor,MI,Michigan,193,https://therapistsatlas.com/michigan/ann-arbor/,https://therapistsatlas.com/stats/
+70,Bellevue,WA,Washington,192,https://therapistsatlas.com/washington/bellevue/,https://therapistsatlas.com/stats/
+71,Fort Lauderdale,FL,Florida,191,https://therapistsatlas.com/florida/fort-lauderdale/,https://therapistsatlas.com/stats/
+72,Lexington,KY,Kentucky,188,https://therapistsatlas.com/kentucky/lexington/,https://therapistsatlas.com/stats/
+73,Lakewood,CO,Colorado,181,https://therapistsatlas.com/colorado/lakewood/,https://therapistsatlas.com/stats/
+74,Sarasota,FL,Florida,181,https://therapistsatlas.com/florida/sarasota/,https://therapistsatlas.com/stats/
+75,Spokane,WA,Washington,181,https://therapistsatlas.com/washington/spokane/,https://therapistsatlas.com/stats/
+76,Cary,NC,North Carolina,180,https://therapistsatlas.com/north-carolina/cary/,https://therapistsatlas.com/stats/
+77,Littleton,CO,Colorado,176,https://therapistsatlas.com/colorado/littleton/,https://therapistsatlas.com/stats/
+78,Naperville,IL,Illinois,175,https://therapistsatlas.com/illinois/naperville/,https://therapistsatlas.com/stats/
+79,Boston,MA,Massachusetts,174,https://therapistsatlas.com/massachusetts/boston/,https://therapistsatlas.com/stats/
+80,Decatur,GA,Georgia,174,https://therapistsatlas.com/georgia/decatur/,https://therapistsatlas.com/stats/
+81,New Orleans,LA,Louisiana,174,https://therapistsatlas.com/louisiana/new-orleans/,https://therapistsatlas.com/stats/
+82,Wilmington,NC,North Carolina,172,https://therapistsatlas.com/north-carolina/wilmington/,https://therapistsatlas.com/stats/
+83,Frisco,TX,Texas,171,https://therapistsatlas.com/texas/frisco/,https://therapistsatlas.com/stats/
+84,Santa Monica,CA,California,169,https://therapistsatlas.com/california/santa-monica/,https://therapistsatlas.com/stats/
+85,Alexandria,VA,Virginia,168,https://therapistsatlas.com/virginia/alexandria/,https://therapistsatlas.com/stats/
+86,Tempe,AZ,Arizona,167,https://therapistsatlas.com/arizona/tempe/,https://therapistsatlas.com/stats/
+87,Reno,NV,Nevada,166,https://therapistsatlas.com/nevada/reno/,https://therapistsatlas.com/stats/
+88,Saint Paul,MN,Minnesota,166,https://therapistsatlas.com/minnesota/saint-paul/,https://therapistsatlas.com/stats/
+89,Fresno,CA,California,163,https://therapistsatlas.com/california/fresno/,https://therapistsatlas.com/stats/
+90,Lincoln,NE,Nebraska,162,https://therapistsatlas.com/nebraska/lincoln/,https://therapistsatlas.com/stats/
+91,Long Beach,CA,California,160,https://therapistsatlas.com/california/long-beach/,https://therapistsatlas.com/stats/
+92,Berkeley,CA,California,159,https://therapistsatlas.com/california/berkeley/,https://therapistsatlas.com/stats/
+93,Fairfax,VA,Virginia,156,https://therapistsatlas.com/virginia/fairfax/,https://therapistsatlas.com/stats/
+94,Gainesville,FL,Florida,156,https://therapistsatlas.com/florida/gainesville/,https://therapistsatlas.com/stats/
+95,Memphis,TN,Tennessee,156,https://therapistsatlas.com/tennessee/memphis/,https://therapistsatlas.com/stats/
+96,Knoxville,TN,Tennessee,155,https://therapistsatlas.com/tennessee/knoxville/,https://therapistsatlas.com/stats/
+97,Fayetteville,NC,North Carolina,154,https://therapistsatlas.com/north-carolina/fayetteville/,https://therapistsatlas.com/stats/
+98,St Petersburg,FL,Florida,152,https://therapistsatlas.com/florida/st-petersburg/,https://therapistsatlas.com/stats/
+99,Rochester,NY,New York,151,https://therapistsatlas.com/new-york/rochester/,https://therapistsatlas.com/stats/
+100,Alpharetta,GA,Georgia,150,https://therapistsatlas.com/georgia/alpharetta/,https://therapistsatlas.com/stats/
+101,Birmingham,AL,Alabama,150,https://therapistsatlas.com/alabama/birmingham/,https://therapistsatlas.com/stats/
+102,Fort Wayne,IN,Indiana,150,https://therapistsatlas.com/indiana/fort-wayne/,https://therapistsatlas.com/stats/
+103,Honolulu,HI,Hawaii,150,https://therapistsatlas.com/hawaii/honolulu/,https://therapistsatlas.com/stats/
+104,Centennial,CO,Colorado,149,https://therapistsatlas.com/colorado/centennial/,https://therapistsatlas.com/stats/
+105,El Paso,TX,Texas,147,https://therapistsatlas.com/texas/el-paso/,https://therapistsatlas.com/stats/
+106,Huntsville,AL,Alabama,147,https://therapistsatlas.com/alabama/huntsville/,https://therapistsatlas.com/stats/
+107,Vancouver,WA,Washington,147,https://therapistsatlas.com/washington/vancouver/,https://therapistsatlas.com/stats/
+108,West Palm Beach,FL,Florida,147,https://therapistsatlas.com/florida/west-palm-beach/,https://therapistsatlas.com/stats/
+109,Winter Park,FL,Florida,146,https://therapistsatlas.com/florida/winter-park/,https://therapistsatlas.com/stats/
+110,Arlington,TX,Texas,145,https://therapistsatlas.com/texas/arlington/,https://therapistsatlas.com/stats/
+111,Bethesda,MD,Maryland,145,https://therapistsatlas.com/maryland/bethesda/,https://therapistsatlas.com/stats/
+112,Columbia,SC,South Carolina,144,https://therapistsatlas.com/south-carolina/columbia/,https://therapistsatlas.com/stats/
+113,Charleston,SC,South Carolina,143,https://therapistsatlas.com/south-carolina/charleston/,https://therapistsatlas.com/stats/
+114,Frederick,MD,Maryland,141,https://therapistsatlas.com/maryland/frederick/,https://therapistsatlas.com/stats/
+115,Gilbert,AZ,Arizona,140,https://therapistsatlas.com/arizona/gilbert/,https://therapistsatlas.com/stats/
+116,Fort Myers,FL,Florida,139,https://therapistsatlas.com/florida/fort-myers/,https://therapistsatlas.com/stats/
+117,Sioux Falls,SD,South Dakota,139,https://therapistsatlas.com/south-dakota/sioux-falls/,https://therapistsatlas.com/stats/
+118,Coral Gables,FL,Florida,137,https://therapistsatlas.com/florida/coral-gables/,https://therapistsatlas.com/stats/
+119,Springfield,MO,Missouri,134,https://therapistsatlas.com/missouri/springfield/,https://therapistsatlas.com/stats/
+120,Aurora,CO,Colorado,133,https://therapistsatlas.com/colorado/aurora/,https://therapistsatlas.com/stats/
+121,Irvine,CA,California,133,https://therapistsatlas.com/california/irvine/,https://therapistsatlas.com/stats/
+122,Bend,OR,Oregon,132,https://therapistsatlas.com/oregon/bend/,https://therapistsatlas.com/stats/
+123,McKinney,TX,Texas,132,https://therapistsatlas.com/texas/mckinney/,https://therapistsatlas.com/stats/
+124,Lafayette,LA,Louisiana,131,https://therapistsatlas.com/louisiana/lafayette/,https://therapistsatlas.com/stats/
+125,Rockville,MD,Maryland,131,https://therapistsatlas.com/maryland/rockville/,https://therapistsatlas.com/stats/
+126,Tallahassee,FL,Florida,131,https://therapistsatlas.com/florida/tallahassee/,https://therapistsatlas.com/stats/
+127,Evanston,IL,Illinois,130,https://therapistsatlas.com/illinois/evanston/,https://therapistsatlas.com/stats/
+128,Eugene,OR,Oregon,128,https://therapistsatlas.com/oregon/eugene/,https://therapistsatlas.com/stats/
+129,Winston Salem,NC,North Carolina,128,https://therapistsatlas.com/north-carolina/winston-salem/,https://therapistsatlas.com/stats/
+130,Tacoma,WA,Washington,127,https://therapistsatlas.com/washington/tacoma/,https://therapistsatlas.com/stats/
+131,Columbia,MD,Maryland,124,https://therapistsatlas.com/maryland/columbia/,https://therapistsatlas.com/stats/
+132,Katy,TX,Texas,123,https://therapistsatlas.com/texas/katy/,https://therapistsatlas.com/stats/
+133,Chandler,AZ,Arizona,118,https://therapistsatlas.com/arizona/chandler/,https://therapistsatlas.com/stats/
+134,Little Rock,AR,Arkansas,117,https://therapistsatlas.com/arkansas/little-rock/,https://therapistsatlas.com/stats/
+135,Torrance,CA,California,115,https://therapistsatlas.com/california/torrance/,https://therapistsatlas.com/stats/
+136,Towson,MD,Maryland,114,https://therapistsatlas.com/maryland/towson/,https://therapistsatlas.com/stats/
+137,Charlottesville,VA,Virginia,113,https://therapistsatlas.com/virginia/charlottesville/,https://therapistsatlas.com/stats/
+138,Roswell,GA,Georgia,113,https://therapistsatlas.com/georgia/roswell/,https://therapistsatlas.com/stats/
+139,Cleveland,OH,Ohio,112,https://therapistsatlas.com/ohio/cleveland/,https://therapistsatlas.com/stats/
+140,Lubbock,TX,Texas,112,https://therapistsatlas.com/texas/lubbock/,https://therapistsatlas.com/stats/
+141,Santa Barbara,CA,California,112,https://therapistsatlas.com/california/santa-barbara/,https://therapistsatlas.com/stats/
+142,Shreveport,LA,Louisiana,112,https://therapistsatlas.com/louisiana/shreveport/,https://therapistsatlas.com/stats/
+143,Billings,MT,Montana,111,https://therapistsatlas.com/montana/billings/,https://therapistsatlas.com/stats/
+144,Edmond,OK,Oklahoma,111,https://therapistsatlas.com/oklahoma/edmond/,https://therapistsatlas.com/stats/
+145,Greenwood Village,CO,Colorado,110,https://therapistsatlas.com/colorado/greenwood-village/,https://therapistsatlas.com/stats/
+146,Henderson,NV,Nevada,110,https://therapistsatlas.com/nevada/henderson/,https://therapistsatlas.com/stats/
+147,Encino,CA,California,109,https://therapistsatlas.com/california/encino/,https://therapistsatlas.com/stats/
+148,Silver Spring,MD,Maryland,109,https://therapistsatlas.com/maryland/silver-spring/,https://therapistsatlas.com/stats/
+149,Wilmington,DE,Delaware,109,https://therapistsatlas.com/delaware/wilmington/,https://therapistsatlas.com/stats/
+150,Bozeman,MT,Montana,108,https://therapistsatlas.com/montana/bozeman/,https://therapistsatlas.com/stats/
+151,Naples,FL,Florida,108,https://therapistsatlas.com/florida/naples/,https://therapistsatlas.com/stats/
+152,Westlake Village,CA,California,108,https://therapistsatlas.com/california/westlake-village/,https://therapistsatlas.com/stats/
+153,Missoula,MT,Montana,107,https://therapistsatlas.com/montana/missoula/,https://therapistsatlas.com/stats/
+154,Savannah,GA,Georgia,107,https://therapistsatlas.com/georgia/savannah/,https://therapistsatlas.com/stats/
+155,Edina,MN,Minnesota,106,https://therapistsatlas.com/minnesota/edina/,https://therapistsatlas.com/stats/
+156,Santa Rosa,CA,California,106,https://therapistsatlas.com/california/santa-rosa/,https://therapistsatlas.com/stats/
+157,West Lake Hills,TX,Texas,106,https://therapistsatlas.com/texas/west-lake-hills/,https://therapistsatlas.com/stats/
+158,Palo Alto,CA,California,105,https://therapistsatlas.com/california/palo-alto/,https://therapistsatlas.com/stats/
+159,Pensacola,FL,Florida,105,https://therapistsatlas.com/florida/pensacola/,https://therapistsatlas.com/stats/
+160,Riverside,CA,California,105,https://therapistsatlas.com/california/riverside/,https://therapistsatlas.com/stats/
+161,Round Rock,TX,Texas,104,https://therapistsatlas.com/texas/round-rock/,https://therapistsatlas.com/stats/
+162,Metairie,LA,Louisiana,103,https://therapistsatlas.com/louisiana/metairie/,https://therapistsatlas.com/stats/
+163,Roseville,CA,California,103,https://therapistsatlas.com/california/roseville/,https://therapistsatlas.com/stats/
+164,Bakersfield,CA,California,102,https://therapistsatlas.com/california/bakersfield/,https://therapistsatlas.com/stats/
+165,Southfield,MI,Michigan,102,https://therapistsatlas.com/michigan/southfield/,https://therapistsatlas.com/stats/
+166,The Woodlands,TX,Texas,102,https://therapistsatlas.com/texas/the-woodlands/,https://therapistsatlas.com/stats/
+167,Kalamazoo,MI,Michigan,100,https://therapistsatlas.com/michigan/kalamazoo/,https://therapistsatlas.com/stats/
+168,Santa Fe,NM,New Mexico,100,https://therapistsatlas.com/new-mexico/santa-fe/,https://therapistsatlas.com/stats/
+169,Fayetteville,AR,Arkansas,99,https://therapistsatlas.com/arkansas/fayetteville/,https://therapistsatlas.com/stats/
+170,Lakeland,FL,Florida,99,https://therapistsatlas.com/florida/lakeland/,https://therapistsatlas.com/stats/
+171,Hollywood,FL,Florida,98,https://therapistsatlas.com/florida/hollywood/,https://therapistsatlas.com/stats/
+172,Farmington Hills,MI,Michigan,97,https://therapistsatlas.com/michigan/farmington-hills/,https://therapistsatlas.com/stats/
+173,Meridian,ID,Idaho,97,https://therapistsatlas.com/idaho/meridian/,https://therapistsatlas.com/stats/
+174,Plantation,FL,Florida,97,https://therapistsatlas.com/florida/plantation/,https://therapistsatlas.com/stats/
+175,Toledo,OH,Ohio,97,https://therapistsatlas.com/ohio/toledo/,https://therapistsatlas.com/stats/
+176,Newport News,VA,Virginia,96,https://therapistsatlas.com/virginia/newport-news/,https://therapistsatlas.com/stats/
+177,Clearwater,FL,Florida,95,https://therapistsatlas.com/florida/clearwater/,https://therapistsatlas.com/stats/
+178,Glendale,AZ,Arizona,95,https://therapistsatlas.com/arizona/glendale/,https://therapistsatlas.com/stats/
+179,Brentwood,TN,Tennessee,94,https://therapistsatlas.com/tennessee/brentwood/,https://therapistsatlas.com/stats/
+180,Chapel Hill,NC,North Carolina,94,https://therapistsatlas.com/north-carolina/chapel-hill/,https://therapistsatlas.com/stats/
+181,Chattanooga,TN,Tennessee,94,https://therapistsatlas.com/tennessee/chattanooga/,https://therapistsatlas.com/stats/
+182,Norfolk,VA,Virginia,94,https://therapistsatlas.com/virginia/norfolk/,https://therapistsatlas.com/stats/
+183,Sugar Land,TX,Texas,94,https://therapistsatlas.com/texas/sugar-land/,https://therapistsatlas.com/stats/
+184,Anchorage,AK,Alaska,93,https://therapistsatlas.com/alaska/anchorage/,https://therapistsatlas.com/stats/
+185,Melbourne,FL,Florida,93,https://therapistsatlas.com/florida/melbourne/,https://therapistsatlas.com/stats/
+186,Mt Pleasant,SC,South Carolina,93,https://therapistsatlas.com/south-carolina/mt-pleasant/,https://therapistsatlas.com/stats/
+187,Norman,OK,Oklahoma,93,https://therapistsatlas.com/oklahoma/norman/,https://therapistsatlas.com/stats/
+188,Walnut Creek,CA,California,93,https://therapistsatlas.com/california/walnut-creek/,https://therapistsatlas.com/stats/
+189,Mobile,AL,Alabama,92,https://therapistsatlas.com/alabama/mobile/,https://therapistsatlas.com/stats/
+190,Chesapeake,VA,Virginia,91,https://therapistsatlas.com/virginia/chesapeake/,https://therapistsatlas.com/stats/
+191,Lancaster,PA,Pennsylvania,91,https://therapistsatlas.com/pennsylvania/lancaster/,https://therapistsatlas.com/stats/
+192,Providence,RI,Rhode Island,91,https://therapistsatlas.com/rhode-island/providence/,https://therapistsatlas.com/stats/
+193,Carlsbad,CA,California,90,https://therapistsatlas.com/california/carlsbad/,https://therapistsatlas.com/stats/
+194,Costa Mesa,CA,California,90,https://therapistsatlas.com/california/costa-mesa/,https://therapistsatlas.com/stats/
+195,Delray Beach,FL,Florida,90,https://therapistsatlas.com/florida/delray-beach/,https://therapistsatlas.com/stats/
+196,Detroit,MI,Michigan,90,https://therapistsatlas.com/michigan/detroit/,https://therapistsatlas.com/stats/
+197,Franklin,TN,Tennessee,90,https://therapistsatlas.com/tennessee/franklin/,https://therapistsatlas.com/stats/
+198,Southlake,TX,Texas,90,https://therapistsatlas.com/texas/southlake/,https://therapistsatlas.com/stats/
+199,St Louis,MO,Missouri,90,https://therapistsatlas.com/missouri/st-louis/,https://therapistsatlas.com/stats/
+200,West Hartford,CT,Connecticut,90,https://therapistsatlas.com/connecticut/west-hartford/,https://therapistsatlas.com/stats/
+201,Fredericksburg,VA,Virginia,89,https://therapistsatlas.com/virginia/fredericksburg/,https://therapistsatlas.com/stats/
+202,Murfreesboro,TN,Tennessee,88,https://therapistsatlas.com/tennessee/murfreesboro/,https://therapistsatlas.com/stats/
+203,St George,UT,Utah,88,https://therapistsatlas.com/utah/st-george/,https://therapistsatlas.com/stats/
+204,Westport,CT,Connecticut,88,https://therapistsatlas.com/connecticut/westport/,https://therapistsatlas.com/stats/
+205,Palm Beach Gardens,FL,Florida,87,https://therapistsatlas.com/florida/palm-beach-gardens/,https://therapistsatlas.com/stats/
+206,Salem,OR,Oregon,87,https://therapistsatlas.com/oregon/salem/,https://therapistsatlas.com/stats/
+207,Coral Springs,FL,Florida,86,https://therapistsatlas.com/florida/coral-springs/,https://therapistsatlas.com/stats/
+208,Dayton,OH,Ohio,86,https://therapistsatlas.com/ohio/dayton/,https://therapistsatlas.com/stats/
+209,Spring,TX,Texas,86,https://therapistsatlas.com/texas/spring/,https://therapistsatlas.com/stats/
+210,Bellingham,WA,Washington,85,https://therapistsatlas.com/washington/bellingham/,https://therapistsatlas.com/stats/
+211,Buffalo,NY,New York,85,https://therapistsatlas.com/new-york/buffalo/,https://therapistsatlas.com/stats/
+212,Montclair,NJ,New Jersey,85,https://therapistsatlas.com/new-jersey/montclair/,https://therapistsatlas.com/stats/
+213,Provo,UT,Utah,85,https://therapistsatlas.com/utah/provo/,https://therapistsatlas.com/stats/
+214,West Des Moines,IA,Iowa,85,https://therapistsatlas.com/iowa/west-des-moines/,https://therapistsatlas.com/stats/
+215,Broomfield,CO,Colorado,84,https://therapistsatlas.com/colorado/broomfield/,https://therapistsatlas.com/stats/
+216,Kirkland,WA,Washington,84,https://therapistsatlas.com/washington/kirkland/,https://therapistsatlas.com/stats/
+217,Longmont,CO,Colorado,84,https://therapistsatlas.com/colorado/longmont/,https://therapistsatlas.com/stats/
+218,Cumming,GA,Georgia,83,https://therapistsatlas.com/georgia/cumming/,https://therapistsatlas.com/stats/
+219,Annapolis,MD,Maryland,82,https://therapistsatlas.com/maryland/annapolis/,https://therapistsatlas.com/stats/
+220,Gaithersburg,MD,Maryland,82,https://therapistsatlas.com/maryland/gaithersburg/,https://therapistsatlas.com/stats/
+221,Pembroke Pines,FL,Florida,82,https://therapistsatlas.com/florida/pembroke-pines/,https://therapistsatlas.com/stats/
+222,Sandy,UT,Utah,82,https://therapistsatlas.com/utah/sandy/,https://therapistsatlas.com/stats/
+223,Kissimmee,FL,Florida,80,https://therapistsatlas.com/florida/kissimmee/,https://therapistsatlas.com/stats/
+224,Maitland,FL,Florida,80,https://therapistsatlas.com/florida/maitland/,https://therapistsatlas.com/stats/
+225,McLean,VA,Virginia,80,https://therapistsatlas.com/virginia/mclean/,https://therapistsatlas.com/stats/
+226,Richardson,TX,Texas,80,https://therapistsatlas.com/texas/richardson/,https://therapistsatlas.com/stats/
+227,Amarillo,TX,Texas,79,https://therapistsatlas.com/texas/amarillo/,https://therapistsatlas.com/stats/
+228,Cambridge,MA,Massachusetts,79,https://therapistsatlas.com/massachusetts/cambridge/,https://therapistsatlas.com/stats/
+229,Denton,TX,Texas,79,https://therapistsatlas.com/texas/denton/,https://therapistsatlas.com/stats/
+230,Fargo,ND,North Dakota,79,https://therapistsatlas.com/north-dakota/fargo/,https://therapistsatlas.com/stats/
+231,Santa Cruz,CA,California,79,https://therapistsatlas.com/california/santa-cruz/,https://therapistsatlas.com/stats/
+232,Athens,GA,Georgia,78,https://therapistsatlas.com/georgia/athens/,https://therapistsatlas.com/stats/
+233,Augusta,GA,Georgia,78,https://therapistsatlas.com/georgia/augusta/,https://therapistsatlas.com/stats/
+234,Columbus,GA,Georgia,78,https://therapistsatlas.com/georgia/columbus/,https://therapistsatlas.com/stats/
+235,Roanoke,VA,Virginia,78,https://therapistsatlas.com/virginia/roanoke/,https://therapistsatlas.com/stats/
+236,Troy,MI,Michigan,78,https://therapistsatlas.com/michigan/troy/,https://therapistsatlas.com/stats/
+237,Glendale,CA,California,77,https://therapistsatlas.com/california/glendale/,https://therapistsatlas.com/stats/
+238,Portland,ME,Maine,77,https://therapistsatlas.com/maine/portland/,https://therapistsatlas.com/stats/
+239,San Rafael,CA,California,77,https://therapistsatlas.com/california/san-rafael/,https://therapistsatlas.com/stats/
+240,Traverse City,MI,Michigan,77,https://therapistsatlas.com/michigan/traverse-city/,https://therapistsatlas.com/stats/
+241,Appleton,WI,Wisconsin,76,https://therapistsatlas.com/wisconsin/appleton/,https://therapistsatlas.com/stats/
+242,Stuart,FL,Florida,76,https://therapistsatlas.com/florida/stuart/,https://therapistsatlas.com/stats/
+243,Tustin,CA,California,76,https://therapistsatlas.com/california/tustin/,https://therapistsatlas.com/stats/
+244,Allentown,PA,Pennsylvania,75,https://therapistsatlas.com/pennsylvania/allentown/,https://therapistsatlas.com/stats/
+245,Corpus Christi,TX,Texas,75,https://therapistsatlas.com/texas/corpus-christi/,https://therapistsatlas.com/stats/
+246,Greenville,NC,North Carolina,75,https://therapistsatlas.com/north-carolina/greenville/,https://therapistsatlas.com/stats/
+247,Lawrenceville,GA,Georgia,75,https://therapistsatlas.com/georgia/lawrenceville/,https://therapistsatlas.com/stats/
+248,Montgomery,AL,Alabama,74,https://therapistsatlas.com/alabama/montgomery/,https://therapistsatlas.com/stats/
+249,Northbrook,IL,Illinois,74,https://therapistsatlas.com/illinois/northbrook/,https://therapistsatlas.com/stats/
+250,Temecula,CA,California,74,https://therapistsatlas.com/california/temecula/,https://therapistsatlas.com/stats/

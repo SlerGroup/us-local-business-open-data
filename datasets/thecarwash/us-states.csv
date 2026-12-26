@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,3826,31290831,12.23,52.4,29.6,https://thecarwashatlas.com/stats/
+CA,California,2955,39431263,7.49,51.2,28.0,https://thecarwashatlas.com/stats/
+FL,Florida,2208,23372215,9.45,49.7,25.9,https://thecarwashatlas.com/stats/
+OH,Ohio,1318,11883304,11.09,52.2,23.7,https://thecarwashatlas.com/stats/
+IL,Illinois,1283,12710158,10.09,53.2,24.0,https://thecarwashatlas.com/stats/
+GA,Georgia,1210,11180878,10.82,50.6,29.9,https://thecarwashatlas.com/stats/
+MI,Michigan,1194,10140459,11.77,46.2,26.7,https://thecarwashatlas.com/stats/
+NY,New York,1176,19867248,5.92,48.3,29.8,https://thecarwashatlas.com/stats/
+PA,Pennsylvania,1100,13078751,8.41,50.5,20.9,https://thecarwashatlas.com/stats/
+NC,North Carolina,1081,11046024,9.79,50.0,29.0,https://thecarwashatlas.com/stats/
+TN,Tennessee,724,7227750,10.02,55.4,32.5,https://thecarwashatlas.com/stats/
+NJ,New Jersey,706,9500851,7.43,52.7,27.6,https://thecarwashatlas.com/stats/
+VA,Virginia,693,8811195,7.86,61.5,35.9,https://thecarwashatlas.com/stats/
+AZ,Arizona,671,7582384,8.85,61.0,35.0,https://thecarwashatlas.com/stats/
+MO,Missouri,670,6245466,10.73,51.6,26.6,https://thecarwashatlas.com/stats/
+CO,Colorado,624,5957493,10.47,63.0,30.0,https://thecarwashatlas.com/stats/
+IN,Indiana,623,6924275,9.0,58.7,36.4,https://thecarwashatlas.com/stats/
+SC,South Carolina,572,5478831,10.44,54.0,28.7,https://thecarwashatlas.com/stats/
+AL,Alabama,569,5157699,11.03,46.9,26.7,https://thecarwashatlas.com/stats/
+MN,Minnesota,551,5793151,9.51,60.4,23.0,https://thecarwashatlas.com/stats/
+OK,Oklahoma,522,4095393,12.75,43.9,24.3,https://thecarwashatlas.com/stats/
+LA,Louisiana,488,4597740,10.61,44.3,24.6,https://thecarwashatlas.com/stats/
+WI,Wisconsin,480,5960975,8.05,50.4,28.5,https://thecarwashatlas.com/stats/
+KY,Kentucky,464,4588372,10.11,52.2,28.9,https://thecarwashatlas.com/stats/
+MA,Massachusetts,463,7136171,6.49,65.0,38.7,https://thecarwashatlas.com/stats/
+WA,Washington,460,7958180,5.78,61.3,28.5,https://thecarwashatlas.com/stats/
+IA,Iowa,443,3241488,13.67,46.7,26.6,https://thecarwashatlas.com/stats/
+MD,Maryland,421,6263220,6.72,53.9,34.4,https://thecarwashatlas.com/stats/
+CT,Connecticut,376,3675069,10.23,55.6,28.2,https://thecarwashatlas.com/stats/
+UT,Utah,355,3503613,10.13,58.3,38.3,https://thecarwashatlas.com/stats/
+NV,Nevada,347,3267467,10.62,45.5,20.7,https://thecarwashatlas.com/stats/
+AR,Arkansas,346,3088354,11.2,55.8,30.3,https://thecarwashatlas.com/stats/
+KS,Kansas,328,2970606,11.04,49.7,30.2,https://thecarwashatlas.com/stats/
+OR,Oregon,284,4272371,6.65,53.9,25.4,https://thecarwashatlas.com/stats/
+MS,Mississippi,253,2943045,8.6,45.8,26.5,https://thecarwashatlas.com/stats/
+NE,Nebraska,237,2005465,11.82,57.0,39.7,https://thecarwashatlas.com/stats/
+NM,New Mexico,229,2130256,10.75,38.9,20.5,https://thecarwashatlas.com/stats/
+ID,Idaho,180,2001619,8.99,55.6,33.9,https://thecarwashatlas.com/stats/
+WV,West Virginia,167,1769979,9.44,41.3,16.8,https://thecarwashatlas.com/stats/
+NH,New Hampshire,143,1409032,10.15,65.0,44.1,https://thecarwashatlas.com/stats/
+SD,South Dakota,125,924669,13.52,57.6,19.2,https://thecarwashatlas.com/stats/
+ME,Maine,119,1405012,8.47,55.5,41.2,https://thecarwashatlas.com/stats/
+MT,Montana,108,1137233,9.5,52.8,36.1,https://thecarwashatlas.com/stats/
+ND,North Dakota,93,796568,11.68,61.3,28.0,https://thecarwashatlas.com/stats/
+WY,Wyoming,89,587618,15.15,60.7,36.0,https://thecarwashatlas.com/stats/
+DE,Delaware,81,1051917,7.7,63.0,50.6,https://thecarwashatlas.com/stats/
+RI,Rhode Island,74,1112308,6.65,55.4,31.1,https://thecarwashatlas.com/stats/
+AK,Alaska,51,740133,6.89,66.7,52.9,https://thecarwashatlas.com/stats/
+HI,Hawaii,51,1446146,3.53,39.2,19.6,https://thecarwashatlas.com/stats/
+VT,Vermont,44,648493,6.78,47.7,29.5,https://thecarwashatlas.com/stats/
+DC,District of Columbia,22,702250,3.13,63.6,27.3,https://thecarwashatlas.com/stats/

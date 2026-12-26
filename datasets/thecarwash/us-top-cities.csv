@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,387,https://thecarwashatlas.com/texas/houston/,https://thecarwashatlas.com/stats/
+2,San Antonio,TX,Texas,252,https://thecarwashatlas.com/texas/san-antonio/,https://thecarwashatlas.com/stats/
+3,Los Angeles,CA,California,240,https://thecarwashatlas.com/california/los-angeles/,https://thecarwashatlas.com/stats/
+4,Chicago,IL,Illinois,190,https://thecarwashatlas.com/illinois/chicago/,https://thecarwashatlas.com/stats/
+5,Las Vegas,NV,Nevada,178,https://thecarwashatlas.com/nevada/las-vegas/,https://thecarwashatlas.com/stats/
+6,Miami,FL,Florida,158,https://thecarwashatlas.com/florida/miami/,https://thecarwashatlas.com/stats/
+7,Phoenix,AZ,Arizona,154,https://thecarwashatlas.com/arizona/phoenix/,https://thecarwashatlas.com/stats/
+8,Dallas,TX,Texas,151,https://thecarwashatlas.com/texas/dallas/,https://thecarwashatlas.com/stats/
+9,New York,NY,New York,132,https://thecarwashatlas.com/new-york/new-york/,https://thecarwashatlas.com/stats/
+10,Orlando,FL,Florida,123,https://thecarwashatlas.com/florida/orlando/,https://thecarwashatlas.com/stats/
+11,Tampa,FL,Florida,116,https://thecarwashatlas.com/florida/tampa/,https://thecarwashatlas.com/stats/
+12,Austin,TX,Texas,114,https://thecarwashatlas.com/texas/austin/,https://thecarwashatlas.com/stats/
+13,El Paso,TX,Texas,103,https://thecarwashatlas.com/texas/el-paso/,https://thecarwashatlas.com/stats/
+14,San Diego,CA,California,101,https://thecarwashatlas.com/california/san-diego/,https://thecarwashatlas.com/stats/
+15,Fort Worth,TX,Texas,100,https://thecarwashatlas.com/texas/fort-worth/,https://thecarwashatlas.com/stats/
+16,Jacksonville,FL,Florida,100,https://thecarwashatlas.com/florida/jacksonville/,https://thecarwashatlas.com/stats/
+17,Oklahoma City,OK,Oklahoma,97,https://thecarwashatlas.com/oklahoma/oklahoma-city/,https://thecarwashatlas.com/stats/
+18,Tucson,AZ,Arizona,90,https://thecarwashatlas.com/arizona/tucson/,https://thecarwashatlas.com/stats/
+19,Detroit,MI,Michigan,89,https://thecarwashatlas.com/michigan/detroit/,https://thecarwashatlas.com/stats/
+20,Louisville,KY,Kentucky,84,https://thecarwashatlas.com/kentucky/louisville/,https://thecarwashatlas.com/stats/
+21,Charlotte,NC,North Carolina,82,https://thecarwashatlas.com/north-carolina/charlotte/,https://thecarwashatlas.com/stats/
+22,Albuquerque,NM,New Mexico,77,https://thecarwashatlas.com/new-mexico/albuquerque/,https://thecarwashatlas.com/stats/
+23,Atlanta,GA,Georgia,73,https://thecarwashatlas.com/georgia/atlanta/,https://thecarwashatlas.com/stats/
+24,Columbus,OH,Ohio,73,https://thecarwashatlas.com/ohio/columbus/,https://thecarwashatlas.com/stats/
+25,Colorado Springs,CO,Colorado,72,https://thecarwashatlas.com/colorado/colorado-springs/,https://thecarwashatlas.com/stats/
+26,Indianapolis,IN,Indiana,68,https://thecarwashatlas.com/indiana/indianapolis/,https://thecarwashatlas.com/stats/
+27,Memphis,TN,Tennessee,67,https://thecarwashatlas.com/tennessee/memphis/,https://thecarwashatlas.com/stats/
+28,Philadelphia,PA,Pennsylvania,67,https://thecarwashatlas.com/pennsylvania/philadelphia/,https://thecarwashatlas.com/stats/
+29,Brooklyn,NY,New York,64,https://thecarwashatlas.com/new-york/brooklyn/,https://thecarwashatlas.com/stats/
+30,Denver,CO,Colorado,64,https://thecarwashatlas.com/colorado/denver/,https://thecarwashatlas.com/stats/
+31,Nashville,TN,Tennessee,62,https://thecarwashatlas.com/tennessee/nashville/,https://thecarwashatlas.com/stats/
+32,Omaha,NE,Nebraska,60,https://thecarwashatlas.com/nebraska/omaha/,https://thecarwashatlas.com/stats/
+33,Sacramento,CA,California,58,https://thecarwashatlas.com/california/sacramento/,https://thecarwashatlas.com/stats/
+34,Tulsa,OK,Oklahoma,57,https://thecarwashatlas.com/oklahoma/tulsa/,https://thecarwashatlas.com/stats/
+35,Bakersfield,CA,California,56,https://thecarwashatlas.com/california/bakersfield/,https://thecarwashatlas.com/stats/
+36,Corpus Christi,TX,Texas,54,https://thecarwashatlas.com/texas/corpus-christi/,https://thecarwashatlas.com/stats/
+37,Mesa,AZ,Arizona,54,https://thecarwashatlas.com/arizona/mesa/,https://thecarwashatlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,53,https://thecarwashatlas.com/pennsylvania/pittsburgh/,https://thecarwashatlas.com/stats/
+39,Fresno,CA,California,52,https://thecarwashatlas.com/california/fresno/,https://thecarwashatlas.com/stats/
+40,Katy,TX,Texas,52,https://thecarwashatlas.com/texas/katy/,https://thecarwashatlas.com/stats/
+41,Lubbock,TX,Texas,52,https://thecarwashatlas.com/texas/lubbock/,https://thecarwashatlas.com/stats/
+42,Cincinnati,OH,Ohio,51,https://thecarwashatlas.com/ohio/cincinnati/,https://thecarwashatlas.com/stats/
+43,Cleveland,OH,Ohio,51,https://thecarwashatlas.com/ohio/cleveland/,https://thecarwashatlas.com/stats/
+44,Greensboro,NC,North Carolina,51,https://thecarwashatlas.com/north-carolina/greensboro/,https://thecarwashatlas.com/stats/
+45,Marietta,GA,Georgia,51,https://thecarwashatlas.com/georgia/marietta/,https://thecarwashatlas.com/stats/
+46,Spring,TX,Texas,51,https://thecarwashatlas.com/texas/spring/,https://thecarwashatlas.com/stats/
+47,St Louis,MO,Missouri,51,https://thecarwashatlas.com/missouri/st-louis/,https://thecarwashatlas.com/stats/
+48,Raleigh,NC,North Carolina,50,https://thecarwashatlas.com/north-carolina/raleigh/,https://thecarwashatlas.com/stats/
+49,Arlington,TX,Texas,49,https://thecarwashatlas.com/texas/arlington/,https://thecarwashatlas.com/stats/
+50,Columbia,SC,South Carolina,49,https://thecarwashatlas.com/south-carolina/columbia/,https://thecarwashatlas.com/stats/
+51,Milwaukee,WI,Wisconsin,49,https://thecarwashatlas.com/wisconsin/milwaukee/,https://thecarwashatlas.com/stats/
+52,Birmingham,AL,Alabama,47,https://thecarwashatlas.com/alabama/birmingham/,https://thecarwashatlas.com/stats/
+53,Fayetteville,NC,North Carolina,47,https://thecarwashatlas.com/north-carolina/fayetteville/,https://thecarwashatlas.com/stats/
+54,Baton Rouge,LA,Louisiana,45,https://thecarwashatlas.com/louisiana/baton-rouge/,https://thecarwashatlas.com/stats/
+55,Knoxville,TN,Tennessee,44,https://thecarwashatlas.com/tennessee/knoxville/,https://thecarwashatlas.com/stats/
+56,Baltimore,MD,Maryland,42,https://thecarwashatlas.com/maryland/baltimore/,https://thecarwashatlas.com/stats/
+57,Portland,OR,Oregon,42,https://thecarwashatlas.com/oregon/portland/,https://thecarwashatlas.com/stats/
+58,Wichita,KS,Kansas,42,https://thecarwashatlas.com/kansas/wichita/,https://thecarwashatlas.com/stats/
+59,Grand Rapids,MI,Michigan,41,https://thecarwashatlas.com/michigan/grand-rapids/,https://thecarwashatlas.com/stats/
+60,Henderson,NV,Nevada,41,https://thecarwashatlas.com/nevada/henderson/,https://thecarwashatlas.com/stats/
+61,Pensacola,FL,Florida,41,https://thecarwashatlas.com/florida/pensacola/,https://thecarwashatlas.com/stats/
+62,Anaheim,CA,California,40,https://thecarwashatlas.com/california/anaheim/,https://thecarwashatlas.com/stats/
+63,Bronx,NY,New York,40,https://thecarwashatlas.com/new-york/bronx/,https://thecarwashatlas.com/stats/
+64,Pasadena,TX,Texas,40,https://thecarwashatlas.com/texas/pasadena/,https://thecarwashatlas.com/stats/
+65,Virginia Beach,VA,Virginia,40,https://thecarwashatlas.com/virginia/virginia-beach/,https://thecarwashatlas.com/stats/
+66,Chattanooga,TN,Tennessee,39,https://thecarwashatlas.com/tennessee/chattanooga/,https://thecarwashatlas.com/stats/
+67,Aurora,CO,Colorado,38,https://thecarwashatlas.com/colorado/aurora/,https://thecarwashatlas.com/stats/
+68,Dayton,OH,Ohio,38,https://thecarwashatlas.com/ohio/dayton/,https://thecarwashatlas.com/stats/
+69,Fort Myers,FL,Florida,38,https://thecarwashatlas.com/florida/fort-myers/,https://thecarwashatlas.com/stats/
+70,Greenville,SC,South Carolina,38,https://thecarwashatlas.com/south-carolina/greenville/,https://thecarwashatlas.com/stats/
+71,Laredo,TX,Texas,38,https://thecarwashatlas.com/texas/laredo/,https://thecarwashatlas.com/stats/
+72,Montgomery,AL,Alabama,38,https://thecarwashatlas.com/alabama/montgomery/,https://thecarwashatlas.com/stats/
+73,Toledo,OH,Ohio,38,https://thecarwashatlas.com/ohio/toledo/,https://thecarwashatlas.com/stats/
+74,Bradenton,FL,Florida,37,https://thecarwashatlas.com/florida/bradenton/,https://thecarwashatlas.com/stats/
+75,Huntsville,AL,Alabama,37,https://thecarwashatlas.com/alabama/huntsville/,https://thecarwashatlas.com/stats/
+76,Kansas City,MO,Missouri,37,https://thecarwashatlas.com/missouri/kansas-city/,https://thecarwashatlas.com/stats/
+77,Tyler,TX,Texas,37,https://thecarwashatlas.com/texas/tyler/,https://thecarwashatlas.com/stats/
+78,Long Beach,CA,California,36,https://thecarwashatlas.com/california/long-beach/,https://thecarwashatlas.com/stats/
+79,West Palm Beach,FL,Florida,36,https://thecarwashatlas.com/florida/west-palm-beach/,https://thecarwashatlas.com/stats/
+80,Lexington,KY,Kentucky,35,https://thecarwashatlas.com/kentucky/lexington/,https://thecarwashatlas.com/stats/
+81,Mobile,AL,Alabama,34,https://thecarwashatlas.com/alabama/mobile/,https://thecarwashatlas.com/stats/
+82,Reno,NV,Nevada,34,https://thecarwashatlas.com/nevada/reno/,https://thecarwashatlas.com/stats/
+83,Riverside,CA,California,34,https://thecarwashatlas.com/california/riverside/,https://thecarwashatlas.com/stats/
+84,Savannah,GA,Georgia,34,https://thecarwashatlas.com/georgia/savannah/,https://thecarwashatlas.com/stats/
+85,Sioux Falls,SD,South Dakota,34,https://thecarwashatlas.com/south-dakota/sioux-falls/,https://thecarwashatlas.com/stats/
+86,Wilmington,NC,North Carolina,34,https://thecarwashatlas.com/north-carolina/wilmington/,https://thecarwashatlas.com/stats/
+87,Little Rock,AR,Arkansas,33,https://thecarwashatlas.com/arkansas/little-rock/,https://thecarwashatlas.com/stats/
+88,Plano,TX,Texas,33,https://thecarwashatlas.com/texas/plano/,https://thecarwashatlas.com/stats/
+89,Stockton,CA,California,33,https://thecarwashatlas.com/california/stockton/,https://thecarwashatlas.com/stats/
+90,Amarillo,TX,Texas,32,https://thecarwashatlas.com/texas/amarillo/,https://thecarwashatlas.com/stats/
+91,Naples,FL,Florida,32,https://thecarwashatlas.com/florida/naples/,https://thecarwashatlas.com/stats/
+92,Richmond,VA,Virginia,32,https://thecarwashatlas.com/virginia/richmond/,https://thecarwashatlas.com/stats/
+93,San Jose,CA,California,32,https://thecarwashatlas.com/california/san-jose/,https://thecarwashatlas.com/stats/
+94,Scottsdale,AZ,Arizona,32,https://thecarwashatlas.com/arizona/scottsdale/,https://thecarwashatlas.com/stats/
+95,Lakeland,FL,Florida,31,https://thecarwashatlas.com/florida/lakeland/,https://thecarwashatlas.com/stats/
+96,Lincoln,NE,Nebraska,31,https://thecarwashatlas.com/nebraska/lincoln/,https://thecarwashatlas.com/stats/
+97,North Las Vegas,NV,Nevada,31,https://thecarwashatlas.com/nevada/north-las-vegas/,https://thecarwashatlas.com/stats/
+98,Pharr,TX,Texas,31,https://thecarwashatlas.com/texas/pharr/,https://thecarwashatlas.com/stats/
+99,Rochester,NY,New York,31,https://thecarwashatlas.com/new-york/rochester/,https://thecarwashatlas.com/stats/
+100,Shreveport,LA,Louisiana,31,https://thecarwashatlas.com/louisiana/shreveport/,https://thecarwashatlas.com/stats/
+101,Akron,OH,Ohio,30,https://thecarwashatlas.com/ohio/akron/,https://thecarwashatlas.com/stats/
+102,Kissimmee,FL,Florida,30,https://thecarwashatlas.com/florida/kissimmee/,https://thecarwashatlas.com/stats/
+103,Lewisville,TX,Texas,30,https://thecarwashatlas.com/texas/lewisville/,https://thecarwashatlas.com/stats/
+104,McAllen,TX,Texas,30,https://thecarwashatlas.com/texas/mcallen/,https://thecarwashatlas.com/stats/
+105,San Bernardino,CA,California,30,https://thecarwashatlas.com/california/san-bernardino/,https://thecarwashatlas.com/stats/
+106,Spokane,WA,Washington,30,https://thecarwashatlas.com/washington/spokane/,https://thecarwashatlas.com/stats/
+107,Broken Arrow,OK,Oklahoma,29,https://thecarwashatlas.com/oklahoma/broken-arrow/,https://thecarwashatlas.com/stats/
+108,Fargo,ND,North Dakota,29,https://thecarwashatlas.com/north-dakota/fargo/,https://thecarwashatlas.com/stats/
+109,Fredericksburg,VA,Virginia,29,https://thecarwashatlas.com/virginia/fredericksburg/,https://thecarwashatlas.com/stats/
+110,Hialeah,FL,Florida,29,https://thecarwashatlas.com/florida/hialeah/,https://thecarwashatlas.com/stats/
+111,McKinney,TX,Texas,29,https://thecarwashatlas.com/texas/mckinney/,https://thecarwashatlas.com/stats/
+112,Melbourne,FL,Florida,29,https://thecarwashatlas.com/florida/melbourne/,https://thecarwashatlas.com/stats/
+113,Winston-Salem,NC,North Carolina,29,https://thecarwashatlas.com/north-carolina/winston-salem/,https://thecarwashatlas.com/stats/
+114,Augusta,GA,Georgia,28,https://thecarwashatlas.com/georgia/augusta/,https://thecarwashatlas.com/stats/
+115,Boise,ID,Idaho,28,https://thecarwashatlas.com/idaho/boise/,https://thecarwashatlas.com/stats/
+116,Brownsville,TX,Texas,28,https://thecarwashatlas.com/texas/brownsville/,https://thecarwashatlas.com/stats/
+117,Chandler,AZ,Arizona,28,https://thecarwashatlas.com/arizona/chandler/,https://thecarwashatlas.com/stats/
+118,Fontana,CA,California,28,https://thecarwashatlas.com/california/fontana/,https://thecarwashatlas.com/stats/
+119,Springfield,MO,Missouri,28,https://thecarwashatlas.com/missouri/springfield/,https://thecarwashatlas.com/stats/
+120,St Petersburg,FL,Florida,28,https://thecarwashatlas.com/florida/st-petersburg/,https://thecarwashatlas.com/stats/
+121,Cape Coral,FL,Florida,27,https://thecarwashatlas.com/florida/cape-coral/,https://thecarwashatlas.com/stats/
+122,Fort Lauderdale,FL,Florida,27,https://thecarwashatlas.com/florida/fort-lauderdale/,https://thecarwashatlas.com/stats/
+123,Lakewood,CO,Colorado,27,https://thecarwashatlas.com/colorado/lakewood/,https://thecarwashatlas.com/stats/
+124,Midland,TX,Texas,27,https://thecarwashatlas.com/texas/midland/,https://thecarwashatlas.com/stats/
+125,Murfreesboro,TN,Tennessee,27,https://thecarwashatlas.com/tennessee/murfreesboro/,https://thecarwashatlas.com/stats/
+126,Myrtle Beach,SC,South Carolina,27,https://thecarwashatlas.com/south-carolina/myrtle-beach/,https://thecarwashatlas.com/stats/
+127,San Francisco,CA,California,27,https://thecarwashatlas.com/california/san-francisco/,https://thecarwashatlas.com/stats/
+128,Tallahassee,FL,Florida,27,https://thecarwashatlas.com/florida/tallahassee/,https://thecarwashatlas.com/stats/
+129,Anchorage,AK,Alaska,26,https://thecarwashatlas.com/alaska/anchorage/,https://thecarwashatlas.com/stats/
+130,Beaumont,TX,Texas,26,https://thecarwashatlas.com/texas/beaumont/,https://thecarwashatlas.com/stats/
+131,Conroe,TX,Texas,26,https://thecarwashatlas.com/texas/conroe/,https://thecarwashatlas.com/stats/
+132,New Orleans,LA,Louisiana,26,https://thecarwashatlas.com/louisiana/new-orleans/,https://thecarwashatlas.com/stats/
+133,Seattle,WA,Washington,26,https://thecarwashatlas.com/washington/seattle/,https://thecarwashatlas.com/stats/
+134,Tempe,AZ,Arizona,26,https://thecarwashatlas.com/arizona/tempe/,https://thecarwashatlas.com/stats/
+135,Youngstown,OH,Ohio,26,https://thecarwashatlas.com/ohio/youngstown/,https://thecarwashatlas.com/stats/
+136,Carrollton,TX,Texas,25,https://thecarwashatlas.com/texas/carrollton/,https://thecarwashatlas.com/stats/
+137,Durham,NC,North Carolina,25,https://thecarwashatlas.com/north-carolina/durham/,https://thecarwashatlas.com/stats/
+138,Edinburg,TX,Texas,25,https://thecarwashatlas.com/texas/edinburg/,https://thecarwashatlas.com/stats/
+139,Edmond,OK,Oklahoma,25,https://thecarwashatlas.com/oklahoma/edmond/,https://thecarwashatlas.com/stats/
+140,Kennesaw,GA,Georgia,25,https://thecarwashatlas.com/georgia/kennesaw/,https://thecarwashatlas.com/stats/
+141,Littleton,CO,Colorado,25,https://thecarwashatlas.com/colorado/littleton/,https://thecarwashatlas.com/stats/
+142,Oakland,CA,California,25,https://thecarwashatlas.com/california/oakland/,https://thecarwashatlas.com/stats/
+143,Round Rock,TX,Texas,25,https://thecarwashatlas.com/texas/round-rock/,https://thecarwashatlas.com/stats/
+144,Valdosta,GA,Georgia,25,https://thecarwashatlas.com/georgia/valdosta/,https://thecarwashatlas.com/stats/
+145,Decatur,GA,Georgia,24,https://thecarwashatlas.com/georgia/decatur/,https://thecarwashatlas.com/stats/
+146,Des Moines,IA,Iowa,24,https://thecarwashatlas.com/iowa/des-moines/,https://thecarwashatlas.com/stats/
+147,Humble,TX,Texas,24,https://thecarwashatlas.com/texas/humble/,https://thecarwashatlas.com/stats/
+148,Santa Ana,CA,California,24,https://thecarwashatlas.com/california/santa-ana/,https://thecarwashatlas.com/stats/
+149,Allentown,PA,Pennsylvania,23,https://thecarwashatlas.com/pennsylvania/allentown/,https://thecarwashatlas.com/stats/
+150,Columbus,GA,Georgia,23,https://thecarwashatlas.com/georgia/columbus/,https://thecarwashatlas.com/stats/
+151,Cypress,TX,Texas,23,https://thecarwashatlas.com/texas/cypress/,https://thecarwashatlas.com/stats/
+152,Grand Junction,CO,Colorado,23,https://thecarwashatlas.com/colorado/grand-junction/,https://thecarwashatlas.com/stats/
+153,Longview,TX,Texas,23,https://thecarwashatlas.com/texas/longview/,https://thecarwashatlas.com/stats/
+154,Macon,GA,Georgia,23,https://thecarwashatlas.com/georgia/macon/,https://thecarwashatlas.com/stats/
+155,Ocala,FL,Florida,23,https://thecarwashatlas.com/florida/ocala/,https://thecarwashatlas.com/stats/
+156,Odessa,TX,Texas,23,https://thecarwashatlas.com/texas/odessa/,https://thecarwashatlas.com/stats/
+157,Rapid City,SD,South Dakota,23,https://thecarwashatlas.com/south-dakota/rapid-city/,https://thecarwashatlas.com/stats/
+158,Springfield,IL,Illinois,23,https://thecarwashatlas.com/illinois/springfield/,https://thecarwashatlas.com/stats/
+159,Canton,OH,Ohio,22,https://thecarwashatlas.com/ohio/canton/,https://thecarwashatlas.com/stats/
+160,Cedar Rapids,IA,Iowa,22,https://thecarwashatlas.com/iowa/cedar-rapids/,https://thecarwashatlas.com/stats/
+161,Chesapeake,VA,Virginia,22,https://thecarwashatlas.com/virginia/chesapeake/,https://thecarwashatlas.com/stats/
+162,Chula Vista,CA,California,22,https://thecarwashatlas.com/california/chula-vista/,https://thecarwashatlas.com/stats/
+163,Clearwater,FL,Florida,22,https://thecarwashatlas.com/florida/clearwater/,https://thecarwashatlas.com/stats/
+164,Costa Mesa,CA,California,22,https://thecarwashatlas.com/california/costa-mesa/,https://thecarwashatlas.com/stats/
+165,Douglasville,GA,Georgia,22,https://thecarwashatlas.com/georgia/douglasville/,https://thecarwashatlas.com/stats/
+166,Garland,TX,Texas,22,https://thecarwashatlas.com/texas/garland/,https://thecarwashatlas.com/stats/
+167,Grand Prairie,TX,Texas,22,https://thecarwashatlas.com/texas/grand-prairie/,https://thecarwashatlas.com/stats/
+168,Harlingen,TX,Texas,22,https://thecarwashatlas.com/texas/harlingen/,https://thecarwashatlas.com/stats/
+169,Irving,TX,Texas,22,https://thecarwashatlas.com/texas/irving/,https://thecarwashatlas.com/stats/
+170,Killeen,TX,Texas,22,https://thecarwashatlas.com/texas/killeen/,https://thecarwashatlas.com/stats/
+171,Mission,TX,Texas,22,https://thecarwashatlas.com/texas/mission/,https://thecarwashatlas.com/stats/
+172,Paterson,NJ,New Jersey,22,https://thecarwashatlas.com/new-jersey/paterson/,https://thecarwashatlas.com/stats/
+173,Peoria,AZ,Arizona,22,https://thecarwashatlas.com/arizona/peoria/,https://thecarwashatlas.com/stats/
+174,Pomona,CA,California,22,https://thecarwashatlas.com/california/pomona/,https://thecarwashatlas.com/stats/
+175,Sarasota,FL,Florida,22,https://thecarwashatlas.com/florida/sarasota/,https://thecarwashatlas.com/stats/
+176,Washington,DC,District of Columbia,22,https://thecarwashatlas.com/district-of-columbia/washington/,https://thecarwashatlas.com/stats/
+177,Boca Raton,FL,Florida,21,https://thecarwashatlas.com/florida/boca-raton/,https://thecarwashatlas.com/stats/
+178,Bowling Green,KY,Kentucky,21,https://thecarwashatlas.com/kentucky/bowling-green/,https://thecarwashatlas.com/stats/
+179,Clarksville,TN,Tennessee,21,https://thecarwashatlas.com/tennessee/clarksville/,https://thecarwashatlas.com/stats/
+180,Erie,PA,Pennsylvania,21,https://thecarwashatlas.com/pennsylvania/erie/,https://thecarwashatlas.com/stats/
+181,Glendale,AZ,Arizona,21,https://thecarwashatlas.com/arizona/glendale/,https://thecarwashatlas.com/stats/
+182,Minneapolis,MN,Minnesota,21,https://thecarwashatlas.com/minnesota/minneapolis/,https://thecarwashatlas.com/stats/
+183,Overland Park,KS,Kansas,21,https://thecarwashatlas.com/kansas/overland-park/,https://thecarwashatlas.com/stats/
+184,Salt Lake City,UT,Utah,21,https://thecarwashatlas.com/utah/salt-lake-city/,https://thecarwashatlas.com/stats/
+185,Baytown,TX,Texas,20,https://thecarwashatlas.com/texas/baytown/,https://thecarwashatlas.com/stats/
+186,Buffalo,NY,New York,20,https://thecarwashatlas.com/new-york/buffalo/,https://thecarwashatlas.com/stats/
+187,Danbury,CT,Connecticut,20,https://thecarwashatlas.com/connecticut/danbury/,https://thecarwashatlas.com/stats/
+188,Fort Collins,CO,Colorado,20,https://thecarwashatlas.com/colorado/fort-collins/,https://thecarwashatlas.com/stats/
+189,Harrisburg,PA,Pennsylvania,20,https://thecarwashatlas.com/pennsylvania/harrisburg/,https://thecarwashatlas.com/stats/
+190,Idaho Falls,ID,Idaho,20,https://thecarwashatlas.com/idaho/idaho-falls/,https://thecarwashatlas.com/stats/
+191,Lafayette,LA,Louisiana,20,https://thecarwashatlas.com/louisiana/lafayette/,https://thecarwashatlas.com/stats/
+192,Lawrenceville,GA,Georgia,20,https://thecarwashatlas.com/georgia/lawrenceville/,https://thecarwashatlas.com/stats/
+193,Modesto,CA,California,20,https://thecarwashatlas.com/california/modesto/,https://thecarwashatlas.com/stats/
+194,New Braunfels,TX,Texas,20,https://thecarwashatlas.com/texas/new-braunfels/,https://thecarwashatlas.com/stats/
+195,Newark,NJ,New Jersey,20,https://thecarwashatlas.com/new-jersey/newark/,https://thecarwashatlas.com/stats/
+196,Saint Louis,MO,Missouri,20,https://thecarwashatlas.com/missouri/saint-louis/,https://thecarwashatlas.com/stats/
+197,Thornton,CO,Colorado,20,https://thecarwashatlas.com/colorado/thornton/,https://thecarwashatlas.com/stats/
+198,Warren,MI,Michigan,20,https://thecarwashatlas.com/michigan/warren/,https://thecarwashatlas.com/stats/
+199,Wilmington,DE,Delaware,20,https://thecarwashatlas.com/delaware/wilmington/,https://thecarwashatlas.com/stats/
+200,Abilene,TX,Texas,19,https://thecarwashatlas.com/texas/abilene/,https://thecarwashatlas.com/stats/
+201,Alpharetta,GA,Georgia,19,https://thecarwashatlas.com/georgia/alpharetta/,https://thecarwashatlas.com/stats/
+202,Asheville,NC,North Carolina,19,https://thecarwashatlas.com/north-carolina/asheville/,https://thecarwashatlas.com/stats/
+203,Cedar Park,TX,Texas,19,https://thecarwashatlas.com/texas/cedar-park/,https://thecarwashatlas.com/stats/
+204,Charlottesville,VA,Virginia,19,https://thecarwashatlas.com/virginia/charlottesville/,https://thecarwashatlas.com/stats/
+205,Escondido,CA,California,19,https://thecarwashatlas.com/california/escondido/,https://thecarwashatlas.com/stats/
+206,Evansville,IN,Indiana,19,https://thecarwashatlas.com/indiana/evansville/,https://thecarwashatlas.com/stats/
+207,Fort Wayne,IN,Indiana,19,https://thecarwashatlas.com/indiana/fort-wayne/,https://thecarwashatlas.com/stats/
+208,Gainesville,GA,Georgia,19,https://thecarwashatlas.com/georgia/gainesville/,https://thecarwashatlas.com/stats/
+209,Gilbert,AZ,Arizona,19,https://thecarwashatlas.com/arizona/gilbert/,https://thecarwashatlas.com/stats/
+210,Hollywood,FL,Florida,19,https://thecarwashatlas.com/florida/hollywood/,https://thecarwashatlas.com/stats/
+211,Independence,MO,Missouri,19,https://thecarwashatlas.com/missouri/independence/,https://thecarwashatlas.com/stats/
+212,Jacksonville,NC,North Carolina,19,https://thecarwashatlas.com/north-carolina/jacksonville/,https://thecarwashatlas.com/stats/
+213,Lansing,MI,Michigan,19,https://thecarwashatlas.com/michigan/lansing/,https://thecarwashatlas.com/stats/
+214,Loveland,CO,Colorado,19,https://thecarwashatlas.com/colorado/loveland/,https://thecarwashatlas.com/stats/
+215,Mesquite,TX,Texas,19,https://thecarwashatlas.com/texas/mesquite/,https://thecarwashatlas.com/stats/
+216,Pearland,TX,Texas,19,https://thecarwashatlas.com/texas/pearland/,https://thecarwashatlas.com/stats/
+217,Pembroke Pines,FL,Florida,19,https://thecarwashatlas.com/florida/pembroke-pines/,https://thecarwashatlas.com/stats/
+218,Sioux City,IA,Iowa,19,https://thecarwashatlas.com/iowa/sioux-city/,https://thecarwashatlas.com/stats/
+219,Staten Island,NY,New York,19,https://thecarwashatlas.com/new-york/staten-island/,https://thecarwashatlas.com/stats/
+220,Summerville,SC,South Carolina,19,https://thecarwashatlas.com/south-carolina/summerville/,https://thecarwashatlas.com/stats/
+221,Tuscaloosa,AL,Alabama,19,https://thecarwashatlas.com/alabama/tuscaloosa/,https://thecarwashatlas.com/stats/
+222,Waco,TX,Texas,19,https://thecarwashatlas.com/texas/waco/,https://thecarwashatlas.com/stats/
+223,Worcester,MA,Massachusetts,19,https://thecarwashatlas.com/massachusetts/worcester/,https://thecarwashatlas.com/stats/
+224,Albany,GA,Georgia,18,https://thecarwashatlas.com/georgia/albany/,https://thecarwashatlas.com/stats/
+225,Billings,MT,Montana,18,https://thecarwashatlas.com/montana/billings/,https://thecarwashatlas.com/stats/
+226,Charleston,SC,South Carolina,18,https://thecarwashatlas.com/south-carolina/charleston/,https://thecarwashatlas.com/stats/
+227,Corona,CA,California,18,https://thecarwashatlas.com/california/corona/,https://thecarwashatlas.com/stats/
+228,Fayetteville,AR,Arkansas,18,https://thecarwashatlas.com/arkansas/fayetteville/,https://thecarwashatlas.com/stats/
+229,Georgetown,TX,Texas,18,https://thecarwashatlas.com/texas/georgetown/,https://thecarwashatlas.com/stats/
+230,Hayward,CA,California,18,https://thecarwashatlas.com/california/hayward/,https://thecarwashatlas.com/stats/
+231,Henrico,VA,Virginia,18,https://thecarwashatlas.com/virginia/henrico/,https://thecarwashatlas.com/stats/
+232,Huntington Beach,CA,California,18,https://thecarwashatlas.com/california/huntington-beach/,https://thecarwashatlas.com/stats/
+233,Lake Charles,LA,Louisiana,18,https://thecarwashatlas.com/louisiana/lake-charles/,https://thecarwashatlas.com/stats/
+234,Largo,FL,Florida,18,https://thecarwashatlas.com/florida/largo/,https://thecarwashatlas.com/stats/
+235,League City,TX,Texas,18,https://thecarwashatlas.com/texas/league-city/,https://thecarwashatlas.com/stats/
+236,Ogden,UT,Utah,18,https://thecarwashatlas.com/utah/ogden/,https://thecarwashatlas.com/stats/
+237,Ontario,CA,California,18,https://thecarwashatlas.com/california/ontario/,https://thecarwashatlas.com/stats/
+238,Orange,CA,California,18,https://thecarwashatlas.com/california/orange/,https://thecarwashatlas.com/stats/
+239,Roseville,MI,Michigan,18,https://thecarwashatlas.com/michigan/roseville/,https://thecarwashatlas.com/stats/
+240,Sanford,FL,Florida,18,https://thecarwashatlas.com/florida/sanford/,https://thecarwashatlas.com/stats/
+241,Santa Rosa,CA,California,18,https://thecarwashatlas.com/california/santa-rosa/,https://thecarwashatlas.com/stats/
+242,Tacoma,WA,Washington,18,https://thecarwashatlas.com/washington/tacoma/,https://thecarwashatlas.com/stats/
+243,Tomball,TX,Texas,18,https://thecarwashatlas.com/texas/tomball/,https://thecarwashatlas.com/stats/
+244,Topeka,KS,Kansas,18,https://thecarwashatlas.com/kansas/topeka/,https://thecarwashatlas.com/stats/
+245,Vancouver,WA,Washington,18,https://thecarwashatlas.com/washington/vancouver/,https://thecarwashatlas.com/stats/
+246,Victorville,CA,California,18,https://thecarwashatlas.com/california/victorville/,https://thecarwashatlas.com/stats/
+247,Waterford,MI,Michigan,18,https://thecarwashatlas.com/michigan/waterford/,https://thecarwashatlas.com/stats/
+248,Alexandria,VA,Virginia,17,https://thecarwashatlas.com/virginia/alexandria/,https://thecarwashatlas.com/stats/
+249,Cumming,GA,Georgia,17,https://thecarwashatlas.com/georgia/cumming/,https://thecarwashatlas.com/stats/
+250,Denton,TX,Texas,17,https://thecarwashatlas.com/texas/denton/,https://thecarwashatlas.com/stats/

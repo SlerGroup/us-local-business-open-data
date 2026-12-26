@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,522,https://themartialartsatlas.com/new-york/new-york/,https://themartialartsatlas.com/stats/
+2,Los Angeles,CA,California,338,https://themartialartsatlas.com/california/los-angeles/,https://themartialartsatlas.com/stats/
+3,Houston,TX,Texas,333,https://themartialartsatlas.com/texas/houston/,https://themartialartsatlas.com/stats/
+4,Chicago,IL,Illinois,271,https://themartialartsatlas.com/illinois/chicago/,https://themartialartsatlas.com/stats/
+5,San Diego,CA,California,232,https://themartialartsatlas.com/california/san-diego/,https://themartialartsatlas.com/stats/
+6,San Antonio,TX,Texas,230,https://themartialartsatlas.com/texas/san-antonio/,https://themartialartsatlas.com/stats/
+7,Las Vegas,NV,Nevada,229,https://themartialartsatlas.com/nevada/las-vegas/,https://themartialartsatlas.com/stats/
+8,Miami,FL,Florida,228,https://themartialartsatlas.com/florida/miami/,https://themartialartsatlas.com/stats/
+9,Austin,TX,Texas,192,https://themartialartsatlas.com/texas/austin/,https://themartialartsatlas.com/stats/
+10,Brooklyn,NY,New York,170,https://themartialartsatlas.com/new-york/brooklyn/,https://themartialartsatlas.com/stats/
+11,Phoenix,AZ,Arizona,164,https://themartialartsatlas.com/arizona/phoenix/,https://themartialartsatlas.com/stats/
+12,Orlando,FL,Florida,151,https://themartialartsatlas.com/florida/orlando/,https://themartialartsatlas.com/stats/
+13,San Jose,CA,California,139,https://themartialartsatlas.com/california/san-jose/,https://themartialartsatlas.com/stats/
+14,Philadelphia,PA,Pennsylvania,136,https://themartialartsatlas.com/pennsylvania/philadelphia/,https://themartialartsatlas.com/stats/
+15,Colorado Springs,CO,Colorado,134,https://themartialartsatlas.com/colorado/colorado-springs/,https://themartialartsatlas.com/stats/
+16,Tampa,FL,Florida,133,https://themartialartsatlas.com/florida/tampa/,https://themartialartsatlas.com/stats/
+17,San Francisco,CA,California,132,https://themartialartsatlas.com/california/san-francisco/,https://themartialartsatlas.com/stats/
+18,Seattle,WA,Washington,132,https://themartialartsatlas.com/washington/seattle/,https://themartialartsatlas.com/stats/
+19,Dallas,TX,Texas,126,https://themartialartsatlas.com/texas/dallas/,https://themartialartsatlas.com/stats/
+20,Jacksonville,FL,Florida,125,https://themartialartsatlas.com/florida/jacksonville/,https://themartialartsatlas.com/stats/
+21,Portland,OR,Oregon,124,https://themartialartsatlas.com/oregon/portland/,https://themartialartsatlas.com/stats/
+22,Tucson,AZ,Arizona,115,https://themartialartsatlas.com/arizona/tucson/,https://themartialartsatlas.com/stats/
+23,Charlotte,NC,North Carolina,108,https://themartialartsatlas.com/north-carolina/charlotte/,https://themartialartsatlas.com/stats/
+24,Albuquerque,NM,New Mexico,106,https://themartialartsatlas.com/new-mexico/albuquerque/,https://themartialartsatlas.com/stats/
+25,Sacramento,CA,California,99,https://themartialartsatlas.com/california/sacramento/,https://themartialartsatlas.com/stats/
+26,El Paso,TX,Texas,98,https://themartialartsatlas.com/texas/el-paso/,https://themartialartsatlas.com/stats/
+27,Fort Worth,TX,Texas,94,https://themartialartsatlas.com/texas/fort-worth/,https://themartialartsatlas.com/stats/
+28,Denver,CO,Colorado,90,https://themartialartsatlas.com/colorado/denver/,https://themartialartsatlas.com/stats/
+29,Honolulu,HI,Hawaii,86,https://themartialartsatlas.com/hawaii/honolulu/,https://themartialartsatlas.com/stats/
+30,Indianapolis,IN,Indiana,84,https://themartialartsatlas.com/indiana/indianapolis/,https://themartialartsatlas.com/stats/
+31,Cincinnati,OH,Ohio,80,https://themartialartsatlas.com/ohio/cincinnati/,https://themartialartsatlas.com/stats/
+32,Mesa,AZ,Arizona,80,https://themartialartsatlas.com/arizona/mesa/,https://themartialartsatlas.com/stats/
+33,Raleigh,NC,North Carolina,76,https://themartialartsatlas.com/north-carolina/raleigh/,https://themartialartsatlas.com/stats/
+34,Virginia Beach,VA,Virginia,72,https://themartialartsatlas.com/virginia/virginia-beach/,https://themartialartsatlas.com/stats/
+35,Atlanta,GA,Georgia,68,https://themartialartsatlas.com/georgia/atlanta/,https://themartialartsatlas.com/stats/
+36,Katy,TX,Texas,67,https://themartialartsatlas.com/texas/katy/,https://themartialartsatlas.com/stats/
+37,Knoxville,TN,Tennessee,67,https://themartialartsatlas.com/tennessee/knoxville/,https://themartialartsatlas.com/stats/
+38,Louisville,KY,Kentucky,67,https://themartialartsatlas.com/kentucky/louisville/,https://themartialartsatlas.com/stats/
+39,Omaha,NE,Nebraska,67,https://themartialartsatlas.com/nebraska/omaha/,https://themartialartsatlas.com/stats/
+40,Spring,TX,Texas,66,https://themartialartsatlas.com/texas/spring/,https://themartialartsatlas.com/stats/
+41,Fresno,CA,California,65,https://themartialartsatlas.com/california/fresno/,https://themartialartsatlas.com/stats/
+42,Plano,TX,Texas,65,https://themartialartsatlas.com/texas/plano/,https://themartialartsatlas.com/stats/
+43,Nashville,TN,Tennessee,63,https://themartialartsatlas.com/tennessee/nashville/,https://themartialartsatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,63,https://themartialartsatlas.com/pennsylvania/pittsburgh/,https://themartialartsatlas.com/stats/
+45,Oklahoma City,OK,Oklahoma,62,https://themartialartsatlas.com/oklahoma/oklahoma-city/,https://themartialartsatlas.com/stats/
+46,Tulsa,OK,Oklahoma,62,https://themartialartsatlas.com/oklahoma/tulsa/,https://themartialartsatlas.com/stats/
+47,Rochester,NY,New York,61,https://themartialartsatlas.com/new-york/rochester/,https://themartialartsatlas.com/stats/
+48,Scottsdale,AZ,Arizona,60,https://themartialartsatlas.com/arizona/scottsdale/,https://themartialartsatlas.com/stats/
+49,Aurora,CO,Colorado,59,https://themartialartsatlas.com/colorado/aurora/,https://themartialartsatlas.com/stats/
+50,Sarasota,FL,Florida,58,https://themartialartsatlas.com/florida/sarasota/,https://themartialartsatlas.com/stats/
+51,Boca Raton,FL,Florida,57,https://themartialartsatlas.com/florida/boca-raton/,https://themartialartsatlas.com/stats/
+52,Columbus,OH,Ohio,57,https://themartialartsatlas.com/ohio/columbus/,https://themartialartsatlas.com/stats/
+53,Reno,NV,Nevada,56,https://themartialartsatlas.com/nevada/reno/,https://themartialartsatlas.com/stats/
+54,Kansas City,MO,Missouri,55,https://themartialartsatlas.com/missouri/kansas-city/,https://themartialartsatlas.com/stats/
+55,Torrance,CA,California,54,https://themartialartsatlas.com/california/torrance/,https://themartialartsatlas.com/stats/
+56,Wichita,KS,Kansas,54,https://themartialartsatlas.com/kansas/wichita/,https://themartialartsatlas.com/stats/
+57,Boston,MA,Massachusetts,52,https://themartialartsatlas.com/massachusetts/boston/,https://themartialartsatlas.com/stats/
+58,Chandler,AZ,Arizona,52,https://themartialartsatlas.com/arizona/chandler/,https://themartialartsatlas.com/stats/
+59,Littleton,CO,Colorado,52,https://themartialartsatlas.com/colorado/littleton/,https://themartialartsatlas.com/stats/
+60,Milwaukee,WI,Wisconsin,52,https://themartialartsatlas.com/wisconsin/milwaukee/,https://themartialartsatlas.com/stats/
+61,Washington,DC,District of Columbia,52,https://themartialartsatlas.com/district-of-columbia/washington/,https://themartialartsatlas.com/stats/
+62,Marietta,GA,Georgia,51,https://themartialartsatlas.com/georgia/marietta/,https://themartialartsatlas.com/stats/
+63,Long Beach,CA,California,50,https://themartialartsatlas.com/california/long-beach/,https://themartialartsatlas.com/stats/
+64,Minneapolis,MN,Minnesota,50,https://themartialartsatlas.com/minnesota/minneapolis/,https://themartialartsatlas.com/stats/
+65,Bakersfield,CA,California,49,https://themartialartsatlas.com/california/bakersfield/,https://themartialartsatlas.com/stats/
+66,Chula Vista,CA,California,49,https://themartialartsatlas.com/california/chula-vista/,https://themartialartsatlas.com/stats/
+67,Henderson,NV,Nevada,49,https://themartialartsatlas.com/nevada/henderson/,https://themartialartsatlas.com/stats/
+68,Irvine,CA,California,49,https://themartialartsatlas.com/california/irvine/,https://themartialartsatlas.com/stats/
+69,Madison,WI,Wisconsin,49,https://themartialartsatlas.com/wisconsin/madison/,https://themartialartsatlas.com/stats/
+70,Bronx,NY,New York,48,https://themartialartsatlas.com/new-york/bronx/,https://themartialartsatlas.com/stats/
+71,Memphis,TN,Tennessee,47,https://themartialartsatlas.com/tennessee/memphis/,https://themartialartsatlas.com/stats/
+72,Oakland,CA,California,47,https://themartialartsatlas.com/california/oakland/,https://themartialartsatlas.com/stats/
+73,Staten Island,NY,New York,47,https://themartialartsatlas.com/new-york/staten-island/,https://themartialartsatlas.com/stats/
+74,Gilbert,AZ,Arizona,46,https://themartialartsatlas.com/arizona/gilbert/,https://themartialartsatlas.com/stats/
+75,Grand Rapids,MI,Michigan,46,https://themartialartsatlas.com/michigan/grand-rapids/,https://themartialartsatlas.com/stats/
+76,Riverside,CA,California,46,https://themartialartsatlas.com/california/riverside/,https://themartialartsatlas.com/stats/
+77,Tempe,AZ,Arizona,46,https://themartialartsatlas.com/arizona/tempe/,https://themartialartsatlas.com/stats/
+78,St Petersburg,FL,Florida,45,https://themartialartsatlas.com/florida/st-petersburg/,https://themartialartsatlas.com/stats/
+79,St Louis,MO,Missouri,44,https://themartialartsatlas.com/missouri/st-louis/,https://themartialartsatlas.com/stats/
+80,Alexandria,VA,Virginia,43,https://themartialartsatlas.com/virginia/alexandria/,https://themartialartsatlas.com/stats/
+81,Frisco,TX,Texas,43,https://themartialartsatlas.com/texas/frisco/,https://themartialartsatlas.com/stats/
+82,Pasadena,CA,California,43,https://themartialartsatlas.com/california/pasadena/,https://themartialartsatlas.com/stats/
+83,Richmond,VA,Virginia,42,https://themartialartsatlas.com/virginia/richmond/,https://themartialartsatlas.com/stats/
+84,Stockton,CA,California,42,https://themartialartsatlas.com/california/stockton/,https://themartialartsatlas.com/stats/
+85,Baltimore,MD,Maryland,41,https://themartialartsatlas.com/maryland/baltimore/,https://themartialartsatlas.com/stats/
+86,Boise,ID,Idaho,41,https://themartialartsatlas.com/idaho/boise/,https://themartialartsatlas.com/stats/
+87,Brownsville,TX,Texas,41,https://themartialartsatlas.com/texas/brownsville/,https://themartialartsatlas.com/stats/
+88,Greenville,SC,South Carolina,41,https://themartialartsatlas.com/south-carolina/greenville/,https://themartialartsatlas.com/stats/
+89,Arlington,TX,Texas,40,https://themartialartsatlas.com/texas/arlington/,https://themartialartsatlas.com/stats/
+90,Edmond,OK,Oklahoma,40,https://themartialartsatlas.com/oklahoma/edmond/,https://themartialartsatlas.com/stats/
+91,Laredo,TX,Texas,40,https://themartialartsatlas.com/texas/laredo/,https://themartialartsatlas.com/stats/
+92,Overland Park,KS,Kansas,40,https://themartialartsatlas.com/kansas/overland-park/,https://themartialartsatlas.com/stats/
+93,Santa Clarita,CA,California,40,https://themartialartsatlas.com/california/santa-clarita/,https://themartialartsatlas.com/stats/
+94,Springfield,MO,Missouri,40,https://themartialartsatlas.com/missouri/springfield/,https://themartialartsatlas.com/stats/
+95,Wilmington,NC,North Carolina,40,https://themartialartsatlas.com/north-carolina/wilmington/,https://themartialartsatlas.com/stats/
+96,Alpharetta,GA,Georgia,39,https://themartialartsatlas.com/georgia/alpharetta/,https://themartialartsatlas.com/stats/
+97,Ashburn,VA,Virginia,39,https://themartialartsatlas.com/virginia/ashburn/,https://themartialartsatlas.com/stats/
+98,Fayetteville,NC,North Carolina,39,https://themartialartsatlas.com/north-carolina/fayetteville/,https://themartialartsatlas.com/stats/
+99,Fort Collins,CO,Colorado,39,https://themartialartsatlas.com/colorado/fort-collins/,https://themartialartsatlas.com/stats/
+100,Greensboro,NC,North Carolina,39,https://themartialartsatlas.com/north-carolina/greensboro/,https://themartialartsatlas.com/stats/
+101,Santa Rosa,CA,California,39,https://themartialartsatlas.com/california/santa-rosa/,https://themartialartsatlas.com/stats/
+102,Ann Arbor,MI,Michigan,38,https://themartialartsatlas.com/michigan/ann-arbor/,https://themartialartsatlas.com/stats/
+103,Boulder,CO,Colorado,38,https://themartialartsatlas.com/colorado/boulder/,https://themartialartsatlas.com/stats/
+104,Cary,NC,North Carolina,38,https://themartialartsatlas.com/north-carolina/cary/,https://themartialartsatlas.com/stats/
+105,Corpus Christi,TX,Texas,38,https://themartialartsatlas.com/texas/corpus-christi/,https://themartialartsatlas.com/stats/
+106,Murrieta,CA,California,38,https://themartialartsatlas.com/california/murrieta/,https://themartialartsatlas.com/stats/
+107,Pensacola,FL,Florida,38,https://themartialartsatlas.com/florida/pensacola/,https://themartialartsatlas.com/stats/
+108,Buffalo,NY,New York,37,https://themartialartsatlas.com/new-york/buffalo/,https://themartialartsatlas.com/stats/
+109,Salt Lake City,UT,Utah,37,https://themartialartsatlas.com/utah/salt-lake-city/,https://themartialartsatlas.com/stats/
+110,West Palm Beach,FL,Florida,37,https://themartialartsatlas.com/florida/west-palm-beach/,https://themartialartsatlas.com/stats/
+111,Anchorage,AK,Alaska,36,https://themartialartsatlas.com/alaska/anchorage/,https://themartialartsatlas.com/stats/
+112,Bellevue,WA,Washington,36,https://themartialartsatlas.com/washington/bellevue/,https://themartialartsatlas.com/stats/
+113,Berkeley,CA,California,36,https://themartialartsatlas.com/california/berkeley/,https://themartialartsatlas.com/stats/
+114,Coral Springs,FL,Florida,36,https://themartialartsatlas.com/florida/coral-springs/,https://themartialartsatlas.com/stats/
+115,Fort Myers,FL,Florida,36,https://themartialartsatlas.com/florida/fort-myers/,https://themartialartsatlas.com/stats/
+116,Huntington Beach,CA,California,36,https://themartialartsatlas.com/california/huntington-beach/,https://themartialartsatlas.com/stats/
+117,Pearland,TX,Texas,36,https://themartialartsatlas.com/texas/pearland/,https://themartialartsatlas.com/stats/
+118,Round Rock,TX,Texas,36,https://themartialartsatlas.com/texas/round-rock/,https://themartialartsatlas.com/stats/
+119,St Augustine,FL,Florida,36,https://themartialartsatlas.com/florida/st-augustine/,https://themartialartsatlas.com/stats/
+120,Tacoma,WA,Washington,36,https://themartialartsatlas.com/washington/tacoma/,https://themartialartsatlas.com/stats/
+121,Vancouver,WA,Washington,36,https://themartialartsatlas.com/washington/vancouver/,https://themartialartsatlas.com/stats/
+122,Columbia,MD,Maryland,35,https://themartialartsatlas.com/maryland/columbia/,https://themartialartsatlas.com/stats/
+123,Cypress,TX,Texas,35,https://themartialartsatlas.com/texas/cypress/,https://themartialartsatlas.com/stats/
+124,McKinney,TX,Texas,35,https://themartialartsatlas.com/texas/mckinney/,https://themartialartsatlas.com/stats/
+125,Modesto,CA,California,35,https://themartialartsatlas.com/california/modesto/,https://themartialartsatlas.com/stats/
+126,Naperville,IL,Illinois,35,https://themartialartsatlas.com/illinois/naperville/,https://themartialartsatlas.com/stats/
+127,New Orleans,LA,Louisiana,35,https://themartialartsatlas.com/louisiana/new-orleans/,https://themartialartsatlas.com/stats/
+128,Anaheim,CA,California,34,https://themartialartsatlas.com/california/anaheim/,https://themartialartsatlas.com/stats/
+129,Chantilly,VA,Virginia,34,https://themartialartsatlas.com/virginia/chantilly/,https://themartialartsatlas.com/stats/
+130,Columbia,SC,South Carolina,34,https://themartialartsatlas.com/south-carolina/columbia/,https://themartialartsatlas.com/stats/
+131,Fredericksburg,VA,Virginia,34,https://themartialartsatlas.com/virginia/fredericksburg/,https://themartialartsatlas.com/stats/
+132,Ocala,FL,Florida,34,https://themartialartsatlas.com/florida/ocala/,https://themartialartsatlas.com/stats/
+133,Roseville,CA,California,34,https://themartialartsatlas.com/california/roseville/,https://themartialartsatlas.com/stats/
+134,Tallahassee,FL,Florida,34,https://themartialartsatlas.com/florida/tallahassee/,https://themartialartsatlas.com/stats/
+135,Bradenton,FL,Florida,33,https://themartialartsatlas.com/florida/bradenton/,https://themartialartsatlas.com/stats/
+136,Burbank,CA,California,33,https://themartialartsatlas.com/california/burbank/,https://themartialartsatlas.com/stats/
+137,Clearwater,FL,Florida,33,https://themartialartsatlas.com/florida/clearwater/,https://themartialartsatlas.com/stats/
+138,Lakeland,FL,Florida,33,https://themartialartsatlas.com/florida/lakeland/,https://themartialartsatlas.com/stats/
+139,Lexington,KY,Kentucky,33,https://themartialartsatlas.com/kentucky/lexington/,https://themartialartsatlas.com/stats/
+140,Murfreesboro,TN,Tennessee,33,https://themartialartsatlas.com/tennessee/murfreesboro/,https://themartialartsatlas.com/stats/
+141,Naples,FL,Florida,33,https://themartialartsatlas.com/florida/naples/,https://themartialartsatlas.com/stats/
+142,Oceanside,CA,California,33,https://themartialartsatlas.com/california/oceanside/,https://themartialartsatlas.com/stats/
+143,Rockville,MD,Maryland,33,https://themartialartsatlas.com/maryland/rockville/,https://themartialartsatlas.com/stats/
+144,Spokane,WA,Washington,33,https://themartialartsatlas.com/washington/spokane/,https://themartialartsatlas.com/stats/
+145,St Paul,MN,Minnesota,33,https://themartialartsatlas.com/minnesota/st-paul/,https://themartialartsatlas.com/stats/
+146,Asheville,NC,North Carolina,32,https://themartialartsatlas.com/north-carolina/asheville/,https://themartialartsatlas.com/stats/
+147,Corona,CA,California,32,https://themartialartsatlas.com/california/corona/,https://themartialartsatlas.com/stats/
+148,Costa Mesa,CA,California,32,https://themartialartsatlas.com/california/costa-mesa/,https://themartialartsatlas.com/stats/
+149,Fort Lauderdale,FL,Florida,32,https://themartialartsatlas.com/florida/fort-lauderdale/,https://themartialartsatlas.com/stats/
+150,Fort Wayne,IN,Indiana,32,https://themartialartsatlas.com/indiana/fort-wayne/,https://themartialartsatlas.com/stats/
+151,McAllen,TX,Texas,32,https://themartialartsatlas.com/texas/mcallen/,https://themartialartsatlas.com/stats/
+152,Stamford,CT,Connecticut,32,https://themartialartsatlas.com/connecticut/stamford/,https://themartialartsatlas.com/stats/
+153,Westminster,CO,Colorado,32,https://themartialartsatlas.com/colorado/westminster/,https://themartialartsatlas.com/stats/
+154,Baton Rouge,LA,Louisiana,31,https://themartialartsatlas.com/louisiana/baton-rouge/,https://themartialartsatlas.com/stats/
+155,Cedar Park,TX,Texas,31,https://themartialartsatlas.com/texas/cedar-park/,https://themartialartsatlas.com/stats/
+156,Conroe,TX,Texas,31,https://themartialartsatlas.com/texas/conroe/,https://themartialartsatlas.com/stats/
+157,Durham,NC,North Carolina,31,https://themartialartsatlas.com/north-carolina/durham/,https://themartialartsatlas.com/stats/
+158,Hialeah,FL,Florida,31,https://themartialartsatlas.com/florida/hialeah/,https://themartialartsatlas.com/stats/
+159,Huntsville,AL,Alabama,31,https://themartialartsatlas.com/alabama/huntsville/,https://themartialartsatlas.com/stats/
+160,Jersey City,NJ,New Jersey,31,https://themartialartsatlas.com/new-jersey/jersey-city/,https://themartialartsatlas.com/stats/
+161,Little Rock,AR,Arkansas,31,https://themartialartsatlas.com/arkansas/little-rock/,https://themartialartsatlas.com/stats/
+162,Orange,CA,California,31,https://themartialartsatlas.com/california/orange/,https://themartialartsatlas.com/stats/
+163,Richardson,TX,Texas,31,https://themartialartsatlas.com/texas/richardson/,https://themartialartsatlas.com/stats/
+164,Santa Monica,CA,California,31,https://themartialartsatlas.com/california/santa-monica/,https://themartialartsatlas.com/stats/
+165,Des Moines,IA,Iowa,30,https://themartialartsatlas.com/iowa/des-moines/,https://themartialartsatlas.com/stats/
+166,Frederick,MD,Maryland,30,https://themartialartsatlas.com/maryland/frederick/,https://themartialartsatlas.com/stats/
+167,Glendale,CA,California,30,https://themartialartsatlas.com/california/glendale/,https://themartialartsatlas.com/stats/
+168,Lakewood,CO,Colorado,30,https://themartialartsatlas.com/colorado/lakewood/,https://themartialartsatlas.com/stats/
+169,Lawrenceville,GA,Georgia,30,https://themartialartsatlas.com/georgia/lawrenceville/,https://themartialartsatlas.com/stats/
+170,North Hollywood,CA,California,30,https://themartialartsatlas.com/california/north-hollywood/,https://themartialartsatlas.com/stats/
+171,Peoria,AZ,Arizona,30,https://themartialartsatlas.com/arizona/peoria/,https://themartialartsatlas.com/stats/
+172,Shreveport,LA,Louisiana,30,https://themartialartsatlas.com/louisiana/shreveport/,https://themartialartsatlas.com/stats/
+173,Charleston,SC,South Carolina,29,https://themartialartsatlas.com/south-carolina/charleston/,https://themartialartsatlas.com/stats/
+174,Davie,FL,Florida,29,https://themartialartsatlas.com/florida/davie/,https://themartialartsatlas.com/stats/
+175,Fairfax,VA,Virginia,29,https://themartialartsatlas.com/virginia/fairfax/,https://themartialartsatlas.com/stats/
+176,Fremont,CA,California,29,https://themartialartsatlas.com/california/fremont/,https://themartialartsatlas.com/stats/
+177,Gaithersburg,MD,Maryland,29,https://themartialartsatlas.com/maryland/gaithersburg/,https://themartialartsatlas.com/stats/
+178,Lubbock,TX,Texas,29,https://themartialartsatlas.com/texas/lubbock/,https://themartialartsatlas.com/stats/
+179,Melbourne,FL,Florida,29,https://themartialartsatlas.com/florida/melbourne/,https://themartialartsatlas.com/stats/
+180,New Port Richey,FL,Florida,29,https://themartialartsatlas.com/florida/new-port-richey/,https://themartialartsatlas.com/stats/
+181,Newark,NJ,New Jersey,29,https://themartialartsatlas.com/new-jersey/newark/,https://themartialartsatlas.com/stats/
+182,Richmond,TX,Texas,29,https://themartialartsatlas.com/texas/richmond/,https://themartialartsatlas.com/stats/
+183,Summerville,SC,South Carolina,29,https://themartialartsatlas.com/south-carolina/summerville/,https://themartialartsatlas.com/stats/
+184,Temecula,CA,California,29,https://themartialartsatlas.com/california/temecula/,https://themartialartsatlas.com/stats/
+185,Ventura,CA,California,29,https://themartialartsatlas.com/california/ventura/,https://themartialartsatlas.com/stats/
+186,Eugene,OR,Oregon,28,https://themartialartsatlas.com/oregon/eugene/,https://themartialartsatlas.com/stats/
+187,Gainesville,FL,Florida,28,https://themartialartsatlas.com/florida/gainesville/,https://themartialartsatlas.com/stats/
+188,Kissimmee,FL,Florida,28,https://themartialartsatlas.com/florida/kissimmee/,https://themartialartsatlas.com/stats/
+189,Myrtle Beach,SC,South Carolina,28,https://themartialartsatlas.com/south-carolina/myrtle-beach/,https://themartialartsatlas.com/stats/
+190,Rancho Cucamonga,CA,California,28,https://themartialartsatlas.com/california/rancho-cucamonga/,https://themartialartsatlas.com/stats/
+191,Santa Ana,CA,California,28,https://themartialartsatlas.com/california/santa-ana/,https://themartialartsatlas.com/stats/
+192,Silver Spring,MD,Maryland,28,https://themartialartsatlas.com/maryland/silver-spring/,https://themartialartsatlas.com/stats/
+193,Wilmington,DE,Delaware,28,https://themartialartsatlas.com/delaware/wilmington/,https://themartialartsatlas.com/stats/
+194,Aurora,IL,Illinois,27,https://themartialartsatlas.com/illinois/aurora/,https://themartialartsatlas.com/stats/
+195,Boynton Beach,FL,Florida,27,https://themartialartsatlas.com/florida/boynton-beach/,https://themartialartsatlas.com/stats/
+196,Cumming,GA,Georgia,27,https://themartialartsatlas.com/georgia/cumming/,https://themartialartsatlas.com/stats/
+197,Fullerton,CA,California,27,https://themartialartsatlas.com/california/fullerton/,https://themartialartsatlas.com/stats/
+198,Lancaster,CA,California,27,https://themartialartsatlas.com/california/lancaster/,https://themartialartsatlas.com/stats/
+199,Parker,CO,Colorado,27,https://themartialartsatlas.com/colorado/parker/,https://themartialartsatlas.com/stats/
+200,Pembroke Pines,FL,Florida,27,https://themartialartsatlas.com/florida/pembroke-pines/,https://themartialartsatlas.com/stats/
+201,Syracuse,NY,New York,27,https://themartialartsatlas.com/new-york/syracuse/,https://themartialartsatlas.com/stats/
+202,Cape Coral,FL,Florida,26,https://themartialartsatlas.com/florida/cape-coral/,https://themartialartsatlas.com/stats/
+203,Chesapeake,VA,Virginia,26,https://themartialartsatlas.com/virginia/chesapeake/,https://themartialartsatlas.com/stats/
+204,Doral,FL,Florida,26,https://themartialartsatlas.com/florida/doral/,https://themartialartsatlas.com/stats/
+205,Everett,WA,Washington,26,https://themartialartsatlas.com/washington/everett/,https://themartialartsatlas.com/stats/
+206,Falls Church,VA,Virginia,26,https://themartialartsatlas.com/virginia/falls-church/,https://themartialartsatlas.com/stats/
+207,Glendale,AZ,Arizona,26,https://themartialartsatlas.com/arizona/glendale/,https://themartialartsatlas.com/stats/
+208,Henrico,VA,Virginia,26,https://themartialartsatlas.com/virginia/henrico/,https://themartialartsatlas.com/stats/
+209,Lafayette,LA,Louisiana,26,https://themartialartsatlas.com/louisiana/lafayette/,https://themartialartsatlas.com/stats/
+210,Lancaster,PA,Pennsylvania,26,https://themartialartsatlas.com/pennsylvania/lancaster/,https://themartialartsatlas.com/stats/
+211,Largo,FL,Florida,26,https://themartialartsatlas.com/florida/largo/,https://themartialartsatlas.com/stats/
+212,Longmont,CO,Colorado,26,https://themartialartsatlas.com/colorado/longmont/,https://themartialartsatlas.com/stats/
+213,Manassas,VA,Virginia,26,https://themartialartsatlas.com/virginia/manassas/,https://themartialartsatlas.com/stats/
+214,Santa Barbara,CA,California,26,https://themartialartsatlas.com/california/santa-barbara/,https://themartialartsatlas.com/stats/
+215,Santa Fe,NM,New Mexico,26,https://themartialartsatlas.com/new-mexico/santa-fe/,https://themartialartsatlas.com/stats/
+216,Upland,CA,California,26,https://themartialartsatlas.com/california/upland/,https://themartialartsatlas.com/stats/
+217,Arlington,VA,Virginia,25,https://themartialartsatlas.com/virginia/arlington/,https://themartialartsatlas.com/stats/
+218,Beaverton,OR,Oregon,25,https://themartialartsatlas.com/oregon/beaverton/,https://themartialartsatlas.com/stats/
+219,Bellingham,WA,Washington,25,https://themartialartsatlas.com/washington/bellingham/,https://themartialartsatlas.com/stats/
+220,Canton,GA,Georgia,25,https://themartialartsatlas.com/georgia/canton/,https://themartialartsatlas.com/stats/
+221,Centennial,CO,Colorado,25,https://themartialartsatlas.com/colorado/centennial/,https://themartialartsatlas.com/stats/
+222,Clermont,FL,Florida,25,https://themartialartsatlas.com/florida/clermont/,https://themartialartsatlas.com/stats/
+223,Cleveland,OH,Ohio,25,https://themartialartsatlas.com/ohio/cleveland/,https://themartialartsatlas.com/stats/
+224,Clifton,NJ,New Jersey,25,https://themartialartsatlas.com/new-jersey/clifton/,https://themartialartsatlas.com/stats/
+225,Concord,CA,California,25,https://themartialartsatlas.com/california/concord/,https://themartialartsatlas.com/stats/
+226,Dayton,OH,Ohio,25,https://themartialartsatlas.com/ohio/dayton/,https://themartialartsatlas.com/stats/
+227,Denton,TX,Texas,25,https://themartialartsatlas.com/texas/denton/,https://themartialartsatlas.com/stats/
+228,Detroit,MI,Michigan,25,https://themartialartsatlas.com/michigan/detroit/,https://themartialartsatlas.com/stats/
+229,Flagstaff,AZ,Arizona,25,https://themartialartsatlas.com/arizona/flagstaff/,https://themartialartsatlas.com/stats/
+230,Hayward,CA,California,25,https://themartialartsatlas.com/california/hayward/,https://themartialartsatlas.com/stats/
+231,Hillsboro,OR,Oregon,25,https://themartialartsatlas.com/oregon/hillsboro/,https://themartialartsatlas.com/stats/
+232,Lexington,SC,South Carolina,25,https://themartialartsatlas.com/south-carolina/lexington/,https://themartialartsatlas.com/stats/
+233,Metairie,LA,Louisiana,25,https://themartialartsatlas.com/louisiana/metairie/,https://themartialartsatlas.com/stats/
+234,San Mateo,CA,California,25,https://themartialartsatlas.com/california/san-mateo/,https://themartialartsatlas.com/stats/
+235,Simi Valley,CA,California,25,https://themartialartsatlas.com/california/simi-valley/,https://themartialartsatlas.com/stats/
+236,Sugar Land,TX,Texas,25,https://themartialartsatlas.com/texas/sugar-land/,https://themartialartsatlas.com/stats/
+237,Sunnyvale,CA,California,25,https://themartialartsatlas.com/california/sunnyvale/,https://themartialartsatlas.com/stats/
+238,Toledo,OH,Ohio,25,https://themartialartsatlas.com/ohio/toledo/,https://themartialartsatlas.com/stats/
+239,Tyler,TX,Texas,25,https://themartialartsatlas.com/texas/tyler/,https://themartialartsatlas.com/stats/
+240,Whittier,CA,California,25,https://themartialartsatlas.com/california/whittier/,https://themartialartsatlas.com/stats/
+241,Akron,OH,Ohio,24,https://themartialartsatlas.com/ohio/akron/,https://themartialartsatlas.com/stats/
+242,Chico,CA,California,24,https://themartialartsatlas.com/california/chico/,https://themartialartsatlas.com/stats/
+243,Columbus,GA,Georgia,24,https://themartialartsatlas.com/georgia/columbus/,https://themartialartsatlas.com/stats/
+244,Garden Grove,CA,California,24,https://themartialartsatlas.com/california/garden-grove/,https://themartialartsatlas.com/stats/
+245,Lewisville,TX,Texas,24,https://themartialartsatlas.com/texas/lewisville/,https://themartialartsatlas.com/stats/
+246,Lincoln,NE,Nebraska,24,https://themartialartsatlas.com/nebraska/lincoln/,https://themartialartsatlas.com/stats/
+247,Madison,AL,Alabama,24,https://themartialartsatlas.com/alabama/madison/,https://themartialartsatlas.com/stats/
+248,Magnolia,TX,Texas,24,https://themartialartsatlas.com/texas/magnolia/,https://themartialartsatlas.com/stats/
+249,Mobile,AL,Alabama,24,https://themartialartsatlas.com/alabama/mobile/,https://themartialartsatlas.com/stats/
+250,Norwalk,CT,Connecticut,24,https://themartialartsatlas.com/connecticut/norwalk/,https://themartialartsatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,2349,31290831,7.51,33.8,36.5,https://antiquestoreatlas.com/stats/
+CA,California,1793,39431263,4.55,42.8,42.0,https://antiquestoreatlas.com/stats/
+NY,New York,1626,19867248,8.18,45.0,39.1,https://antiquestoreatlas.com/stats/
+PA,Pennsylvania,1428,13078751,10.92,39.8,42.7,https://antiquestoreatlas.com/stats/
+FL,Florida,1280,23372215,5.48,37.9,34.7,https://antiquestoreatlas.com/stats/
+NC,North Carolina,1133,11046024,10.26,29.9,38.0,https://antiquestoreatlas.com/stats/
+GA,Georgia,1121,11180878,10.03,35.1,39.3,https://antiquestoreatlas.com/stats/
+OH,Ohio,1089,11883304,9.16,32.3,38.4,https://antiquestoreatlas.com/stats/
+IL,Illinois,1036,12710158,8.15,34.5,40.5,https://antiquestoreatlas.com/stats/
+TN,Tennessee,941,7227750,13.02,32.5,37.5,https://antiquestoreatlas.com/stats/
+VA,Virginia,896,8811195,10.17,36.6,44.5,https://antiquestoreatlas.com/stats/
+MO,Missouri,893,6245466,14.3,29.5,37.5,https://antiquestoreatlas.com/stats/
+MI,Michigan,863,10140459,8.51,34.2,42.2,https://antiquestoreatlas.com/stats/
+IN,Indiana,818,6924275,11.81,28.0,34.5,https://antiquestoreatlas.com/stats/
+WI,Wisconsin,700,5960975,11.74,36.4,42.7,https://antiquestoreatlas.com/stats/
+AL,Alabama,657,5157699,12.74,28.6,40.0,https://antiquestoreatlas.com/stats/
+MA,Massachusetts,613,7136171,8.59,47.5,40.9,https://antiquestoreatlas.com/stats/
+WA,Washington,568,7958180,7.14,37.5,40.3,https://antiquestoreatlas.com/stats/
+SC,South Carolina,536,5478831,9.78,32.8,41.8,https://antiquestoreatlas.com/stats/
+OK,Oklahoma,531,4095393,12.97,19.6,42.6,https://antiquestoreatlas.com/stats/
+IA,Iowa,518,3241488,15.98,27.4,38.2,https://antiquestoreatlas.com/stats/
+KY,Kentucky,497,4588372,10.83,27.0,36.4,https://antiquestoreatlas.com/stats/
+MN,Minnesota,476,5793151,8.22,37.0,44.1,https://antiquestoreatlas.com/stats/
+NJ,New Jersey,466,9500851,4.9,45.3,45.9,https://antiquestoreatlas.com/stats/
+LA,Louisiana,463,4597740,10.07,31.1,39.7,https://antiquestoreatlas.com/stats/
+OR,Oregon,446,4272371,10.44,36.5,45.3,https://antiquestoreatlas.com/stats/
+MD,Maryland,413,6263220,6.59,42.6,39.0,https://antiquestoreatlas.com/stats/
+KS,Kansas,410,2970606,13.8,29.0,37.8,https://antiquestoreatlas.com/stats/
+CO,Colorado,406,5957493,6.81,40.9,41.1,https://antiquestoreatlas.com/stats/
+AR,Arkansas,393,3088354,12.73,20.6,38.2,https://antiquestoreatlas.com/stats/
+CT,Connecticut,369,3675069,10.04,49.1,49.6,https://antiquestoreatlas.com/stats/
+MS,Mississippi,357,2943045,12.13,23.2,38.9,https://antiquestoreatlas.com/stats/
+ME,Maine,344,1405012,24.48,38.1,39.0,https://antiquestoreatlas.com/stats/
+AZ,Arizona,341,7582384,4.5,37.2,37.5,https://antiquestoreatlas.com/stats/
+NH,New Hampshire,268,1409032,19.02,36.2,42.5,https://antiquestoreatlas.com/stats/
+NE,Nebraska,225,2005465,11.22,28.0,41.8,https://antiquestoreatlas.com/stats/
+WV,West Virginia,217,1769979,12.26,31.3,39.6,https://antiquestoreatlas.com/stats/
+NM,New Mexico,180,2130256,8.45,32.2,43.9,https://antiquestoreatlas.com/stats/
+ID,Idaho,163,2001619,8.14,30.1,37.4,https://antiquestoreatlas.com/stats/
+VT,Vermont,143,648493,22.05,44.8,49.7,https://antiquestoreatlas.com/stats/
+NV,Nevada,130,3267467,3.98,33.8,33.8,https://antiquestoreatlas.com/stats/
+MT,Montana,127,1137233,11.17,30.7,43.3,https://antiquestoreatlas.com/stats/
+UT,Utah,119,3503613,3.4,31.9,44.5,https://antiquestoreatlas.com/stats/
+SD,South Dakota,115,924669,12.44,29.6,43.5,https://antiquestoreatlas.com/stats/
+RI,Rhode Island,103,1112308,9.26,42.7,44.7,https://antiquestoreatlas.com/stats/
+DE,Delaware,99,1051917,9.41,37.4,46.5,https://antiquestoreatlas.com/stats/
+WY,Wyoming,69,587618,11.74,24.6,49.3,https://antiquestoreatlas.com/stats/
+ND,North Dakota,53,796568,6.65,18.9,37.7,https://antiquestoreatlas.com/stats/
+HI,Hawaii,44,1446146,3.04,36.4,52.3,https://antiquestoreatlas.com/stats/
+AK,Alaska,24,740133,3.24,33.3,54.2,https://antiquestoreatlas.com/stats/
+DC,District of Columbia,20,702250,2.85,50.0,30.0,https://antiquestoreatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,91,https://computerrepairatlas.com/new-york/new-york/,https://computerrepairatlas.com/stats/
+2,Los Angeles,CA,California,72,https://computerrepairatlas.com/california/los-angeles/,https://computerrepairatlas.com/stats/
+3,Houston,TX,Texas,71,https://computerrepairatlas.com/texas/houston/,https://computerrepairatlas.com/stats/
+4,Miami,FL,Florida,50,https://computerrepairatlas.com/florida/miami/,https://computerrepairatlas.com/stats/
+5,Las Vegas,NV,Nevada,48,https://computerrepairatlas.com/nevada/las-vegas/,https://computerrepairatlas.com/stats/
+6,Chicago,IL,Illinois,44,https://computerrepairatlas.com/illinois/chicago/,https://computerrepairatlas.com/stats/
+7,San Antonio,TX,Texas,41,https://computerrepairatlas.com/texas/san-antonio/,https://computerrepairatlas.com/stats/
+8,Tampa,FL,Florida,39,https://computerrepairatlas.com/florida/tampa/,https://computerrepairatlas.com/stats/
+9,Austin,TX,Texas,37,https://computerrepairatlas.com/texas/austin/,https://computerrepairatlas.com/stats/
+10,Jacksonville,FL,Florida,35,https://computerrepairatlas.com/florida/jacksonville/,https://computerrepairatlas.com/stats/
+11,San Diego,CA,California,35,https://computerrepairatlas.com/california/san-diego/,https://computerrepairatlas.com/stats/
+12,Phoenix,AZ,Arizona,34,https://computerrepairatlas.com/arizona/phoenix/,https://computerrepairatlas.com/stats/
+13,Brooklyn,NY,New York,30,https://computerrepairatlas.com/new-york/brooklyn/,https://computerrepairatlas.com/stats/
+14,Dallas,TX,Texas,30,https://computerrepairatlas.com/texas/dallas/,https://computerrepairatlas.com/stats/
+15,Orlando,FL,Florida,29,https://computerrepairatlas.com/florida/orlando/,https://computerrepairatlas.com/stats/
+16,El Paso,TX,Texas,27,https://computerrepairatlas.com/texas/el-paso/,https://computerrepairatlas.com/stats/
+17,Columbus,OH,Ohio,24,https://computerrepairatlas.com/ohio/columbus/,https://computerrepairatlas.com/stats/
+18,Denver,CO,Colorado,23,https://computerrepairatlas.com/colorado/denver/,https://computerrepairatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,23,https://computerrepairatlas.com/pennsylvania/philadelphia/,https://computerrepairatlas.com/stats/
+20,Atlanta,GA,Georgia,22,https://computerrepairatlas.com/georgia/atlanta/,https://computerrepairatlas.com/stats/
+21,Fort Worth,TX,Texas,22,https://computerrepairatlas.com/texas/fort-worth/,https://computerrepairatlas.com/stats/
+22,Sacramento,CA,California,22,https://computerrepairatlas.com/california/sacramento/,https://computerrepairatlas.com/stats/
+23,Colorado Springs,CO,Colorado,21,https://computerrepairatlas.com/colorado/colorado-springs/,https://computerrepairatlas.com/stats/
+24,Naples,FL,Florida,21,https://computerrepairatlas.com/florida/naples/,https://computerrepairatlas.com/stats/
+25,Portland,OR,Oregon,21,https://computerrepairatlas.com/oregon/portland/,https://computerrepairatlas.com/stats/
+26,Tucson,AZ,Arizona,21,https://computerrepairatlas.com/arizona/tucson/,https://computerrepairatlas.com/stats/
+27,San Jose,CA,California,20,https://computerrepairatlas.com/california/san-jose/,https://computerrepairatlas.com/stats/
+28,Mesa,AZ,Arizona,18,https://computerrepairatlas.com/arizona/mesa/,https://computerrepairatlas.com/stats/
+29,Charlotte,NC,North Carolina,17,https://computerrepairatlas.com/north-carolina/charlotte/,https://computerrepairatlas.com/stats/
+30,Indianapolis,IN,Indiana,17,https://computerrepairatlas.com/indiana/indianapolis/,https://computerrepairatlas.com/stats/
+31,Lexington,KY,Kentucky,17,https://computerrepairatlas.com/kentucky/lexington/,https://computerrepairatlas.com/stats/
+32,Milwaukee,WI,Wisconsin,17,https://computerrepairatlas.com/wisconsin/milwaukee/,https://computerrepairatlas.com/stats/
+33,Memphis,TN,Tennessee,16,https://computerrepairatlas.com/tennessee/memphis/,https://computerrepairatlas.com/stats/
+34,Rochester,NY,New York,16,https://computerrepairatlas.com/new-york/rochester/,https://computerrepairatlas.com/stats/
+35,Sarasota,FL,Florida,16,https://computerrepairatlas.com/florida/sarasota/,https://computerrepairatlas.com/stats/
+36,Albuquerque,NM,New Mexico,15,https://computerrepairatlas.com/new-mexico/albuquerque/,https://computerrepairatlas.com/stats/
+37,Lafayette,LA,Louisiana,15,https://computerrepairatlas.com/louisiana/lafayette/,https://computerrepairatlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,15,https://computerrepairatlas.com/pennsylvania/pittsburgh/,https://computerrepairatlas.com/stats/
+39,Plano,TX,Texas,15,https://computerrepairatlas.com/texas/plano/,https://computerrepairatlas.com/stats/
+40,Virginia Beach,VA,Virginia,15,https://computerrepairatlas.com/virginia/virginia-beach/,https://computerrepairatlas.com/stats/
+41,Boca Raton,FL,Florida,14,https://computerrepairatlas.com/florida/boca-raton/,https://computerrepairatlas.com/stats/
+42,Louisville,KY,Kentucky,14,https://computerrepairatlas.com/kentucky/louisville/,https://computerrepairatlas.com/stats/
+43,San Francisco,CA,California,14,https://computerrepairatlas.com/california/san-francisco/,https://computerrepairatlas.com/stats/
+44,Wilmington,NC,North Carolina,14,https://computerrepairatlas.com/north-carolina/wilmington/,https://computerrepairatlas.com/stats/
+45,Alexandria,VA,Virginia,13,https://computerrepairatlas.com/virginia/alexandria/,https://computerrepairatlas.com/stats/
+46,Arlington,TX,Texas,13,https://computerrepairatlas.com/texas/arlington/,https://computerrepairatlas.com/stats/
+47,Aurora,CO,Colorado,13,https://computerrepairatlas.com/colorado/aurora/,https://computerrepairatlas.com/stats/
+48,Chula Vista,CA,California,13,https://computerrepairatlas.com/california/chula-vista/,https://computerrepairatlas.com/stats/
+49,Fort Myers,FL,Florida,13,https://computerrepairatlas.com/florida/fort-myers/,https://computerrepairatlas.com/stats/
+50,Fort Wayne,IN,Indiana,13,https://computerrepairatlas.com/indiana/fort-wayne/,https://computerrepairatlas.com/stats/
+51,Oklahoma City,OK,Oklahoma,13,https://computerrepairatlas.com/oklahoma/oklahoma-city/,https://computerrepairatlas.com/stats/
+52,Boulder,CO,Colorado,12,https://computerrepairatlas.com/colorado/boulder/,https://computerrepairatlas.com/stats/
+53,Chandler,AZ,Arizona,12,https://computerrepairatlas.com/arizona/chandler/,https://computerrepairatlas.com/stats/
+54,Columbia,SC,South Carolina,12,https://computerrepairatlas.com/south-carolina/columbia/,https://computerrepairatlas.com/stats/
+55,Fresno,CA,California,12,https://computerrepairatlas.com/california/fresno/,https://computerrepairatlas.com/stats/
+56,Reno,NV,Nevada,12,https://computerrepairatlas.com/nevada/reno/,https://computerrepairatlas.com/stats/
+57,Seattle,WA,Washington,12,https://computerrepairatlas.com/washington/seattle/,https://computerrepairatlas.com/stats/
+58,Tulsa,OK,Oklahoma,12,https://computerrepairatlas.com/oklahoma/tulsa/,https://computerrepairatlas.com/stats/
+59,Cary,NC,North Carolina,11,https://computerrepairatlas.com/north-carolina/cary/,https://computerrepairatlas.com/stats/
+60,Cleveland,OH,Ohio,11,https://computerrepairatlas.com/ohio/cleveland/,https://computerrepairatlas.com/stats/
+61,Columbus,GA,Georgia,11,https://computerrepairatlas.com/georgia/columbus/,https://computerrepairatlas.com/stats/
+62,Fargo,ND,North Dakota,11,https://computerrepairatlas.com/north-dakota/fargo/,https://computerrepairatlas.com/stats/
+63,Irvine,CA,California,11,https://computerrepairatlas.com/california/irvine/,https://computerrepairatlas.com/stats/
+64,Knoxville,TN,Tennessee,11,https://computerrepairatlas.com/tennessee/knoxville/,https://computerrepairatlas.com/stats/
+65,Lincoln,NE,Nebraska,11,https://computerrepairatlas.com/nebraska/lincoln/,https://computerrepairatlas.com/stats/
+66,Long Beach,CA,California,11,https://computerrepairatlas.com/california/long-beach/,https://computerrepairatlas.com/stats/
+67,Lubbock,TX,Texas,11,https://computerrepairatlas.com/texas/lubbock/,https://computerrepairatlas.com/stats/
+68,Raleigh,NC,North Carolina,11,https://computerrepairatlas.com/north-carolina/raleigh/,https://computerrepairatlas.com/stats/
+69,Akron,OH,Ohio,10,https://computerrepairatlas.com/ohio/akron/,https://computerrepairatlas.com/stats/
+70,Bradenton,FL,Florida,10,https://computerrepairatlas.com/florida/bradenton/,https://computerrepairatlas.com/stats/
+71,Cincinnati,OH,Ohio,10,https://computerrepairatlas.com/ohio/cincinnati/,https://computerrepairatlas.com/stats/
+72,Durham,NC,North Carolina,10,https://computerrepairatlas.com/north-carolina/durham/,https://computerrepairatlas.com/stats/
+73,Glendale,CA,California,10,https://computerrepairatlas.com/california/glendale/,https://computerrepairatlas.com/stats/
+74,Madison,WI,Wisconsin,10,https://computerrepairatlas.com/wisconsin/madison/,https://computerrepairatlas.com/stats/
+75,Marietta,GA,Georgia,10,https://computerrepairatlas.com/georgia/marietta/,https://computerrepairatlas.com/stats/
+76,McAllen,TX,Texas,10,https://computerrepairatlas.com/texas/mcallen/,https://computerrepairatlas.com/stats/
+77,Mobile,AL,Alabama,10,https://computerrepairatlas.com/alabama/mobile/,https://computerrepairatlas.com/stats/
+78,Murfreesboro,TN,Tennessee,10,https://computerrepairatlas.com/tennessee/murfreesboro/,https://computerrepairatlas.com/stats/
+79,Ocala,FL,Florida,10,https://computerrepairatlas.com/florida/ocala/,https://computerrepairatlas.com/stats/
+80,Richmond,VA,Virginia,10,https://computerrepairatlas.com/virginia/richmond/,https://computerrepairatlas.com/stats/
+81,Savannah,GA,Georgia,10,https://computerrepairatlas.com/georgia/savannah/,https://computerrepairatlas.com/stats/
+82,Spokane,WA,Washington,10,https://computerrepairatlas.com/washington/spokane/,https://computerrepairatlas.com/stats/
+83,Springfield,MO,Missouri,10,https://computerrepairatlas.com/missouri/springfield/,https://computerrepairatlas.com/stats/
+84,Staten Island,NY,New York,10,https://computerrepairatlas.com/new-york/staten-island/,https://computerrepairatlas.com/stats/
+85,Tacoma,WA,Washington,10,https://computerrepairatlas.com/washington/tacoma/,https://computerrepairatlas.com/stats/
+86,West Palm Beach,FL,Florida,10,https://computerrepairatlas.com/florida/west-palm-beach/,https://computerrepairatlas.com/stats/
+87,Augusta,GA,Georgia,9,https://computerrepairatlas.com/georgia/augusta/,https://computerrepairatlas.com/stats/
+88,Bakersfield,CA,California,9,https://computerrepairatlas.com/california/bakersfield/,https://computerrepairatlas.com/stats/
+89,Davie,FL,Florida,9,https://computerrepairatlas.com/florida/davie/,https://computerrepairatlas.com/stats/
+90,Fayetteville,NC,North Carolina,9,https://computerrepairatlas.com/north-carolina/fayetteville/,https://computerrepairatlas.com/stats/
+91,Fort Collins,CO,Colorado,9,https://computerrepairatlas.com/colorado/fort-collins/,https://computerrepairatlas.com/stats/
+92,Gainesville,FL,Florida,9,https://computerrepairatlas.com/florida/gainesville/,https://computerrepairatlas.com/stats/
+93,Grand Rapids,MI,Michigan,9,https://computerrepairatlas.com/michigan/grand-rapids/,https://computerrepairatlas.com/stats/
+94,Greensboro,NC,North Carolina,9,https://computerrepairatlas.com/north-carolina/greensboro/,https://computerrepairatlas.com/stats/
+95,Greenwood,IN,Indiana,9,https://computerrepairatlas.com/indiana/greenwood/,https://computerrepairatlas.com/stats/
+96,Henderson,NV,Nevada,9,https://computerrepairatlas.com/nevada/henderson/,https://computerrepairatlas.com/stats/
+97,Omaha,NE,Nebraska,9,https://computerrepairatlas.com/nebraska/omaha/,https://computerrepairatlas.com/stats/
+98,Riverside,CA,California,9,https://computerrepairatlas.com/california/riverside/,https://computerrepairatlas.com/stats/
+99,Salt Lake City,UT,Utah,9,https://computerrepairatlas.com/utah/salt-lake-city/,https://computerrepairatlas.com/stats/
+100,St Petersburg,FL,Florida,9,https://computerrepairatlas.com/florida/st-petersburg/,https://computerrepairatlas.com/stats/
+101,Temecula,CA,California,9,https://computerrepairatlas.com/california/temecula/,https://computerrepairatlas.com/stats/
+102,Waco,TX,Texas,9,https://computerrepairatlas.com/texas/waco/,https://computerrepairatlas.com/stats/
+103,Baton Rouge,LA,Louisiana,8,https://computerrepairatlas.com/louisiana/baton-rouge/,https://computerrepairatlas.com/stats/
+104,Cape Coral,FL,Florida,8,https://computerrepairatlas.com/florida/cape-coral/,https://computerrepairatlas.com/stats/
+105,Detroit,MI,Michigan,8,https://computerrepairatlas.com/michigan/detroit/,https://computerrepairatlas.com/stats/
+106,Douglasville,GA,Georgia,8,https://computerrepairatlas.com/georgia/douglasville/,https://computerrepairatlas.com/stats/
+107,Fairfax,VA,Virginia,8,https://computerrepairatlas.com/virginia/fairfax/,https://computerrepairatlas.com/stats/
+108,Greenville,SC,South Carolina,8,https://computerrepairatlas.com/south-carolina/greenville/,https://computerrepairatlas.com/stats/
+109,Humble,TX,Texas,8,https://computerrepairatlas.com/texas/humble/,https://computerrepairatlas.com/stats/
+110,Katy,TX,Texas,8,https://computerrepairatlas.com/texas/katy/,https://computerrepairatlas.com/stats/
+111,Lakeland,FL,Florida,8,https://computerrepairatlas.com/florida/lakeland/,https://computerrepairatlas.com/stats/
+112,Lakewood,CO,Colorado,8,https://computerrepairatlas.com/colorado/lakewood/,https://computerrepairatlas.com/stats/
+113,Laredo,TX,Texas,8,https://computerrepairatlas.com/texas/laredo/,https://computerrepairatlas.com/stats/
+114,Little Rock,AR,Arkansas,8,https://computerrepairatlas.com/arkansas/little-rock/,https://computerrepairatlas.com/stats/
+115,McDonough,GA,Georgia,8,https://computerrepairatlas.com/georgia/mcdonough/,https://computerrepairatlas.com/stats/
+116,Meridian,ID,Idaho,8,https://computerrepairatlas.com/idaho/meridian/,https://computerrepairatlas.com/stats/
+117,Metairie,LA,Louisiana,8,https://computerrepairatlas.com/louisiana/metairie/,https://computerrepairatlas.com/stats/
+118,Minneapolis,MN,Minnesota,8,https://computerrepairatlas.com/minnesota/minneapolis/,https://computerrepairatlas.com/stats/
+119,Nashville,TN,Tennessee,8,https://computerrepairatlas.com/tennessee/nashville/,https://computerrepairatlas.com/stats/
+120,Roanoke,VA,Virginia,8,https://computerrepairatlas.com/virginia/roanoke/,https://computerrepairatlas.com/stats/
+121,Sandy,UT,Utah,8,https://computerrepairatlas.com/utah/sandy/,https://computerrepairatlas.com/stats/
+122,Santa Barbara,CA,California,8,https://computerrepairatlas.com/california/santa-barbara/,https://computerrepairatlas.com/stats/
+123,Scottsdale,AZ,Arizona,8,https://computerrepairatlas.com/arizona/scottsdale/,https://computerrepairatlas.com/stats/
+124,Spring,TX,Texas,8,https://computerrepairatlas.com/texas/spring/,https://computerrepairatlas.com/stats/
+125,Thousand Oaks,CA,California,8,https://computerrepairatlas.com/california/thousand-oaks/,https://computerrepairatlas.com/stats/
+126,Wichita,KS,Kansas,8,https://computerrepairatlas.com/kansas/wichita/,https://computerrepairatlas.com/stats/
+127,Winston-Salem,NC,North Carolina,8,https://computerrepairatlas.com/north-carolina/winston-salem/,https://computerrepairatlas.com/stats/
+128,York,PA,Pennsylvania,8,https://computerrepairatlas.com/pennsylvania/york/,https://computerrepairatlas.com/stats/
+129,Ann Arbor,MI,Michigan,7,https://computerrepairatlas.com/michigan/ann-arbor/,https://computerrepairatlas.com/stats/
+130,Boston,MA,Massachusetts,7,https://computerrepairatlas.com/massachusetts/boston/,https://computerrepairatlas.com/stats/
+131,Buffalo,NY,New York,7,https://computerrepairatlas.com/new-york/buffalo/,https://computerrepairatlas.com/stats/
+132,Cedar Park,TX,Texas,7,https://computerrepairatlas.com/texas/cedar-park/,https://computerrepairatlas.com/stats/
+133,Concord,NC,North Carolina,7,https://computerrepairatlas.com/north-carolina/concord/,https://computerrepairatlas.com/stats/
+134,Cypress,TX,Texas,7,https://computerrepairatlas.com/texas/cypress/,https://computerrepairatlas.com/stats/
+135,Downey,CA,California,7,https://computerrepairatlas.com/california/downey/,https://computerrepairatlas.com/stats/
+136,Escondido,CA,California,7,https://computerrepairatlas.com/california/escondido/,https://computerrepairatlas.com/stats/
+137,Evansville,IN,Indiana,7,https://computerrepairatlas.com/indiana/evansville/,https://computerrepairatlas.com/stats/
+138,Fort Lauderdale,FL,Florida,7,https://computerrepairatlas.com/florida/fort-lauderdale/,https://computerrepairatlas.com/stats/
+139,Fredericksburg,VA,Virginia,7,https://computerrepairatlas.com/virginia/fredericksburg/,https://computerrepairatlas.com/stats/
+140,Hollywood,FL,Florida,7,https://computerrepairatlas.com/florida/hollywood/,https://computerrepairatlas.com/stats/
+141,Kissimmee,FL,Florida,7,https://computerrepairatlas.com/florida/kissimmee/,https://computerrepairatlas.com/stats/
+142,Melbourne,FL,Florida,7,https://computerrepairatlas.com/florida/melbourne/,https://computerrepairatlas.com/stats/
+143,Nampa,ID,Idaho,7,https://computerrepairatlas.com/idaho/nampa/,https://computerrepairatlas.com/stats/
+144,Norfolk,VA,Virginia,7,https://computerrepairatlas.com/virginia/norfolk/,https://computerrepairatlas.com/stats/
+145,Pembroke Pines,FL,Florida,7,https://computerrepairatlas.com/florida/pembroke-pines/,https://computerrepairatlas.com/stats/
+146,Pensacola,FL,Florida,7,https://computerrepairatlas.com/florida/pensacola/,https://computerrepairatlas.com/stats/
+147,Prescott Valley,AZ,Arizona,7,https://computerrepairatlas.com/arizona/prescott-valley/,https://computerrepairatlas.com/stats/
+148,Rancho Cucamonga,CA,California,7,https://computerrepairatlas.com/california/rancho-cucamonga/,https://computerrepairatlas.com/stats/
+149,Richardson,TX,Texas,7,https://computerrepairatlas.com/texas/richardson/,https://computerrepairatlas.com/stats/
+150,Rockford,IL,Illinois,7,https://computerrepairatlas.com/illinois/rockford/,https://computerrepairatlas.com/stats/
+151,Round Rock,TX,Texas,7,https://computerrepairatlas.com/texas/round-rock/,https://computerrepairatlas.com/stats/
+152,San Clemente,CA,California,7,https://computerrepairatlas.com/california/san-clemente/,https://computerrepairatlas.com/stats/
+153,Santa Clara,CA,California,7,https://computerrepairatlas.com/california/santa-clara/,https://computerrepairatlas.com/stats/
+154,Shreveport,LA,Louisiana,7,https://computerrepairatlas.com/louisiana/shreveport/,https://computerrepairatlas.com/stats/
+155,Stamford,CT,Connecticut,7,https://computerrepairatlas.com/connecticut/stamford/,https://computerrepairatlas.com/stats/
+156,Tallahassee,FL,Florida,7,https://computerrepairatlas.com/florida/tallahassee/,https://computerrepairatlas.com/stats/
+157,Tempe,AZ,Arizona,7,https://computerrepairatlas.com/arizona/tempe/,https://computerrepairatlas.com/stats/
+158,Warwick,RI,Rhode Island,7,https://computerrepairatlas.com/rhode-island/warwick/,https://computerrepairatlas.com/stats/
+159,Washington,DC,District of Columbia,7,https://computerrepairatlas.com/district-of-columbia/washington/,https://computerrepairatlas.com/stats/
+160,Winter Park,FL,Florida,7,https://computerrepairatlas.com/florida/winter-park/,https://computerrepairatlas.com/stats/
+161,Anaheim,CA,California,6,https://computerrepairatlas.com/california/anaheim/,https://computerrepairatlas.com/stats/
+162,Anchorage,AK,Alaska,6,https://computerrepairatlas.com/alaska/anchorage/,https://computerrepairatlas.com/stats/
+163,Bellevue,WA,Washington,6,https://computerrepairatlas.com/washington/bellevue/,https://computerrepairatlas.com/stats/
+164,Bellingham,WA,Washington,6,https://computerrepairatlas.com/washington/bellingham/,https://computerrepairatlas.com/stats/
+165,Boise,ID,Idaho,6,https://computerrepairatlas.com/idaho/boise/,https://computerrepairatlas.com/stats/
+166,Cambridge,MA,Massachusetts,6,https://computerrepairatlas.com/massachusetts/cambridge/,https://computerrepairatlas.com/stats/
+167,Chattanooga,TN,Tennessee,6,https://computerrepairatlas.com/tennessee/chattanooga/,https://computerrepairatlas.com/stats/
+168,Columbia,MO,Missouri,6,https://computerrepairatlas.com/missouri/columbia/,https://computerrepairatlas.com/stats/
+169,Conroe,TX,Texas,6,https://computerrepairatlas.com/texas/conroe/,https://computerrepairatlas.com/stats/
+170,Coral Springs,FL,Florida,6,https://computerrepairatlas.com/florida/coral-springs/,https://computerrepairatlas.com/stats/
+171,Corpus Christi,TX,Texas,6,https://computerrepairatlas.com/texas/corpus-christi/,https://computerrepairatlas.com/stats/
+172,Des Moines,IA,Iowa,6,https://computerrepairatlas.com/iowa/des-moines/,https://computerrepairatlas.com/stats/
+173,Downingtown,PA,Pennsylvania,6,https://computerrepairatlas.com/pennsylvania/downingtown/,https://computerrepairatlas.com/stats/
+174,Eastpointe,MI,Michigan,6,https://computerrepairatlas.com/michigan/eastpointe/,https://computerrepairatlas.com/stats/
+175,Falls Church,VA,Virginia,6,https://computerrepairatlas.com/virginia/falls-church/,https://computerrepairatlas.com/stats/
+176,Findlay,OH,Ohio,6,https://computerrepairatlas.com/ohio/findlay/,https://computerrepairatlas.com/stats/
+177,Florence,KY,Kentucky,6,https://computerrepairatlas.com/kentucky/florence/,https://computerrepairatlas.com/stats/
+178,Frisco,TX,Texas,6,https://computerrepairatlas.com/texas/frisco/,https://computerrepairatlas.com/stats/
+179,Gaithersburg,MD,Maryland,6,https://computerrepairatlas.com/maryland/gaithersburg/,https://computerrepairatlas.com/stats/
+180,Garland,TX,Texas,6,https://computerrepairatlas.com/texas/garland/,https://computerrepairatlas.com/stats/
+181,Gilbert,AZ,Arizona,6,https://computerrepairatlas.com/arizona/gilbert/,https://computerrepairatlas.com/stats/
+182,Glendale,AZ,Arizona,6,https://computerrepairatlas.com/arizona/glendale/,https://computerrepairatlas.com/stats/
+183,Hialeah,FL,Florida,6,https://computerrepairatlas.com/florida/hialeah/,https://computerrepairatlas.com/stats/
+184,Hickory,NC,North Carolina,6,https://computerrepairatlas.com/north-carolina/hickory/,https://computerrepairatlas.com/stats/
+185,Huntington Beach,CA,California,6,https://computerrepairatlas.com/california/huntington-beach/,https://computerrepairatlas.com/stats/
+186,Joplin,MO,Missouri,6,https://computerrepairatlas.com/missouri/joplin/,https://computerrepairatlas.com/stats/
+187,Kansas City,MO,Missouri,6,https://computerrepairatlas.com/missouri/kansas-city/,https://computerrepairatlas.com/stats/
+188,Laurel,MD,Maryland,6,https://computerrepairatlas.com/maryland/laurel/,https://computerrepairatlas.com/stats/
+189,Manchester,CT,Connecticut,6,https://computerrepairatlas.com/connecticut/manchester/,https://computerrepairatlas.com/stats/
+190,Middletown,NY,New York,6,https://computerrepairatlas.com/new-york/middletown/,https://computerrepairatlas.com/stats/
+191,Montgomery,AL,Alabama,6,https://computerrepairatlas.com/alabama/montgomery/,https://computerrepairatlas.com/stats/
+192,Murrieta,CA,California,6,https://computerrepairatlas.com/california/murrieta/,https://computerrepairatlas.com/stats/
+193,Muskegon,MI,Michigan,6,https://computerrepairatlas.com/michigan/muskegon/,https://computerrepairatlas.com/stats/
+194,Overland Park,KS,Kansas,6,https://computerrepairatlas.com/kansas/overland-park/,https://computerrepairatlas.com/stats/
+195,Pompano Beach,FL,Florida,6,https://computerrepairatlas.com/florida/pompano-beach/,https://computerrepairatlas.com/stats/
+196,Provo,UT,Utah,6,https://computerrepairatlas.com/utah/provo/,https://computerrepairatlas.com/stats/
+197,Saint Paul,MN,Minnesota,6,https://computerrepairatlas.com/minnesota/saint-paul/,https://computerrepairatlas.com/stats/
+198,San Bernardino,CA,California,6,https://computerrepairatlas.com/california/san-bernardino/,https://computerrepairatlas.com/stats/
+199,Santa Clarita,CA,California,6,https://computerrepairatlas.com/california/santa-clarita/,https://computerrepairatlas.com/stats/
+200,Santa Rosa,CA,California,6,https://computerrepairatlas.com/california/santa-rosa/,https://computerrepairatlas.com/stats/
+201,Silver Spring,MD,Maryland,6,https://computerrepairatlas.com/maryland/silver-spring/,https://computerrepairatlas.com/stats/
+202,Springfield,OH,Ohio,6,https://computerrepairatlas.com/ohio/springfield/,https://computerrepairatlas.com/stats/
+203,St Louis,MO,Missouri,6,https://computerrepairatlas.com/missouri/st-louis/,https://computerrepairatlas.com/stats/
+204,Stillwater,OK,Oklahoma,6,https://computerrepairatlas.com/oklahoma/stillwater/,https://computerrepairatlas.com/stats/
+205,Vero Beach,FL,Florida,6,https://computerrepairatlas.com/florida/vero-beach/,https://computerrepairatlas.com/stats/
+206,Wake Forest,NC,North Carolina,6,https://computerrepairatlas.com/north-carolina/wake-forest/,https://computerrepairatlas.com/stats/
+207,Walnut Creek,CA,California,6,https://computerrepairatlas.com/california/walnut-creek/,https://computerrepairatlas.com/stats/
+208,Waterbury,CT,Connecticut,6,https://computerrepairatlas.com/connecticut/waterbury/,https://computerrepairatlas.com/stats/
+209,Weatherford,TX,Texas,6,https://computerrepairatlas.com/texas/weatherford/,https://computerrepairatlas.com/stats/
+210,Westminster,CO,Colorado,6,https://computerrepairatlas.com/colorado/westminster/,https://computerrepairatlas.com/stats/
+211,Woodland Hills,CA,California,6,https://computerrepairatlas.com/california/woodland-hills/,https://computerrepairatlas.com/stats/
+212,Albany,OR,Oregon,5,https://computerrepairatlas.com/oregon/albany/,https://computerrepairatlas.com/stats/
+213,Allen,TX,Texas,5,https://computerrepairatlas.com/texas/allen/,https://computerrepairatlas.com/stats/
+214,Alpharetta,GA,Georgia,5,https://computerrepairatlas.com/georgia/alpharetta/,https://computerrepairatlas.com/stats/
+215,Amarillo,TX,Texas,5,https://computerrepairatlas.com/texas/amarillo/,https://computerrepairatlas.com/stats/
+216,Anderson,SC,South Carolina,5,https://computerrepairatlas.com/south-carolina/anderson/,https://computerrepairatlas.com/stats/
+217,Arlington,VA,Virginia,5,https://computerrepairatlas.com/virginia/arlington/,https://computerrepairatlas.com/stats/
+218,Asheville,NC,North Carolina,5,https://computerrepairatlas.com/north-carolina/asheville/,https://computerrepairatlas.com/stats/
+219,Ashtabula,OH,Ohio,5,https://computerrepairatlas.com/ohio/ashtabula/,https://computerrepairatlas.com/stats/
+220,Aurora,IL,Illinois,5,https://computerrepairatlas.com/illinois/aurora/,https://computerrepairatlas.com/stats/
+221,Avon,IN,Indiana,5,https://computerrepairatlas.com/indiana/avon/,https://computerrepairatlas.com/stats/
+222,Belleview,FL,Florida,5,https://computerrepairatlas.com/florida/belleview/,https://computerrepairatlas.com/stats/
+223,Brandon,FL,Florida,5,https://computerrepairatlas.com/florida/brandon/,https://computerrepairatlas.com/stats/
+224,Bremerton,WA,Washington,5,https://computerrepairatlas.com/washington/bremerton/,https://computerrepairatlas.com/stats/
+225,Brownsville,TX,Texas,5,https://computerrepairatlas.com/texas/brownsville/,https://computerrepairatlas.com/stats/
+226,Burbank,CA,California,5,https://computerrepairatlas.com/california/burbank/,https://computerrepairatlas.com/stats/
+227,Canton,OH,Ohio,5,https://computerrepairatlas.com/ohio/canton/,https://computerrepairatlas.com/stats/
+228,Charlottesville,VA,Virginia,5,https://computerrepairatlas.com/virginia/charlottesville/,https://computerrepairatlas.com/stats/
+229,Chesapeake,VA,Virginia,5,https://computerrepairatlas.com/virginia/chesapeake/,https://computerrepairatlas.com/stats/
+230,Citrus Heights,CA,California,5,https://computerrepairatlas.com/california/citrus-heights/,https://computerrepairatlas.com/stats/
+231,Clearwater,FL,Florida,5,https://computerrepairatlas.com/florida/clearwater/,https://computerrepairatlas.com/stats/
+232,Columbia,MD,Maryland,5,https://computerrepairatlas.com/maryland/columbia/,https://computerrepairatlas.com/stats/
+233,Concord,NH,New Hampshire,5,https://computerrepairatlas.com/new-hampshire/concord/,https://computerrepairatlas.com/stats/
+234,Conyers,GA,Georgia,5,https://computerrepairatlas.com/georgia/conyers/,https://computerrepairatlas.com/stats/
+235,Costa Mesa,CA,California,5,https://computerrepairatlas.com/california/costa-mesa/,https://computerrepairatlas.com/stats/
+236,Dayton,OH,Ohio,5,https://computerrepairatlas.com/ohio/dayton/,https://computerrepairatlas.com/stats/
+237,Destin,FL,Florida,5,https://computerrepairatlas.com/florida/destin/,https://computerrepairatlas.com/stats/
+238,Elmira,NY,New York,5,https://computerrepairatlas.com/new-york/elmira/,https://computerrepairatlas.com/stats/
+239,Fayetteville,GA,Georgia,5,https://computerrepairatlas.com/georgia/fayetteville/,https://computerrepairatlas.com/stats/
+240,Fernandina Beach,FL,Florida,5,https://computerrepairatlas.com/florida/fernandina-beach/,https://computerrepairatlas.com/stats/
+241,Flagstaff,AZ,Arizona,5,https://computerrepairatlas.com/arizona/flagstaff/,https://computerrepairatlas.com/stats/
+242,Flint,MI,Michigan,5,https://computerrepairatlas.com/michigan/flint/,https://computerrepairatlas.com/stats/
+243,Flower Mound,TX,Texas,5,https://computerrepairatlas.com/texas/flower-mound/,https://computerrepairatlas.com/stats/
+244,Flushing,NY,New York,5,https://computerrepairatlas.com/new-york/flushing/,https://computerrepairatlas.com/stats/
+245,Framingham,MA,Massachusetts,5,https://computerrepairatlas.com/massachusetts/framingham/,https://computerrepairatlas.com/stats/
+246,Glen Allen,VA,Virginia,5,https://computerrepairatlas.com/virginia/glen-allen/,https://computerrepairatlas.com/stats/
+247,Grand Junction,CO,Colorado,5,https://computerrepairatlas.com/colorado/grand-junction/,https://computerrepairatlas.com/stats/
+248,Greenville,NC,North Carolina,5,https://computerrepairatlas.com/north-carolina/greenville/,https://computerrepairatlas.com/stats/
+249,Hawthorne,CA,California,5,https://computerrepairatlas.com/california/hawthorne/,https://computerrepairatlas.com/stats/
+250,Honolulu,HI,Hawaii,5,https://computerrepairatlas.com/hawaii/honolulu/,https://computerrepairatlas.com/stats/

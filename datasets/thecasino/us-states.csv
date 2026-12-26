@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NV,Nevada,665,3267467,20.35,61.5,6.3,https://thecasinoatlas.com/stats/
+IL,Illinois,470,12710158,3.7,32.1,5.1,https://thecasinoatlas.com/stats/
+MT,Montana,425,1137233,37.37,54.1,6.8,https://thecasinoatlas.com/stats/
+CA,California,368,39431263,0.93,62.5,17.7,https://thecasinoatlas.com/stats/
+LA,Louisiana,259,4597740,5.63,58.3,8.9,https://thecasinoatlas.com/stats/
+OK,Oklahoma,188,4095393,4.59,78.7,18.1,https://thecasinoatlas.com/stats/
+TX,Texas,173,31290831,0.55,27.7,2.9,https://thecasinoatlas.com/stats/
+SD,South Dakota,163,924669,17.63,45.4,8.6,https://thecasinoatlas.com/stats/
+FL,Florida,152,23372215,0.65,46.1,6.6,https://thecasinoatlas.com/stats/
+WA,Washington,124,7958180,1.56,73.4,19.4,https://thecasinoatlas.com/stats/
+NY,New York,123,19867248,0.62,57.7,20.3,https://thecasinoatlas.com/stats/
+MS,Mississippi,88,2943045,2.99,56.8,8.0,https://thecasinoatlas.com/stats/
+NJ,New Jersey,81,9500851,0.85,45.7,1.2,https://thecasinoatlas.com/stats/
+MI,Michigan,76,10140459,0.75,65.8,15.8,https://thecasinoatlas.com/stats/
+PA,Pennsylvania,74,13078751,0.57,56.8,2.7,https://thecasinoatlas.com/stats/
+CT,Connecticut,68,3675069,1.85,64.7,0.0,https://thecasinoatlas.com/stats/
+CO,Colorado,64,5957493,1.07,60.9,14.1,https://thecasinoatlas.com/stats/
+AZ,Arizona,60,7582384,0.79,61.7,15.0,https://thecasinoatlas.com/stats/
+MN,Minnesota,59,5793151,1.02,71.2,15.3,https://thecasinoatlas.com/stats/
+NM,New Mexico,51,2130256,2.39,68.6,33.3,https://thecasinoatlas.com/stats/
+OR,Oregon,50,4272371,1.17,54.0,10.0,https://thecasinoatlas.com/stats/
+WI,Wisconsin,46,5960975,0.77,63.0,13.0,https://thecasinoatlas.com/stats/
+NC,North Carolina,45,11046024,0.41,24.4,2.2,https://thecasinoatlas.com/stats/
+IN,Indiana,44,6924275,0.64,63.6,2.3,https://thecasinoatlas.com/stats/
+MO,Missouri,44,6245466,0.7,45.5,4.5,https://thecasinoatlas.com/stats/
+OH,Ohio,40,11883304,0.34,45.0,0.0,https://thecasinoatlas.com/stats/
+IA,Iowa,37,3241488,1.14,75.7,16.2,https://thecasinoatlas.com/stats/
+WV,West Virginia,33,1769979,1.86,54.5,9.1,https://thecasinoatlas.com/stats/
+MD,Maryland,27,6263220,0.43,59.3,3.7,https://thecasinoatlas.com/stats/
+MA,Massachusetts,26,7136171,0.36,61.5,7.7,https://thecasinoatlas.com/stats/
+AL,Alabama,24,5157699,0.47,50.0,16.7,https://thecasinoatlas.com/stats/
+VA,Virginia,23,8811195,0.26,56.5,4.3,https://thecasinoatlas.com/stats/
+ND,North Dakota,21,796568,2.64,52.4,19.0,https://thecasinoatlas.com/stats/
+NH,New Hampshire,20,1409032,1.42,70.0,30.0,https://thecasinoatlas.com/stats/
+KS,Kansas,19,2970606,0.64,68.4,26.3,https://thecasinoatlas.com/stats/
+GA,Georgia,16,11180878,0.14,37.5,0.0,https://thecasinoatlas.com/stats/
+ID,Idaho,16,2001619,0.8,62.5,0.0,https://thecasinoatlas.com/stats/
+KY,Kentucky,16,4588372,0.35,37.5,12.5,https://thecasinoatlas.com/stats/
+NE,Nebraska,16,2005465,0.8,75.0,6.2,https://thecasinoatlas.com/stats/
+RI,Rhode Island,13,1112308,1.17,69.2,0.0,https://thecasinoatlas.com/stats/
+WY,Wyoming,13,587618,2.21,69.2,38.5,https://thecasinoatlas.com/stats/
+TN,Tennessee,11,7227750,0.15,36.4,9.1,https://thecasinoatlas.com/stats/
+AR,Arkansas,10,3088354,0.32,40.0,0.0,https://thecasinoatlas.com/stats/
+DE,Delaware,10,1051917,0.95,50.0,0.0,https://thecasinoatlas.com/stats/
+AK,Alaska,9,740133,1.22,22.2,11.1,https://thecasinoatlas.com/stats/
+SC,South Carolina,6,5478831,0.11,66.7,0.0,https://thecasinoatlas.com/stats/
+ME,Maine,5,1405012,0.36,60.0,0.0,https://thecasinoatlas.com/stats/
+VT,Vermont,4,648493,0.62,0.0,0.0,https://thecasinoatlas.com/stats/
+HI,Hawaii,2,1446146,0.14,0.0,0.0,https://thecasinoatlas.com/stats/
+DC,District of Columbia,1,702250,0.14,100.0,0.0,https://thecasinoatlas.com/stats/
+UT,Utah,1,3503613,0.03,100.0,0.0,https://thecasinoatlas.com/stats/

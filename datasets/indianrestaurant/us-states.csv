@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1604,39431263,4.07,84.9,2.1,https://indianrestaurantatlas.com/stats/
+TX,Texas,853,31290831,2.73,83.7,2.1,https://indianrestaurantatlas.com/stats/
+NY,New York,847,19867248,4.26,84.1,0.6,https://indianrestaurantatlas.com/stats/
+NJ,New Jersey,559,9500851,5.88,87.3,1.1,https://indianrestaurantatlas.com/stats/
+FL,Florida,452,23372215,1.93,84.5,2.2,https://indianrestaurantatlas.com/stats/
+IL,Illinois,375,12710158,2.95,84.3,1.9,https://indianrestaurantatlas.com/stats/
+PA,Pennsylvania,336,13078751,2.57,83.3,0.9,https://indianrestaurantatlas.com/stats/
+WA,Washington,307,7958180,3.86,84.4,0.3,https://indianrestaurantatlas.com/stats/
+OH,Ohio,277,11883304,2.33,85.9,1.1,https://indianrestaurantatlas.com/stats/
+VA,Virginia,275,8811195,3.12,86.5,1.1,https://indianrestaurantatlas.com/stats/
+GA,Georgia,258,11180878,2.31,84.9,1.6,https://indianrestaurantatlas.com/stats/
+NC,North Carolina,254,11046024,2.3,83.9,1.2,https://indianrestaurantatlas.com/stats/
+MA,Massachusetts,220,7136171,3.08,88.6,2.7,https://indianrestaurantatlas.com/stats/
+MD,Maryland,198,6263220,3.16,88.4,2.0,https://indianrestaurantatlas.com/stats/
+MI,Michigan,196,10140459,1.93,87.8,2.0,https://indianrestaurantatlas.com/stats/
+CO,Colorado,169,5957493,2.84,90.5,3.6,https://indianrestaurantatlas.com/stats/
+AZ,Arizona,155,7582384,2.04,81.9,1.3,https://indianrestaurantatlas.com/stats/
+OR,Oregon,136,4272371,3.18,80.1,1.5,https://indianrestaurantatlas.com/stats/
+IN,Indiana,123,6924275,1.78,78.0,0.0,https://indianrestaurantatlas.com/stats/
+CT,Connecticut,122,3675069,3.32,87.7,0.0,https://indianrestaurantatlas.com/stats/
+TN,Tennessee,108,7227750,1.49,87.0,3.7,https://indianrestaurantatlas.com/stats/
+MN,Minnesota,91,5793151,1.57,79.1,3.3,https://indianrestaurantatlas.com/stats/
+MO,Missouri,91,6245466,1.46,84.6,3.3,https://indianrestaurantatlas.com/stats/
+UT,Utah,87,3503613,2.48,90.8,1.1,https://indianrestaurantatlas.com/stats/
+WI,Wisconsin,83,5960975,1.39,86.7,0.0,https://indianrestaurantatlas.com/stats/
+NV,Nevada,75,3267467,2.3,84.0,1.3,https://indianrestaurantatlas.com/stats/
+DC,District of Columbia,64,702250,9.11,90.6,0.0,https://indianrestaurantatlas.com/stats/
+SC,South Carolina,64,5478831,1.17,70.3,0.0,https://indianrestaurantatlas.com/stats/
+KY,Kentucky,58,4588372,1.26,72.4,0.0,https://indianrestaurantatlas.com/stats/
+KS,Kansas,48,2970606,1.62,91.7,14.6,https://indianrestaurantatlas.com/stats/
+AL,Alabama,45,5157699,0.87,64.4,4.4,https://indianrestaurantatlas.com/stats/
+LA,Louisiana,43,4597740,0.94,72.1,2.3,https://indianrestaurantatlas.com/stats/
+OK,Oklahoma,43,4095393,1.05,83.7,0.0,https://indianrestaurantatlas.com/stats/
+IA,Iowa,42,3241488,1.3,85.7,2.4,https://indianrestaurantatlas.com/stats/
+AR,Arkansas,37,3088354,1.2,86.5,0.0,https://indianrestaurantatlas.com/stats/
+NH,New Hampshire,35,1409032,2.48,91.4,0.0,https://indianrestaurantatlas.com/stats/
+NE,Nebraska,32,2005465,1.6,81.2,0.0,https://indianrestaurantatlas.com/stats/
+DE,Delaware,31,1051917,2.95,77.4,0.0,https://indianrestaurantatlas.com/stats/
+HI,Hawaii,30,1446146,2.07,60.0,0.0,https://indianrestaurantatlas.com/stats/
+NM,New Mexico,27,2130256,1.27,74.1,0.0,https://indianrestaurantatlas.com/stats/
+ID,Idaho,26,2001619,1.3,61.5,0.0,https://indianrestaurantatlas.com/stats/
+RI,Rhode Island,26,1112308,2.34,96.2,0.0,https://indianrestaurantatlas.com/stats/
+VT,Vermont,26,648493,4.01,84.6,0.0,https://indianrestaurantatlas.com/stats/
+ME,Maine,21,1405012,1.49,90.5,0.0,https://indianrestaurantatlas.com/stats/
+MS,Mississippi,18,2943045,0.61,72.2,5.6,https://indianrestaurantatlas.com/stats/
+MT,Montana,15,1137233,1.32,93.3,0.0,https://indianrestaurantatlas.com/stats/
+WV,West Virginia,15,1769979,0.85,86.7,6.7,https://indianrestaurantatlas.com/stats/
+AK,Alaska,14,740133,1.89,71.4,0.0,https://indianrestaurantatlas.com/stats/
+SD,South Dakota,13,924669,1.41,84.6,0.0,https://indianrestaurantatlas.com/stats/
+WY,Wyoming,10,587618,1.7,80.0,0.0,https://indianrestaurantatlas.com/stats/
+ND,North Dakota,8,796568,1.0,100.0,12.5,https://indianrestaurantatlas.com/stats/

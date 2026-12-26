@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,5760,31290831,18.41,40.5,2.2,https://localbarsatlas.com/stats/
+CA,California,5045,39431263,12.79,53.5,3.0,https://localbarsatlas.com/stats/
+FL,Florida,4485,23372215,19.19,46.8,2.0,https://localbarsatlas.com/stats/
+NY,New York,4462,19867248,22.46,49.1,1.8,https://localbarsatlas.com/stats/
+IL,Illinois,3462,12710158,27.24,45.5,3.3,https://localbarsatlas.com/stats/
+PA,Pennsylvania,2884,13078751,22.05,47.1,1.7,https://localbarsatlas.com/stats/
+WI,Wisconsin,2805,5960975,47.06,41.5,3.4,https://localbarsatlas.com/stats/
+OH,Ohio,2632,11883304,22.15,45.1,2.8,https://localbarsatlas.com/stats/
+MI,Michigan,1793,10140459,17.68,46.3,2.4,https://localbarsatlas.com/stats/
+NC,North Carolina,1604,11046024,14.52,43.6,2.6,https://localbarsatlas.com/stats/
+GA,Georgia,1496,11180878,13.38,43.2,2.1,https://localbarsatlas.com/stats/
+LA,Louisiana,1478,4597740,32.15,36.4,1.9,https://localbarsatlas.com/stats/
+NJ,New Jersey,1400,9500851,14.74,47.2,2.7,https://localbarsatlas.com/stats/
+MO,Missouri,1163,6245466,18.62,44.5,2.8,https://localbarsatlas.com/stats/
+WA,Washington,1096,7958180,13.77,56.6,1.9,https://localbarsatlas.com/stats/
+CO,Colorado,1090,5957493,18.3,57.7,3.0,https://localbarsatlas.com/stats/
+TN,Tennessee,1061,7227750,14.68,45.8,1.7,https://localbarsatlas.com/stats/
+MN,Minnesota,1041,5793151,17.97,47.3,2.5,https://localbarsatlas.com/stats/
+MA,Massachusetts,1040,7136171,14.57,52.4,2.3,https://localbarsatlas.com/stats/
+IN,Indiana,1012,6924275,14.62,45.0,1.8,https://localbarsatlas.com/stats/
+IA,Iowa,970,3241488,29.92,42.2,3.3,https://localbarsatlas.com/stats/
+AZ,Arizona,962,7582384,12.69,50.9,2.8,https://localbarsatlas.com/stats/
+SC,South Carolina,960,5478831,17.52,40.9,2.1,https://localbarsatlas.com/stats/
+MD,Maryland,872,6263220,13.92,44.5,2.1,https://localbarsatlas.com/stats/
+OR,Oregon,868,4272371,20.32,52.9,2.6,https://localbarsatlas.com/stats/
+NV,Nevada,842,3267467,25.77,56.1,1.8,https://localbarsatlas.com/stats/
+VA,Virginia,791,8811195,8.98,45.6,1.5,https://localbarsatlas.com/stats/
+OK,Oklahoma,786,4095393,19.19,37.8,3.7,https://localbarsatlas.com/stats/
+AL,Alabama,715,5157699,13.86,38.2,3.2,https://localbarsatlas.com/stats/
+KY,Kentucky,626,4588372,13.64,39.3,2.7,https://localbarsatlas.com/stats/
+CT,Connecticut,590,3675069,16.05,40.7,2.2,https://localbarsatlas.com/stats/
+NE,Nebraska,546,2005465,27.23,44.0,2.4,https://localbarsatlas.com/stats/
+MS,Mississippi,522,2943045,17.74,30.8,1.9,https://localbarsatlas.com/stats/
+KS,Kansas,449,2970606,15.11,43.4,2.4,https://localbarsatlas.com/stats/
+MT,Montana,426,1137233,37.46,48.6,4.7,https://localbarsatlas.com/stats/
+WV,West Virginia,387,1769979,21.86,31.8,3.1,https://localbarsatlas.com/stats/
+ND,North Dakota,379,796568,47.58,40.4,4.0,https://localbarsatlas.com/stats/
+ID,Idaho,373,2001619,18.63,45.6,4.6,https://localbarsatlas.com/stats/
+SD,South Dakota,360,924669,38.93,40.6,3.9,https://localbarsatlas.com/stats/
+DC,District of Columbia,330,702250,46.99,67.9,2.7,https://localbarsatlas.com/stats/
+AR,Arkansas,320,3088354,10.36,37.5,2.2,https://localbarsatlas.com/stats/
+HI,Hawaii,302,1446146,20.88,53.3,1.3,https://localbarsatlas.com/stats/
+RI,Rhode Island,287,1112308,25.8,45.6,1.7,https://localbarsatlas.com/stats/
+UT,Utah,227,3503613,6.48,58.1,4.0,https://localbarsatlas.com/stats/
+WY,Wyoming,222,587618,37.78,45.9,3.6,https://localbarsatlas.com/stats/
+ME,Maine,212,1405012,15.09,47.6,5.2,https://localbarsatlas.com/stats/
+NM,New Mexico,208,2130256,9.76,51.9,2.4,https://localbarsatlas.com/stats/
+NH,New Hampshire,183,1409032,12.99,44.8,2.2,https://localbarsatlas.com/stats/
+AK,Alaska,155,740133,20.94,54.8,4.5,https://localbarsatlas.com/stats/
+VT,Vermont,135,648493,20.82,52.6,0.7,https://localbarsatlas.com/stats/
+DE,Delaware,119,1051917,11.31,43.7,3.4,https://localbarsatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Miami,FL,Florida,393,https://marinasatlas.com/florida/miami/,https://marinasatlas.com/stats/
+2,San Diego,CA,California,330,https://marinasatlas.com/california/san-diego/,https://marinasatlas.com/stats/
+3,Fort Lauderdale,FL,Florida,246,https://marinasatlas.com/florida/fort-lauderdale/,https://marinasatlas.com/stats/
+4,Honolulu,HI,Hawaii,235,https://marinasatlas.com/hawaii/honolulu/,https://marinasatlas.com/stats/
+5,Key West,FL,Florida,228,https://marinasatlas.com/florida/key-west/,https://marinasatlas.com/stats/
+6,Miami Beach,FL,Florida,192,https://marinasatlas.com/florida/miami-beach/,https://marinasatlas.com/stats/
+7,New York,NY,New York,185,https://marinasatlas.com/new-york/new-york/,https://marinasatlas.com/stats/
+8,Chicago,IL,Illinois,161,https://marinasatlas.com/illinois/chicago/,https://marinasatlas.com/stats/
+9,Seattle,WA,Washington,156,https://marinasatlas.com/washington/seattle/,https://marinasatlas.com/stats/
+10,Destin,FL,Florida,139,https://marinasatlas.com/florida/destin/,https://marinasatlas.com/stats/
+11,Newport Beach,CA,California,129,https://marinasatlas.com/california/newport-beach/,https://marinasatlas.com/stats/
+12,Naples,FL,Florida,126,https://marinasatlas.com/florida/naples/,https://marinasatlas.com/stats/
+13,Austin,TX,Texas,120,https://marinasatlas.com/texas/austin/,https://marinasatlas.com/stats/
+14,Panama City,FL,Florida,114,https://marinasatlas.com/florida/panama-city/,https://marinasatlas.com/stats/
+15,Sarasota,FL,Florida,109,https://marinasatlas.com/florida/sarasota/,https://marinasatlas.com/stats/
+16,Annapolis,MD,Maryland,99,https://marinasatlas.com/maryland/annapolis/,https://marinasatlas.com/stats/
+17,Islamorada,FL,Florida,99,https://marinasatlas.com/florida/islamorada/,https://marinasatlas.com/stats/
+18,St Petersburg,FL,Florida,99,https://marinasatlas.com/florida/st-petersburg/,https://marinasatlas.com/stats/
+19,Kailua Kona,HI,Hawaii,98,https://marinasatlas.com/hawaii/kailua-kona/,https://marinasatlas.com/stats/
+20,Jacksonville,FL,Florida,97,https://marinasatlas.com/florida/jacksonville/,https://marinasatlas.com/stats/
+21,Oceanside,CA,California,96,https://marinasatlas.com/california/oceanside/,https://marinasatlas.com/stats/
+22,Charleston,SC,South Carolina,95,https://marinasatlas.com/south-carolina/charleston/,https://marinasatlas.com/stats/
+23,Key Largo,FL,Florida,95,https://marinasatlas.com/florida/key-largo/,https://marinasatlas.com/stats/
+24,Fort Walton Beach,FL,Florida,94,https://marinasatlas.com/florida/fort-walton-beach/,https://marinasatlas.com/stats/
+25,Cape Coral,FL,Florida,92,https://marinasatlas.com/florida/cape-coral/,https://marinasatlas.com/stats/
+26,Marathon,FL,Florida,87,https://marinasatlas.com/florida/marathon/,https://marinasatlas.com/stats/
+27,Tampa,FL,Florida,87,https://marinasatlas.com/florida/tampa/,https://marinasatlas.com/stats/
+28,Orange Beach,AL,Alabama,85,https://marinasatlas.com/alabama/orange-beach/,https://marinasatlas.com/stats/
+29,St Augustine,FL,Florida,81,https://marinasatlas.com/florida/st-augustine/,https://marinasatlas.com/stats/
+30,Boston,MA,Massachusetts,78,https://marinasatlas.com/massachusetts/boston/,https://marinasatlas.com/stats/
+31,Lahaina,HI,Hawaii,78,https://marinasatlas.com/hawaii/lahaina/,https://marinasatlas.com/stats/
+32,Fort Myers Beach,FL,Florida,76,https://marinasatlas.com/florida/fort-myers-beach/,https://marinasatlas.com/stats/
+33,Portland,OR,Oregon,75,https://marinasatlas.com/oregon/portland/,https://marinasatlas.com/stats/
+34,Clearwater,FL,Florida,72,https://marinasatlas.com/florida/clearwater/,https://marinasatlas.com/stats/
+35,Hilton Head Island,SC,South Carolina,71,https://marinasatlas.com/south-carolina/hilton-head-island/,https://marinasatlas.com/stats/
+36,Marina del Rey,CA,California,71,https://marinasatlas.com/california/marina-del-rey/,https://marinasatlas.com/stats/
+37,Huntington Beach,CA,California,68,https://marinasatlas.com/california/huntington-beach/,https://marinasatlas.com/stats/
+38,Newport,RI,Rhode Island,68,https://marinasatlas.com/rhode-island/newport/,https://marinasatlas.com/stats/
+39,Virginia Beach,VA,Virginia,68,https://marinasatlas.com/virginia/virginia-beach/,https://marinasatlas.com/stats/
+40,Long Beach,CA,California,66,https://marinasatlas.com/california/long-beach/,https://marinasatlas.com/stats/
+41,Panama City Beach,FL,Florida,66,https://marinasatlas.com/florida/panama-city-beach/,https://marinasatlas.com/stats/
+42,Stuart,FL,Florida,64,https://marinasatlas.com/florida/stuart/,https://marinasatlas.com/stats/
+43,Pompano Beach,FL,Florida,62,https://marinasatlas.com/florida/pompano-beach/,https://marinasatlas.com/stats/
+44,Jupiter,FL,Florida,61,https://marinasatlas.com/florida/jupiter/,https://marinasatlas.com/stats/
+45,Haleiwa,HI,Hawaii,60,https://marinasatlas.com/hawaii/haleiwa/,https://marinasatlas.com/stats/
+46,Santa Cruz,CA,California,58,https://marinasatlas.com/california/santa-cruz/,https://marinasatlas.com/stats/
+47,Wilmington,NC,North Carolina,57,https://marinasatlas.com/north-carolina/wilmington/,https://marinasatlas.com/stats/
+48,Fort Myers,FL,Florida,56,https://marinasatlas.com/florida/fort-myers/,https://marinasatlas.com/stats/
+49,Galveston,TX,Texas,56,https://marinasatlas.com/texas/galveston/,https://marinasatlas.com/stats/
+50,Ocean City,MD,Maryland,56,https://marinasatlas.com/maryland/ocean-city/,https://marinasatlas.com/stats/
+51,Corpus Christi,TX,Texas,55,https://marinasatlas.com/texas/corpus-christi/,https://marinasatlas.com/stats/
+52,San Clemente,CA,California,55,https://marinasatlas.com/california/san-clemente/,https://marinasatlas.com/stats/
+53,San Francisco,CA,California,55,https://marinasatlas.com/california/san-francisco/,https://marinasatlas.com/stats/
+54,Lake Havasu City,AZ,Arizona,54,https://marinasatlas.com/arizona/lake-havasu-city/,https://marinasatlas.com/stats/
+55,Pensacola,FL,Florida,54,https://marinasatlas.com/florida/pensacola/,https://marinasatlas.com/stats/
+56,Baltimore,MD,Maryland,51,https://marinasatlas.com/maryland/baltimore/,https://marinasatlas.com/stats/
+57,Washington,DC,District of Columbia,51,https://marinasatlas.com/district-of-columbia/washington/,https://marinasatlas.com/stats/
+58,Milwaukee,WI,Wisconsin,49,https://marinasatlas.com/wisconsin/milwaukee/,https://marinasatlas.com/stats/
+59,Crystal River,FL,Florida,48,https://marinasatlas.com/florida/crystal-river/,https://marinasatlas.com/stats/
+60,Houston,TX,Texas,48,https://marinasatlas.com/texas/houston/,https://marinasatlas.com/stats/
+61,Marco Island,FL,Florida,47,https://marinasatlas.com/florida/marco-island/,https://marinasatlas.com/stats/
+62,Sausalito,CA,California,46,https://marinasatlas.com/california/sausalito/,https://marinasatlas.com/stats/
+63,Tarpon Springs,FL,Florida,45,https://marinasatlas.com/florida/tarpon-springs/,https://marinasatlas.com/stats/
+64,Daytona Beach,FL,Florida,44,https://marinasatlas.com/florida/daytona-beach/,https://marinasatlas.com/stats/
+65,Myrtle Beach,SC,South Carolina,44,https://marinasatlas.com/south-carolina/myrtle-beach/,https://marinasatlas.com/stats/
+66,Madeira Beach,FL,Florida,43,https://marinasatlas.com/florida/madeira-beach/,https://marinasatlas.com/stats/
+67,Ventura,CA,California,43,https://marinasatlas.com/california/ventura/,https://marinasatlas.com/stats/
+68,Cocoa Beach,FL,Florida,42,https://marinasatlas.com/florida/cocoa-beach/,https://marinasatlas.com/stats/
+69,Dana Point,CA,California,42,https://marinasatlas.com/california/dana-point/,https://marinasatlas.com/stats/
+70,Fort Pierce,FL,Florida,42,https://marinasatlas.com/florida/fort-pierce/,https://marinasatlas.com/stats/
+71,Kihei,HI,Hawaii,42,https://marinasatlas.com/hawaii/kihei/,https://marinasatlas.com/stats/
+72,Riviera Beach,FL,Florida,42,https://marinasatlas.com/florida/riviera-beach/,https://marinasatlas.com/stats/
+73,Edgewater,MD,Maryland,41,https://marinasatlas.com/maryland/edgewater/,https://marinasatlas.com/stats/
+74,Port Clinton,OH,Ohio,41,https://marinasatlas.com/ohio/port-clinton/,https://marinasatlas.com/stats/
+75,Savannah,GA,Georgia,41,https://marinasatlas.com/georgia/savannah/,https://marinasatlas.com/stats/
+76,Traverse City,MI,Michigan,41,https://marinasatlas.com/michigan/traverse-city/,https://marinasatlas.com/stats/
+77,Brooklyn,NY,New York,40,https://marinasatlas.com/new-york/brooklyn/,https://marinasatlas.com/stats/
+78,Ketchikan,AK,Alaska,40,https://marinasatlas.com/alaska/ketchikan/,https://marinasatlas.com/stats/
+79,New Orleans,LA,Louisiana,40,https://marinasatlas.com/louisiana/new-orleans/,https://marinasatlas.com/stats/
+80,Gulf Breeze,FL,Florida,39,https://marinasatlas.com/florida/gulf-breeze/,https://marinasatlas.com/stats/
+81,New Smyrna Beach,FL,Florida,39,https://marinasatlas.com/florida/new-smyrna-beach/,https://marinasatlas.com/stats/
+82,Oxnard,CA,California,39,https://marinasatlas.com/california/oxnard/,https://marinasatlas.com/stats/
+83,Englewood,FL,Florida,38,https://marinasatlas.com/florida/englewood/,https://marinasatlas.com/stats/
+84,South Lake Tahoe,CA,California,38,https://marinasatlas.com/california/south-lake-tahoe/,https://marinasatlas.com/stats/
+85,Cape May,NJ,New Jersey,37,https://marinasatlas.com/new-jersey/cape-may/,https://marinasatlas.com/stats/
+86,Norfolk,VA,Virginia,37,https://marinasatlas.com/virginia/norfolk/,https://marinasatlas.com/stats/
+87,North Myrtle Beach,SC,South Carolina,37,https://marinasatlas.com/south-carolina/north-myrtle-beach/,https://marinasatlas.com/stats/
+88,Orlando,FL,Florida,37,https://marinasatlas.com/florida/orlando/,https://marinasatlas.com/stats/
+89,Bradenton,FL,Florida,36,https://marinasatlas.com/florida/bradenton/,https://marinasatlas.com/stats/
+90,Mt Pleasant,SC,South Carolina,36,https://marinasatlas.com/south-carolina/mt-pleasant/,https://marinasatlas.com/stats/
+91,South Padre Island,TX,Texas,36,https://marinasatlas.com/texas/south-padre-island/,https://marinasatlas.com/stats/
+92,Bellingham,WA,Washington,35,https://marinasatlas.com/washington/bellingham/,https://marinasatlas.com/stats/
+93,Santa Barbara,CA,California,35,https://marinasatlas.com/california/santa-barbara/,https://marinasatlas.com/stats/
+94,Beaufort,NC,North Carolina,34,https://marinasatlas.com/north-carolina/beaufort/,https://marinasatlas.com/stats/
+95,Buffalo,NY,New York,34,https://marinasatlas.com/new-york/buffalo/,https://marinasatlas.com/stats/
+96,Fernandina Beach,FL,Florida,34,https://marinasatlas.com/florida/fernandina-beach/,https://marinasatlas.com/stats/
+97,Los Angeles,CA,California,32,https://marinasatlas.com/california/los-angeles/,https://marinasatlas.com/stats/
+98,Montauk,NY,New York,32,https://marinasatlas.com/new-york/montauk/,https://marinasatlas.com/stats/
+99,Ocean City,NJ,New Jersey,32,https://marinasatlas.com/new-jersey/ocean-city/,https://marinasatlas.com/stats/
+100,Osage Beach,MO,Missouri,32,https://marinasatlas.com/missouri/osage-beach/,https://marinasatlas.com/stats/
+101,Portland,ME,Maine,32,https://marinasatlas.com/maine/portland/,https://marinasatlas.com/stats/
+102,Punta Gorda,FL,Florida,32,https://marinasatlas.com/florida/punta-gorda/,https://marinasatlas.com/stats/
+103,Anacortes,WA,Washington,31,https://marinasatlas.com/washington/anacortes/,https://marinasatlas.com/stats/
+104,Mooresville,NC,North Carolina,31,https://marinasatlas.com/north-carolina/mooresville/,https://marinasatlas.com/stats/
+105,Freeport,NY,New York,30,https://marinasatlas.com/new-york/freeport/,https://marinasatlas.com/stats/
+106,Sandusky,OH,Ohio,30,https://marinasatlas.com/ohio/sandusky/,https://marinasatlas.com/stats/
+107,Vero Beach,FL,Florida,30,https://marinasatlas.com/florida/vero-beach/,https://marinasatlas.com/stats/
+108,Southport,NC,North Carolina,29,https://marinasatlas.com/north-carolina/southport/,https://marinasatlas.com/stats/
+109,Wildwood,NJ,New Jersey,29,https://marinasatlas.com/new-jersey/wildwood/,https://marinasatlas.com/stats/
+110,Wrightsville Beach,NC,North Carolina,29,https://marinasatlas.com/north-carolina/wrightsville-beach/,https://marinasatlas.com/stats/
+111,Cleveland,OH,Ohio,28,https://marinasatlas.com/ohio/cleveland/,https://marinasatlas.com/stats/
+112,Holmes Beach,FL,Florida,28,https://marinasatlas.com/florida/holmes-beach/,https://marinasatlas.com/stats/
+113,Lakeside Marblehead,OH,Ohio,28,https://marinasatlas.com/ohio/lakeside-marblehead/,https://marinasatlas.com/stats/
+114,Montgomery,TX,Texas,28,https://marinasatlas.com/texas/montgomery/,https://marinasatlas.com/stats/
+115,Port Aransas,TX,Texas,28,https://marinasatlas.com/texas/port-aransas/,https://marinasatlas.com/stats/
+116,South Haven,MI,Michigan,28,https://marinasatlas.com/michigan/south-haven/,https://marinasatlas.com/stats/
+117,St Pete Beach,FL,Florida,28,https://marinasatlas.com/florida/st-pete-beach/,https://marinasatlas.com/stats/
+118,Bayfield,WI,Wisconsin,27,https://marinasatlas.com/wisconsin/bayfield/,https://marinasatlas.com/stats/
+119,Bonita Springs,FL,Florida,27,https://marinasatlas.com/florida/bonita-springs/,https://marinasatlas.com/stats/
+120,Detroit,MI,Michigan,27,https://marinasatlas.com/michigan/detroit/,https://marinasatlas.com/stats/
+121,Hollywood,FL,Florida,27,https://marinasatlas.com/florida/hollywood/,https://marinasatlas.com/stats/
+122,Malibu,CA,California,27,https://marinasatlas.com/california/malibu/,https://marinasatlas.com/stats/
+123,Merritt Island,FL,Florida,27,https://marinasatlas.com/florida/merritt-island/,https://marinasatlas.com/stats/
+124,Palmetto,FL,Florida,27,https://marinasatlas.com/florida/palmetto/,https://marinasatlas.com/stats/
+125,Sitka,AK,Alaska,27,https://marinasatlas.com/alaska/sitka/,https://marinasatlas.com/stats/
+126,Warwick,RI,Rhode Island,27,https://marinasatlas.com/rhode-island/warwick/,https://marinasatlas.com/stats/
+127,Juneau,AK,Alaska,26,https://marinasatlas.com/alaska/juneau/,https://marinasatlas.com/stats/
+128,Morehead City,NC,North Carolina,26,https://marinasatlas.com/north-carolina/morehead-city/,https://marinasatlas.com/stats/
+129,Morro Bay,CA,California,26,https://marinasatlas.com/california/morro-bay/,https://marinasatlas.com/stats/
+130,Nashville,TN,Tennessee,26,https://marinasatlas.com/tennessee/nashville/,https://marinasatlas.com/stats/
+131,Sacramento,CA,California,26,https://marinasatlas.com/california/sacramento/,https://marinasatlas.com/stats/
+132,West Palm Beach,FL,Florida,26,https://marinasatlas.com/florida/west-palm-beach/,https://marinasatlas.com/stats/
+133,Alameda,CA,California,25,https://marinasatlas.com/california/alameda/,https://marinasatlas.com/stats/
+134,Antioch,IL,Illinois,25,https://marinasatlas.com/illinois/antioch/,https://marinasatlas.com/stats/
+135,Costa Mesa,CA,California,25,https://marinasatlas.com/california/costa-mesa/,https://marinasatlas.com/stats/
+136,Fort Worth,TX,Texas,25,https://marinasatlas.com/texas/fort-worth/,https://marinasatlas.com/stats/
+137,Harrison Township,MI,Michigan,25,https://marinasatlas.com/michigan/harrison-township/,https://marinasatlas.com/stats/
+138,Homosassa,FL,Florida,25,https://marinasatlas.com/florida/homosassa/,https://marinasatlas.com/stats/
+139,Lake Ozark,MO,Missouri,25,https://marinasatlas.com/missouri/lake-ozark/,https://marinasatlas.com/stats/
+140,Norwalk,CT,Connecticut,25,https://marinasatlas.com/connecticut/norwalk/,https://marinasatlas.com/stats/
+141,Tacoma,WA,Washington,25,https://marinasatlas.com/washington/tacoma/,https://marinasatlas.com/stats/
+142,Boynton Beach,FL,Florida,24,https://marinasatlas.com/florida/boynton-beach/,https://marinasatlas.com/stats/
+143,Buford,GA,Georgia,24,https://marinasatlas.com/georgia/buford/,https://marinasatlas.com/stats/
+144,Carolina Beach,NC,North Carolina,24,https://marinasatlas.com/north-carolina/carolina-beach/,https://marinasatlas.com/stats/
+145,Dania Beach,FL,Florida,24,https://marinasatlas.com/florida/dania-beach/,https://marinasatlas.com/stats/
+146,Delray Beach,FL,Florida,24,https://marinasatlas.com/florida/delray-beach/,https://marinasatlas.com/stats/
+147,Gloucester,MA,Massachusetts,24,https://marinasatlas.com/massachusetts/gloucester/,https://marinasatlas.com/stats/
+148,Homer,AK,Alaska,24,https://marinasatlas.com/alaska/homer/,https://marinasatlas.com/stats/
+149,Jacksonville Beach,FL,Florida,24,https://marinasatlas.com/florida/jacksonville-beach/,https://marinasatlas.com/stats/
+150,Jersey City,NJ,New Jersey,24,https://marinasatlas.com/new-jersey/jersey-city/,https://marinasatlas.com/stats/
+151,Lewes,DE,Delaware,24,https://marinasatlas.com/delaware/lewes/,https://marinasatlas.com/stats/
+152,Melbourne,FL,Florida,24,https://marinasatlas.com/florida/melbourne/,https://marinasatlas.com/stats/
+153,Nantucket,MA,Massachusetts,24,https://marinasatlas.com/massachusetts/nantucket/,https://marinasatlas.com/stats/
+154,Page,AZ,Arizona,24,https://marinasatlas.com/arizona/page/,https://marinasatlas.com/stats/
+155,Sag Harbor,NY,New York,24,https://marinasatlas.com/new-york/sag-harbor/,https://marinasatlas.com/stats/
+156,Biloxi,MS,Mississippi,23,https://marinasatlas.com/mississippi/biloxi/,https://marinasatlas.com/stats/
+157,Coeur D'Alene,ID,Idaho,23,https://marinasatlas.com/idaho/coeur-d-alene/,https://marinasatlas.com/stats/
+158,Goodland,FL,Florida,23,https://marinasatlas.com/florida/goodland/,https://marinasatlas.com/stats/
+159,Gulf Shores,AL,Alabama,23,https://marinasatlas.com/alabama/gulf-shores/,https://marinasatlas.com/stats/
+160,Little River,SC,South Carolina,23,https://marinasatlas.com/south-carolina/little-river/,https://marinasatlas.com/stats/
+161,Madison,WI,Wisconsin,23,https://marinasatlas.com/wisconsin/madison/,https://marinasatlas.com/stats/
+162,Muskegon,MI,Michigan,23,https://marinasatlas.com/michigan/muskegon/,https://marinasatlas.com/stats/
+163,Pittsburgh,PA,Pennsylvania,23,https://marinasatlas.com/pennsylvania/pittsburgh/,https://marinasatlas.com/stats/
+164,Sebastian,FL,Florida,23,https://marinasatlas.com/florida/sebastian/,https://marinasatlas.com/stats/
+165,Bullhead City,AZ,Arizona,22,https://marinasatlas.com/arizona/bullhead-city/,https://marinasatlas.com/stats/
+166,Encinitas,CA,California,22,https://marinasatlas.com/california/encinitas/,https://marinasatlas.com/stats/
+167,Lake George,NY,New York,22,https://marinasatlas.com/new-york/lake-george/,https://marinasatlas.com/stats/
+168,Lewisville,TX,Texas,22,https://marinasatlas.com/texas/lewisville/,https://marinasatlas.com/stats/
+169,Monterey,CA,California,22,https://marinasatlas.com/california/monterey/,https://marinasatlas.com/stats/
+170,Nags Head,NC,North Carolina,22,https://marinasatlas.com/north-carolina/nags-head/,https://marinasatlas.com/stats/
+171,New Bern,NC,North Carolina,22,https://marinasatlas.com/north-carolina/new-bern/,https://marinasatlas.com/stats/
+172,San Antonio,TX,Texas,22,https://marinasatlas.com/texas/san-antonio/,https://marinasatlas.com/stats/
+173,San Pedro,CA,California,22,https://marinasatlas.com/california/san-pedro/,https://marinasatlas.com/stats/
+174,Stockton,CA,California,22,https://marinasatlas.com/california/stockton/,https://marinasatlas.com/stats/
+175,Surf City,NC,North Carolina,22,https://marinasatlas.com/north-carolina/surf-city/,https://marinasatlas.com/stats/
+176,Wailuku,HI,Hawaii,22,https://marinasatlas.com/hawaii/wailuku/,https://marinasatlas.com/stats/
+177,Deerfield Beach,FL,Florida,21,https://marinasatlas.com/florida/deerfield-beach/,https://marinasatlas.com/stats/
+178,Dunedin,FL,Florida,21,https://marinasatlas.com/florida/dunedin/,https://marinasatlas.com/stats/
+179,Essex,MD,Maryland,21,https://marinasatlas.com/maryland/essex/,https://marinasatlas.com/stats/
+180,Friday Harbor,WA,Washington,21,https://marinasatlas.com/washington/friday-harbor/,https://marinasatlas.com/stats/
+181,Gulfport,FL,Florida,21,https://marinasatlas.com/florida/gulfport/,https://marinasatlas.com/stats/
+182,Mystic,CT,Connecticut,21,https://marinasatlas.com/connecticut/mystic/,https://marinasatlas.com/stats/
+183,Oakland,CA,California,21,https://marinasatlas.com/california/oakland/,https://marinasatlas.com/stats/
+184,Santa Monica,CA,California,21,https://marinasatlas.com/california/santa-monica/,https://marinasatlas.com/stats/
+185,Seabrook,TX,Texas,21,https://marinasatlas.com/texas/seabrook/,https://marinasatlas.com/stats/
+186,Seward,AK,Alaska,21,https://marinasatlas.com/alaska/seward/,https://marinasatlas.com/stats/
+187,Summerland Key,FL,Florida,21,https://marinasatlas.com/florida/summerland-key/,https://marinasatlas.com/stats/
+188,Venice,FL,Florida,21,https://marinasatlas.com/florida/venice/,https://marinasatlas.com/stats/
+189,Willis,TX,Texas,21,https://marinasatlas.com/texas/willis/,https://marinasatlas.com/stats/
+190,Boca Raton,FL,Florida,20,https://marinasatlas.com/florida/boca-raton/,https://marinasatlas.com/stats/
+191,Branson,MO,Missouri,20,https://marinasatlas.com/missouri/branson/,https://marinasatlas.com/stats/
+192,Carlsbad,CA,California,20,https://marinasatlas.com/california/carlsbad/,https://marinasatlas.com/stats/
+193,Las Vegas,NV,Nevada,20,https://marinasatlas.com/nevada/las-vegas/,https://marinasatlas.com/stats/
+194,Mesa,AZ,Arizona,20,https://marinasatlas.com/arizona/mesa/,https://marinasatlas.com/stats/
+195,Peoria,AZ,Arizona,20,https://marinasatlas.com/arizona/peoria/,https://marinasatlas.com/stats/
+196,Rochester,NY,New York,20,https://marinasatlas.com/new-york/rochester/,https://marinasatlas.com/stats/
+197,Rock Hall,MD,Maryland,20,https://marinasatlas.com/maryland/rock-hall/,https://marinasatlas.com/stats/
+198,Rockland,ME,Maine,20,https://marinasatlas.com/maine/rockland/,https://marinasatlas.com/stats/
+199,Bal Harbour,FL,Florida,19,https://marinasatlas.com/florida/bal-harbour/,https://marinasatlas.com/stats/
+200,Boothbay Harbor,ME,Maine,19,https://marinasatlas.com/maine/boothbay-harbor/,https://marinasatlas.com/stats/
+201,Bradenton Beach,FL,Florida,19,https://marinasatlas.com/florida/bradenton-beach/,https://marinasatlas.com/stats/
+202,Brick Township,NJ,New Jersey,19,https://marinasatlas.com/new-jersey/brick-township/,https://marinasatlas.com/stats/
+203,Canyon Lake,TX,Texas,19,https://marinasatlas.com/texas/canyon-lake/,https://marinasatlas.com/stats/
+204,Chincoteague,VA,Virginia,19,https://marinasatlas.com/virginia/chincoteague/,https://marinasatlas.com/stats/
+205,East Hampton,NY,New York,19,https://marinasatlas.com/new-york/east-hampton/,https://marinasatlas.com/stats/
+206,Folly Beach,SC,South Carolina,19,https://marinasatlas.com/south-carolina/folly-beach/,https://marinasatlas.com/stats/
+207,Kemah,TX,Texas,19,https://marinasatlas.com/texas/kemah/,https://marinasatlas.com/stats/
+208,Key Biscayne,FL,Florida,19,https://marinasatlas.com/florida/key-biscayne/,https://marinasatlas.com/stats/
+209,Kissimmee,FL,Florida,19,https://marinasatlas.com/florida/kissimmee/,https://marinasatlas.com/stats/
+210,League City,TX,Texas,19,https://marinasatlas.com/texas/league-city/,https://marinasatlas.com/stats/
+211,Moneta,VA,Virginia,19,https://marinasatlas.com/virginia/moneta/,https://marinasatlas.com/stats/
+212,Oklahoma City,OK,Oklahoma,19,https://marinasatlas.com/oklahoma/oklahoma-city/,https://marinasatlas.com/stats/
+213,Philadelphia,PA,Pennsylvania,19,https://marinasatlas.com/pennsylvania/philadelphia/,https://marinasatlas.com/stats/
+214,Toledo,OH,Ohio,19,https://marinasatlas.com/ohio/toledo/,https://marinasatlas.com/stats/
+215,Aventura,FL,Florida,18,https://marinasatlas.com/florida/aventura/,https://marinasatlas.com/stats/
+216,Guntersville,AL,Alabama,18,https://marinasatlas.com/alabama/guntersville/,https://marinasatlas.com/stats/
+217,Hampton,VA,Virginia,18,https://marinasatlas.com/virginia/hampton/,https://marinasatlas.com/stats/
+218,Kapaa,HI,Hawaii,18,https://marinasatlas.com/hawaii/kapaa/,https://marinasatlas.com/stats/
+219,Lorain,OH,Ohio,18,https://marinasatlas.com/ohio/lorain/,https://marinasatlas.com/stats/
+220,Palm Harbor,FL,Florida,18,https://marinasatlas.com/florida/palm-harbor/,https://marinasatlas.com/stats/
+221,Ponce Inlet,FL,Florida,18,https://marinasatlas.com/florida/ponce-inlet/,https://marinasatlas.com/stats/
+222,Santa Rosa Beach,FL,Florida,18,https://marinasatlas.com/florida/santa-rosa-beach/,https://marinasatlas.com/stats/
+223,Tavernier,FL,Florida,18,https://marinasatlas.com/florida/tavernier/,https://marinasatlas.com/stats/
+224,Toms River,NJ,New Jersey,18,https://marinasatlas.com/new-jersey/toms-river/,https://marinasatlas.com/stats/
+225,Treasure Island,FL,Florida,18,https://marinasatlas.com/florida/treasure-island/,https://marinasatlas.com/stats/
+226,Anchorage,AK,Alaska,17,https://marinasatlas.com/alaska/anchorage/,https://marinasatlas.com/stats/
+227,Deltaville,VA,Virginia,17,https://marinasatlas.com/virginia/deltaville/,https://marinasatlas.com/stats/
+228,Erie,PA,Pennsylvania,17,https://marinasatlas.com/pennsylvania/erie/,https://marinasatlas.com/stats/
+229,Georgetown,SC,South Carolina,17,https://marinasatlas.com/south-carolina/georgetown/,https://marinasatlas.com/stats/
+230,Grand Haven,MI,Michigan,17,https://marinasatlas.com/michigan/grand-haven/,https://marinasatlas.com/stats/
+231,Holland,MI,Michigan,17,https://marinasatlas.com/michigan/holland/,https://marinasatlas.com/stats/
+232,Homestead,FL,Florida,17,https://marinasatlas.com/florida/homestead/,https://marinasatlas.com/stats/
+233,Houma,LA,Louisiana,17,https://marinasatlas.com/louisiana/houma/,https://marinasatlas.com/stats/
+234,Mobile,AL,Alabama,17,https://marinasatlas.com/alabama/mobile/,https://marinasatlas.com/stats/
+235,Murrells Inlet,SC,South Carolina,17,https://marinasatlas.com/south-carolina/murrells-inlet/,https://marinasatlas.com/stats/
+236,New Braunfels,TX,Texas,17,https://marinasatlas.com/texas/new-braunfels/,https://marinasatlas.com/stats/
+237,Nokomis,FL,Florida,17,https://marinasatlas.com/florida/nokomis/,https://marinasatlas.com/stats/
+238,Spring Hill,FL,Florida,17,https://marinasatlas.com/florida/spring-hill/,https://marinasatlas.com/stats/
+239,Tybee Island,GA,Georgia,17,https://marinasatlas.com/georgia/tybee-island/,https://marinasatlas.com/stats/
+240,Vermilion,OH,Ohio,17,https://marinasatlas.com/ohio/vermilion/,https://marinasatlas.com/stats/
+241,Alexandria,VA,Virginia,16,https://marinasatlas.com/virginia/alexandria/,https://marinasatlas.com/stats/
+242,Aransas Pass,TX,Texas,16,https://marinasatlas.com/texas/aransas-pass/,https://marinasatlas.com/stats/
+243,Atlantic Beach,NC,North Carolina,16,https://marinasatlas.com/north-carolina/atlantic-beach/,https://marinasatlas.com/stats/
+244,Beach Haven,NJ,New Jersey,16,https://marinasatlas.com/new-jersey/beach-haven/,https://marinasatlas.com/stats/
+245,Bokeelia,FL,Florida,16,https://marinasatlas.com/florida/bokeelia/,https://marinasatlas.com/stats/
+246,Broken Bow,OK,Oklahoma,16,https://marinasatlas.com/oklahoma/broken-bow/,https://marinasatlas.com/stats/
+247,Chattanooga,TN,Tennessee,16,https://marinasatlas.com/tennessee/chattanooga/,https://marinasatlas.com/stats/
+248,Chelan,WA,Washington,16,https://marinasatlas.com/washington/chelan/,https://marinasatlas.com/stats/
+249,Clayton,NY,New York,16,https://marinasatlas.com/new-york/clayton/,https://marinasatlas.com/stats/
+250,Gig Harbor,WA,Washington,16,https://marinasatlas.com/washington/gig-harbor/,https://marinasatlas.com/stats/

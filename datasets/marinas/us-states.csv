@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+FL,Florida,5562,23372215,23.8,69.5,19.6,https://marinasatlas.com/stats/
+CA,California,2494,39431263,6.32,69.7,21.3,https://marinasatlas.com/stats/
+NY,New York,1560,19867248,7.85,70.1,21.0,https://marinasatlas.com/stats/
+TX,Texas,1387,31290831,4.43,70.2,20.0,https://marinasatlas.com/stats/
+MI,Michigan,981,10140459,9.67,72.0,20.8,https://marinasatlas.com/stats/
+NC,North Carolina,911,11046024,8.25,69.0,20.3,https://marinasatlas.com/stats/
+NJ,New Jersey,781,9500851,8.22,69.3,19.1,https://marinasatlas.com/stats/
+HI,Hawaii,757,1446146,52.35,73.2,23.4,https://marinasatlas.com/stats/
+WA,Washington,713,7958180,8.96,74.2,19.6,https://marinasatlas.com/stats/
+MD,Maryland,685,6263220,10.94,72.0,22.9,https://marinasatlas.com/stats/
+MA,Massachusetts,657,7136171,9.21,73.7,19.6,https://marinasatlas.com/stats/
+SC,South Carolina,653,5478831,11.92,70.3,18.8,https://marinasatlas.com/stats/
+VA,Virginia,559,8811195,6.34,69.6,21.6,https://marinasatlas.com/stats/
+WI,Wisconsin,550,5960975,9.23,78.7,19.6,https://marinasatlas.com/stats/
+OH,Ohio,547,11883304,4.6,69.7,18.8,https://marinasatlas.com/stats/
+TN,Tennessee,464,7227750,6.42,73.5,22.6,https://marinasatlas.com/stats/
+IL,Illinois,426,12710158,3.35,73.2,23.9,https://marinasatlas.com/stats/
+ME,Maine,414,1405012,29.47,75.8,21.0,https://marinasatlas.com/stats/
+GA,Georgia,405,11180878,3.62,72.3,22.2,https://marinasatlas.com/stats/
+AL,Alabama,382,5157699,7.41,70.2,17.3,https://marinasatlas.com/stats/
+LA,Louisiana,368,4597740,8.0,56.8,13.3,https://marinasatlas.com/stats/
+CT,Connecticut,347,3675069,9.44,76.4,20.7,https://marinasatlas.com/stats/
+MO,Missouri,346,6245466,5.54,69.1,23.4,https://marinasatlas.com/stats/
+MN,Minnesota,335,5793151,5.78,75.8,15.8,https://marinasatlas.com/stats/
+PA,Pennsylvania,332,13078751,2.54,69.0,16.9,https://marinasatlas.com/stats/
+OR,Oregon,325,4272371,7.61,75.4,19.1,https://marinasatlas.com/stats/
+AZ,Arizona,257,7582384,3.39,75.5,23.0,https://marinasatlas.com/stats/
+RI,Rhode Island,252,1112308,22.66,70.6,27.8,https://marinasatlas.com/stats/
+AK,Alaska,246,740133,33.24,76.0,13.0,https://marinasatlas.com/stats/
+CO,Colorado,225,5957493,3.78,79.6,22.7,https://marinasatlas.com/stats/
+KY,Kentucky,224,4588372,4.88,63.4,23.2,https://marinasatlas.com/stats/
+OK,Oklahoma,213,4095393,5.2,70.0,24.9,https://marinasatlas.com/stats/
+IN,Indiana,208,6924275,3.0,69.7,21.6,https://marinasatlas.com/stats/
+AR,Arkansas,192,3088354,6.22,66.1,24.5,https://marinasatlas.com/stats/
+ID,Idaho,180,2001619,8.99,84.4,20.0,https://marinasatlas.com/stats/
+UT,Utah,150,3503613,4.28,70.7,16.0,https://marinasatlas.com/stats/
+MS,Mississippi,145,2943045,4.93,65.5,19.3,https://marinasatlas.com/stats/
+NH,New Hampshire,134,1409032,9.51,79.1,28.4,https://marinasatlas.com/stats/
+MT,Montana,118,1137233,10.38,68.6,12.7,https://marinasatlas.com/stats/
+IA,Iowa,113,3241488,3.49,60.2,11.5,https://marinasatlas.com/stats/
+DE,Delaware,98,1051917,9.32,67.3,14.3,https://marinasatlas.com/stats/
+NV,Nevada,98,3267467,3.0,75.5,20.4,https://marinasatlas.com/stats/
+VT,Vermont,66,648493,10.18,75.8,27.3,https://marinasatlas.com/stats/
+WV,West Virginia,66,1769979,3.73,62.1,13.6,https://marinasatlas.com/stats/
+DC,District of Columbia,51,702250,7.26,72.5,37.3,https://marinasatlas.com/stats/
+KS,Kansas,48,2970606,1.62,72.9,22.9,https://marinasatlas.com/stats/
+WY,Wyoming,48,587618,8.17,83.3,20.8,https://marinasatlas.com/stats/
+NE,Nebraska,43,2005465,2.14,65.1,20.9,https://marinasatlas.com/stats/
+NM,New Mexico,39,2130256,1.83,76.9,20.5,https://marinasatlas.com/stats/
+SD,South Dakota,27,924669,2.92,77.8,37.0,https://marinasatlas.com/stats/
+ND,North Dakota,15,796568,1.88,60.0,6.7,https://marinasatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1407,39431263,3.57,66.3,22.5,https://cocktailbaratlas.com/stats/
+NY,New York,1209,19867248,6.09,70.4,24.8,https://cocktailbaratlas.com/stats/
+TX,Texas,1126,31290831,3.6,61.5,19.4,https://cocktailbaratlas.com/stats/
+FL,Florida,963,23372215,4.12,62.8,20.7,https://cocktailbaratlas.com/stats/
+IL,Illinois,484,12710158,3.81,72.1,24.4,https://cocktailbaratlas.com/stats/
+NC,North Carolina,382,11046024,3.46,64.9,23.0,https://cocktailbaratlas.com/stats/
+LA,Louisiana,376,4597740,8.18,55.9,14.1,https://cocktailbaratlas.com/stats/
+OH,Ohio,346,11883304,2.91,59.5,20.2,https://cocktailbaratlas.com/stats/
+CO,Colorado,299,5957493,5.02,77.3,27.1,https://cocktailbaratlas.com/stats/
+WA,Washington,297,7958180,3.73,75.8,24.9,https://cocktailbaratlas.com/stats/
+GA,Georgia,295,11180878,2.64,64.4,20.7,https://cocktailbaratlas.com/stats/
+WI,Wisconsin,286,5960975,4.8,56.3,17.8,https://cocktailbaratlas.com/stats/
+PA,Pennsylvania,284,13078751,2.17,63.4,20.1,https://cocktailbaratlas.com/stats/
+MI,Michigan,282,10140459,2.78,64.9,22.0,https://cocktailbaratlas.com/stats/
+MO,Missouri,250,6245466,4.0,69.6,20.0,https://cocktailbaratlas.com/stats/
+NV,Nevada,237,3267467,7.25,72.6,16.0,https://cocktailbaratlas.com/stats/
+OR,Oregon,229,4272371,5.36,71.6,23.6,https://cocktailbaratlas.com/stats/
+AZ,Arizona,222,7582384,2.93,71.2,22.5,https://cocktailbaratlas.com/stats/
+TN,Tennessee,189,7227750,2.61,77.2,29.6,https://cocktailbaratlas.com/stats/
+NJ,New Jersey,187,9500851,1.97,57.8,15.5,https://cocktailbaratlas.com/stats/
+MA,Massachusetts,186,7136171,2.61,71.0,28.0,https://cocktailbaratlas.com/stats/
+SC,South Carolina,150,5478831,2.74,56.7,18.7,https://cocktailbaratlas.com/stats/
+VA,Virginia,149,8811195,1.69,67.1,26.8,https://cocktailbaratlas.com/stats/
+IN,Indiana,144,6924275,2.08,63.9,19.4,https://cocktailbaratlas.com/stats/
+KY,Kentucky,140,4588372,3.05,67.9,17.9,https://cocktailbaratlas.com/stats/
+AL,Alabama,135,5157699,2.62,62.2,21.5,https://cocktailbaratlas.com/stats/
+MD,Maryland,127,6263220,2.03,58.3,21.3,https://cocktailbaratlas.com/stats/
+MN,Minnesota,125,5793151,2.16,72.8,31.2,https://cocktailbaratlas.com/stats/
+DC,District of Columbia,121,702250,17.23,81.0,23.1,https://cocktailbaratlas.com/stats/
+IA,Iowa,114,3241488,3.52,55.3,25.4,https://cocktailbaratlas.com/stats/
+NE,Nebraska,114,2005465,5.68,64.0,13.2,https://cocktailbaratlas.com/stats/
+OK,Oklahoma,100,4095393,2.44,60.0,18.0,https://cocktailbaratlas.com/stats/
+CT,Connecticut,83,3675069,2.26,63.9,24.1,https://cocktailbaratlas.com/stats/
+HI,Hawaii,78,1446146,5.39,64.1,21.8,https://cocktailbaratlas.com/stats/
+KS,Kansas,66,2970606,2.22,65.2,24.2,https://cocktailbaratlas.com/stats/
+ID,Idaho,64,2001619,3.2,71.9,25.0,https://cocktailbaratlas.com/stats/
+MS,Mississippi,61,2943045,2.07,59.0,16.4,https://cocktailbaratlas.com/stats/
+ME,Maine,59,1405012,4.2,69.5,23.7,https://cocktailbaratlas.com/stats/
+UT,Utah,56,3503613,1.6,80.4,35.7,https://cocktailbaratlas.com/stats/
+AR,Arkansas,53,3088354,1.72,58.5,28.3,https://cocktailbaratlas.com/stats/
+RI,Rhode Island,43,1112308,3.87,74.4,34.9,https://cocktailbaratlas.com/stats/
+NM,New Mexico,35,2130256,1.64,74.3,20.0,https://cocktailbaratlas.com/stats/
+MT,Montana,32,1137233,2.81,46.9,9.4,https://cocktailbaratlas.com/stats/
+SD,South Dakota,29,924669,3.14,62.1,20.7,https://cocktailbaratlas.com/stats/
+WV,West Virginia,28,1769979,1.58,42.9,3.6,https://cocktailbaratlas.com/stats/
+ND,North Dakota,26,796568,3.26,50.0,11.5,https://cocktailbaratlas.com/stats/
+NH,New Hampshire,25,1409032,1.77,60.0,16.0,https://cocktailbaratlas.com/stats/
+VT,Vermont,22,648493,3.39,72.7,27.3,https://cocktailbaratlas.com/stats/
+WY,Wyoming,21,587618,3.57,66.7,19.0,https://cocktailbaratlas.com/stats/
+DE,Delaware,18,1051917,1.71,61.1,22.2,https://cocktailbaratlas.com/stats/
+AK,Alaska,15,740133,2.03,53.3,13.3,https://cocktailbaratlas.com/stats/

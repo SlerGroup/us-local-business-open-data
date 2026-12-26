@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,41,https://buffetatlas.com/texas/houston/,https://buffetatlas.com/stats/
+2,Las Vegas,NV,Nevada,21,https://buffetatlas.com/nevada/las-vegas/,https://buffetatlas.com/stats/
+3,Orlando,FL,Florida,21,https://buffetatlas.com/florida/orlando/,https://buffetatlas.com/stats/
+4,San Antonio,TX,Texas,16,https://buffetatlas.com/texas/san-antonio/,https://buffetatlas.com/stats/
+5,Indianapolis,IN,Indiana,12,https://buffetatlas.com/indiana/indianapolis/,https://buffetatlas.com/stats/
+6,Jacksonville,FL,Florida,12,https://buffetatlas.com/florida/jacksonville/,https://buffetatlas.com/stats/
+7,Los Angeles,CA,California,12,https://buffetatlas.com/california/los-angeles/,https://buffetatlas.com/stats/
+8,El Paso,TX,Texas,11,https://buffetatlas.com/texas/el-paso/,https://buffetatlas.com/stats/
+9,Phoenix,AZ,Arizona,11,https://buffetatlas.com/arizona/phoenix/,https://buffetatlas.com/stats/
+10,Columbus,OH,Ohio,10,https://buffetatlas.com/ohio/columbus/,https://buffetatlas.com/stats/
+11,New York,NY,New York,10,https://buffetatlas.com/new-york/new-york/,https://buffetatlas.com/stats/
+12,Omaha,NE,Nebraska,10,https://buffetatlas.com/nebraska/omaha/,https://buffetatlas.com/stats/
+13,Fort Worth,TX,Texas,9,https://buffetatlas.com/texas/fort-worth/,https://buffetatlas.com/stats/
+14,Humble,TX,Texas,9,https://buffetatlas.com/texas/humble/,https://buffetatlas.com/stats/
+15,San Diego,CA,California,9,https://buffetatlas.com/california/san-diego/,https://buffetatlas.com/stats/
+16,Tallahassee,FL,Florida,9,https://buffetatlas.com/florida/tallahassee/,https://buffetatlas.com/stats/
+17,Tucson,AZ,Arizona,9,https://buffetatlas.com/arizona/tucson/,https://buffetatlas.com/stats/
+18,Cincinnati,OH,Ohio,8,https://buffetatlas.com/ohio/cincinnati/,https://buffetatlas.com/stats/
+19,Colorado Springs,CO,Colorado,8,https://buffetatlas.com/colorado/colorado-springs/,https://buffetatlas.com/stats/
+20,Corpus Christi,TX,Texas,8,https://buffetatlas.com/texas/corpus-christi/,https://buffetatlas.com/stats/
+21,Louisville,KY,Kentucky,8,https://buffetatlas.com/kentucky/louisville/,https://buffetatlas.com/stats/
+22,Wichita,KS,Kansas,8,https://buffetatlas.com/kansas/wichita/,https://buffetatlas.com/stats/
+23,Austin,TX,Texas,7,https://buffetatlas.com/texas/austin/,https://buffetatlas.com/stats/
+24,Chicago,IL,Illinois,7,https://buffetatlas.com/illinois/chicago/,https://buffetatlas.com/stats/
+25,Columbia,SC,South Carolina,7,https://buffetatlas.com/south-carolina/columbia/,https://buffetatlas.com/stats/
+26,Dallas,TX,Texas,7,https://buffetatlas.com/texas/dallas/,https://buffetatlas.com/stats/
+27,Greenville,SC,South Carolina,7,https://buffetatlas.com/south-carolina/greenville/,https://buffetatlas.com/stats/
+28,Kansas City,MO,Missouri,7,https://buffetatlas.com/missouri/kansas-city/,https://buffetatlas.com/stats/
+29,Marietta,GA,Georgia,7,https://buffetatlas.com/georgia/marietta/,https://buffetatlas.com/stats/
+30,Oklahoma City,OK,Oklahoma,7,https://buffetatlas.com/oklahoma/oklahoma-city/,https://buffetatlas.com/stats/
+31,Raleigh,NC,North Carolina,7,https://buffetatlas.com/north-carolina/raleigh/,https://buffetatlas.com/stats/
+32,Springfield,MO,Missouri,7,https://buffetatlas.com/missouri/springfield/,https://buffetatlas.com/stats/
+33,Tulsa,OK,Oklahoma,7,https://buffetatlas.com/oklahoma/tulsa/,https://buffetatlas.com/stats/
+34,Baton Rouge,LA,Louisiana,6,https://buffetatlas.com/louisiana/baton-rouge/,https://buffetatlas.com/stats/
+35,Brownsville,TX,Texas,6,https://buffetatlas.com/texas/brownsville/,https://buffetatlas.com/stats/
+36,Charlotte,NC,North Carolina,6,https://buffetatlas.com/north-carolina/charlotte/,https://buffetatlas.com/stats/
+37,Chattanooga,TN,Tennessee,6,https://buffetatlas.com/tennessee/chattanooga/,https://buffetatlas.com/stats/
+38,Dayton,OH,Ohio,6,https://buffetatlas.com/ohio/dayton/,https://buffetatlas.com/stats/
+39,Duluth,GA,Georgia,6,https://buffetatlas.com/georgia/duluth/,https://buffetatlas.com/stats/
+40,Durham,NC,North Carolina,6,https://buffetatlas.com/north-carolina/durham/,https://buffetatlas.com/stats/
+41,Knoxville,TN,Tennessee,6,https://buffetatlas.com/tennessee/knoxville/,https://buffetatlas.com/stats/
+42,Lincoln,NE,Nebraska,6,https://buffetatlas.com/nebraska/lincoln/,https://buffetatlas.com/stats/
+43,Mesa,AZ,Arizona,6,https://buffetatlas.com/arizona/mesa/,https://buffetatlas.com/stats/
+44,Panama City,FL,Florida,6,https://buffetatlas.com/florida/panama-city/,https://buffetatlas.com/stats/
+45,Philadelphia,PA,Pennsylvania,6,https://buffetatlas.com/pennsylvania/philadelphia/,https://buffetatlas.com/stats/
+46,Plano,TX,Texas,6,https://buffetatlas.com/texas/plano/,https://buffetatlas.com/stats/
+47,Rochester,NY,New York,6,https://buffetatlas.com/new-york/rochester/,https://buffetatlas.com/stats/
+48,Syracuse,NY,New York,6,https://buffetatlas.com/new-york/syracuse/,https://buffetatlas.com/stats/
+49,Virginia Beach,VA,Virginia,6,https://buffetatlas.com/virginia/virginia-beach/,https://buffetatlas.com/stats/
+50,Appleton,WI,Wisconsin,5,https://buffetatlas.com/wisconsin/appleton/,https://buffetatlas.com/stats/
+51,Billings,MT,Montana,5,https://buffetatlas.com/montana/billings/,https://buffetatlas.com/stats/
+52,Bronx,NY,New York,5,https://buffetatlas.com/new-york/bronx/,https://buffetatlas.com/stats/
+53,Chesapeake,VA,Virginia,5,https://buffetatlas.com/virginia/chesapeake/,https://buffetatlas.com/stats/
+54,Cleveland,OH,Ohio,5,https://buffetatlas.com/ohio/cleveland/,https://buffetatlas.com/stats/
+55,Columbus,GA,Georgia,5,https://buffetatlas.com/georgia/columbus/,https://buffetatlas.com/stats/
+56,Douglasville,GA,Georgia,5,https://buffetatlas.com/georgia/douglasville/,https://buffetatlas.com/stats/
+57,Fort Wayne,IN,Indiana,5,https://buffetatlas.com/indiana/fort-wayne/,https://buffetatlas.com/stats/
+58,Huntsville,AL,Alabama,5,https://buffetatlas.com/alabama/huntsville/,https://buffetatlas.com/stats/
+59,Kissimmee,FL,Florida,5,https://buffetatlas.com/florida/kissimmee/,https://buffetatlas.com/stats/
+60,Lake Charles,LA,Louisiana,5,https://buffetatlas.com/louisiana/lake-charles/,https://buffetatlas.com/stats/
+61,Lawrenceville,GA,Georgia,5,https://buffetatlas.com/georgia/lawrenceville/,https://buffetatlas.com/stats/
+62,McAllen,TX,Texas,5,https://buffetatlas.com/texas/mcallen/,https://buffetatlas.com/stats/
+63,Minneapolis,MN,Minnesota,5,https://buffetatlas.com/minnesota/minneapolis/,https://buffetatlas.com/stats/
+64,Modesto,CA,California,5,https://buffetatlas.com/california/modesto/,https://buffetatlas.com/stats/
+65,Montgomery,AL,Alabama,5,https://buffetatlas.com/alabama/montgomery/,https://buffetatlas.com/stats/
+66,Newport News,VA,Virginia,5,https://buffetatlas.com/virginia/newport-news/,https://buffetatlas.com/stats/
+67,Pasadena,TX,Texas,5,https://buffetatlas.com/texas/pasadena/,https://buffetatlas.com/stats/
+68,Pensacola,FL,Florida,5,https://buffetatlas.com/florida/pensacola/,https://buffetatlas.com/stats/
+69,Sacramento,CA,California,5,https://buffetatlas.com/california/sacramento/,https://buffetatlas.com/stats/
+70,Shreveport,LA,Louisiana,5,https://buffetatlas.com/louisiana/shreveport/,https://buffetatlas.com/stats/
+71,Tampa,FL,Florida,5,https://buffetatlas.com/florida/tampa/,https://buffetatlas.com/stats/
+72,Valdosta,GA,Georgia,5,https://buffetatlas.com/georgia/valdosta/,https://buffetatlas.com/stats/
+73,Wilmington,DE,Delaware,5,https://buffetatlas.com/delaware/wilmington/,https://buffetatlas.com/stats/
+74,Winston-Salem,NC,North Carolina,5,https://buffetatlas.com/north-carolina/winston-salem/,https://buffetatlas.com/stats/
+75,Yuma,AZ,Arizona,5,https://buffetatlas.com/arizona/yuma/,https://buffetatlas.com/stats/
+76,Albuquerque,NM,New Mexico,4,https://buffetatlas.com/new-mexico/albuquerque/,https://buffetatlas.com/stats/
+77,Aurora,CO,Colorado,4,https://buffetatlas.com/colorado/aurora/,https://buffetatlas.com/stats/
+78,Baytown,TX,Texas,4,https://buffetatlas.com/texas/baytown/,https://buffetatlas.com/stats/
+79,Bradenton,FL,Florida,4,https://buffetatlas.com/florida/bradenton/,https://buffetatlas.com/stats/
+80,Branson,MO,Missouri,4,https://buffetatlas.com/missouri/branson/,https://buffetatlas.com/stats/
+81,Brunswick,GA,Georgia,4,https://buffetatlas.com/georgia/brunswick/,https://buffetatlas.com/stats/
+82,Cedar Rapids,IA,Iowa,4,https://buffetatlas.com/iowa/cedar-rapids/,https://buffetatlas.com/stats/
+83,Cicero,IL,Illinois,4,https://buffetatlas.com/illinois/cicero/,https://buffetatlas.com/stats/
+84,City of Industry,CA,California,4,https://buffetatlas.com/california/city-of-industry/,https://buffetatlas.com/stats/
+85,Clarksville,TN,Tennessee,4,https://buffetatlas.com/tennessee/clarksville/,https://buffetatlas.com/stats/
+86,Clearwater,FL,Florida,4,https://buffetatlas.com/florida/clearwater/,https://buffetatlas.com/stats/
+87,Council Bluffs,IA,Iowa,4,https://buffetatlas.com/iowa/council-bluffs/,https://buffetatlas.com/stats/
+88,Davenport,IA,Iowa,4,https://buffetatlas.com/iowa/davenport/,https://buffetatlas.com/stats/
+89,Dubuque,IA,Iowa,4,https://buffetatlas.com/iowa/dubuque/,https://buffetatlas.com/stats/
+90,Duncanville,TX,Texas,4,https://buffetatlas.com/texas/duncanville/,https://buffetatlas.com/stats/
+91,Evansville,IN,Indiana,4,https://buffetatlas.com/indiana/evansville/,https://buffetatlas.com/stats/
+92,Fargo,ND,North Dakota,4,https://buffetatlas.com/north-dakota/fargo/,https://buffetatlas.com/stats/
+93,Fayetteville,NC,North Carolina,4,https://buffetatlas.com/north-carolina/fayetteville/,https://buffetatlas.com/stats/
+94,Florence,AL,Alabama,4,https://buffetatlas.com/alabama/florence/,https://buffetatlas.com/stats/
+95,Fort Myers,FL,Florida,4,https://buffetatlas.com/florida/fort-myers/,https://buffetatlas.com/stats/
+96,Fresno,CA,California,4,https://buffetatlas.com/california/fresno/,https://buffetatlas.com/stats/
+97,Garland,TX,Texas,4,https://buffetatlas.com/texas/garland/,https://buffetatlas.com/stats/
+98,Grand Island,NE,Nebraska,4,https://buffetatlas.com/nebraska/grand-island/,https://buffetatlas.com/stats/
+99,Green Bay,WI,Wisconsin,4,https://buffetatlas.com/wisconsin/green-bay/,https://buffetatlas.com/stats/
+100,Greensboro,NC,North Carolina,4,https://buffetatlas.com/north-carolina/greensboro/,https://buffetatlas.com/stats/
+101,Harrisburg,PA,Pennsylvania,4,https://buffetatlas.com/pennsylvania/harrisburg/,https://buffetatlas.com/stats/
+102,Hattiesburg,MS,Mississippi,4,https://buffetatlas.com/mississippi/hattiesburg/,https://buffetatlas.com/stats/
+103,Henderson,NV,Nevada,4,https://buffetatlas.com/nevada/henderson/,https://buffetatlas.com/stats/
+104,Hickory,NC,North Carolina,4,https://buffetatlas.com/north-carolina/hickory/,https://buffetatlas.com/stats/
+105,Independence,MO,Missouri,4,https://buffetatlas.com/missouri/independence/,https://buffetatlas.com/stats/
+106,Jonesboro,AR,Arkansas,4,https://buffetatlas.com/arkansas/jonesboro/,https://buffetatlas.com/stats/
+107,Killeen,TX,Texas,4,https://buffetatlas.com/texas/killeen/,https://buffetatlas.com/stats/
+108,Kokomo,IN,Indiana,4,https://buffetatlas.com/indiana/kokomo/,https://buffetatlas.com/stats/
+109,La Crosse,WI,Wisconsin,4,https://buffetatlas.com/wisconsin/la-crosse/,https://buffetatlas.com/stats/
+110,Lafayette,LA,Louisiana,4,https://buffetatlas.com/louisiana/lafayette/,https://buffetatlas.com/stats/
+111,Lakeland,FL,Florida,4,https://buffetatlas.com/florida/lakeland/,https://buffetatlas.com/stats/
+112,Lancaster,PA,Pennsylvania,4,https://buffetatlas.com/pennsylvania/lancaster/,https://buffetatlas.com/stats/
+113,Lawton,OK,Oklahoma,4,https://buffetatlas.com/oklahoma/lawton/,https://buffetatlas.com/stats/
+114,Lexington,KY,Kentucky,4,https://buffetatlas.com/kentucky/lexington/,https://buffetatlas.com/stats/
+115,Mesquite,TX,Texas,4,https://buffetatlas.com/texas/mesquite/,https://buffetatlas.com/stats/
+116,Miami,FL,Florida,4,https://buffetatlas.com/florida/miami/,https://buffetatlas.com/stats/
+117,Milwaukee,WI,Wisconsin,4,https://buffetatlas.com/wisconsin/milwaukee/,https://buffetatlas.com/stats/
+118,Mishawaka,IN,Indiana,4,https://buffetatlas.com/indiana/mishawaka/,https://buffetatlas.com/stats/
+119,Mobile,AL,Alabama,4,https://buffetatlas.com/alabama/mobile/,https://buffetatlas.com/stats/
+120,Nashville,TN,Tennessee,4,https://buffetatlas.com/tennessee/nashville/,https://buffetatlas.com/stats/
+121,North Charleston,SC,South Carolina,4,https://buffetatlas.com/south-carolina/north-charleston/,https://buffetatlas.com/stats/
+122,Orem,UT,Utah,4,https://buffetatlas.com/utah/orem/,https://buffetatlas.com/stats/
+123,Pembroke Pines,FL,Florida,4,https://buffetatlas.com/florida/pembroke-pines/,https://buffetatlas.com/stats/
+124,Richmond,VA,Virginia,4,https://buffetatlas.com/virginia/richmond/,https://buffetatlas.com/stats/
+125,Savannah,GA,Georgia,4,https://buffetatlas.com/georgia/savannah/,https://buffetatlas.com/stats/
+126,Sioux Falls,SD,South Dakota,4,https://buffetatlas.com/south-dakota/sioux-falls/,https://buffetatlas.com/stats/
+127,Snellville,GA,Georgia,4,https://buffetatlas.com/georgia/snellville/,https://buffetatlas.com/stats/
+128,Spring,TX,Texas,4,https://buffetatlas.com/texas/spring/,https://buffetatlas.com/stats/
+129,Springfield,IL,Illinois,4,https://buffetatlas.com/illinois/springfield/,https://buffetatlas.com/stats/
+130,Toledo,OH,Ohio,4,https://buffetatlas.com/ohio/toledo/,https://buffetatlas.com/stats/
+131,Tuscaloosa,AL,Alabama,4,https://buffetatlas.com/alabama/tuscaloosa/,https://buffetatlas.com/stats/
+132,Waycross,GA,Georgia,4,https://buffetatlas.com/georgia/waycross/,https://buffetatlas.com/stats/
+133,York,PA,Pennsylvania,4,https://buffetatlas.com/pennsylvania/york/,https://buffetatlas.com/stats/
+134,Alcoa,TN,Tennessee,3,https://buffetatlas.com/tennessee/alcoa/,https://buffetatlas.com/stats/
+135,Alexandria,VA,Virginia,3,https://buffetatlas.com/virginia/alexandria/,https://buffetatlas.com/stats/
+136,Allentown,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/allentown/,https://buffetatlas.com/stats/
+137,Anaheim,CA,California,3,https://buffetatlas.com/california/anaheim/,https://buffetatlas.com/stats/
+138,Anderson,IN,Indiana,3,https://buffetatlas.com/indiana/anderson/,https://buffetatlas.com/stats/
+139,Anderson,SC,South Carolina,3,https://buffetatlas.com/south-carolina/anderson/,https://buffetatlas.com/stats/
+140,Arkansas City,KS,Kansas,3,https://buffetatlas.com/kansas/arkansas-city/,https://buffetatlas.com/stats/
+141,Asheville,NC,North Carolina,3,https://buffetatlas.com/north-carolina/asheville/,https://buffetatlas.com/stats/
+142,Athens,GA,Georgia,3,https://buffetatlas.com/georgia/athens/,https://buffetatlas.com/stats/
+143,Augusta,GA,Georgia,3,https://buffetatlas.com/georgia/augusta/,https://buffetatlas.com/stats/
+144,Aurora,IL,Illinois,3,https://buffetatlas.com/illinois/aurora/,https://buffetatlas.com/stats/
+145,Bakersfield,CA,California,3,https://buffetatlas.com/california/bakersfield/,https://buffetatlas.com/stats/
+146,Bethlehem,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/bethlehem/,https://buffetatlas.com/stats/
+147,Birmingham,AL,Alabama,3,https://buffetatlas.com/alabama/birmingham/,https://buffetatlas.com/stats/
+148,Boise,ID,Idaho,3,https://buffetatlas.com/idaho/boise/,https://buffetatlas.com/stats/
+149,Brick,NJ,New Jersey,3,https://buffetatlas.com/new-jersey/brick/,https://buffetatlas.com/stats/
+150,Cape Girardeau,MO,Missouri,3,https://buffetatlas.com/missouri/cape-girardeau/,https://buffetatlas.com/stats/
+151,Chambersburg,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/chambersburg/,https://buffetatlas.com/stats/
+152,Chula Vista,CA,California,3,https://buffetatlas.com/california/chula-vista/,https://buffetatlas.com/stats/
+153,Citrus Heights,CA,California,3,https://buffetatlas.com/california/citrus-heights/,https://buffetatlas.com/stats/
+154,Colonie,NY,New York,3,https://buffetatlas.com/new-york/colonie/,https://buffetatlas.com/stats/
+155,Conroe,TX,Texas,3,https://buffetatlas.com/texas/conroe/,https://buffetatlas.com/stats/
+156,Cullman,AL,Alabama,3,https://buffetatlas.com/alabama/cullman/,https://buffetatlas.com/stats/
+157,Cumming,GA,Georgia,3,https://buffetatlas.com/georgia/cumming/,https://buffetatlas.com/stats/
+158,Danbury,CT,Connecticut,3,https://buffetatlas.com/connecticut/danbury/,https://buffetatlas.com/stats/
+159,Denton,TX,Texas,3,https://buffetatlas.com/texas/denton/,https://buffetatlas.com/stats/
+160,Destin,FL,Florida,3,https://buffetatlas.com/florida/destin/,https://buffetatlas.com/stats/
+161,Dothan,AL,Alabama,3,https://buffetatlas.com/alabama/dothan/,https://buffetatlas.com/stats/
+162,East Hanover,NJ,New Jersey,3,https://buffetatlas.com/new-jersey/east-hanover/,https://buffetatlas.com/stats/
+163,Elizabethtown,KY,Kentucky,3,https://buffetatlas.com/kentucky/elizabethtown/,https://buffetatlas.com/stats/
+164,Enid,OK,Oklahoma,3,https://buffetatlas.com/oklahoma/enid/,https://buffetatlas.com/stats/
+165,Erie,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/erie/,https://buffetatlas.com/stats/
+166,Farmington,MO,Missouri,3,https://buffetatlas.com/missouri/farmington/,https://buffetatlas.com/stats/
+167,Flint,MI,Michigan,3,https://buffetatlas.com/michigan/flint/,https://buffetatlas.com/stats/
+168,Flushing,NY,New York,3,https://buffetatlas.com/new-york/flushing/,https://buffetatlas.com/stats/
+169,Fort Gratiot,MI,Michigan,3,https://buffetatlas.com/michigan/fort-gratiot/,https://buffetatlas.com/stats/
+170,Fredericksburg,VA,Virginia,3,https://buffetatlas.com/virginia/fredericksburg/,https://buffetatlas.com/stats/
+171,Gainesville,GA,Georgia,3,https://buffetatlas.com/georgia/gainesville/,https://buffetatlas.com/stats/
+172,Gaithersburg,MD,Maryland,3,https://buffetatlas.com/maryland/gaithersburg/,https://buffetatlas.com/stats/
+173,Gastonia,NC,North Carolina,3,https://buffetatlas.com/north-carolina/gastonia/,https://buffetatlas.com/stats/
+174,Gettysburg,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/gettysburg/,https://buffetatlas.com/stats/
+175,Glen Burnie,MD,Maryland,3,https://buffetatlas.com/maryland/glen-burnie/,https://buffetatlas.com/stats/
+176,Glendale,AZ,Arizona,3,https://buffetatlas.com/arizona/glendale/,https://buffetatlas.com/stats/
+177,Grand Forks,ND,North Dakota,3,https://buffetatlas.com/north-dakota/grand-forks/,https://buffetatlas.com/stats/
+178,Grand Prairie,TX,Texas,3,https://buffetatlas.com/texas/grand-prairie/,https://buffetatlas.com/stats/
+179,Greenville,NC,North Carolina,3,https://buffetatlas.com/north-carolina/greenville/,https://buffetatlas.com/stats/
+180,Hannibal,MO,Missouri,3,https://buffetatlas.com/missouri/hannibal/,https://buffetatlas.com/stats/
+181,Henrico,VA,Virginia,3,https://buffetatlas.com/virginia/henrico/,https://buffetatlas.com/stats/
+182,Hialeah,FL,Florida,3,https://buffetatlas.com/florida/hialeah/,https://buffetatlas.com/stats/
+183,Honolulu,HI,Hawaii,3,https://buffetatlas.com/hawaii/honolulu/,https://buffetatlas.com/stats/
+184,Houma,LA,Louisiana,3,https://buffetatlas.com/louisiana/houma/,https://buffetatlas.com/stats/
+185,Irving,TX,Texas,3,https://buffetatlas.com/texas/irving/,https://buffetatlas.com/stats/
+186,Jackson,TN,Tennessee,3,https://buffetatlas.com/tennessee/jackson/,https://buffetatlas.com/stats/
+187,Janesville,WI,Wisconsin,3,https://buffetatlas.com/wisconsin/janesville/,https://buffetatlas.com/stats/
+188,Laredo,TX,Texas,3,https://buffetatlas.com/texas/laredo/,https://buffetatlas.com/stats/
+189,Largo,FL,Florida,3,https://buffetatlas.com/florida/largo/,https://buffetatlas.com/stats/
+190,Lawrence,KS,Kansas,3,https://buffetatlas.com/kansas/lawrence/,https://buffetatlas.com/stats/
+191,Loveland,CO,Colorado,3,https://buffetatlas.com/colorado/loveland/,https://buffetatlas.com/stats/
+192,Lubbock,TX,Texas,3,https://buffetatlas.com/texas/lubbock/,https://buffetatlas.com/stats/
+193,Macon,GA,Georgia,3,https://buffetatlas.com/georgia/macon/,https://buffetatlas.com/stats/
+194,Madison,WI,Wisconsin,3,https://buffetatlas.com/wisconsin/madison/,https://buffetatlas.com/stats/
+195,Manassas,VA,Virginia,3,https://buffetatlas.com/virginia/manassas/,https://buffetatlas.com/stats/
+196,Mankato,MN,Minnesota,3,https://buffetatlas.com/minnesota/mankato/,https://buffetatlas.com/stats/
+197,Maplewood,MN,Minnesota,3,https://buffetatlas.com/minnesota/maplewood/,https://buffetatlas.com/stats/
+198,Marysville,WA,Washington,3,https://buffetatlas.com/washington/marysville/,https://buffetatlas.com/stats/
+199,Matthews,NC,North Carolina,3,https://buffetatlas.com/north-carolina/matthews/,https://buffetatlas.com/stats/
+200,McDonough,GA,Georgia,3,https://buffetatlas.com/georgia/mcdonough/,https://buffetatlas.com/stats/
+201,Memphis,TN,Tennessee,3,https://buffetatlas.com/tennessee/memphis/,https://buffetatlas.com/stats/
+202,Murrieta,CA,California,3,https://buffetatlas.com/california/murrieta/,https://buffetatlas.com/stats/
+203,Muskegon,MI,Michigan,3,https://buffetatlas.com/michigan/muskegon/,https://buffetatlas.com/stats/
+204,Myrtle Beach,SC,South Carolina,3,https://buffetatlas.com/south-carolina/myrtle-beach/,https://buffetatlas.com/stats/
+205,New Orleans,LA,Louisiana,3,https://buffetatlas.com/louisiana/new-orleans/,https://buffetatlas.com/stats/
+206,Newnan,GA,Georgia,3,https://buffetatlas.com/georgia/newnan/,https://buffetatlas.com/stats/
+207,Ocala,FL,Florida,3,https://buffetatlas.com/florida/ocala/,https://buffetatlas.com/stats/
+208,Ocean Springs,MS,Mississippi,3,https://buffetatlas.com/mississippi/ocean-springs/,https://buffetatlas.com/stats/
+209,Odessa,TX,Texas,3,https://buffetatlas.com/texas/odessa/,https://buffetatlas.com/stats/
+210,Ogden,UT,Utah,3,https://buffetatlas.com/utah/ogden/,https://buffetatlas.com/stats/
+211,Parkersburg,WV,West Virginia,3,https://buffetatlas.com/west-virginia/parkersburg/,https://buffetatlas.com/stats/
+212,Parkville,MD,Maryland,3,https://buffetatlas.com/maryland/parkville/,https://buffetatlas.com/stats/
+213,Pelham,AL,Alabama,3,https://buffetatlas.com/alabama/pelham/,https://buffetatlas.com/stats/
+214,Pigeon Forge,TN,Tennessee,3,https://buffetatlas.com/tennessee/pigeon-forge/,https://buffetatlas.com/stats/
+215,Pompano Beach,FL,Florida,3,https://buffetatlas.com/florida/pompano-beach/,https://buffetatlas.com/stats/
+216,Port Richey,FL,Florida,3,https://buffetatlas.com/florida/port-richey/,https://buffetatlas.com/stats/
+217,Queens Village,NY,New York,3,https://buffetatlas.com/new-york/queens-village/,https://buffetatlas.com/stats/
+218,Rapid City,SD,South Dakota,3,https://buffetatlas.com/south-dakota/rapid-city/,https://buffetatlas.com/stats/
+219,Reedsburg,WI,Wisconsin,3,https://buffetatlas.com/wisconsin/reedsburg/,https://buffetatlas.com/stats/
+220,Reidsville,NC,North Carolina,3,https://buffetatlas.com/north-carolina/reidsville/,https://buffetatlas.com/stats/
+221,Rochester,MN,Minnesota,3,https://buffetatlas.com/minnesota/rochester/,https://buffetatlas.com/stats/
+222,Roseville,CA,California,3,https://buffetatlas.com/california/roseville/,https://buffetatlas.com/stats/
+223,Salt Lake City,UT,Utah,3,https://buffetatlas.com/utah/salt-lake-city/,https://buffetatlas.com/stats/
+224,San Angelo,TX,Texas,3,https://buffetatlas.com/texas/san-angelo/,https://buffetatlas.com/stats/
+225,San Bernardino,CA,California,3,https://buffetatlas.com/california/san-bernardino/,https://buffetatlas.com/stats/
+226,Santa Ana,CA,California,3,https://buffetatlas.com/california/santa-ana/,https://buffetatlas.com/stats/
+227,Spartanburg,SC,South Carolina,3,https://buffetatlas.com/south-carolina/spartanburg/,https://buffetatlas.com/stats/
+228,Spokane,WA,Washington,3,https://buffetatlas.com/washington/spokane/,https://buffetatlas.com/stats/
+229,Spokane Valley,WA,Washington,3,https://buffetatlas.com/washington/spokane-valley/,https://buffetatlas.com/stats/
+230,St George,UT,Utah,3,https://buffetatlas.com/utah/st-george/,https://buffetatlas.com/stats/
+231,St Louis,MO,Missouri,3,https://buffetatlas.com/missouri/st-louis/,https://buffetatlas.com/stats/
+232,Statesboro,GA,Georgia,3,https://buffetatlas.com/georgia/statesboro/,https://buffetatlas.com/stats/
+233,Stockbridge,GA,Georgia,3,https://buffetatlas.com/georgia/stockbridge/,https://buffetatlas.com/stats/
+234,Tomball,TX,Texas,3,https://buffetatlas.com/texas/tomball/,https://buffetatlas.com/stats/
+235,Tulare,CA,California,3,https://buffetatlas.com/california/tulare/,https://buffetatlas.com/stats/
+236,Victoria,TX,Texas,3,https://buffetatlas.com/texas/victoria/,https://buffetatlas.com/stats/
+237,Vineland,NJ,New Jersey,3,https://buffetatlas.com/new-jersey/vineland/,https://buffetatlas.com/stats/
+238,Waco,TX,Texas,3,https://buffetatlas.com/texas/waco/,https://buffetatlas.com/stats/
+239,Waldorf,MD,Maryland,3,https://buffetatlas.com/maryland/waldorf/,https://buffetatlas.com/stats/
+240,Waterloo,IA,Iowa,3,https://buffetatlas.com/iowa/waterloo/,https://buffetatlas.com/stats/
+241,Westminster,CO,Colorado,3,https://buffetatlas.com/colorado/westminster/,https://buffetatlas.com/stats/
+242,Whitehall,PA,Pennsylvania,3,https://buffetatlas.com/pennsylvania/whitehall/,https://buffetatlas.com/stats/
+243,Wilmington,NC,North Carolina,3,https://buffetatlas.com/north-carolina/wilmington/,https://buffetatlas.com/stats/
+244,Woodbridge,VA,Virginia,3,https://buffetatlas.com/virginia/woodbridge/,https://buffetatlas.com/stats/
+245,Abilene,TX,Texas,2,https://buffetatlas.com/texas/abilene/,https://buffetatlas.com/stats/
+246,Ahoskie,NC,North Carolina,2,https://buffetatlas.com/north-carolina/ahoskie/,https://buffetatlas.com/stats/
+247,Aiken,SC,South Carolina,2,https://buffetatlas.com/south-carolina/aiken/,https://buffetatlas.com/stats/
+248,Akron,OH,Ohio,2,https://buffetatlas.com/ohio/akron/,https://buffetatlas.com/stats/
+249,Alachua,FL,Florida,2,https://buffetatlas.com/florida/alachua/,https://buffetatlas.com/stats/
+250,Albany,GA,Georgia,2,https://buffetatlas.com/georgia/albany/,https://buffetatlas.com/stats/

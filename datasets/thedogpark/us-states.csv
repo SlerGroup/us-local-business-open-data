@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3857,39431263,9.78,66.8,17.3,https://thedogparkatlas.com/stats/
+TX,Texas,3265,31290831,10.43,64.7,21.0,https://thedogparkatlas.com/stats/
+FL,Florida,2854,23372215,12.21,63.2,17.9,https://thedogparkatlas.com/stats/
+NY,New York,2247,19867248,11.31,64.7,17.9,https://thedogparkatlas.com/stats/
+IL,Illinois,1722,12710158,13.55,67.1,20.8,https://thedogparkatlas.com/stats/
+PA,Pennsylvania,1666,13078751,12.74,65.0,17.5,https://thedogparkatlas.com/stats/
+OH,Ohio,1560,11883304,13.13,64.9,21.7,https://thedogparkatlas.com/stats/
+NC,North Carolina,1497,11046024,13.55,67.6,20.4,https://thedogparkatlas.com/stats/
+GA,Georgia,1351,11180878,12.08,64.7,18.4,https://thedogparkatlas.com/stats/
+MI,Michigan,1291,10140459,12.73,63.2,19.8,https://thedogparkatlas.com/stats/
+VA,Virginia,1191,8811195,13.52,68.4,19.5,https://thedogparkatlas.com/stats/
+WA,Washington,1154,7958180,14.5,70.8,19.8,https://thedogparkatlas.com/stats/
+MA,Massachusetts,1148,7136171,16.09,69.0,18.9,https://thedogparkatlas.com/stats/
+WI,Wisconsin,1073,5960975,18.0,68.3,22.2,https://thedogparkatlas.com/stats/
+NJ,New Jersey,1042,9500851,10.97,66.0,17.9,https://thedogparkatlas.com/stats/
+CO,Colorado,1012,5957493,16.99,70.5,22.6,https://thedogparkatlas.com/stats/
+TN,Tennessee,966,7227750,13.37,62.7,19.3,https://thedogparkatlas.com/stats/
+IN,Indiana,945,6924275,13.65,62.3,19.2,https://thedogparkatlas.com/stats/
+MN,Minnesota,887,5793151,15.31,66.1,21.1,https://thedogparkatlas.com/stats/
+AZ,Arizona,820,7582384,10.81,68.5,22.2,https://thedogparkatlas.com/stats/
+MO,Missouri,796,6245466,12.75,67.2,17.8,https://thedogparkatlas.com/stats/
+SC,South Carolina,758,5478831,13.84,64.0,21.1,https://thedogparkatlas.com/stats/
+MD,Maryland,741,6263220,11.83,69.6,19.2,https://thedogparkatlas.com/stats/
+OR,Oregon,668,4272371,15.64,68.1,18.7,https://thedogparkatlas.com/stats/
+AL,Alabama,606,5157699,11.75,60.7,15.7,https://thedogparkatlas.com/stats/
+KY,Kentucky,581,4588372,12.66,63.3,19.6,https://thedogparkatlas.com/stats/
+CT,Connecticut,550,3675069,14.97,66.5,16.5,https://thedogparkatlas.com/stats/
+IA,Iowa,526,3241488,16.23,59.3,19.2,https://thedogparkatlas.com/stats/
+OK,Oklahoma,508,4095393,12.4,60.0,16.3,https://thedogparkatlas.com/stats/
+LA,Louisiana,468,4597740,10.18,57.5,17.7,https://thedogparkatlas.com/stats/
+AR,Arkansas,417,3088354,13.5,55.2,18.5,https://thedogparkatlas.com/stats/
+KS,Kansas,392,2970606,13.2,64.0,21.9,https://thedogparkatlas.com/stats/
+ME,Maine,368,1405012,26.19,59.5,14.9,https://thedogparkatlas.com/stats/
+UT,Utah,337,3503613,9.62,71.8,23.4,https://thedogparkatlas.com/stats/
+NH,New Hampshire,317,1409032,22.5,71.0,20.5,https://thedogparkatlas.com/stats/
+NV,Nevada,315,3267467,9.64,64.4,16.2,https://thedogparkatlas.com/stats/
+ID,Idaho,281,2001619,14.04,66.5,22.8,https://thedogparkatlas.com/stats/
+MS,Mississippi,271,2943045,9.21,49.8,12.5,https://thedogparkatlas.com/stats/
+NM,New Mexico,267,2130256,12.53,61.0,16.1,https://thedogparkatlas.com/stats/
+MT,Montana,255,1137233,22.42,60.8,16.5,https://thedogparkatlas.com/stats/
+NE,Nebraska,249,2005465,12.42,69.1,17.7,https://thedogparkatlas.com/stats/
+WV,West Virginia,239,1769979,13.5,56.9,15.5,https://thedogparkatlas.com/stats/
+RI,Rhode Island,188,1112308,16.9,68.1,13.3,https://thedogparkatlas.com/stats/
+VT,Vermont,183,648493,28.22,63.4,18.6,https://thedogparkatlas.com/stats/
+SD,South Dakota,153,924669,16.55,61.4,17.6,https://thedogparkatlas.com/stats/
+AK,Alaska,146,740133,19.73,65.8,16.4,https://thedogparkatlas.com/stats/
+DE,Delaware,131,1051917,12.45,70.2,21.4,https://thedogparkatlas.com/stats/
+HI,Hawaii,131,1446146,9.06,60.3,13.7,https://thedogparkatlas.com/stats/
+ND,North Dakota,129,796568,16.19,58.9,18.6,https://thedogparkatlas.com/stats/
+WY,Wyoming,113,587618,19.23,67.3,15.9,https://thedogparkatlas.com/stats/
+DC,District of Columbia,80,702250,11.39,67.5,13.8,https://thedogparkatlas.com/stats/

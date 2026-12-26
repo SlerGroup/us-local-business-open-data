@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,167,https://petstoreatlas.com/new-york/new-york/,https://petstoreatlas.com/stats/
+2,Los Angeles,CA,California,151,https://petstoreatlas.com/california/los-angeles/,https://petstoreatlas.com/stats/
+3,Houston,TX,Texas,137,https://petstoreatlas.com/texas/houston/,https://petstoreatlas.com/stats/
+4,Chicago,IL,Illinois,104,https://petstoreatlas.com/illinois/chicago/,https://petstoreatlas.com/stats/
+5,Las Vegas,NV,Nevada,100,https://petstoreatlas.com/nevada/las-vegas/,https://petstoreatlas.com/stats/
+6,Miami,FL,Florida,100,https://petstoreatlas.com/florida/miami/,https://petstoreatlas.com/stats/
+7,Brooklyn,NY,New York,94,https://petstoreatlas.com/new-york/brooklyn/,https://petstoreatlas.com/stats/
+8,Phoenix,AZ,Arizona,80,https://petstoreatlas.com/arizona/phoenix/,https://petstoreatlas.com/stats/
+9,San Antonio,TX,Texas,71,https://petstoreatlas.com/texas/san-antonio/,https://petstoreatlas.com/stats/
+10,San Diego,CA,California,71,https://petstoreatlas.com/california/san-diego/,https://petstoreatlas.com/stats/
+11,Portland,OR,Oregon,70,https://petstoreatlas.com/oregon/portland/,https://petstoreatlas.com/stats/
+12,Austin,TX,Texas,62,https://petstoreatlas.com/texas/austin/,https://petstoreatlas.com/stats/
+13,Tampa,FL,Florida,59,https://petstoreatlas.com/florida/tampa/,https://petstoreatlas.com/stats/
+14,Jacksonville,FL,Florida,58,https://petstoreatlas.com/florida/jacksonville/,https://petstoreatlas.com/stats/
+15,Orlando,FL,Florida,56,https://petstoreatlas.com/florida/orlando/,https://petstoreatlas.com/stats/
+16,San Francisco,CA,California,54,https://petstoreatlas.com/california/san-francisco/,https://petstoreatlas.com/stats/
+17,Dallas,TX,Texas,52,https://petstoreatlas.com/texas/dallas/,https://petstoreatlas.com/stats/
+18,Denver,CO,Colorado,52,https://petstoreatlas.com/colorado/denver/,https://petstoreatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,50,https://petstoreatlas.com/pennsylvania/philadelphia/,https://petstoreatlas.com/stats/
+20,Seattle,WA,Washington,45,https://petstoreatlas.com/washington/seattle/,https://petstoreatlas.com/stats/
+21,Tucson,AZ,Arizona,44,https://petstoreatlas.com/arizona/tucson/,https://petstoreatlas.com/stats/
+22,Cincinnati,OH,Ohio,42,https://petstoreatlas.com/ohio/cincinnati/,https://petstoreatlas.com/stats/
+23,Colorado Springs,CO,Colorado,41,https://petstoreatlas.com/colorado/colorado-springs/,https://petstoreatlas.com/stats/
+24,Sacramento,CA,California,40,https://petstoreatlas.com/california/sacramento/,https://petstoreatlas.com/stats/
+25,Atlanta,GA,Georgia,38,https://petstoreatlas.com/georgia/atlanta/,https://petstoreatlas.com/stats/
+26,Sarasota,FL,Florida,38,https://petstoreatlas.com/florida/sarasota/,https://petstoreatlas.com/stats/
+27,Louisville,KY,Kentucky,37,https://petstoreatlas.com/kentucky/louisville/,https://petstoreatlas.com/stats/
+28,Omaha,NE,Nebraska,37,https://petstoreatlas.com/nebraska/omaha/,https://petstoreatlas.com/stats/
+29,Indianapolis,IN,Indiana,36,https://petstoreatlas.com/indiana/indianapolis/,https://petstoreatlas.com/stats/
+30,Charlotte,NC,North Carolina,35,https://petstoreatlas.com/north-carolina/charlotte/,https://petstoreatlas.com/stats/
+31,Oklahoma City,OK,Oklahoma,35,https://petstoreatlas.com/oklahoma/oklahoma-city/,https://petstoreatlas.com/stats/
+32,El Paso,TX,Texas,34,https://petstoreatlas.com/texas/el-paso/,https://petstoreatlas.com/stats/
+33,Fort Worth,TX,Texas,34,https://petstoreatlas.com/texas/fort-worth/,https://petstoreatlas.com/stats/
+34,San Jose,CA,California,34,https://petstoreatlas.com/california/san-jose/,https://petstoreatlas.com/stats/
+35,Bakersfield,CA,California,33,https://petstoreatlas.com/california/bakersfield/,https://petstoreatlas.com/stats/
+36,Hialeah,FL,Florida,33,https://petstoreatlas.com/florida/hialeah/,https://petstoreatlas.com/stats/
+37,Virginia Beach,VA,Virginia,33,https://petstoreatlas.com/virginia/virginia-beach/,https://petstoreatlas.com/stats/
+38,Columbus,OH,Ohio,32,https://petstoreatlas.com/ohio/columbus/,https://petstoreatlas.com/stats/
+39,Scottsdale,AZ,Arizona,32,https://petstoreatlas.com/arizona/scottsdale/,https://petstoreatlas.com/stats/
+40,Albuquerque,NM,New Mexico,31,https://petstoreatlas.com/new-mexico/albuquerque/,https://petstoreatlas.com/stats/
+41,Kansas City,MO,Missouri,31,https://petstoreatlas.com/missouri/kansas-city/,https://petstoreatlas.com/stats/
+42,Bronx,NY,New York,30,https://petstoreatlas.com/new-york/bronx/,https://petstoreatlas.com/stats/
+43,Mesa,AZ,Arizona,30,https://petstoreatlas.com/arizona/mesa/,https://petstoreatlas.com/stats/
+44,Naples,FL,Florida,29,https://petstoreatlas.com/florida/naples/,https://petstoreatlas.com/stats/
+45,Tulsa,OK,Oklahoma,29,https://petstoreatlas.com/oklahoma/tulsa/,https://petstoreatlas.com/stats/
+46,Fort Lauderdale,FL,Florida,28,https://petstoreatlas.com/florida/fort-lauderdale/,https://petstoreatlas.com/stats/
+47,Raleigh,NC,North Carolina,27,https://petstoreatlas.com/north-carolina/raleigh/,https://petstoreatlas.com/stats/
+48,Lexington,KY,Kentucky,26,https://petstoreatlas.com/kentucky/lexington/,https://petstoreatlas.com/stats/
+49,Pittsburgh,PA,Pennsylvania,26,https://petstoreatlas.com/pennsylvania/pittsburgh/,https://petstoreatlas.com/stats/
+50,Vancouver,WA,Washington,26,https://petstoreatlas.com/washington/vancouver/,https://petstoreatlas.com/stats/
+51,Wichita,KS,Kansas,26,https://petstoreatlas.com/kansas/wichita/,https://petstoreatlas.com/stats/
+52,Boca Raton,FL,Florida,25,https://petstoreatlas.com/florida/boca-raton/,https://petstoreatlas.com/stats/
+53,Fresno,CA,California,24,https://petstoreatlas.com/california/fresno/,https://petstoreatlas.com/stats/
+54,Henderson,NV,Nevada,24,https://petstoreatlas.com/nevada/henderson/,https://petstoreatlas.com/stats/
+55,Melbourne,FL,Florida,24,https://petstoreatlas.com/florida/melbourne/,https://petstoreatlas.com/stats/
+56,Fort Myers,FL,Florida,23,https://petstoreatlas.com/florida/fort-myers/,https://petstoreatlas.com/stats/
+57,Nashville,TN,Tennessee,23,https://petstoreatlas.com/tennessee/nashville/,https://petstoreatlas.com/stats/
+58,Riverside,CA,California,23,https://petstoreatlas.com/california/riverside/,https://petstoreatlas.com/stats/
+59,St Petersburg,FL,Florida,23,https://petstoreatlas.com/florida/st-petersburg/,https://petstoreatlas.com/stats/
+60,Tempe,AZ,Arizona,23,https://petstoreatlas.com/arizona/tempe/,https://petstoreatlas.com/stats/
+61,Greenville,SC,South Carolina,22,https://petstoreatlas.com/south-carolina/greenville/,https://petstoreatlas.com/stats/
+62,Huntington Beach,CA,California,22,https://petstoreatlas.com/california/huntington-beach/,https://petstoreatlas.com/stats/
+63,Knoxville,TN,Tennessee,22,https://petstoreatlas.com/tennessee/knoxville/,https://petstoreatlas.com/stats/
+64,Littleton,CO,Colorado,22,https://petstoreatlas.com/colorado/littleton/,https://petstoreatlas.com/stats/
+65,Reno,NV,Nevada,22,https://petstoreatlas.com/nevada/reno/,https://petstoreatlas.com/stats/
+66,Anaheim,CA,California,21,https://petstoreatlas.com/california/anaheim/,https://petstoreatlas.com/stats/
+67,Fort Collins,CO,Colorado,21,https://petstoreatlas.com/colorado/fort-collins/,https://petstoreatlas.com/stats/
+68,Long Beach,CA,California,21,https://petstoreatlas.com/california/long-beach/,https://petstoreatlas.com/stats/
+69,Plano,TX,Texas,21,https://petstoreatlas.com/texas/plano/,https://petstoreatlas.com/stats/
+70,St Louis,MO,Missouri,21,https://petstoreatlas.com/missouri/st-louis/,https://petstoreatlas.com/stats/
+71,Wilmington,NC,North Carolina,21,https://petstoreatlas.com/north-carolina/wilmington/,https://petstoreatlas.com/stats/
+72,Arlington,TX,Texas,20,https://petstoreatlas.com/texas/arlington/,https://petstoreatlas.com/stats/
+73,Baton Rouge,LA,Louisiana,20,https://petstoreatlas.com/louisiana/baton-rouge/,https://petstoreatlas.com/stats/
+74,Bradenton,FL,Florida,20,https://petstoreatlas.com/florida/bradenton/,https://petstoreatlas.com/stats/
+75,Columbia,SC,South Carolina,20,https://petstoreatlas.com/south-carolina/columbia/,https://petstoreatlas.com/stats/
+76,Lakeland,FL,Florida,20,https://petstoreatlas.com/florida/lakeland/,https://petstoreatlas.com/stats/
+77,Marietta,GA,Georgia,20,https://petstoreatlas.com/georgia/marietta/,https://petstoreatlas.com/stats/
+78,Memphis,TN,Tennessee,20,https://petstoreatlas.com/tennessee/memphis/,https://petstoreatlas.com/stats/
+79,Minneapolis,MN,Minnesota,20,https://petstoreatlas.com/minnesota/minneapolis/,https://petstoreatlas.com/stats/
+80,Temecula,CA,California,20,https://petstoreatlas.com/california/temecula/,https://petstoreatlas.com/stats/
+81,Torrance,CA,California,20,https://petstoreatlas.com/california/torrance/,https://petstoreatlas.com/stats/
+82,Chandler,AZ,Arizona,19,https://petstoreatlas.com/arizona/chandler/,https://petstoreatlas.com/stats/
+83,Cleveland,OH,Ohio,19,https://petstoreatlas.com/ohio/cleveland/,https://petstoreatlas.com/stats/
+84,Madison,WI,Wisconsin,19,https://petstoreatlas.com/wisconsin/madison/,https://petstoreatlas.com/stats/
+85,Ocala,FL,Florida,19,https://petstoreatlas.com/florida/ocala/,https://petstoreatlas.com/stats/
+86,Baltimore,MD,Maryland,18,https://petstoreatlas.com/maryland/baltimore/,https://petstoreatlas.com/stats/
+87,Chattanooga,TN,Tennessee,18,https://petstoreatlas.com/tennessee/chattanooga/,https://petstoreatlas.com/stats/
+88,Dayton,OH,Ohio,18,https://petstoreatlas.com/ohio/dayton/,https://petstoreatlas.com/stats/
+89,Fort Wayne,IN,Indiana,18,https://petstoreatlas.com/indiana/fort-wayne/,https://petstoreatlas.com/stats/
+90,Gainesville,FL,Florida,18,https://petstoreatlas.com/florida/gainesville/,https://petstoreatlas.com/stats/
+91,Oakland,CA,California,18,https://petstoreatlas.com/california/oakland/,https://petstoreatlas.com/stats/
+92,Aurora,CO,Colorado,17,https://petstoreatlas.com/colorado/aurora/,https://petstoreatlas.com/stats/
+93,Boise,ID,Idaho,17,https://petstoreatlas.com/idaho/boise/,https://petstoreatlas.com/stats/
+94,Boston,MA,Massachusetts,17,https://petstoreatlas.com/massachusetts/boston/,https://petstoreatlas.com/stats/
+95,Eugene,OR,Oregon,17,https://petstoreatlas.com/oregon/eugene/,https://petstoreatlas.com/stats/
+96,Greensboro,NC,North Carolina,17,https://petstoreatlas.com/north-carolina/greensboro/,https://petstoreatlas.com/stats/
+97,Honolulu,HI,Hawaii,17,https://petstoreatlas.com/hawaii/honolulu/,https://petstoreatlas.com/stats/
+98,Huntsville,AL,Alabama,17,https://petstoreatlas.com/alabama/huntsville/,https://petstoreatlas.com/stats/
+99,Lubbock,TX,Texas,17,https://petstoreatlas.com/texas/lubbock/,https://petstoreatlas.com/stats/
+100,Richmond,VA,Virginia,17,https://petstoreatlas.com/virginia/richmond/,https://petstoreatlas.com/stats/
+101,Spokane,WA,Washington,17,https://petstoreatlas.com/washington/spokane/,https://petstoreatlas.com/stats/
+102,Spring,TX,Texas,17,https://petstoreatlas.com/texas/spring/,https://petstoreatlas.com/stats/
+103,Tallahassee,FL,Florida,17,https://petstoreatlas.com/florida/tallahassee/,https://petstoreatlas.com/stats/
+104,Anchorage,AK,Alaska,16,https://petstoreatlas.com/alaska/anchorage/,https://petstoreatlas.com/stats/
+105,Arvada,CO,Colorado,16,https://petstoreatlas.com/colorado/arvada/,https://petstoreatlas.com/stats/
+106,Asheville,NC,North Carolina,16,https://petstoreatlas.com/north-carolina/asheville/,https://petstoreatlas.com/stats/
+107,Cary,NC,North Carolina,16,https://petstoreatlas.com/north-carolina/cary/,https://petstoreatlas.com/stats/
+108,Davie,FL,Florida,16,https://petstoreatlas.com/florida/davie/,https://petstoreatlas.com/stats/
+109,Katy,TX,Texas,16,https://petstoreatlas.com/texas/katy/,https://petstoreatlas.com/stats/
+110,Milwaukee,WI,Wisconsin,16,https://petstoreatlas.com/wisconsin/milwaukee/,https://petstoreatlas.com/stats/
+111,Myrtle Beach,SC,South Carolina,16,https://petstoreatlas.com/south-carolina/myrtle-beach/,https://petstoreatlas.com/stats/
+112,Rancho Cucamonga,CA,California,16,https://petstoreatlas.com/california/rancho-cucamonga/,https://petstoreatlas.com/stats/
+113,Savannah,GA,Georgia,16,https://petstoreatlas.com/georgia/savannah/,https://petstoreatlas.com/stats/
+114,Staten Island,NY,New York,16,https://petstoreatlas.com/new-york/staten-island/,https://petstoreatlas.com/stats/
+115,Boulder,CO,Colorado,15,https://petstoreatlas.com/colorado/boulder/,https://petstoreatlas.com/stats/
+116,Cape Coral,FL,Florida,15,https://petstoreatlas.com/florida/cape-coral/,https://petstoreatlas.com/stats/
+117,Glendale,AZ,Arizona,15,https://petstoreatlas.com/arizona/glendale/,https://petstoreatlas.com/stats/
+118,Henrico,VA,Virginia,15,https://petstoreatlas.com/virginia/henrico/,https://petstoreatlas.com/stats/
+119,Hollywood,FL,Florida,15,https://petstoreatlas.com/florida/hollywood/,https://petstoreatlas.com/stats/
+120,Kissimmee,FL,Florida,15,https://petstoreatlas.com/florida/kissimmee/,https://petstoreatlas.com/stats/
+121,Pembroke Pines,FL,Florida,15,https://petstoreatlas.com/florida/pembroke-pines/,https://petstoreatlas.com/stats/
+122,Springfield,MO,Missouri,15,https://petstoreatlas.com/missouri/springfield/,https://petstoreatlas.com/stats/
+123,Tacoma,WA,Washington,15,https://petstoreatlas.com/washington/tacoma/,https://petstoreatlas.com/stats/
+124,Thousand Oaks,CA,California,15,https://petstoreatlas.com/california/thousand-oaks/,https://petstoreatlas.com/stats/
+125,Vero Beach,FL,Florida,15,https://petstoreatlas.com/florida/vero-beach/,https://petstoreatlas.com/stats/
+126,Alexandria,VA,Virginia,14,https://petstoreatlas.com/virginia/alexandria/,https://petstoreatlas.com/stats/
+127,Alpharetta,GA,Georgia,14,https://petstoreatlas.com/georgia/alpharetta/,https://petstoreatlas.com/stats/
+128,Boynton Beach,FL,Florida,14,https://petstoreatlas.com/florida/boynton-beach/,https://petstoreatlas.com/stats/
+129,Costa Mesa,CA,California,14,https://petstoreatlas.com/california/costa-mesa/,https://petstoreatlas.com/stats/
+130,Delray Beach,FL,Florida,14,https://petstoreatlas.com/florida/delray-beach/,https://petstoreatlas.com/stats/
+131,Hillsboro,OR,Oregon,14,https://petstoreatlas.com/oregon/hillsboro/,https://petstoreatlas.com/stats/
+132,Largo,FL,Florida,14,https://petstoreatlas.com/florida/largo/,https://petstoreatlas.com/stats/
+133,Modesto,CA,California,14,https://petstoreatlas.com/california/modesto/,https://petstoreatlas.com/stats/
+134,New Orleans,LA,Louisiana,14,https://petstoreatlas.com/louisiana/new-orleans/,https://petstoreatlas.com/stats/
+135,Redding,CA,California,14,https://petstoreatlas.com/california/redding/,https://petstoreatlas.com/stats/
+136,Bend,OR,Oregon,13,https://petstoreatlas.com/oregon/bend/,https://petstoreatlas.com/stats/
+137,Billings,MT,Montana,13,https://petstoreatlas.com/montana/billings/,https://petstoreatlas.com/stats/
+138,Carlsbad,CA,California,13,https://petstoreatlas.com/california/carlsbad/,https://petstoreatlas.com/stats/
+139,Evansville,IN,Indiana,13,https://petstoreatlas.com/indiana/evansville/,https://petstoreatlas.com/stats/
+140,Frederick,MD,Maryland,13,https://petstoreatlas.com/maryland/frederick/,https://petstoreatlas.com/stats/
+141,Frisco,TX,Texas,13,https://petstoreatlas.com/texas/frisco/,https://petstoreatlas.com/stats/
+142,Mission Viejo,CA,California,13,https://petstoreatlas.com/california/mission-viejo/,https://petstoreatlas.com/stats/
+143,Pensacola,FL,Florida,13,https://petstoreatlas.com/florida/pensacola/,https://petstoreatlas.com/stats/
+144,Santa Fe,NM,New Mexico,13,https://petstoreatlas.com/new-mexico/santa-fe/,https://petstoreatlas.com/stats/
+145,Toledo,OH,Ohio,13,https://petstoreatlas.com/ohio/toledo/,https://petstoreatlas.com/stats/
+146,Washington,DC,District of Columbia,13,https://petstoreatlas.com/district-of-columbia/washington/,https://petstoreatlas.com/stats/
+147,West Palm Beach,FL,Florida,13,https://petstoreatlas.com/florida/west-palm-beach/,https://petstoreatlas.com/stats/
+148,Columbia,MO,Missouri,12,https://petstoreatlas.com/missouri/columbia/,https://petstoreatlas.com/stats/
+149,Corpus Christi,TX,Texas,12,https://petstoreatlas.com/texas/corpus-christi/,https://petstoreatlas.com/stats/
+150,Encinitas,CA,California,12,https://petstoreatlas.com/california/encinitas/,https://petstoreatlas.com/stats/
+151,Lancaster,PA,Pennsylvania,12,https://petstoreatlas.com/pennsylvania/lancaster/,https://petstoreatlas.com/stats/
+152,Lincoln,NE,Nebraska,12,https://petstoreatlas.com/nebraska/lincoln/,https://petstoreatlas.com/stats/
+153,Little Rock,AR,Arkansas,12,https://petstoreatlas.com/arkansas/little-rock/,https://petstoreatlas.com/stats/
+154,Meridian,ID,Idaho,12,https://petstoreatlas.com/idaho/meridian/,https://petstoreatlas.com/stats/
+155,Mobile,AL,Alabama,12,https://petstoreatlas.com/alabama/mobile/,https://petstoreatlas.com/stats/
+156,Newark,DE,Delaware,12,https://petstoreatlas.com/delaware/newark/,https://petstoreatlas.com/stats/
+157,Pompano Beach,FL,Florida,12,https://petstoreatlas.com/florida/pompano-beach/,https://petstoreatlas.com/stats/
+158,Port St Lucie,FL,Florida,12,https://petstoreatlas.com/florida/port-st-lucie/,https://petstoreatlas.com/stats/
+159,Renton,WA,Washington,12,https://petstoreatlas.com/washington/renton/,https://petstoreatlas.com/stats/
+160,Rochester,NY,New York,12,https://petstoreatlas.com/new-york/rochester/,https://petstoreatlas.com/stats/
+161,Roswell,GA,Georgia,12,https://petstoreatlas.com/georgia/roswell/,https://petstoreatlas.com/stats/
+162,Saint Paul,MN,Minnesota,12,https://petstoreatlas.com/minnesota/saint-paul/,https://petstoreatlas.com/stats/
+163,Salem,OR,Oregon,12,https://petstoreatlas.com/oregon/salem/,https://petstoreatlas.com/stats/
+164,Slidell,LA,Louisiana,12,https://petstoreatlas.com/louisiana/slidell/,https://petstoreatlas.com/stats/
+165,Spring Hill,FL,Florida,12,https://petstoreatlas.com/florida/spring-hill/,https://petstoreatlas.com/stats/
+166,Visalia,CA,California,12,https://petstoreatlas.com/california/visalia/,https://petstoreatlas.com/stats/
+167,Whittier,CA,California,12,https://petstoreatlas.com/california/whittier/,https://petstoreatlas.com/stats/
+168,York,PA,Pennsylvania,12,https://petstoreatlas.com/pennsylvania/york/,https://petstoreatlas.com/stats/
+169,Amarillo,TX,Texas,11,https://petstoreatlas.com/texas/amarillo/,https://petstoreatlas.com/stats/
+170,Beaverton,OR,Oregon,11,https://petstoreatlas.com/oregon/beaverton/,https://petstoreatlas.com/stats/
+171,Birmingham,AL,Alabama,11,https://petstoreatlas.com/alabama/birmingham/,https://petstoreatlas.com/stats/
+172,Buffalo,NY,New York,11,https://petstoreatlas.com/new-york/buffalo/,https://petstoreatlas.com/stats/
+173,Chesapeake,VA,Virginia,11,https://petstoreatlas.com/virginia/chesapeake/,https://petstoreatlas.com/stats/
+174,Chino,CA,California,11,https://petstoreatlas.com/california/chino/,https://petstoreatlas.com/stats/
+175,Chula Vista,CA,California,11,https://petstoreatlas.com/california/chula-vista/,https://petstoreatlas.com/stats/
+176,Clermont,FL,Florida,11,https://petstoreatlas.com/florida/clermont/,https://petstoreatlas.com/stats/
+177,Cypress,TX,Texas,11,https://petstoreatlas.com/texas/cypress/,https://petstoreatlas.com/stats/
+178,Escondido,CA,California,11,https://petstoreatlas.com/california/escondido/,https://petstoreatlas.com/stats/
+179,Fredericksburg,VA,Virginia,11,https://petstoreatlas.com/virginia/fredericksburg/,https://petstoreatlas.com/stats/
+180,Jupiter,FL,Florida,11,https://petstoreatlas.com/florida/jupiter/,https://petstoreatlas.com/stats/
+181,Laredo,TX,Texas,11,https://petstoreatlas.com/texas/laredo/,https://petstoreatlas.com/stats/
+182,Las Cruces,NM,New Mexico,11,https://petstoreatlas.com/new-mexico/las-cruces/,https://petstoreatlas.com/stats/
+183,Lexington,SC,South Carolina,11,https://petstoreatlas.com/south-carolina/lexington/,https://petstoreatlas.com/stats/
+184,Longwood,FL,Florida,11,https://petstoreatlas.com/florida/longwood/,https://petstoreatlas.com/stats/
+185,Oceanside,CA,California,11,https://petstoreatlas.com/california/oceanside/,https://petstoreatlas.com/stats/
+186,Ormond Beach,FL,Florida,11,https://petstoreatlas.com/florida/ormond-beach/,https://petstoreatlas.com/stats/
+187,Puyallup,WA,Washington,11,https://petstoreatlas.com/washington/puyallup/,https://petstoreatlas.com/stats/
+188,Rockford,IL,Illinois,11,https://petstoreatlas.com/illinois/rockford/,https://petstoreatlas.com/stats/
+189,Round Rock,TX,Texas,11,https://petstoreatlas.com/texas/round-rock/,https://petstoreatlas.com/stats/
+190,Santa Monica,CA,California,11,https://petstoreatlas.com/california/santa-monica/,https://petstoreatlas.com/stats/
+191,Sioux Falls,SD,South Dakota,11,https://petstoreatlas.com/south-dakota/sioux-falls/,https://petstoreatlas.com/stats/
+192,Springfield,IL,Illinois,11,https://petstoreatlas.com/illinois/springfield/,https://petstoreatlas.com/stats/
+193,Ventura,CA,California,11,https://petstoreatlas.com/california/ventura/,https://petstoreatlas.com/stats/
+194,Winston-Salem,NC,North Carolina,11,https://petstoreatlas.com/north-carolina/winston-salem/,https://petstoreatlas.com/stats/
+195,Allentown,PA,Pennsylvania,10,https://petstoreatlas.com/pennsylvania/allentown/,https://petstoreatlas.com/stats/
+196,Bellevue,WA,Washington,10,https://petstoreatlas.com/washington/bellevue/,https://petstoreatlas.com/stats/
+197,Bellingham,WA,Washington,10,https://petstoreatlas.com/washington/bellingham/,https://petstoreatlas.com/stats/
+198,Carmel,IN,Indiana,10,https://petstoreatlas.com/indiana/carmel/,https://petstoreatlas.com/stats/
+199,Centennial,CO,Colorado,10,https://petstoreatlas.com/colorado/centennial/,https://petstoreatlas.com/stats/
+200,Charleston,SC,South Carolina,10,https://petstoreatlas.com/south-carolina/charleston/,https://petstoreatlas.com/stats/
+201,Clearwater,FL,Florida,10,https://petstoreatlas.com/florida/clearwater/,https://petstoreatlas.com/stats/
+202,Coral Springs,FL,Florida,10,https://petstoreatlas.com/florida/coral-springs/,https://petstoreatlas.com/stats/
+203,Deerfield Beach,FL,Florida,10,https://petstoreatlas.com/florida/deerfield-beach/,https://petstoreatlas.com/stats/
+204,Des Moines,IA,Iowa,10,https://petstoreatlas.com/iowa/des-moines/,https://petstoreatlas.com/stats/
+205,Englewood,CO,Colorado,10,https://petstoreatlas.com/colorado/englewood/,https://petstoreatlas.com/stats/
+206,Gaithersburg,MD,Maryland,10,https://petstoreatlas.com/maryland/gaithersburg/,https://petstoreatlas.com/stats/
+207,Grand Rapids,MI,Michigan,10,https://petstoreatlas.com/michigan/grand-rapids/,https://petstoreatlas.com/stats/
+208,Greeley,CO,Colorado,10,https://petstoreatlas.com/colorado/greeley/,https://petstoreatlas.com/stats/
+209,Huntington,NY,New York,10,https://petstoreatlas.com/new-york/huntington/,https://petstoreatlas.com/stats/
+210,Kennesaw,GA,Georgia,10,https://petstoreatlas.com/georgia/kennesaw/,https://petstoreatlas.com/stats/
+211,Lakewood,CO,Colorado,10,https://petstoreatlas.com/colorado/lakewood/,https://petstoreatlas.com/stats/
+212,Lawrence,KS,Kansas,10,https://petstoreatlas.com/kansas/lawrence/,https://petstoreatlas.com/stats/
+213,Loveland,CO,Colorado,10,https://petstoreatlas.com/colorado/loveland/,https://petstoreatlas.com/stats/
+214,Macon,GA,Georgia,10,https://petstoreatlas.com/georgia/macon/,https://petstoreatlas.com/stats/
+215,Manchester,NH,New Hampshire,10,https://petstoreatlas.com/new-hampshire/manchester/,https://petstoreatlas.com/stats/
+216,Naperville,IL,Illinois,10,https://petstoreatlas.com/illinois/naperville/,https://petstoreatlas.com/stats/
+217,Newark,NJ,New Jersey,10,https://petstoreatlas.com/new-jersey/newark/,https://petstoreatlas.com/stats/
+218,Ontario,CA,California,10,https://petstoreatlas.com/california/ontario/,https://petstoreatlas.com/stats/
+219,Orange,CA,California,10,https://petstoreatlas.com/california/orange/,https://petstoreatlas.com/stats/
+220,Overland Park,KS,Kansas,10,https://petstoreatlas.com/kansas/overland-park/,https://petstoreatlas.com/stats/
+221,Roanoke,VA,Virginia,10,https://petstoreatlas.com/virginia/roanoke/,https://petstoreatlas.com/stats/
+222,Roseville,CA,California,10,https://petstoreatlas.com/california/roseville/,https://petstoreatlas.com/stats/
+223,Sheridan,WY,Wyoming,10,https://petstoreatlas.com/wyoming/sheridan/,https://petstoreatlas.com/stats/
+224,Vista,CA,California,10,https://petstoreatlas.com/california/vista/,https://petstoreatlas.com/stats/
+225,Winchester,VA,Virginia,10,https://petstoreatlas.com/virginia/winchester/,https://petstoreatlas.com/stats/
+226,Anderson,SC,South Carolina,9,https://petstoreatlas.com/south-carolina/anderson/,https://petstoreatlas.com/stats/
+227,Appleton,WI,Wisconsin,9,https://petstoreatlas.com/wisconsin/appleton/,https://petstoreatlas.com/stats/
+228,Bel Air,MD,Maryland,9,https://petstoreatlas.com/maryland/bel-air/,https://petstoreatlas.com/stats/
+229,Bluffton,SC,South Carolina,9,https://petstoreatlas.com/south-carolina/bluffton/,https://petstoreatlas.com/stats/
+230,Castle Rock,CO,Colorado,9,https://petstoreatlas.com/colorado/castle-rock/,https://petstoreatlas.com/stats/
+231,Clarksville,TN,Tennessee,9,https://petstoreatlas.com/tennessee/clarksville/,https://petstoreatlas.com/stats/
+232,Cumming,GA,Georgia,9,https://petstoreatlas.com/georgia/cumming/,https://petstoreatlas.com/stats/
+233,Danbury,CT,Connecticut,9,https://petstoreatlas.com/connecticut/danbury/,https://petstoreatlas.com/stats/
+234,Dover,DE,Delaware,9,https://petstoreatlas.com/delaware/dover/,https://petstoreatlas.com/stats/
+235,Easton,PA,Pennsylvania,9,https://petstoreatlas.com/pennsylvania/easton/,https://petstoreatlas.com/stats/
+236,El Cajon,CA,California,9,https://petstoreatlas.com/california/el-cajon/,https://petstoreatlas.com/stats/
+237,Fayetteville,AR,Arkansas,9,https://petstoreatlas.com/arkansas/fayetteville/,https://petstoreatlas.com/stats/
+238,Fountain Valley,CA,California,9,https://petstoreatlas.com/california/fountain-valley/,https://petstoreatlas.com/stats/
+239,Franklin,TN,Tennessee,9,https://petstoreatlas.com/tennessee/franklin/,https://petstoreatlas.com/stats/
+240,Georgetown,TX,Texas,9,https://petstoreatlas.com/texas/georgetown/,https://petstoreatlas.com/stats/
+241,Gilbert,AZ,Arizona,9,https://petstoreatlas.com/arizona/gilbert/,https://petstoreatlas.com/stats/
+242,Granbury,TX,Texas,9,https://petstoreatlas.com/texas/granbury/,https://petstoreatlas.com/stats/
+243,Grand Junction,CO,Colorado,9,https://petstoreatlas.com/colorado/grand-junction/,https://petstoreatlas.com/stats/
+244,Irvine,CA,California,9,https://petstoreatlas.com/california/irvine/,https://petstoreatlas.com/stats/
+245,Jacksonville,NC,North Carolina,9,https://petstoreatlas.com/north-carolina/jacksonville/,https://petstoreatlas.com/stats/
+246,Jersey City,NJ,New Jersey,9,https://petstoreatlas.com/new-jersey/jersey-city/,https://petstoreatlas.com/stats/
+247,Joplin,MO,Missouri,9,https://petstoreatlas.com/missouri/joplin/,https://petstoreatlas.com/stats/
+248,Lawrenceville,GA,Georgia,9,https://petstoreatlas.com/georgia/lawrenceville/,https://petstoreatlas.com/stats/
+249,Livermore,CA,California,9,https://petstoreatlas.com/california/livermore/,https://petstoreatlas.com/stats/
+250,Menifee,CA,California,9,https://petstoreatlas.com/california/menifee/,https://petstoreatlas.com/stats/

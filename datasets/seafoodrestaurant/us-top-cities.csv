@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,589,https://seafoodrestaurantatlas.com/texas/houston/,https://seafoodrestaurantatlas.com/stats/
+2,New York,NY,New York,356,https://seafoodrestaurantatlas.com/new-york/new-york/,https://seafoodrestaurantatlas.com/stats/
+3,New Orleans,LA,Louisiana,353,https://seafoodrestaurantatlas.com/louisiana/new-orleans/,https://seafoodrestaurantatlas.com/stats/
+4,Chicago,IL,Illinois,290,https://seafoodrestaurantatlas.com/illinois/chicago/,https://seafoodrestaurantatlas.com/stats/
+5,Los Angeles,CA,California,209,https://seafoodrestaurantatlas.com/california/los-angeles/,https://seafoodrestaurantatlas.com/stats/
+6,Dallas,TX,Texas,199,https://seafoodrestaurantatlas.com/texas/dallas/,https://seafoodrestaurantatlas.com/stats/
+7,Jacksonville,FL,Florida,197,https://seafoodrestaurantatlas.com/florida/jacksonville/,https://seafoodrestaurantatlas.com/stats/
+8,Brooklyn,NY,New York,180,https://seafoodrestaurantatlas.com/new-york/brooklyn/,https://seafoodrestaurantatlas.com/stats/
+9,Philadelphia,PA,Pennsylvania,177,https://seafoodrestaurantatlas.com/pennsylvania/philadelphia/,https://seafoodrestaurantatlas.com/stats/
+10,San Antonio,TX,Texas,172,https://seafoodrestaurantatlas.com/texas/san-antonio/,https://seafoodrestaurantatlas.com/stats/
+11,Atlanta,GA,Georgia,171,https://seafoodrestaurantatlas.com/georgia/atlanta/,https://seafoodrestaurantatlas.com/stats/
+12,Baton Rouge,LA,Louisiana,164,https://seafoodrestaurantatlas.com/louisiana/baton-rouge/,https://seafoodrestaurantatlas.com/stats/
+13,Miami,FL,Florida,164,https://seafoodrestaurantatlas.com/florida/miami/,https://seafoodrestaurantatlas.com/stats/
+14,Orlando,FL,Florida,145,https://seafoodrestaurantatlas.com/florida/orlando/,https://seafoodrestaurantatlas.com/stats/
+15,Las Vegas,NV,Nevada,138,https://seafoodrestaurantatlas.com/nevada/las-vegas/,https://seafoodrestaurantatlas.com/stats/
+16,San Diego,CA,California,138,https://seafoodrestaurantatlas.com/california/san-diego/,https://seafoodrestaurantatlas.com/stats/
+17,Baltimore,MD,Maryland,137,https://seafoodrestaurantatlas.com/maryland/baltimore/,https://seafoodrestaurantatlas.com/stats/
+18,San Francisco,CA,California,134,https://seafoodrestaurantatlas.com/california/san-francisco/,https://seafoodrestaurantatlas.com/stats/
+19,Seattle,WA,Washington,129,https://seafoodrestaurantatlas.com/washington/seattle/,https://seafoodrestaurantatlas.com/stats/
+20,Boston,MA,Massachusetts,123,https://seafoodrestaurantatlas.com/massachusetts/boston/,https://seafoodrestaurantatlas.com/stats/
+21,Austin,TX,Texas,119,https://seafoodrestaurantatlas.com/texas/austin/,https://seafoodrestaurantatlas.com/stats/
+22,Indianapolis,IN,Indiana,115,https://seafoodrestaurantatlas.com/indiana/indianapolis/,https://seafoodrestaurantatlas.com/stats/
+23,Lafayette,LA,Louisiana,102,https://seafoodrestaurantatlas.com/louisiana/lafayette/,https://seafoodrestaurantatlas.com/stats/
+24,Memphis,TN,Tennessee,102,https://seafoodrestaurantatlas.com/tennessee/memphis/,https://seafoodrestaurantatlas.com/stats/
+25,Detroit,MI,Michigan,101,https://seafoodrestaurantatlas.com/michigan/detroit/,https://seafoodrestaurantatlas.com/stats/
+26,Virginia Beach,VA,Virginia,98,https://seafoodrestaurantatlas.com/virginia/virginia-beach/,https://seafoodrestaurantatlas.com/stats/
+27,Washington,DC,District of Columbia,98,https://seafoodrestaurantatlas.com/district-of-columbia/washington/,https://seafoodrestaurantatlas.com/stats/
+28,Tampa,FL,Florida,95,https://seafoodrestaurantatlas.com/florida/tampa/,https://seafoodrestaurantatlas.com/stats/
+29,Charlotte,NC,North Carolina,86,https://seafoodrestaurantatlas.com/north-carolina/charlotte/,https://seafoodrestaurantatlas.com/stats/
+30,Louisville,KY,Kentucky,82,https://seafoodrestaurantatlas.com/kentucky/louisville/,https://seafoodrestaurantatlas.com/stats/
+31,Shreveport,LA,Louisiana,80,https://seafoodrestaurantatlas.com/louisiana/shreveport/,https://seafoodrestaurantatlas.com/stats/
+32,Portland,OR,Oregon,78,https://seafoodrestaurantatlas.com/oregon/portland/,https://seafoodrestaurantatlas.com/stats/
+33,Fort Lauderdale,FL,Florida,77,https://seafoodrestaurantatlas.com/florida/fort-lauderdale/,https://seafoodrestaurantatlas.com/stats/
+34,Fort Worth,TX,Texas,76,https://seafoodrestaurantatlas.com/texas/fort-worth/,https://seafoodrestaurantatlas.com/stats/
+35,Phoenix,AZ,Arizona,74,https://seafoodrestaurantatlas.com/arizona/phoenix/,https://seafoodrestaurantatlas.com/stats/
+36,San Jose,CA,California,72,https://seafoodrestaurantatlas.com/california/san-jose/,https://seafoodrestaurantatlas.com/stats/
+37,Bronx,NY,New York,70,https://seafoodrestaurantatlas.com/new-york/bronx/,https://seafoodrestaurantatlas.com/stats/
+38,Savannah,GA,Georgia,70,https://seafoodrestaurantatlas.com/georgia/savannah/,https://seafoodrestaurantatlas.com/stats/
+39,Columbus,OH,Ohio,68,https://seafoodrestaurantatlas.com/ohio/columbus/,https://seafoodrestaurantatlas.com/stats/
+40,Naples,FL,Florida,67,https://seafoodrestaurantatlas.com/florida/naples/,https://seafoodrestaurantatlas.com/stats/
+41,Richmond,VA,Virginia,67,https://seafoodrestaurantatlas.com/virginia/richmond/,https://seafoodrestaurantatlas.com/stats/
+42,Key West,FL,Florida,66,https://seafoodrestaurantatlas.com/florida/key-west/,https://seafoodrestaurantatlas.com/stats/
+43,Honolulu,HI,Hawaii,65,https://seafoodrestaurantatlas.com/hawaii/honolulu/,https://seafoodrestaurantatlas.com/stats/
+44,Mobile,AL,Alabama,65,https://seafoodrestaurantatlas.com/alabama/mobile/,https://seafoodrestaurantatlas.com/stats/
+45,Ocean City,MD,Maryland,65,https://seafoodrestaurantatlas.com/maryland/ocean-city/,https://seafoodrestaurantatlas.com/stats/
+46,Sarasota,FL,Florida,65,https://seafoodrestaurantatlas.com/florida/sarasota/,https://seafoodrestaurantatlas.com/stats/
+47,Charleston,SC,South Carolina,62,https://seafoodrestaurantatlas.com/south-carolina/charleston/,https://seafoodrestaurantatlas.com/stats/
+48,Denver,CO,Colorado,62,https://seafoodrestaurantatlas.com/colorado/denver/,https://seafoodrestaurantatlas.com/stats/
+49,Pensacola,FL,Florida,62,https://seafoodrestaurantatlas.com/florida/pensacola/,https://seafoodrestaurantatlas.com/stats/
+50,El Paso,TX,Texas,61,https://seafoodrestaurantatlas.com/texas/el-paso/,https://seafoodrestaurantatlas.com/stats/
+51,Lake Charles,LA,Louisiana,61,https://seafoodrestaurantatlas.com/louisiana/lake-charles/,https://seafoodrestaurantatlas.com/stats/
+52,Myrtle Beach,SC,South Carolina,61,https://seafoodrestaurantatlas.com/south-carolina/myrtle-beach/,https://seafoodrestaurantatlas.com/stats/
+53,Sacramento,CA,California,59,https://seafoodrestaurantatlas.com/california/sacramento/,https://seafoodrestaurantatlas.com/stats/
+54,St Petersburg,FL,Florida,59,https://seafoodrestaurantatlas.com/florida/st-petersburg/,https://seafoodrestaurantatlas.com/stats/
+55,Norfolk,VA,Virginia,58,https://seafoodrestaurantatlas.com/virginia/norfolk/,https://seafoodrestaurantatlas.com/stats/
+56,Birmingham,AL,Alabama,56,https://seafoodrestaurantatlas.com/alabama/birmingham/,https://seafoodrestaurantatlas.com/stats/
+57,Cincinnati,OH,Ohio,56,https://seafoodrestaurantatlas.com/ohio/cincinnati/,https://seafoodrestaurantatlas.com/stats/
+58,Kansas City,MO,Missouri,55,https://seafoodrestaurantatlas.com/missouri/kansas-city/,https://seafoodrestaurantatlas.com/stats/
+59,Arlington,TX,Texas,54,https://seafoodrestaurantatlas.com/texas/arlington/,https://seafoodrestaurantatlas.com/stats/
+60,Metairie,LA,Louisiana,54,https://seafoodrestaurantatlas.com/louisiana/metairie/,https://seafoodrestaurantatlas.com/stats/
+61,Oklahoma City,OK,Oklahoma,54,https://seafoodrestaurantatlas.com/oklahoma/oklahoma-city/,https://seafoodrestaurantatlas.com/stats/
+62,Corpus Christi,TX,Texas,53,https://seafoodrestaurantatlas.com/texas/corpus-christi/,https://seafoodrestaurantatlas.com/stats/
+63,Nashville,TN,Tennessee,53,https://seafoodrestaurantatlas.com/tennessee/nashville/,https://seafoodrestaurantatlas.com/stats/
+64,Tallahassee,FL,Florida,53,https://seafoodrestaurantatlas.com/florida/tallahassee/,https://seafoodrestaurantatlas.com/stats/
+65,Houma,LA,Louisiana,52,https://seafoodrestaurantatlas.com/louisiana/houma/,https://seafoodrestaurantatlas.com/stats/
+66,Columbia,SC,South Carolina,51,https://seafoodrestaurantatlas.com/south-carolina/columbia/,https://seafoodrestaurantatlas.com/stats/
+67,Katy,TX,Texas,51,https://seafoodrestaurantatlas.com/texas/katy/,https://seafoodrestaurantatlas.com/stats/
+68,Pittsburgh,PA,Pennsylvania,51,https://seafoodrestaurantatlas.com/pennsylvania/pittsburgh/,https://seafoodrestaurantatlas.com/stats/
+69,Wilmington,NC,North Carolina,50,https://seafoodrestaurantatlas.com/north-carolina/wilmington/,https://seafoodrestaurantatlas.com/stats/
+70,Destin,FL,Florida,48,https://seafoodrestaurantatlas.com/florida/destin/,https://seafoodrestaurantatlas.com/stats/
+71,Hilton Head Island,SC,South Carolina,47,https://seafoodrestaurantatlas.com/south-carolina/hilton-head-island/,https://seafoodrestaurantatlas.com/stats/
+72,Long Beach,CA,California,47,https://seafoodrestaurantatlas.com/california/long-beach/,https://seafoodrestaurantatlas.com/stats/
+73,Portland,ME,Maine,47,https://seafoodrestaurantatlas.com/maine/portland/,https://seafoodrestaurantatlas.com/stats/
+74,Beaumont,TX,Texas,46,https://seafoodrestaurantatlas.com/texas/beaumont/,https://seafoodrestaurantatlas.com/stats/
+75,Miami Beach,FL,Florida,46,https://seafoodrestaurantatlas.com/florida/miami-beach/,https://seafoodrestaurantatlas.com/stats/
+76,Milwaukee,WI,Wisconsin,46,https://seafoodrestaurantatlas.com/wisconsin/milwaukee/,https://seafoodrestaurantatlas.com/stats/
+77,St Augustine,FL,Florida,45,https://seafoodrestaurantatlas.com/florida/st-augustine/,https://seafoodrestaurantatlas.com/stats/
+78,Panama City,FL,Florida,44,https://seafoodrestaurantatlas.com/florida/panama-city/,https://seafoodrestaurantatlas.com/stats/
+79,St Louis,MO,Missouri,44,https://seafoodrestaurantatlas.com/missouri/st-louis/,https://seafoodrestaurantatlas.com/stats/
+80,Fort Myers,FL,Florida,43,https://seafoodrestaurantatlas.com/florida/fort-myers/,https://seafoodrestaurantatlas.com/stats/
+81,Galveston,TX,Texas,41,https://seafoodrestaurantatlas.com/texas/galveston/,https://seafoodrestaurantatlas.com/stats/
+82,Plano,TX,Texas,41,https://seafoodrestaurantatlas.com/texas/plano/,https://seafoodrestaurantatlas.com/stats/
+83,Jackson,MS,Mississippi,40,https://seafoodrestaurantatlas.com/mississippi/jackson/,https://seafoodrestaurantatlas.com/stats/
+84,Raleigh,NC,North Carolina,40,https://seafoodrestaurantatlas.com/north-carolina/raleigh/,https://seafoodrestaurantatlas.com/stats/
+85,West Palm Beach,FL,Florida,40,https://seafoodrestaurantatlas.com/florida/west-palm-beach/,https://seafoodrestaurantatlas.com/stats/
+86,Decatur,GA,Georgia,39,https://seafoodrestaurantatlas.com/georgia/decatur/,https://seafoodrestaurantatlas.com/stats/
+87,Gulf Shores,AL,Alabama,39,https://seafoodrestaurantatlas.com/alabama/gulf-shores/,https://seafoodrestaurantatlas.com/stats/
+88,Little Rock,AR,Arkansas,39,https://seafoodrestaurantatlas.com/arkansas/little-rock/,https://seafoodrestaurantatlas.com/stats/
+89,North Charleston,SC,South Carolina,39,https://seafoodrestaurantatlas.com/south-carolina/north-charleston/,https://seafoodrestaurantatlas.com/stats/
+90,Cleveland,OH,Ohio,38,https://seafoodrestaurantatlas.com/ohio/cleveland/,https://seafoodrestaurantatlas.com/stats/
+91,Humble,TX,Texas,38,https://seafoodrestaurantatlas.com/texas/humble/,https://seafoodrestaurantatlas.com/stats/
+92,Montgomery,AL,Alabama,38,https://seafoodrestaurantatlas.com/alabama/montgomery/,https://seafoodrestaurantatlas.com/stats/
+93,Newport News,VA,Virginia,37,https://seafoodrestaurantatlas.com/virginia/newport-news/,https://seafoodrestaurantatlas.com/stats/
+94,Panama City Beach,FL,Florida,37,https://seafoodrestaurantatlas.com/florida/panama-city-beach/,https://seafoodrestaurantatlas.com/stats/
+95,Spring,TX,Texas,36,https://seafoodrestaurantatlas.com/texas/spring/,https://seafoodrestaurantatlas.com/stats/
+96,Minneapolis,MN,Minnesota,35,https://seafoodrestaurantatlas.com/minnesota/minneapolis/,https://seafoodrestaurantatlas.com/stats/
+97,Monterey,CA,California,35,https://seafoodrestaurantatlas.com/california/monterey/,https://seafoodrestaurantatlas.com/stats/
+98,Daytona Beach,FL,Florida,34,https://seafoodrestaurantatlas.com/florida/daytona-beach/,https://seafoodrestaurantatlas.com/stats/
+99,Durham,NC,North Carolina,34,https://seafoodrestaurantatlas.com/north-carolina/durham/,https://seafoodrestaurantatlas.com/stats/
+100,Gulfport,MS,Mississippi,34,https://seafoodrestaurantatlas.com/mississippi/gulfport/,https://seafoodrestaurantatlas.com/stats/
+101,Macon,GA,Georgia,34,https://seafoodrestaurantatlas.com/georgia/macon/,https://seafoodrestaurantatlas.com/stats/
+102,Murrells Inlet,SC,South Carolina,34,https://seafoodrestaurantatlas.com/south-carolina/murrells-inlet/,https://seafoodrestaurantatlas.com/stats/
+103,Newark,NJ,New Jersey,34,https://seafoodrestaurantatlas.com/new-jersey/newark/,https://seafoodrestaurantatlas.com/stats/
+104,Oakland,CA,California,34,https://seafoodrestaurantatlas.com/california/oakland/,https://seafoodrestaurantatlas.com/stats/
+105,Slidell,LA,Louisiana,34,https://seafoodrestaurantatlas.com/louisiana/slidell/,https://seafoodrestaurantatlas.com/stats/
+106,Albuquerque,NM,New Mexico,33,https://seafoodrestaurantatlas.com/new-mexico/albuquerque/,https://seafoodrestaurantatlas.com/stats/
+107,Hammond,LA,Louisiana,33,https://seafoodrestaurantatlas.com/louisiana/hammond/,https://seafoodrestaurantatlas.com/stats/
+108,Hollywood,FL,Florida,33,https://seafoodrestaurantatlas.com/florida/hollywood/,https://seafoodrestaurantatlas.com/stats/
+109,Orange Beach,AL,Alabama,33,https://seafoodrestaurantatlas.com/alabama/orange-beach/,https://seafoodrestaurantatlas.com/stats/
+110,Tulsa,OK,Oklahoma,33,https://seafoodrestaurantatlas.com/oklahoma/tulsa/,https://seafoodrestaurantatlas.com/stats/
+111,Greensboro,NC,North Carolina,32,https://seafoodrestaurantatlas.com/north-carolina/greensboro/,https://seafoodrestaurantatlas.com/stats/
+112,Marietta,GA,Georgia,32,https://seafoodrestaurantatlas.com/georgia/marietta/,https://seafoodrestaurantatlas.com/stats/
+113,McAllen,TX,Texas,32,https://seafoodrestaurantatlas.com/texas/mcallen/,https://seafoodrestaurantatlas.com/stats/
+114,Chattanooga,TN,Tennessee,31,https://seafoodrestaurantatlas.com/tennessee/chattanooga/,https://seafoodrestaurantatlas.com/stats/
+115,Columbus,GA,Georgia,31,https://seafoodrestaurantatlas.com/georgia/columbus/,https://seafoodrestaurantatlas.com/stats/
+116,North Myrtle Beach,SC,South Carolina,31,https://seafoodrestaurantatlas.com/south-carolina/north-myrtle-beach/,https://seafoodrestaurantatlas.com/stats/
+117,Omaha,NE,Nebraska,31,https://seafoodrestaurantatlas.com/nebraska/omaha/,https://seafoodrestaurantatlas.com/stats/
+118,Pompano Beach,FL,Florida,31,https://seafoodrestaurantatlas.com/florida/pompano-beach/,https://seafoodrestaurantatlas.com/stats/
+119,Boca Raton,FL,Florida,30,https://seafoodrestaurantatlas.com/florida/boca-raton/,https://seafoodrestaurantatlas.com/stats/
+120,Colorado Springs,CO,Colorado,30,https://seafoodrestaurantatlas.com/colorado/colorado-springs/,https://seafoodrestaurantatlas.com/stats/
+121,Hampton,VA,Virginia,30,https://seafoodrestaurantatlas.com/virginia/hampton/,https://seafoodrestaurantatlas.com/stats/
+122,New Iberia,LA,Louisiana,30,https://seafoodrestaurantatlas.com/louisiana/new-iberia/,https://seafoodrestaurantatlas.com/stats/
+123,Bossier City,LA,Louisiana,29,https://seafoodrestaurantatlas.com/louisiana/bossier-city/,https://seafoodrestaurantatlas.com/stats/
+124,Greenville,SC,South Carolina,29,https://seafoodrestaurantatlas.com/south-carolina/greenville/,https://seafoodrestaurantatlas.com/stats/
+125,Monroe,LA,Louisiana,29,https://seafoodrestaurantatlas.com/louisiana/monroe/,https://seafoodrestaurantatlas.com/stats/
+126,Pearland,TX,Texas,29,https://seafoodrestaurantatlas.com/texas/pearland/,https://seafoodrestaurantatlas.com/stats/
+127,Brownsville,TX,Texas,28,https://seafoodrestaurantatlas.com/texas/brownsville/,https://seafoodrestaurantatlas.com/stats/
+128,Gainesville,FL,Florida,28,https://seafoodrestaurantatlas.com/florida/gainesville/,https://seafoodrestaurantatlas.com/stats/
+129,Garden Grove,CA,California,28,https://seafoodrestaurantatlas.com/california/garden-grove/,https://seafoodrestaurantatlas.com/stats/
+130,Kissimmee,FL,Florida,28,https://seafoodrestaurantatlas.com/florida/kissimmee/,https://seafoodrestaurantatlas.com/stats/
+131,Rehoboth Beach,DE,Delaware,28,https://seafoodrestaurantatlas.com/delaware/rehoboth-beach/,https://seafoodrestaurantatlas.com/stats/
+132,Santa Barbara,CA,California,28,https://seafoodrestaurantatlas.com/california/santa-barbara/,https://seafoodrestaurantatlas.com/stats/
+133,St Pete Beach,FL,Florida,28,https://seafoodrestaurantatlas.com/florida/st-pete-beach/,https://seafoodrestaurantatlas.com/stats/
+134,Wichita,KS,Kansas,28,https://seafoodrestaurantatlas.com/kansas/wichita/,https://seafoodrestaurantatlas.com/stats/
+135,Augusta,GA,Georgia,27,https://seafoodrestaurantatlas.com/georgia/augusta/,https://seafoodrestaurantatlas.com/stats/
+136,Chesapeake,VA,Virginia,27,https://seafoodrestaurantatlas.com/virginia/chesapeake/,https://seafoodrestaurantatlas.com/stats/
+137,Clearwater,FL,Florida,27,https://seafoodrestaurantatlas.com/florida/clearwater/,https://seafoodrestaurantatlas.com/stats/
+138,Kenner,LA,Louisiana,27,https://seafoodrestaurantatlas.com/louisiana/kenner/,https://seafoodrestaurantatlas.com/stats/
+139,Alexandria,LA,Louisiana,26,https://seafoodrestaurantatlas.com/louisiana/alexandria/,https://seafoodrestaurantatlas.com/stats/
+140,Baytown,TX,Texas,26,https://seafoodrestaurantatlas.com/texas/baytown/,https://seafoodrestaurantatlas.com/stats/
+141,Breaux Bridge,LA,Louisiana,26,https://seafoodrestaurantatlas.com/louisiana/breaux-bridge/,https://seafoodrestaurantatlas.com/stats/
+142,Huntsville,AL,Alabama,26,https://seafoodrestaurantatlas.com/alabama/huntsville/,https://seafoodrestaurantatlas.com/stats/
+143,Lakeland,FL,Florida,26,https://seafoodrestaurantatlas.com/florida/lakeland/,https://seafoodrestaurantatlas.com/stats/
+144,Mesa,AZ,Arizona,26,https://seafoodrestaurantatlas.com/arizona/mesa/,https://seafoodrestaurantatlas.com/stats/
+145,Missouri City,TX,Texas,26,https://seafoodrestaurantatlas.com/texas/missouri-city/,https://seafoodrestaurantatlas.com/stats/
+146,Newport,RI,Rhode Island,26,https://seafoodrestaurantatlas.com/rhode-island/newport/,https://seafoodrestaurantatlas.com/stats/
+147,Portsmouth,VA,Virginia,26,https://seafoodrestaurantatlas.com/virginia/portsmouth/,https://seafoodrestaurantatlas.com/stats/
+148,Santa Rosa Beach,FL,Florida,26,https://seafoodrestaurantatlas.com/florida/santa-rosa-beach/,https://seafoodrestaurantatlas.com/stats/
+149,Stuart,FL,Florida,26,https://seafoodrestaurantatlas.com/florida/stuart/,https://seafoodrestaurantatlas.com/stats/
+150,Annapolis,MD,Maryland,25,https://seafoodrestaurantatlas.com/maryland/annapolis/,https://seafoodrestaurantatlas.com/stats/
+151,Biloxi,MS,Mississippi,25,https://seafoodrestaurantatlas.com/mississippi/biloxi/,https://seafoodrestaurantatlas.com/stats/
+152,Gloucester,MA,Massachusetts,25,https://seafoodrestaurantatlas.com/massachusetts/gloucester/,https://seafoodrestaurantatlas.com/stats/
+153,Knoxville,TN,Tennessee,25,https://seafoodrestaurantatlas.com/tennessee/knoxville/,https://seafoodrestaurantatlas.com/stats/
+154,Lexington,KY,Kentucky,25,https://seafoodrestaurantatlas.com/kentucky/lexington/,https://seafoodrestaurantatlas.com/stats/
+155,Redondo Beach,CA,California,25,https://seafoodrestaurantatlas.com/california/redondo-beach/,https://seafoodrestaurantatlas.com/stats/
+156,Tucson,AZ,Arizona,25,https://seafoodrestaurantatlas.com/arizona/tucson/,https://seafoodrestaurantatlas.com/stats/
+157,Tyler,TX,Texas,25,https://seafoodrestaurantatlas.com/texas/tyler/,https://seafoodrestaurantatlas.com/stats/
+158,Anchorage,AK,Alaska,24,https://seafoodrestaurantatlas.com/alaska/anchorage/,https://seafoodrestaurantatlas.com/stats/
+159,Buffalo,NY,New York,24,https://seafoodrestaurantatlas.com/new-york/buffalo/,https://seafoodrestaurantatlas.com/stats/
+160,Dayton,OH,Ohio,24,https://seafoodrestaurantatlas.com/ohio/dayton/,https://seafoodrestaurantatlas.com/stats/
+161,Hattiesburg,MS,Mississippi,24,https://seafoodrestaurantatlas.com/mississippi/hattiesburg/,https://seafoodrestaurantatlas.com/stats/
+162,Ocala,FL,Florida,24,https://seafoodrestaurantatlas.com/florida/ocala/,https://seafoodrestaurantatlas.com/stats/
+163,Opelousas,LA,Louisiana,24,https://seafoodrestaurantatlas.com/louisiana/opelousas/,https://seafoodrestaurantatlas.com/stats/
+164,Saint Louis,MO,Missouri,24,https://seafoodrestaurantatlas.com/missouri/saint-louis/,https://seafoodrestaurantatlas.com/stats/
+165,Tacoma,WA,Washington,24,https://seafoodrestaurantatlas.com/washington/tacoma/,https://seafoodrestaurantatlas.com/stats/
+166,Wilmington,DE,Delaware,24,https://seafoodrestaurantatlas.com/delaware/wilmington/,https://seafoodrestaurantatlas.com/stats/
+167,Bradenton,FL,Florida,23,https://seafoodrestaurantatlas.com/florida/bradenton/,https://seafoodrestaurantatlas.com/stats/
+168,Cape Coral,FL,Florida,23,https://seafoodrestaurantatlas.com/florida/cape-coral/,https://seafoodrestaurantatlas.com/stats/
+169,Fredericksburg,VA,Virginia,23,https://seafoodrestaurantatlas.com/virginia/fredericksburg/,https://seafoodrestaurantatlas.com/stats/
+170,Garland,TX,Texas,23,https://seafoodrestaurantatlas.com/texas/garland/,https://seafoodrestaurantatlas.com/stats/
+171,Scottsdale,AZ,Arizona,23,https://seafoodrestaurantatlas.com/arizona/scottsdale/,https://seafoodrestaurantatlas.com/stats/
+172,Sugar Land,TX,Texas,23,https://seafoodrestaurantatlas.com/texas/sugar-land/,https://seafoodrestaurantatlas.com/stats/
+173,Broussard,LA,Louisiana,22,https://seafoodrestaurantatlas.com/louisiana/broussard/,https://seafoodrestaurantatlas.com/stats/
+174,Fayetteville,NC,North Carolina,22,https://seafoodrestaurantatlas.com/north-carolina/fayetteville/,https://seafoodrestaurantatlas.com/stats/
+175,Fort Myers Beach,FL,Florida,22,https://seafoodrestaurantatlas.com/florida/fort-myers-beach/,https://seafoodrestaurantatlas.com/stats/
+176,Fort Walton Beach,FL,Florida,22,https://seafoodrestaurantatlas.com/florida/fort-walton-beach/,https://seafoodrestaurantatlas.com/stats/
+177,Killeen,TX,Texas,22,https://seafoodrestaurantatlas.com/texas/killeen/,https://seafoodrestaurantatlas.com/stats/
+178,Melbourne,FL,Florida,22,https://seafoodrestaurantatlas.com/florida/melbourne/,https://seafoodrestaurantatlas.com/stats/
+179,Newport Beach,CA,California,22,https://seafoodrestaurantatlas.com/california/newport-beach/,https://seafoodrestaurantatlas.com/stats/
+180,Port Arthur,TX,Texas,22,https://seafoodrestaurantatlas.com/texas/port-arthur/,https://seafoodrestaurantatlas.com/stats/
+181,Rochester,NY,New York,22,https://seafoodrestaurantatlas.com/new-york/rochester/,https://seafoodrestaurantatlas.com/stats/
+182,Santa Ana,CA,California,22,https://seafoodrestaurantatlas.com/california/santa-ana/,https://seafoodrestaurantatlas.com/stats/
+183,Wildwood,NJ,New Jersey,22,https://seafoodrestaurantatlas.com/new-jersey/wildwood/,https://seafoodrestaurantatlas.com/stats/
+184,Bar Harbor,ME,Maine,21,https://seafoodrestaurantatlas.com/maine/bar-harbor/,https://seafoodrestaurantatlas.com/stats/
+185,Covington,LA,Louisiana,21,https://seafoodrestaurantatlas.com/louisiana/covington/,https://seafoodrestaurantatlas.com/stats/
+186,Cypress,TX,Texas,21,https://seafoodrestaurantatlas.com/texas/cypress/,https://seafoodrestaurantatlas.com/stats/
+187,Gonzales,LA,Louisiana,21,https://seafoodrestaurantatlas.com/louisiana/gonzales/,https://seafoodrestaurantatlas.com/stats/
+188,Irvine,CA,California,21,https://seafoodrestaurantatlas.com/california/irvine/,https://seafoodrestaurantatlas.com/stats/
+189,Lahaina,HI,Hawaii,21,https://seafoodrestaurantatlas.com/hawaii/lahaina/,https://seafoodrestaurantatlas.com/stats/
+190,Lubbock,TX,Texas,21,https://seafoodrestaurantatlas.com/texas/lubbock/,https://seafoodrestaurantatlas.com/stats/
+191,Staten Island,NY,New York,21,https://seafoodrestaurantatlas.com/new-york/staten-island/,https://seafoodrestaurantatlas.com/stats/
+192,Thibodaux,LA,Louisiana,21,https://seafoodrestaurantatlas.com/louisiana/thibodaux/,https://seafoodrestaurantatlas.com/stats/
+193,Gretna,LA,Louisiana,20,https://seafoodrestaurantatlas.com/louisiana/gretna/,https://seafoodrestaurantatlas.com/stats/
+194,Islamorada,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/islamorada/,https://seafoodrestaurantatlas.com/stats/
+195,Jacksonville Beach,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/jacksonville-beach/,https://seafoodrestaurantatlas.com/stats/
+196,Jamaica,NY,New York,20,https://seafoodrestaurantatlas.com/new-york/jamaica/,https://seafoodrestaurantatlas.com/stats/
+197,Key Largo,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/key-largo/,https://seafoodrestaurantatlas.com/stats/
+198,Lawrenceville,GA,Georgia,20,https://seafoodrestaurantatlas.com/georgia/lawrenceville/,https://seafoodrestaurantatlas.com/stats/
+199,Lewisville,TX,Texas,20,https://seafoodrestaurantatlas.com/texas/lewisville/,https://seafoodrestaurantatlas.com/stats/
+200,Longview,TX,Texas,20,https://seafoodrestaurantatlas.com/texas/longview/,https://seafoodrestaurantatlas.com/stats/
+201,Marco Island,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/marco-island/,https://seafoodrestaurantatlas.com/stats/
+202,Ocean City,NJ,New Jersey,20,https://seafoodrestaurantatlas.com/new-jersey/ocean-city/,https://seafoodrestaurantatlas.com/stats/
+203,Port Aransas,TX,Texas,20,https://seafoodrestaurantatlas.com/texas/port-aransas/,https://seafoodrestaurantatlas.com/stats/
+204,Providence,RI,Rhode Island,20,https://seafoodrestaurantatlas.com/rhode-island/providence/,https://seafoodrestaurantatlas.com/stats/
+205,Sanford,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/sanford/,https://seafoodrestaurantatlas.com/stats/
+206,Winter Haven,FL,Florida,20,https://seafoodrestaurantatlas.com/florida/winter-haven/,https://seafoodrestaurantatlas.com/stats/
+207,Albany,GA,Georgia,19,https://seafoodrestaurantatlas.com/georgia/albany/,https://seafoodrestaurantatlas.com/stats/
+208,Alexandria,VA,Virginia,19,https://seafoodrestaurantatlas.com/virginia/alexandria/,https://seafoodrestaurantatlas.com/stats/
+209,Chula Vista,CA,California,19,https://seafoodrestaurantatlas.com/california/chula-vista/,https://seafoodrestaurantatlas.com/stats/
+210,Fort Wayne,IN,Indiana,19,https://seafoodrestaurantatlas.com/indiana/fort-wayne/,https://seafoodrestaurantatlas.com/stats/
+211,Fresno,CA,California,19,https://seafoodrestaurantatlas.com/california/fresno/,https://seafoodrestaurantatlas.com/stats/
+212,Gary,IN,Indiana,19,https://seafoodrestaurantatlas.com/indiana/gary/,https://seafoodrestaurantatlas.com/stats/
+213,Henrico,VA,Virginia,19,https://seafoodrestaurantatlas.com/virginia/henrico/,https://seafoodrestaurantatlas.com/stats/
+214,Mandeville,LA,Louisiana,19,https://seafoodrestaurantatlas.com/louisiana/mandeville/,https://seafoodrestaurantatlas.com/stats/
+215,Montauk,NY,New York,19,https://seafoodrestaurantatlas.com/new-york/montauk/,https://seafoodrestaurantatlas.com/stats/
+216,Mt Pleasant,SC,South Carolina,19,https://seafoodrestaurantatlas.com/south-carolina/mt-pleasant/,https://seafoodrestaurantatlas.com/stats/
+217,Murfreesboro,TN,Tennessee,19,https://seafoodrestaurantatlas.com/tennessee/murfreesboro/,https://seafoodrestaurantatlas.com/stats/
+218,Riverside,CA,California,19,https://seafoodrestaurantatlas.com/california/riverside/,https://seafoodrestaurantatlas.com/stats/
+219,Saint Petersburg,FL,Florida,19,https://seafoodrestaurantatlas.com/florida/saint-petersburg/,https://seafoodrestaurantatlas.com/stats/
+220,Santa Monica,CA,California,19,https://seafoodrestaurantatlas.com/california/santa-monica/,https://seafoodrestaurantatlas.com/stats/
+221,Duluth,GA,Georgia,18,https://seafoodrestaurantatlas.com/georgia/duluth/,https://seafoodrestaurantatlas.com/stats/
+222,Flushing,NY,New York,18,https://seafoodrestaurantatlas.com/new-york/flushing/,https://seafoodrestaurantatlas.com/stats/
+223,Fort Pierce,FL,Florida,18,https://seafoodrestaurantatlas.com/florida/fort-pierce/,https://seafoodrestaurantatlas.com/stats/
+224,Grand Rapids,MI,Michigan,18,https://seafoodrestaurantatlas.com/michigan/grand-rapids/,https://seafoodrestaurantatlas.com/stats/
+225,Harvey,LA,Louisiana,18,https://seafoodrestaurantatlas.com/louisiana/harvey/,https://seafoodrestaurantatlas.com/stats/
+226,Hialeah,FL,Florida,18,https://seafoodrestaurantatlas.com/florida/hialeah/,https://seafoodrestaurantatlas.com/stats/
+227,Jupiter,FL,Florida,18,https://seafoodrestaurantatlas.com/florida/jupiter/,https://seafoodrestaurantatlas.com/stats/
+228,Madison,WI,Wisconsin,18,https://seafoodrestaurantatlas.com/wisconsin/madison/,https://seafoodrestaurantatlas.com/stats/
+229,Mesquite,TX,Texas,18,https://seafoodrestaurantatlas.com/texas/mesquite/,https://seafoodrestaurantatlas.com/stats/
+230,Miramar Beach,FL,Florida,18,https://seafoodrestaurantatlas.com/florida/miramar-beach/,https://seafoodrestaurantatlas.com/stats/
+231,Nags Head,NC,North Carolina,18,https://seafoodrestaurantatlas.com/north-carolina/nags-head/,https://seafoodrestaurantatlas.com/stats/
+232,Newport,OR,Oregon,18,https://seafoodrestaurantatlas.com/oregon/newport/,https://seafoodrestaurantatlas.com/stats/
+233,Ocean Springs,MS,Mississippi,18,https://seafoodrestaurantatlas.com/mississippi/ocean-springs/,https://seafoodrestaurantatlas.com/stats/
+234,Odessa,TX,Texas,18,https://seafoodrestaurantatlas.com/texas/odessa/,https://seafoodrestaurantatlas.com/stats/
+235,Pembroke Pines,FL,Florida,18,https://seafoodrestaurantatlas.com/florida/pembroke-pines/,https://seafoodrestaurantatlas.com/stats/
+236,Richardson,TX,Texas,18,https://seafoodrestaurantatlas.com/texas/richardson/,https://seafoodrestaurantatlas.com/stats/
+237,Round Rock,TX,Texas,18,https://seafoodrestaurantatlas.com/texas/round-rock/,https://seafoodrestaurantatlas.com/stats/
+238,Silver Spring,MD,Maryland,18,https://seafoodrestaurantatlas.com/maryland/silver-spring/,https://seafoodrestaurantatlas.com/stats/
+239,Springfield,MO,Missouri,18,https://seafoodrestaurantatlas.com/missouri/springfield/,https://seafoodrestaurantatlas.com/stats/
+240,Waco,TX,Texas,18,https://seafoodrestaurantatlas.com/texas/waco/,https://seafoodrestaurantatlas.com/stats/
+241,West Monroe,LA,Louisiana,18,https://seafoodrestaurantatlas.com/louisiana/west-monroe/,https://seafoodrestaurantatlas.com/stats/
+242,Anaheim,CA,California,17,https://seafoodrestaurantatlas.com/california/anaheim/,https://seafoodrestaurantatlas.com/stats/
+243,Bakersfield,CA,California,17,https://seafoodrestaurantatlas.com/california/bakersfield/,https://seafoodrestaurantatlas.com/stats/
+244,Costa Mesa,CA,California,17,https://seafoodrestaurantatlas.com/california/costa-mesa/,https://seafoodrestaurantatlas.com/stats/
+245,Hot Springs,AR,Arkansas,17,https://seafoodrestaurantatlas.com/arkansas/hot-springs/,https://seafoodrestaurantatlas.com/stats/
+246,Hyannis,MA,Massachusetts,17,https://seafoodrestaurantatlas.com/massachusetts/hyannis/,https://seafoodrestaurantatlas.com/stats/
+247,Jensen Beach,FL,Florida,17,https://seafoodrestaurantatlas.com/florida/jensen-beach/,https://seafoodrestaurantatlas.com/stats/
+248,Jonesboro,GA,Georgia,17,https://seafoodrestaurantatlas.com/georgia/jonesboro/,https://seafoodrestaurantatlas.com/stats/
+249,Marathon,FL,Florida,17,https://seafoodrestaurantatlas.com/florida/marathon/,https://seafoodrestaurantatlas.com/stats/
+250,Meridian,MS,Mississippi,17,https://seafoodrestaurantatlas.com/mississippi/meridian/,https://seafoodrestaurantatlas.com/stats/

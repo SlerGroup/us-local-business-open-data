@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,4068,39431263,10.32,55.2,22.3,https://localbutcheratlas.com/stats/
+NY,New York,3405,19867248,17.14,44.8,18.1,https://localbutcheratlas.com/stats/
+TX,Texas,2666,31290831,8.52,50.9,19.1,https://localbutcheratlas.com/stats/
+FL,Florida,1878,23372215,8.04,53.0,22.4,https://localbutcheratlas.com/stats/
+PA,Pennsylvania,1680,13078751,12.85,50.5,23.0,https://localbutcheratlas.com/stats/
+IL,Illinois,1275,12710158,10.03,58.0,25.0,https://localbutcheratlas.com/stats/
+MI,Michigan,1160,10140459,11.44,58.4,25.7,https://localbutcheratlas.com/stats/
+OH,Ohio,1116,11883304,9.39,58.6,28.5,https://localbutcheratlas.com/stats/
+NJ,New Jersey,1102,9500851,11.6,58.7,25.8,https://localbutcheratlas.com/stats/
+GA,Georgia,1051,11180878,9.4,45.5,17.6,https://localbutcheratlas.com/stats/
+NC,North Carolina,972,11046024,8.8,52.0,22.1,https://localbutcheratlas.com/stats/
+WI,Wisconsin,944,5960975,15.84,65.3,30.6,https://localbutcheratlas.com/stats/
+WA,Washington,854,7958180,10.73,54.4,24.1,https://localbutcheratlas.com/stats/
+MA,Massachusetts,839,7136171,11.76,62.0,28.6,https://localbutcheratlas.com/stats/
+VA,Virginia,755,8811195,8.57,51.4,21.9,https://localbutcheratlas.com/stats/
+MN,Minnesota,720,5793151,12.43,60.4,30.0,https://localbutcheratlas.com/stats/
+CO,Colorado,698,5957493,11.72,62.5,28.8,https://localbutcheratlas.com/stats/
+MO,Missouri,655,6245466,10.49,53.3,21.8,https://localbutcheratlas.com/stats/
+IN,Indiana,600,6924275,8.67,52.2,23.5,https://localbutcheratlas.com/stats/
+LA,Louisiana,574,4597740,12.48,46.0,19.9,https://localbutcheratlas.com/stats/
+TN,Tennessee,561,7227750,7.76,51.9,21.6,https://localbutcheratlas.com/stats/
+MD,Maryland,554,6263220,8.85,55.4,21.3,https://localbutcheratlas.com/stats/
+AZ,Arizona,539,7582384,7.11,57.1,28.9,https://localbutcheratlas.com/stats/
+SC,South Carolina,521,5478831,9.51,47.0,19.6,https://localbutcheratlas.com/stats/
+OR,Oregon,506,4272371,11.84,64.8,25.3,https://localbutcheratlas.com/stats/
+CT,Connecticut,483,3675069,13.14,54.7,26.1,https://localbutcheratlas.com/stats/
+IA,Iowa,432,3241488,13.33,64.8,43.1,https://localbutcheratlas.com/stats/
+AL,Alabama,418,5157699,8.1,39.0,15.1,https://localbutcheratlas.com/stats/
+KY,Kentucky,396,4588372,8.63,43.2,18.2,https://localbutcheratlas.com/stats/
+OK,Oklahoma,358,4095393,8.74,50.0,15.9,https://localbutcheratlas.com/stats/
+KS,Kansas,338,2970606,11.38,53.0,25.1,https://localbutcheratlas.com/stats/
+AR,Arkansas,294,3088354,9.52,40.5,18.4,https://localbutcheratlas.com/stats/
+ME,Maine,294,1405012,20.93,55.8,21.8,https://localbutcheratlas.com/stats/
+UT,Utah,264,3503613,7.54,64.0,24.2,https://localbutcheratlas.com/stats/
+MS,Mississippi,261,2943045,8.87,34.5,14.6,https://localbutcheratlas.com/stats/
+NE,Nebraska,253,2005465,12.62,43.9,24.9,https://localbutcheratlas.com/stats/
+ID,Idaho,225,2001619,11.24,54.2,24.4,https://localbutcheratlas.com/stats/
+MT,Montana,195,1137233,17.15,62.6,23.6,https://localbutcheratlas.com/stats/
+NH,New Hampshire,195,1409032,13.84,62.1,35.9,https://localbutcheratlas.com/stats/
+NM,New Mexico,194,2130256,9.11,51.0,18.6,https://localbutcheratlas.com/stats/
+NV,Nevada,191,3267467,5.85,57.6,26.2,https://localbutcheratlas.com/stats/
+VT,Vermont,184,648493,28.37,63.6,24.5,https://localbutcheratlas.com/stats/
+HI,Hawaii,171,1446146,11.82,59.6,18.1,https://localbutcheratlas.com/stats/
+SD,South Dakota,163,924669,17.63,53.4,22.7,https://localbutcheratlas.com/stats/
+RI,Rhode Island,157,1112308,14.11,49.7,23.6,https://localbutcheratlas.com/stats/
+WV,West Virginia,133,1769979,7.51,45.9,18.0,https://localbutcheratlas.com/stats/
+DE,Delaware,120,1051917,11.41,40.8,20.0,https://localbutcheratlas.com/stats/
+WY,Wyoming,109,587618,18.55,57.8,28.4,https://localbutcheratlas.com/stats/
+ND,North Dakota,103,796568,12.93,46.6,26.2,https://localbutcheratlas.com/stats/
+AK,Alaska,87,740133,11.75,55.2,24.1,https://localbutcheratlas.com/stats/
+DC,District of Columbia,73,702250,10.4,76.7,41.1,https://localbutcheratlas.com/stats/

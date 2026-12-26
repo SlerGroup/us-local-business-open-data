@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,60,https://shoppingmallatlas.com/new-york/new-york/,https://shoppingmallatlas.com/stats/
+2,Orlando,FL,Florida,38,https://shoppingmallatlas.com/florida/orlando/,https://shoppingmallatlas.com/stats/
+3,Miami,FL,Florida,31,https://shoppingmallatlas.com/florida/miami/,https://shoppingmallatlas.com/stats/
+4,Los Angeles,CA,California,29,https://shoppingmallatlas.com/california/los-angeles/,https://shoppingmallatlas.com/stats/
+5,Houston,TX,Texas,19,https://shoppingmallatlas.com/texas/houston/,https://shoppingmallatlas.com/stats/
+6,Las Vegas,NV,Nevada,19,https://shoppingmallatlas.com/nevada/las-vegas/,https://shoppingmallatlas.com/stats/
+7,Indianapolis,IN,Indiana,16,https://shoppingmallatlas.com/indiana/indianapolis/,https://shoppingmallatlas.com/stats/
+8,Chicago,IL,Illinois,15,https://shoppingmallatlas.com/illinois/chicago/,https://shoppingmallatlas.com/stats/
+9,Atlanta,GA,Georgia,14,https://shoppingmallatlas.com/georgia/atlanta/,https://shoppingmallatlas.com/stats/
+10,San Jose,CA,California,14,https://shoppingmallatlas.com/california/san-jose/,https://shoppingmallatlas.com/stats/
+11,Columbus,OH,Ohio,13,https://shoppingmallatlas.com/ohio/columbus/,https://shoppingmallatlas.com/stats/
+12,Phoenix,AZ,Arizona,12,https://shoppingmallatlas.com/arizona/phoenix/,https://shoppingmallatlas.com/stats/
+13,San Marcos,TX,Texas,12,https://shoppingmallatlas.com/texas/san-marcos/,https://shoppingmallatlas.com/stats/
+14,Denver,CO,Colorado,11,https://shoppingmallatlas.com/colorado/denver/,https://shoppingmallatlas.com/stats/
+15,Nashville,TN,Tennessee,11,https://shoppingmallatlas.com/tennessee/nashville/,https://shoppingmallatlas.com/stats/
+16,San Antonio,TX,Texas,11,https://shoppingmallatlas.com/texas/san-antonio/,https://shoppingmallatlas.com/stats/
+17,Tampa,FL,Florida,11,https://shoppingmallatlas.com/florida/tampa/,https://shoppingmallatlas.com/stats/
+18,El Paso,TX,Texas,10,https://shoppingmallatlas.com/texas/el-paso/,https://shoppingmallatlas.com/stats/
+19,Austin,TX,Texas,9,https://shoppingmallatlas.com/texas/austin/,https://shoppingmallatlas.com/stats/
+20,Charlotte,NC,North Carolina,9,https://shoppingmallatlas.com/north-carolina/charlotte/,https://shoppingmallatlas.com/stats/
+21,Cincinnati,OH,Ohio,9,https://shoppingmallatlas.com/ohio/cincinnati/,https://shoppingmallatlas.com/stats/
+22,Jacksonville,FL,Florida,9,https://shoppingmallatlas.com/florida/jacksonville/,https://shoppingmallatlas.com/stats/
+23,San Diego,CA,California,9,https://shoppingmallatlas.com/california/san-diego/,https://shoppingmallatlas.com/stats/
+24,Tucson,AZ,Arizona,9,https://shoppingmallatlas.com/arizona/tucson/,https://shoppingmallatlas.com/stats/
+25,Columbia,SC,South Carolina,8,https://shoppingmallatlas.com/south-carolina/columbia/,https://shoppingmallatlas.com/stats/
+26,Miami Beach,FL,Florida,8,https://shoppingmallatlas.com/florida/miami-beach/,https://shoppingmallatlas.com/stats/
+27,Myrtle Beach,SC,South Carolina,8,https://shoppingmallatlas.com/south-carolina/myrtle-beach/,https://shoppingmallatlas.com/stats/
+28,Oklahoma City,OK,Oklahoma,8,https://shoppingmallatlas.com/oklahoma/oklahoma-city/,https://shoppingmallatlas.com/stats/
+29,Philadelphia,PA,Pennsylvania,8,https://shoppingmallatlas.com/pennsylvania/philadelphia/,https://shoppingmallatlas.com/stats/
+30,Sarasota,FL,Florida,8,https://shoppingmallatlas.com/florida/sarasota/,https://shoppingmallatlas.com/stats/
+31,Albuquerque,NM,New Mexico,7,https://shoppingmallatlas.com/new-mexico/albuquerque/,https://shoppingmallatlas.com/stats/
+32,Baltimore,MD,Maryland,7,https://shoppingmallatlas.com/maryland/baltimore/,https://shoppingmallatlas.com/stats/
+33,Bloomington,MN,Minnesota,7,https://shoppingmallatlas.com/minnesota/bloomington/,https://shoppingmallatlas.com/stats/
+34,Branson,MO,Missouri,7,https://shoppingmallatlas.com/missouri/branson/,https://shoppingmallatlas.com/stats/
+35,Fort Worth,TX,Texas,7,https://shoppingmallatlas.com/texas/fort-worth/,https://shoppingmallatlas.com/stats/
+36,Louisville,KY,Kentucky,7,https://shoppingmallatlas.com/kentucky/louisville/,https://shoppingmallatlas.com/stats/
+37,Pigeon Forge,TN,Tennessee,7,https://shoppingmallatlas.com/tennessee/pigeon-forge/,https://shoppingmallatlas.com/stats/
+38,Reno,NV,Nevada,7,https://shoppingmallatlas.com/nevada/reno/,https://shoppingmallatlas.com/stats/
+39,San Francisco,CA,California,7,https://shoppingmallatlas.com/california/san-francisco/,https://shoppingmallatlas.com/stats/
+40,Seattle,WA,Washington,7,https://shoppingmallatlas.com/washington/seattle/,https://shoppingmallatlas.com/stats/
+41,Anchorage,AK,Alaska,6,https://shoppingmallatlas.com/alaska/anchorage/,https://shoppingmallatlas.com/stats/
+42,Barstow,CA,California,6,https://shoppingmallatlas.com/california/barstow/,https://shoppingmallatlas.com/stats/
+43,Boston,MA,Massachusetts,6,https://shoppingmallatlas.com/massachusetts/boston/,https://shoppingmallatlas.com/stats/
+44,Buford,GA,Georgia,6,https://shoppingmallatlas.com/georgia/buford/,https://shoppingmallatlas.com/stats/
+45,Chesterfield,MO,Missouri,6,https://shoppingmallatlas.com/missouri/chesterfield/,https://shoppingmallatlas.com/stats/
+46,Cypress,TX,Texas,6,https://shoppingmallatlas.com/texas/cypress/,https://shoppingmallatlas.com/stats/
+47,Fresno,CA,California,6,https://shoppingmallatlas.com/california/fresno/,https://shoppingmallatlas.com/stats/
+48,Lithonia,GA,Georgia,6,https://shoppingmallatlas.com/georgia/lithonia/,https://shoppingmallatlas.com/stats/
+49,Memphis,TN,Tennessee,6,https://shoppingmallatlas.com/tennessee/memphis/,https://shoppingmallatlas.com/stats/
+50,New Orleans,LA,Louisiana,6,https://shoppingmallatlas.com/louisiana/new-orleans/,https://shoppingmallatlas.com/stats/
+51,Paramus,NJ,New Jersey,6,https://shoppingmallatlas.com/new-jersey/paramus/,https://shoppingmallatlas.com/stats/
+52,Portland,OR,Oregon,6,https://shoppingmallatlas.com/oregon/portland/,https://shoppingmallatlas.com/stats/
+53,Sacramento,CA,California,6,https://shoppingmallatlas.com/california/sacramento/,https://shoppingmallatlas.com/stats/
+54,Savannah,GA,Georgia,6,https://shoppingmallatlas.com/georgia/savannah/,https://shoppingmallatlas.com/stats/
+55,Birmingham,AL,Alabama,5,https://shoppingmallatlas.com/alabama/birmingham/,https://shoppingmallatlas.com/stats/
+56,Brooklyn,NY,New York,5,https://shoppingmallatlas.com/new-york/brooklyn/,https://shoppingmallatlas.com/stats/
+57,Camarillo,CA,California,5,https://shoppingmallatlas.com/california/camarillo/,https://shoppingmallatlas.com/stats/
+58,Colorado Springs,CO,Colorado,5,https://shoppingmallatlas.com/colorado/colorado-springs/,https://shoppingmallatlas.com/stats/
+59,Dallas,TX,Texas,5,https://shoppingmallatlas.com/texas/dallas/,https://shoppingmallatlas.com/stats/
+60,Decatur,GA,Georgia,5,https://shoppingmallatlas.com/georgia/decatur/,https://shoppingmallatlas.com/stats/
+61,Detroit,MI,Michigan,5,https://shoppingmallatlas.com/michigan/detroit/,https://shoppingmallatlas.com/stats/
+62,East Brunswick,NJ,New Jersey,5,https://shoppingmallatlas.com/new-jersey/east-brunswick/,https://shoppingmallatlas.com/stats/
+63,El Monte,CA,California,5,https://shoppingmallatlas.com/california/el-monte/,https://shoppingmallatlas.com/stats/
+64,Flushing,NY,New York,5,https://shoppingmallatlas.com/new-york/flushing/,https://shoppingmallatlas.com/stats/
+65,Fort Lauderdale,FL,Florida,5,https://shoppingmallatlas.com/florida/fort-lauderdale/,https://shoppingmallatlas.com/stats/
+66,Gatlinburg,TN,Tennessee,5,https://shoppingmallatlas.com/tennessee/gatlinburg/,https://shoppingmallatlas.com/stats/
+67,Glendale,AZ,Arizona,5,https://shoppingmallatlas.com/arizona/glendale/,https://shoppingmallatlas.com/stats/
+68,Kissimmee,FL,Florida,5,https://shoppingmallatlas.com/florida/kissimmee/,https://shoppingmallatlas.com/stats/
+69,Knoxville,TN,Tennessee,5,https://shoppingmallatlas.com/tennessee/knoxville/,https://shoppingmallatlas.com/stats/
+70,Mercedes,TX,Texas,5,https://shoppingmallatlas.com/texas/mercedes/,https://shoppingmallatlas.com/stats/
+71,Michigan City,IN,Indiana,5,https://shoppingmallatlas.com/indiana/michigan-city/,https://shoppingmallatlas.com/stats/
+72,Minneapolis,MN,Minnesota,5,https://shoppingmallatlas.com/minnesota/minneapolis/,https://shoppingmallatlas.com/stats/
+73,Mobile,AL,Alabama,5,https://shoppingmallatlas.com/alabama/mobile/,https://shoppingmallatlas.com/stats/
+74,Newark,NJ,New Jersey,5,https://shoppingmallatlas.com/new-jersey/newark/,https://shoppingmallatlas.com/stats/
+75,North Charleston,SC,South Carolina,5,https://shoppingmallatlas.com/south-carolina/north-charleston/,https://shoppingmallatlas.com/stats/
+76,Oakland,CA,California,5,https://shoppingmallatlas.com/california/oakland/,https://shoppingmallatlas.com/stats/
+77,Pensacola,FL,Florida,5,https://shoppingmallatlas.com/florida/pensacola/,https://shoppingmallatlas.com/stats/
+78,Pittsburgh,PA,Pennsylvania,5,https://shoppingmallatlas.com/pennsylvania/pittsburgh/,https://shoppingmallatlas.com/stats/
+79,St Paul,MN,Minnesota,5,https://shoppingmallatlas.com/minnesota/st-paul/,https://shoppingmallatlas.com/stats/
+80,Syracuse,NY,New York,5,https://shoppingmallatlas.com/new-york/syracuse/,https://shoppingmallatlas.com/stats/
+81,Tulsa,OK,Oklahoma,5,https://shoppingmallatlas.com/oklahoma/tulsa/,https://shoppingmallatlas.com/stats/
+82,Waukegan,IL,Illinois,5,https://shoppingmallatlas.com/illinois/waukegan/,https://shoppingmallatlas.com/stats/
+83,Aurora,CO,Colorado,4,https://shoppingmallatlas.com/colorado/aurora/,https://shoppingmallatlas.com/stats/
+84,Aurora,IL,Illinois,4,https://shoppingmallatlas.com/illinois/aurora/,https://shoppingmallatlas.com/stats/
+85,Baton Rouge,LA,Louisiana,4,https://shoppingmallatlas.com/louisiana/baton-rouge/,https://shoppingmallatlas.com/stats/
+86,Breckenridge,CO,Colorado,4,https://shoppingmallatlas.com/colorado/breckenridge/,https://shoppingmallatlas.com/stats/
+87,Brownsville,TX,Texas,4,https://shoppingmallatlas.com/texas/brownsville/,https://shoppingmallatlas.com/stats/
+88,Brunswick,GA,Georgia,4,https://shoppingmallatlas.com/georgia/brunswick/,https://shoppingmallatlas.com/stats/
+89,Corpus Christi,TX,Texas,4,https://shoppingmallatlas.com/texas/corpus-christi/,https://shoppingmallatlas.com/stats/
+90,Des Moines,IA,Iowa,4,https://shoppingmallatlas.com/iowa/des-moines/,https://shoppingmallatlas.com/stats/
+91,Durham,NC,North Carolina,4,https://shoppingmallatlas.com/north-carolina/durham/,https://shoppingmallatlas.com/stats/
+92,Edison,NJ,New Jersey,4,https://shoppingmallatlas.com/new-jersey/edison/,https://shoppingmallatlas.com/stats/
+93,Elizabeth,NJ,New Jersey,4,https://shoppingmallatlas.com/new-jersey/elizabeth/,https://shoppingmallatlas.com/stats/
+94,Grand Rapids,MI,Michigan,4,https://shoppingmallatlas.com/michigan/grand-rapids/,https://shoppingmallatlas.com/stats/
+95,Gulfport,MS,Mississippi,4,https://shoppingmallatlas.com/mississippi/gulfport/,https://shoppingmallatlas.com/stats/
+96,Hanover,MD,Maryland,4,https://shoppingmallatlas.com/maryland/hanover/,https://shoppingmallatlas.com/stats/
+97,Harrisburg,PA,Pennsylvania,4,https://shoppingmallatlas.com/pennsylvania/harrisburg/,https://shoppingmallatlas.com/stats/
+98,Hialeah,FL,Florida,4,https://shoppingmallatlas.com/florida/hialeah/,https://shoppingmallatlas.com/stats/
+99,Honolulu,HI,Hawaii,4,https://shoppingmallatlas.com/hawaii/honolulu/,https://shoppingmallatlas.com/stats/
+100,Ithaca,NY,New York,4,https://shoppingmallatlas.com/new-york/ithaca/,https://shoppingmallatlas.com/stats/
+101,Jersey City,NJ,New Jersey,4,https://shoppingmallatlas.com/new-jersey/jersey-city/,https://shoppingmallatlas.com/stats/
+102,Katy,TX,Texas,4,https://shoppingmallatlas.com/texas/katy/,https://shoppingmallatlas.com/stats/
+103,Kennesaw,GA,Georgia,4,https://shoppingmallatlas.com/georgia/kennesaw/,https://shoppingmallatlas.com/stats/
+104,Kingsport,TN,Tennessee,4,https://shoppingmallatlas.com/tennessee/kingsport/,https://shoppingmallatlas.com/stats/
+105,Lakeland,FL,Florida,4,https://shoppingmallatlas.com/florida/lakeland/,https://shoppingmallatlas.com/stats/
+106,Lancaster,PA,Pennsylvania,4,https://shoppingmallatlas.com/pennsylvania/lancaster/,https://shoppingmallatlas.com/stats/
+107,Lubbock,TX,Texas,4,https://shoppingmallatlas.com/texas/lubbock/,https://shoppingmallatlas.com/stats/
+108,Lynnwood,WA,Washington,4,https://shoppingmallatlas.com/washington/lynnwood/,https://shoppingmallatlas.com/stats/
+109,Macon,GA,Georgia,4,https://shoppingmallatlas.com/georgia/macon/,https://shoppingmallatlas.com/stats/
+110,Marietta,GA,Georgia,4,https://shoppingmallatlas.com/georgia/marietta/,https://shoppingmallatlas.com/stats/
+111,Marysville,WA,Washington,4,https://shoppingmallatlas.com/washington/marysville/,https://shoppingmallatlas.com/stats/
+112,McAllen,TX,Texas,4,https://shoppingmallatlas.com/texas/mcallen/,https://shoppingmallatlas.com/stats/
+113,Missoula,MT,Montana,4,https://shoppingmallatlas.com/montana/missoula/,https://shoppingmallatlas.com/stats/
+114,Naples,FL,Florida,4,https://shoppingmallatlas.com/florida/naples/,https://shoppingmallatlas.com/stats/
+115,Newark,CA,California,4,https://shoppingmallatlas.com/california/newark/,https://shoppingmallatlas.com/stats/
+116,Ocean City,MD,Maryland,4,https://shoppingmallatlas.com/maryland/ocean-city/,https://shoppingmallatlas.com/stats/
+117,Omaha,NE,Nebraska,4,https://shoppingmallatlas.com/nebraska/omaha/,https://shoppingmallatlas.com/stats/
+118,Palm Beach Gardens,FL,Florida,4,https://shoppingmallatlas.com/florida/palm-beach-gardens/,https://shoppingmallatlas.com/stats/
+119,Palmdale,CA,California,4,https://shoppingmallatlas.com/california/palmdale/,https://shoppingmallatlas.com/stats/
+120,Plano,TX,Texas,4,https://shoppingmallatlas.com/texas/plano/,https://shoppingmallatlas.com/stats/
+121,Raleigh,NC,North Carolina,4,https://shoppingmallatlas.com/north-carolina/raleigh/,https://shoppingmallatlas.com/stats/
+122,Riverside,CA,California,4,https://shoppingmallatlas.com/california/riverside/,https://shoppingmallatlas.com/stats/
+123,Scottsdale,AZ,Arizona,4,https://shoppingmallatlas.com/arizona/scottsdale/,https://shoppingmallatlas.com/stats/
+124,Smithfield,NC,North Carolina,4,https://shoppingmallatlas.com/north-carolina/smithfield/,https://shoppingmallatlas.com/stats/
+125,St Louis,MO,Missouri,4,https://shoppingmallatlas.com/missouri/st-louis/,https://shoppingmallatlas.com/stats/
+126,Stroudsburg,PA,Pennsylvania,4,https://shoppingmallatlas.com/pennsylvania/stroudsburg/,https://shoppingmallatlas.com/stats/
+127,Tukwila,WA,Washington,4,https://shoppingmallatlas.com/washington/tukwila/,https://shoppingmallatlas.com/stats/
+128,Tupelo,MS,Mississippi,4,https://shoppingmallatlas.com/mississippi/tupelo/,https://shoppingmallatlas.com/stats/
+129,Vicksburg,MS,Mississippi,4,https://shoppingmallatlas.com/mississippi/vicksburg/,https://shoppingmallatlas.com/stats/
+130,Yonkers,NY,New York,4,https://shoppingmallatlas.com/new-york/yonkers/,https://shoppingmallatlas.com/stats/
+131,Yuma,AZ,Arizona,4,https://shoppingmallatlas.com/arizona/yuma/,https://shoppingmallatlas.com/stats/
+132,Alexandria,VA,Virginia,3,https://shoppingmallatlas.com/virginia/alexandria/,https://shoppingmallatlas.com/stats/
+133,Alpharetta,GA,Georgia,3,https://shoppingmallatlas.com/georgia/alpharetta/,https://shoppingmallatlas.com/stats/
+134,Anaheim,CA,California,3,https://shoppingmallatlas.com/california/anaheim/,https://shoppingmallatlas.com/stats/
+135,Anderson,SC,South Carolina,3,https://shoppingmallatlas.com/south-carolina/anderson/,https://shoppingmallatlas.com/stats/
+136,Arlington,TX,Texas,3,https://shoppingmallatlas.com/texas/arlington/,https://shoppingmallatlas.com/stats/
+137,Auburn Hills,MI,Michigan,3,https://shoppingmallatlas.com/michigan/auburn-hills/,https://shoppingmallatlas.com/stats/
+138,Augusta,GA,Georgia,3,https://shoppingmallatlas.com/georgia/augusta/,https://shoppingmallatlas.com/stats/
+139,Bakersfield,CA,California,3,https://shoppingmallatlas.com/california/bakersfield/,https://shoppingmallatlas.com/stats/
+140,Bangor,ME,Maine,3,https://shoppingmallatlas.com/maine/bangor/,https://shoppingmallatlas.com/stats/
+141,Bedford,NH,New Hampshire,3,https://shoppingmallatlas.com/new-hampshire/bedford/,https://shoppingmallatlas.com/stats/
+142,Bloomingdale,IL,Illinois,3,https://shoppingmallatlas.com/illinois/bloomingdale/,https://shoppingmallatlas.com/stats/
+143,Boynton Beach,FL,Florida,3,https://shoppingmallatlas.com/florida/boynton-beach/,https://shoppingmallatlas.com/stats/
+144,Brandon,FL,Florida,3,https://shoppingmallatlas.com/florida/brandon/,https://shoppingmallatlas.com/stats/
+145,Brea,CA,California,3,https://shoppingmallatlas.com/california/brea/,https://shoppingmallatlas.com/stats/
+146,Burlington,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/burlington/,https://shoppingmallatlas.com/stats/
+147,Cambridge,MA,Massachusetts,3,https://shoppingmallatlas.com/massachusetts/cambridge/,https://shoppingmallatlas.com/stats/
+148,Cape May,NJ,New Jersey,3,https://shoppingmallatlas.com/new-jersey/cape-may/,https://shoppingmallatlas.com/stats/
+149,Carlsbad,CA,California,3,https://shoppingmallatlas.com/california/carlsbad/,https://shoppingmallatlas.com/stats/
+150,Charleston,WV,West Virginia,3,https://shoppingmallatlas.com/west-virginia/charleston/,https://shoppingmallatlas.com/stats/
+151,Chattanooga,TN,Tennessee,3,https://shoppingmallatlas.com/tennessee/chattanooga/,https://shoppingmallatlas.com/stats/
+152,Cherry Hill,NJ,New Jersey,3,https://shoppingmallatlas.com/new-jersey/cherry-hill/,https://shoppingmallatlas.com/stats/
+153,Concord,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/concord/,https://shoppingmallatlas.com/stats/
+154,Coral Springs,FL,Florida,3,https://shoppingmallatlas.com/florida/coral-springs/,https://shoppingmallatlas.com/stats/
+155,Costa Mesa,CA,California,3,https://shoppingmallatlas.com/california/costa-mesa/,https://shoppingmallatlas.com/stats/
+156,Davenport,IA,Iowa,3,https://shoppingmallatlas.com/iowa/davenport/,https://shoppingmallatlas.com/stats/
+157,Daytona Beach,FL,Florida,3,https://shoppingmallatlas.com/florida/daytona-beach/,https://shoppingmallatlas.com/stats/
+158,Del Rio,TX,Texas,3,https://shoppingmallatlas.com/texas/del-rio/,https://shoppingmallatlas.com/stats/
+159,Dover,DE,Delaware,3,https://shoppingmallatlas.com/delaware/dover/,https://shoppingmallatlas.com/stats/
+160,Downey,CA,California,3,https://shoppingmallatlas.com/california/downey/,https://shoppingmallatlas.com/stats/
+161,Duluth,GA,Georgia,3,https://shoppingmallatlas.com/georgia/duluth/,https://shoppingmallatlas.com/stats/
+162,Eden Prairie,MN,Minnesota,3,https://shoppingmallatlas.com/minnesota/eden-prairie/,https://shoppingmallatlas.com/stats/
+163,Edina,MN,Minnesota,3,https://shoppingmallatlas.com/minnesota/edina/,https://shoppingmallatlas.com/stats/
+164,Eureka,CA,California,3,https://shoppingmallatlas.com/california/eureka/,https://shoppingmallatlas.com/stats/
+165,Fayetteville,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/fayetteville/,https://shoppingmallatlas.com/stats/
+166,Frederick,MD,Maryland,3,https://shoppingmallatlas.com/maryland/frederick/,https://shoppingmallatlas.com/stats/
+167,Garland,TX,Texas,3,https://shoppingmallatlas.com/texas/garland/,https://shoppingmallatlas.com/stats/
+168,Grapevine,TX,Texas,3,https://shoppingmallatlas.com/texas/grapevine/,https://shoppingmallatlas.com/stats/
+169,Greensboro,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/greensboro/,https://shoppingmallatlas.com/stats/
+170,Hayward,CA,California,3,https://shoppingmallatlas.com/california/hayward/,https://shoppingmallatlas.com/stats/
+171,Hazleton,PA,Pennsylvania,3,https://shoppingmallatlas.com/pennsylvania/hazleton/,https://shoppingmallatlas.com/stats/
+172,Hickory,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/hickory/,https://shoppingmallatlas.com/stats/
+173,Hilton Head Island,SC,South Carolina,3,https://shoppingmallatlas.com/south-carolina/hilton-head-island/,https://shoppingmallatlas.com/stats/
+174,Hyattsville,MD,Maryland,3,https://shoppingmallatlas.com/maryland/hyattsville/,https://shoppingmallatlas.com/stats/
+175,Indio,CA,California,3,https://shoppingmallatlas.com/california/indio/,https://shoppingmallatlas.com/stats/
+176,Irvine,CA,California,3,https://shoppingmallatlas.com/california/irvine/,https://shoppingmallatlas.com/stats/
+177,Jacksonville,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/jacksonville/,https://shoppingmallatlas.com/stats/
+178,King of Prussia,PA,Pennsylvania,3,https://shoppingmallatlas.com/pennsylvania/king-of-prussia/,https://shoppingmallatlas.com/stats/
+179,Lake Grove,NY,New York,3,https://shoppingmallatlas.com/new-york/lake-grove/,https://shoppingmallatlas.com/stats/
+180,Lanesborough,MA,Massachusetts,3,https://shoppingmallatlas.com/massachusetts/lanesborough/,https://shoppingmallatlas.com/stats/
+181,Lexington,KY,Kentucky,3,https://shoppingmallatlas.com/kentucky/lexington/,https://shoppingmallatlas.com/stats/
+182,Lihue,HI,Hawaii,3,https://shoppingmallatlas.com/hawaii/lihue/,https://shoppingmallatlas.com/stats/
+183,Madison,WI,Wisconsin,3,https://shoppingmallatlas.com/wisconsin/madison/,https://shoppingmallatlas.com/stats/
+184,Manchester,CT,Connecticut,3,https://shoppingmallatlas.com/connecticut/manchester/,https://shoppingmallatlas.com/stats/
+185,McLean,VA,Virginia,3,https://shoppingmallatlas.com/virginia/mclean/,https://shoppingmallatlas.com/stats/
+186,Milwaukee,WI,Wisconsin,3,https://shoppingmallatlas.com/wisconsin/milwaukee/,https://shoppingmallatlas.com/stats/
+187,Muskogee,OK,Oklahoma,3,https://shoppingmallatlas.com/oklahoma/muskogee/,https://shoppingmallatlas.com/stats/
+188,Naperville,IL,Illinois,3,https://shoppingmallatlas.com/illinois/naperville/,https://shoppingmallatlas.com/stats/
+189,New Braunfels,TX,Texas,3,https://shoppingmallatlas.com/texas/new-braunfels/,https://shoppingmallatlas.com/stats/
+190,North Miami Beach,FL,Florida,3,https://shoppingmallatlas.com/florida/north-miami-beach/,https://shoppingmallatlas.com/stats/
+191,North Olmsted,OH,Ohio,3,https://shoppingmallatlas.com/ohio/north-olmsted/,https://shoppingmallatlas.com/stats/
+192,Ogden,UT,Utah,3,https://shoppingmallatlas.com/utah/ogden/,https://shoppingmallatlas.com/stats/
+193,Olympia,WA,Washington,3,https://shoppingmallatlas.com/washington/olympia/,https://shoppingmallatlas.com/stats/
+194,Orange Park,FL,Florida,3,https://shoppingmallatlas.com/florida/orange-park/,https://shoppingmallatlas.com/stats/
+195,Pembroke Pines,FL,Florida,3,https://shoppingmallatlas.com/florida/pembroke-pines/,https://shoppingmallatlas.com/stats/
+196,Peoria,IL,Illinois,3,https://shoppingmallatlas.com/illinois/peoria/,https://shoppingmallatlas.com/stats/
+197,Pismo Beach,CA,California,3,https://shoppingmallatlas.com/california/pismo-beach/,https://shoppingmallatlas.com/stats/
+198,Pompano Beach,FL,Florida,3,https://shoppingmallatlas.com/florida/pompano-beach/,https://shoppingmallatlas.com/stats/
+199,Pooler,GA,Georgia,3,https://shoppingmallatlas.com/georgia/pooler/,https://shoppingmallatlas.com/stats/
+200,Portage,MI,Michigan,3,https://shoppingmallatlas.com/michigan/portage/,https://shoppingmallatlas.com/stats/
+201,Rancho Cucamonga,CA,California,3,https://shoppingmallatlas.com/california/rancho-cucamonga/,https://shoppingmallatlas.com/stats/
+202,Rehoboth Beach,DE,Delaware,3,https://shoppingmallatlas.com/delaware/rehoboth-beach/,https://shoppingmallatlas.com/stats/
+203,Rochester,NY,New York,3,https://shoppingmallatlas.com/new-york/rochester/,https://shoppingmallatlas.com/stats/
+204,Round Rock,TX,Texas,3,https://shoppingmallatlas.com/texas/round-rock/,https://shoppingmallatlas.com/stats/
+205,Salem,NH,New Hampshire,3,https://shoppingmallatlas.com/new-hampshire/salem/,https://shoppingmallatlas.com/stats/
+206,Sandy,UT,Utah,3,https://shoppingmallatlas.com/utah/sandy/,https://shoppingmallatlas.com/stats/
+207,Shreveport,LA,Louisiana,3,https://shoppingmallatlas.com/louisiana/shreveport/,https://shoppingmallatlas.com/stats/
+208,Southfield,MI,Michigan,3,https://shoppingmallatlas.com/michigan/southfield/,https://shoppingmallatlas.com/stats/
+209,Springfield,PA,Pennsylvania,3,https://shoppingmallatlas.com/pennsylvania/springfield/,https://shoppingmallatlas.com/stats/
+210,Stockton,CA,California,3,https://shoppingmallatlas.com/california/stockton/,https://shoppingmallatlas.com/stats/
+211,Strongsville,OH,Ohio,3,https://shoppingmallatlas.com/ohio/strongsville/,https://shoppingmallatlas.com/stats/
+212,Sunnyvale,CA,California,3,https://shoppingmallatlas.com/california/sunnyvale/,https://shoppingmallatlas.com/stats/
+213,Tallahassee,FL,Florida,3,https://shoppingmallatlas.com/florida/tallahassee/,https://shoppingmallatlas.com/stats/
+214,Temple,TX,Texas,3,https://shoppingmallatlas.com/texas/temple/,https://shoppingmallatlas.com/stats/
+215,Texas City,TX,Texas,3,https://shoppingmallatlas.com/texas/texas-city/,https://shoppingmallatlas.com/stats/
+216,Toledo,OH,Ohio,3,https://shoppingmallatlas.com/ohio/toledo/,https://shoppingmallatlas.com/stats/
+217,Toms River,NJ,New Jersey,3,https://shoppingmallatlas.com/new-jersey/toms-river/,https://shoppingmallatlas.com/stats/
+218,Traverse City,MI,Michigan,3,https://shoppingmallatlas.com/michigan/traverse-city/,https://shoppingmallatlas.com/stats/
+219,Valdosta,GA,Georgia,3,https://shoppingmallatlas.com/georgia/valdosta/,https://shoppingmallatlas.com/stats/
+220,Virginia Beach,VA,Virginia,3,https://shoppingmallatlas.com/virginia/virginia-beach/,https://shoppingmallatlas.com/stats/
+221,Warrenton,MO,Missouri,3,https://shoppingmallatlas.com/missouri/warrenton/,https://shoppingmallatlas.com/stats/
+222,Wayne,NJ,New Jersey,3,https://shoppingmallatlas.com/new-jersey/wayne/,https://shoppingmallatlas.com/stats/
+223,Wellington,FL,Florida,3,https://shoppingmallatlas.com/florida/wellington/,https://shoppingmallatlas.com/stats/
+224,West Palm Beach,FL,Florida,3,https://shoppingmallatlas.com/florida/west-palm-beach/,https://shoppingmallatlas.com/stats/
+225,Westminster,CA,California,3,https://shoppingmallatlas.com/california/westminster/,https://shoppingmallatlas.com/stats/
+226,Whitehall,PA,Pennsylvania,3,https://shoppingmallatlas.com/pennsylvania/whitehall/,https://shoppingmallatlas.com/stats/
+227,Wilmington,DE,Delaware,3,https://shoppingmallatlas.com/delaware/wilmington/,https://shoppingmallatlas.com/stats/
+228,Wilmington,NC,North Carolina,3,https://shoppingmallatlas.com/north-carolina/wilmington/,https://shoppingmallatlas.com/stats/
+229,Woodbridge,VA,Virginia,3,https://shoppingmallatlas.com/virginia/woodbridge/,https://shoppingmallatlas.com/stats/
+230,Worcester,MA,Massachusetts,3,https://shoppingmallatlas.com/massachusetts/worcester/,https://shoppingmallatlas.com/stats/
+231,Youngstown,OH,Ohio,3,https://shoppingmallatlas.com/ohio/youngstown/,https://shoppingmallatlas.com/stats/
+232,Aberdeen,SD,South Dakota,2,https://shoppingmallatlas.com/south-dakota/aberdeen/,https://shoppingmallatlas.com/stats/
+233,Akron,OH,Ohio,2,https://shoppingmallatlas.com/ohio/akron/,https://shoppingmallatlas.com/stats/
+234,Albany,NY,New York,2,https://shoppingmallatlas.com/new-york/albany/,https://shoppingmallatlas.com/stats/
+235,Albert Lea,MN,Minnesota,2,https://shoppingmallatlas.com/minnesota/albert-lea/,https://shoppingmallatlas.com/stats/
+236,Amarillo,TX,Texas,2,https://shoppingmallatlas.com/texas/amarillo/,https://shoppingmallatlas.com/stats/
+237,Amsterdam,NY,New York,2,https://shoppingmallatlas.com/new-york/amsterdam/,https://shoppingmallatlas.com/stats/
+238,Anderson,CA,California,2,https://shoppingmallatlas.com/california/anderson/,https://shoppingmallatlas.com/stats/
+239,Ann Arbor,MI,Michigan,2,https://shoppingmallatlas.com/michigan/ann-arbor/,https://shoppingmallatlas.com/stats/
+240,Appleton,WI,Wisconsin,2,https://shoppingmallatlas.com/wisconsin/appleton/,https://shoppingmallatlas.com/stats/
+241,Arcadia,CA,California,2,https://shoppingmallatlas.com/california/arcadia/,https://shoppingmallatlas.com/stats/
+242,Ardmore,OK,Oklahoma,2,https://shoppingmallatlas.com/oklahoma/ardmore/,https://shoppingmallatlas.com/stats/
+243,Arlington,VA,Virginia,2,https://shoppingmallatlas.com/virginia/arlington/,https://shoppingmallatlas.com/stats/
+244,Arvin,CA,California,2,https://shoppingmallatlas.com/california/arvin/,https://shoppingmallatlas.com/stats/
+245,Asheboro,NC,North Carolina,2,https://shoppingmallatlas.com/north-carolina/asheboro/,https://shoppingmallatlas.com/stats/
+246,Asheville,NC,North Carolina,2,https://shoppingmallatlas.com/north-carolina/asheville/,https://shoppingmallatlas.com/stats/
+247,Atlantic City,NJ,New Jersey,2,https://shoppingmallatlas.com/new-jersey/atlantic-city/,https://shoppingmallatlas.com/stats/
+248,Auburn,AL,Alabama,2,https://shoppingmallatlas.com/alabama/auburn/,https://shoppingmallatlas.com/stats/
+249,Auburn,MA,Massachusetts,2,https://shoppingmallatlas.com/massachusetts/auburn/,https://shoppingmallatlas.com/stats/
+250,Baraboo,WI,Wisconsin,2,https://shoppingmallatlas.com/wisconsin/baraboo/,https://shoppingmallatlas.com/stats/

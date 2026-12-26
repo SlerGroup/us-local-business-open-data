@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3573,39431263,9.06,40.1,18.3,https://laundromatatlas.com/stats/
+NY,New York,3274,19867248,16.48,28.5,12.3,https://laundromatatlas.com/stats/
+TX,Texas,2429,31290831,7.76,36.9,15.5,https://laundromatatlas.com/stats/
+FL,Florida,1707,23372215,7.3,39.6,18.9,https://laundromatatlas.com/stats/
+PA,Pennsylvania,1136,13078751,8.69,32.8,16.0,https://laundromatatlas.com/stats/
+NJ,New Jersey,1116,9500851,11.75,40.3,16.6,https://laundromatatlas.com/stats/
+IL,Illinois,1058,12710158,8.32,38.1,13.0,https://laundromatatlas.com/stats/
+OH,Ohio,757,11883304,6.37,39.6,20.7,https://laundromatatlas.com/stats/
+GA,Georgia,682,11180878,6.1,37.0,17.2,https://laundromatatlas.com/stats/
+MA,Massachusetts,665,7136171,9.32,45.1,23.9,https://laundromatatlas.com/stats/
+MI,Michigan,642,10140459,6.33,41.1,14.6,https://laundromatatlas.com/stats/
+NC,North Carolina,626,11046024,5.67,41.5,17.4,https://laundromatatlas.com/stats/
+WI,Wisconsin,499,5960975,8.37,29.3,8.6,https://laundromatatlas.com/stats/
+VA,Virginia,462,8811195,5.24,50.6,29.4,https://laundromatatlas.com/stats/
+MO,Missouri,442,6245466,7.08,35.1,15.6,https://laundromatatlas.com/stats/
+TN,Tennessee,438,7227750,6.06,39.5,16.0,https://laundromatatlas.com/stats/
+IN,Indiana,422,6924275,6.09,35.3,14.0,https://laundromatatlas.com/stats/
+MN,Minnesota,402,5793151,6.94,39.3,17.9,https://laundromatatlas.com/stats/
+CT,Connecticut,386,3675069,10.5,46.9,27.7,https://laundromatatlas.com/stats/
+MD,Maryland,375,6263220,5.99,45.9,19.5,https://laundromatatlas.com/stats/
+AZ,Arizona,374,7582384,4.93,47.1,20.3,https://laundromatatlas.com/stats/
+CO,Colorado,354,5957493,5.94,43.8,19.5,https://laundromatatlas.com/stats/
+WA,Washington,353,7958180,4.44,42.5,21.5,https://laundromatatlas.com/stats/
+OK,Oklahoma,352,4095393,8.6,32.4,14.8,https://laundromatatlas.com/stats/
+SC,South Carolina,336,5478831,6.13,29.8,16.1,https://laundromatatlas.com/stats/
+AL,Alabama,323,5157699,6.26,33.4,11.1,https://laundromatatlas.com/stats/
+LA,Louisiana,314,4597740,6.83,33.4,7.0,https://laundromatatlas.com/stats/
+KY,Kentucky,284,4588372,6.19,38.0,14.8,https://laundromatatlas.com/stats/
+OR,Oregon,262,4272371,6.13,44.3,25.6,https://laundromatatlas.com/stats/
+IA,Iowa,257,3241488,7.93,33.5,17.5,https://laundromatatlas.com/stats/
+AR,Arkansas,226,3088354,7.32,32.7,18.1,https://laundromatatlas.com/stats/
+MS,Mississippi,225,2943045,7.65,23.6,8.4,https://laundromatatlas.com/stats/
+KS,Kansas,193,2970606,6.5,32.6,18.7,https://laundromatatlas.com/stats/
+NM,New Mexico,190,2130256,8.92,32.6,16.3,https://laundromatatlas.com/stats/
+UT,Utah,171,3503613,4.88,48.0,24.6,https://laundromatatlas.com/stats/
+NV,Nevada,156,3267467,4.77,42.3,21.8,https://laundromatatlas.com/stats/
+RI,Rhode Island,154,1112308,13.85,48.1,20.8,https://laundromatatlas.com/stats/
+ME,Maine,144,1405012,10.25,35.4,22.9,https://laundromatatlas.com/stats/
+NH,New Hampshire,140,1409032,9.94,35.0,21.4,https://laundromatatlas.com/stats/
+NE,Nebraska,135,2005465,6.73,41.5,23.7,https://laundromatatlas.com/stats/
+WV,West Virginia,120,1769979,6.78,29.2,9.2,https://laundromatatlas.com/stats/
+ID,Idaho,119,2001619,5.95,48.7,26.1,https://laundromatatlas.com/stats/
+HI,Hawaii,85,1446146,5.88,22.4,9.4,https://laundromatatlas.com/stats/
+MT,Montana,80,1137233,7.03,37.5,26.2,https://laundromatatlas.com/stats/
+DE,Delaware,79,1051917,7.51,39.2,13.9,https://laundromatatlas.com/stats/
+VT,Vermont,77,648493,11.87,27.3,20.8,https://laundromatatlas.com/stats/
+ND,North Dakota,57,796568,7.16,36.8,22.8,https://laundromatatlas.com/stats/
+SD,South Dakota,57,924669,6.16,40.4,14.0,https://laundromatatlas.com/stats/
+AK,Alaska,53,740133,7.16,43.4,18.9,https://laundromatatlas.com/stats/
+WY,Wyoming,51,587618,8.68,37.3,17.6,https://laundromatatlas.com/stats/
+DC,District of Columbia,29,702250,4.13,37.9,10.3,https://laundromatatlas.com/stats/

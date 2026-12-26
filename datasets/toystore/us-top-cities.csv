@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Los Angeles,CA,California,104,https://toystoreatlas.com/california/los-angeles/,https://toystoreatlas.com/stats/
+2,New York,NY,New York,104,https://toystoreatlas.com/new-york/new-york/,https://toystoreatlas.com/stats/
+3,Houston,TX,Texas,70,https://toystoreatlas.com/texas/houston/,https://toystoreatlas.com/stats/
+4,Chicago,IL,Illinois,60,https://toystoreatlas.com/illinois/chicago/,https://toystoreatlas.com/stats/
+5,Las Vegas,NV,Nevada,56,https://toystoreatlas.com/nevada/las-vegas/,https://toystoreatlas.com/stats/
+6,Brooklyn,NY,New York,52,https://toystoreatlas.com/new-york/brooklyn/,https://toystoreatlas.com/stats/
+7,San Antonio,TX,Texas,45,https://toystoreatlas.com/texas/san-antonio/,https://toystoreatlas.com/stats/
+8,Austin,TX,Texas,37,https://toystoreatlas.com/texas/austin/,https://toystoreatlas.com/stats/
+9,Indianapolis,IN,Indiana,35,https://toystoreatlas.com/indiana/indianapolis/,https://toystoreatlas.com/stats/
+10,San Diego,CA,California,35,https://toystoreatlas.com/california/san-diego/,https://toystoreatlas.com/stats/
+11,Orlando,FL,Florida,32,https://toystoreatlas.com/florida/orlando/,https://toystoreatlas.com/stats/
+12,Phoenix,AZ,Arizona,31,https://toystoreatlas.com/arizona/phoenix/,https://toystoreatlas.com/stats/
+13,Dallas,TX,Texas,30,https://toystoreatlas.com/texas/dallas/,https://toystoreatlas.com/stats/
+14,Miami,FL,Florida,30,https://toystoreatlas.com/florida/miami/,https://toystoreatlas.com/stats/
+15,San Francisco,CA,California,29,https://toystoreatlas.com/california/san-francisco/,https://toystoreatlas.com/stats/
+16,Portland,OR,Oregon,27,https://toystoreatlas.com/oregon/portland/,https://toystoreatlas.com/stats/
+17,Seattle,WA,Washington,27,https://toystoreatlas.com/washington/seattle/,https://toystoreatlas.com/stats/
+18,Cincinnati,OH,Ohio,24,https://toystoreatlas.com/ohio/cincinnati/,https://toystoreatlas.com/stats/
+19,Oklahoma City,OK,Oklahoma,24,https://toystoreatlas.com/oklahoma/oklahoma-city/,https://toystoreatlas.com/stats/
+20,Raleigh,NC,North Carolina,24,https://toystoreatlas.com/north-carolina/raleigh/,https://toystoreatlas.com/stats/
+21,Tucson,AZ,Arizona,24,https://toystoreatlas.com/arizona/tucson/,https://toystoreatlas.com/stats/
+22,Pittsburgh,PA,Pennsylvania,23,https://toystoreatlas.com/pennsylvania/pittsburgh/,https://toystoreatlas.com/stats/
+23,Tampa,FL,Florida,23,https://toystoreatlas.com/florida/tampa/,https://toystoreatlas.com/stats/
+24,Atlanta,GA,Georgia,22,https://toystoreatlas.com/georgia/atlanta/,https://toystoreatlas.com/stats/
+25,Nashville,TN,Tennessee,21,https://toystoreatlas.com/tennessee/nashville/,https://toystoreatlas.com/stats/
+26,San Jose,CA,California,21,https://toystoreatlas.com/california/san-jose/,https://toystoreatlas.com/stats/
+27,Albuquerque,NM,New Mexico,20,https://toystoreatlas.com/new-mexico/albuquerque/,https://toystoreatlas.com/stats/
+28,Jacksonville,FL,Florida,20,https://toystoreatlas.com/florida/jacksonville/,https://toystoreatlas.com/stats/
+29,Myrtle Beach,SC,South Carolina,19,https://toystoreatlas.com/south-carolina/myrtle-beach/,https://toystoreatlas.com/stats/
+30,Charlotte,NC,North Carolina,18,https://toystoreatlas.com/north-carolina/charlotte/,https://toystoreatlas.com/stats/
+31,Salt Lake City,UT,Utah,18,https://toystoreatlas.com/utah/salt-lake-city/,https://toystoreatlas.com/stats/
+32,Boise,ID,Idaho,17,https://toystoreatlas.com/idaho/boise/,https://toystoreatlas.com/stats/
+33,El Paso,TX,Texas,17,https://toystoreatlas.com/texas/el-paso/,https://toystoreatlas.com/stats/
+34,Paramus,NJ,New Jersey,17,https://toystoreatlas.com/new-jersey/paramus/,https://toystoreatlas.com/stats/
+35,Colorado Springs,CO,Colorado,16,https://toystoreatlas.com/colorado/colorado-springs/,https://toystoreatlas.com/stats/
+36,Columbus,OH,Ohio,16,https://toystoreatlas.com/ohio/columbus/,https://toystoreatlas.com/stats/
+37,Kansas City,MO,Missouri,16,https://toystoreatlas.com/missouri/kansas-city/,https://toystoreatlas.com/stats/
+38,Ontario,CA,California,16,https://toystoreatlas.com/california/ontario/,https://toystoreatlas.com/stats/
+39,Philadelphia,PA,Pennsylvania,16,https://toystoreatlas.com/pennsylvania/philadelphia/,https://toystoreatlas.com/stats/
+40,Richmond,VA,Virginia,16,https://toystoreatlas.com/virginia/richmond/,https://toystoreatlas.com/stats/
+41,Eugene,OR,Oregon,15,https://toystoreatlas.com/oregon/eugene/,https://toystoreatlas.com/stats/
+42,St Louis,MO,Missouri,15,https://toystoreatlas.com/missouri/st-louis/,https://toystoreatlas.com/stats/
+43,Chandler,AZ,Arizona,14,https://toystoreatlas.com/arizona/chandler/,https://toystoreatlas.com/stats/
+44,Denver,CO,Colorado,14,https://toystoreatlas.com/colorado/denver/,https://toystoreatlas.com/stats/
+45,Fort Worth,TX,Texas,14,https://toystoreatlas.com/texas/fort-worth/,https://toystoreatlas.com/stats/
+46,Greensboro,NC,North Carolina,14,https://toystoreatlas.com/north-carolina/greensboro/,https://toystoreatlas.com/stats/
+47,Greenville,SC,South Carolina,14,https://toystoreatlas.com/south-carolina/greenville/,https://toystoreatlas.com/stats/
+48,Laredo,TX,Texas,14,https://toystoreatlas.com/texas/laredo/,https://toystoreatlas.com/stats/
+49,Louisville,KY,Kentucky,14,https://toystoreatlas.com/kentucky/louisville/,https://toystoreatlas.com/stats/
+50,Minneapolis,MN,Minnesota,14,https://toystoreatlas.com/minnesota/minneapolis/,https://toystoreatlas.com/stats/
+51,Sacramento,CA,California,14,https://toystoreatlas.com/california/sacramento/,https://toystoreatlas.com/stats/
+52,Rochester,NY,New York,13,https://toystoreatlas.com/new-york/rochester/,https://toystoreatlas.com/stats/
+53,Sarasota,FL,Florida,13,https://toystoreatlas.com/florida/sarasota/,https://toystoreatlas.com/stats/
+54,Wichita,KS,Kansas,13,https://toystoreatlas.com/kansas/wichita/,https://toystoreatlas.com/stats/
+55,Anaheim,CA,California,12,https://toystoreatlas.com/california/anaheim/,https://toystoreatlas.com/stats/
+56,Annapolis,MD,Maryland,12,https://toystoreatlas.com/maryland/annapolis/,https://toystoreatlas.com/stats/
+57,Bloomington,MN,Minnesota,12,https://toystoreatlas.com/minnesota/bloomington/,https://toystoreatlas.com/stats/
+58,Honolulu,HI,Hawaii,12,https://toystoreatlas.com/hawaii/honolulu/,https://toystoreatlas.com/stats/
+59,Lancaster,PA,Pennsylvania,12,https://toystoreatlas.com/pennsylvania/lancaster/,https://toystoreatlas.com/stats/
+60,Plano,TX,Texas,12,https://toystoreatlas.com/texas/plano/,https://toystoreatlas.com/stats/
+61,Saint Louis,MO,Missouri,12,https://toystoreatlas.com/missouri/saint-louis/,https://toystoreatlas.com/stats/
+62,Tacoma,WA,Washington,12,https://toystoreatlas.com/washington/tacoma/,https://toystoreatlas.com/stats/
+63,Tulsa,OK,Oklahoma,12,https://toystoreatlas.com/oklahoma/tulsa/,https://toystoreatlas.com/stats/
+64,Albany,NY,New York,11,https://toystoreatlas.com/new-york/albany/,https://toystoreatlas.com/stats/
+65,Aurora,CO,Colorado,11,https://toystoreatlas.com/colorado/aurora/,https://toystoreatlas.com/stats/
+66,Bellevue,WA,Washington,11,https://toystoreatlas.com/washington/bellevue/,https://toystoreatlas.com/stats/
+67,Buffalo,NY,New York,11,https://toystoreatlas.com/new-york/buffalo/,https://toystoreatlas.com/stats/
+68,City of Industry,CA,California,11,https://toystoreatlas.com/california/city-of-industry/,https://toystoreatlas.com/stats/
+69,Durham,NC,North Carolina,11,https://toystoreatlas.com/north-carolina/durham/,https://toystoreatlas.com/stats/
+70,Gilbert,AZ,Arizona,11,https://toystoreatlas.com/arizona/gilbert/,https://toystoreatlas.com/stats/
+71,Glendale,CA,California,11,https://toystoreatlas.com/california/glendale/,https://toystoreatlas.com/stats/
+72,Knoxville,TN,Tennessee,11,https://toystoreatlas.com/tennessee/knoxville/,https://toystoreatlas.com/stats/
+73,Madison,WI,Wisconsin,11,https://toystoreatlas.com/wisconsin/madison/,https://toystoreatlas.com/stats/
+74,Mesa,AZ,Arizona,11,https://toystoreatlas.com/arizona/mesa/,https://toystoreatlas.com/stats/
+75,Milwaukee,WI,Wisconsin,11,https://toystoreatlas.com/wisconsin/milwaukee/,https://toystoreatlas.com/stats/
+76,New Orleans,LA,Louisiana,11,https://toystoreatlas.com/louisiana/new-orleans/,https://toystoreatlas.com/stats/
+77,Omaha,NE,Nebraska,11,https://toystoreatlas.com/nebraska/omaha/,https://toystoreatlas.com/stats/
+78,Reno,NV,Nevada,11,https://toystoreatlas.com/nevada/reno/,https://toystoreatlas.com/stats/
+79,Roseville,CA,California,11,https://toystoreatlas.com/california/roseville/,https://toystoreatlas.com/stats/
+80,Scottsdale,AZ,Arizona,11,https://toystoreatlas.com/arizona/scottsdale/,https://toystoreatlas.com/stats/
+81,Spokane,WA,Washington,11,https://toystoreatlas.com/washington/spokane/,https://toystoreatlas.com/stats/
+82,Bellingham,WA,Washington,10,https://toystoreatlas.com/washington/bellingham/,https://toystoreatlas.com/stats/
+83,Branson,MO,Missouri,10,https://toystoreatlas.com/missouri/branson/,https://toystoreatlas.com/stats/
+84,Brownsville,TX,Texas,10,https://toystoreatlas.com/texas/brownsville/,https://toystoreatlas.com/stats/
+85,Daytona Beach,FL,Florida,10,https://toystoreatlas.com/florida/daytona-beach/,https://toystoreatlas.com/stats/
+86,Duluth,MN,Minnesota,10,https://toystoreatlas.com/minnesota/duluth/,https://toystoreatlas.com/stats/
+87,Evansville,IN,Indiana,10,https://toystoreatlas.com/indiana/evansville/,https://toystoreatlas.com/stats/
+88,Irvine,CA,California,10,https://toystoreatlas.com/california/irvine/,https://toystoreatlas.com/stats/
+89,Lafayette,IN,Indiana,10,https://toystoreatlas.com/indiana/lafayette/,https://toystoreatlas.com/stats/
+90,Littleton,CO,Colorado,10,https://toystoreatlas.com/colorado/littleton/,https://toystoreatlas.com/stats/
+91,Marietta,GA,Georgia,10,https://toystoreatlas.com/georgia/marietta/,https://toystoreatlas.com/stats/
+92,Memphis,TN,Tennessee,10,https://toystoreatlas.com/tennessee/memphis/,https://toystoreatlas.com/stats/
+93,Naples,FL,Florida,10,https://toystoreatlas.com/florida/naples/,https://toystoreatlas.com/stats/
+94,Olympia,WA,Washington,10,https://toystoreatlas.com/washington/olympia/,https://toystoreatlas.com/stats/
+95,Riverside,CA,California,10,https://toystoreatlas.com/california/riverside/,https://toystoreatlas.com/stats/
+96,Round Rock,TX,Texas,10,https://toystoreatlas.com/texas/round-rock/,https://toystoreatlas.com/stats/
+97,Tempe,AZ,Arizona,10,https://toystoreatlas.com/arizona/tempe/,https://toystoreatlas.com/stats/
+98,Virginia Beach,VA,Virginia,10,https://toystoreatlas.com/virginia/virginia-beach/,https://toystoreatlas.com/stats/
+99,Amarillo,TX,Texas,9,https://toystoreatlas.com/texas/amarillo/,https://toystoreatlas.com/stats/
+100,Asheville,NC,North Carolina,9,https://toystoreatlas.com/north-carolina/asheville/,https://toystoreatlas.com/stats/
+101,Boca Raton,FL,Florida,9,https://toystoreatlas.com/florida/boca-raton/,https://toystoreatlas.com/stats/
+102,Brandon,FL,Florida,9,https://toystoreatlas.com/florida/brandon/,https://toystoreatlas.com/stats/
+103,Chesterfield,MO,Missouri,9,https://toystoreatlas.com/missouri/chesterfield/,https://toystoreatlas.com/stats/
+104,Columbia,MO,Missouri,9,https://toystoreatlas.com/missouri/columbia/,https://toystoreatlas.com/stats/
+105,Columbia,SC,South Carolina,9,https://toystoreatlas.com/south-carolina/columbia/,https://toystoreatlas.com/stats/
+106,El Segundo,CA,California,9,https://toystoreatlas.com/california/el-segundo/,https://toystoreatlas.com/stats/
+107,Freehold,NJ,New Jersey,9,https://toystoreatlas.com/new-jersey/freehold/,https://toystoreatlas.com/stats/
+108,Friendswood,TX,Texas,9,https://toystoreatlas.com/texas/friendswood/,https://toystoreatlas.com/stats/
+109,Fullerton,CA,California,9,https://toystoreatlas.com/california/fullerton/,https://toystoreatlas.com/stats/
+110,Green Bay,WI,Wisconsin,9,https://toystoreatlas.com/wisconsin/green-bay/,https://toystoreatlas.com/stats/
+111,Hagerstown,MD,Maryland,9,https://toystoreatlas.com/maryland/hagerstown/,https://toystoreatlas.com/stats/
+112,Henderson,NV,Nevada,9,https://toystoreatlas.com/nevada/henderson/,https://toystoreatlas.com/stats/
+113,Huntsville,AL,Alabama,9,https://toystoreatlas.com/alabama/huntsville/,https://toystoreatlas.com/stats/
+114,Macon,GA,Georgia,9,https://toystoreatlas.com/georgia/macon/,https://toystoreatlas.com/stats/
+115,McAllen,TX,Texas,9,https://toystoreatlas.com/texas/mcallen/,https://toystoreatlas.com/stats/
+116,Metairie,LA,Louisiana,9,https://toystoreatlas.com/louisiana/metairie/,https://toystoreatlas.com/stats/
+117,Orem,UT,Utah,9,https://toystoreatlas.com/utah/orem/,https://toystoreatlas.com/stats/
+118,Overland Park,KS,Kansas,9,https://toystoreatlas.com/kansas/overland-park/,https://toystoreatlas.com/stats/
+119,Santa Monica,CA,California,9,https://toystoreatlas.com/california/santa-monica/,https://toystoreatlas.com/stats/
+120,St Augustine,FL,Florida,9,https://toystoreatlas.com/florida/st-augustine/,https://toystoreatlas.com/stats/
+121,Staten Island,NY,New York,9,https://toystoreatlas.com/new-york/staten-island/,https://toystoreatlas.com/stats/
+122,Stockton,CA,California,9,https://toystoreatlas.com/california/stockton/,https://toystoreatlas.com/stats/
+123,Toledo,OH,Ohio,9,https://toystoreatlas.com/ohio/toledo/,https://toystoreatlas.com/stats/
+124,Vancouver,WA,Washington,9,https://toystoreatlas.com/washington/vancouver/,https://toystoreatlas.com/stats/
+125,West Palm Beach,FL,Florida,9,https://toystoreatlas.com/florida/west-palm-beach/,https://toystoreatlas.com/stats/
+126,Akron,OH,Ohio,8,https://toystoreatlas.com/ohio/akron/,https://toystoreatlas.com/stats/
+127,Bakersfield,CA,California,8,https://toystoreatlas.com/california/bakersfield/,https://toystoreatlas.com/stats/
+128,Baltimore,MD,Maryland,8,https://toystoreatlas.com/maryland/baltimore/,https://toystoreatlas.com/stats/
+129,Bethesda,MD,Maryland,8,https://toystoreatlas.com/maryland/bethesda/,https://toystoreatlas.com/stats/
+130,Boston,MA,Massachusetts,8,https://toystoreatlas.com/massachusetts/boston/,https://toystoreatlas.com/stats/
+131,Buford,GA,Georgia,8,https://toystoreatlas.com/georgia/buford/,https://toystoreatlas.com/stats/
+132,Chattanooga,TN,Tennessee,8,https://toystoreatlas.com/tennessee/chattanooga/,https://toystoreatlas.com/stats/
+133,Concord,NC,North Carolina,8,https://toystoreatlas.com/north-carolina/concord/,https://toystoreatlas.com/stats/
+134,Corpus Christi,TX,Texas,8,https://toystoreatlas.com/texas/corpus-christi/,https://toystoreatlas.com/stats/
+135,Dayton,OH,Ohio,8,https://toystoreatlas.com/ohio/dayton/,https://toystoreatlas.com/stats/
+136,Fort Lauderdale,FL,Florida,8,https://toystoreatlas.com/florida/fort-lauderdale/,https://toystoreatlas.com/stats/
+137,Fresno,CA,California,8,https://toystoreatlas.com/california/fresno/,https://toystoreatlas.com/stats/
+138,Frisco,TX,Texas,8,https://toystoreatlas.com/texas/frisco/,https://toystoreatlas.com/stats/
+139,Garland,TX,Texas,8,https://toystoreatlas.com/texas/garland/,https://toystoreatlas.com/stats/
+140,Glendale,AZ,Arizona,8,https://toystoreatlas.com/arizona/glendale/,https://toystoreatlas.com/stats/
+141,Grand Rapids,MI,Michigan,8,https://toystoreatlas.com/michigan/grand-rapids/,https://toystoreatlas.com/stats/
+142,Johnson City,TN,Tennessee,8,https://toystoreatlas.com/tennessee/johnson-city/,https://toystoreatlas.com/stats/
+143,Katy,TX,Texas,8,https://toystoreatlas.com/texas/katy/,https://toystoreatlas.com/stats/
+144,King of Prussia,PA,Pennsylvania,8,https://toystoreatlas.com/pennsylvania/king-of-prussia/,https://toystoreatlas.com/stats/
+145,Little Rock,AR,Arkansas,8,https://toystoreatlas.com/arkansas/little-rock/,https://toystoreatlas.com/stats/
+146,Long Beach,CA,California,8,https://toystoreatlas.com/california/long-beach/,https://toystoreatlas.com/stats/
+147,Lubbock,TX,Texas,8,https://toystoreatlas.com/texas/lubbock/,https://toystoreatlas.com/stats/
+148,Melbourne,FL,Florida,8,https://toystoreatlas.com/florida/melbourne/,https://toystoreatlas.com/stats/
+149,Minnetonka,MN,Minnesota,8,https://toystoreatlas.com/minnesota/minnetonka/,https://toystoreatlas.com/stats/
+150,Modesto,CA,California,8,https://toystoreatlas.com/california/modesto/,https://toystoreatlas.com/stats/
+151,Orange,CA,California,8,https://toystoreatlas.com/california/orange/,https://toystoreatlas.com/stats/
+152,Pasadena,CA,California,8,https://toystoreatlas.com/california/pasadena/,https://toystoreatlas.com/stats/
+153,Pensacola,FL,Florida,8,https://toystoreatlas.com/florida/pensacola/,https://toystoreatlas.com/stats/
+154,Poughkeepsie,NY,New York,8,https://toystoreatlas.com/new-york/poughkeepsie/,https://toystoreatlas.com/stats/
+155,Salem,OR,Oregon,8,https://toystoreatlas.com/oregon/salem/,https://toystoreatlas.com/stats/
+156,Schaumburg,IL,Illinois,8,https://toystoreatlas.com/illinois/schaumburg/,https://toystoreatlas.com/stats/
+157,Sioux Falls,SD,South Dakota,8,https://toystoreatlas.com/south-dakota/sioux-falls/,https://toystoreatlas.com/stats/
+158,Springfield,IL,Illinois,8,https://toystoreatlas.com/illinois/springfield/,https://toystoreatlas.com/stats/
+159,Springfield,MO,Missouri,8,https://toystoreatlas.com/missouri/springfield/,https://toystoreatlas.com/stats/
+160,Sugar Land,TX,Texas,8,https://toystoreatlas.com/texas/sugar-land/,https://toystoreatlas.com/stats/
+161,Syracuse,NY,New York,8,https://toystoreatlas.com/new-york/syracuse/,https://toystoreatlas.com/stats/
+162,Torrance,CA,California,8,https://toystoreatlas.com/california/torrance/,https://toystoreatlas.com/stats/
+163,Alpharetta,GA,Georgia,7,https://toystoreatlas.com/georgia/alpharetta/,https://toystoreatlas.com/stats/
+164,Anchorage,AK,Alaska,7,https://toystoreatlas.com/alaska/anchorage/,https://toystoreatlas.com/stats/
+165,Arlington,TX,Texas,7,https://toystoreatlas.com/texas/arlington/,https://toystoreatlas.com/stats/
+166,Arlington,VA,Virginia,7,https://toystoreatlas.com/virginia/arlington/,https://toystoreatlas.com/stats/
+167,Arvada,CO,Colorado,7,https://toystoreatlas.com/colorado/arvada/,https://toystoreatlas.com/stats/
+168,Augusta,GA,Georgia,7,https://toystoreatlas.com/georgia/augusta/,https://toystoreatlas.com/stats/
+169,Aurora,IL,Illinois,7,https://toystoreatlas.com/illinois/aurora/,https://toystoreatlas.com/stats/
+170,Broomfield,CO,Colorado,7,https://toystoreatlas.com/colorado/broomfield/,https://toystoreatlas.com/stats/
+171,Canton,OH,Ohio,7,https://toystoreatlas.com/ohio/canton/,https://toystoreatlas.com/stats/
+172,Centennial,CO,Colorado,7,https://toystoreatlas.com/colorado/centennial/,https://toystoreatlas.com/stats/
+173,Charlottesville,VA,Virginia,7,https://toystoreatlas.com/virginia/charlottesville/,https://toystoreatlas.com/stats/
+174,Clearwater,FL,Florida,7,https://toystoreatlas.com/florida/clearwater/,https://toystoreatlas.com/stats/
+175,College Station,TX,Texas,7,https://toystoreatlas.com/texas/college-station/,https://toystoreatlas.com/stats/
+176,Columbus,GA,Georgia,7,https://toystoreatlas.com/georgia/columbus/,https://toystoreatlas.com/stats/
+177,Escondido,CA,California,7,https://toystoreatlas.com/california/escondido/,https://toystoreatlas.com/stats/
+178,Fall River,MA,Massachusetts,7,https://toystoreatlas.com/massachusetts/fall-river/,https://toystoreatlas.com/stats/
+179,Falls Church,VA,Virginia,7,https://toystoreatlas.com/virginia/falls-church/,https://toystoreatlas.com/stats/
+180,Franklin,TN,Tennessee,7,https://toystoreatlas.com/tennessee/franklin/,https://toystoreatlas.com/stats/
+181,Grand Prairie,TX,Texas,7,https://toystoreatlas.com/texas/grand-prairie/,https://toystoreatlas.com/stats/
+182,Gurnee,IL,Illinois,7,https://toystoreatlas.com/illinois/gurnee/,https://toystoreatlas.com/stats/
+183,Hurst,TX,Texas,7,https://toystoreatlas.com/texas/hurst/,https://toystoreatlas.com/stats/
+184,Lafayette,LA,Louisiana,7,https://toystoreatlas.com/louisiana/lafayette/,https://toystoreatlas.com/stats/
+185,Layton,UT,Utah,7,https://toystoreatlas.com/utah/layton/,https://toystoreatlas.com/stats/
+186,Lexington,KY,Kentucky,7,https://toystoreatlas.com/kentucky/lexington/,https://toystoreatlas.com/stats/
+187,Lincoln,NE,Nebraska,7,https://toystoreatlas.com/nebraska/lincoln/,https://toystoreatlas.com/stats/
+188,Livonia,MI,Michigan,7,https://toystoreatlas.com/michigan/livonia/,https://toystoreatlas.com/stats/
+189,McLean,VA,Virginia,7,https://toystoreatlas.com/virginia/mclean/,https://toystoreatlas.com/stats/
+190,Medina,OH,Ohio,7,https://toystoreatlas.com/ohio/medina/,https://toystoreatlas.com/stats/
+191,Montclair,CA,California,7,https://toystoreatlas.com/california/montclair/,https://toystoreatlas.com/stats/
+192,Niagara Falls,NY,New York,7,https://toystoreatlas.com/new-york/niagara-falls/,https://toystoreatlas.com/stats/
+193,Norfolk,VA,Virginia,7,https://toystoreatlas.com/virginia/norfolk/,https://toystoreatlas.com/stats/
+194,Oakland,CA,California,7,https://toystoreatlas.com/california/oakland/,https://toystoreatlas.com/stats/
+195,Ocala,FL,Florida,7,https://toystoreatlas.com/florida/ocala/,https://toystoreatlas.com/stats/
+196,Ogden,UT,Utah,7,https://toystoreatlas.com/utah/ogden/,https://toystoreatlas.com/stats/
+197,Oxnard,CA,California,7,https://toystoreatlas.com/california/oxnard/,https://toystoreatlas.com/stats/
+198,Provo,UT,Utah,7,https://toystoreatlas.com/utah/provo/,https://toystoreatlas.com/stats/
+199,Rehoboth Beach,DE,Delaware,7,https://toystoreatlas.com/delaware/rehoboth-beach/,https://toystoreatlas.com/stats/
+200,San Marcos,TX,Texas,7,https://toystoreatlas.com/texas/san-marcos/,https://toystoreatlas.com/stats/
+201,Savannah,GA,Georgia,7,https://toystoreatlas.com/georgia/savannah/,https://toystoreatlas.com/stats/
+202,Sheridan,WY,Wyoming,7,https://toystoreatlas.com/wyoming/sheridan/,https://toystoreatlas.com/stats/
+203,Spring,TX,Texas,7,https://toystoreatlas.com/texas/spring/,https://toystoreatlas.com/stats/
+204,St Petersburg,FL,Florida,7,https://toystoreatlas.com/florida/st-petersburg/,https://toystoreatlas.com/stats/
+205,Vernon,CA,California,7,https://toystoreatlas.com/california/vernon/,https://toystoreatlas.com/stats/
+206,Waco,TX,Texas,7,https://toystoreatlas.com/texas/waco/,https://toystoreatlas.com/stats/
+207,West Nyack,NY,New York,7,https://toystoreatlas.com/new-york/west-nyack/,https://toystoreatlas.com/stats/
+208,Winchester,VA,Virginia,7,https://toystoreatlas.com/virginia/winchester/,https://toystoreatlas.com/stats/
+209,Abilene,TX,Texas,6,https://toystoreatlas.com/texas/abilene/,https://toystoreatlas.com/stats/
+210,Baraboo,WI,Wisconsin,6,https://toystoreatlas.com/wisconsin/baraboo/,https://toystoreatlas.com/stats/
+211,Baton Rouge,LA,Louisiana,6,https://toystoreatlas.com/louisiana/baton-rouge/,https://toystoreatlas.com/stats/
+212,Beaverton,OR,Oregon,6,https://toystoreatlas.com/oregon/beaverton/,https://toystoreatlas.com/stats/
+213,Bend,OR,Oregon,6,https://toystoreatlas.com/oregon/bend/,https://toystoreatlas.com/stats/
+214,Berkeley,CA,California,6,https://toystoreatlas.com/california/berkeley/,https://toystoreatlas.com/stats/
+215,Brea,CA,California,6,https://toystoreatlas.com/california/brea/,https://toystoreatlas.com/stats/
+216,Bridgewater,NJ,New Jersey,6,https://toystoreatlas.com/new-jersey/bridgewater/,https://toystoreatlas.com/stats/
+217,Carlsbad,CA,California,6,https://toystoreatlas.com/california/carlsbad/,https://toystoreatlas.com/stats/
+218,Cary,NC,North Carolina,6,https://toystoreatlas.com/north-carolina/cary/,https://toystoreatlas.com/stats/
+219,Chico,CA,California,6,https://toystoreatlas.com/california/chico/,https://toystoreatlas.com/stats/
+220,Clarksville,TN,Tennessee,6,https://toystoreatlas.com/tennessee/clarksville/,https://toystoreatlas.com/stats/
+221,Cleveland,OH,Ohio,6,https://toystoreatlas.com/ohio/cleveland/,https://toystoreatlas.com/stats/
+222,Columbia,MD,Maryland,6,https://toystoreatlas.com/maryland/columbia/,https://toystoreatlas.com/stats/
+223,Concord,CA,California,6,https://toystoreatlas.com/california/concord/,https://toystoreatlas.com/stats/
+224,Coral Springs,FL,Florida,6,https://toystoreatlas.com/florida/coral-springs/,https://toystoreatlas.com/stats/
+225,Costa Mesa,CA,California,6,https://toystoreatlas.com/california/costa-mesa/,https://toystoreatlas.com/stats/
+226,Culver City,CA,California,6,https://toystoreatlas.com/california/culver-city/,https://toystoreatlas.com/stats/
+227,Davenport,IA,Iowa,6,https://toystoreatlas.com/iowa/davenport/,https://toystoreatlas.com/stats/
+228,Denton,TX,Texas,6,https://toystoreatlas.com/texas/denton/,https://toystoreatlas.com/stats/
+229,Des Moines,IA,Iowa,6,https://toystoreatlas.com/iowa/des-moines/,https://toystoreatlas.com/stats/
+230,Eatontown,NJ,New Jersey,6,https://toystoreatlas.com/new-jersey/eatontown/,https://toystoreatlas.com/stats/
+231,Eau Claire,WI,Wisconsin,6,https://toystoreatlas.com/wisconsin/eau-claire/,https://toystoreatlas.com/stats/
+232,Edison,NJ,New Jersey,6,https://toystoreatlas.com/new-jersey/edison/,https://toystoreatlas.com/stats/
+233,Encinitas,CA,California,6,https://toystoreatlas.com/california/encinitas/,https://toystoreatlas.com/stats/
+234,Fayetteville,AR,Arkansas,6,https://toystoreatlas.com/arkansas/fayetteville/,https://toystoreatlas.com/stats/
+235,Fayetteville,NC,North Carolina,6,https://toystoreatlas.com/north-carolina/fayetteville/,https://toystoreatlas.com/stats/
+236,Fort Wayne,IN,Indiana,6,https://toystoreatlas.com/indiana/fort-wayne/,https://toystoreatlas.com/stats/
+237,Frederick,MD,Maryland,6,https://toystoreatlas.com/maryland/frederick/,https://toystoreatlas.com/stats/
+238,Fredericksburg,VA,Virginia,6,https://toystoreatlas.com/virginia/fredericksburg/,https://toystoreatlas.com/stats/
+239,Gatlinburg,TN,Tennessee,6,https://toystoreatlas.com/tennessee/gatlinburg/,https://toystoreatlas.com/stats/
+240,Grapevine,TX,Texas,6,https://toystoreatlas.com/texas/grapevine/,https://toystoreatlas.com/stats/
+241,Hickory,NC,North Carolina,6,https://toystoreatlas.com/north-carolina/hickory/,https://toystoreatlas.com/stats/
+242,Idaho Falls,ID,Idaho,6,https://toystoreatlas.com/idaho/idaho-falls/,https://toystoreatlas.com/stats/
+243,Ithaca,NY,New York,6,https://toystoreatlas.com/new-york/ithaca/,https://toystoreatlas.com/stats/
+244,Kissimmee,FL,Florida,6,https://toystoreatlas.com/florida/kissimmee/,https://toystoreatlas.com/stats/
+245,Lakeland,FL,Florida,6,https://toystoreatlas.com/florida/lakeland/,https://toystoreatlas.com/stats/
+246,Lakewood,CO,Colorado,6,https://toystoreatlas.com/colorado/lakewood/,https://toystoreatlas.com/stats/
+247,Lakewood,NJ,New Jersey,6,https://toystoreatlas.com/new-jersey/lakewood/,https://toystoreatlas.com/stats/
+248,Lexington,NC,North Carolina,6,https://toystoreatlas.com/north-carolina/lexington/,https://toystoreatlas.com/stats/
+249,Longmont,CO,Colorado,6,https://toystoreatlas.com/colorado/longmont/,https://toystoreatlas.com/stats/
+250,Middletown,NY,New York,6,https://toystoreatlas.com/new-york/middletown/,https://toystoreatlas.com/stats/

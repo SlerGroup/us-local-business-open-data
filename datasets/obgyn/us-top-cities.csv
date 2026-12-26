@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,240,https://obgynatlas.com/new-york/new-york/,https://obgynatlas.com/stats/
+2,Houston,TX,Texas,146,https://obgynatlas.com/texas/houston/,https://obgynatlas.com/stats/
+3,San Antonio,TX,Texas,88,https://obgynatlas.com/texas/san-antonio/,https://obgynatlas.com/stats/
+4,Los Angeles,CA,California,87,https://obgynatlas.com/california/los-angeles/,https://obgynatlas.com/stats/
+5,Chicago,IL,Illinois,76,https://obgynatlas.com/illinois/chicago/,https://obgynatlas.com/stats/
+6,Dallas,TX,Texas,72,https://obgynatlas.com/texas/dallas/,https://obgynatlas.com/stats/
+7,Atlanta,GA,Georgia,65,https://obgynatlas.com/georgia/atlanta/,https://obgynatlas.com/stats/
+8,Orlando,FL,Florida,62,https://obgynatlas.com/florida/orlando/,https://obgynatlas.com/stats/
+9,Las Vegas,NV,Nevada,59,https://obgynatlas.com/nevada/las-vegas/,https://obgynatlas.com/stats/
+10,Miami,FL,Florida,59,https://obgynatlas.com/florida/miami/,https://obgynatlas.com/stats/
+11,Brooklyn,NY,New York,58,https://obgynatlas.com/new-york/brooklyn/,https://obgynatlas.com/stats/
+12,Cincinnati,OH,Ohio,55,https://obgynatlas.com/ohio/cincinnati/,https://obgynatlas.com/stats/
+13,Jacksonville,FL,Florida,51,https://obgynatlas.com/florida/jacksonville/,https://obgynatlas.com/stats/
+14,Austin,TX,Texas,49,https://obgynatlas.com/texas/austin/,https://obgynatlas.com/stats/
+15,El Paso,TX,Texas,44,https://obgynatlas.com/texas/el-paso/,https://obgynatlas.com/stats/
+16,Philadelphia,PA,Pennsylvania,41,https://obgynatlas.com/pennsylvania/philadelphia/,https://obgynatlas.com/stats/
+17,Phoenix,AZ,Arizona,41,https://obgynatlas.com/arizona/phoenix/,https://obgynatlas.com/stats/
+18,Tampa,FL,Florida,41,https://obgynatlas.com/florida/tampa/,https://obgynatlas.com/stats/
+19,Fort Worth,TX,Texas,40,https://obgynatlas.com/texas/fort-worth/,https://obgynatlas.com/stats/
+20,Denver,CO,Colorado,37,https://obgynatlas.com/colorado/denver/,https://obgynatlas.com/stats/
+21,Raleigh,NC,North Carolina,35,https://obgynatlas.com/north-carolina/raleigh/,https://obgynatlas.com/stats/
+22,Oklahoma City,OK,Oklahoma,33,https://obgynatlas.com/oklahoma/oklahoma-city/,https://obgynatlas.com/stats/
+23,Plano,TX,Texas,32,https://obgynatlas.com/texas/plano/,https://obgynatlas.com/stats/
+24,Fresno,CA,California,31,https://obgynatlas.com/california/fresno/,https://obgynatlas.com/stats/
+25,Charlotte,NC,North Carolina,30,https://obgynatlas.com/north-carolina/charlotte/,https://obgynatlas.com/stats/
+26,Frisco,TX,Texas,30,https://obgynatlas.com/texas/frisco/,https://obgynatlas.com/stats/
+27,San Diego,CA,California,30,https://obgynatlas.com/california/san-diego/,https://obgynatlas.com/stats/
+28,San Francisco,CA,California,30,https://obgynatlas.com/california/san-francisco/,https://obgynatlas.com/stats/
+29,Washington,DC,District of Columbia,29,https://obgynatlas.com/district-of-columbia/washington/,https://obgynatlas.com/stats/
+30,Columbus,OH,Ohio,28,https://obgynatlas.com/ohio/columbus/,https://obgynatlas.com/stats/
+31,Boca Raton,FL,Florida,27,https://obgynatlas.com/florida/boca-raton/,https://obgynatlas.com/stats/
+32,Indianapolis,IN,Indiana,27,https://obgynatlas.com/indiana/indianapolis/,https://obgynatlas.com/stats/
+33,Saint Louis,MO,Missouri,27,https://obgynatlas.com/missouri/saint-louis/,https://obgynatlas.com/stats/
+34,Birmingham,AL,Alabama,26,https://obgynatlas.com/alabama/birmingham/,https://obgynatlas.com/stats/
+35,Nashville,TN,Tennessee,26,https://obgynatlas.com/tennessee/nashville/,https://obgynatlas.com/stats/
+36,Scottsdale,AZ,Arizona,26,https://obgynatlas.com/arizona/scottsdale/,https://obgynatlas.com/stats/
+37,Seattle,WA,Washington,26,https://obgynatlas.com/washington/seattle/,https://obgynatlas.com/stats/
+38,Albuquerque,NM,New Mexico,25,https://obgynatlas.com/new-mexico/albuquerque/,https://obgynatlas.com/stats/
+39,Baltimore,MD,Maryland,24,https://obgynatlas.com/maryland/baltimore/,https://obgynatlas.com/stats/
+40,Torrance,CA,California,24,https://obgynatlas.com/california/torrance/,https://obgynatlas.com/stats/
+41,Pembroke Pines,FL,Florida,23,https://obgynatlas.com/florida/pembroke-pines/,https://obgynatlas.com/stats/
+42,Pittsburgh,PA,Pennsylvania,23,https://obgynatlas.com/pennsylvania/pittsburgh/,https://obgynatlas.com/stats/
+43,Rochester,NY,New York,23,https://obgynatlas.com/new-york/rochester/,https://obgynatlas.com/stats/
+44,Bakersfield,CA,California,22,https://obgynatlas.com/california/bakersfield/,https://obgynatlas.com/stats/
+45,Fairfax,VA,Virginia,22,https://obgynatlas.com/virginia/fairfax/,https://obgynatlas.com/stats/
+46,Portland,OR,Oregon,22,https://obgynatlas.com/oregon/portland/,https://obgynatlas.com/stats/
+47,Sacramento,CA,California,22,https://obgynatlas.com/california/sacramento/,https://obgynatlas.com/stats/
+48,Tucson,AZ,Arizona,22,https://obgynatlas.com/arizona/tucson/,https://obgynatlas.com/stats/
+49,Buffalo,NY,New York,21,https://obgynatlas.com/new-york/buffalo/,https://obgynatlas.com/stats/
+50,Irvine,CA,California,21,https://obgynatlas.com/california/irvine/,https://obgynatlas.com/stats/
+51,Knoxville,TN,Tennessee,21,https://obgynatlas.com/tennessee/knoxville/,https://obgynatlas.com/stats/
+52,Louisville,KY,Kentucky,21,https://obgynatlas.com/kentucky/louisville/,https://obgynatlas.com/stats/
+53,McAllen,TX,Texas,21,https://obgynatlas.com/texas/mcallen/,https://obgynatlas.com/stats/
+54,Greenville,SC,South Carolina,20,https://obgynatlas.com/south-carolina/greenville/,https://obgynatlas.com/stats/
+55,Mesa,AZ,Arizona,20,https://obgynatlas.com/arizona/mesa/,https://obgynatlas.com/stats/
+56,Newport Beach,CA,California,20,https://obgynatlas.com/california/newport-beach/,https://obgynatlas.com/stats/
+57,Rockville,MD,Maryland,20,https://obgynatlas.com/maryland/rockville/,https://obgynatlas.com/stats/
+58,Tulsa,OK,Oklahoma,20,https://obgynatlas.com/oklahoma/tulsa/,https://obgynatlas.com/stats/
+59,Colorado Springs,CO,Colorado,19,https://obgynatlas.com/colorado/colorado-springs/,https://obgynatlas.com/stats/
+60,Henderson,NV,Nevada,19,https://obgynatlas.com/nevada/henderson/,https://obgynatlas.com/stats/
+61,Huntsville,AL,Alabama,19,https://obgynatlas.com/alabama/huntsville/,https://obgynatlas.com/stats/
+62,Kansas City,MO,Missouri,19,https://obgynatlas.com/missouri/kansas-city/,https://obgynatlas.com/stats/
+63,Lawrenceville,GA,Georgia,19,https://obgynatlas.com/georgia/lawrenceville/,https://obgynatlas.com/stats/
+64,Memphis,TN,Tennessee,19,https://obgynatlas.com/tennessee/memphis/,https://obgynatlas.com/stats/
+65,Reston,VA,Virginia,19,https://obgynatlas.com/virginia/reston/,https://obgynatlas.com/stats/
+66,Staten Island,NY,New York,19,https://obgynatlas.com/new-york/staten-island/,https://obgynatlas.com/stats/
+67,Alpharetta,GA,Georgia,18,https://obgynatlas.com/georgia/alpharetta/,https://obgynatlas.com/stats/
+68,Augusta,GA,Georgia,18,https://obgynatlas.com/georgia/augusta/,https://obgynatlas.com/stats/
+69,Boston,MA,Massachusetts,18,https://obgynatlas.com/massachusetts/boston/,https://obgynatlas.com/stats/
+70,Boynton Beach,FL,Florida,18,https://obgynatlas.com/florida/boynton-beach/,https://obgynatlas.com/stats/
+71,Grand Rapids,MI,Michigan,18,https://obgynatlas.com/michigan/grand-rapids/,https://obgynatlas.com/stats/
+72,Milwaukee,WI,Wisconsin,18,https://obgynatlas.com/wisconsin/milwaukee/,https://obgynatlas.com/stats/
+73,Naples,FL,Florida,18,https://obgynatlas.com/florida/naples/,https://obgynatlas.com/stats/
+74,Reno,NV,Nevada,18,https://obgynatlas.com/nevada/reno/,https://obgynatlas.com/stats/
+75,San Jose,CA,California,18,https://obgynatlas.com/california/san-jose/,https://obgynatlas.com/stats/
+76,Santa Monica,CA,California,18,https://obgynatlas.com/california/santa-monica/,https://obgynatlas.com/stats/
+77,Tarzana,CA,California,18,https://obgynatlas.com/california/tarzana/,https://obgynatlas.com/stats/
+78,Wichita,KS,Kansas,18,https://obgynatlas.com/kansas/wichita/,https://obgynatlas.com/stats/
+79,Beverly Hills,CA,California,17,https://obgynatlas.com/california/beverly-hills/,https://obgynatlas.com/stats/
+80,Charleston,SC,South Carolina,17,https://obgynatlas.com/south-carolina/charleston/,https://obgynatlas.com/stats/
+81,Chattanooga,TN,Tennessee,17,https://obgynatlas.com/tennessee/chattanooga/,https://obgynatlas.com/stats/
+82,Honolulu,HI,Hawaii,17,https://obgynatlas.com/hawaii/honolulu/,https://obgynatlas.com/stats/
+83,Shreveport,LA,Louisiana,17,https://obgynatlas.com/louisiana/shreveport/,https://obgynatlas.com/stats/
+84,Walnut Creek,CA,California,17,https://obgynatlas.com/california/walnut-creek/,https://obgynatlas.com/stats/
+85,Allentown,PA,Pennsylvania,16,https://obgynatlas.com/pennsylvania/allentown/,https://obgynatlas.com/stats/
+86,Anchorage,AK,Alaska,16,https://obgynatlas.com/alaska/anchorage/,https://obgynatlas.com/stats/
+87,Columbia,SC,South Carolina,16,https://obgynatlas.com/south-carolina/columbia/,https://obgynatlas.com/stats/
+88,Kissimmee,FL,Florida,16,https://obgynatlas.com/florida/kissimmee/,https://obgynatlas.com/stats/
+89,Melbourne,FL,Florida,16,https://obgynatlas.com/florida/melbourne/,https://obgynatlas.com/stats/
+90,Naperville,IL,Illinois,16,https://obgynatlas.com/illinois/naperville/,https://obgynatlas.com/stats/
+91,Salt Lake City,UT,Utah,16,https://obgynatlas.com/utah/salt-lake-city/,https://obgynatlas.com/stats/
+92,Savannah,GA,Georgia,16,https://obgynatlas.com/georgia/savannah/,https://obgynatlas.com/stats/
+93,Silver Spring,MD,Maryland,16,https://obgynatlas.com/maryland/silver-spring/,https://obgynatlas.com/stats/
+94,Syracuse,NY,New York,16,https://obgynatlas.com/new-york/syracuse/,https://obgynatlas.com/stats/
+95,Arlington,TX,Texas,15,https://obgynatlas.com/texas/arlington/,https://obgynatlas.com/stats/
+96,Brownsville,TX,Texas,15,https://obgynatlas.com/texas/brownsville/,https://obgynatlas.com/stats/
+97,Chesapeake,VA,Virginia,15,https://obgynatlas.com/virginia/chesapeake/,https://obgynatlas.com/stats/
+98,Englewood,NJ,New Jersey,15,https://obgynatlas.com/new-jersey/englewood/,https://obgynatlas.com/stats/
+99,Lafayette,LA,Louisiana,15,https://obgynatlas.com/louisiana/lafayette/,https://obgynatlas.com/stats/
+100,Marietta,GA,Georgia,15,https://obgynatlas.com/georgia/marietta/,https://obgynatlas.com/stats/
+101,New Orleans,LA,Louisiana,15,https://obgynatlas.com/louisiana/new-orleans/,https://obgynatlas.com/stats/
+102,Orange,CA,California,15,https://obgynatlas.com/california/orange/,https://obgynatlas.com/stats/
+103,Pasadena,CA,California,15,https://obgynatlas.com/california/pasadena/,https://obgynatlas.com/stats/
+104,Stamford,CT,Connecticut,15,https://obgynatlas.com/connecticut/stamford/,https://obgynatlas.com/stats/
+105,West Palm Beach,FL,Florida,15,https://obgynatlas.com/florida/west-palm-beach/,https://obgynatlas.com/stats/
+106,Alexandria,VA,Virginia,14,https://obgynatlas.com/virginia/alexandria/,https://obgynatlas.com/stats/
+107,Glendale,AZ,Arizona,14,https://obgynatlas.com/arizona/glendale/,https://obgynatlas.com/stats/
+108,Jersey City,NJ,New Jersey,14,https://obgynatlas.com/new-jersey/jersey-city/,https://obgynatlas.com/stats/
+109,Minneapolis,MN,Minnesota,14,https://obgynatlas.com/minnesota/minneapolis/,https://obgynatlas.com/stats/
+110,Overland Park,KS,Kansas,14,https://obgynatlas.com/kansas/overland-park/,https://obgynatlas.com/stats/
+111,Park Ridge,IL,Illinois,14,https://obgynatlas.com/illinois/park-ridge/,https://obgynatlas.com/stats/
+112,Pensacola,FL,Florida,14,https://obgynatlas.com/florida/pensacola/,https://obgynatlas.com/stats/
+113,Sarasota,FL,Florida,14,https://obgynatlas.com/florida/sarasota/,https://obgynatlas.com/stats/
+114,St Petersburg,FL,Florida,14,https://obgynatlas.com/florida/st-petersburg/,https://obgynatlas.com/stats/
+115,Virginia Beach,VA,Virginia,14,https://obgynatlas.com/virginia/virginia-beach/,https://obgynatlas.com/stats/
+116,Webster,TX,Texas,14,https://obgynatlas.com/texas/webster/,https://obgynatlas.com/stats/
+117,Abilene,TX,Texas,13,https://obgynatlas.com/texas/abilene/,https://obgynatlas.com/stats/
+118,Akron,OH,Ohio,13,https://obgynatlas.com/ohio/akron/,https://obgynatlas.com/stats/
+119,Burbank,CA,California,13,https://obgynatlas.com/california/burbank/,https://obgynatlas.com/stats/
+120,Dearborn,MI,Michigan,13,https://obgynatlas.com/michigan/dearborn/,https://obgynatlas.com/stats/
+121,Decatur,GA,Georgia,13,https://obgynatlas.com/georgia/decatur/,https://obgynatlas.com/stats/
+122,Germantown,TN,Tennessee,13,https://obgynatlas.com/tennessee/germantown/,https://obgynatlas.com/stats/
+123,Katy,TX,Texas,13,https://obgynatlas.com/texas/katy/,https://obgynatlas.com/stats/
+124,Little Rock,AR,Arkansas,13,https://obgynatlas.com/arkansas/little-rock/,https://obgynatlas.com/stats/
+125,Mansfield,TX,Texas,13,https://obgynatlas.com/texas/mansfield/,https://obgynatlas.com/stats/
+126,Metairie,LA,Louisiana,13,https://obgynatlas.com/louisiana/metairie/,https://obgynatlas.com/stats/
+127,Mobile,AL,Alabama,13,https://obgynatlas.com/alabama/mobile/,https://obgynatlas.com/stats/
+128,Ocala,FL,Florida,13,https://obgynatlas.com/florida/ocala/,https://obgynatlas.com/stats/
+129,Sugar Land,TX,Texas,13,https://obgynatlas.com/texas/sugar-land/,https://obgynatlas.com/stats/
+130,Brookline,MA,Massachusetts,12,https://obgynatlas.com/massachusetts/brookline/,https://obgynatlas.com/stats/
+131,Columbus,GA,Georgia,12,https://obgynatlas.com/georgia/columbus/,https://obgynatlas.com/stats/
+132,Flint,MI,Michigan,12,https://obgynatlas.com/michigan/flint/,https://obgynatlas.com/stats/
+133,Forest Hills,NY,New York,12,https://obgynatlas.com/new-york/forest-hills/,https://obgynatlas.com/stats/
+134,Fort Lauderdale,FL,Florida,12,https://obgynatlas.com/florida/fort-lauderdale/,https://obgynatlas.com/stats/
+135,Grapevine,TX,Texas,12,https://obgynatlas.com/texas/grapevine/,https://obgynatlas.com/stats/
+136,Hollywood,FL,Florida,12,https://obgynatlas.com/florida/hollywood/,https://obgynatlas.com/stats/
+137,Lakewood,NJ,New Jersey,12,https://obgynatlas.com/new-jersey/lakewood/,https://obgynatlas.com/stats/
+138,Leesburg,VA,Virginia,12,https://obgynatlas.com/virginia/leesburg/,https://obgynatlas.com/stats/
+139,Long Beach,CA,California,12,https://obgynatlas.com/california/long-beach/,https://obgynatlas.com/stats/
+140,Lubbock,TX,Texas,12,https://obgynatlas.com/texas/lubbock/,https://obgynatlas.com/stats/
+141,Miramar,FL,Florida,12,https://obgynatlas.com/florida/miramar/,https://obgynatlas.com/stats/
+142,Omaha,NE,Nebraska,12,https://obgynatlas.com/nebraska/omaha/,https://obgynatlas.com/stats/
+143,Oviedo,FL,Florida,12,https://obgynatlas.com/florida/oviedo/,https://obgynatlas.com/stats/
+144,Providence,RI,Rhode Island,12,https://obgynatlas.com/rhode-island/providence/,https://obgynatlas.com/stats/
+145,Richmond,VA,Virginia,12,https://obgynatlas.com/virginia/richmond/,https://obgynatlas.com/stats/
+146,Riverside,CA,California,12,https://obgynatlas.com/california/riverside/,https://obgynatlas.com/stats/
+147,Sandy Springs,GA,Georgia,12,https://obgynatlas.com/georgia/sandy-springs/,https://obgynatlas.com/stats/
+148,Shenandoah,TX,Texas,12,https://obgynatlas.com/texas/shenandoah/,https://obgynatlas.com/stats/
+149,Athens,GA,Georgia,11,https://obgynatlas.com/georgia/athens/,https://obgynatlas.com/stats/
+150,Aurora,CO,Colorado,11,https://obgynatlas.com/colorado/aurora/,https://obgynatlas.com/stats/
+151,Carmel,IN,Indiana,11,https://obgynatlas.com/indiana/carmel/,https://obgynatlas.com/stats/
+152,Charleston,WV,West Virginia,11,https://obgynatlas.com/west-virginia/charleston/,https://obgynatlas.com/stats/
+153,Clifton,NJ,New Jersey,11,https://obgynatlas.com/new-jersey/clifton/,https://obgynatlas.com/stats/
+154,Cypress,TX,Texas,11,https://obgynatlas.com/texas/cypress/,https://obgynatlas.com/stats/
+155,Flushing,NY,New York,11,https://obgynatlas.com/new-york/flushing/,https://obgynatlas.com/stats/
+156,Fountain Valley,CA,California,11,https://obgynatlas.com/california/fountain-valley/,https://obgynatlas.com/stats/
+157,Lexington,KY,Kentucky,11,https://obgynatlas.com/kentucky/lexington/,https://obgynatlas.com/stats/
+158,Lincoln,NE,Nebraska,11,https://obgynatlas.com/nebraska/lincoln/,https://obgynatlas.com/stats/
+159,Los Gatos,CA,California,11,https://obgynatlas.com/california/los-gatos/,https://obgynatlas.com/stats/
+160,New Hyde Park,NY,New York,11,https://obgynatlas.com/new-york/new-hyde-park/,https://obgynatlas.com/stats/
+161,Newark,DE,Delaware,11,https://obgynatlas.com/delaware/newark/,https://obgynatlas.com/stats/
+162,Odessa,TX,Texas,11,https://obgynatlas.com/texas/odessa/,https://obgynatlas.com/stats/
+163,Paramus,NJ,New Jersey,11,https://obgynatlas.com/new-jersey/paramus/,https://obgynatlas.com/stats/
+164,Thousand Oaks,CA,California,11,https://obgynatlas.com/california/thousand-oaks/,https://obgynatlas.com/stats/
+165,Ventura,CA,California,11,https://obgynatlas.com/california/ventura/,https://obgynatlas.com/stats/
+166,Wayne,NJ,New Jersey,11,https://obgynatlas.com/new-jersey/wayne/,https://obgynatlas.com/stats/
+167,Westerville,OH,Ohio,11,https://obgynatlas.com/ohio/westerville/,https://obgynatlas.com/stats/
+168,Winter Park,FL,Florida,11,https://obgynatlas.com/florida/winter-park/,https://obgynatlas.com/stats/
+169,Altamonte Springs,FL,Florida,10,https://obgynatlas.com/florida/altamonte-springs/,https://obgynatlas.com/stats/
+170,Annandale,VA,Virginia,10,https://obgynatlas.com/virginia/annandale/,https://obgynatlas.com/stats/
+171,Arlington,VA,Virginia,10,https://obgynatlas.com/virginia/arlington/,https://obgynatlas.com/stats/
+172,Bradenton,FL,Florida,10,https://obgynatlas.com/florida/bradenton/,https://obgynatlas.com/stats/
+173,Bronx,NY,New York,10,https://obgynatlas.com/new-york/bronx/,https://obgynatlas.com/stats/
+174,Chandler,AZ,Arizona,10,https://obgynatlas.com/arizona/chandler/,https://obgynatlas.com/stats/
+175,Cumming,GA,Georgia,10,https://obgynatlas.com/georgia/cumming/,https://obgynatlas.com/stats/
+176,Elgin,IL,Illinois,10,https://obgynatlas.com/illinois/elgin/,https://obgynatlas.com/stats/
+177,Encinitas,CA,California,10,https://obgynatlas.com/california/encinitas/,https://obgynatlas.com/stats/
+178,Falls Church,VA,Virginia,10,https://obgynatlas.com/virginia/falls-church/,https://obgynatlas.com/stats/
+179,Fayetteville,NC,North Carolina,10,https://obgynatlas.com/north-carolina/fayetteville/,https://obgynatlas.com/stats/
+180,Florence,SC,South Carolina,10,https://obgynatlas.com/south-carolina/florence/,https://obgynatlas.com/stats/
+181,Fort Myers,FL,Florida,10,https://obgynatlas.com/florida/fort-myers/,https://obgynatlas.com/stats/
+182,Fort Wayne,IN,Indiana,10,https://obgynatlas.com/indiana/fort-wayne/,https://obgynatlas.com/stats/
+183,Gainesville,FL,Florida,10,https://obgynatlas.com/florida/gainesville/,https://obgynatlas.com/stats/
+184,Gilbert,AZ,Arizona,10,https://obgynatlas.com/arizona/gilbert/,https://obgynatlas.com/stats/
+185,Glendale,CA,California,10,https://obgynatlas.com/california/glendale/,https://obgynatlas.com/stats/
+186,Greenville,NC,North Carolina,10,https://obgynatlas.com/north-carolina/greenville/,https://obgynatlas.com/stats/
+187,Grove City,OH,Ohio,10,https://obgynatlas.com/ohio/grove-city/,https://obgynatlas.com/stats/
+188,Hackensack,NJ,New Jersey,10,https://obgynatlas.com/new-jersey/hackensack/,https://obgynatlas.com/stats/
+189,Henrico,VA,Virginia,10,https://obgynatlas.com/virginia/henrico/,https://obgynatlas.com/stats/
+190,Hialeah,FL,Florida,10,https://obgynatlas.com/florida/hialeah/,https://obgynatlas.com/stats/
+191,Montgomery,AL,Alabama,10,https://obgynatlas.com/alabama/montgomery/,https://obgynatlas.com/stats/
+192,Murrieta,CA,California,10,https://obgynatlas.com/california/murrieta/,https://obgynatlas.com/stats/
+193,New Port Richey,FL,Florida,10,https://obgynatlas.com/florida/new-port-richey/,https://obgynatlas.com/stats/
+194,Norman,OK,Oklahoma,10,https://obgynatlas.com/oklahoma/norman/,https://obgynatlas.com/stats/
+195,Peoria,IL,Illinois,10,https://obgynatlas.com/illinois/peoria/,https://obgynatlas.com/stats/
+196,Plantation,FL,Florida,10,https://obgynatlas.com/florida/plantation/,https://obgynatlas.com/stats/
+197,Santa Ana,CA,California,10,https://obgynatlas.com/california/santa-ana/,https://obgynatlas.com/stats/
+198,Southfield,MI,Michigan,10,https://obgynatlas.com/michigan/southfield/,https://obgynatlas.com/stats/
+199,St Matthews,KY,Kentucky,10,https://obgynatlas.com/kentucky/st-matthews/,https://obgynatlas.com/stats/
+200,Tallahassee,FL,Florida,10,https://obgynatlas.com/florida/tallahassee/,https://obgynatlas.com/stats/
+201,Warner Robins,GA,Georgia,10,https://obgynatlas.com/georgia/warner-robins/,https://obgynatlas.com/stats/
+202,Wilmington,NC,North Carolina,10,https://obgynatlas.com/north-carolina/wilmington/,https://obgynatlas.com/stats/
+203,York,PA,Pennsylvania,10,https://obgynatlas.com/pennsylvania/york/,https://obgynatlas.com/stats/
+204,Anaheim,CA,California,9,https://obgynatlas.com/california/anaheim/,https://obgynatlas.com/stats/
+205,Annapolis,MD,Maryland,9,https://obgynatlas.com/maryland/annapolis/,https://obgynatlas.com/stats/
+206,Asheville,NC,North Carolina,9,https://obgynatlas.com/north-carolina/asheville/,https://obgynatlas.com/stats/
+207,Aurora,IL,Illinois,9,https://obgynatlas.com/illinois/aurora/,https://obgynatlas.com/stats/
+208,Baytown,TX,Texas,9,https://obgynatlas.com/texas/baytown/,https://obgynatlas.com/stats/
+209,Bellevue,WA,Washington,9,https://obgynatlas.com/washington/bellevue/,https://obgynatlas.com/stats/
+210,Chevy Chase,MD,Maryland,9,https://obgynatlas.com/maryland/chevy-chase/,https://obgynatlas.com/stats/
+211,Chico,CA,California,9,https://obgynatlas.com/california/chico/,https://obgynatlas.com/stats/
+212,Clearwater,FL,Florida,9,https://obgynatlas.com/florida/clearwater/,https://obgynatlas.com/stats/
+213,Coral Springs,FL,Florida,9,https://obgynatlas.com/florida/coral-springs/,https://obgynatlas.com/stats/
+214,Edinburg,TX,Texas,9,https://obgynatlas.com/texas/edinburg/,https://obgynatlas.com/stats/
+215,Glenview,IL,Illinois,9,https://obgynatlas.com/illinois/glenview/,https://obgynatlas.com/stats/
+216,Hoffman Estates,IL,Illinois,9,https://obgynatlas.com/illinois/hoffman-estates/,https://obgynatlas.com/stats/
+217,Irving,TX,Texas,9,https://obgynatlas.com/texas/irving/,https://obgynatlas.com/stats/
+218,Macon,GA,Georgia,9,https://obgynatlas.com/georgia/macon/,https://obgynatlas.com/stats/
+219,McKinney,TX,Texas,9,https://obgynatlas.com/texas/mckinney/,https://obgynatlas.com/stats/
+220,Miami Beach,FL,Florida,9,https://obgynatlas.com/florida/miami-beach/,https://obgynatlas.com/stats/
+221,Midlothian,VA,Virginia,9,https://obgynatlas.com/virginia/midlothian/,https://obgynatlas.com/stats/
+222,Norfolk,VA,Virginia,9,https://obgynatlas.com/virginia/norfolk/,https://obgynatlas.com/stats/
+223,Oakland,CA,California,9,https://obgynatlas.com/california/oakland/,https://obgynatlas.com/stats/
+224,Roseville,CA,California,9,https://obgynatlas.com/california/roseville/,https://obgynatlas.com/stats/
+225,Roswell,GA,Georgia,9,https://obgynatlas.com/georgia/roswell/,https://obgynatlas.com/stats/
+226,Santa Fe,NM,New Mexico,9,https://obgynatlas.com/new-mexico/santa-fe/,https://obgynatlas.com/stats/
+227,St Louis,MO,Missouri,9,https://obgynatlas.com/missouri/st-louis/,https://obgynatlas.com/stats/
+228,Tacoma,WA,Washington,9,https://obgynatlas.com/washington/tacoma/,https://obgynatlas.com/stats/
+229,Tyler,TX,Texas,9,https://obgynatlas.com/texas/tyler/,https://obgynatlas.com/stats/
+230,Valdosta,GA,Georgia,9,https://obgynatlas.com/georgia/valdosta/,https://obgynatlas.com/stats/
+231,Waco,TX,Texas,9,https://obgynatlas.com/texas/waco/,https://obgynatlas.com/stats/
+232,Warren,MI,Michigan,9,https://obgynatlas.com/michigan/warren/,https://obgynatlas.com/stats/
+233,Wellington,FL,Florida,9,https://obgynatlas.com/florida/wellington/,https://obgynatlas.com/stats/
+234,Woodbury,MN,Minnesota,9,https://obgynatlas.com/minnesota/woodbury/,https://obgynatlas.com/stats/
+235,Albany,NY,New York,8,https://obgynatlas.com/new-york/albany/,https://obgynatlas.com/stats/
+236,Alexandria,LA,Louisiana,8,https://obgynatlas.com/louisiana/alexandria/,https://obgynatlas.com/stats/
+237,Apple Valley,CA,California,8,https://obgynatlas.com/california/apple-valley/,https://obgynatlas.com/stats/
+238,Arcadia,CA,California,8,https://obgynatlas.com/california/arcadia/,https://obgynatlas.com/stats/
+239,Aventura,FL,Florida,8,https://obgynatlas.com/florida/aventura/,https://obgynatlas.com/stats/
+240,Baton Rouge,LA,Louisiana,8,https://obgynatlas.com/louisiana/baton-rouge/,https://obgynatlas.com/stats/
+241,Boulder,CO,Colorado,8,https://obgynatlas.com/colorado/boulder/,https://obgynatlas.com/stats/
+242,Canton,OH,Ohio,8,https://obgynatlas.com/ohio/canton/,https://obgynatlas.com/stats/
+243,Carbondale,IL,Illinois,8,https://obgynatlas.com/illinois/carbondale/,https://obgynatlas.com/stats/
+244,Centerville,OH,Ohio,8,https://obgynatlas.com/ohio/centerville/,https://obgynatlas.com/stats/
+245,Charlottesville,VA,Virginia,8,https://obgynatlas.com/virginia/charlottesville/,https://obgynatlas.com/stats/
+246,Corpus Christi,TX,Texas,8,https://obgynatlas.com/texas/corpus-christi/,https://obgynatlas.com/stats/
+247,Creve Coeur,MO,Missouri,8,https://obgynatlas.com/missouri/creve-coeur/,https://obgynatlas.com/stats/
+248,Dayton,OH,Ohio,8,https://obgynatlas.com/ohio/dayton/,https://obgynatlas.com/stats/
+249,Daytona Beach,FL,Florida,8,https://obgynatlas.com/florida/daytona-beach/,https://obgynatlas.com/stats/
+250,Downers Grove,IL,Illinois,8,https://obgynatlas.com/illinois/downers-grove/,https://obgynatlas.com/stats/

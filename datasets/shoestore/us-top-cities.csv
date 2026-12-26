@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,606,https://shoestoreatlas.com/new-york/new-york/,https://shoestoreatlas.com/stats/
+2,Los Angeles,CA,California,319,https://shoestoreatlas.com/california/los-angeles/,https://shoestoreatlas.com/stats/
+3,Houston,TX,Texas,298,https://shoestoreatlas.com/texas/houston/,https://shoestoreatlas.com/stats/
+4,Chicago,IL,Illinois,261,https://shoestoreatlas.com/illinois/chicago/,https://shoestoreatlas.com/stats/
+5,Miami,FL,Florida,258,https://shoestoreatlas.com/florida/miami/,https://shoestoreatlas.com/stats/
+6,Las Vegas,NV,Nevada,218,https://shoestoreatlas.com/nevada/las-vegas/,https://shoestoreatlas.com/stats/
+7,Brooklyn,NY,New York,215,https://shoestoreatlas.com/new-york/brooklyn/,https://shoestoreatlas.com/stats/
+8,Dallas,TX,Texas,172,https://shoestoreatlas.com/texas/dallas/,https://shoestoreatlas.com/stats/
+9,San Antonio,TX,Texas,163,https://shoestoreatlas.com/texas/san-antonio/,https://shoestoreatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,159,https://shoestoreatlas.com/pennsylvania/philadelphia/,https://shoestoreatlas.com/stats/
+11,Orlando,FL,Florida,158,https://shoestoreatlas.com/florida/orlando/,https://shoestoreatlas.com/stats/
+12,Atlanta,GA,Georgia,142,https://shoestoreatlas.com/georgia/atlanta/,https://shoestoreatlas.com/stats/
+13,San Diego,CA,California,138,https://shoestoreatlas.com/california/san-diego/,https://shoestoreatlas.com/stats/
+14,Austin,TX,Texas,105,https://shoestoreatlas.com/texas/austin/,https://shoestoreatlas.com/stats/
+15,Fort Worth,TX,Texas,101,https://shoestoreatlas.com/texas/fort-worth/,https://shoestoreatlas.com/stats/
+16,San Francisco,CA,California,99,https://shoestoreatlas.com/california/san-francisco/,https://shoestoreatlas.com/stats/
+17,El Paso,TX,Texas,98,https://shoestoreatlas.com/texas/el-paso/,https://shoestoreatlas.com/stats/
+18,Phoenix,AZ,Arizona,97,https://shoestoreatlas.com/arizona/phoenix/,https://shoestoreatlas.com/stats/
+19,Charlotte,NC,North Carolina,96,https://shoestoreatlas.com/north-carolina/charlotte/,https://shoestoreatlas.com/stats/
+20,Jacksonville,FL,Florida,89,https://shoestoreatlas.com/florida/jacksonville/,https://shoestoreatlas.com/stats/
+21,Nashville,TN,Tennessee,87,https://shoestoreatlas.com/tennessee/nashville/,https://shoestoreatlas.com/stats/
+22,Cincinnati,OH,Ohio,83,https://shoestoreatlas.com/ohio/cincinnati/,https://shoestoreatlas.com/stats/
+23,Columbus,OH,Ohio,83,https://shoestoreatlas.com/ohio/columbus/,https://shoestoreatlas.com/stats/
+24,Portland,OR,Oregon,82,https://shoestoreatlas.com/oregon/portland/,https://shoestoreatlas.com/stats/
+25,Oklahoma City,OK,Oklahoma,81,https://shoestoreatlas.com/oklahoma/oklahoma-city/,https://shoestoreatlas.com/stats/
+26,Tampa,FL,Florida,80,https://shoestoreatlas.com/florida/tampa/,https://shoestoreatlas.com/stats/
+27,Memphis,TN,Tennessee,79,https://shoestoreatlas.com/tennessee/memphis/,https://shoestoreatlas.com/stats/
+28,Baltimore,MD,Maryland,75,https://shoestoreatlas.com/maryland/baltimore/,https://shoestoreatlas.com/stats/
+29,Washington,DC,District of Columbia,75,https://shoestoreatlas.com/district-of-columbia/washington/,https://shoestoreatlas.com/stats/
+30,Bronx,NY,New York,74,https://shoestoreatlas.com/new-york/bronx/,https://shoestoreatlas.com/stats/
+31,Indianapolis,IN,Indiana,71,https://shoestoreatlas.com/indiana/indianapolis/,https://shoestoreatlas.com/stats/
+32,Albuquerque,NM,New Mexico,69,https://shoestoreatlas.com/new-mexico/albuquerque/,https://shoestoreatlas.com/stats/
+33,Honolulu,HI,Hawaii,68,https://shoestoreatlas.com/hawaii/honolulu/,https://shoestoreatlas.com/stats/
+34,Boston,MA,Massachusetts,64,https://shoestoreatlas.com/massachusetts/boston/,https://shoestoreatlas.com/stats/
+35,Denver,CO,Colorado,64,https://shoestoreatlas.com/colorado/denver/,https://shoestoreatlas.com/stats/
+36,Louisville,KY,Kentucky,64,https://shoestoreatlas.com/kentucky/louisville/,https://shoestoreatlas.com/stats/
+37,San Jose,CA,California,62,https://shoestoreatlas.com/california/san-jose/,https://shoestoreatlas.com/stats/
+38,Baton Rouge,LA,Louisiana,61,https://shoestoreatlas.com/louisiana/baton-rouge/,https://shoestoreatlas.com/stats/
+39,Detroit,MI,Michigan,61,https://shoestoreatlas.com/michigan/detroit/,https://shoestoreatlas.com/stats/
+40,Pittsburgh,PA,Pennsylvania,61,https://shoestoreatlas.com/pennsylvania/pittsburgh/,https://shoestoreatlas.com/stats/
+41,Seattle,WA,Washington,61,https://shoestoreatlas.com/washington/seattle/,https://shoestoreatlas.com/stats/
+42,Raleigh,NC,North Carolina,60,https://shoestoreatlas.com/north-carolina/raleigh/,https://shoestoreatlas.com/stats/
+43,Sacramento,CA,California,58,https://shoestoreatlas.com/california/sacramento/,https://shoestoreatlas.com/stats/
+44,Columbia,SC,South Carolina,57,https://shoestoreatlas.com/south-carolina/columbia/,https://shoestoreatlas.com/stats/
+45,Richmond,VA,Virginia,57,https://shoestoreatlas.com/virginia/richmond/,https://shoestoreatlas.com/stats/
+46,Tucson,AZ,Arizona,56,https://shoestoreatlas.com/arizona/tucson/,https://shoestoreatlas.com/stats/
+47,New Orleans,LA,Louisiana,55,https://shoestoreatlas.com/louisiana/new-orleans/,https://shoestoreatlas.com/stats/
+48,Hialeah,FL,Florida,53,https://shoestoreatlas.com/florida/hialeah/,https://shoestoreatlas.com/stats/
+49,Myrtle Beach,SC,South Carolina,53,https://shoestoreatlas.com/south-carolina/myrtle-beach/,https://shoestoreatlas.com/stats/
+50,Greensboro,NC,North Carolina,50,https://shoestoreatlas.com/north-carolina/greensboro/,https://shoestoreatlas.com/stats/
+51,Omaha,NE,Nebraska,46,https://shoestoreatlas.com/nebraska/omaha/,https://shoestoreatlas.com/stats/
+52,Kansas City,MO,Missouri,45,https://shoestoreatlas.com/missouri/kansas-city/,https://shoestoreatlas.com/stats/
+53,Ontario,CA,California,45,https://shoestoreatlas.com/california/ontario/,https://shoestoreatlas.com/stats/
+54,Santa Ana,CA,California,44,https://shoestoreatlas.com/california/santa-ana/,https://shoestoreatlas.com/stats/
+55,Tulsa,OK,Oklahoma,44,https://shoestoreatlas.com/oklahoma/tulsa/,https://shoestoreatlas.com/stats/
+56,Winston-Salem,NC,North Carolina,44,https://shoestoreatlas.com/north-carolina/winston-salem/,https://shoestoreatlas.com/stats/
+57,Arlington,TX,Texas,43,https://shoestoreatlas.com/texas/arlington/,https://shoestoreatlas.com/stats/
+58,Naples,FL,Florida,43,https://shoestoreatlas.com/florida/naples/,https://shoestoreatlas.com/stats/
+59,St Louis,MO,Missouri,43,https://shoestoreatlas.com/missouri/st-louis/,https://shoestoreatlas.com/stats/
+60,McAllen,TX,Texas,42,https://shoestoreatlas.com/texas/mcallen/,https://shoestoreatlas.com/stats/
+61,Birmingham,AL,Alabama,41,https://shoestoreatlas.com/alabama/birmingham/,https://shoestoreatlas.com/stats/
+62,City of Industry,CA,California,41,https://shoestoreatlas.com/california/city-of-industry/,https://shoestoreatlas.com/stats/
+63,Paramus,NJ,New Jersey,41,https://shoestoreatlas.com/new-jersey/paramus/,https://shoestoreatlas.com/stats/
+64,Greenville,SC,South Carolina,40,https://shoestoreatlas.com/south-carolina/greenville/,https://shoestoreatlas.com/stats/
+65,Knoxville,TN,Tennessee,40,https://shoestoreatlas.com/tennessee/knoxville/,https://shoestoreatlas.com/stats/
+66,Laredo,TX,Texas,40,https://shoestoreatlas.com/texas/laredo/,https://shoestoreatlas.com/stats/
+67,Milwaukee,WI,Wisconsin,40,https://shoestoreatlas.com/wisconsin/milwaukee/,https://shoestoreatlas.com/stats/
+68,Norfolk,VA,Virginia,40,https://shoestoreatlas.com/virginia/norfolk/,https://shoestoreatlas.com/stats/
+69,Costa Mesa,CA,California,39,https://shoestoreatlas.com/california/costa-mesa/,https://shoestoreatlas.com/stats/
+70,Lancaster,PA,Pennsylvania,39,https://shoestoreatlas.com/pennsylvania/lancaster/,https://shoestoreatlas.com/stats/
+71,Scottsdale,AZ,Arizona,39,https://shoestoreatlas.com/arizona/scottsdale/,https://shoestoreatlas.com/stats/
+72,Augusta,GA,Georgia,38,https://shoestoreatlas.com/georgia/augusta/,https://shoestoreatlas.com/stats/
+73,Bakersfield,CA,California,38,https://shoestoreatlas.com/california/bakersfield/,https://shoestoreatlas.com/stats/
+74,Cleveland,OH,Ohio,38,https://shoestoreatlas.com/ohio/cleveland/,https://shoestoreatlas.com/stats/
+75,Corpus Christi,TX,Texas,38,https://shoestoreatlas.com/texas/corpus-christi/,https://shoestoreatlas.com/stats/
+76,Fresno,CA,California,38,https://shoestoreatlas.com/california/fresno/,https://shoestoreatlas.com/stats/
+77,West Palm Beach,FL,Florida,37,https://shoestoreatlas.com/florida/west-palm-beach/,https://shoestoreatlas.com/stats/
+78,Durham,NC,North Carolina,36,https://shoestoreatlas.com/north-carolina/durham/,https://shoestoreatlas.com/stats/
+79,Lexington,KY,Kentucky,36,https://shoestoreatlas.com/kentucky/lexington/,https://shoestoreatlas.com/stats/
+80,Pembroke Pines,FL,Florida,36,https://shoestoreatlas.com/florida/pembroke-pines/,https://shoestoreatlas.com/stats/
+81,Rochester,NY,New York,36,https://shoestoreatlas.com/new-york/rochester/,https://shoestoreatlas.com/stats/
+82,Virginia Beach,VA,Virginia,36,https://shoestoreatlas.com/virginia/virginia-beach/,https://shoestoreatlas.com/stats/
+83,Fort Myers,FL,Florida,35,https://shoestoreatlas.com/florida/fort-myers/,https://shoestoreatlas.com/stats/
+84,Little Rock,AR,Arkansas,35,https://shoestoreatlas.com/arkansas/little-rock/,https://shoestoreatlas.com/stats/
+85,Sarasota,FL,Florida,35,https://shoestoreatlas.com/florida/sarasota/,https://shoestoreatlas.com/stats/
+86,Glendale,CA,California,34,https://shoestoreatlas.com/california/glendale/,https://shoestoreatlas.com/stats/
+87,Huntsville,AL,Alabama,34,https://shoestoreatlas.com/alabama/huntsville/,https://shoestoreatlas.com/stats/
+88,Savannah,GA,Georgia,34,https://shoestoreatlas.com/georgia/savannah/,https://shoestoreatlas.com/stats/
+89,Riverside,CA,California,33,https://shoestoreatlas.com/california/riverside/,https://shoestoreatlas.com/stats/
+90,Chandler,AZ,Arizona,32,https://shoestoreatlas.com/arizona/chandler/,https://shoestoreatlas.com/stats/
+91,Chattanooga,TN,Tennessee,32,https://shoestoreatlas.com/tennessee/chattanooga/,https://shoestoreatlas.com/stats/
+92,Kissimmee,FL,Florida,32,https://shoestoreatlas.com/florida/kissimmee/,https://shoestoreatlas.com/stats/
+93,Miami Beach,FL,Florida,32,https://shoestoreatlas.com/florida/miami-beach/,https://shoestoreatlas.com/stats/
+94,Minneapolis,MN,Minnesota,32,https://shoestoreatlas.com/minnesota/minneapolis/,https://shoestoreatlas.com/stats/
+95,Mobile,AL,Alabama,32,https://shoestoreatlas.com/alabama/mobile/,https://shoestoreatlas.com/stats/
+96,Oakland,CA,California,32,https://shoestoreatlas.com/california/oakland/,https://shoestoreatlas.com/stats/
+97,Plano,TX,Texas,32,https://shoestoreatlas.com/texas/plano/,https://shoestoreatlas.com/stats/
+98,Reno,NV,Nevada,32,https://shoestoreatlas.com/nevada/reno/,https://shoestoreatlas.com/stats/
+99,Torrance,CA,California,32,https://shoestoreatlas.com/california/torrance/,https://shoestoreatlas.com/stats/
+100,Buffalo,NY,New York,31,https://shoestoreatlas.com/new-york/buffalo/,https://shoestoreatlas.com/stats/
+101,Colorado Springs,CO,Colorado,31,https://shoestoreatlas.com/colorado/colorado-springs/,https://shoestoreatlas.com/stats/
+102,Long Beach,CA,California,31,https://shoestoreatlas.com/california/long-beach/,https://shoestoreatlas.com/stats/
+103,Providence,RI,Rhode Island,31,https://shoestoreatlas.com/rhode-island/providence/,https://shoestoreatlas.com/stats/
+104,Tempe,AZ,Arizona,31,https://shoestoreatlas.com/arizona/tempe/,https://shoestoreatlas.com/stats/
+105,Wichita,KS,Kansas,31,https://shoestoreatlas.com/kansas/wichita/,https://shoestoreatlas.com/stats/
+106,Aurora,IL,Illinois,30,https://shoestoreatlas.com/illinois/aurora/,https://shoestoreatlas.com/stats/
+107,Charleston,SC,South Carolina,30,https://shoestoreatlas.com/south-carolina/charleston/,https://shoestoreatlas.com/stats/
+108,Glendale,AZ,Arizona,30,https://shoestoreatlas.com/arizona/glendale/,https://shoestoreatlas.com/stats/
+109,King of Prussia,PA,Pennsylvania,30,https://shoestoreatlas.com/pennsylvania/king-of-prussia/,https://shoestoreatlas.com/stats/
+110,Lubbock,TX,Texas,30,https://shoestoreatlas.com/texas/lubbock/,https://shoestoreatlas.com/stats/
+111,Saint Louis,MO,Missouri,30,https://shoestoreatlas.com/missouri/saint-louis/,https://shoestoreatlas.com/stats/
+112,Mesa,AZ,Arizona,29,https://shoestoreatlas.com/arizona/mesa/,https://shoestoreatlas.com/stats/
+113,Salt Lake City,UT,Utah,29,https://shoestoreatlas.com/utah/salt-lake-city/,https://shoestoreatlas.com/stats/
+114,Santa Monica,CA,California,29,https://shoestoreatlas.com/california/santa-monica/,https://shoestoreatlas.com/stats/
+115,Shreveport,LA,Louisiana,29,https://shoestoreatlas.com/louisiana/shreveport/,https://shoestoreatlas.com/stats/
+116,Staten Island,NY,New York,29,https://shoestoreatlas.com/new-york/staten-island/,https://shoestoreatlas.com/stats/
+117,Toledo,OH,Ohio,29,https://shoestoreatlas.com/ohio/toledo/,https://shoestoreatlas.com/stats/
+118,Ann Arbor,MI,Michigan,28,https://shoestoreatlas.com/michigan/ann-arbor/,https://shoestoreatlas.com/stats/
+119,Aventura,FL,Florida,28,https://shoestoreatlas.com/florida/aventura/,https://shoestoreatlas.com/stats/
+120,Fort Lauderdale,FL,Florida,28,https://shoestoreatlas.com/florida/fort-lauderdale/,https://shoestoreatlas.com/stats/
+121,Fort Wayne,IN,Indiana,28,https://shoestoreatlas.com/indiana/fort-wayne/,https://shoestoreatlas.com/stats/
+122,Modesto,CA,California,28,https://shoestoreatlas.com/california/modesto/,https://shoestoreatlas.com/stats/
+123,Paramount,CA,California,28,https://shoestoreatlas.com/california/paramount/,https://shoestoreatlas.com/stats/
+124,Tallahassee,FL,Florida,28,https://shoestoreatlas.com/florida/tallahassee/,https://shoestoreatlas.com/stats/
+125,Anaheim,CA,California,27,https://shoestoreatlas.com/california/anaheim/,https://shoestoreatlas.com/stats/
+126,Annapolis,MD,Maryland,27,https://shoestoreatlas.com/maryland/annapolis/,https://shoestoreatlas.com/stats/
+127,Arlington,VA,Virginia,27,https://shoestoreatlas.com/virginia/arlington/,https://shoestoreatlas.com/stats/
+128,Columbus,GA,Georgia,27,https://shoestoreatlas.com/georgia/columbus/,https://shoestoreatlas.com/stats/
+129,Concord,NC,North Carolina,27,https://shoestoreatlas.com/north-carolina/concord/,https://shoestoreatlas.com/stats/
+130,Katy,TX,Texas,27,https://shoestoreatlas.com/texas/katy/,https://shoestoreatlas.com/stats/
+131,Montgomery,AL,Alabama,27,https://shoestoreatlas.com/alabama/montgomery/,https://shoestoreatlas.com/stats/
+132,San Marcos,TX,Texas,27,https://shoestoreatlas.com/texas/san-marcos/,https://shoestoreatlas.com/stats/
+133,Santa Rosa,CA,California,27,https://shoestoreatlas.com/california/santa-rosa/,https://shoestoreatlas.com/stats/
+134,Schaumburg,IL,Illinois,27,https://shoestoreatlas.com/illinois/schaumburg/,https://shoestoreatlas.com/stats/
+135,Troy,MI,Michigan,27,https://shoestoreatlas.com/michigan/troy/,https://shoestoreatlas.com/stats/
+136,Wilmington,NC,North Carolina,27,https://shoestoreatlas.com/north-carolina/wilmington/,https://shoestoreatlas.com/stats/
+137,Woodbridge,VA,Virginia,27,https://shoestoreatlas.com/virginia/woodbridge/,https://shoestoreatlas.com/stats/
+138,Albany,NY,New York,26,https://shoestoreatlas.com/new-york/albany/,https://shoestoreatlas.com/stats/
+139,Appleton,WI,Wisconsin,26,https://shoestoreatlas.com/wisconsin/appleton/,https://shoestoreatlas.com/stats/
+140,Asheville,NC,North Carolina,26,https://shoestoreatlas.com/north-carolina/asheville/,https://shoestoreatlas.com/stats/
+141,Bellevue,WA,Washington,26,https://shoestoreatlas.com/washington/bellevue/,https://shoestoreatlas.com/stats/
+142,Camarillo,CA,California,26,https://shoestoreatlas.com/california/camarillo/,https://shoestoreatlas.com/stats/
+143,Fayetteville,NC,North Carolina,26,https://shoestoreatlas.com/north-carolina/fayetteville/,https://shoestoreatlas.com/stats/
+144,Harrisburg,PA,Pennsylvania,26,https://shoestoreatlas.com/pennsylvania/harrisburg/,https://shoestoreatlas.com/stats/
+145,North Charleston,SC,South Carolina,26,https://shoestoreatlas.com/south-carolina/north-charleston/,https://shoestoreatlas.com/stats/
+146,Overland Park,KS,Kansas,26,https://shoestoreatlas.com/kansas/overland-park/,https://shoestoreatlas.com/stats/
+147,Rehoboth Beach,DE,Delaware,26,https://shoestoreatlas.com/delaware/rehoboth-beach/,https://shoestoreatlas.com/stats/
+148,Stockton,CA,California,26,https://shoestoreatlas.com/california/stockton/,https://shoestoreatlas.com/stats/
+149,Boca Raton,FL,Florida,25,https://shoestoreatlas.com/florida/boca-raton/,https://shoestoreatlas.com/stats/
+150,Brandon,FL,Florida,25,https://shoestoreatlas.com/florida/brandon/,https://shoestoreatlas.com/stats/
+151,Elizabeth,NJ,New Jersey,25,https://shoestoreatlas.com/new-jersey/elizabeth/,https://shoestoreatlas.com/stats/
+152,Gainesville,FL,Florida,25,https://shoestoreatlas.com/florida/gainesville/,https://shoestoreatlas.com/stats/
+153,Jackson,MS,Mississippi,25,https://shoestoreatlas.com/mississippi/jackson/,https://shoestoreatlas.com/stats/
+154,Kennesaw,GA,Georgia,25,https://shoestoreatlas.com/georgia/kennesaw/,https://shoestoreatlas.com/stats/
+155,Lafayette,LA,Louisiana,25,https://shoestoreatlas.com/louisiana/lafayette/,https://shoestoreatlas.com/stats/
+156,Milpitas,CA,California,25,https://shoestoreatlas.com/california/milpitas/,https://shoestoreatlas.com/stats/
+157,Palm Desert,CA,California,25,https://shoestoreatlas.com/california/palm-desert/,https://shoestoreatlas.com/stats/
+158,Santa Clara,CA,California,25,https://shoestoreatlas.com/california/santa-clara/,https://shoestoreatlas.com/stats/
+159,Sunrise,FL,Florida,25,https://shoestoreatlas.com/florida/sunrise/,https://shoestoreatlas.com/stats/
+160,Aurora,CO,Colorado,24,https://shoestoreatlas.com/colorado/aurora/,https://shoestoreatlas.com/stats/
+161,Buford,GA,Georgia,24,https://shoestoreatlas.com/georgia/buford/,https://shoestoreatlas.com/stats/
+162,Canoga Park,CA,California,24,https://shoestoreatlas.com/california/canoga-park/,https://shoestoreatlas.com/stats/
+163,Chesterfield,MO,Missouri,24,https://shoestoreatlas.com/missouri/chesterfield/,https://shoestoreatlas.com/stats/
+164,Doral,FL,Florida,24,https://shoestoreatlas.com/florida/doral/,https://shoestoreatlas.com/stats/
+165,Jamaica,NY,New York,24,https://shoestoreatlas.com/new-york/jamaica/,https://shoestoreatlas.com/stats/
+166,McLean,VA,Virginia,24,https://shoestoreatlas.com/virginia/mclean/,https://shoestoreatlas.com/stats/
+167,Riverhead,NY,New York,24,https://shoestoreatlas.com/new-york/riverhead/,https://shoestoreatlas.com/stats/
+168,Southfield,MI,Michigan,24,https://shoestoreatlas.com/michigan/southfield/,https://shoestoreatlas.com/stats/
+169,Anchorage,AK,Alaska,23,https://shoestoreatlas.com/alaska/anchorage/,https://shoestoreatlas.com/stats/
+170,Bloomington,MN,Minnesota,23,https://shoestoreatlas.com/minnesota/bloomington/,https://shoestoreatlas.com/stats/
+171,Carlsbad,CA,California,23,https://shoestoreatlas.com/california/carlsbad/,https://shoestoreatlas.com/stats/
+172,Chula Vista,CA,California,23,https://shoestoreatlas.com/california/chula-vista/,https://shoestoreatlas.com/stats/
+173,Clarksville,TN,Tennessee,23,https://shoestoreatlas.com/tennessee/clarksville/,https://shoestoreatlas.com/stats/
+174,Cypress,TX,Texas,23,https://shoestoreatlas.com/texas/cypress/,https://shoestoreatlas.com/stats/
+175,Downey,CA,California,23,https://shoestoreatlas.com/california/downey/,https://shoestoreatlas.com/stats/
+176,Elmhurst,NY,New York,23,https://shoestoreatlas.com/new-york/elmhurst/,https://shoestoreatlas.com/stats/
+177,Irving,TX,Texas,23,https://shoestoreatlas.com/texas/irving/,https://shoestoreatlas.com/stats/
+178,Lakewood,CO,Colorado,23,https://shoestoreatlas.com/colorado/lakewood/,https://shoestoreatlas.com/stats/
+179,Lawrenceville,GA,Georgia,23,https://shoestoreatlas.com/georgia/lawrenceville/,https://shoestoreatlas.com/stats/
+180,Pensacola,FL,Florida,23,https://shoestoreatlas.com/florida/pensacola/,https://shoestoreatlas.com/stats/
+181,Spokane,WA,Washington,23,https://shoestoreatlas.com/washington/spokane/,https://shoestoreatlas.com/stats/
+182,Branson,MO,Missouri,22,https://shoestoreatlas.com/missouri/branson/,https://shoestoreatlas.com/stats/
+183,Flushing,NY,New York,22,https://shoestoreatlas.com/new-york/flushing/,https://shoestoreatlas.com/stats/
+184,Kansas City,KS,Kansas,22,https://shoestoreatlas.com/kansas/kansas-city/,https://shoestoreatlas.com/stats/
+185,Madison,WI,Wisconsin,22,https://shoestoreatlas.com/wisconsin/madison/,https://shoestoreatlas.com/stats/
+186,Marietta,GA,Georgia,22,https://shoestoreatlas.com/georgia/marietta/,https://shoestoreatlas.com/stats/
+187,Orland Park,IL,Illinois,22,https://shoestoreatlas.com/illinois/orland-park/,https://shoestoreatlas.com/stats/
+188,Pooler,GA,Georgia,22,https://shoestoreatlas.com/georgia/pooler/,https://shoestoreatlas.com/stats/
+189,Sevierville,TN,Tennessee,22,https://shoestoreatlas.com/tennessee/sevierville/,https://shoestoreatlas.com/stats/
+190,Springfield,MO,Missouri,22,https://shoestoreatlas.com/missouri/springfield/,https://shoestoreatlas.com/stats/
+191,Syracuse,NY,New York,22,https://shoestoreatlas.com/new-york/syracuse/,https://shoestoreatlas.com/stats/
+192,Allen,TX,Texas,21,https://shoestoreatlas.com/texas/allen/,https://shoestoreatlas.com/stats/
+193,Boise,ID,Idaho,21,https://shoestoreatlas.com/idaho/boise/,https://shoestoreatlas.com/stats/
+194,Dayton,OH,Ohio,21,https://shoestoreatlas.com/ohio/dayton/,https://shoestoreatlas.com/stats/
+195,Frisco,TX,Texas,21,https://shoestoreatlas.com/texas/frisco/,https://shoestoreatlas.com/stats/
+196,Grand Prairie,TX,Texas,21,https://shoestoreatlas.com/texas/grand-prairie/,https://shoestoreatlas.com/stats/
+197,Livermore,CA,California,21,https://shoestoreatlas.com/california/livermore/,https://shoestoreatlas.com/stats/
+198,Orange,CA,California,21,https://shoestoreatlas.com/california/orange/,https://shoestoreatlas.com/stats/
+199,Roseville,CA,California,21,https://shoestoreatlas.com/california/roseville/,https://shoestoreatlas.com/stats/
+200,Round Rock,TX,Texas,21,https://shoestoreatlas.com/texas/round-rock/,https://shoestoreatlas.com/stats/
+201,San Bernardino,CA,California,21,https://shoestoreatlas.com/california/san-bernardino/,https://shoestoreatlas.com/stats/
+202,Spartanburg,SC,South Carolina,21,https://shoestoreatlas.com/south-carolina/spartanburg/,https://shoestoreatlas.com/stats/
+203,Ventura,CA,California,21,https://shoestoreatlas.com/california/ventura/,https://shoestoreatlas.com/stats/
+204,West Des Moines,IA,Iowa,21,https://shoestoreatlas.com/iowa/west-des-moines/,https://shoestoreatlas.com/stats/
+205,White Plains,NY,New York,21,https://shoestoreatlas.com/new-york/white-plains/,https://shoestoreatlas.com/stats/
+206,Yonkers,NY,New York,21,https://shoestoreatlas.com/new-york/yonkers/,https://shoestoreatlas.com/stats/
+207,Amarillo,TX,Texas,20,https://shoestoreatlas.com/texas/amarillo/,https://shoestoreatlas.com/stats/
+208,Chesapeake,VA,Virginia,20,https://shoestoreatlas.com/virginia/chesapeake/,https://shoestoreatlas.com/stats/
+209,Jersey City,NJ,New Jersey,20,https://shoestoreatlas.com/new-jersey/jersey-city/,https://shoestoreatlas.com/stats/
+210,Midland,TX,Texas,20,https://shoestoreatlas.com/texas/midland/,https://shoestoreatlas.com/stats/
+211,Novi,MI,Michigan,20,https://shoestoreatlas.com/michigan/novi/,https://shoestoreatlas.com/stats/
+212,South El Monte,CA,California,20,https://shoestoreatlas.com/california/south-el-monte/,https://shoestoreatlas.com/stats/
+213,Vero Beach,FL,Florida,20,https://shoestoreatlas.com/florida/vero-beach/,https://shoestoreatlas.com/stats/
+214,Williamsburg,VA,Virginia,20,https://shoestoreatlas.com/virginia/williamsburg/,https://shoestoreatlas.com/stats/
+215,Wilmington,DE,Delaware,20,https://shoestoreatlas.com/delaware/wilmington/,https://shoestoreatlas.com/stats/
+216,Brea,CA,California,19,https://shoestoreatlas.com/california/brea/,https://shoestoreatlas.com/stats/
+217,Broomfield,CO,Colorado,19,https://shoestoreatlas.com/colorado/broomfield/,https://shoestoreatlas.com/stats/
+218,Commerce,CA,California,19,https://shoestoreatlas.com/california/commerce/,https://shoestoreatlas.com/stats/
+219,Ellenton,FL,Florida,19,https://shoestoreatlas.com/florida/ellenton/,https://shoestoreatlas.com/stats/
+220,Franklin,TN,Tennessee,19,https://shoestoreatlas.com/tennessee/franklin/,https://shoestoreatlas.com/stats/
+221,Grand Rapids,MI,Michigan,19,https://shoestoreatlas.com/michigan/grand-rapids/,https://shoestoreatlas.com/stats/
+222,Green Bay,WI,Wisconsin,19,https://shoestoreatlas.com/wisconsin/green-bay/,https://shoestoreatlas.com/stats/
+223,Humble,TX,Texas,19,https://shoestoreatlas.com/texas/humble/,https://shoestoreatlas.com/stats/
+224,Littleton,CO,Colorado,19,https://shoestoreatlas.com/colorado/littleton/,https://shoestoreatlas.com/stats/
+225,Macon,GA,Georgia,19,https://shoestoreatlas.com/georgia/macon/,https://shoestoreatlas.com/stats/
+226,Mesquite,TX,Texas,19,https://shoestoreatlas.com/texas/mesquite/,https://shoestoreatlas.com/stats/
+227,Metairie,LA,Louisiana,19,https://shoestoreatlas.com/louisiana/metairie/,https://shoestoreatlas.com/stats/
+228,Newark,DE,Delaware,19,https://shoestoreatlas.com/delaware/newark/,https://shoestoreatlas.com/stats/
+229,Paducah,KY,Kentucky,19,https://shoestoreatlas.com/kentucky/paducah/,https://shoestoreatlas.com/stats/
+230,Peoria,IL,Illinois,19,https://shoestoreatlas.com/illinois/peoria/,https://shoestoreatlas.com/stats/
+231,Pompano Beach,FL,Florida,19,https://shoestoreatlas.com/florida/pompano-beach/,https://shoestoreatlas.com/stats/
+232,Rancho Cucamonga,CA,California,19,https://shoestoreatlas.com/california/rancho-cucamonga/,https://shoestoreatlas.com/stats/
+233,Santa Barbara,CA,California,19,https://shoestoreatlas.com/california/santa-barbara/,https://shoestoreatlas.com/stats/
+234,Waco,TX,Texas,19,https://shoestoreatlas.com/texas/waco/,https://shoestoreatlas.com/stats/
+235,Akron,OH,Ohio,18,https://shoestoreatlas.com/ohio/akron/,https://shoestoreatlas.com/stats/
+236,Albany,GA,Georgia,18,https://shoestoreatlas.com/georgia/albany/,https://shoestoreatlas.com/stats/
+237,Atlantic City,NJ,New Jersey,18,https://shoestoreatlas.com/new-jersey/atlantic-city/,https://shoestoreatlas.com/stats/
+238,Coral Springs,FL,Florida,18,https://shoestoreatlas.com/florida/coral-springs/,https://shoestoreatlas.com/stats/
+239,Daytona Beach,FL,Florida,18,https://shoestoreatlas.com/florida/daytona-beach/,https://shoestoreatlas.com/stats/
+240,El Cajon,CA,California,18,https://shoestoreatlas.com/california/el-cajon/,https://shoestoreatlas.com/stats/
+241,Estero,FL,Florida,18,https://shoestoreatlas.com/florida/estero/,https://shoestoreatlas.com/stats/
+242,Fargo,ND,North Dakota,18,https://shoestoreatlas.com/north-dakota/fargo/,https://shoestoreatlas.com/stats/
+243,Hanover,MD,Maryland,18,https://shoestoreatlas.com/maryland/hanover/,https://shoestoreatlas.com/stats/
+244,Henderson,NV,Nevada,18,https://shoestoreatlas.com/nevada/henderson/,https://shoestoreatlas.com/stats/
+245,Lincoln,NE,Nebraska,18,https://shoestoreatlas.com/nebraska/lincoln/,https://shoestoreatlas.com/stats/
+246,Murfreesboro,TN,Tennessee,18,https://shoestoreatlas.com/tennessee/murfreesboro/,https://shoestoreatlas.com/stats/
+247,Newport Beach,CA,California,18,https://shoestoreatlas.com/california/newport-beach/,https://shoestoreatlas.com/stats/
+248,Northridge,CA,California,18,https://shoestoreatlas.com/california/northridge/,https://shoestoreatlas.com/stats/
+249,Odessa,TX,Texas,18,https://shoestoreatlas.com/texas/odessa/,https://shoestoreatlas.com/stats/
+250,Pasadena,CA,California,18,https://shoestoreatlas.com/california/pasadena/,https://shoestoreatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,984,31290831,3.14,27.2,9.7,https://nightclubatlas.com/stats/
+CA,California,941,39431263,2.39,42.1,10.9,https://nightclubatlas.com/stats/
+FL,Florida,682,23372215,2.92,32.8,8.8,https://nightclubatlas.com/stats/
+NY,New York,468,19867248,2.36,37.2,7.3,https://nightclubatlas.com/stats/
+NC,North Carolina,247,11046024,2.24,30.0,9.7,https://nightclubatlas.com/stats/
+IL,Illinois,242,12710158,1.9,33.5,9.1,https://nightclubatlas.com/stats/
+GA,Georgia,223,11180878,1.99,32.3,9.4,https://nightclubatlas.com/stats/
+LA,Louisiana,212,4597740,4.61,23.6,6.1,https://nightclubatlas.com/stats/
+OH,Ohio,211,11883304,1.78,24.6,10.4,https://nightclubatlas.com/stats/
+PA,Pennsylvania,210,13078751,1.61,31.4,7.6,https://nightclubatlas.com/stats/
+MI,Michigan,169,10140459,1.67,34.3,7.7,https://nightclubatlas.com/stats/
+NV,Nevada,162,3267467,4.96,46.3,14.2,https://nightclubatlas.com/stats/
+NJ,New Jersey,155,9500851,1.63,36.1,5.2,https://nightclubatlas.com/stats/
+CO,Colorado,143,5957493,2.4,39.9,10.5,https://nightclubatlas.com/stats/
+SC,South Carolina,140,5478831,2.56,22.1,5.0,https://nightclubatlas.com/stats/
+MA,Massachusetts,126,7136171,1.77,42.9,9.5,https://nightclubatlas.com/stats/
+TN,Tennessee,125,7227750,1.73,27.2,7.2,https://nightclubatlas.com/stats/
+WA,Washington,123,7958180,1.55,38.2,17.1,https://nightclubatlas.com/stats/
+OK,Oklahoma,110,4095393,2.69,24.5,12.7,https://nightclubatlas.com/stats/
+AZ,Arizona,109,7582384,1.44,34.9,19.3,https://nightclubatlas.com/stats/
+AL,Alabama,108,5157699,2.09,12.0,4.6,https://nightclubatlas.com/stats/
+MO,Missouri,106,6245466,1.7,36.8,10.4,https://nightclubatlas.com/stats/
+MD,Maryland,99,6263220,1.58,40.4,7.1,https://nightclubatlas.com/stats/
+WI,Wisconsin,98,5960975,1.64,31.6,9.2,https://nightclubatlas.com/stats/
+IN,Indiana,95,6924275,1.37,28.4,2.1,https://nightclubatlas.com/stats/
+VA,Virginia,85,8811195,0.96,36.5,9.4,https://nightclubatlas.com/stats/
+MN,Minnesota,74,5793151,1.28,36.5,6.8,https://nightclubatlas.com/stats/
+AR,Arkansas,73,3088354,2.36,23.3,8.2,https://nightclubatlas.com/stats/
+OR,Oregon,71,4272371,1.66,33.8,2.8,https://nightclubatlas.com/stats/
+KY,Kentucky,69,4588372,1.5,23.2,8.7,https://nightclubatlas.com/stats/
+MS,Mississippi,69,2943045,2.34,18.8,2.9,https://nightclubatlas.com/stats/
+CT,Connecticut,65,3675069,1.77,29.2,7.7,https://nightclubatlas.com/stats/
+IA,Iowa,61,3241488,1.88,31.1,11.5,https://nightclubatlas.com/stats/
+UT,Utah,60,3503613,1.71,28.3,1.7,https://nightclubatlas.com/stats/
+KS,Kansas,59,2970606,1.99,25.4,13.6,https://nightclubatlas.com/stats/
+DC,District of Columbia,50,702250,7.12,50.0,14.0,https://nightclubatlas.com/stats/
+NE,Nebraska,45,2005465,2.24,13.3,6.7,https://nightclubatlas.com/stats/
+NM,New Mexico,43,2130256,2.02,23.3,4.7,https://nightclubatlas.com/stats/
+RI,Rhode Island,35,1112308,3.15,45.7,11.4,https://nightclubatlas.com/stats/
+HI,Hawaii,34,1446146,2.35,35.3,5.9,https://nightclubatlas.com/stats/
+ID,Idaho,33,2001619,1.65,27.3,12.1,https://nightclubatlas.com/stats/
+WV,West Virginia,26,1769979,1.47,19.2,11.5,https://nightclubatlas.com/stats/
+ME,Maine,20,1405012,1.42,25.0,10.0,https://nightclubatlas.com/stats/
+NH,New Hampshire,20,1409032,1.42,35.0,10.0,https://nightclubatlas.com/stats/
+MT,Montana,14,1137233,1.23,21.4,7.1,https://nightclubatlas.com/stats/
+DE,Delaware,12,1051917,1.14,33.3,25.0,https://nightclubatlas.com/stats/
+ND,North Dakota,12,796568,1.51,25.0,0.0,https://nightclubatlas.com/stats/
+SD,South Dakota,11,924669,1.19,18.2,9.1,https://nightclubatlas.com/stats/
+AK,Alaska,7,740133,0.95,14.3,14.3,https://nightclubatlas.com/stats/
+VT,Vermont,5,648493,0.77,60.0,20.0,https://nightclubatlas.com/stats/
+WY,Wyoming,4,587618,0.68,25.0,0.0,https://nightclubatlas.com/stats/

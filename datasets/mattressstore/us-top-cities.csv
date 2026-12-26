@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,69,https://mattressstoreatlas.com/texas/houston/,https://mattressstoreatlas.com/stats/
+2,New York,NY,New York,63,https://mattressstoreatlas.com/new-york/new-york/,https://mattressstoreatlas.com/stats/
+3,Orlando,FL,Florida,50,https://mattressstoreatlas.com/florida/orlando/,https://mattressstoreatlas.com/stats/
+4,Los Angeles,CA,California,49,https://mattressstoreatlas.com/california/los-angeles/,https://mattressstoreatlas.com/stats/
+5,Austin,TX,Texas,42,https://mattressstoreatlas.com/texas/austin/,https://mattressstoreatlas.com/stats/
+6,San Antonio,TX,Texas,41,https://mattressstoreatlas.com/texas/san-antonio/,https://mattressstoreatlas.com/stats/
+7,Charlotte,NC,North Carolina,38,https://mattressstoreatlas.com/north-carolina/charlotte/,https://mattressstoreatlas.com/stats/
+8,Chicago,IL,Illinois,37,https://mattressstoreatlas.com/illinois/chicago/,https://mattressstoreatlas.com/stats/
+9,Miami,FL,Florida,37,https://mattressstoreatlas.com/florida/miami/,https://mattressstoreatlas.com/stats/
+10,Jacksonville,FL,Florida,36,https://mattressstoreatlas.com/florida/jacksonville/,https://mattressstoreatlas.com/stats/
+11,Phoenix,AZ,Arizona,36,https://mattressstoreatlas.com/arizona/phoenix/,https://mattressstoreatlas.com/stats/
+12,Las Vegas,NV,Nevada,35,https://mattressstoreatlas.com/nevada/las-vegas/,https://mattressstoreatlas.com/stats/
+13,Tampa,FL,Florida,35,https://mattressstoreatlas.com/florida/tampa/,https://mattressstoreatlas.com/stats/
+14,San Diego,CA,California,31,https://mattressstoreatlas.com/california/san-diego/,https://mattressstoreatlas.com/stats/
+15,El Paso,TX,Texas,30,https://mattressstoreatlas.com/texas/el-paso/,https://mattressstoreatlas.com/stats/
+16,Fort Worth,TX,Texas,30,https://mattressstoreatlas.com/texas/fort-worth/,https://mattressstoreatlas.com/stats/
+17,Louisville,KY,Kentucky,28,https://mattressstoreatlas.com/kentucky/louisville/,https://mattressstoreatlas.com/stats/
+18,Oklahoma City,OK,Oklahoma,28,https://mattressstoreatlas.com/oklahoma/oklahoma-city/,https://mattressstoreatlas.com/stats/
+19,Indianapolis,IN,Indiana,26,https://mattressstoreatlas.com/indiana/indianapolis/,https://mattressstoreatlas.com/stats/
+20,Brooklyn,NY,New York,24,https://mattressstoreatlas.com/new-york/brooklyn/,https://mattressstoreatlas.com/stats/
+21,Portland,OR,Oregon,24,https://mattressstoreatlas.com/oregon/portland/,https://mattressstoreatlas.com/stats/
+22,Columbus,OH,Ohio,23,https://mattressstoreatlas.com/ohio/columbus/,https://mattressstoreatlas.com/stats/
+23,Scottsdale,AZ,Arizona,23,https://mattressstoreatlas.com/arizona/scottsdale/,https://mattressstoreatlas.com/stats/
+24,Colorado Springs,CO,Colorado,22,https://mattressstoreatlas.com/colorado/colorado-springs/,https://mattressstoreatlas.com/stats/
+25,Denver,CO,Colorado,22,https://mattressstoreatlas.com/colorado/denver/,https://mattressstoreatlas.com/stats/
+26,Knoxville,TN,Tennessee,22,https://mattressstoreatlas.com/tennessee/knoxville/,https://mattressstoreatlas.com/stats/
+27,Tucson,AZ,Arizona,22,https://mattressstoreatlas.com/arizona/tucson/,https://mattressstoreatlas.com/stats/
+28,Albuquerque,NM,New Mexico,21,https://mattressstoreatlas.com/new-mexico/albuquerque/,https://mattressstoreatlas.com/stats/
+29,Atlanta,GA,Georgia,21,https://mattressstoreatlas.com/georgia/atlanta/,https://mattressstoreatlas.com/stats/
+30,Cincinnati,OH,Ohio,21,https://mattressstoreatlas.com/ohio/cincinnati/,https://mattressstoreatlas.com/stats/
+31,Dallas,TX,Texas,21,https://mattressstoreatlas.com/texas/dallas/,https://mattressstoreatlas.com/stats/
+32,Philadelphia,PA,Pennsylvania,21,https://mattressstoreatlas.com/pennsylvania/philadelphia/,https://mattressstoreatlas.com/stats/
+33,Raleigh,NC,North Carolina,21,https://mattressstoreatlas.com/north-carolina/raleigh/,https://mattressstoreatlas.com/stats/
+34,Fort Myers,FL,Florida,20,https://mattressstoreatlas.com/florida/fort-myers/,https://mattressstoreatlas.com/stats/
+35,Nashville,TN,Tennessee,20,https://mattressstoreatlas.com/tennessee/nashville/,https://mattressstoreatlas.com/stats/
+36,Virginia Beach,VA,Virginia,20,https://mattressstoreatlas.com/virginia/virginia-beach/,https://mattressstoreatlas.com/stats/
+37,Greensboro,NC,North Carolina,19,https://mattressstoreatlas.com/north-carolina/greensboro/,https://mattressstoreatlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,19,https://mattressstoreatlas.com/pennsylvania/pittsburgh/,https://mattressstoreatlas.com/stats/
+39,San Jose,CA,California,19,https://mattressstoreatlas.com/california/san-jose/,https://mattressstoreatlas.com/stats/
+40,Sarasota,FL,Florida,19,https://mattressstoreatlas.com/florida/sarasota/,https://mattressstoreatlas.com/stats/
+41,Fresno,CA,California,18,https://mattressstoreatlas.com/california/fresno/,https://mattressstoreatlas.com/stats/
+42,Lexington,KY,Kentucky,18,https://mattressstoreatlas.com/kentucky/lexington/,https://mattressstoreatlas.com/stats/
+43,Seattle,WA,Washington,18,https://mattressstoreatlas.com/washington/seattle/,https://mattressstoreatlas.com/stats/
+44,Wichita,KS,Kansas,18,https://mattressstoreatlas.com/kansas/wichita/,https://mattressstoreatlas.com/stats/
+45,Wilmington,NC,North Carolina,18,https://mattressstoreatlas.com/north-carolina/wilmington/,https://mattressstoreatlas.com/stats/
+46,Naples,FL,Florida,16,https://mattressstoreatlas.com/florida/naples/,https://mattressstoreatlas.com/stats/
+47,San Francisco,CA,California,16,https://mattressstoreatlas.com/california/san-francisco/,https://mattressstoreatlas.com/stats/
+48,Asheville,NC,North Carolina,15,https://mattressstoreatlas.com/north-carolina/asheville/,https://mattressstoreatlas.com/stats/
+49,Baton Rouge,LA,Louisiana,15,https://mattressstoreatlas.com/louisiana/baton-rouge/,https://mattressstoreatlas.com/stats/
+50,Chattanooga,TN,Tennessee,15,https://mattressstoreatlas.com/tennessee/chattanooga/,https://mattressstoreatlas.com/stats/
+51,Columbia,SC,South Carolina,15,https://mattressstoreatlas.com/south-carolina/columbia/,https://mattressstoreatlas.com/stats/
+52,Torrance,CA,California,15,https://mattressstoreatlas.com/california/torrance/,https://mattressstoreatlas.com/stats/
+53,Tulsa,OK,Oklahoma,15,https://mattressstoreatlas.com/oklahoma/tulsa/,https://mattressstoreatlas.com/stats/
+54,Boca Raton,FL,Florida,14,https://mattressstoreatlas.com/florida/boca-raton/,https://mattressstoreatlas.com/stats/
+55,Evansville,IN,Indiana,14,https://mattressstoreatlas.com/indiana/evansville/,https://mattressstoreatlas.com/stats/
+56,Fort Wayne,IN,Indiana,14,https://mattressstoreatlas.com/indiana/fort-wayne/,https://mattressstoreatlas.com/stats/
+57,Greenville,SC,South Carolina,14,https://mattressstoreatlas.com/south-carolina/greenville/,https://mattressstoreatlas.com/stats/
+58,Ocala,FL,Florida,14,https://mattressstoreatlas.com/florida/ocala/,https://mattressstoreatlas.com/stats/
+59,Sacramento,CA,California,14,https://mattressstoreatlas.com/california/sacramento/,https://mattressstoreatlas.com/stats/
+60,Springfield,MO,Missouri,14,https://mattressstoreatlas.com/missouri/springfield/,https://mattressstoreatlas.com/stats/
+61,Alexandria,VA,Virginia,13,https://mattressstoreatlas.com/virginia/alexandria/,https://mattressstoreatlas.com/stats/
+62,Alpharetta,GA,Georgia,13,https://mattressstoreatlas.com/georgia/alpharetta/,https://mattressstoreatlas.com/stats/
+63,Baltimore,MD,Maryland,13,https://mattressstoreatlas.com/maryland/baltimore/,https://mattressstoreatlas.com/stats/
+64,Bellevue,WA,Washington,13,https://mattressstoreatlas.com/washington/bellevue/,https://mattressstoreatlas.com/stats/
+65,Birmingham,AL,Alabama,13,https://mattressstoreatlas.com/alabama/birmingham/,https://mattressstoreatlas.com/stats/
+66,Frisco,TX,Texas,13,https://mattressstoreatlas.com/texas/frisco/,https://mattressstoreatlas.com/stats/
+67,Rochester,NY,New York,13,https://mattressstoreatlas.com/new-york/rochester/,https://mattressstoreatlas.com/stats/
+68,Tempe,AZ,Arizona,13,https://mattressstoreatlas.com/arizona/tempe/,https://mattressstoreatlas.com/stats/
+69,Vancouver,WA,Washington,13,https://mattressstoreatlas.com/washington/vancouver/,https://mattressstoreatlas.com/stats/
+70,Clearwater,FL,Florida,12,https://mattressstoreatlas.com/florida/clearwater/,https://mattressstoreatlas.com/stats/
+71,Durham,NC,North Carolina,12,https://mattressstoreatlas.com/north-carolina/durham/,https://mattressstoreatlas.com/stats/
+72,Grand Rapids,MI,Michigan,12,https://mattressstoreatlas.com/michigan/grand-rapids/,https://mattressstoreatlas.com/stats/
+73,Huntsville,AL,Alabama,12,https://mattressstoreatlas.com/alabama/huntsville/,https://mattressstoreatlas.com/stats/
+74,Kennesaw,GA,Georgia,12,https://mattressstoreatlas.com/georgia/kennesaw/,https://mattressstoreatlas.com/stats/
+75,Lakeland,FL,Florida,12,https://mattressstoreatlas.com/florida/lakeland/,https://mattressstoreatlas.com/stats/
+76,Pasadena,CA,California,12,https://mattressstoreatlas.com/california/pasadena/,https://mattressstoreatlas.com/stats/
+77,Spokane,WA,Washington,12,https://mattressstoreatlas.com/washington/spokane/,https://mattressstoreatlas.com/stats/
+78,St Petersburg,FL,Florida,12,https://mattressstoreatlas.com/florida/st-petersburg/,https://mattressstoreatlas.com/stats/
+79,Bismarck,ND,North Dakota,11,https://mattressstoreatlas.com/north-dakota/bismarck/,https://mattressstoreatlas.com/stats/
+80,Fayetteville,NC,North Carolina,11,https://mattressstoreatlas.com/north-carolina/fayetteville/,https://mattressstoreatlas.com/stats/
+81,Fredericksburg,VA,Virginia,11,https://mattressstoreatlas.com/virginia/fredericksburg/,https://mattressstoreatlas.com/stats/
+82,Gainesville,FL,Florida,11,https://mattressstoreatlas.com/florida/gainesville/,https://mattressstoreatlas.com/stats/
+83,Glendale,AZ,Arizona,11,https://mattressstoreatlas.com/arizona/glendale/,https://mattressstoreatlas.com/stats/
+84,Hialeah,FL,Florida,11,https://mattressstoreatlas.com/florida/hialeah/,https://mattressstoreatlas.com/stats/
+85,Irvine,CA,California,11,https://mattressstoreatlas.com/california/irvine/,https://mattressstoreatlas.com/stats/
+86,Katy,TX,Texas,11,https://mattressstoreatlas.com/texas/katy/,https://mattressstoreatlas.com/stats/
+87,Lubbock,TX,Texas,11,https://mattressstoreatlas.com/texas/lubbock/,https://mattressstoreatlas.com/stats/
+88,Mesa,AZ,Arizona,11,https://mattressstoreatlas.com/arizona/mesa/,https://mattressstoreatlas.com/stats/
+89,Murfreesboro,TN,Tennessee,11,https://mattressstoreatlas.com/tennessee/murfreesboro/,https://mattressstoreatlas.com/stats/
+90,Pensacola,FL,Florida,11,https://mattressstoreatlas.com/florida/pensacola/,https://mattressstoreatlas.com/stats/
+91,Rancho Cucamonga,CA,California,11,https://mattressstoreatlas.com/california/rancho-cucamonga/,https://mattressstoreatlas.com/stats/
+92,Salt Lake City,UT,Utah,11,https://mattressstoreatlas.com/utah/salt-lake-city/,https://mattressstoreatlas.com/stats/
+93,Spokane Valley,WA,Washington,11,https://mattressstoreatlas.com/washington/spokane-valley/,https://mattressstoreatlas.com/stats/
+94,Tyler,TX,Texas,11,https://mattressstoreatlas.com/texas/tyler/,https://mattressstoreatlas.com/stats/
+95,Wilmington,DE,Delaware,11,https://mattressstoreatlas.com/delaware/wilmington/,https://mattressstoreatlas.com/stats/
+96,Aurora,CO,Colorado,10,https://mattressstoreatlas.com/colorado/aurora/,https://mattressstoreatlas.com/stats/
+97,Bakersfield,CA,California,10,https://mattressstoreatlas.com/california/bakersfield/,https://mattressstoreatlas.com/stats/
+98,Concord,NC,North Carolina,10,https://mattressstoreatlas.com/north-carolina/concord/,https://mattressstoreatlas.com/stats/
+99,Fort Lauderdale,FL,Florida,10,https://mattressstoreatlas.com/florida/fort-lauderdale/,https://mattressstoreatlas.com/stats/
+100,Gilbert,AZ,Arizona,10,https://mattressstoreatlas.com/arizona/gilbert/,https://mattressstoreatlas.com/stats/
+101,Lancaster,PA,Pennsylvania,10,https://mattressstoreatlas.com/pennsylvania/lancaster/,https://mattressstoreatlas.com/stats/
+102,Memphis,TN,Tennessee,10,https://mattressstoreatlas.com/tennessee/memphis/,https://mattressstoreatlas.com/stats/
+103,Omaha,NE,Nebraska,10,https://mattressstoreatlas.com/nebraska/omaha/,https://mattressstoreatlas.com/stats/
+104,Plano,TX,Texas,10,https://mattressstoreatlas.com/texas/plano/,https://mattressstoreatlas.com/stats/
+105,Reno,NV,Nevada,10,https://mattressstoreatlas.com/nevada/reno/,https://mattressstoreatlas.com/stats/
+106,Sioux Falls,SD,South Dakota,10,https://mattressstoreatlas.com/south-dakota/sioux-falls/,https://mattressstoreatlas.com/stats/
+107,St Louis,MO,Missouri,10,https://mattressstoreatlas.com/missouri/st-louis/,https://mattressstoreatlas.com/stats/
+108,Arlington,TX,Texas,9,https://mattressstoreatlas.com/texas/arlington/,https://mattressstoreatlas.com/stats/
+109,Bowling Green,KY,Kentucky,9,https://mattressstoreatlas.com/kentucky/bowling-green/,https://mattressstoreatlas.com/stats/
+110,Boynton Beach,FL,Florida,9,https://mattressstoreatlas.com/florida/boynton-beach/,https://mattressstoreatlas.com/stats/
+111,Bradenton,FL,Florida,9,https://mattressstoreatlas.com/florida/bradenton/,https://mattressstoreatlas.com/stats/
+112,Chesapeake,VA,Virginia,9,https://mattressstoreatlas.com/virginia/chesapeake/,https://mattressstoreatlas.com/stats/
+113,Commerce,CA,California,9,https://mattressstoreatlas.com/california/commerce/,https://mattressstoreatlas.com/stats/
+114,Costa Mesa,CA,California,9,https://mattressstoreatlas.com/california/costa-mesa/,https://mattressstoreatlas.com/stats/
+115,Florence,KY,Kentucky,9,https://mattressstoreatlas.com/kentucky/florence/,https://mattressstoreatlas.com/stats/
+116,Fort Collins,CO,Colorado,9,https://mattressstoreatlas.com/colorado/fort-collins/,https://mattressstoreatlas.com/stats/
+117,Henrico,VA,Virginia,9,https://mattressstoreatlas.com/virginia/henrico/,https://mattressstoreatlas.com/stats/
+118,Hoover,AL,Alabama,9,https://mattressstoreatlas.com/alabama/hoover/,https://mattressstoreatlas.com/stats/
+119,Lincoln,NE,Nebraska,9,https://mattressstoreatlas.com/nebraska/lincoln/,https://mattressstoreatlas.com/stats/
+120,McAllen,TX,Texas,9,https://mattressstoreatlas.com/texas/mcallen/,https://mattressstoreatlas.com/stats/
+121,Melbourne,FL,Florida,9,https://mattressstoreatlas.com/florida/melbourne/,https://mattressstoreatlas.com/stats/
+122,Mobile,AL,Alabama,9,https://mattressstoreatlas.com/alabama/mobile/,https://mattressstoreatlas.com/stats/
+123,Modesto,CA,California,9,https://mattressstoreatlas.com/california/modesto/,https://mattressstoreatlas.com/stats/
+124,Myrtle Beach,SC,South Carolina,9,https://mattressstoreatlas.com/south-carolina/myrtle-beach/,https://mattressstoreatlas.com/stats/
+125,New Braunfels,TX,Texas,9,https://mattressstoreatlas.com/texas/new-braunfels/,https://mattressstoreatlas.com/stats/
+126,Norman,OK,Oklahoma,9,https://mattressstoreatlas.com/oklahoma/norman/,https://mattressstoreatlas.com/stats/
+127,Overland Park,KS,Kansas,9,https://mattressstoreatlas.com/kansas/overland-park/,https://mattressstoreatlas.com/stats/
+128,Pompano Beach,FL,Florida,9,https://mattressstoreatlas.com/florida/pompano-beach/,https://mattressstoreatlas.com/stats/
+129,Rockville,MD,Maryland,9,https://mattressstoreatlas.com/maryland/rockville/,https://mattressstoreatlas.com/stats/
+130,Waco,TX,Texas,9,https://mattressstoreatlas.com/texas/waco/,https://mattressstoreatlas.com/stats/
+131,Washington,DC,District of Columbia,9,https://mattressstoreatlas.com/district-of-columbia/washington/,https://mattressstoreatlas.com/stats/
+132,Winston-Salem,NC,North Carolina,9,https://mattressstoreatlas.com/north-carolina/winston-salem/,https://mattressstoreatlas.com/stats/
+133,Augusta,GA,Georgia,8,https://mattressstoreatlas.com/georgia/augusta/,https://mattressstoreatlas.com/stats/
+134,Beaverton,OR,Oregon,8,https://mattressstoreatlas.com/oregon/beaverton/,https://mattressstoreatlas.com/stats/
+135,Billings,MT,Montana,8,https://mattressstoreatlas.com/montana/billings/,https://mattressstoreatlas.com/stats/
+136,Cape Coral,FL,Florida,8,https://mattressstoreatlas.com/florida/cape-coral/,https://mattressstoreatlas.com/stats/
+137,Cerritos,CA,California,8,https://mattressstoreatlas.com/california/cerritos/,https://mattressstoreatlas.com/stats/
+138,Cleveland,OH,Ohio,8,https://mattressstoreatlas.com/ohio/cleveland/,https://mattressstoreatlas.com/stats/
+139,Denton,TX,Texas,8,https://mattressstoreatlas.com/texas/denton/,https://mattressstoreatlas.com/stats/
+140,Detroit,MI,Michigan,8,https://mattressstoreatlas.com/michigan/detroit/,https://mattressstoreatlas.com/stats/
+141,Fairfax,VA,Virginia,8,https://mattressstoreatlas.com/virginia/fairfax/,https://mattressstoreatlas.com/stats/
+142,Fargo,ND,North Dakota,8,https://mattressstoreatlas.com/north-dakota/fargo/,https://mattressstoreatlas.com/stats/
+143,Franklin,TN,Tennessee,8,https://mattressstoreatlas.com/tennessee/franklin/,https://mattressstoreatlas.com/stats/
+144,Hickory,NC,North Carolina,8,https://mattressstoreatlas.com/north-carolina/hickory/,https://mattressstoreatlas.com/stats/
+145,Hillsboro,OR,Oregon,8,https://mattressstoreatlas.com/oregon/hillsboro/,https://mattressstoreatlas.com/stats/
+146,Humble,TX,Texas,8,https://mattressstoreatlas.com/texas/humble/,https://mattressstoreatlas.com/stats/
+147,Huntington Beach,CA,California,8,https://mattressstoreatlas.com/california/huntington-beach/,https://mattressstoreatlas.com/stats/
+148,Kansas City,MO,Missouri,8,https://mattressstoreatlas.com/missouri/kansas-city/,https://mattressstoreatlas.com/stats/
+149,Lansing,MI,Michigan,8,https://mattressstoreatlas.com/michigan/lansing/,https://mattressstoreatlas.com/stats/
+150,Lawrenceville,GA,Georgia,8,https://mattressstoreatlas.com/georgia/lawrenceville/,https://mattressstoreatlas.com/stats/
+151,Leesburg,FL,Florida,8,https://mattressstoreatlas.com/florida/leesburg/,https://mattressstoreatlas.com/stats/
+152,Long Beach,CA,California,8,https://mattressstoreatlas.com/california/long-beach/,https://mattressstoreatlas.com/stats/
+153,Lynnwood,WA,Washington,8,https://mattressstoreatlas.com/washington/lynnwood/,https://mattressstoreatlas.com/stats/
+154,Meridian,ID,Idaho,8,https://mattressstoreatlas.com/idaho/meridian/,https://mattressstoreatlas.com/stats/
+155,Orland Park,IL,Illinois,8,https://mattressstoreatlas.com/illinois/orland-park/,https://mattressstoreatlas.com/stats/
+156,Richmond,VA,Virginia,8,https://mattressstoreatlas.com/virginia/richmond/,https://mattressstoreatlas.com/stats/
+157,Wake Forest,NC,North Carolina,8,https://mattressstoreatlas.com/north-carolina/wake-forest/,https://mattressstoreatlas.com/stats/
+158,West Palm Beach,FL,Florida,8,https://mattressstoreatlas.com/florida/west-palm-beach/,https://mattressstoreatlas.com/stats/
+159,Woodbridge,VA,Virginia,8,https://mattressstoreatlas.com/virginia/woodbridge/,https://mattressstoreatlas.com/stats/
+160,Akron,OH,Ohio,7,https://mattressstoreatlas.com/ohio/akron/,https://mattressstoreatlas.com/stats/
+161,Amarillo,TX,Texas,7,https://mattressstoreatlas.com/texas/amarillo/,https://mattressstoreatlas.com/stats/
+162,Anderson,SC,South Carolina,7,https://mattressstoreatlas.com/south-carolina/anderson/,https://mattressstoreatlas.com/stats/
+163,Boise,ID,Idaho,7,https://mattressstoreatlas.com/idaho/boise/,https://mattressstoreatlas.com/stats/
+164,Brea,CA,California,7,https://mattressstoreatlas.com/california/brea/,https://mattressstoreatlas.com/stats/
+165,Bronx,NY,New York,7,https://mattressstoreatlas.com/new-york/bronx/,https://mattressstoreatlas.com/stats/
+166,Brunswick,GA,Georgia,7,https://mattressstoreatlas.com/georgia/brunswick/,https://mattressstoreatlas.com/stats/
+167,Buford,GA,Georgia,7,https://mattressstoreatlas.com/georgia/buford/,https://mattressstoreatlas.com/stats/
+168,Burlington,NC,North Carolina,7,https://mattressstoreatlas.com/north-carolina/burlington/,https://mattressstoreatlas.com/stats/
+169,Canton,GA,Georgia,7,https://mattressstoreatlas.com/georgia/canton/,https://mattressstoreatlas.com/stats/
+170,Charleston,SC,South Carolina,7,https://mattressstoreatlas.com/south-carolina/charleston/,https://mattressstoreatlas.com/stats/
+171,Cherry Hill,NJ,New Jersey,7,https://mattressstoreatlas.com/new-jersey/cherry-hill/,https://mattressstoreatlas.com/stats/
+172,Chula Vista,CA,California,7,https://mattressstoreatlas.com/california/chula-vista/,https://mattressstoreatlas.com/stats/
+173,Columbia,MD,Maryland,7,https://mattressstoreatlas.com/maryland/columbia/,https://mattressstoreatlas.com/stats/
+174,Columbus,GA,Georgia,7,https://mattressstoreatlas.com/georgia/columbus/,https://mattressstoreatlas.com/stats/
+175,Conroe,TX,Texas,7,https://mattressstoreatlas.com/texas/conroe/,https://mattressstoreatlas.com/stats/
+176,Cumming,GA,Georgia,7,https://mattressstoreatlas.com/georgia/cumming/,https://mattressstoreatlas.com/stats/
+177,Cypress,TX,Texas,7,https://mattressstoreatlas.com/texas/cypress/,https://mattressstoreatlas.com/stats/
+178,Dayton,OH,Ohio,7,https://mattressstoreatlas.com/ohio/dayton/,https://mattressstoreatlas.com/stats/
+179,Edmond,OK,Oklahoma,7,https://mattressstoreatlas.com/oklahoma/edmond/,https://mattressstoreatlas.com/stats/
+180,Gainesville,GA,Georgia,7,https://mattressstoreatlas.com/georgia/gainesville/,https://mattressstoreatlas.com/stats/
+181,Gastonia,NC,North Carolina,7,https://mattressstoreatlas.com/north-carolina/gastonia/,https://mattressstoreatlas.com/stats/
+182,Glendale,CA,California,7,https://mattressstoreatlas.com/california/glendale/,https://mattressstoreatlas.com/stats/
+183,Green Bay,WI,Wisconsin,7,https://mattressstoreatlas.com/wisconsin/green-bay/,https://mattressstoreatlas.com/stats/
+184,Happy Valley,OR,Oregon,7,https://mattressstoreatlas.com/oregon/happy-valley/,https://mattressstoreatlas.com/stats/
+185,Henderson,NV,Nevada,7,https://mattressstoreatlas.com/nevada/henderson/,https://mattressstoreatlas.com/stats/
+186,High Point,NC,North Carolina,7,https://mattressstoreatlas.com/north-carolina/high-point/,https://mattressstoreatlas.com/stats/
+187,Irving,TX,Texas,7,https://mattressstoreatlas.com/texas/irving/,https://mattressstoreatlas.com/stats/
+188,Johnson City,TN,Tennessee,7,https://mattressstoreatlas.com/tennessee/johnson-city/,https://mattressstoreatlas.com/stats/
+189,Madison,WI,Wisconsin,7,https://mattressstoreatlas.com/wisconsin/madison/,https://mattressstoreatlas.com/stats/
+190,Marietta,GA,Georgia,7,https://mattressstoreatlas.com/georgia/marietta/,https://mattressstoreatlas.com/stats/
+191,McDonough,GA,Georgia,7,https://mattressstoreatlas.com/georgia/mcdonough/,https://mattressstoreatlas.com/stats/
+192,McKinney,TX,Texas,7,https://mattressstoreatlas.com/texas/mckinney/,https://mattressstoreatlas.com/stats/
+193,Mesquite,TX,Texas,7,https://mattressstoreatlas.com/texas/mesquite/,https://mattressstoreatlas.com/stats/
+194,Montgomery,AL,Alabama,7,https://mattressstoreatlas.com/alabama/montgomery/,https://mattressstoreatlas.com/stats/
+195,Mt Pleasant,SC,South Carolina,7,https://mattressstoreatlas.com/south-carolina/mt-pleasant/,https://mattressstoreatlas.com/stats/
+196,Norcross,GA,Georgia,7,https://mattressstoreatlas.com/georgia/norcross/,https://mattressstoreatlas.com/stats/
+197,North Charleston,SC,South Carolina,7,https://mattressstoreatlas.com/south-carolina/north-charleston/,https://mattressstoreatlas.com/stats/
+198,Olathe,KS,Kansas,7,https://mattressstoreatlas.com/kansas/olathe/,https://mattressstoreatlas.com/stats/
+199,Paramus,NJ,New Jersey,7,https://mattressstoreatlas.com/new-jersey/paramus/,https://mattressstoreatlas.com/stats/
+200,Pembroke Pines,FL,Florida,7,https://mattressstoreatlas.com/florida/pembroke-pines/,https://mattressstoreatlas.com/stats/
+201,Peoria,IL,Illinois,7,https://mattressstoreatlas.com/illinois/peoria/,https://mattressstoreatlas.com/stats/
+202,Port Charlotte,FL,Florida,7,https://mattressstoreatlas.com/florida/port-charlotte/,https://mattressstoreatlas.com/stats/
+203,Reynoldsburg,OH,Ohio,7,https://mattressstoreatlas.com/ohio/reynoldsburg/,https://mattressstoreatlas.com/stats/
+204,Roanoke,VA,Virginia,7,https://mattressstoreatlas.com/virginia/roanoke/,https://mattressstoreatlas.com/stats/
+205,Santa Monica,CA,California,7,https://mattressstoreatlas.com/california/santa-monica/,https://mattressstoreatlas.com/stats/
+206,Staten Island,NY,New York,7,https://mattressstoreatlas.com/new-york/staten-island/,https://mattressstoreatlas.com/stats/
+207,Tallahassee,FL,Florida,7,https://mattressstoreatlas.com/florida/tallahassee/,https://mattressstoreatlas.com/stats/
+208,Ventura,CA,California,7,https://mattressstoreatlas.com/california/ventura/,https://mattressstoreatlas.com/stats/
+209,Vero Beach,FL,Florida,7,https://mattressstoreatlas.com/florida/vero-beach/,https://mattressstoreatlas.com/stats/
+210,York,PA,Pennsylvania,7,https://mattressstoreatlas.com/pennsylvania/york/,https://mattressstoreatlas.com/stats/
+211,Annapolis,MD,Maryland,6,https://mattressstoreatlas.com/maryland/annapolis/,https://mattressstoreatlas.com/stats/
+212,Boulder,CO,Colorado,6,https://mattressstoreatlas.com/colorado/boulder/,https://mattressstoreatlas.com/stats/
+213,Brandon,FL,Florida,6,https://mattressstoreatlas.com/florida/brandon/,https://mattressstoreatlas.com/stats/
+214,Buffalo,NY,New York,6,https://mattressstoreatlas.com/new-york/buffalo/,https://mattressstoreatlas.com/stats/
+215,Canoga Park,CA,California,6,https://mattressstoreatlas.com/california/canoga-park/,https://mattressstoreatlas.com/stats/
+216,Canton,OH,Ohio,6,https://mattressstoreatlas.com/ohio/canton/,https://mattressstoreatlas.com/stats/
+217,Cartersville,GA,Georgia,6,https://mattressstoreatlas.com/georgia/cartersville/,https://mattressstoreatlas.com/stats/
+218,Cary,NC,North Carolina,6,https://mattressstoreatlas.com/north-carolina/cary/,https://mattressstoreatlas.com/stats/
+219,Cedar Rapids,IA,Iowa,6,https://mattressstoreatlas.com/iowa/cedar-rapids/,https://mattressstoreatlas.com/stats/
+220,Charlottesville,VA,Virginia,6,https://mattressstoreatlas.com/virginia/charlottesville/,https://mattressstoreatlas.com/stats/
+221,Chesterfield,MO,Missouri,6,https://mattressstoreatlas.com/missouri/chesterfield/,https://mattressstoreatlas.com/stats/
+222,Chico,CA,California,6,https://mattressstoreatlas.com/california/chico/,https://mattressstoreatlas.com/stats/
+223,Clarksville,TN,Tennessee,6,https://mattressstoreatlas.com/tennessee/clarksville/,https://mattressstoreatlas.com/stats/
+224,Clovis,CA,California,6,https://mattressstoreatlas.com/california/clovis/,https://mattressstoreatlas.com/stats/
+225,Covington,LA,Louisiana,6,https://mattressstoreatlas.com/louisiana/covington/,https://mattressstoreatlas.com/stats/
+226,Davenport,IA,Iowa,6,https://mattressstoreatlas.com/iowa/davenport/,https://mattressstoreatlas.com/stats/
+227,Dothan,AL,Alabama,6,https://mattressstoreatlas.com/alabama/dothan/,https://mattressstoreatlas.com/stats/
+228,Douglasville,GA,Georgia,6,https://mattressstoreatlas.com/georgia/douglasville/,https://mattressstoreatlas.com/stats/
+229,Erie,PA,Pennsylvania,6,https://mattressstoreatlas.com/pennsylvania/erie/,https://mattressstoreatlas.com/stats/
+230,Garland,TX,Texas,6,https://mattressstoreatlas.com/texas/garland/,https://mattressstoreatlas.com/stats/
+231,Greensburg,PA,Pennsylvania,6,https://mattressstoreatlas.com/pennsylvania/greensburg/,https://mattressstoreatlas.com/stats/
+232,Greenville,NC,North Carolina,6,https://mattressstoreatlas.com/north-carolina/greenville/,https://mattressstoreatlas.com/stats/
+233,Gulfport,MS,Mississippi,6,https://mattressstoreatlas.com/mississippi/gulfport/,https://mattressstoreatlas.com/stats/
+234,Joplin,MO,Missouri,6,https://mattressstoreatlas.com/missouri/joplin/,https://mattressstoreatlas.com/stats/
+235,Kissimmee,FL,Florida,6,https://mattressstoreatlas.com/florida/kissimmee/,https://mattressstoreatlas.com/stats/
+236,Lady Lake,FL,Florida,6,https://mattressstoreatlas.com/florida/lady-lake/,https://mattressstoreatlas.com/stats/
+237,Lafayette,IN,Indiana,6,https://mattressstoreatlas.com/indiana/lafayette/,https://mattressstoreatlas.com/stats/
+238,Lafayette,LA,Louisiana,6,https://mattressstoreatlas.com/louisiana/lafayette/,https://mattressstoreatlas.com/stats/
+239,Lakewood,CO,Colorado,6,https://mattressstoreatlas.com/colorado/lakewood/,https://mattressstoreatlas.com/stats/
+240,Las Cruces,NM,New Mexico,6,https://mattressstoreatlas.com/new-mexico/las-cruces/,https://mattressstoreatlas.com/stats/
+241,Little Rock,AR,Arkansas,6,https://mattressstoreatlas.com/arkansas/little-rock/,https://mattressstoreatlas.com/stats/
+242,Littleton,CO,Colorado,6,https://mattressstoreatlas.com/colorado/littleton/,https://mattressstoreatlas.com/stats/
+243,Lynchburg,VA,Virginia,6,https://mattressstoreatlas.com/virginia/lynchburg/,https://mattressstoreatlas.com/stats/
+244,Macon,GA,Georgia,6,https://mattressstoreatlas.com/georgia/macon/,https://mattressstoreatlas.com/stats/
+245,Manchester,NH,New Hampshire,6,https://mattressstoreatlas.com/new-hampshire/manchester/,https://mattressstoreatlas.com/stats/
+246,McHenry,IL,Illinois,6,https://mattressstoreatlas.com/illinois/mchenry/,https://mattressstoreatlas.com/stats/
+247,McLean,VA,Virginia,6,https://mattressstoreatlas.com/virginia/mclean/,https://mattressstoreatlas.com/stats/
+248,Mentor,OH,Ohio,6,https://mattressstoreatlas.com/ohio/mentor/,https://mattressstoreatlas.com/stats/
+249,Metairie,LA,Louisiana,6,https://mattressstoreatlas.com/louisiana/metairie/,https://mattressstoreatlas.com/stats/
+250,Missoula,MT,Montana,6,https://mattressstoreatlas.com/montana/missoula/,https://mattressstoreatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,991,19867248,4.99,73.7,7.6,https://synagogueatlas.com/stats/
+CA,California,549,39431263,1.39,84.3,10.0,https://synagogueatlas.com/stats/
+FL,Florida,419,23372215,1.79,82.1,10.0,https://synagogueatlas.com/stats/
+NJ,New Jersey,332,9500851,3.49,77.7,15.4,https://synagogueatlas.com/stats/
+PA,Pennsylvania,206,13078751,1.58,84.5,9.2,https://synagogueatlas.com/stats/
+MA,Massachusetts,180,7136171,2.52,86.7,16.1,https://synagogueatlas.com/stats/
+IL,Illinois,173,12710158,1.36,86.7,13.3,https://synagogueatlas.com/stats/
+MD,Maryland,134,6263220,2.14,91.8,11.2,https://synagogueatlas.com/stats/
+TX,Texas,133,31290831,0.43,82.7,9.8,https://synagogueatlas.com/stats/
+OH,Ohio,114,11883304,0.96,83.3,21.1,https://synagogueatlas.com/stats/
+CT,Connecticut,108,3675069,2.94,84.3,17.6,https://synagogueatlas.com/stats/
+MI,Michigan,88,10140459,0.87,81.8,11.4,https://synagogueatlas.com/stats/
+GA,Georgia,76,11180878,0.68,88.2,14.5,https://synagogueatlas.com/stats/
+AZ,Arizona,69,7582384,0.91,89.9,8.7,https://synagogueatlas.com/stats/
+VA,Virginia,68,8811195,0.77,89.7,16.2,https://synagogueatlas.com/stats/
+WA,Washington,60,7958180,0.75,86.7,15.0,https://synagogueatlas.com/stats/
+CO,Colorado,55,5957493,0.92,94.5,7.3,https://synagogueatlas.com/stats/
+WI,Wisconsin,45,5960975,0.75,77.8,11.1,https://synagogueatlas.com/stats/
+NC,North Carolina,42,11046024,0.38,92.9,14.3,https://synagogueatlas.com/stats/
+MO,Missouri,32,6245466,0.51,84.4,6.2,https://synagogueatlas.com/stats/
+SC,South Carolina,32,5478831,0.58,81.2,15.6,https://synagogueatlas.com/stats/
+MN,Minnesota,28,5793151,0.48,85.7,10.7,https://synagogueatlas.com/stats/
+OR,Oregon,28,4272371,0.66,92.9,28.6,https://synagogueatlas.com/stats/
+IN,Indiana,27,6924275,0.39,85.2,3.7,https://synagogueatlas.com/stats/
+AL,Alabama,26,5157699,0.5,80.8,7.7,https://synagogueatlas.com/stats/
+TN,Tennessee,26,7227750,0.36,88.5,19.2,https://synagogueatlas.com/stats/
+LA,Louisiana,22,4597740,0.48,86.4,13.6,https://synagogueatlas.com/stats/
+NV,Nevada,20,3267467,0.61,85.0,30.0,https://synagogueatlas.com/stats/
+RI,Rhode Island,20,1112308,1.8,80.0,15.0,https://synagogueatlas.com/stats/
+KS,Kansas,17,2970606,0.57,100.0,29.4,https://synagogueatlas.com/stats/
+IA,Iowa,16,3241488,0.49,87.5,6.2,https://synagogueatlas.com/stats/
+DC,District of Columbia,15,702250,2.14,93.3,20.0,https://synagogueatlas.com/stats/
+ME,Maine,15,1405012,1.07,86.7,20.0,https://synagogueatlas.com/stats/
+NM,New Mexico,15,2130256,0.7,100.0,13.3,https://synagogueatlas.com/stats/
+KY,Kentucky,14,4588372,0.31,71.4,14.3,https://synagogueatlas.com/stats/
+VT,Vermont,14,648493,2.16,92.9,21.4,https://synagogueatlas.com/stats/
+AR,Arkansas,13,3088354,0.42,69.2,7.7,https://synagogueatlas.com/stats/
+MS,Mississippi,12,2943045,0.41,75.0,8.3,https://synagogueatlas.com/stats/
+NH,New Hampshire,11,1409032,0.78,100.0,9.1,https://synagogueatlas.com/stats/
+OK,Oklahoma,11,4095393,0.27,72.7,36.4,https://synagogueatlas.com/stats/
+DE,Delaware,10,1051917,0.95,90.0,0.0,https://synagogueatlas.com/stats/
+HI,Hawaii,9,1446146,0.62,77.8,11.1,https://synagogueatlas.com/stats/
+MT,Montana,9,1137233,0.79,88.9,11.1,https://synagogueatlas.com/stats/
+WV,West Virginia,9,1769979,0.51,77.8,11.1,https://synagogueatlas.com/stats/
+UT,Utah,8,3503613,0.23,75.0,25.0,https://synagogueatlas.com/stats/
+NE,Nebraska,7,2005465,0.35,85.7,0.0,https://synagogueatlas.com/stats/
+AK,Alaska,6,740133,0.81,83.3,33.3,https://synagogueatlas.com/stats/
+ND,North Dakota,4,796568,0.5,100.0,25.0,https://synagogueatlas.com/stats/
+ID,Idaho,3,2001619,0.15,66.7,0.0,https://synagogueatlas.com/stats/
+SD,South Dakota,3,924669,0.32,66.7,0.0,https://synagogueatlas.com/stats/
+WY,Wyoming,3,587618,0.51,100.0,0.0,https://synagogueatlas.com/stats/

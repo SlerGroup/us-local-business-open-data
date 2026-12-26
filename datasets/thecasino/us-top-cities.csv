@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Las Vegas,NV,Nevada,386,https://thecasinoatlas.com/nevada/las-vegas/,https://thecasinoatlas.com/stats/
+2,Billings,MT,Montana,86,https://thecasinoatlas.com/montana/billings/,https://thecasinoatlas.com/stats/
+3,Sioux Falls,SD,South Dakota,50,https://thecasinoatlas.com/south-dakota/sioux-falls/,https://thecasinoatlas.com/stats/
+4,Great Falls,MT,Montana,46,https://thecasinoatlas.com/montana/great-falls/,https://thecasinoatlas.com/stats/
+5,Reno,NV,Nevada,45,https://thecasinoatlas.com/nevada/reno/,https://thecasinoatlas.com/stats/
+6,Atlantic City,NJ,New Jersey,42,https://thecasinoatlas.com/new-jersey/atlantic-city/,https://thecasinoatlas.com/stats/
+7,Henderson,NV,Nevada,40,https://thecasinoatlas.com/nevada/henderson/,https://thecasinoatlas.com/stats/
+8,New York,NY,New York,31,https://thecasinoatlas.com/new-york/new-york/,https://thecasinoatlas.com/stats/
+9,North Las Vegas,NV,Nevada,31,https://thecasinoatlas.com/nevada/north-las-vegas/,https://thecasinoatlas.com/stats/
+10,Butte,MT,Montana,29,https://thecasinoatlas.com/montana/butte/,https://thecasinoatlas.com/stats/
+11,Missoula,MT,Montana,27,https://thecasinoatlas.com/montana/missoula/,https://thecasinoatlas.com/stats/
+12,Rapid City,SD,South Dakota,26,https://thecasinoatlas.com/south-dakota/rapid-city/,https://thecasinoatlas.com/stats/
+13,Biloxi,MS,Mississippi,22,https://thecasinoatlas.com/mississippi/biloxi/,https://thecasinoatlas.com/stats/
+14,Houston,TX,Texas,22,https://thecasinoatlas.com/texas/houston/,https://thecasinoatlas.com/stats/
+15,Bozeman,MT,Montana,20,https://thecasinoatlas.com/montana/bozeman/,https://thecasinoatlas.com/stats/
+16,Kalispell,MT,Montana,19,https://thecasinoatlas.com/montana/kalispell/,https://thecasinoatlas.com/stats/
+17,Black Hawk,CO,Colorado,18,https://thecasinoatlas.com/colorado/black-hawk/,https://thecasinoatlas.com/stats/
+18,Helena,MT,Montana,18,https://thecasinoatlas.com/montana/helena/,https://thecasinoatlas.com/stats/
+19,Laughlin,NV,Nevada,17,https://thecasinoatlas.com/nevada/laughlin/,https://thecasinoatlas.com/stats/
+20,Sparks,NV,Nevada,17,https://thecasinoatlas.com/nevada/sparks/,https://thecasinoatlas.com/stats/
+21,Lake Charles,LA,Louisiana,16,https://thecasinoatlas.com/louisiana/lake-charles/,https://thecasinoatlas.com/stats/
+22,Springfield,IL,Illinois,16,https://thecasinoatlas.com/illinois/springfield/,https://thecasinoatlas.com/stats/
+23,Albuquerque,NM,New Mexico,15,https://thecasinoatlas.com/new-mexico/albuquerque/,https://thecasinoatlas.com/stats/
+24,Carson City,NV,Nevada,15,https://thecasinoatlas.com/nevada/carson-city/,https://thecasinoatlas.com/stats/
+25,New Orleans,LA,Louisiana,15,https://thecasinoatlas.com/louisiana/new-orleans/,https://thecasinoatlas.com/stats/
+26,Robinsonville,MS,Mississippi,15,https://thecasinoatlas.com/mississippi/robinsonville/,https://thecasinoatlas.com/stats/
+27,Cripple Creek,CO,Colorado,14,https://thecasinoatlas.com/colorado/cripple-creek/,https://thecasinoatlas.com/stats/
+28,Los Angeles,CA,California,14,https://thecasinoatlas.com/california/los-angeles/,https://thecasinoatlas.com/stats/
+29,Rockford,IL,Illinois,14,https://thecasinoatlas.com/illinois/rockford/,https://thecasinoatlas.com/stats/
+30,Baton Rouge,LA,Louisiana,13,https://thecasinoatlas.com/louisiana/baton-rouge/,https://thecasinoatlas.com/stats/
+31,Dallas,TX,Texas,12,https://thecasinoatlas.com/texas/dallas/,https://thecasinoatlas.com/stats/
+32,Deadwood,SD,South Dakota,12,https://thecasinoatlas.com/south-dakota/deadwood/,https://thecasinoatlas.com/stats/
+33,Miami,FL,Florida,12,https://thecasinoatlas.com/florida/miami/,https://thecasinoatlas.com/stats/
+34,Loves Park,IL,Illinois,11,https://thecasinoatlas.com/illinois/loves-park/,https://thecasinoatlas.com/stats/
+35,Port Allen,LA,Louisiana,11,https://thecasinoatlas.com/louisiana/port-allen/,https://thecasinoatlas.com/stats/
+36,Portland,OR,Oregon,11,https://thecasinoatlas.com/oregon/portland/,https://thecasinoatlas.com/stats/
+37,Quincy,IL,Illinois,11,https://thecasinoatlas.com/illinois/quincy/,https://thecasinoatlas.com/stats/
+38,San Antonio,TX,Texas,11,https://thecasinoatlas.com/texas/san-antonio/,https://thecasinoatlas.com/stats/
+39,Shawnee,OK,Oklahoma,11,https://thecasinoatlas.com/oklahoma/shawnee/,https://thecasinoatlas.com/stats/
+40,Shreveport,LA,Louisiana,11,https://thecasinoatlas.com/louisiana/shreveport/,https://thecasinoatlas.com/stats/
+41,Tampa,FL,Florida,11,https://thecasinoatlas.com/florida/tampa/,https://thecasinoatlas.com/stats/
+42,Bossier City,LA,Louisiana,10,https://thecasinoatlas.com/louisiana/bossier-city/,https://thecasinoatlas.com/stats/
+43,Decatur,IL,Illinois,10,https://thecasinoatlas.com/illinois/decatur/,https://thecasinoatlas.com/stats/
+44,Miami,OK,Oklahoma,10,https://thecasinoatlas.com/oklahoma/miami/,https://thecasinoatlas.com/stats/
+45,Miles City,MT,Montana,10,https://thecasinoatlas.com/montana/miles-city/,https://thecasinoatlas.com/stats/
+46,Raleigh,NC,North Carolina,10,https://thecasinoatlas.com/north-carolina/raleigh/,https://thecasinoatlas.com/stats/
+47,Tulsa,OK,Oklahoma,10,https://thecasinoatlas.com/oklahoma/tulsa/,https://thecasinoatlas.com/stats/
+48,Verona,NY,New York,10,https://thecasinoatlas.com/new-york/verona/,https://thecasinoatlas.com/stats/
+49,Chicago,IL,Illinois,9,https://thecasinoatlas.com/illinois/chicago/,https://thecasinoatlas.com/stats/
+50,North Sioux City,SD,South Dakota,9,https://thecasinoatlas.com/south-dakota/north-sioux-city/,https://thecasinoatlas.com/stats/
+51,Philadelphia,PA,Pennsylvania,9,https://thecasinoatlas.com/pennsylvania/philadelphia/,https://thecasinoatlas.com/stats/
+52,St Louis,MO,Missouri,9,https://thecasinoatlas.com/missouri/st-louis/,https://thecasinoatlas.com/stats/
+53,Aberdeen,SD,South Dakota,8,https://thecasinoatlas.com/south-dakota/aberdeen/,https://thecasinoatlas.com/stats/
+54,Belgrade,MT,Montana,8,https://thecasinoatlas.com/montana/belgrade/,https://thecasinoatlas.com/stats/
+55,Central City,CO,Colorado,8,https://thecasinoatlas.com/colorado/central-city/,https://thecasinoatlas.com/stats/
+56,Detroit,MI,Michigan,8,https://thecasinoatlas.com/michigan/detroit/,https://thecasinoatlas.com/stats/
+57,Fallon,NV,Nevada,8,https://thecasinoatlas.com/nevada/fallon/,https://thecasinoatlas.com/stats/
+58,Fort Worth,TX,Texas,8,https://thecasinoatlas.com/texas/fort-worth/,https://thecasinoatlas.com/stats/
+59,Kansas City,MO,Missouri,8,https://thecasinoatlas.com/missouri/kansas-city/,https://thecasinoatlas.com/stats/
+60,Livingston,MT,Montana,8,https://thecasinoatlas.com/montana/livingston/,https://thecasinoatlas.com/stats/
+61,Mesquite,NV,Nevada,8,https://thecasinoatlas.com/nevada/mesquite/,https://thecasinoatlas.com/stats/
+62,Sacramento,CA,California,8,https://thecasinoatlas.com/california/sacramento/,https://thecasinoatlas.com/stats/
+63,San Bernardino,CA,California,8,https://thecasinoatlas.com/california/san-bernardino/,https://thecasinoatlas.com/stats/
+64,Sulphur,LA,Louisiana,8,https://thecasinoatlas.com/louisiana/sulphur/,https://thecasinoatlas.com/stats/
+65,Thackerville,OK,Oklahoma,8,https://thecasinoatlas.com/oklahoma/thackerville/,https://thecasinoatlas.com/stats/
+66,Uncasville,CT,Connecticut,8,https://thecasinoatlas.com/connecticut/uncasville/,https://thecasinoatlas.com/stats/
+67,Watertown,SD,South Dakota,8,https://thecasinoatlas.com/south-dakota/watertown/,https://thecasinoatlas.com/stats/
+68,West Wendover,NV,Nevada,8,https://thecasinoatlas.com/nevada/west-wendover/,https://thecasinoatlas.com/stats/
+69,Winnemucca,NV,Nevada,8,https://thecasinoatlas.com/nevada/winnemucca/,https://thecasinoatlas.com/stats/
+70,Austin,TX,Texas,7,https://thecasinoatlas.com/texas/austin/,https://thecasinoatlas.com/stats/
+71,Baltimore,MD,Maryland,7,https://thecasinoatlas.com/maryland/baltimore/,https://thecasinoatlas.com/stats/
+72,Breaux Bridge,LA,Louisiana,7,https://thecasinoatlas.com/louisiana/breaux-bridge/,https://thecasinoatlas.com/stats/
+73,Cicero,IL,Illinois,7,https://thecasinoatlas.com/illinois/cicero/,https://thecasinoatlas.com/stats/
+74,Cincinnati,OH,Ohio,7,https://thecasinoatlas.com/ohio/cincinnati/,https://thecasinoatlas.com/stats/
+75,Denver,CO,Colorado,7,https://thecasinoatlas.com/colorado/denver/,https://thecasinoatlas.com/stats/
+76,Fernley,NV,Nevada,7,https://thecasinoatlas.com/nevada/fernley/,https://thecasinoatlas.com/stats/
+77,Fort Lauderdale,FL,Florida,7,https://thecasinoatlas.com/florida/fort-lauderdale/,https://thecasinoatlas.com/stats/
+78,Havre,MT,Montana,7,https://thecasinoatlas.com/montana/havre/,https://thecasinoatlas.com/stats/
+79,Highland,CA,California,7,https://thecasinoatlas.com/california/highland/,https://thecasinoatlas.com/stats/
+80,Houma,LA,Louisiana,7,https://thecasinoatlas.com/louisiana/houma/,https://thecasinoatlas.com/stats/
+81,Indianapolis,IN,Indiana,7,https://thecasinoatlas.com/indiana/indianapolis/,https://thecasinoatlas.com/stats/
+82,Jacksonville,FL,Florida,7,https://thecasinoatlas.com/florida/jacksonville/,https://thecasinoatlas.com/stats/
+83,Ledyard,CT,Connecticut,7,https://thecasinoatlas.com/connecticut/ledyard/,https://thecasinoatlas.com/stats/
+84,Pahrump,NV,Nevada,7,https://thecasinoatlas.com/nevada/pahrump/,https://thecasinoatlas.com/stats/
+85,Santa Fe,NM,New Mexico,7,https://thecasinoatlas.com/new-mexico/santa-fe/,https://thecasinoatlas.com/stats/
+86,Vicksburg,MS,Mississippi,7,https://thecasinoatlas.com/mississippi/vicksburg/,https://thecasinoatlas.com/stats/
+87,Vinton,LA,Louisiana,7,https://thecasinoatlas.com/louisiana/vinton/,https://thecasinoatlas.com/stats/
+88,Winterhaven,CA,California,7,https://thecasinoatlas.com/california/winterhaven/,https://thecasinoatlas.com/stats/
+89,Airway Heights,WA,Washington,6,https://thecasinoatlas.com/washington/airway-heights/,https://thecasinoatlas.com/stats/
+90,Broussard,LA,Louisiana,6,https://thecasinoatlas.com/louisiana/broussard/,https://thecasinoatlas.com/stats/
+91,Cherokee,NC,North Carolina,6,https://thecasinoatlas.com/north-carolina/cherokee/,https://thecasinoatlas.com/stats/
+92,Council Bluffs,IA,Iowa,6,https://thecasinoatlas.com/iowa/council-bluffs/,https://thecasinoatlas.com/stats/
+93,Eagle Pass,TX,Texas,6,https://thecasinoatlas.com/texas/eagle-pass/,https://thecasinoatlas.com/stats/
+94,Fresno,CA,California,6,https://thecasinoatlas.com/california/fresno/,https://thecasinoatlas.com/stats/
+95,Green Bay,WI,Wisconsin,6,https://thecasinoatlas.com/wisconsin/green-bay/,https://thecasinoatlas.com/stats/
+96,Greenville,MS,Mississippi,6,https://thecasinoatlas.com/mississippi/greenville/,https://thecasinoatlas.com/stats/
+97,Hamilton,MT,Montana,6,https://thecasinoatlas.com/montana/hamilton/,https://thecasinoatlas.com/stats/
+98,Hardin,MT,Montana,6,https://thecasinoatlas.com/montana/hardin/,https://thecasinoatlas.com/stats/
+99,Hollywood,FL,Florida,6,https://thecasinoatlas.com/florida/hollywood/,https://thecasinoatlas.com/stats/
+100,Jackpot,NV,Nevada,6,https://thecasinoatlas.com/nevada/jackpot/,https://thecasinoatlas.com/stats/
+101,Kinder,LA,Louisiana,6,https://thecasinoatlas.com/louisiana/kinder/,https://thecasinoatlas.com/stats/
+102,Lewistown,MT,Montana,6,https://thecasinoatlas.com/montana/lewistown/,https://thecasinoatlas.com/stats/
+103,Libby,MT,Montana,6,https://thecasinoatlas.com/montana/libby/,https://thecasinoatlas.com/stats/
+104,Mashantucket,CT,Connecticut,6,https://thecasinoatlas.com/connecticut/mashantucket/,https://thecasinoatlas.com/stats/
+105,Norman,OK,Oklahoma,6,https://thecasinoatlas.com/oklahoma/norman/,https://thecasinoatlas.com/stats/
+106,Pekin,IL,Illinois,6,https://thecasinoatlas.com/illinois/pekin/,https://thecasinoatlas.com/stats/
+107,Philadelphia,MS,Mississippi,6,https://thecasinoatlas.com/mississippi/philadelphia/,https://thecasinoatlas.com/stats/
+108,Phoenix,AZ,Arizona,6,https://thecasinoatlas.com/arizona/phoenix/,https://thecasinoatlas.com/stats/
+109,Pierre,SD,South Dakota,6,https://thecasinoatlas.com/south-dakota/pierre/,https://thecasinoatlas.com/stats/
+110,Pittsburgh,PA,Pennsylvania,6,https://thecasinoatlas.com/pennsylvania/pittsburgh/,https://thecasinoatlas.com/stats/
+111,Pompano Beach,FL,Florida,6,https://thecasinoatlas.com/florida/pompano-beach/,https://thecasinoatlas.com/stats/
+112,Roscoe,IL,Illinois,6,https://thecasinoatlas.com/illinois/roscoe/,https://thecasinoatlas.com/stats/
+113,San Jose,CA,California,6,https://thecasinoatlas.com/california/san-jose/,https://thecasinoatlas.com/stats/
+114,Temecula,CA,California,6,https://thecasinoatlas.com/california/temecula/,https://thecasinoatlas.com/stats/
+115,Thibodaux,LA,Louisiana,6,https://thecasinoatlas.com/louisiana/thibodaux/,https://thecasinoatlas.com/stats/
+116,Belvidere,IL,Illinois,5,https://thecasinoatlas.com/illinois/belvidere/,https://thecasinoatlas.com/stats/
+117,Bensalem,PA,Pennsylvania,5,https://thecasinoatlas.com/pennsylvania/bensalem/,https://thecasinoatlas.com/stats/
+118,Brookings,SD,South Dakota,5,https://thecasinoatlas.com/south-dakota/brookings/,https://thecasinoatlas.com/stats/
+119,Buffalo,NY,New York,5,https://thecasinoatlas.com/new-york/buffalo/,https://thecasinoatlas.com/stats/
+120,Cabazon,CA,California,5,https://thecasinoatlas.com/california/cabazon/,https://thecasinoatlas.com/stats/
+121,Champaign,IL,Illinois,5,https://thecasinoatlas.com/illinois/champaign/,https://thecasinoatlas.com/stats/
+122,Columbia Falls,MT,Montana,5,https://thecasinoatlas.com/montana/columbia-falls/,https://thecasinoatlas.com/stats/
+123,Columbus,OH,Ohio,5,https://thecasinoatlas.com/ohio/columbus/,https://thecasinoatlas.com/stats/
+124,Durant,OK,Oklahoma,5,https://thecasinoatlas.com/oklahoma/durant/,https://thecasinoatlas.com/stats/
+125,East Helena,MT,Montana,5,https://thecasinoatlas.com/montana/east-helena/,https://thecasinoatlas.com/stats/
+126,El Cajon,CA,California,5,https://thecasinoatlas.com/california/el-cajon/,https://thecasinoatlas.com/stats/
+127,Elko,NV,Nevada,5,https://thecasinoatlas.com/nevada/elko/,https://thecasinoatlas.com/stats/
+128,Gardena,CA,California,5,https://thecasinoatlas.com/california/gardena/,https://thecasinoatlas.com/stats/
+129,Hammond,IN,Indiana,5,https://thecasinoatlas.com/indiana/hammond/,https://thecasinoatlas.com/stats/
+130,Indio,CA,California,5,https://thecasinoatlas.com/california/indio/,https://thecasinoatlas.com/stats/
+131,Inglewood,CA,California,5,https://thecasinoatlas.com/california/inglewood/,https://thecasinoatlas.com/stats/
+132,Laurel,MT,Montana,5,https://thecasinoatlas.com/montana/laurel/,https://thecasinoatlas.com/stats/
+133,Lincoln City,OR,Oregon,5,https://thecasinoatlas.com/oregon/lincoln-city/,https://thecasinoatlas.com/stats/
+134,Naples,FL,Florida,5,https://thecasinoatlas.com/florida/naples/,https://thecasinoatlas.com/stats/
+135,Niagara Falls,NY,New York,5,https://thecasinoatlas.com/new-york/niagara-falls/,https://thecasinoatlas.com/stats/
+136,Normal,IL,Illinois,5,https://thecasinoatlas.com/illinois/normal/,https://thecasinoatlas.com/stats/
+137,Oswego,IL,Illinois,5,https://thecasinoatlas.com/illinois/oswego/,https://thecasinoatlas.com/stats/
+138,Peru,IL,Illinois,5,https://thecasinoatlas.com/illinois/peru/,https://thecasinoatlas.com/stats/
+139,Prior Lake,MN,Minnesota,5,https://thecasinoatlas.com/minnesota/prior-lake/,https://thecasinoatlas.com/stats/
+140,Renton,WA,Washington,5,https://thecasinoatlas.com/washington/renton/,https://thecasinoatlas.com/stats/
+141,Shoreline,WA,Washington,5,https://thecasinoatlas.com/washington/shoreline/,https://thecasinoatlas.com/stats/
+142,Sidney,MT,Montana,5,https://thecasinoatlas.com/montana/sidney/,https://thecasinoatlas.com/stats/
+143,South Beloit,IL,Illinois,5,https://thecasinoatlas.com/illinois/south-beloit/,https://thecasinoatlas.com/stats/
+144,Stateline,NV,Nevada,5,https://thecasinoatlas.com/nevada/stateline/,https://thecasinoatlas.com/stats/
+145,Streamwood,IL,Illinois,5,https://thecasinoatlas.com/illinois/streamwood/,https://thecasinoatlas.com/stats/
+146,Valley Center,CA,California,5,https://thecasinoatlas.com/california/valley-center/,https://thecasinoatlas.com/stats/
+147,Anaconda,MT,Montana,4,https://thecasinoatlas.com/montana/anaconda/,https://thecasinoatlas.com/stats/
+148,Atmore,AL,Alabama,4,https://thecasinoatlas.com/alabama/atmore/,https://thecasinoatlas.com/stats/
+149,Aurora,IL,Illinois,4,https://thecasinoatlas.com/illinois/aurora/,https://thecasinoatlas.com/stats/
+150,Bainville,MT,Montana,4,https://thecasinoatlas.com/montana/bainville/,https://thecasinoatlas.com/stats/
+151,Beaumont,TX,Texas,4,https://thecasinoatlas.com/texas/beaumont/,https://thecasinoatlas.com/stats/
+152,Bellingham,WA,Washington,4,https://thecasinoatlas.com/washington/bellingham/,https://thecasinoatlas.com/stats/
+153,Braman,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/braman/,https://thecasinoatlas.com/stats/
+154,Bullhead City,AZ,Arizona,4,https://thecasinoatlas.com/arizona/bullhead-city/,https://thecasinoatlas.com/stats/
+155,Carpentersville,IL,Illinois,4,https://thecasinoatlas.com/illinois/carpentersville/,https://thecasinoatlas.com/stats/
+156,Catoosa,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/catoosa/,https://thecasinoatlas.com/stats/
+157,Chandler,AZ,Arizona,4,https://thecasinoatlas.com/arizona/chandler/,https://thecasinoatlas.com/stats/
+158,Chicago Ridge,IL,Illinois,4,https://thecasinoatlas.com/illinois/chicago-ridge/,https://thecasinoatlas.com/stats/
+159,Chula Vista,CA,California,4,https://thecasinoatlas.com/california/chula-vista/,https://thecasinoatlas.com/stats/
+160,Crestwood,IL,Illinois,4,https://thecasinoatlas.com/illinois/crestwood/,https://thecasinoatlas.com/stats/
+161,Crystal Bay,NV,Nevada,4,https://thecasinoatlas.com/nevada/crystal-bay/,https://thecasinoatlas.com/stats/
+162,Cut Bank,MT,Montana,4,https://thecasinoatlas.com/montana/cut-bank/,https://thecasinoatlas.com/stats/
+163,D'Iberville,MS,Mississippi,4,https://thecasinoatlas.com/mississippi/d-iberville/,https://thecasinoatlas.com/stats/
+164,Dayton,NV,Nevada,4,https://thecasinoatlas.com/nevada/dayton/,https://thecasinoatlas.com/stats/
+165,DeKalb,IL,Illinois,4,https://thecasinoatlas.com/illinois/dekalb/,https://thecasinoatlas.com/stats/
+166,Delhi,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/delhi/,https://thecasinoatlas.com/stats/
+167,Devol,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/devol/,https://thecasinoatlas.com/stats/
+168,East Dundee,IL,Illinois,4,https://thecasinoatlas.com/illinois/east-dundee/,https://thecasinoatlas.com/stats/
+169,El Paso,TX,Texas,4,https://thecasinoatlas.com/texas/el-paso/,https://thecasinoatlas.com/stats/
+170,Eureka,MT,Montana,4,https://thecasinoatlas.com/montana/eureka/,https://thecasinoatlas.com/stats/
+171,Franklin,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/franklin/,https://thecasinoatlas.com/stats/
+172,Gainesville,TX,Texas,4,https://thecasinoatlas.com/texas/gainesville/,https://thecasinoatlas.com/stats/
+173,Glasgow,MT,Montana,4,https://thecasinoatlas.com/montana/glasgow/,https://thecasinoatlas.com/stats/
+174,Greenwood,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/greenwood/,https://thecasinoatlas.com/stats/
+175,Hallandale Beach,FL,Florida,4,https://thecasinoatlas.com/florida/hallandale-beach/,https://thecasinoatlas.com/stats/
+176,Harrington,DE,Delaware,4,https://thecasinoatlas.com/delaware/harrington/,https://thecasinoatlas.com/stats/
+177,Hialeah,FL,Florida,4,https://thecasinoatlas.com/florida/hialeah/,https://thecasinoatlas.com/stats/
+178,Immokalee,FL,Florida,4,https://thecasinoatlas.com/florida/immokalee/,https://thecasinoatlas.com/stats/
+179,Jacksonville,IL,Illinois,4,https://thecasinoatlas.com/illinois/jacksonville/,https://thecasinoatlas.com/stats/
+180,Jean,NV,Nevada,4,https://thecasinoatlas.com/nevada/jean/,https://thecasinoatlas.com/stats/
+181,Joliet,IL,Illinois,4,https://thecasinoatlas.com/illinois/joliet/,https://thecasinoatlas.com/stats/
+182,Kansas City,KS,Kansas,4,https://thecasinoatlas.com/kansas/kansas-city/,https://thecasinoatlas.com/stats/
+183,Kirkland,WA,Washington,4,https://thecasinoatlas.com/washington/kirkland/,https://thecasinoatlas.com/stats/
+184,La Center,WA,Washington,4,https://thecasinoatlas.com/washington/la-center/,https://thecasinoatlas.com/stats/
+185,Lafayette,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/lafayette/,https://thecasinoatlas.com/stats/
+186,Laredo,TX,Texas,4,https://thecasinoatlas.com/texas/laredo/,https://thecasinoatlas.com/stats/
+187,Lawton,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/lawton/,https://thecasinoatlas.com/stats/
+188,Lemoore,CA,California,4,https://thecasinoatlas.com/california/lemoore/,https://thecasinoatlas.com/stats/
+189,Lincoln,RI,Rhode Island,4,https://thecasinoatlas.com/rhode-island/lincoln/,https://thecasinoatlas.com/stats/
+190,Madera,CA,California,4,https://thecasinoatlas.com/california/madera/,https://thecasinoatlas.com/stats/
+191,Marysville,WA,Washington,4,https://thecasinoatlas.com/washington/marysville/,https://thecasinoatlas.com/stats/
+192,Matteson,IL,Illinois,4,https://thecasinoatlas.com/illinois/matteson/,https://thecasinoatlas.com/stats/
+193,Mattoon,IL,Illinois,4,https://thecasinoatlas.com/illinois/mattoon/,https://thecasinoatlas.com/stats/
+194,Memphis,TN,Tennessee,4,https://thecasinoatlas.com/tennessee/memphis/,https://thecasinoatlas.com/stats/
+195,Minneapolis,MN,Minnesota,4,https://thecasinoatlas.com/minnesota/minneapolis/,https://thecasinoatlas.com/stats/
+196,Montgomery,AL,Alabama,4,https://thecasinoatlas.com/alabama/montgomery/,https://thecasinoatlas.com/stats/
+197,Moreno Valley,CA,California,4,https://thecasinoatlas.com/california/moreno-valley/,https://thecasinoatlas.com/stats/
+198,Morgan City,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/morgan-city/,https://thecasinoatlas.com/stats/
+199,Nashua,NH,New Hampshire,4,https://thecasinoatlas.com/new-hampshire/nashua/,https://thecasinoatlas.com/stats/
+200,Newkirk,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/newkirk/,https://thecasinoatlas.com/stats/
+201,North Stonington,CT,Connecticut,4,https://thecasinoatlas.com/connecticut/north-stonington/,https://thecasinoatlas.com/stats/
+202,Odessa,TX,Texas,4,https://thecasinoatlas.com/texas/odessa/,https://thecasinoatlas.com/stats/
+203,Oklahoma City,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/oklahoma-city/,https://thecasinoatlas.com/stats/
+204,Oxon Hill,MD,Maryland,4,https://thecasinoatlas.com/maryland/oxon-hill/,https://thecasinoatlas.com/stats/
+205,Petoskey,MI,Michigan,4,https://thecasinoatlas.com/michigan/petoskey/,https://thecasinoatlas.com/stats/
+206,Porterville,CA,California,4,https://thecasinoatlas.com/california/porterville/,https://thecasinoatlas.com/stats/
+207,Rock Falls,IL,Illinois,4,https://thecasinoatlas.com/illinois/rock-falls/,https://thecasinoatlas.com/stats/
+208,Salamanca,NY,New York,4,https://thecasinoatlas.com/new-york/salamanca/,https://thecasinoatlas.com/stats/
+209,Saratoga Springs,NY,New York,4,https://thecasinoatlas.com/new-york/saratoga-springs/,https://thecasinoatlas.com/stats/
+210,Scottsdale,AZ,Arizona,4,https://thecasinoatlas.com/arizona/scottsdale/,https://thecasinoatlas.com/stats/
+211,Seattle,WA,Washington,4,https://thecasinoatlas.com/washington/seattle/,https://thecasinoatlas.com/stats/
+212,Sterling,IL,Illinois,4,https://thecasinoatlas.com/illinois/sterling/,https://thecasinoatlas.com/stats/
+213,Tower,MN,Minnesota,4,https://thecasinoatlas.com/minnesota/tower/,https://thecasinoatlas.com/stats/
+214,Tucson,AZ,Arizona,4,https://thecasinoatlas.com/arizona/tucson/,https://thecasinoatlas.com/stats/
+215,Tukwila,WA,Washington,4,https://thecasinoatlas.com/washington/tukwila/,https://thecasinoatlas.com/stats/
+216,Ventura,CA,California,4,https://thecasinoatlas.com/california/ventura/,https://thecasinoatlas.com/stats/
+217,Washington,PA,Pennsylvania,4,https://thecasinoatlas.com/pennsylvania/washington/,https://thecasinoatlas.com/stats/
+218,Westlake,LA,Louisiana,4,https://thecasinoatlas.com/louisiana/westlake/,https://thecasinoatlas.com/stats/
+219,Whitefish,MT,Montana,4,https://thecasinoatlas.com/montana/whitefish/,https://thecasinoatlas.com/stats/
+220,Wichita,KS,Kansas,4,https://thecasinoatlas.com/kansas/wichita/,https://thecasinoatlas.com/stats/
+221,Wolf Point,MT,Montana,4,https://thecasinoatlas.com/montana/wolf-point/,https://thecasinoatlas.com/stats/
+222,Wyandotte,OK,Oklahoma,4,https://thecasinoatlas.com/oklahoma/wyandotte/,https://thecasinoatlas.com/stats/
+223,Addison,IL,Illinois,3,https://thecasinoatlas.com/illinois/addison/,https://thecasinoatlas.com/stats/
+224,Anchorage,AK,Alaska,3,https://thecasinoatlas.com/alaska/anchorage/,https://thecasinoatlas.com/stats/
+225,Bakersfield,CA,California,3,https://thecasinoatlas.com/california/bakersfield/,https://thecasinoatlas.com/stats/
+226,Baraboo,WI,Wisconsin,3,https://thecasinoatlas.com/wisconsin/baraboo/,https://thecasinoatlas.com/stats/
+227,Batavia,NY,New York,3,https://thecasinoatlas.com/new-york/batavia/,https://thecasinoatlas.com/stats/
+228,Battle Mountain,NV,Nevada,3,https://thecasinoatlas.com/nevada/battle-mountain/,https://thecasinoatlas.com/stats/
+229,Bay St Louis,MS,Mississippi,3,https://thecasinoatlas.com/mississippi/bay-st-louis/,https://thecasinoatlas.com/stats/
+230,Bernalillo,NM,New Mexico,3,https://thecasinoatlas.com/new-mexico/bernalillo/,https://thecasinoatlas.com/stats/
+231,Bethlehem,PA,Pennsylvania,3,https://thecasinoatlas.com/pennsylvania/bethlehem/,https://thecasinoatlas.com/stats/
+232,Boston,MA,Massachusetts,3,https://thecasinoatlas.com/massachusetts/boston/,https://thecasinoatlas.com/stats/
+233,Bradenton,FL,Florida,3,https://thecasinoatlas.com/florida/bradenton/,https://thecasinoatlas.com/stats/
+234,Brooks,CA,California,3,https://thecasinoatlas.com/california/brooks/,https://thecasinoatlas.com/stats/
+235,Brunswick,GA,Georgia,3,https://thecasinoatlas.com/georgia/brunswick/,https://thecasinoatlas.com/stats/
+236,Calera,OK,Oklahoma,3,https://thecasinoatlas.com/oklahoma/calera/,https://thecasinoatlas.com/stats/
+237,Campo,CA,California,3,https://thecasinoatlas.com/california/campo/,https://thecasinoatlas.com/stats/
+238,Cass Lake,MN,Minnesota,3,https://thecasinoatlas.com/minnesota/cass-lake/,https://thecasinoatlas.com/stats/
+239,Chalmette,LA,Louisiana,3,https://thecasinoatlas.com/louisiana/chalmette/,https://thecasinoatlas.com/stats/
+240,Charles Town,WV,West Virginia,3,https://thecasinoatlas.com/west-virginia/charles-town/,https://thecasinoatlas.com/stats/
+241,Coachella,CA,California,3,https://thecasinoatlas.com/california/coachella/,https://thecasinoatlas.com/stats/
+242,Coconut Creek,FL,Florida,3,https://thecasinoatlas.com/florida/coconut-creek/,https://thecasinoatlas.com/stats/
+243,Columbus,MT,Montana,3,https://thecasinoatlas.com/montana/columbus/,https://thecasinoatlas.com/stats/
+244,Crowley,LA,Louisiana,3,https://thecasinoatlas.com/louisiana/crowley/,https://thecasinoatlas.com/stats/
+245,Davie,FL,Florida,3,https://thecasinoatlas.com/florida/davie/,https://thecasinoatlas.com/stats/
+246,Deer Lodge,MT,Montana,3,https://thecasinoatlas.com/montana/deer-lodge/,https://thecasinoatlas.com/stats/
+247,Dolton,IL,Illinois,3,https://thecasinoatlas.com/illinois/dolton/,https://thecasinoatlas.com/stats/
+248,Dubuque,IA,Iowa,3,https://thecasinoatlas.com/iowa/dubuque/,https://thecasinoatlas.com/stats/
+249,Duson,LA,Louisiana,3,https://thecasinoatlas.com/louisiana/duson/,https://thecasinoatlas.com/stats/
+250,East Peoria,IL,Illinois,3,https://thecasinoatlas.com/illinois/east-peoria/,https://thecasinoatlas.com/stats/

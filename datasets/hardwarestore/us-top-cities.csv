@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,259,https://hardwarestoreatlas.com/new-york/new-york/,https://hardwarestoreatlas.com/stats/
+2,Houston,TX,Texas,161,https://hardwarestoreatlas.com/texas/houston/,https://hardwarestoreatlas.com/stats/
+3,Brooklyn,NY,New York,129,https://hardwarestoreatlas.com/new-york/brooklyn/,https://hardwarestoreatlas.com/stats/
+4,Los Angeles,CA,California,112,https://hardwarestoreatlas.com/california/los-angeles/,https://hardwarestoreatlas.com/stats/
+5,Chicago,IL,Illinois,109,https://hardwarestoreatlas.com/illinois/chicago/,https://hardwarestoreatlas.com/stats/
+6,Miami,FL,Florida,72,https://hardwarestoreatlas.com/florida/miami/,https://hardwarestoreatlas.com/stats/
+7,Phoenix,AZ,Arizona,66,https://hardwarestoreatlas.com/arizona/phoenix/,https://hardwarestoreatlas.com/stats/
+8,Bronx,NY,New York,64,https://hardwarestoreatlas.com/new-york/bronx/,https://hardwarestoreatlas.com/stats/
+9,Indianapolis,IN,Indiana,60,https://hardwarestoreatlas.com/indiana/indianapolis/,https://hardwarestoreatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,58,https://hardwarestoreatlas.com/pennsylvania/philadelphia/,https://hardwarestoreatlas.com/stats/
+11,Portland,OR,Oregon,56,https://hardwarestoreatlas.com/oregon/portland/,https://hardwarestoreatlas.com/stats/
+12,Dallas,TX,Texas,54,https://hardwarestoreatlas.com/texas/dallas/,https://hardwarestoreatlas.com/stats/
+13,San Francisco,CA,California,54,https://hardwarestoreatlas.com/california/san-francisco/,https://hardwarestoreatlas.com/stats/
+14,Jacksonville,FL,Florida,50,https://hardwarestoreatlas.com/florida/jacksonville/,https://hardwarestoreatlas.com/stats/
+15,San Antonio,TX,Texas,50,https://hardwarestoreatlas.com/texas/san-antonio/,https://hardwarestoreatlas.com/stats/
+16,Tucson,AZ,Arizona,50,https://hardwarestoreatlas.com/arizona/tucson/,https://hardwarestoreatlas.com/stats/
+17,San Diego,CA,California,48,https://hardwarestoreatlas.com/california/san-diego/,https://hardwarestoreatlas.com/stats/
+18,Louisville,KY,Kentucky,46,https://hardwarestoreatlas.com/kentucky/louisville/,https://hardwarestoreatlas.com/stats/
+19,Austin,TX,Texas,43,https://hardwarestoreatlas.com/texas/austin/,https://hardwarestoreatlas.com/stats/
+20,El Paso,TX,Texas,42,https://hardwarestoreatlas.com/texas/el-paso/,https://hardwarestoreatlas.com/stats/
+21,Cincinnati,OH,Ohio,39,https://hardwarestoreatlas.com/ohio/cincinnati/,https://hardwarestoreatlas.com/stats/
+22,Las Vegas,NV,Nevada,39,https://hardwarestoreatlas.com/nevada/las-vegas/,https://hardwarestoreatlas.com/stats/
+23,Orlando,FL,Florida,39,https://hardwarestoreatlas.com/florida/orlando/,https://hardwarestoreatlas.com/stats/
+24,Seattle,WA,Washington,38,https://hardwarestoreatlas.com/washington/seattle/,https://hardwarestoreatlas.com/stats/
+25,Tampa,FL,Florida,38,https://hardwarestoreatlas.com/florida/tampa/,https://hardwarestoreatlas.com/stats/
+26,Fort Worth,TX,Texas,37,https://hardwarestoreatlas.com/texas/fort-worth/,https://hardwarestoreatlas.com/stats/
+27,Charlotte,NC,North Carolina,36,https://hardwarestoreatlas.com/north-carolina/charlotte/,https://hardwarestoreatlas.com/stats/
+28,Baton Rouge,LA,Louisiana,35,https://hardwarestoreatlas.com/louisiana/baton-rouge/,https://hardwarestoreatlas.com/stats/
+29,Nashville,TN,Tennessee,35,https://hardwarestoreatlas.com/tennessee/nashville/,https://hardwarestoreatlas.com/stats/
+30,Pittsburgh,PA,Pennsylvania,35,https://hardwarestoreatlas.com/pennsylvania/pittsburgh/,https://hardwarestoreatlas.com/stats/
+31,Detroit,MI,Michigan,34,https://hardwarestoreatlas.com/michigan/detroit/,https://hardwarestoreatlas.com/stats/
+32,Oklahoma City,OK,Oklahoma,34,https://hardwarestoreatlas.com/oklahoma/oklahoma-city/,https://hardwarestoreatlas.com/stats/
+33,San Jose,CA,California,34,https://hardwarestoreatlas.com/california/san-jose/,https://hardwarestoreatlas.com/stats/
+34,Denver,CO,Colorado,32,https://hardwarestoreatlas.com/colorado/denver/,https://hardwarestoreatlas.com/stats/
+35,Sacramento,CA,California,30,https://hardwarestoreatlas.com/california/sacramento/,https://hardwarestoreatlas.com/stats/
+36,Tulsa,OK,Oklahoma,29,https://hardwarestoreatlas.com/oklahoma/tulsa/,https://hardwarestoreatlas.com/stats/
+37,Mesa,AZ,Arizona,28,https://hardwarestoreatlas.com/arizona/mesa/,https://hardwarestoreatlas.com/stats/
+38,Cleveland,OH,Ohio,27,https://hardwarestoreatlas.com/ohio/cleveland/,https://hardwarestoreatlas.com/stats/
+39,Columbus,OH,Ohio,27,https://hardwarestoreatlas.com/ohio/columbus/,https://hardwarestoreatlas.com/stats/
+40,Fort Wayne,IN,Indiana,27,https://hardwarestoreatlas.com/indiana/fort-wayne/,https://hardwarestoreatlas.com/stats/
+41,Kansas City,MO,Missouri,27,https://hardwarestoreatlas.com/missouri/kansas-city/,https://hardwarestoreatlas.com/stats/
+42,Memphis,TN,Tennessee,27,https://hardwarestoreatlas.com/tennessee/memphis/,https://hardwarestoreatlas.com/stats/
+43,Raleigh,NC,North Carolina,26,https://hardwarestoreatlas.com/north-carolina/raleigh/,https://hardwarestoreatlas.com/stats/
+44,Atlanta,GA,Georgia,25,https://hardwarestoreatlas.com/georgia/atlanta/,https://hardwarestoreatlas.com/stats/
+45,Colorado Springs,CO,Colorado,25,https://hardwarestoreatlas.com/colorado/colorado-springs/,https://hardwarestoreatlas.com/stats/
+46,Knoxville,TN,Tennessee,25,https://hardwarestoreatlas.com/tennessee/knoxville/,https://hardwarestoreatlas.com/stats/
+47,Minneapolis,MN,Minnesota,25,https://hardwarestoreatlas.com/minnesota/minneapolis/,https://hardwarestoreatlas.com/stats/
+48,Mobile,AL,Alabama,25,https://hardwarestoreatlas.com/alabama/mobile/,https://hardwarestoreatlas.com/stats/
+49,Wichita,KS,Kansas,25,https://hardwarestoreatlas.com/kansas/wichita/,https://hardwarestoreatlas.com/stats/
+50,Hialeah,FL,Florida,24,https://hardwarestoreatlas.com/florida/hialeah/,https://hardwarestoreatlas.com/stats/
+51,Albuquerque,NM,New Mexico,23,https://hardwarestoreatlas.com/new-mexico/albuquerque/,https://hardwarestoreatlas.com/stats/
+52,Baltimore,MD,Maryland,23,https://hardwarestoreatlas.com/maryland/baltimore/,https://hardwarestoreatlas.com/stats/
+53,Buffalo,NY,New York,23,https://hardwarestoreatlas.com/new-york/buffalo/,https://hardwarestoreatlas.com/stats/
+54,Anaheim,CA,California,22,https://hardwarestoreatlas.com/california/anaheim/,https://hardwarestoreatlas.com/stats/
+55,Omaha,NE,Nebraska,22,https://hardwarestoreatlas.com/nebraska/omaha/,https://hardwarestoreatlas.com/stats/
+56,Amarillo,TX,Texas,21,https://hardwarestoreatlas.com/texas/amarillo/,https://hardwarestoreatlas.com/stats/
+57,Bakersfield,CA,California,21,https://hardwarestoreatlas.com/california/bakersfield/,https://hardwarestoreatlas.com/stats/
+58,Des Moines,IA,Iowa,21,https://hardwarestoreatlas.com/iowa/des-moines/,https://hardwarestoreatlas.com/stats/
+59,Lincoln,NE,Nebraska,21,https://hardwarestoreatlas.com/nebraska/lincoln/,https://hardwarestoreatlas.com/stats/
+60,Ocala,FL,Florida,21,https://hardwarestoreatlas.com/florida/ocala/,https://hardwarestoreatlas.com/stats/
+61,Pensacola,FL,Florida,21,https://hardwarestoreatlas.com/florida/pensacola/,https://hardwarestoreatlas.com/stats/
+62,Spokane,WA,Washington,21,https://hardwarestoreatlas.com/washington/spokane/,https://hardwarestoreatlas.com/stats/
+63,Vancouver,WA,Washington,21,https://hardwarestoreatlas.com/washington/vancouver/,https://hardwarestoreatlas.com/stats/
+64,Akron,OH,Ohio,20,https://hardwarestoreatlas.com/ohio/akron/,https://hardwarestoreatlas.com/stats/
+65,Huntsville,AL,Alabama,20,https://hardwarestoreatlas.com/alabama/huntsville/,https://hardwarestoreatlas.com/stats/
+66,Rochester,NY,New York,20,https://hardwarestoreatlas.com/new-york/rochester/,https://hardwarestoreatlas.com/stats/
+67,St Louis,MO,Missouri,20,https://hardwarestoreatlas.com/missouri/st-louis/,https://hardwarestoreatlas.com/stats/
+68,Waco,TX,Texas,20,https://hardwarestoreatlas.com/texas/waco/,https://hardwarestoreatlas.com/stats/
+69,Anchorage,AK,Alaska,19,https://hardwarestoreatlas.com/alaska/anchorage/,https://hardwarestoreatlas.com/stats/
+70,Fort Myers,FL,Florida,19,https://hardwarestoreatlas.com/florida/fort-myers/,https://hardwarestoreatlas.com/stats/
+71,Fresno,CA,California,19,https://hardwarestoreatlas.com/california/fresno/,https://hardwarestoreatlas.com/stats/
+72,Grand Junction,CO,Colorado,19,https://hardwarestoreatlas.com/colorado/grand-junction/,https://hardwarestoreatlas.com/stats/
+73,Greensboro,NC,North Carolina,19,https://hardwarestoreatlas.com/north-carolina/greensboro/,https://hardwarestoreatlas.com/stats/
+74,Houma,LA,Louisiana,19,https://hardwarestoreatlas.com/louisiana/houma/,https://hardwarestoreatlas.com/stats/
+75,Marietta,GA,Georgia,19,https://hardwarestoreatlas.com/georgia/marietta/,https://hardwarestoreatlas.com/stats/
+76,Odessa,TX,Texas,19,https://hardwarestoreatlas.com/texas/odessa/,https://hardwarestoreatlas.com/stats/
+77,Riverside,CA,California,19,https://hardwarestoreatlas.com/california/riverside/,https://hardwarestoreatlas.com/stats/
+78,Sarasota,FL,Florida,19,https://hardwarestoreatlas.com/florida/sarasota/,https://hardwarestoreatlas.com/stats/
+79,Sioux Falls,SD,South Dakota,19,https://hardwarestoreatlas.com/south-dakota/sioux-falls/,https://hardwarestoreatlas.com/stats/
+80,Virginia Beach,VA,Virginia,19,https://hardwarestoreatlas.com/virginia/virginia-beach/,https://hardwarestoreatlas.com/stats/
+81,Birmingham,AL,Alabama,18,https://hardwarestoreatlas.com/alabama/birmingham/,https://hardwarestoreatlas.com/stats/
+82,Chattanooga,TN,Tennessee,18,https://hardwarestoreatlas.com/tennessee/chattanooga/,https://hardwarestoreatlas.com/stats/
+83,Evansville,IN,Indiana,18,https://hardwarestoreatlas.com/indiana/evansville/,https://hardwarestoreatlas.com/stats/
+84,Little Rock,AR,Arkansas,18,https://hardwarestoreatlas.com/arkansas/little-rock/,https://hardwarestoreatlas.com/stats/
+85,Lubbock,TX,Texas,18,https://hardwarestoreatlas.com/texas/lubbock/,https://hardwarestoreatlas.com/stats/
+86,Salem,OR,Oregon,18,https://hardwarestoreatlas.com/oregon/salem/,https://hardwarestoreatlas.com/stats/
+87,Salt Lake City,UT,Utah,18,https://hardwarestoreatlas.com/utah/salt-lake-city/,https://hardwarestoreatlas.com/stats/
+88,Wilmington,NC,North Carolina,18,https://hardwarestoreatlas.com/north-carolina/wilmington/,https://hardwarestoreatlas.com/stats/
+89,Flushing,NY,New York,17,https://hardwarestoreatlas.com/new-york/flushing/,https://hardwarestoreatlas.com/stats/
+90,Fort Lauderdale,FL,Florida,17,https://hardwarestoreatlas.com/florida/fort-lauderdale/,https://hardwarestoreatlas.com/stats/
+91,Gainesville,GA,Georgia,17,https://hardwarestoreatlas.com/georgia/gainesville/,https://hardwarestoreatlas.com/stats/
+92,Grand Rapids,MI,Michigan,17,https://hardwarestoreatlas.com/michigan/grand-rapids/,https://hardwarestoreatlas.com/stats/
+93,Madison,WI,Wisconsin,17,https://hardwarestoreatlas.com/wisconsin/madison/,https://hardwarestoreatlas.com/stats/
+94,Santa Ana,CA,California,17,https://hardwarestoreatlas.com/california/santa-ana/,https://hardwarestoreatlas.com/stats/
+95,Springfield,MO,Missouri,17,https://hardwarestoreatlas.com/missouri/springfield/,https://hardwarestoreatlas.com/stats/
+96,Corpus Christi,TX,Texas,16,https://hardwarestoreatlas.com/texas/corpus-christi/,https://hardwarestoreatlas.com/stats/
+97,Cumming,GA,Georgia,16,https://hardwarestoreatlas.com/georgia/cumming/,https://hardwarestoreatlas.com/stats/
+98,Dayton,OH,Ohio,16,https://hardwarestoreatlas.com/ohio/dayton/,https://hardwarestoreatlas.com/stats/
+99,Fayetteville,NC,North Carolina,16,https://hardwarestoreatlas.com/north-carolina/fayetteville/,https://hardwarestoreatlas.com/stats/
+100,Long Beach,CA,California,16,https://hardwarestoreatlas.com/california/long-beach/,https://hardwarestoreatlas.com/stats/
+101,Milwaukee,WI,Wisconsin,16,https://hardwarestoreatlas.com/wisconsin/milwaukee/,https://hardwarestoreatlas.com/stats/
+102,Naples,FL,Florida,16,https://hardwarestoreatlas.com/florida/naples/,https://hardwarestoreatlas.com/stats/
+103,New Orleans,LA,Louisiana,16,https://hardwarestoreatlas.com/louisiana/new-orleans/,https://hardwarestoreatlas.com/stats/
+104,Santa Fe,NM,New Mexico,16,https://hardwarestoreatlas.com/new-mexico/santa-fe/,https://hardwarestoreatlas.com/stats/
+105,Scottsdale,AZ,Arizona,16,https://hardwarestoreatlas.com/arizona/scottsdale/,https://hardwarestoreatlas.com/stats/
+106,Staten Island,NY,New York,16,https://hardwarestoreatlas.com/new-york/staten-island/,https://hardwarestoreatlas.com/stats/
+107,Stockton,CA,California,16,https://hardwarestoreatlas.com/california/stockton/,https://hardwarestoreatlas.com/stats/
+108,Tacoma,WA,Washington,16,https://hardwarestoreatlas.com/washington/tacoma/,https://hardwarestoreatlas.com/stats/
+109,Washington,DC,District of Columbia,16,https://hardwarestoreatlas.com/district-of-columbia/washington/,https://hardwarestoreatlas.com/stats/
+110,Arlington,TX,Texas,15,https://hardwarestoreatlas.com/texas/arlington/,https://hardwarestoreatlas.com/stats/
+111,Boise,ID,Idaho,15,https://hardwarestoreatlas.com/idaho/boise/,https://hardwarestoreatlas.com/stats/
+112,Bossier City,LA,Louisiana,15,https://hardwarestoreatlas.com/louisiana/bossier-city/,https://hardwarestoreatlas.com/stats/
+113,Boston,MA,Massachusetts,15,https://hardwarestoreatlas.com/massachusetts/boston/,https://hardwarestoreatlas.com/stats/
+114,Columbia,SC,South Carolina,15,https://hardwarestoreatlas.com/south-carolina/columbia/,https://hardwarestoreatlas.com/stats/
+115,Conroe,TX,Texas,15,https://hardwarestoreatlas.com/texas/conroe/,https://hardwarestoreatlas.com/stats/
+116,Laredo,TX,Texas,15,https://hardwarestoreatlas.com/texas/laredo/,https://hardwarestoreatlas.com/stats/
+117,Ontario,CA,California,15,https://hardwarestoreatlas.com/california/ontario/,https://hardwarestoreatlas.com/stats/
+118,Reno,NV,Nevada,15,https://hardwarestoreatlas.com/nevada/reno/,https://hardwarestoreatlas.com/stats/
+119,Spring,TX,Texas,15,https://hardwarestoreatlas.com/texas/spring/,https://hardwarestoreatlas.com/stats/
+120,Tallahassee,FL,Florida,15,https://hardwarestoreatlas.com/florida/tallahassee/,https://hardwarestoreatlas.com/stats/
+121,Toledo,OH,Ohio,15,https://hardwarestoreatlas.com/ohio/toledo/,https://hardwarestoreatlas.com/stats/
+122,Bradenton,FL,Florida,14,https://hardwarestoreatlas.com/florida/bradenton/,https://hardwarestoreatlas.com/stats/
+123,Durham,NC,North Carolina,14,https://hardwarestoreatlas.com/north-carolina/durham/,https://hardwarestoreatlas.com/stats/
+124,Erie,PA,Pennsylvania,14,https://hardwarestoreatlas.com/pennsylvania/erie/,https://hardwarestoreatlas.com/stats/
+125,Eugene,OR,Oregon,14,https://hardwarestoreatlas.com/oregon/eugene/,https://hardwarestoreatlas.com/stats/
+126,Greenville,SC,South Carolina,14,https://hardwarestoreatlas.com/south-carolina/greenville/,https://hardwarestoreatlas.com/stats/
+127,Kalispell,MT,Montana,14,https://hardwarestoreatlas.com/montana/kalispell/,https://hardwarestoreatlas.com/stats/
+128,Lexington,KY,Kentucky,14,https://hardwarestoreatlas.com/kentucky/lexington/,https://hardwarestoreatlas.com/stats/
+129,Littleton,CO,Colorado,14,https://hardwarestoreatlas.com/colorado/littleton/,https://hardwarestoreatlas.com/stats/
+130,Oakland,CA,California,14,https://hardwarestoreatlas.com/california/oakland/,https://hardwarestoreatlas.com/stats/
+131,Olathe,KS,Kansas,14,https://hardwarestoreatlas.com/kansas/olathe/,https://hardwarestoreatlas.com/stats/
+132,Spokane Valley,WA,Washington,14,https://hardwarestoreatlas.com/washington/spokane-valley/,https://hardwarestoreatlas.com/stats/
+133,West Palm Beach,FL,Florida,14,https://hardwarestoreatlas.com/florida/west-palm-beach/,https://hardwarestoreatlas.com/stats/
+134,Bend,OR,Oregon,13,https://hardwarestoreatlas.com/oregon/bend/,https://hardwarestoreatlas.com/stats/
+135,Billings,MT,Montana,13,https://hardwarestoreatlas.com/montana/billings/,https://hardwarestoreatlas.com/stats/
+136,Canton,OH,Ohio,13,https://hardwarestoreatlas.com/ohio/canton/,https://hardwarestoreatlas.com/stats/
+137,Chandler,AZ,Arizona,13,https://hardwarestoreatlas.com/arizona/chandler/,https://hardwarestoreatlas.com/stats/
+138,Chesapeake,VA,Virginia,13,https://hardwarestoreatlas.com/virginia/chesapeake/,https://hardwarestoreatlas.com/stats/
+139,Fort Collins,CO,Colorado,13,https://hardwarestoreatlas.com/colorado/fort-collins/,https://hardwarestoreatlas.com/stats/
+140,Franklin,TN,Tennessee,13,https://hardwarestoreatlas.com/tennessee/franklin/,https://hardwarestoreatlas.com/stats/
+141,Glendale,AZ,Arizona,13,https://hardwarestoreatlas.com/arizona/glendale/,https://hardwarestoreatlas.com/stats/
+142,Honolulu,HI,Hawaii,13,https://hardwarestoreatlas.com/hawaii/honolulu/,https://hardwarestoreatlas.com/stats/
+143,Las Cruces,NM,New Mexico,13,https://hardwarestoreatlas.com/new-mexico/las-cruces/,https://hardwarestoreatlas.com/stats/
+144,Macon,GA,Georgia,13,https://hardwarestoreatlas.com/georgia/macon/,https://hardwarestoreatlas.com/stats/
+145,Melbourne,FL,Florida,13,https://hardwarestoreatlas.com/florida/melbourne/,https://hardwarestoreatlas.com/stats/
+146,Montgomery,AL,Alabama,13,https://hardwarestoreatlas.com/alabama/montgomery/,https://hardwarestoreatlas.com/stats/
+147,Saint Louis,MO,Missouri,13,https://hardwarestoreatlas.com/missouri/saint-louis/,https://hardwarestoreatlas.com/stats/
+148,Santa Rosa,CA,California,13,https://hardwarestoreatlas.com/california/santa-rosa/,https://hardwarestoreatlas.com/stats/
+149,Savannah,GA,Georgia,13,https://hardwarestoreatlas.com/georgia/savannah/,https://hardwarestoreatlas.com/stats/
+150,Traverse City,MI,Michigan,13,https://hardwarestoreatlas.com/michigan/traverse-city/,https://hardwarestoreatlas.com/stats/
+151,Tyler,TX,Texas,13,https://hardwarestoreatlas.com/texas/tyler/,https://hardwarestoreatlas.com/stats/
+152,Asheville,NC,North Carolina,12,https://hardwarestoreatlas.com/north-carolina/asheville/,https://hardwarestoreatlas.com/stats/
+153,Bismarck,ND,North Dakota,12,https://hardwarestoreatlas.com/north-dakota/bismarck/,https://hardwarestoreatlas.com/stats/
+154,Casa Grande,AZ,Arizona,12,https://hardwarestoreatlas.com/arizona/casa-grande/,https://hardwarestoreatlas.com/stats/
+155,Charleston,SC,South Carolina,12,https://hardwarestoreatlas.com/south-carolina/charleston/,https://hardwarestoreatlas.com/stats/
+156,Chico,CA,California,12,https://hardwarestoreatlas.com/california/chico/,https://hardwarestoreatlas.com/stats/
+157,Covington,LA,Louisiana,12,https://hardwarestoreatlas.com/louisiana/covington/,https://hardwarestoreatlas.com/stats/
+158,Dothan,AL,Alabama,12,https://hardwarestoreatlas.com/alabama/dothan/,https://hardwarestoreatlas.com/stats/
+159,Escondido,CA,California,12,https://hardwarestoreatlas.com/california/escondido/,https://hardwarestoreatlas.com/stats/
+160,Fargo,ND,North Dakota,12,https://hardwarestoreatlas.com/north-dakota/fargo/,https://hardwarestoreatlas.com/stats/
+161,Lake Charles,LA,Louisiana,12,https://hardwarestoreatlas.com/louisiana/lake-charles/,https://hardwarestoreatlas.com/stats/
+162,Lynchburg,VA,Virginia,12,https://hardwarestoreatlas.com/virginia/lynchburg/,https://hardwarestoreatlas.com/stats/
+163,Midland,TX,Texas,12,https://hardwarestoreatlas.com/texas/midland/,https://hardwarestoreatlas.com/stats/
+164,Modesto,CA,California,12,https://hardwarestoreatlas.com/california/modesto/,https://hardwarestoreatlas.com/stats/
+165,Murfreesboro,TN,Tennessee,12,https://hardwarestoreatlas.com/tennessee/murfreesboro/,https://hardwarestoreatlas.com/stats/
+166,Orange,CA,California,12,https://hardwarestoreatlas.com/california/orange/,https://hardwarestoreatlas.com/stats/
+167,Plano,TX,Texas,12,https://hardwarestoreatlas.com/texas/plano/,https://hardwarestoreatlas.com/stats/
+168,Pompano Beach,FL,Florida,12,https://hardwarestoreatlas.com/florida/pompano-beach/,https://hardwarestoreatlas.com/stats/
+169,Richmond,VA,Virginia,12,https://hardwarestoreatlas.com/virginia/richmond/,https://hardwarestoreatlas.com/stats/
+170,San Leandro,CA,California,12,https://hardwarestoreatlas.com/california/san-leandro/,https://hardwarestoreatlas.com/stats/
+171,St Augustine,FL,Florida,12,https://hardwarestoreatlas.com/florida/st-augustine/,https://hardwarestoreatlas.com/stats/
+172,Topeka,KS,Kansas,12,https://hardwarestoreatlas.com/kansas/topeka/,https://hardwarestoreatlas.com/stats/
+173,Ventura,CA,California,12,https://hardwarestoreatlas.com/california/ventura/,https://hardwarestoreatlas.com/stats/
+174,Winston-Salem,NC,North Carolina,12,https://hardwarestoreatlas.com/north-carolina/winston-salem/,https://hardwarestoreatlas.com/stats/
+175,Yuma,AZ,Arizona,12,https://hardwarestoreatlas.com/arizona/yuma/,https://hardwarestoreatlas.com/stats/
+176,Aurora,CO,Colorado,11,https://hardwarestoreatlas.com/colorado/aurora/,https://hardwarestoreatlas.com/stats/
+177,Brownsville,TX,Texas,11,https://hardwarestoreatlas.com/texas/brownsville/,https://hardwarestoreatlas.com/stats/
+178,Burbank,CA,California,11,https://hardwarestoreatlas.com/california/burbank/,https://hardwarestoreatlas.com/stats/
+179,Columbia,MO,Missouri,11,https://hardwarestoreatlas.com/missouri/columbia/,https://hardwarestoreatlas.com/stats/
+180,Corona,CA,California,11,https://hardwarestoreatlas.com/california/corona/,https://hardwarestoreatlas.com/stats/
+181,Doral,FL,Florida,11,https://hardwarestoreatlas.com/florida/doral/,https://hardwarestoreatlas.com/stats/
+182,Duluth,MN,Minnesota,11,https://hardwarestoreatlas.com/minnesota/duluth/,https://hardwarestoreatlas.com/stats/
+183,Fort Smith,AR,Arkansas,11,https://hardwarestoreatlas.com/arkansas/fort-smith/,https://hardwarestoreatlas.com/stats/
+184,Garden Grove,CA,California,11,https://hardwarestoreatlas.com/california/garden-grove/,https://hardwarestoreatlas.com/stats/
+185,Garland,TX,Texas,11,https://hardwarestoreatlas.com/texas/garland/,https://hardwarestoreatlas.com/stats/
+186,Hattiesburg,MS,Mississippi,11,https://hardwarestoreatlas.com/mississippi/hattiesburg/,https://hardwarestoreatlas.com/stats/
+187,Hickory,NC,North Carolina,11,https://hardwarestoreatlas.com/north-carolina/hickory/,https://hardwarestoreatlas.com/stats/
+188,Livonia,MI,Michigan,11,https://hardwarestoreatlas.com/michigan/livonia/,https://hardwarestoreatlas.com/stats/
+189,Mission,TX,Texas,11,https://hardwarestoreatlas.com/texas/mission/,https://hardwarestoreatlas.com/stats/
+190,Missoula,MT,Montana,11,https://hardwarestoreatlas.com/montana/missoula/,https://hardwarestoreatlas.com/stats/
+191,Newark,NJ,New Jersey,11,https://hardwarestoreatlas.com/new-jersey/newark/,https://hardwarestoreatlas.com/stats/
+192,Panama City,FL,Florida,11,https://hardwarestoreatlas.com/florida/panama-city/,https://hardwarestoreatlas.com/stats/
+193,Roanoke,VA,Virginia,11,https://hardwarestoreatlas.com/virginia/roanoke/,https://hardwarestoreatlas.com/stats/
+194,Roseburg,OR,Oregon,11,https://hardwarestoreatlas.com/oregon/roseburg/,https://hardwarestoreatlas.com/stats/
+195,Spartanburg,SC,South Carolina,11,https://hardwarestoreatlas.com/south-carolina/spartanburg/,https://hardwarestoreatlas.com/stats/
+196,Summerville,SC,South Carolina,11,https://hardwarestoreatlas.com/south-carolina/summerville/,https://hardwarestoreatlas.com/stats/
+197,Van Nuys,CA,California,11,https://hardwarestoreatlas.com/california/van-nuys/,https://hardwarestoreatlas.com/stats/
+198,York,PA,Pennsylvania,11,https://hardwarestoreatlas.com/pennsylvania/york/,https://hardwarestoreatlas.com/stats/
+199,Abilene,TX,Texas,10,https://hardwarestoreatlas.com/texas/abilene/,https://hardwarestoreatlas.com/stats/
+200,Anderson,SC,South Carolina,10,https://hardwarestoreatlas.com/south-carolina/anderson/,https://hardwarestoreatlas.com/stats/
+201,Augusta,GA,Georgia,10,https://hardwarestoreatlas.com/georgia/augusta/,https://hardwarestoreatlas.com/stats/
+202,Beaumont,TX,Texas,10,https://hardwarestoreatlas.com/texas/beaumont/,https://hardwarestoreatlas.com/stats/
+203,Bemidji,MN,Minnesota,10,https://hardwarestoreatlas.com/minnesota/bemidji/,https://hardwarestoreatlas.com/stats/
+204,Chino,CA,California,10,https://hardwarestoreatlas.com/california/chino/,https://hardwarestoreatlas.com/stats/
+205,Corinth,MS,Mississippi,10,https://hardwarestoreatlas.com/mississippi/corinth/,https://hardwarestoreatlas.com/stats/
+206,Delray Beach,FL,Florida,10,https://hardwarestoreatlas.com/florida/delray-beach/,https://hardwarestoreatlas.com/stats/
+207,Dubuque,IA,Iowa,10,https://hardwarestoreatlas.com/iowa/dubuque/,https://hardwarestoreatlas.com/stats/
+208,Edinburg,TX,Texas,10,https://hardwarestoreatlas.com/texas/edinburg/,https://hardwarestoreatlas.com/stats/
+209,Everett,WA,Washington,10,https://hardwarestoreatlas.com/washington/everett/,https://hardwarestoreatlas.com/stats/
+210,Fairbanks,AK,Alaska,10,https://hardwarestoreatlas.com/alaska/fairbanks/,https://hardwarestoreatlas.com/stats/
+211,Fort Pierce,FL,Florida,10,https://hardwarestoreatlas.com/florida/fort-pierce/,https://hardwarestoreatlas.com/stats/
+212,Frederick,MD,Maryland,10,https://hardwarestoreatlas.com/maryland/frederick/,https://hardwarestoreatlas.com/stats/
+213,Gainesville,FL,Florida,10,https://hardwarestoreatlas.com/florida/gainesville/,https://hardwarestoreatlas.com/stats/
+214,Greeley,CO,Colorado,10,https://hardwarestoreatlas.com/colorado/greeley/,https://hardwarestoreatlas.com/stats/
+215,Gulfport,MS,Mississippi,10,https://hardwarestoreatlas.com/mississippi/gulfport/,https://hardwarestoreatlas.com/stats/
+216,Hayward,CA,California,10,https://hardwarestoreatlas.com/california/hayward/,https://hardwarestoreatlas.com/stats/
+217,Huntington Beach,CA,California,10,https://hardwarestoreatlas.com/california/huntington-beach/,https://hardwarestoreatlas.com/stats/
+218,Irving,TX,Texas,10,https://hardwarestoreatlas.com/texas/irving/,https://hardwarestoreatlas.com/stats/
+219,Johnson City,TN,Tennessee,10,https://hardwarestoreatlas.com/tennessee/johnson-city/,https://hardwarestoreatlas.com/stats/
+220,Jonesboro,AR,Arkansas,10,https://hardwarestoreatlas.com/arkansas/jonesboro/,https://hardwarestoreatlas.com/stats/
+221,Kent,WA,Washington,10,https://hardwarestoreatlas.com/washington/kent/,https://hardwarestoreatlas.com/stats/
+222,Lakeland,FL,Florida,10,https://hardwarestoreatlas.com/florida/lakeland/,https://hardwarestoreatlas.com/stats/
+223,Lansing,MI,Michigan,10,https://hardwarestoreatlas.com/michigan/lansing/,https://hardwarestoreatlas.com/stats/
+224,McKinney,TX,Texas,10,https://hardwarestoreatlas.com/texas/mckinney/,https://hardwarestoreatlas.com/stats/
+225,Muskegon,MI,Michigan,10,https://hardwarestoreatlas.com/michigan/muskegon/,https://hardwarestoreatlas.com/stats/
+226,Norfolk,VA,Virginia,10,https://hardwarestoreatlas.com/virginia/norfolk/,https://hardwarestoreatlas.com/stats/
+227,Paramount,CA,California,10,https://hardwarestoreatlas.com/california/paramount/,https://hardwarestoreatlas.com/stats/
+228,Peoria,IL,Illinois,10,https://hardwarestoreatlas.com/illinois/peoria/,https://hardwarestoreatlas.com/stats/
+229,Puyallup,WA,Washington,10,https://hardwarestoreatlas.com/washington/puyallup/,https://hardwarestoreatlas.com/stats/
+230,Redwood City,CA,California,10,https://hardwarestoreatlas.com/california/redwood-city/,https://hardwarestoreatlas.com/stats/
+231,Saint Paul,MN,Minnesota,10,https://hardwarestoreatlas.com/minnesota/saint-paul/,https://hardwarestoreatlas.com/stats/
+232,San Bernardino,CA,California,10,https://hardwarestoreatlas.com/california/san-bernardino/,https://hardwarestoreatlas.com/stats/
+233,Santa Barbara,CA,California,10,https://hardwarestoreatlas.com/california/santa-barbara/,https://hardwarestoreatlas.com/stats/
+234,Sioux City,IA,Iowa,10,https://hardwarestoreatlas.com/iowa/sioux-city/,https://hardwarestoreatlas.com/stats/
+235,Tempe,AZ,Arizona,10,https://hardwarestoreatlas.com/arizona/tempe/,https://hardwarestoreatlas.com/stats/
+236,Torrance,CA,California,10,https://hardwarestoreatlas.com/california/torrance/,https://hardwarestoreatlas.com/stats/
+237,Visalia,CA,California,10,https://hardwarestoreatlas.com/california/visalia/,https://hardwarestoreatlas.com/stats/
+238,West Jordan,UT,Utah,10,https://hardwarestoreatlas.com/utah/west-jordan/,https://hardwarestoreatlas.com/stats/
+239,Worcester,MA,Massachusetts,10,https://hardwarestoreatlas.com/massachusetts/worcester/,https://hardwarestoreatlas.com/stats/
+240,Yonkers,NY,New York,10,https://hardwarestoreatlas.com/new-york/yonkers/,https://hardwarestoreatlas.com/stats/
+241,Aiken,SC,South Carolina,9,https://hardwarestoreatlas.com/south-carolina/aiken/,https://hardwarestoreatlas.com/stats/
+242,Alexandria,VA,Virginia,9,https://hardwarestoreatlas.com/virginia/alexandria/,https://hardwarestoreatlas.com/stats/
+243,Athens,GA,Georgia,9,https://hardwarestoreatlas.com/georgia/athens/,https://hardwarestoreatlas.com/stats/
+244,Bellingham,WA,Washington,9,https://hardwarestoreatlas.com/washington/bellingham/,https://hardwarestoreatlas.com/stats/
+245,Berkeley,CA,California,9,https://hardwarestoreatlas.com/california/berkeley/,https://hardwarestoreatlas.com/stats/
+246,Bozeman,MT,Montana,9,https://hardwarestoreatlas.com/montana/bozeman/,https://hardwarestoreatlas.com/stats/
+247,Broken Arrow,OK,Oklahoma,9,https://hardwarestoreatlas.com/oklahoma/broken-arrow/,https://hardwarestoreatlas.com/stats/
+248,Carson City,NV,Nevada,9,https://hardwarestoreatlas.com/nevada/carson-city/,https://hardwarestoreatlas.com/stats/
+249,Charleston,WV,West Virginia,9,https://hardwarestoreatlas.com/west-virginia/charleston/,https://hardwarestoreatlas.com/stats/
+250,Conway,AR,Arkansas,9,https://hardwarestoreatlas.com/arkansas/conway/,https://hardwarestoreatlas.com/stats/

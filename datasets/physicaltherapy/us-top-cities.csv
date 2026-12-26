@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,821,https://physicaltherapyatlas.com/new-york/new-york/,https://physicaltherapyatlas.com/stats/
+2,Chicago,IL,Illinois,368,https://physicaltherapyatlas.com/illinois/chicago/,https://physicaltherapyatlas.com/stats/
+3,Miami,FL,Florida,278,https://physicaltherapyatlas.com/florida/miami/,https://physicaltherapyatlas.com/stats/
+4,Houston,TX,Texas,255,https://physicaltherapyatlas.com/texas/houston/,https://physicaltherapyatlas.com/stats/
+5,Los Angeles,CA,California,234,https://physicaltherapyatlas.com/california/los-angeles/,https://physicaltherapyatlas.com/stats/
+6,Brooklyn,NY,New York,233,https://physicaltherapyatlas.com/new-york/brooklyn/,https://physicaltherapyatlas.com/stats/
+7,Phoenix,AZ,Arizona,213,https://physicaltherapyatlas.com/arizona/phoenix/,https://physicaltherapyatlas.com/stats/
+8,San Diego,CA,California,203,https://physicaltherapyatlas.com/california/san-diego/,https://physicaltherapyatlas.com/stats/
+9,Austin,TX,Texas,200,https://physicaltherapyatlas.com/texas/austin/,https://physicaltherapyatlas.com/stats/
+10,San Antonio,TX,Texas,195,https://physicaltherapyatlas.com/texas/san-antonio/,https://physicaltherapyatlas.com/stats/
+11,Las Vegas,NV,Nevada,169,https://physicaltherapyatlas.com/nevada/las-vegas/,https://physicaltherapyatlas.com/stats/
+12,Seattle,WA,Washington,165,https://physicaltherapyatlas.com/washington/seattle/,https://physicaltherapyatlas.com/stats/
+13,Tampa,FL,Florida,162,https://physicaltherapyatlas.com/florida/tampa/,https://physicaltherapyatlas.com/stats/
+14,Portland,OR,Oregon,153,https://physicaltherapyatlas.com/oregon/portland/,https://physicaltherapyatlas.com/stats/
+15,Philadelphia,PA,Pennsylvania,149,https://physicaltherapyatlas.com/pennsylvania/philadelphia/,https://physicaltherapyatlas.com/stats/
+16,Scottsdale,AZ,Arizona,138,https://physicaltherapyatlas.com/arizona/scottsdale/,https://physicaltherapyatlas.com/stats/
+17,Denver,CO,Colorado,135,https://physicaltherapyatlas.com/colorado/denver/,https://physicaltherapyatlas.com/stats/
+18,Atlanta,GA,Georgia,133,https://physicaltherapyatlas.com/georgia/atlanta/,https://physicaltherapyatlas.com/stats/
+19,Colorado Springs,CO,Colorado,129,https://physicaltherapyatlas.com/colorado/colorado-springs/,https://physicaltherapyatlas.com/stats/
+20,Charlotte,NC,North Carolina,126,https://physicaltherapyatlas.com/north-carolina/charlotte/,https://physicaltherapyatlas.com/stats/
+21,Dallas,TX,Texas,123,https://physicaltherapyatlas.com/texas/dallas/,https://physicaltherapyatlas.com/stats/
+22,Tucson,AZ,Arizona,119,https://physicaltherapyatlas.com/arizona/tucson/,https://physicaltherapyatlas.com/stats/
+23,Louisville,KY,Kentucky,118,https://physicaltherapyatlas.com/kentucky/louisville/,https://physicaltherapyatlas.com/stats/
+24,Fort Worth,TX,Texas,117,https://physicaltherapyatlas.com/texas/fort-worth/,https://physicaltherapyatlas.com/stats/
+25,Jacksonville,FL,Florida,116,https://physicaltherapyatlas.com/florida/jacksonville/,https://physicaltherapyatlas.com/stats/
+26,Baltimore,MD,Maryland,111,https://physicaltherapyatlas.com/maryland/baltimore/,https://physicaltherapyatlas.com/stats/
+27,Indianapolis,IN,Indiana,111,https://physicaltherapyatlas.com/indiana/indianapolis/,https://physicaltherapyatlas.com/stats/
+28,Oklahoma City,OK,Oklahoma,109,https://physicaltherapyatlas.com/oklahoma/oklahoma-city/,https://physicaltherapyatlas.com/stats/
+29,Omaha,NE,Nebraska,104,https://physicaltherapyatlas.com/nebraska/omaha/,https://physicaltherapyatlas.com/stats/
+30,Washington,DC,District of Columbia,103,https://physicaltherapyatlas.com/district-of-columbia/washington/,https://physicaltherapyatlas.com/stats/
+31,Orlando,FL,Florida,101,https://physicaltherapyatlas.com/florida/orlando/,https://physicaltherapyatlas.com/stats/
+32,Mesa,AZ,Arizona,97,https://physicaltherapyatlas.com/arizona/mesa/,https://physicaltherapyatlas.com/stats/
+33,San Francisco,CA,California,97,https://physicaltherapyatlas.com/california/san-francisco/,https://physicaltherapyatlas.com/stats/
+34,Pittsburgh,PA,Pennsylvania,91,https://physicaltherapyatlas.com/pennsylvania/pittsburgh/,https://physicaltherapyatlas.com/stats/
+35,El Paso,TX,Texas,90,https://physicaltherapyatlas.com/texas/el-paso/,https://physicaltherapyatlas.com/stats/
+36,Cincinnati,OH,Ohio,89,https://physicaltherapyatlas.com/ohio/cincinnati/,https://physicaltherapyatlas.com/stats/
+37,Raleigh,NC,North Carolina,85,https://physicaltherapyatlas.com/north-carolina/raleigh/,https://physicaltherapyatlas.com/stats/
+38,Knoxville,TN,Tennessee,82,https://physicaltherapyatlas.com/tennessee/knoxville/,https://physicaltherapyatlas.com/stats/
+39,Albuquerque,NM,New Mexico,79,https://physicaltherapyatlas.com/new-mexico/albuquerque/,https://physicaltherapyatlas.com/stats/
+40,Chattanooga,TN,Tennessee,77,https://physicaltherapyatlas.com/tennessee/chattanooga/,https://physicaltherapyatlas.com/stats/
+41,Nashville,TN,Tennessee,75,https://physicaltherapyatlas.com/tennessee/nashville/,https://physicaltherapyatlas.com/stats/
+42,Baton Rouge,LA,Louisiana,73,https://physicaltherapyatlas.com/louisiana/baton-rouge/,https://physicaltherapyatlas.com/stats/
+43,Boston,MA,Massachusetts,72,https://physicaltherapyatlas.com/massachusetts/boston/,https://physicaltherapyatlas.com/stats/
+44,Columbus,OH,Ohio,72,https://physicaltherapyatlas.com/ohio/columbus/,https://physicaltherapyatlas.com/stats/
+45,Greenville,SC,South Carolina,72,https://physicaltherapyatlas.com/south-carolina/greenville/,https://physicaltherapyatlas.com/stats/
+46,Plano,TX,Texas,71,https://physicaltherapyatlas.com/texas/plano/,https://physicaltherapyatlas.com/stats/
+47,Southfield,MI,Michigan,71,https://physicaltherapyatlas.com/michigan/southfield/,https://physicaltherapyatlas.com/stats/
+48,Sarasota,FL,Florida,70,https://physicaltherapyatlas.com/florida/sarasota/,https://physicaltherapyatlas.com/stats/
+49,Tulsa,OK,Oklahoma,70,https://physicaltherapyatlas.com/oklahoma/tulsa/,https://physicaltherapyatlas.com/stats/
+50,Grand Rapids,MI,Michigan,69,https://physicaltherapyatlas.com/michigan/grand-rapids/,https://physicaltherapyatlas.com/stats/
+51,Asheville,NC,North Carolina,68,https://physicaltherapyatlas.com/north-carolina/asheville/,https://physicaltherapyatlas.com/stats/
+52,Boise,ID,Idaho,66,https://physicaltherapyatlas.com/idaho/boise/,https://physicaltherapyatlas.com/stats/
+53,Bronx,NY,New York,65,https://physicaltherapyatlas.com/new-york/bronx/,https://physicaltherapyatlas.com/stats/
+54,Marietta,GA,Georgia,65,https://physicaltherapyatlas.com/georgia/marietta/,https://physicaltherapyatlas.com/stats/
+55,Honolulu,HI,Hawaii,64,https://physicaltherapyatlas.com/hawaii/honolulu/,https://physicaltherapyatlas.com/stats/
+56,Anchorage,AK,Alaska,63,https://physicaltherapyatlas.com/alaska/anchorage/,https://physicaltherapyatlas.com/stats/
+57,Irvine,CA,California,62,https://physicaltherapyatlas.com/california/irvine/,https://physicaltherapyatlas.com/stats/
+58,Memphis,TN,Tennessee,62,https://physicaltherapyatlas.com/tennessee/memphis/,https://physicaltherapyatlas.com/stats/
+59,Henderson,NV,Nevada,61,https://physicaltherapyatlas.com/nevada/henderson/,https://physicaltherapyatlas.com/stats/
+60,Lincoln,NE,Nebraska,61,https://physicaltherapyatlas.com/nebraska/lincoln/,https://physicaltherapyatlas.com/stats/
+61,Bend,OR,Oregon,60,https://physicaltherapyatlas.com/oregon/bend/,https://physicaltherapyatlas.com/stats/
+62,Lexington,KY,Kentucky,60,https://physicaltherapyatlas.com/kentucky/lexington/,https://physicaltherapyatlas.com/stats/
+63,Overland Park,KS,Kansas,60,https://physicaltherapyatlas.com/kansas/overland-park/,https://physicaltherapyatlas.com/stats/
+64,San Jose,CA,California,60,https://physicaltherapyatlas.com/california/san-jose/,https://physicaltherapyatlas.com/stats/
+65,Spokane,WA,Washington,60,https://physicaltherapyatlas.com/washington/spokane/,https://physicaltherapyatlas.com/stats/
+66,Wichita,KS,Kansas,60,https://physicaltherapyatlas.com/kansas/wichita/,https://physicaltherapyatlas.com/stats/
+67,Boca Raton,FL,Florida,59,https://physicaltherapyatlas.com/florida/boca-raton/,https://physicaltherapyatlas.com/stats/
+68,Boulder,CO,Colorado,59,https://physicaltherapyatlas.com/colorado/boulder/,https://physicaltherapyatlas.com/stats/
+69,Chandler,AZ,Arizona,59,https://physicaltherapyatlas.com/arizona/chandler/,https://physicaltherapyatlas.com/stats/
+70,Fort Lauderdale,FL,Florida,59,https://physicaltherapyatlas.com/florida/fort-lauderdale/,https://physicaltherapyatlas.com/stats/
+71,Naperville,IL,Illinois,59,https://physicaltherapyatlas.com/illinois/naperville/,https://physicaltherapyatlas.com/stats/
+72,Hialeah,FL,Florida,58,https://physicaltherapyatlas.com/florida/hialeah/,https://physicaltherapyatlas.com/stats/
+73,Kansas City,MO,Missouri,58,https://physicaltherapyatlas.com/missouri/kansas-city/,https://physicaltherapyatlas.com/stats/
+74,Fresno,CA,California,57,https://physicaltherapyatlas.com/california/fresno/,https://physicaltherapyatlas.com/stats/
+75,Reno,NV,Nevada,57,https://physicaltherapyatlas.com/nevada/reno/,https://physicaltherapyatlas.com/stats/
+76,St Louis,MO,Missouri,57,https://physicaltherapyatlas.com/missouri/st-louis/,https://physicaltherapyatlas.com/stats/
+77,Virginia Beach,VA,Virginia,57,https://physicaltherapyatlas.com/virginia/virginia-beach/,https://physicaltherapyatlas.com/stats/
+78,Alexandria,VA,Virginia,56,https://physicaltherapyatlas.com/virginia/alexandria/,https://physicaltherapyatlas.com/stats/
+79,Cary,NC,North Carolina,56,https://physicaltherapyatlas.com/north-carolina/cary/,https://physicaltherapyatlas.com/stats/
+80,New Orleans,LA,Louisiana,55,https://physicaltherapyatlas.com/louisiana/new-orleans/,https://physicaltherapyatlas.com/stats/
+81,Sacramento,CA,California,55,https://physicaltherapyatlas.com/california/sacramento/,https://physicaltherapyatlas.com/stats/
+82,Wilmington,DE,Delaware,54,https://physicaltherapyatlas.com/delaware/wilmington/,https://physicaltherapyatlas.com/stats/
+83,Birmingham,AL,Alabama,53,https://physicaltherapyatlas.com/alabama/birmingham/,https://physicaltherapyatlas.com/stats/
+84,Columbia,SC,South Carolina,53,https://physicaltherapyatlas.com/south-carolina/columbia/,https://physicaltherapyatlas.com/stats/
+85,Fort Collins,CO,Colorado,53,https://physicaltherapyatlas.com/colorado/fort-collins/,https://physicaltherapyatlas.com/stats/
+86,Minneapolis,MN,Minnesota,52,https://physicaltherapyatlas.com/minnesota/minneapolis/,https://physicaltherapyatlas.com/stats/
+87,Wilmington,NC,North Carolina,51,https://physicaltherapyatlas.com/north-carolina/wilmington/,https://physicaltherapyatlas.com/stats/
+88,Pasadena,CA,California,50,https://physicaltherapyatlas.com/california/pasadena/,https://physicaltherapyatlas.com/stats/
+89,Eugene,OR,Oregon,49,https://physicaltherapyatlas.com/oregon/eugene/,https://physicaltherapyatlas.com/stats/
+90,Gilbert,AZ,Arizona,49,https://physicaltherapyatlas.com/arizona/gilbert/,https://physicaltherapyatlas.com/stats/
+91,Naples,FL,Florida,49,https://physicaltherapyatlas.com/florida/naples/,https://physicaltherapyatlas.com/stats/
+92,Santa Monica,CA,California,49,https://physicaltherapyatlas.com/california/santa-monica/,https://physicaltherapyatlas.com/stats/
+93,Fort Wayne,IN,Indiana,48,https://physicaltherapyatlas.com/indiana/fort-wayne/,https://physicaltherapyatlas.com/stats/
+94,Staten Island,NY,New York,48,https://physicaltherapyatlas.com/new-york/staten-island/,https://physicaltherapyatlas.com/stats/
+95,Charleston,SC,South Carolina,47,https://physicaltherapyatlas.com/south-carolina/charleston/,https://physicaltherapyatlas.com/stats/
+96,Richmond,VA,Virginia,47,https://physicaltherapyatlas.com/virginia/richmond/,https://physicaltherapyatlas.com/stats/
+97,Salt Lake City,UT,Utah,47,https://physicaltherapyatlas.com/utah/salt-lake-city/,https://physicaltherapyatlas.com/stats/
+98,Franklin,TN,Tennessee,46,https://physicaltherapyatlas.com/tennessee/franklin/,https://physicaltherapyatlas.com/stats/
+99,Missoula,MT,Montana,46,https://physicaltherapyatlas.com/montana/missoula/,https://physicaltherapyatlas.com/stats/
+100,Newport Beach,CA,California,46,https://physicaltherapyatlas.com/california/newport-beach/,https://physicaltherapyatlas.com/stats/
+101,Arlington,TX,Texas,45,https://physicaltherapyatlas.com/texas/arlington/,https://physicaltherapyatlas.com/stats/
+102,Fairfax,VA,Virginia,45,https://physicaltherapyatlas.com/virginia/fairfax/,https://physicaltherapyatlas.com/stats/
+103,Frisco,TX,Texas,45,https://physicaltherapyatlas.com/texas/frisco/,https://physicaltherapyatlas.com/stats/
+104,Long Beach,CA,California,45,https://physicaltherapyatlas.com/california/long-beach/,https://physicaltherapyatlas.com/stats/
+105,Milwaukee,WI,Wisconsin,45,https://physicaltherapyatlas.com/wisconsin/milwaukee/,https://physicaltherapyatlas.com/stats/
+106,St Petersburg,FL,Florida,45,https://physicaltherapyatlas.com/florida/st-petersburg/,https://physicaltherapyatlas.com/stats/
+107,Bellevue,WA,Washington,44,https://physicaltherapyatlas.com/washington/bellevue/,https://physicaltherapyatlas.com/stats/
+108,Littleton,CO,Colorado,44,https://physicaltherapyatlas.com/colorado/littleton/,https://physicaltherapyatlas.com/stats/
+109,Tempe,AZ,Arizona,44,https://physicaltherapyatlas.com/arizona/tempe/,https://physicaltherapyatlas.com/stats/
+110,Vancouver,WA,Washington,44,https://physicaltherapyatlas.com/washington/vancouver/,https://physicaltherapyatlas.com/stats/
+111,Columbia,MD,Maryland,43,https://physicaltherapyatlas.com/maryland/columbia/,https://physicaltherapyatlas.com/stats/
+112,Fort Myers,FL,Florida,43,https://physicaltherapyatlas.com/florida/fort-myers/,https://physicaltherapyatlas.com/stats/
+113,Rockville,MD,Maryland,43,https://physicaltherapyatlas.com/maryland/rockville/,https://physicaltherapyatlas.com/stats/
+114,Durham,NC,North Carolina,42,https://physicaltherapyatlas.com/north-carolina/durham/,https://physicaltherapyatlas.com/stats/
+115,McKinney,TX,Texas,42,https://physicaltherapyatlas.com/texas/mckinney/,https://physicaltherapyatlas.com/stats/
+116,Bakersfield,CA,California,41,https://physicaltherapyatlas.com/california/bakersfield/,https://physicaltherapyatlas.com/stats/
+117,Huntington Beach,CA,California,41,https://physicaltherapyatlas.com/california/huntington-beach/,https://physicaltherapyatlas.com/stats/
+118,Huntsville,AL,Alabama,41,https://physicaltherapyatlas.com/alabama/huntsville/,https://physicaltherapyatlas.com/stats/
+119,Jersey City,NJ,New Jersey,41,https://physicaltherapyatlas.com/new-jersey/jersey-city/,https://physicaltherapyatlas.com/stats/
+120,Lafayette,LA,Louisiana,41,https://physicaltherapyatlas.com/louisiana/lafayette/,https://physicaltherapyatlas.com/stats/
+121,Little Rock,AR,Arkansas,41,https://physicaltherapyatlas.com/arkansas/little-rock/,https://physicaltherapyatlas.com/stats/
+122,Meridian,ID,Idaho,41,https://physicaltherapyatlas.com/idaho/meridian/,https://physicaltherapyatlas.com/stats/
+123,Troy,MI,Michigan,41,https://physicaltherapyatlas.com/michigan/troy/,https://physicaltherapyatlas.com/stats/
+124,Bozeman,MT,Montana,40,https://physicaltherapyatlas.com/montana/bozeman/,https://physicaltherapyatlas.com/stats/
+125,Glendale,AZ,Arizona,40,https://physicaltherapyatlas.com/arizona/glendale/,https://physicaltherapyatlas.com/stats/
+126,Roswell,GA,Georgia,40,https://physicaltherapyatlas.com/georgia/roswell/,https://physicaltherapyatlas.com/stats/
+127,Silver Spring,MD,Maryland,40,https://physicaltherapyatlas.com/maryland/silver-spring/,https://physicaltherapyatlas.com/stats/
+128,St Augustine,FL,Florida,40,https://physicaltherapyatlas.com/florida/st-augustine/,https://physicaltherapyatlas.com/stats/
+129,West Palm Beach,FL,Florida,40,https://physicaltherapyatlas.com/florida/west-palm-beach/,https://physicaltherapyatlas.com/stats/
+130,Buffalo,NY,New York,39,https://physicaltherapyatlas.com/new-york/buffalo/,https://physicaltherapyatlas.com/stats/
+131,Glendale,CA,California,39,https://physicaltherapyatlas.com/california/glendale/,https://physicaltherapyatlas.com/stats/
+132,Lakewood,CO,Colorado,39,https://physicaltherapyatlas.com/colorado/lakewood/,https://physicaltherapyatlas.com/stats/
+133,Bellingham,WA,Washington,38,https://physicaltherapyatlas.com/washington/bellingham/,https://physicaltherapyatlas.com/stats/
+134,Frederick,MD,Maryland,38,https://physicaltherapyatlas.com/maryland/frederick/,https://physicaltherapyatlas.com/stats/
+135,Greensboro,NC,North Carolina,38,https://physicaltherapyatlas.com/north-carolina/greensboro/,https://physicaltherapyatlas.com/stats/
+136,McAllen,TX,Texas,38,https://physicaltherapyatlas.com/texas/mcallen/,https://physicaltherapyatlas.com/stats/
+137,Rochester,NY,New York,38,https://physicaltherapyatlas.com/new-york/rochester/,https://physicaltherapyatlas.com/stats/
+138,Tacoma,WA,Washington,38,https://physicaltherapyatlas.com/washington/tacoma/,https://physicaltherapyatlas.com/stats/
+139,Bradenton,FL,Florida,37,https://physicaltherapyatlas.com/florida/bradenton/,https://physicaltherapyatlas.com/stats/
+140,Livonia,MI,Michigan,37,https://physicaltherapyatlas.com/michigan/livonia/,https://physicaltherapyatlas.com/stats/
+141,Mobile,AL,Alabama,37,https://physicaltherapyatlas.com/alabama/mobile/,https://physicaltherapyatlas.com/stats/
+142,Mt Pleasant,SC,South Carolina,37,https://physicaltherapyatlas.com/south-carolina/mt-pleasant/,https://physicaltherapyatlas.com/stats/
+143,Aurora,CO,Colorado,36,https://physicaltherapyatlas.com/colorado/aurora/,https://physicaltherapyatlas.com/stats/
+144,Carlsbad,CA,California,36,https://physicaltherapyatlas.com/california/carlsbad/,https://physicaltherapyatlas.com/stats/
+145,Coral Gables,FL,Florida,36,https://physicaltherapyatlas.com/florida/coral-gables/,https://physicaltherapyatlas.com/stats/
+146,Corpus Christi,TX,Texas,36,https://physicaltherapyatlas.com/texas/corpus-christi/,https://physicaltherapyatlas.com/stats/
+147,Katy,TX,Texas,36,https://physicaltherapyatlas.com/texas/katy/,https://physicaltherapyatlas.com/stats/
+148,Oakland,CA,California,36,https://physicaltherapyatlas.com/california/oakland/,https://physicaltherapyatlas.com/stats/
+149,Shreveport,LA,Louisiana,36,https://physicaltherapyatlas.com/louisiana/shreveport/,https://physicaltherapyatlas.com/stats/
+150,Warren,MI,Michigan,36,https://physicaltherapyatlas.com/michigan/warren/,https://physicaltherapyatlas.com/stats/
+151,Alpharetta,GA,Georgia,35,https://physicaltherapyatlas.com/georgia/alpharetta/,https://physicaltherapyatlas.com/stats/
+152,Dearborn,MI,Michigan,35,https://physicaltherapyatlas.com/michigan/dearborn/,https://physicaltherapyatlas.com/stats/
+153,Detroit,MI,Michigan,35,https://physicaltherapyatlas.com/michigan/detroit/,https://physicaltherapyatlas.com/stats/
+154,Edmond,OK,Oklahoma,35,https://physicaltherapyatlas.com/oklahoma/edmond/,https://physicaltherapyatlas.com/stats/
+155,Torrance,CA,California,35,https://physicaltherapyatlas.com/california/torrance/,https://physicaltherapyatlas.com/stats/
+156,Annapolis,MD,Maryland,34,https://physicaltherapyatlas.com/maryland/annapolis/,https://physicaltherapyatlas.com/stats/
+157,Carmel,IN,Indiana,34,https://physicaltherapyatlas.com/indiana/carmel/,https://physicaltherapyatlas.com/stats/
+158,Madison,WI,Wisconsin,34,https://physicaltherapyatlas.com/wisconsin/madison/,https://physicaltherapyatlas.com/stats/
+159,Pensacola,FL,Florida,34,https://physicaltherapyatlas.com/florida/pensacola/,https://physicaltherapyatlas.com/stats/
+160,Saint Louis,MO,Missouri,34,https://physicaltherapyatlas.com/missouri/saint-louis/,https://physicaltherapyatlas.com/stats/
+161,Sioux Falls,SD,South Dakota,34,https://physicaltherapyatlas.com/south-dakota/sioux-falls/,https://physicaltherapyatlas.com/stats/
+162,Ann Arbor,MI,Michigan,33,https://physicaltherapyatlas.com/michigan/ann-arbor/,https://physicaltherapyatlas.com/stats/
+163,Clearwater,FL,Florida,33,https://physicaltherapyatlas.com/florida/clearwater/,https://physicaltherapyatlas.com/stats/
+164,Clifton,NJ,New Jersey,33,https://physicaltherapyatlas.com/new-jersey/clifton/,https://physicaltherapyatlas.com/stats/
+165,Edison,NJ,New Jersey,33,https://physicaltherapyatlas.com/new-jersey/edison/,https://physicaltherapyatlas.com/stats/
+166,Fredericksburg,VA,Virginia,33,https://physicaltherapyatlas.com/virginia/fredericksburg/,https://physicaltherapyatlas.com/stats/
+167,Hempstead,NY,New York,33,https://physicaltherapyatlas.com/new-york/hempstead/,https://physicaltherapyatlas.com/stats/
+168,Melbourne,FL,Florida,33,https://physicaltherapyatlas.com/florida/melbourne/,https://physicaltherapyatlas.com/stats/
+169,Norfolk,VA,Virginia,33,https://physicaltherapyatlas.com/virginia/norfolk/,https://physicaltherapyatlas.com/stats/
+170,Sterling Heights,MI,Michigan,33,https://physicaltherapyatlas.com/michigan/sterling-heights/,https://physicaltherapyatlas.com/stats/
+171,Sugar Land,TX,Texas,33,https://physicaltherapyatlas.com/texas/sugar-land/,https://physicaltherapyatlas.com/stats/
+172,Dayton,OH,Ohio,32,https://physicaltherapyatlas.com/ohio/dayton/,https://physicaltherapyatlas.com/stats/
+173,Gainesville,FL,Florida,32,https://physicaltherapyatlas.com/florida/gainesville/,https://physicaltherapyatlas.com/stats/
+174,Laguna Hills,CA,California,32,https://physicaltherapyatlas.com/california/laguna-hills/,https://physicaltherapyatlas.com/stats/
+175,Lubbock,TX,Texas,32,https://physicaltherapyatlas.com/texas/lubbock/,https://physicaltherapyatlas.com/stats/
+176,Metairie,LA,Louisiana,32,https://physicaltherapyatlas.com/louisiana/metairie/,https://physicaltherapyatlas.com/stats/
+177,Santa Fe,NM,New Mexico,32,https://physicaltherapyatlas.com/new-mexico/santa-fe/,https://physicaltherapyatlas.com/stats/
+178,Arlington,VA,Virginia,31,https://physicaltherapyatlas.com/virginia/arlington/,https://physicaltherapyatlas.com/stats/
+179,Beaverton,OR,Oregon,31,https://physicaltherapyatlas.com/oregon/beaverton/,https://physicaltherapyatlas.com/stats/
+180,Bethesda,MD,Maryland,31,https://physicaltherapyatlas.com/maryland/bethesda/,https://physicaltherapyatlas.com/stats/
+181,Centennial,CO,Colorado,31,https://physicaltherapyatlas.com/colorado/centennial/,https://physicaltherapyatlas.com/stats/
+182,Flushing,NY,New York,31,https://physicaltherapyatlas.com/new-york/flushing/,https://physicaltherapyatlas.com/stats/
+183,Lansing,MI,Michigan,31,https://physicaltherapyatlas.com/michigan/lansing/,https://physicaltherapyatlas.com/stats/
+184,Peoria,AZ,Arizona,31,https://physicaltherapyatlas.com/arizona/peoria/,https://physicaltherapyatlas.com/stats/
+185,Burbank,CA,California,30,https://physicaltherapyatlas.com/california/burbank/,https://physicaltherapyatlas.com/stats/
+186,Chula Vista,CA,California,30,https://physicaltherapyatlas.com/california/chula-vista/,https://physicaltherapyatlas.com/stats/
+187,Costa Mesa,CA,California,30,https://physicaltherapyatlas.com/california/costa-mesa/,https://physicaltherapyatlas.com/stats/
+188,Cumming,GA,Georgia,30,https://physicaltherapyatlas.com/georgia/cumming/,https://physicaltherapyatlas.com/stats/
+189,Jupiter,FL,Florida,30,https://physicaltherapyatlas.com/florida/jupiter/,https://physicaltherapyatlas.com/stats/
+190,Kissimmee,FL,Florida,30,https://physicaltherapyatlas.com/florida/kissimmee/,https://physicaltherapyatlas.com/stats/
+191,Newark,DE,Delaware,30,https://physicaltherapyatlas.com/delaware/newark/,https://physicaltherapyatlas.com/stats/
+192,Ocala,FL,Florida,30,https://physicaltherapyatlas.com/florida/ocala/,https://physicaltherapyatlas.com/stats/
+193,Roanoke,VA,Virginia,30,https://physicaltherapyatlas.com/virginia/roanoke/,https://physicaltherapyatlas.com/stats/
+194,Toledo,OH,Ohio,30,https://physicaltherapyatlas.com/ohio/toledo/,https://physicaltherapyatlas.com/stats/
+195,Towson,MD,Maryland,30,https://physicaltherapyatlas.com/maryland/towson/,https://physicaltherapyatlas.com/stats/
+196,Winston-Salem,NC,North Carolina,30,https://physicaltherapyatlas.com/north-carolina/winston-salem/,https://physicaltherapyatlas.com/stats/
+197,Anaheim,CA,California,29,https://physicaltherapyatlas.com/california/anaheim/,https://physicaltherapyatlas.com/stats/
+198,Cherry Hill,NJ,New Jersey,29,https://physicaltherapyatlas.com/new-jersey/cherry-hill/,https://physicaltherapyatlas.com/stats/
+199,Decatur,GA,Georgia,29,https://physicaltherapyatlas.com/georgia/decatur/,https://physicaltherapyatlas.com/stats/
+200,Hoover,AL,Alabama,29,https://physicaltherapyatlas.com/alabama/hoover/,https://physicaltherapyatlas.com/stats/
+201,Longmont,CO,Colorado,29,https://physicaltherapyatlas.com/colorado/longmont/,https://physicaltherapyatlas.com/stats/
+202,Montgomery,AL,Alabama,29,https://physicaltherapyatlas.com/alabama/montgomery/,https://physicaltherapyatlas.com/stats/
+203,Roseville,CA,California,29,https://physicaltherapyatlas.com/california/roseville/,https://physicaltherapyatlas.com/stats/
+204,Traverse City,MI,Michigan,29,https://physicaltherapyatlas.com/michigan/traverse-city/,https://physicaltherapyatlas.com/stats/
+205,Wayne,NJ,New Jersey,29,https://physicaltherapyatlas.com/new-jersey/wayne/,https://physicaltherapyatlas.com/stats/
+206,Chesapeake,VA,Virginia,28,https://physicaltherapyatlas.com/virginia/chesapeake/,https://physicaltherapyatlas.com/stats/
+207,Delray Beach,FL,Florida,28,https://physicaltherapyatlas.com/florida/delray-beach/,https://physicaltherapyatlas.com/stats/
+208,Falls Church,VA,Virginia,28,https://physicaltherapyatlas.com/virginia/falls-church/,https://physicaltherapyatlas.com/stats/
+209,Lawrenceville,GA,Georgia,28,https://physicaltherapyatlas.com/georgia/lawrenceville/,https://physicaltherapyatlas.com/stats/
+210,Santa Barbara,CA,California,28,https://physicaltherapyatlas.com/california/santa-barbara/,https://physicaltherapyatlas.com/stats/
+211,Spring,TX,Texas,28,https://physicaltherapyatlas.com/texas/spring/,https://physicaltherapyatlas.com/stats/
+212,Toms River,NJ,New Jersey,28,https://physicaltherapyatlas.com/new-jersey/toms-river/,https://physicaltherapyatlas.com/stats/
+213,Huntington,NY,New York,27,https://physicaltherapyatlas.com/new-york/huntington/,https://physicaltherapyatlas.com/stats/
+214,Joliet,IL,Illinois,27,https://physicaltherapyatlas.com/illinois/joliet/,https://physicaltherapyatlas.com/stats/
+215,Lake Charles,LA,Louisiana,27,https://physicaltherapyatlas.com/louisiana/lake-charles/,https://physicaltherapyatlas.com/stats/
+216,Lancaster,PA,Pennsylvania,27,https://physicaltherapyatlas.com/pennsylvania/lancaster/,https://physicaltherapyatlas.com/stats/
+217,Midlothian,VA,Virginia,27,https://physicaltherapyatlas.com/virginia/midlothian/,https://physicaltherapyatlas.com/stats/
+218,Novi,MI,Michigan,27,https://physicaltherapyatlas.com/michigan/novi/,https://physicaltherapyatlas.com/stats/
+219,Rochester Hills,MI,Michigan,27,https://physicaltherapyatlas.com/michigan/rochester-hills/,https://physicaltherapyatlas.com/stats/
+220,Santa Rosa,CA,California,27,https://physicaltherapyatlas.com/california/santa-rosa/,https://physicaltherapyatlas.com/stats/
+221,Thousand Oaks,CA,California,27,https://physicaltherapyatlas.com/california/thousand-oaks/,https://physicaltherapyatlas.com/stats/
+222,Charlottesville,VA,Virginia,26,https://physicaltherapyatlas.com/virginia/charlottesville/,https://physicaltherapyatlas.com/stats/
+223,Erie,PA,Pennsylvania,26,https://physicaltherapyatlas.com/pennsylvania/erie/,https://physicaltherapyatlas.com/stats/
+224,Fayetteville,NC,North Carolina,26,https://physicaltherapyatlas.com/north-carolina/fayetteville/,https://physicaltherapyatlas.com/stats/
+225,Gaithersburg,MD,Maryland,26,https://physicaltherapyatlas.com/maryland/gaithersburg/,https://physicaltherapyatlas.com/stats/
+226,Puyallup,WA,Washington,26,https://physicaltherapyatlas.com/washington/puyallup/,https://physicaltherapyatlas.com/stats/
+227,Riverside,CA,California,26,https://physicaltherapyatlas.com/california/riverside/,https://physicaltherapyatlas.com/stats/
+228,Spartanburg,SC,South Carolina,26,https://physicaltherapyatlas.com/south-carolina/spartanburg/,https://physicaltherapyatlas.com/stats/
+229,Springfield,MO,Missouri,26,https://physicaltherapyatlas.com/missouri/springfield/,https://physicaltherapyatlas.com/stats/
+230,Summerville,SC,South Carolina,26,https://physicaltherapyatlas.com/south-carolina/summerville/,https://physicaltherapyatlas.com/stats/
+231,Bethlehem,PA,Pennsylvania,25,https://physicaltherapyatlas.com/pennsylvania/bethlehem/,https://physicaltherapyatlas.com/stats/
+232,Boynton Beach,FL,Florida,25,https://physicaltherapyatlas.com/florida/boynton-beach/,https://physicaltherapyatlas.com/stats/
+233,Brookhaven,NY,New York,25,https://physicaltherapyatlas.com/new-york/brookhaven/,https://physicaltherapyatlas.com/stats/
+234,Cambridge,MA,Massachusetts,25,https://physicaltherapyatlas.com/massachusetts/cambridge/,https://physicaltherapyatlas.com/stats/
+235,Doral,FL,Florida,25,https://physicaltherapyatlas.com/florida/doral/,https://physicaltherapyatlas.com/stats/
+236,Evanston,IL,Illinois,25,https://physicaltherapyatlas.com/illinois/evanston/,https://physicaltherapyatlas.com/stats/
+237,Freehold,NJ,New Jersey,25,https://physicaltherapyatlas.com/new-jersey/freehold/,https://physicaltherapyatlas.com/stats/
+238,Golden,CO,Colorado,25,https://physicaltherapyatlas.com/colorado/golden/,https://physicaltherapyatlas.com/stats/
+239,Holland,MI,Michigan,25,https://physicaltherapyatlas.com/michigan/holland/,https://physicaltherapyatlas.com/stats/
+240,Idaho Falls,ID,Idaho,25,https://physicaltherapyatlas.com/idaho/idaho-falls/,https://physicaltherapyatlas.com/stats/
+241,Lexington,SC,South Carolina,25,https://physicaltherapyatlas.com/south-carolina/lexington/,https://physicaltherapyatlas.com/stats/
+242,Modesto,CA,California,25,https://physicaltherapyatlas.com/california/modesto/,https://physicaltherapyatlas.com/stats/
+243,New Braunfels,TX,Texas,25,https://physicaltherapyatlas.com/texas/new-braunfels/,https://physicaltherapyatlas.com/stats/
+244,Salem,OR,Oregon,25,https://physicaltherapyatlas.com/oregon/salem/,https://physicaltherapyatlas.com/stats/
+245,Spokane Valley,WA,Washington,25,https://physicaltherapyatlas.com/washington/spokane-valley/,https://physicaltherapyatlas.com/stats/
+246,Stamford,CT,Connecticut,25,https://physicaltherapyatlas.com/connecticut/stamford/,https://physicaltherapyatlas.com/stats/
+247,Woodbridge,VA,Virginia,25,https://physicaltherapyatlas.com/virginia/woodbridge/,https://physicaltherapyatlas.com/stats/
+248,Augusta,GA,Georgia,24,https://physicaltherapyatlas.com/georgia/augusta/,https://physicaltherapyatlas.com/stats/
+249,Aurora,IL,Illinois,24,https://physicaltherapyatlas.com/illinois/aurora/,https://physicaltherapyatlas.com/stats/
+250,Cleveland,OH,Ohio,24,https://physicaltherapyatlas.com/ohio/cleveland/,https://physicaltherapyatlas.com/stats/

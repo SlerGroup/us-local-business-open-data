@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,574,https://burgerjointatlas.com/texas/houston/,https://burgerjointatlas.com/stats/
+2,New York,NY,New York,522,https://burgerjointatlas.com/new-york/new-york/,https://burgerjointatlas.com/stats/
+3,Los Angeles,CA,California,463,https://burgerjointatlas.com/california/los-angeles/,https://burgerjointatlas.com/stats/
+4,Chicago,IL,Illinois,416,https://burgerjointatlas.com/illinois/chicago/,https://burgerjointatlas.com/stats/
+5,San Antonio,TX,Texas,379,https://burgerjointatlas.com/texas/san-antonio/,https://burgerjointatlas.com/stats/
+6,Las Vegas,NV,Nevada,291,https://burgerjointatlas.com/nevada/las-vegas/,https://burgerjointatlas.com/stats/
+7,Dallas,TX,Texas,250,https://burgerjointatlas.com/texas/dallas/,https://burgerjointatlas.com/stats/
+8,Phoenix,AZ,Arizona,249,https://burgerjointatlas.com/arizona/phoenix/,https://burgerjointatlas.com/stats/
+9,Austin,TX,Texas,244,https://burgerjointatlas.com/texas/austin/,https://burgerjointatlas.com/stats/
+10,Brooklyn,NY,New York,216,https://burgerjointatlas.com/new-york/brooklyn/,https://burgerjointatlas.com/stats/
+11,Miami,FL,Florida,213,https://burgerjointatlas.com/florida/miami/,https://burgerjointatlas.com/stats/
+12,San Diego,CA,California,180,https://burgerjointatlas.com/california/san-diego/,https://burgerjointatlas.com/stats/
+13,Orlando,FL,Florida,178,https://burgerjointatlas.com/florida/orlando/,https://burgerjointatlas.com/stats/
+14,Albuquerque,NM,New Mexico,172,https://burgerjointatlas.com/new-mexico/albuquerque/,https://burgerjointatlas.com/stats/
+15,Fort Worth,TX,Texas,170,https://burgerjointatlas.com/texas/fort-worth/,https://burgerjointatlas.com/stats/
+16,Atlanta,GA,Georgia,168,https://burgerjointatlas.com/georgia/atlanta/,https://burgerjointatlas.com/stats/
+17,Tucson,AZ,Arizona,166,https://burgerjointatlas.com/arizona/tucson/,https://burgerjointatlas.com/stats/
+18,El Paso,TX,Texas,162,https://burgerjointatlas.com/texas/el-paso/,https://burgerjointatlas.com/stats/
+19,Oklahoma City,OK,Oklahoma,161,https://burgerjointatlas.com/oklahoma/oklahoma-city/,https://burgerjointatlas.com/stats/
+20,San Francisco,CA,California,147,https://burgerjointatlas.com/california/san-francisco/,https://burgerjointatlas.com/stats/
+21,Denver,CO,Colorado,145,https://burgerjointatlas.com/colorado/denver/,https://burgerjointatlas.com/stats/
+22,Seattle,WA,Washington,142,https://burgerjointatlas.com/washington/seattle/,https://burgerjointatlas.com/stats/
+23,Portland,OR,Oregon,134,https://burgerjointatlas.com/oregon/portland/,https://burgerjointatlas.com/stats/
+24,Tulsa,OK,Oklahoma,131,https://burgerjointatlas.com/oklahoma/tulsa/,https://burgerjointatlas.com/stats/
+25,Nashville,TN,Tennessee,126,https://burgerjointatlas.com/tennessee/nashville/,https://burgerjointatlas.com/stats/
+26,Philadelphia,PA,Pennsylvania,124,https://burgerjointatlas.com/pennsylvania/philadelphia/,https://burgerjointatlas.com/stats/
+27,Indianapolis,IN,Indiana,123,https://burgerjointatlas.com/indiana/indianapolis/,https://burgerjointatlas.com/stats/
+28,Tampa,FL,Florida,120,https://burgerjointatlas.com/florida/tampa/,https://burgerjointatlas.com/stats/
+29,Charlotte,NC,North Carolina,118,https://burgerjointatlas.com/north-carolina/charlotte/,https://burgerjointatlas.com/stats/
+30,Columbus,OH,Ohio,118,https://burgerjointatlas.com/ohio/columbus/,https://burgerjointatlas.com/stats/
+31,Jacksonville,FL,Florida,118,https://burgerjointatlas.com/florida/jacksonville/,https://burgerjointatlas.com/stats/
+32,Sacramento,CA,California,113,https://burgerjointatlas.com/california/sacramento/,https://burgerjointatlas.com/stats/
+33,Memphis,TN,Tennessee,110,https://burgerjointatlas.com/tennessee/memphis/,https://burgerjointatlas.com/stats/
+34,San Jose,CA,California,104,https://burgerjointatlas.com/california/san-jose/,https://burgerjointatlas.com/stats/
+35,Colorado Springs,CO,Colorado,99,https://burgerjointatlas.com/colorado/colorado-springs/,https://burgerjointatlas.com/stats/
+36,Louisville,KY,Kentucky,94,https://burgerjointatlas.com/kentucky/louisville/,https://burgerjointatlas.com/stats/
+37,Detroit,MI,Michigan,90,https://burgerjointatlas.com/michigan/detroit/,https://burgerjointatlas.com/stats/
+38,Wichita,KS,Kansas,90,https://burgerjointatlas.com/kansas/wichita/,https://burgerjointatlas.com/stats/
+39,Kansas City,MO,Missouri,88,https://burgerjointatlas.com/missouri/kansas-city/,https://burgerjointatlas.com/stats/
+40,Bakersfield,CA,California,87,https://burgerjointatlas.com/california/bakersfield/,https://burgerjointatlas.com/stats/
+41,Raleigh,NC,North Carolina,86,https://burgerjointatlas.com/north-carolina/raleigh/,https://burgerjointatlas.com/stats/
+42,Birmingham,AL,Alabama,85,https://burgerjointatlas.com/alabama/birmingham/,https://burgerjointatlas.com/stats/
+43,Omaha,NE,Nebraska,84,https://burgerjointatlas.com/nebraska/omaha/,https://burgerjointatlas.com/stats/
+44,Washington,DC,District of Columbia,84,https://burgerjointatlas.com/district-of-columbia/washington/,https://burgerjointatlas.com/stats/
+45,Fresno,CA,California,83,https://burgerjointatlas.com/california/fresno/,https://burgerjointatlas.com/stats/
+46,Mesa,AZ,Arizona,81,https://burgerjointatlas.com/arizona/mesa/,https://burgerjointatlas.com/stats/
+47,Cincinnati,OH,Ohio,80,https://burgerjointatlas.com/ohio/cincinnati/,https://burgerjointatlas.com/stats/
+48,Arlington,TX,Texas,79,https://burgerjointatlas.com/texas/arlington/,https://burgerjointatlas.com/stats/
+49,Knoxville,TN,Tennessee,79,https://burgerjointatlas.com/tennessee/knoxville/,https://burgerjointatlas.com/stats/
+50,Baltimore,MD,Maryland,77,https://burgerjointatlas.com/maryland/baltimore/,https://burgerjointatlas.com/stats/
+51,Pittsburgh,PA,Pennsylvania,76,https://burgerjointatlas.com/pennsylvania/pittsburgh/,https://burgerjointatlas.com/stats/
+52,Baton Rouge,LA,Louisiana,74,https://burgerjointatlas.com/louisiana/baton-rouge/,https://burgerjointatlas.com/stats/
+53,Plano,TX,Texas,74,https://burgerjointatlas.com/texas/plano/,https://burgerjointatlas.com/stats/
+54,Bronx,NY,New York,73,https://burgerjointatlas.com/new-york/bronx/,https://burgerjointatlas.com/stats/
+55,Salt Lake City,UT,Utah,73,https://burgerjointatlas.com/utah/salt-lake-city/,https://burgerjointatlas.com/stats/
+56,Lubbock,TX,Texas,71,https://burgerjointatlas.com/texas/lubbock/,https://burgerjointatlas.com/stats/
+57,Rochester,NY,New York,69,https://burgerjointatlas.com/new-york/rochester/,https://burgerjointatlas.com/stats/
+58,New Orleans,LA,Louisiana,68,https://burgerjointatlas.com/louisiana/new-orleans/,https://burgerjointatlas.com/stats/
+59,Corpus Christi,TX,Texas,67,https://burgerjointatlas.com/texas/corpus-christi/,https://burgerjointatlas.com/stats/
+60,Katy,TX,Texas,66,https://burgerjointatlas.com/texas/katy/,https://burgerjointatlas.com/stats/
+61,Long Beach,CA,California,65,https://burgerjointatlas.com/california/long-beach/,https://burgerjointatlas.com/stats/
+62,Pensacola,FL,Florida,65,https://burgerjointatlas.com/florida/pensacola/,https://burgerjointatlas.com/stats/
+63,St Louis,MO,Missouri,64,https://burgerjointatlas.com/missouri/st-louis/,https://burgerjointatlas.com/stats/
+64,Greenville,SC,South Carolina,63,https://burgerjointatlas.com/south-carolina/greenville/,https://burgerjointatlas.com/stats/
+65,Milwaukee,WI,Wisconsin,63,https://burgerjointatlas.com/wisconsin/milwaukee/,https://burgerjointatlas.com/stats/
+66,Boston,MA,Massachusetts,62,https://burgerjointatlas.com/massachusetts/boston/,https://burgerjointatlas.com/stats/
+67,Richmond,VA,Virginia,59,https://burgerjointatlas.com/virginia/richmond/,https://burgerjointatlas.com/stats/
+68,Tallahassee,FL,Florida,59,https://burgerjointatlas.com/florida/tallahassee/,https://burgerjointatlas.com/stats/
+69,Honolulu,HI,Hawaii,58,https://burgerjointatlas.com/hawaii/honolulu/,https://burgerjointatlas.com/stats/
+70,Riverside,CA,California,58,https://burgerjointatlas.com/california/riverside/,https://burgerjointatlas.com/stats/
+71,Virginia Beach,VA,Virginia,58,https://burgerjointatlas.com/virginia/virginia-beach/,https://burgerjointatlas.com/stats/
+72,Laredo,TX,Texas,57,https://burgerjointatlas.com/texas/laredo/,https://burgerjointatlas.com/stats/
+73,Little Rock,AR,Arkansas,57,https://burgerjointatlas.com/arkansas/little-rock/,https://burgerjointatlas.com/stats/
+74,Santa Ana,CA,California,57,https://burgerjointatlas.com/california/santa-ana/,https://burgerjointatlas.com/stats/
+75,Tempe,AZ,Arizona,57,https://burgerjointatlas.com/arizona/tempe/,https://burgerjointatlas.com/stats/
+76,Amarillo,TX,Texas,56,https://burgerjointatlas.com/texas/amarillo/,https://burgerjointatlas.com/stats/
+77,Columbia,SC,South Carolina,56,https://burgerjointatlas.com/south-carolina/columbia/,https://burgerjointatlas.com/stats/
+78,Oakland,CA,California,56,https://burgerjointatlas.com/california/oakland/,https://burgerjointatlas.com/stats/
+79,Toledo,OH,Ohio,55,https://burgerjointatlas.com/ohio/toledo/,https://burgerjointatlas.com/stats/
+80,Aurora,CO,Colorado,54,https://burgerjointatlas.com/colorado/aurora/,https://burgerjointatlas.com/stats/
+81,Chattanooga,TN,Tennessee,54,https://burgerjointatlas.com/tennessee/chattanooga/,https://burgerjointatlas.com/stats/
+82,Cleveland,OH,Ohio,53,https://burgerjointatlas.com/ohio/cleveland/,https://burgerjointatlas.com/stats/
+83,Boise,ID,Idaho,51,https://burgerjointatlas.com/idaho/boise/,https://burgerjointatlas.com/stats/
+84,Scottsdale,AZ,Arizona,51,https://burgerjointatlas.com/arizona/scottsdale/,https://burgerjointatlas.com/stats/
+85,Tyler,TX,Texas,51,https://burgerjointatlas.com/texas/tyler/,https://burgerjointatlas.com/stats/
+86,Minneapolis,MN,Minnesota,50,https://burgerjointatlas.com/minnesota/minneapolis/,https://burgerjointatlas.com/stats/
+87,Vancouver,WA,Washington,50,https://burgerjointatlas.com/washington/vancouver/,https://burgerjointatlas.com/stats/
+88,Irving,TX,Texas,49,https://burgerjointatlas.com/texas/irving/,https://burgerjointatlas.com/stats/
+89,Reno,NV,Nevada,49,https://burgerjointatlas.com/nevada/reno/,https://burgerjointatlas.com/stats/
+90,Glendale,AZ,Arizona,47,https://burgerjointatlas.com/arizona/glendale/,https://burgerjointatlas.com/stats/
+91,Greensboro,NC,North Carolina,47,https://burgerjointatlas.com/north-carolina/greensboro/,https://burgerjointatlas.com/stats/
+92,Lexington,KY,Kentucky,47,https://burgerjointatlas.com/kentucky/lexington/,https://burgerjointatlas.com/stats/
+93,Spring,TX,Texas,47,https://burgerjointatlas.com/texas/spring/,https://burgerjointatlas.com/stats/
+94,Tacoma,WA,Washington,47,https://burgerjointatlas.com/washington/tacoma/,https://burgerjointatlas.com/stats/
+95,Fort Lauderdale,FL,Florida,46,https://burgerjointatlas.com/florida/fort-lauderdale/,https://burgerjointatlas.com/stats/
+96,Stockton,CA,California,46,https://burgerjointatlas.com/california/stockton/,https://burgerjointatlas.com/stats/
+97,Durham,NC,North Carolina,45,https://burgerjointatlas.com/north-carolina/durham/,https://burgerjointatlas.com/stats/
+98,Huntsville,AL,Alabama,45,https://burgerjointatlas.com/alabama/huntsville/,https://burgerjointatlas.com/stats/
+99,Waco,TX,Texas,45,https://burgerjointatlas.com/texas/waco/,https://burgerjointatlas.com/stats/
+100,Fayetteville,NC,North Carolina,44,https://burgerjointatlas.com/north-carolina/fayetteville/,https://burgerjointatlas.com/stats/
+101,Frisco,TX,Texas,44,https://burgerjointatlas.com/texas/frisco/,https://burgerjointatlas.com/stats/
+102,Lincoln,NE,Nebraska,44,https://burgerjointatlas.com/nebraska/lincoln/,https://burgerjointatlas.com/stats/
+103,Springfield,MO,Missouri,44,https://burgerjointatlas.com/missouri/springfield/,https://burgerjointatlas.com/stats/
+104,Abilene,TX,Texas,43,https://burgerjointatlas.com/texas/abilene/,https://burgerjointatlas.com/stats/
+105,Marietta,GA,Georgia,43,https://burgerjointatlas.com/georgia/marietta/,https://burgerjointatlas.com/stats/
+106,McKinney,TX,Texas,43,https://burgerjointatlas.com/texas/mckinney/,https://burgerjointatlas.com/stats/
+107,Shreveport,LA,Louisiana,43,https://burgerjointatlas.com/louisiana/shreveport/,https://burgerjointatlas.com/stats/
+108,Anchorage,AK,Alaska,42,https://burgerjointatlas.com/alaska/anchorage/,https://burgerjointatlas.com/stats/
+109,Buffalo,NY,New York,42,https://burgerjointatlas.com/new-york/buffalo/,https://burgerjointatlas.com/stats/
+110,Garland,TX,Texas,42,https://burgerjointatlas.com/texas/garland/,https://burgerjointatlas.com/stats/
+111,Mobile,AL,Alabama,42,https://burgerjointatlas.com/alabama/mobile/,https://burgerjointatlas.com/stats/
+112,Fort Wayne,IN,Indiana,41,https://burgerjointatlas.com/indiana/fort-wayne/,https://burgerjointatlas.com/stats/
+113,Kissimmee,FL,Florida,41,https://burgerjointatlas.com/florida/kissimmee/,https://burgerjointatlas.com/stats/
+114,Myrtle Beach,SC,South Carolina,41,https://burgerjointatlas.com/south-carolina/myrtle-beach/,https://burgerjointatlas.com/stats/
+115,San Bernardino,CA,California,41,https://burgerjointatlas.com/california/san-bernardino/,https://burgerjointatlas.com/stats/
+116,Chandler,AZ,Arizona,40,https://burgerjointatlas.com/arizona/chandler/,https://burgerjointatlas.com/stats/
+117,Dayton,OH,Ohio,40,https://burgerjointatlas.com/ohio/dayton/,https://burgerjointatlas.com/stats/
+118,Fort Myers,FL,Florida,40,https://burgerjointatlas.com/florida/fort-myers/,https://burgerjointatlas.com/stats/
+119,McAllen,TX,Texas,40,https://burgerjointatlas.com/texas/mcallen/,https://burgerjointatlas.com/stats/
+120,Montgomery,AL,Alabama,40,https://burgerjointatlas.com/alabama/montgomery/,https://burgerjointatlas.com/stats/
+121,Norfolk,VA,Virginia,40,https://burgerjointatlas.com/virginia/norfolk/,https://burgerjointatlas.com/stats/
+122,Odessa,TX,Texas,40,https://burgerjointatlas.com/texas/odessa/,https://burgerjointatlas.com/stats/
+123,Overland Park,KS,Kansas,40,https://burgerjointatlas.com/kansas/overland-park/,https://burgerjointatlas.com/stats/
+124,Winston-Salem,NC,North Carolina,40,https://burgerjointatlas.com/north-carolina/winston-salem/,https://burgerjointatlas.com/stats/
+125,Brownsville,TX,Texas,39,https://burgerjointatlas.com/texas/brownsville/,https://burgerjointatlas.com/stats/
+126,Grand Rapids,MI,Michigan,39,https://burgerjointatlas.com/michigan/grand-rapids/,https://burgerjointatlas.com/stats/
+127,Henderson,NV,Nevada,39,https://burgerjointatlas.com/nevada/henderson/,https://burgerjointatlas.com/stats/
+128,Lafayette,LA,Louisiana,39,https://burgerjointatlas.com/louisiana/lafayette/,https://burgerjointatlas.com/stats/
+129,Modesto,CA,California,39,https://burgerjointatlas.com/california/modesto/,https://burgerjointatlas.com/stats/
+130,Ontario,CA,California,39,https://burgerjointatlas.com/california/ontario/,https://burgerjointatlas.com/stats/
+131,Torrance,CA,California,39,https://burgerjointatlas.com/california/torrance/,https://burgerjointatlas.com/stats/
+132,Eugene,OR,Oregon,38,https://burgerjointatlas.com/oregon/eugene/,https://burgerjointatlas.com/stats/
+133,Irvine,CA,California,38,https://burgerjointatlas.com/california/irvine/,https://burgerjointatlas.com/stats/
+134,Murfreesboro,TN,Tennessee,38,https://burgerjointatlas.com/tennessee/murfreesboro/,https://burgerjointatlas.com/stats/
+135,Naples,FL,Florida,38,https://burgerjointatlas.com/florida/naples/,https://burgerjointatlas.com/stats/
+136,Anaheim,CA,California,37,https://burgerjointatlas.com/california/anaheim/,https://burgerjointatlas.com/stats/
+137,Staten Island,NY,New York,37,https://burgerjointatlas.com/new-york/staten-island/,https://burgerjointatlas.com/stats/
+138,Midland,TX,Texas,36,https://burgerjointatlas.com/texas/midland/,https://burgerjointatlas.com/stats/
+139,Newark,NJ,New Jersey,36,https://burgerjointatlas.com/new-jersey/newark/,https://burgerjointatlas.com/stats/
+140,Pearland,TX,Texas,36,https://burgerjointatlas.com/texas/pearland/,https://burgerjointatlas.com/stats/
+141,Wilmington,NC,North Carolina,36,https://burgerjointatlas.com/north-carolina/wilmington/,https://burgerjointatlas.com/stats/
+142,Arlington,VA,Virginia,35,https://burgerjointatlas.com/virginia/arlington/,https://burgerjointatlas.com/stats/
+143,Columbus,GA,Georgia,35,https://burgerjointatlas.com/georgia/columbus/,https://burgerjointatlas.com/stats/
+144,Las Cruces,NM,New Mexico,35,https://burgerjointatlas.com/new-mexico/las-cruces/,https://burgerjointatlas.com/stats/
+145,Spokane,WA,Washington,35,https://burgerjointatlas.com/washington/spokane/,https://burgerjointatlas.com/stats/
+146,Alpharetta,GA,Georgia,34,https://burgerjointatlas.com/georgia/alpharetta/,https://burgerjointatlas.com/stats/
+147,Asheville,NC,North Carolina,34,https://burgerjointatlas.com/north-carolina/asheville/,https://burgerjointatlas.com/stats/
+148,Boca Raton,FL,Florida,34,https://burgerjointatlas.com/florida/boca-raton/,https://burgerjointatlas.com/stats/
+149,Flint,MI,Michigan,34,https://burgerjointatlas.com/michigan/flint/,https://burgerjointatlas.com/stats/
+150,Humble,TX,Texas,34,https://burgerjointatlas.com/texas/humble/,https://burgerjointatlas.com/stats/
+151,Jersey City,NJ,New Jersey,34,https://burgerjointatlas.com/new-jersey/jersey-city/,https://burgerjointatlas.com/stats/
+152,Miami Beach,FL,Florida,34,https://burgerjointatlas.com/florida/miami-beach/,https://burgerjointatlas.com/stats/
+153,Ocala,FL,Florida,34,https://burgerjointatlas.com/florida/ocala/,https://burgerjointatlas.com/stats/
+154,Savannah,GA,Georgia,34,https://burgerjointatlas.com/georgia/savannah/,https://burgerjointatlas.com/stats/
+155,Akron,OH,Ohio,33,https://burgerjointatlas.com/ohio/akron/,https://burgerjointatlas.com/stats/
+156,Denton,TX,Texas,33,https://burgerjointatlas.com/texas/denton/,https://burgerjointatlas.com/stats/
+157,Huntington Beach,CA,California,33,https://burgerjointatlas.com/california/huntington-beach/,https://burgerjointatlas.com/stats/
+158,Killeen,TX,Texas,33,https://burgerjointatlas.com/texas/killeen/,https://burgerjointatlas.com/stats/
+159,Lansing,MI,Michigan,33,https://burgerjointatlas.com/michigan/lansing/,https://burgerjointatlas.com/stats/
+160,Richardson,TX,Texas,33,https://burgerjointatlas.com/texas/richardson/,https://burgerjointatlas.com/stats/
+161,Sarasota,FL,Florida,33,https://burgerjointatlas.com/florida/sarasota/,https://burgerjointatlas.com/stats/
+162,Sioux Falls,SD,South Dakota,33,https://burgerjointatlas.com/south-dakota/sioux-falls/,https://burgerjointatlas.com/stats/
+163,Dearborn,MI,Michigan,32,https://burgerjointatlas.com/michigan/dearborn/,https://burgerjointatlas.com/stats/
+164,Gilbert,AZ,Arizona,32,https://burgerjointatlas.com/arizona/gilbert/,https://burgerjointatlas.com/stats/
+165,Glendale,CA,California,32,https://burgerjointatlas.com/california/glendale/,https://burgerjointatlas.com/stats/
+166,Greenville,NC,North Carolina,32,https://burgerjointatlas.com/north-carolina/greenville/,https://burgerjointatlas.com/stats/
+167,Jackson,MS,Mississippi,32,https://burgerjointatlas.com/mississippi/jackson/,https://burgerjointatlas.com/stats/
+168,Longview,TX,Texas,32,https://burgerjointatlas.com/texas/longview/,https://burgerjointatlas.com/stats/
+169,Pasadena,CA,California,32,https://burgerjointatlas.com/california/pasadena/,https://burgerjointatlas.com/stats/
+170,Roseville,CA,California,32,https://burgerjointatlas.com/california/roseville/,https://burgerjointatlas.com/stats/
+171,Edmond,OK,Oklahoma,31,https://burgerjointatlas.com/oklahoma/edmond/,https://burgerjointatlas.com/stats/
+172,Mesquite,TX,Texas,31,https://burgerjointatlas.com/texas/mesquite/,https://burgerjointatlas.com/stats/
+173,Salem,OR,Oregon,31,https://burgerjointatlas.com/oregon/salem/,https://burgerjointatlas.com/stats/
+174,Anderson,SC,South Carolina,30,https://burgerjointatlas.com/south-carolina/anderson/,https://burgerjointatlas.com/stats/
+175,Cypress,TX,Texas,30,https://burgerjointatlas.com/texas/cypress/,https://burgerjointatlas.com/stats/
+176,Evansville,IN,Indiana,30,https://burgerjointatlas.com/indiana/evansville/,https://burgerjointatlas.com/stats/
+177,Grand Prairie,TX,Texas,30,https://burgerjointatlas.com/texas/grand-prairie/,https://burgerjointatlas.com/stats/
+178,Rancho Cucamonga,CA,California,30,https://burgerjointatlas.com/california/rancho-cucamonga/,https://burgerjointatlas.com/stats/
+179,Santa Monica,CA,California,30,https://burgerjointatlas.com/california/santa-monica/,https://burgerjointatlas.com/stats/
+180,Topeka,KS,Kansas,30,https://burgerjointatlas.com/kansas/topeka/,https://burgerjointatlas.com/stats/
+181,Visalia,CA,California,30,https://burgerjointatlas.com/california/visalia/,https://burgerjointatlas.com/stats/
+182,Yuma,AZ,Arizona,30,https://burgerjointatlas.com/arizona/yuma/,https://burgerjointatlas.com/stats/
+183,Conroe,TX,Texas,29,https://burgerjointatlas.com/texas/conroe/,https://burgerjointatlas.com/stats/
+184,Santa Clarita,CA,California,29,https://burgerjointatlas.com/california/santa-clarita/,https://burgerjointatlas.com/stats/
+185,West Palm Beach,FL,Florida,29,https://burgerjointatlas.com/florida/west-palm-beach/,https://burgerjointatlas.com/stats/
+186,Athens,GA,Georgia,28,https://burgerjointatlas.com/georgia/athens/,https://burgerjointatlas.com/stats/
+187,Bradenton,FL,Florida,28,https://burgerjointatlas.com/florida/bradenton/,https://burgerjointatlas.com/stats/
+188,Lancaster,CA,California,28,https://burgerjointatlas.com/california/lancaster/,https://burgerjointatlas.com/stats/
+189,Metairie,LA,Louisiana,28,https://burgerjointatlas.com/louisiana/metairie/,https://burgerjointatlas.com/stats/
+190,Palmdale,CA,California,28,https://burgerjointatlas.com/california/palmdale/,https://burgerjointatlas.com/stats/
+191,Saint Louis,MO,Missouri,28,https://burgerjointatlas.com/missouri/saint-louis/,https://burgerjointatlas.com/stats/
+192,Ann Arbor,MI,Michigan,27,https://burgerjointatlas.com/michigan/ann-arbor/,https://burgerjointatlas.com/stats/
+193,Augusta,GA,Georgia,27,https://burgerjointatlas.com/georgia/augusta/,https://burgerjointatlas.com/stats/
+194,Beaumont,TX,Texas,27,https://burgerjointatlas.com/texas/beaumont/,https://burgerjointatlas.com/stats/
+195,Berkeley,CA,California,27,https://burgerjointatlas.com/california/berkeley/,https://burgerjointatlas.com/stats/
+196,Burbank,CA,California,27,https://burgerjointatlas.com/california/burbank/,https://burgerjointatlas.com/stats/
+197,Chesapeake,VA,Virginia,27,https://burgerjointatlas.com/virginia/chesapeake/,https://burgerjointatlas.com/stats/
+198,Clarksville,TN,Tennessee,27,https://burgerjointatlas.com/tennessee/clarksville/,https://burgerjointatlas.com/stats/
+199,College Station,TX,Texas,27,https://burgerjointatlas.com/texas/college-station/,https://burgerjointatlas.com/stats/
+200,Columbia,MO,Missouri,27,https://burgerjointatlas.com/missouri/columbia/,https://burgerjointatlas.com/stats/
+201,Concord,CA,California,27,https://burgerjointatlas.com/california/concord/,https://burgerjointatlas.com/stats/
+202,Concord,NC,North Carolina,27,https://burgerjointatlas.com/north-carolina/concord/,https://burgerjointatlas.com/stats/
+203,Decatur,GA,Georgia,27,https://burgerjointatlas.com/georgia/decatur/,https://burgerjointatlas.com/stats/
+204,Fontana,CA,California,27,https://burgerjointatlas.com/california/fontana/,https://burgerjointatlas.com/stats/
+205,Gainesville,FL,Florida,27,https://burgerjointatlas.com/florida/gainesville/,https://burgerjointatlas.com/stats/
+206,Kennesaw,GA,Georgia,27,https://burgerjointatlas.com/georgia/kennesaw/,https://burgerjointatlas.com/stats/
+207,Lakeland,FL,Florida,27,https://burgerjointatlas.com/florida/lakeland/,https://burgerjointatlas.com/stats/
+208,Meridian,ID,Idaho,27,https://burgerjointatlas.com/idaho/meridian/,https://burgerjointatlas.com/stats/
+209,Moreno Valley,CA,California,27,https://burgerjointatlas.com/california/moreno-valley/,https://burgerjointatlas.com/stats/
+210,Norman,OK,Oklahoma,27,https://burgerjointatlas.com/oklahoma/norman/,https://burgerjointatlas.com/stats/
+211,Orange,CA,California,27,https://burgerjointatlas.com/california/orange/,https://burgerjointatlas.com/stats/
+212,Round Rock,TX,Texas,27,https://burgerjointatlas.com/texas/round-rock/,https://burgerjointatlas.com/stats/
+213,Sugar Land,TX,Texas,27,https://burgerjointatlas.com/texas/sugar-land/,https://burgerjointatlas.com/stats/
+214,Allentown,PA,Pennsylvania,26,https://burgerjointatlas.com/pennsylvania/allentown/,https://burgerjointatlas.com/stats/
+215,Bossier City,LA,Louisiana,26,https://burgerjointatlas.com/louisiana/bossier-city/,https://burgerjointatlas.com/stats/
+216,Corona,CA,California,26,https://burgerjointatlas.com/california/corona/,https://burgerjointatlas.com/stats/
+217,Daytona Beach,FL,Florida,26,https://burgerjointatlas.com/florida/daytona-beach/,https://burgerjointatlas.com/stats/
+218,Jonesboro,AR,Arkansas,26,https://burgerjointatlas.com/arkansas/jonesboro/,https://burgerjointatlas.com/stats/
+219,Littleton,CO,Colorado,26,https://burgerjointatlas.com/colorado/littleton/,https://burgerjointatlas.com/stats/
+220,Newport News,VA,Virginia,26,https://burgerjointatlas.com/virginia/newport-news/,https://burgerjointatlas.com/stats/
+221,North Las Vegas,NV,Nevada,26,https://burgerjointatlas.com/nevada/north-las-vegas/,https://burgerjointatlas.com/stats/
+222,Richmond,TX,Texas,26,https://burgerjointatlas.com/texas/richmond/,https://burgerjointatlas.com/stats/
+223,Santa Rosa,CA,California,26,https://burgerjointatlas.com/california/santa-rosa/,https://burgerjointatlas.com/stats/
+224,Spartanburg,SC,South Carolina,26,https://burgerjointatlas.com/south-carolina/spartanburg/,https://burgerjointatlas.com/stats/
+225,Alexandria,VA,Virginia,25,https://burgerjointatlas.com/virginia/alexandria/,https://burgerjointatlas.com/stats/
+226,Beaverton,OR,Oregon,25,https://burgerjointatlas.com/oregon/beaverton/,https://burgerjointatlas.com/stats/
+227,Bend,OR,Oregon,25,https://burgerjointatlas.com/oregon/bend/,https://burgerjointatlas.com/stats/
+228,Cape Coral,FL,Florida,25,https://burgerjointatlas.com/florida/cape-coral/,https://burgerjointatlas.com/stats/
+229,Carrollton,TX,Texas,25,https://burgerjointatlas.com/texas/carrollton/,https://burgerjointatlas.com/stats/
+230,Hayward,CA,California,25,https://burgerjointatlas.com/california/hayward/,https://burgerjointatlas.com/stats/
+231,Independence,MO,Missouri,25,https://burgerjointatlas.com/missouri/independence/,https://burgerjointatlas.com/stats/
+232,Lancaster,PA,Pennsylvania,25,https://burgerjointatlas.com/pennsylvania/lancaster/,https://burgerjointatlas.com/stats/
+233,Olathe,KS,Kansas,25,https://burgerjointatlas.com/kansas/olathe/,https://burgerjointatlas.com/stats/
+234,Peoria,AZ,Arizona,25,https://burgerjointatlas.com/arizona/peoria/,https://burgerjointatlas.com/stats/
+235,Pomona,CA,California,25,https://burgerjointatlas.com/california/pomona/,https://burgerjointatlas.com/stats/
+236,Rockford,IL,Illinois,25,https://burgerjointatlas.com/illinois/rockford/,https://burgerjointatlas.com/stats/
+237,San Angelo,TX,Texas,25,https://burgerjointatlas.com/texas/san-angelo/,https://burgerjointatlas.com/stats/
+238,St Petersburg,FL,Florida,25,https://burgerjointatlas.com/florida/st-petersburg/,https://burgerjointatlas.com/stats/
+239,Texarkana,TX,Texas,25,https://burgerjointatlas.com/texas/texarkana/,https://burgerjointatlas.com/stats/
+240,Cedar Park,TX,Texas,24,https://burgerjointatlas.com/texas/cedar-park/,https://burgerjointatlas.com/stats/
+241,Harrisburg,PA,Pennsylvania,24,https://burgerjointatlas.com/pennsylvania/harrisburg/,https://burgerjointatlas.com/stats/
+242,Lawrence,KS,Kansas,24,https://burgerjointatlas.com/kansas/lawrence/,https://burgerjointatlas.com/stats/
+243,Naperville,IL,Illinois,24,https://burgerjointatlas.com/illinois/naperville/,https://burgerjointatlas.com/stats/
+244,San Marcos,TX,Texas,24,https://burgerjointatlas.com/texas/san-marcos/,https://burgerjointatlas.com/stats/
+245,Santa Fe,NM,New Mexico,24,https://burgerjointatlas.com/new-mexico/santa-fe/,https://burgerjointatlas.com/stats/
+246,Victorville,CA,California,24,https://burgerjointatlas.com/california/victorville/,https://burgerjointatlas.com/stats/
+247,Chula Vista,CA,California,23,https://burgerjointatlas.com/california/chula-vista/,https://burgerjointatlas.com/stats/
+248,Clearwater,FL,Florida,23,https://burgerjointatlas.com/florida/clearwater/,https://burgerjointatlas.com/stats/
+249,Clovis,CA,California,23,https://burgerjointatlas.com/california/clovis/,https://burgerjointatlas.com/stats/
+250,Des Moines,IA,Iowa,23,https://burgerjointatlas.com/iowa/des-moines/,https://burgerjointatlas.com/stats/

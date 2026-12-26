@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,774,https://liquorstoresatlas.com/new-york/new-york/,https://liquorstoresatlas.com/stats/
+2,Los Angeles,CA,California,441,https://liquorstoresatlas.com/california/los-angeles/,https://liquorstoresatlas.com/stats/
+3,Houston,TX,Texas,356,https://liquorstoresatlas.com/texas/houston/,https://liquorstoresatlas.com/stats/
+4,Chicago,IL,Illinois,346,https://liquorstoresatlas.com/illinois/chicago/,https://liquorstoresatlas.com/stats/
+5,Brooklyn,NY,New York,320,https://liquorstoresatlas.com/new-york/brooklyn/,https://liquorstoresatlas.com/stats/
+6,Denver,CO,Colorado,228,https://liquorstoresatlas.com/colorado/denver/,https://liquorstoresatlas.com/stats/
+7,Washington,DC,District of Columbia,214,https://liquorstoresatlas.com/district-of-columbia/washington/,https://liquorstoresatlas.com/stats/
+8,San Antonio,TX,Texas,213,https://liquorstoresatlas.com/texas/san-antonio/,https://liquorstoresatlas.com/stats/
+9,Detroit,MI,Michigan,199,https://liquorstoresatlas.com/michigan/detroit/,https://liquorstoresatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,198,https://liquorstoresatlas.com/pennsylvania/philadelphia/,https://liquorstoresatlas.com/stats/
+11,Baltimore,MD,Maryland,181,https://liquorstoresatlas.com/maryland/baltimore/,https://liquorstoresatlas.com/stats/
+12,San Diego,CA,California,176,https://liquorstoresatlas.com/california/san-diego/,https://liquorstoresatlas.com/stats/
+13,Louisville,KY,Kentucky,169,https://liquorstoresatlas.com/kentucky/louisville/,https://liquorstoresatlas.com/stats/
+14,Indianapolis,IN,Indiana,167,https://liquorstoresatlas.com/indiana/indianapolis/,https://liquorstoresatlas.com/stats/
+15,San Francisco,CA,California,159,https://liquorstoresatlas.com/california/san-francisco/,https://liquorstoresatlas.com/stats/
+16,Miami,FL,Florida,156,https://liquorstoresatlas.com/florida/miami/,https://liquorstoresatlas.com/stats/
+17,Austin,TX,Texas,146,https://liquorstoresatlas.com/texas/austin/,https://liquorstoresatlas.com/stats/
+18,Dallas,TX,Texas,144,https://liquorstoresatlas.com/texas/dallas/,https://liquorstoresatlas.com/stats/
+19,Las Vegas,NV,Nevada,129,https://liquorstoresatlas.com/nevada/las-vegas/,https://liquorstoresatlas.com/stats/
+20,Atlanta,GA,Georgia,128,https://liquorstoresatlas.com/georgia/atlanta/,https://liquorstoresatlas.com/stats/
+21,Colorado Springs,CO,Colorado,121,https://liquorstoresatlas.com/colorado/colorado-springs/,https://liquorstoresatlas.com/stats/
+22,Fort Worth,TX,Texas,120,https://liquorstoresatlas.com/texas/fort-worth/,https://liquorstoresatlas.com/stats/
+23,Pittsburgh,PA,Pennsylvania,119,https://liquorstoresatlas.com/pennsylvania/pittsburgh/,https://liquorstoresatlas.com/stats/
+24,Boston,MA,Massachusetts,115,https://liquorstoresatlas.com/massachusetts/boston/,https://liquorstoresatlas.com/stats/
+25,Bronx,NY,New York,115,https://liquorstoresatlas.com/new-york/bronx/,https://liquorstoresatlas.com/stats/
+26,Memphis,TN,Tennessee,111,https://liquorstoresatlas.com/tennessee/memphis/,https://liquorstoresatlas.com/stats/
+27,San Jose,CA,California,105,https://liquorstoresatlas.com/california/san-jose/,https://liquorstoresatlas.com/stats/
+28,Oklahoma City,OK,Oklahoma,102,https://liquorstoresatlas.com/oklahoma/oklahoma-city/,https://liquorstoresatlas.com/stats/
+29,Milwaukee,WI,Wisconsin,96,https://liquorstoresatlas.com/wisconsin/milwaukee/,https://liquorstoresatlas.com/stats/
+30,Jacksonville,FL,Florida,95,https://liquorstoresatlas.com/florida/jacksonville/,https://liquorstoresatlas.com/stats/
+31,Portland,OR,Oregon,95,https://liquorstoresatlas.com/oregon/portland/,https://liquorstoresatlas.com/stats/
+32,Wichita,KS,Kansas,92,https://liquorstoresatlas.com/kansas/wichita/,https://liquorstoresatlas.com/stats/
+33,Nashville,TN,Tennessee,89,https://liquorstoresatlas.com/tennessee/nashville/,https://liquorstoresatlas.com/stats/
+34,Tampa,FL,Florida,84,https://liquorstoresatlas.com/florida/tampa/,https://liquorstoresatlas.com/stats/
+35,Phoenix,AZ,Arizona,81,https://liquorstoresatlas.com/arizona/phoenix/,https://liquorstoresatlas.com/stats/
+36,Orlando,FL,Florida,80,https://liquorstoresatlas.com/florida/orlando/,https://liquorstoresatlas.com/stats/
+37,Rochester,NY,New York,79,https://liquorstoresatlas.com/new-york/rochester/,https://liquorstoresatlas.com/stats/
+38,Fresno,CA,California,77,https://liquorstoresatlas.com/california/fresno/,https://liquorstoresatlas.com/stats/
+39,Kansas City,MO,Missouri,77,https://liquorstoresatlas.com/missouri/kansas-city/,https://liquorstoresatlas.com/stats/
+40,El Paso,TX,Texas,76,https://liquorstoresatlas.com/texas/el-paso/,https://liquorstoresatlas.com/stats/
+41,Sacramento,CA,California,76,https://liquorstoresatlas.com/california/sacramento/,https://liquorstoresatlas.com/stats/
+42,Long Beach,CA,California,75,https://liquorstoresatlas.com/california/long-beach/,https://liquorstoresatlas.com/stats/
+43,Oakland,CA,California,74,https://liquorstoresatlas.com/california/oakland/,https://liquorstoresatlas.com/stats/
+44,Newark,NJ,New Jersey,70,https://liquorstoresatlas.com/new-jersey/newark/,https://liquorstoresatlas.com/stats/
+45,Seattle,WA,Washington,70,https://liquorstoresatlas.com/washington/seattle/,https://liquorstoresatlas.com/stats/
+46,Aurora,CO,Colorado,66,https://liquorstoresatlas.com/colorado/aurora/,https://liquorstoresatlas.com/stats/
+47,Wilmington,DE,Delaware,65,https://liquorstoresatlas.com/delaware/wilmington/,https://liquorstoresatlas.com/stats/
+48,Buffalo,NY,New York,64,https://liquorstoresatlas.com/new-york/buffalo/,https://liquorstoresatlas.com/stats/
+49,Tulsa,OK,Oklahoma,64,https://liquorstoresatlas.com/oklahoma/tulsa/,https://liquorstoresatlas.com/stats/
+50,Columbus,OH,Ohio,60,https://liquorstoresatlas.com/ohio/columbus/,https://liquorstoresatlas.com/stats/
+51,Minneapolis,MN,Minnesota,59,https://liquorstoresatlas.com/minnesota/minneapolis/,https://liquorstoresatlas.com/stats/
+52,Knoxville,TN,Tennessee,58,https://liquorstoresatlas.com/tennessee/knoxville/,https://liquorstoresatlas.com/stats/
+53,Jersey City,NJ,New Jersey,55,https://liquorstoresatlas.com/new-jersey/jersey-city/,https://liquorstoresatlas.com/stats/
+54,Myrtle Beach,SC,South Carolina,54,https://liquorstoresatlas.com/south-carolina/myrtle-beach/,https://liquorstoresatlas.com/stats/
+55,Charlotte,NC,North Carolina,53,https://liquorstoresatlas.com/north-carolina/charlotte/,https://liquorstoresatlas.com/stats/
+56,Lexington,KY,Kentucky,52,https://liquorstoresatlas.com/kentucky/lexington/,https://liquorstoresatlas.com/stats/
+57,Little Rock,AR,Arkansas,52,https://liquorstoresatlas.com/arkansas/little-rock/,https://liquorstoresatlas.com/stats/
+58,St Paul,MN,Minnesota,52,https://liquorstoresatlas.com/minnesota/st-paul/,https://liquorstoresatlas.com/stats/
+59,Chattanooga,TN,Tennessee,51,https://liquorstoresatlas.com/tennessee/chattanooga/,https://liquorstoresatlas.com/stats/
+60,Napa,CA,California,51,https://liquorstoresatlas.com/california/napa/,https://liquorstoresatlas.com/stats/
+61,Anchorage,AK,Alaska,50,https://liquorstoresatlas.com/alaska/anchorage/,https://liquorstoresatlas.com/stats/
+62,Columbia,SC,South Carolina,50,https://liquorstoresatlas.com/south-carolina/columbia/,https://liquorstoresatlas.com/stats/
+63,Lubbock,TX,Texas,50,https://liquorstoresatlas.com/texas/lubbock/,https://liquorstoresatlas.com/stats/
+64,Raleigh,NC,North Carolina,50,https://liquorstoresatlas.com/north-carolina/raleigh/,https://liquorstoresatlas.com/stats/
+65,St Louis,MO,Missouri,50,https://liquorstoresatlas.com/missouri/st-louis/,https://liquorstoresatlas.com/stats/
+66,Fort Lauderdale,FL,Florida,49,https://liquorstoresatlas.com/florida/fort-lauderdale/,https://liquorstoresatlas.com/stats/
+67,Plano,TX,Texas,48,https://liquorstoresatlas.com/texas/plano/,https://liquorstoresatlas.com/stats/
+68,Marietta,GA,Georgia,47,https://liquorstoresatlas.com/georgia/marietta/,https://liquorstoresatlas.com/stats/
+69,Paterson,NJ,New Jersey,47,https://liquorstoresatlas.com/new-jersey/paterson/,https://liquorstoresatlas.com/stats/
+70,Lakewood,CO,Colorado,46,https://liquorstoresatlas.com/colorado/lakewood/,https://liquorstoresatlas.com/stats/
+71,Providence,RI,Rhode Island,46,https://liquorstoresatlas.com/rhode-island/providence/,https://liquorstoresatlas.com/stats/
+72,Anaheim,CA,California,45,https://liquorstoresatlas.com/california/anaheim/,https://liquorstoresatlas.com/stats/
+73,Richmond,VA,Virginia,45,https://liquorstoresatlas.com/virginia/richmond/,https://liquorstoresatlas.com/stats/
+74,Bakersfield,CA,California,44,https://liquorstoresatlas.com/california/bakersfield/,https://liquorstoresatlas.com/stats/
+75,Frederick,MD,Maryland,43,https://liquorstoresatlas.com/maryland/frederick/,https://liquorstoresatlas.com/stats/
+76,Grand Rapids,MI,Michigan,43,https://liquorstoresatlas.com/michigan/grand-rapids/,https://liquorstoresatlas.com/stats/
+77,Savannah,GA,Georgia,43,https://liquorstoresatlas.com/georgia/savannah/,https://liquorstoresatlas.com/stats/
+78,Cincinnati,OH,Ohio,42,https://liquorstoresatlas.com/ohio/cincinnati/,https://liquorstoresatlas.com/stats/
+79,Columbus,GA,Georgia,42,https://liquorstoresatlas.com/georgia/columbus/,https://liquorstoresatlas.com/stats/
+80,Jackson,MS,Mississippi,42,https://liquorstoresatlas.com/mississippi/jackson/,https://liquorstoresatlas.com/stats/
+81,Erie,PA,Pennsylvania,41,https://liquorstoresatlas.com/pennsylvania/erie/,https://liquorstoresatlas.com/stats/
+82,Fort Collins,CO,Colorado,41,https://liquorstoresatlas.com/colorado/fort-collins/,https://liquorstoresatlas.com/stats/
+83,Staten Island,NY,New York,41,https://liquorstoresatlas.com/new-york/staten-island/,https://liquorstoresatlas.com/stats/
+84,Overland Park,KS,Kansas,40,https://liquorstoresatlas.com/kansas/overland-park/,https://liquorstoresatlas.com/stats/
+85,Pensacola,FL,Florida,40,https://liquorstoresatlas.com/florida/pensacola/,https://liquorstoresatlas.com/stats/
+86,Birmingham,AL,Alabama,39,https://liquorstoresatlas.com/alabama/birmingham/,https://liquorstoresatlas.com/stats/
+87,Fort Wayne,IN,Indiana,39,https://liquorstoresatlas.com/indiana/fort-wayne/,https://liquorstoresatlas.com/stats/
+88,Littleton,CO,Colorado,39,https://liquorstoresatlas.com/colorado/littleton/,https://liquorstoresatlas.com/stats/
+89,New Haven,CT,Connecticut,39,https://liquorstoresatlas.com/connecticut/new-haven/,https://liquorstoresatlas.com/stats/
+90,Augusta,GA,Georgia,38,https://liquorstoresatlas.com/georgia/augusta/,https://liquorstoresatlas.com/stats/
+91,Pueblo,CO,Colorado,38,https://liquorstoresatlas.com/colorado/pueblo/,https://liquorstoresatlas.com/stats/
+92,Stockton,CA,California,38,https://liquorstoresatlas.com/california/stockton/,https://liquorstoresatlas.com/stats/
+93,Tucson,AZ,Arizona,38,https://liquorstoresatlas.com/arizona/tucson/,https://liquorstoresatlas.com/stats/
+94,Yonkers,NY,New York,38,https://liquorstoresatlas.com/new-york/yonkers/,https://liquorstoresatlas.com/stats/
+95,Charleston,SC,South Carolina,37,https://liquorstoresatlas.com/south-carolina/charleston/,https://liquorstoresatlas.com/stats/
+96,Stamford,CT,Connecticut,37,https://liquorstoresatlas.com/connecticut/stamford/,https://liquorstoresatlas.com/stats/
+97,Topeka,KS,Kansas,37,https://liquorstoresatlas.com/kansas/topeka/,https://liquorstoresatlas.com/stats/
+98,Worcester,MA,Massachusetts,37,https://liquorstoresatlas.com/massachusetts/worcester/,https://liquorstoresatlas.com/stats/
+99,Allentown,PA,Pennsylvania,36,https://liquorstoresatlas.com/pennsylvania/allentown/,https://liquorstoresatlas.com/stats/
+100,Hartford,CT,Connecticut,36,https://liquorstoresatlas.com/connecticut/hartford/,https://liquorstoresatlas.com/stats/
+101,New Orleans,LA,Louisiana,36,https://liquorstoresatlas.com/louisiana/new-orleans/,https://liquorstoresatlas.com/stats/
+102,Odessa,TX,Texas,36,https://liquorstoresatlas.com/texas/odessa/,https://liquorstoresatlas.com/stats/
+103,Shreveport,LA,Louisiana,36,https://liquorstoresatlas.com/louisiana/shreveport/,https://liquorstoresatlas.com/stats/
+104,Trenton,NJ,New Jersey,36,https://liquorstoresatlas.com/new-jersey/trenton/,https://liquorstoresatlas.com/stats/
+105,Amarillo,TX,Texas,35,https://liquorstoresatlas.com/texas/amarillo/,https://liquorstoresatlas.com/stats/
+106,Evansville,IN,Indiana,35,https://liquorstoresatlas.com/indiana/evansville/,https://liquorstoresatlas.com/stats/
+107,Greenville,SC,South Carolina,35,https://liquorstoresatlas.com/south-carolina/greenville/,https://liquorstoresatlas.com/stats/
+108,Hialeah,FL,Florida,35,https://liquorstoresatlas.com/florida/hialeah/,https://liquorstoresatlas.com/stats/
+109,Mobile,AL,Alabama,35,https://liquorstoresatlas.com/alabama/mobile/,https://liquorstoresatlas.com/stats/
+110,Virginia Beach,VA,Virginia,35,https://liquorstoresatlas.com/virginia/virginia-beach/,https://liquorstoresatlas.com/stats/
+111,Bridgeport,CT,Connecticut,34,https://liquorstoresatlas.com/connecticut/bridgeport/,https://liquorstoresatlas.com/stats/
+112,Hagerstown,MD,Maryland,34,https://liquorstoresatlas.com/maryland/hagerstown/,https://liquorstoresatlas.com/stats/
+113,San Bernardino,CA,California,34,https://liquorstoresatlas.com/california/san-bernardino/,https://liquorstoresatlas.com/stats/
+114,Syracuse,NY,New York,34,https://liquorstoresatlas.com/new-york/syracuse/,https://liquorstoresatlas.com/stats/
+115,Corpus Christi,TX,Texas,33,https://liquorstoresatlas.com/texas/corpus-christi/,https://liquorstoresatlas.com/stats/
+116,Madison,WI,Wisconsin,33,https://liquorstoresatlas.com/wisconsin/madison/,https://liquorstoresatlas.com/stats/
+117,Riverside,CA,California,33,https://liquorstoresatlas.com/california/riverside/,https://liquorstoresatlas.com/stats/
+118,Springfield,MA,Massachusetts,33,https://liquorstoresatlas.com/massachusetts/springfield/,https://liquorstoresatlas.com/stats/
+119,Bowling Green,KY,Kentucky,32,https://liquorstoresatlas.com/kentucky/bowling-green/,https://liquorstoresatlas.com/stats/
+120,El Cajon,CA,California,32,https://liquorstoresatlas.com/california/el-cajon/,https://liquorstoresatlas.com/stats/
+121,Gainesville,FL,Florida,32,https://liquorstoresatlas.com/florida/gainesville/,https://liquorstoresatlas.com/stats/
+122,Lakeland,FL,Florida,32,https://liquorstoresatlas.com/florida/lakeland/,https://liquorstoresatlas.com/stats/
+123,Norwalk,CT,Connecticut,32,https://liquorstoresatlas.com/connecticut/norwalk/,https://liquorstoresatlas.com/stats/
+124,Spring,TX,Texas,32,https://liquorstoresatlas.com/texas/spring/,https://liquorstoresatlas.com/stats/
+125,West Palm Beach,FL,Florida,32,https://liquorstoresatlas.com/florida/west-palm-beach/,https://liquorstoresatlas.com/stats/
+126,Albuquerque,NM,New Mexico,31,https://liquorstoresatlas.com/new-mexico/albuquerque/,https://liquorstoresatlas.com/stats/
+127,Cleveland,OH,Ohio,31,https://liquorstoresatlas.com/ohio/cleveland/,https://liquorstoresatlas.com/stats/
+128,Dayton,OH,Ohio,31,https://liquorstoresatlas.com/ohio/dayton/,https://liquorstoresatlas.com/stats/
+129,Harrisburg,PA,Pennsylvania,31,https://liquorstoresatlas.com/pennsylvania/harrisburg/,https://liquorstoresatlas.com/stats/
+130,Newark,DE,Delaware,31,https://liquorstoresatlas.com/delaware/newark/,https://liquorstoresatlas.com/stats/
+131,Santa Ana,CA,California,31,https://liquorstoresatlas.com/california/santa-ana/,https://liquorstoresatlas.com/stats/
+132,Waterbury,CT,Connecticut,31,https://liquorstoresatlas.com/connecticut/waterbury/,https://liquorstoresatlas.com/stats/
+133,Hempstead,NY,New York,30,https://liquorstoresatlas.com/new-york/hempstead/,https://liquorstoresatlas.com/stats/
+134,Huntington Beach,CA,California,30,https://liquorstoresatlas.com/california/huntington-beach/,https://liquorstoresatlas.com/stats/
+135,Huntsville,AL,Alabama,30,https://liquorstoresatlas.com/alabama/huntsville/,https://liquorstoresatlas.com/stats/
+136,Kansas City,KS,Kansas,30,https://liquorstoresatlas.com/kansas/kansas-city/,https://liquorstoresatlas.com/stats/
+137,Omaha,NE,Nebraska,30,https://liquorstoresatlas.com/nebraska/omaha/,https://liquorstoresatlas.com/stats/
+138,Sarasota,FL,Florida,30,https://liquorstoresatlas.com/florida/sarasota/,https://liquorstoresatlas.com/stats/
+139,Silver Spring,MD,Maryland,30,https://liquorstoresatlas.com/maryland/silver-spring/,https://liquorstoresatlas.com/stats/
+140,Torrance,CA,California,30,https://liquorstoresatlas.com/california/torrance/,https://liquorstoresatlas.com/stats/
+141,Clifton,NJ,New Jersey,29,https://liquorstoresatlas.com/new-jersey/clifton/,https://liquorstoresatlas.com/stats/
+142,Glendale,CA,California,29,https://liquorstoresatlas.com/california/glendale/,https://liquorstoresatlas.com/stats/
+143,Macon,GA,Georgia,29,https://liquorstoresatlas.com/georgia/macon/,https://liquorstoresatlas.com/stats/
+144,Modesto,CA,California,29,https://liquorstoresatlas.com/california/modesto/,https://liquorstoresatlas.com/stats/
+145,Murfreesboro,TN,Tennessee,29,https://liquorstoresatlas.com/tennessee/murfreesboro/,https://liquorstoresatlas.com/stats/
+146,North Charleston,SC,South Carolina,29,https://liquorstoresatlas.com/south-carolina/north-charleston/,https://liquorstoresatlas.com/stats/
+147,St Petersburg,FL,Florida,29,https://liquorstoresatlas.com/florida/st-petersburg/,https://liquorstoresatlas.com/stats/
+148,Tallahassee,FL,Florida,29,https://liquorstoresatlas.com/florida/tallahassee/,https://liquorstoresatlas.com/stats/
+149,Albany,NY,New York,28,https://liquorstoresatlas.com/new-york/albany/,https://liquorstoresatlas.com/stats/
+150,Arlington,TX,Texas,28,https://liquorstoresatlas.com/texas/arlington/,https://liquorstoresatlas.com/stats/
+151,Chula Vista,CA,California,28,https://liquorstoresatlas.com/california/chula-vista/,https://liquorstoresatlas.com/stats/
+152,Danbury,CT,Connecticut,28,https://liquorstoresatlas.com/connecticut/danbury/,https://liquorstoresatlas.com/stats/
+153,Decatur,GA,Georgia,28,https://liquorstoresatlas.com/georgia/decatur/,https://liquorstoresatlas.com/stats/
+154,Dover,DE,Delaware,28,https://liquorstoresatlas.com/delaware/dover/,https://liquorstoresatlas.com/stats/
+155,Honolulu,HI,Hawaii,28,https://liquorstoresatlas.com/hawaii/honolulu/,https://liquorstoresatlas.com/stats/
+156,Lancaster,PA,Pennsylvania,28,https://liquorstoresatlas.com/pennsylvania/lancaster/,https://liquorstoresatlas.com/stats/
+157,Montgomery,AL,Alabama,28,https://liquorstoresatlas.com/alabama/montgomery/,https://liquorstoresatlas.com/stats/
+158,Athens,GA,Georgia,27,https://liquorstoresatlas.com/georgia/athens/,https://liquorstoresatlas.com/stats/
+159,Boulder,CO,Colorado,27,https://liquorstoresatlas.com/colorado/boulder/,https://liquorstoresatlas.com/stats/
+160,Flushing,NY,New York,27,https://liquorstoresatlas.com/new-york/flushing/,https://liquorstoresatlas.com/stats/
+161,Katy,TX,Texas,27,https://liquorstoresatlas.com/texas/katy/,https://liquorstoresatlas.com/stats/
+162,Kissimmee,FL,Florida,27,https://liquorstoresatlas.com/florida/kissimmee/,https://liquorstoresatlas.com/stats/
+163,Pawtucket,RI,Rhode Island,27,https://liquorstoresatlas.com/rhode-island/pawtucket/,https://liquorstoresatlas.com/stats/
+164,Ventura,CA,California,27,https://liquorstoresatlas.com/california/ventura/,https://liquorstoresatlas.com/stats/
+165,Whittier,CA,California,27,https://liquorstoresatlas.com/california/whittier/,https://liquorstoresatlas.com/stats/
+166,Alexandria,VA,Virginia,26,https://liquorstoresatlas.com/virginia/alexandria/,https://liquorstoresatlas.com/stats/
+167,Brookhaven,NY,New York,26,https://liquorstoresatlas.com/new-york/brookhaven/,https://liquorstoresatlas.com/stats/
+168,Costa Mesa,CA,California,26,https://liquorstoresatlas.com/california/costa-mesa/,https://liquorstoresatlas.com/stats/
+169,Elizabeth,NJ,New Jersey,26,https://liquorstoresatlas.com/new-jersey/elizabeth/,https://liquorstoresatlas.com/stats/
+170,Gaithersburg,MD,Maryland,26,https://liquorstoresatlas.com/maryland/gaithersburg/,https://liquorstoresatlas.com/stats/
+171,Miami Beach,FL,Florida,26,https://liquorstoresatlas.com/florida/miami-beach/,https://liquorstoresatlas.com/stats/
+172,Ocala,FL,Florida,26,https://liquorstoresatlas.com/florida/ocala/,https://liquorstoresatlas.com/stats/
+173,Arvada,CO,Colorado,25,https://liquorstoresatlas.com/colorado/arvada/,https://liquorstoresatlas.com/stats/
+174,Camden,NJ,New Jersey,25,https://liquorstoresatlas.com/new-jersey/camden/,https://liquorstoresatlas.com/stats/
+175,Conroe,TX,Texas,25,https://liquorstoresatlas.com/texas/conroe/,https://liquorstoresatlas.com/stats/
+176,Fort Myers,FL,Florida,25,https://liquorstoresatlas.com/florida/fort-myers/,https://liquorstoresatlas.com/stats/
+177,Gary,IN,Indiana,25,https://liquorstoresatlas.com/indiana/gary/,https://liquorstoresatlas.com/stats/
+178,Grand Junction,CO,Colorado,25,https://liquorstoresatlas.com/colorado/grand-junction/,https://liquorstoresatlas.com/stats/
+179,Greeley,CO,Colorado,25,https://liquorstoresatlas.com/colorado/greeley/,https://liquorstoresatlas.com/stats/
+180,Hollywood,FL,Florida,25,https://liquorstoresatlas.com/florida/hollywood/,https://liquorstoresatlas.com/stats/
+181,Rockville,MD,Maryland,25,https://liquorstoresatlas.com/maryland/rockville/,https://liquorstoresatlas.com/stats/
+182,Waldorf,MD,Maryland,25,https://liquorstoresatlas.com/maryland/waldorf/,https://liquorstoresatlas.com/stats/
+183,Ann Arbor,MI,Michigan,24,https://liquorstoresatlas.com/michigan/ann-arbor/,https://liquorstoresatlas.com/stats/
+184,Asheville,NC,North Carolina,24,https://liquorstoresatlas.com/north-carolina/asheville/,https://liquorstoresatlas.com/stats/
+185,Berkeley,CA,California,24,https://liquorstoresatlas.com/california/berkeley/,https://liquorstoresatlas.com/stats/
+186,Hattiesburg,MS,Mississippi,24,https://liquorstoresatlas.com/mississippi/hattiesburg/,https://liquorstoresatlas.com/stats/
+187,Lewisville,TX,Texas,24,https://liquorstoresatlas.com/texas/lewisville/,https://liquorstoresatlas.com/stats/
+188,Manchester,CT,Connecticut,24,https://liquorstoresatlas.com/connecticut/manchester/,https://liquorstoresatlas.com/stats/
+189,Midland,TX,Texas,24,https://liquorstoresatlas.com/texas/midland/,https://liquorstoresatlas.com/stats/
+190,North Little Rock,AR,Arkansas,24,https://liquorstoresatlas.com/arkansas/north-little-rock/,https://liquorstoresatlas.com/stats/
+191,Olathe,KS,Kansas,24,https://liquorstoresatlas.com/kansas/olathe/,https://liquorstoresatlas.com/stats/
+192,Somerville,MA,Massachusetts,24,https://liquorstoresatlas.com/massachusetts/somerville/,https://liquorstoresatlas.com/stats/
+193,South Bend,IN,Indiana,24,https://liquorstoresatlas.com/indiana/south-bend/,https://liquorstoresatlas.com/stats/
+194,Spartanburg,SC,South Carolina,24,https://liquorstoresatlas.com/south-carolina/spartanburg/,https://liquorstoresatlas.com/stats/
+195,Springfield,MO,Missouri,24,https://liquorstoresatlas.com/missouri/springfield/,https://liquorstoresatlas.com/stats/
+196,Summerville,SC,South Carolina,24,https://liquorstoresatlas.com/south-carolina/summerville/,https://liquorstoresatlas.com/stats/
+197,Tupelo,MS,Mississippi,24,https://liquorstoresatlas.com/mississippi/tupelo/,https://liquorstoresatlas.com/stats/
+198,Akron,OH,Ohio,23,https://liquorstoresatlas.com/ohio/akron/,https://liquorstoresatlas.com/stats/
+199,Boise,ID,Idaho,23,https://liquorstoresatlas.com/idaho/boise/,https://liquorstoresatlas.com/stats/
+200,Cumming,GA,Georgia,23,https://liquorstoresatlas.com/georgia/cumming/,https://liquorstoresatlas.com/stats/
+201,Durham,NC,North Carolina,23,https://liquorstoresatlas.com/north-carolina/durham/,https://liquorstoresatlas.com/stats/
+202,Flint,MI,Michigan,23,https://liquorstoresatlas.com/michigan/flint/,https://liquorstoresatlas.com/stats/
+203,Joliet,IL,Illinois,23,https://liquorstoresatlas.com/illinois/joliet/,https://liquorstoresatlas.com/stats/
+204,Lawrence,KS,Kansas,23,https://liquorstoresatlas.com/kansas/lawrence/,https://liquorstoresatlas.com/stats/
+205,New Britain,CT,Connecticut,23,https://liquorstoresatlas.com/connecticut/new-britain/,https://liquorstoresatlas.com/stats/
+206,Oxnard,CA,California,23,https://liquorstoresatlas.com/california/oxnard/,https://liquorstoresatlas.com/stats/
+207,Wilmington,NC,North Carolina,23,https://liquorstoresatlas.com/north-carolina/wilmington/,https://liquorstoresatlas.com/stats/
+208,Alpharetta,GA,Georgia,22,https://liquorstoresatlas.com/georgia/alpharetta/,https://liquorstoresatlas.com/stats/
+209,Greensboro,NC,North Carolina,22,https://liquorstoresatlas.com/north-carolina/greensboro/,https://liquorstoresatlas.com/stats/
+210,Hyattsville,MD,Maryland,22,https://liquorstoresatlas.com/maryland/hyattsville/,https://liquorstoresatlas.com/stats/
+211,Inglewood,CA,California,22,https://liquorstoresatlas.com/california/inglewood/,https://liquorstoresatlas.com/stats/
+212,Irving,TX,Texas,22,https://liquorstoresatlas.com/texas/irving/,https://liquorstoresatlas.com/stats/
+213,Longmont,CO,Colorado,22,https://liquorstoresatlas.com/colorado/longmont/,https://liquorstoresatlas.com/stats/
+214,Loveland,CO,Colorado,22,https://liquorstoresatlas.com/colorado/loveland/,https://liquorstoresatlas.com/stats/
+215,McKinney,TX,Texas,22,https://liquorstoresatlas.com/texas/mckinney/,https://liquorstoresatlas.com/stats/
+216,Oxford,MS,Mississippi,22,https://liquorstoresatlas.com/mississippi/oxford/,https://liquorstoresatlas.com/stats/
+217,Santa Rosa,CA,California,22,https://liquorstoresatlas.com/california/santa-rosa/,https://liquorstoresatlas.com/stats/
+218,West Hartford,CT,Connecticut,22,https://liquorstoresatlas.com/connecticut/west-hartford/,https://liquorstoresatlas.com/stats/
+219,Albany,GA,Georgia,21,https://liquorstoresatlas.com/georgia/albany/,https://liquorstoresatlas.com/stats/
+220,Beaumont,TX,Texas,21,https://liquorstoresatlas.com/texas/beaumont/,https://liquorstoresatlas.com/stats/
+221,Fargo,ND,North Dakota,21,https://liquorstoresatlas.com/north-dakota/fargo/,https://liquorstoresatlas.com/stats/
+222,Grand Prairie,TX,Texas,21,https://liquorstoresatlas.com/texas/grand-prairie/,https://liquorstoresatlas.com/stats/
+223,Kalamazoo,MI,Michigan,21,https://liquorstoresatlas.com/michigan/kalamazoo/,https://liquorstoresatlas.com/stats/
+224,Laurel,MD,Maryland,21,https://liquorstoresatlas.com/maryland/laurel/,https://liquorstoresatlas.com/stats/
+225,Livonia,MI,Michigan,21,https://liquorstoresatlas.com/michigan/livonia/,https://liquorstoresatlas.com/stats/
+226,Milford,CT,Connecticut,21,https://liquorstoresatlas.com/connecticut/milford/,https://liquorstoresatlas.com/stats/
+227,Reading,PA,Pennsylvania,21,https://liquorstoresatlas.com/pennsylvania/reading/,https://liquorstoresatlas.com/stats/
+228,Reno,NV,Nevada,21,https://liquorstoresatlas.com/nevada/reno/,https://liquorstoresatlas.com/stats/
+229,Ridgeland,MS,Mississippi,21,https://liquorstoresatlas.com/mississippi/ridgeland/,https://liquorstoresatlas.com/stats/
+230,Rochester,MN,Minnesota,21,https://liquorstoresatlas.com/minnesota/rochester/,https://liquorstoresatlas.com/stats/
+231,Santa Barbara,CA,California,21,https://liquorstoresatlas.com/california/santa-barbara/,https://liquorstoresatlas.com/stats/
+232,Westminster,CO,Colorado,21,https://liquorstoresatlas.com/colorado/westminster/,https://liquorstoresatlas.com/stats/
+233,York,PA,Pennsylvania,21,https://liquorstoresatlas.com/pennsylvania/york/,https://liquorstoresatlas.com/stats/
+234,Abilene,TX,Texas,20,https://liquorstoresatlas.com/texas/abilene/,https://liquorstoresatlas.com/stats/
+235,Arlington,VA,Virginia,20,https://liquorstoresatlas.com/virginia/arlington/,https://liquorstoresatlas.com/stats/
+236,Astoria,NY,New York,20,https://liquorstoresatlas.com/new-york/astoria/,https://liquorstoresatlas.com/stats/
+237,Edmond,OK,Oklahoma,20,https://liquorstoresatlas.com/oklahoma/edmond/,https://liquorstoresatlas.com/stats/
+238,Enfield,CT,Connecticut,20,https://liquorstoresatlas.com/connecticut/enfield/,https://liquorstoresatlas.com/stats/
+239,Englewood,CO,Colorado,20,https://liquorstoresatlas.com/colorado/englewood/,https://liquorstoresatlas.com/stats/
+240,Fort Mill,SC,South Carolina,20,https://liquorstoresatlas.com/south-carolina/fort-mill/,https://liquorstoresatlas.com/stats/
+241,Killeen,TX,Texas,20,https://liquorstoresatlas.com/texas/killeen/,https://liquorstoresatlas.com/stats/
+242,Mt Pleasant,SC,South Carolina,20,https://liquorstoresatlas.com/south-carolina/mt-pleasant/,https://liquorstoresatlas.com/stats/
+243,Naples,FL,Florida,20,https://liquorstoresatlas.com/florida/naples/,https://liquorstoresatlas.com/stats/
+244,Norfolk,VA,Virginia,20,https://liquorstoresatlas.com/virginia/norfolk/,https://liquorstoresatlas.com/stats/
+245,North Hollywood,CA,California,20,https://liquorstoresatlas.com/california/north-hollywood/,https://liquorstoresatlas.com/stats/
+246,Quincy,MA,Massachusetts,20,https://liquorstoresatlas.com/massachusetts/quincy/,https://liquorstoresatlas.com/stats/
+247,Rock Hill,SC,South Carolina,20,https://liquorstoresatlas.com/south-carolina/rock-hill/,https://liquorstoresatlas.com/stats/
+248,San Leandro,CA,California,20,https://liquorstoresatlas.com/california/san-leandro/,https://liquorstoresatlas.com/stats/
+249,Schenectady,NY,New York,20,https://liquorstoresatlas.com/new-york/schenectady/,https://liquorstoresatlas.com/stats/
+250,Simi Valley,CA,California,20,https://liquorstoresatlas.com/california/simi-valley/,https://liquorstoresatlas.com/stats/

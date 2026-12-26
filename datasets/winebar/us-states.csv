@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,976,39431263,2.48,64.2,22.6,https://winebaratlas.com/stats/
+NY,New York,504,19867248,2.54,63.5,25.0,https://winebaratlas.com/stats/
+FL,Florida,478,23372215,2.05,57.5,19.7,https://winebaratlas.com/stats/
+TX,Texas,431,31290831,1.38,63.8,19.3,https://winebaratlas.com/stats/
+WA,Washington,233,7958180,2.93,67.8,28.8,https://winebaratlas.com/stats/
+NC,North Carolina,211,11046024,1.91,63.0,22.3,https://winebaratlas.com/stats/
+IL,Illinois,206,12710158,1.62,63.1,18.9,https://winebaratlas.com/stats/
+OR,Oregon,171,4272371,4.0,69.6,28.1,https://winebaratlas.com/stats/
+OH,Ohio,163,11883304,1.37,60.1,22.7,https://winebaratlas.com/stats/
+CO,Colorado,124,5957493,2.08,62.9,21.8,https://winebaratlas.com/stats/
+AZ,Arizona,118,7582384,1.56,78.0,32.2,https://winebaratlas.com/stats/
+WI,Wisconsin,116,5960975,1.95,62.9,23.3,https://winebaratlas.com/stats/
+VA,Virginia,108,8811195,1.23,74.1,26.9,https://winebaratlas.com/stats/
+GA,Georgia,104,11180878,0.93,70.2,27.9,https://winebaratlas.com/stats/
+MI,Michigan,103,10140459,1.02,65.0,14.6,https://winebaratlas.com/stats/
+PA,Pennsylvania,103,13078751,0.79,59.2,17.5,https://winebaratlas.com/stats/
+SC,South Carolina,103,5478831,1.88,65.0,25.2,https://winebaratlas.com/stats/
+MO,Missouri,89,6245466,1.43,56.2,23.6,https://winebaratlas.com/stats/
+MA,Massachusetts,77,7136171,1.08,66.2,24.7,https://winebaratlas.com/stats/
+NJ,New Jersey,59,9500851,0.62,45.8,10.2,https://winebaratlas.com/stats/
+NV,Nevada,58,3267467,1.78,65.5,34.5,https://winebaratlas.com/stats/
+LA,Louisiana,57,4597740,1.24,59.6,17.5,https://winebaratlas.com/stats/
+MD,Maryland,56,6263220,0.89,58.9,17.9,https://winebaratlas.com/stats/
+TN,Tennessee,56,7227750,0.77,58.9,17.9,https://winebaratlas.com/stats/
+IN,Indiana,54,6924275,0.78,59.3,25.9,https://winebaratlas.com/stats/
+MN,Minnesota,54,5793151,0.93,68.5,20.4,https://winebaratlas.com/stats/
+AL,Alabama,52,5157699,1.01,75.0,30.8,https://winebaratlas.com/stats/
+ID,Idaho,48,2001619,2.4,58.3,29.2,https://winebaratlas.com/stats/
+IA,Iowa,47,3241488,1.45,68.1,14.9,https://winebaratlas.com/stats/
+CT,Connecticut,44,3675069,1.2,45.5,13.6,https://winebaratlas.com/stats/
+DC,District of Columbia,38,702250,5.41,76.3,15.8,https://winebaratlas.com/stats/
+KY,Kentucky,38,4588372,0.83,60.5,23.7,https://winebaratlas.com/stats/
+NE,Nebraska,28,2005465,1.4,75.0,21.4,https://winebaratlas.com/stats/
+OK,Oklahoma,27,4095393,0.66,55.6,25.9,https://winebaratlas.com/stats/
+ME,Maine,26,1405012,1.85,57.7,23.1,https://winebaratlas.com/stats/
+HI,Hawaii,24,1446146,1.66,41.7,12.5,https://winebaratlas.com/stats/
+MT,Montana,19,1137233,1.67,63.2,15.8,https://winebaratlas.com/stats/
+NM,New Mexico,19,2130256,0.89,73.7,31.6,https://winebaratlas.com/stats/
+KS,Kansas,18,2970606,0.61,61.1,27.8,https://winebaratlas.com/stats/
+SD,South Dakota,16,924669,1.73,68.8,25.0,https://winebaratlas.com/stats/
+AR,Arkansas,15,3088354,0.49,60.0,20.0,https://winebaratlas.com/stats/
+WV,West Virginia,14,1769979,0.79,42.9,14.3,https://winebaratlas.com/stats/
+NH,New Hampshire,13,1409032,0.92,61.5,30.8,https://winebaratlas.com/stats/
+VT,Vermont,13,648493,2.0,69.2,38.5,https://winebaratlas.com/stats/
+RI,Rhode Island,10,1112308,0.9,50.0,10.0,https://winebaratlas.com/stats/
+MS,Mississippi,9,2943045,0.31,33.3,0.0,https://winebaratlas.com/stats/
+UT,Utah,9,3503613,0.26,77.8,22.2,https://winebaratlas.com/stats/
+AK,Alaska,8,740133,1.08,62.5,25.0,https://winebaratlas.com/stats/
+DE,Delaware,7,1051917,0.67,42.9,14.3,https://winebaratlas.com/stats/
+WY,Wyoming,7,587618,1.19,85.7,42.9,https://winebaratlas.com/stats/
+ND,North Dakota,6,796568,0.75,100.0,50.0,https://winebaratlas.com/stats/

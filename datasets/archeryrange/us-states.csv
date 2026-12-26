@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3782,39431263,9.59,68.8,20.2,https://archeryrangeatlas.com/stats/
+TX,Texas,3054,31290831,9.76,64.6,19.7,https://archeryrangeatlas.com/stats/
+FL,Florida,2558,23372215,10.94,61.8,17.4,https://archeryrangeatlas.com/stats/
+NY,New York,1776,19867248,8.94,63.5,15.0,https://archeryrangeatlas.com/stats/
+PA,Pennsylvania,1664,13078751,12.72,64.4,16.8,https://archeryrangeatlas.com/stats/
+OH,Ohio,1390,11883304,11.7,63.5,17.6,https://archeryrangeatlas.com/stats/
+NC,North Carolina,1388,11046024,12.57,63.5,18.0,https://archeryrangeatlas.com/stats/
+MI,Michigan,1384,10140459,13.65,62.8,17.8,https://archeryrangeatlas.com/stats/
+IL,Illinois,1304,12710158,10.26,62.3,16.9,https://archeryrangeatlas.com/stats/
+GA,Georgia,1297,11180878,11.6,61.4,17.1,https://archeryrangeatlas.com/stats/
+CO,Colorado,1181,5957493,19.82,73.8,20.2,https://archeryrangeatlas.com/stats/
+WI,Wisconsin,1106,5960975,18.55,60.7,15.4,https://archeryrangeatlas.com/stats/
+MN,Minnesota,990,5793151,17.09,67.6,16.7,https://archeryrangeatlas.com/stats/
+MO,Missouri,944,6245466,15.11,56.1,14.1,https://archeryrangeatlas.com/stats/
+TN,Tennessee,881,7227750,12.19,61.0,18.4,https://archeryrangeatlas.com/stats/
+VA,Virginia,875,8811195,9.93,65.3,19.2,https://archeryrangeatlas.com/stats/
+WA,Washington,872,7958180,10.96,72.4,22.1,https://archeryrangeatlas.com/stats/
+IN,Indiana,822,6924275,11.87,59.1,19.1,https://archeryrangeatlas.com/stats/
+OR,Oregon,753,4272371,17.62,66.3,22.0,https://archeryrangeatlas.com/stats/
+AZ,Arizona,748,7582384,9.86,68.7,21.3,https://archeryrangeatlas.com/stats/
+NJ,New Jersey,733,9500851,7.72,67.0,19.9,https://archeryrangeatlas.com/stats/
+AL,Alabama,721,5157699,13.98,56.4,15.8,https://archeryrangeatlas.com/stats/
+UT,Utah,692,3503613,19.75,73.4,16.0,https://archeryrangeatlas.com/stats/
+MA,Massachusetts,669,7136171,9.37,71.9,18.2,https://archeryrangeatlas.com/stats/
+SC,South Carolina,664,5478831,12.12,60.7,16.6,https://archeryrangeatlas.com/stats/
+KY,Kentucky,618,4588372,13.47,48.7,15.0,https://archeryrangeatlas.com/stats/
+LA,Louisiana,616,4597740,13.4,56.0,16.7,https://archeryrangeatlas.com/stats/
+AR,Arkansas,577,3088354,18.68,53.7,14.4,https://archeryrangeatlas.com/stats/
+OK,Oklahoma,573,4095393,13.99,55.3,15.9,https://archeryrangeatlas.com/stats/
+IA,Iowa,547,3241488,16.87,60.7,15.4,https://archeryrangeatlas.com/stats/
+MD,Maryland,473,6263220,7.55,65.1,20.1,https://archeryrangeatlas.com/stats/
+ID,Idaho,464,2001619,23.18,67.0,18.1,https://archeryrangeatlas.com/stats/
+KS,Kansas,454,2970606,15.28,62.1,18.5,https://archeryrangeatlas.com/stats/
+MS,Mississippi,423,2943045,14.37,48.2,10.9,https://archeryrangeatlas.com/stats/
+CT,Connecticut,417,3675069,11.35,69.1,15.8,https://archeryrangeatlas.com/stats/
+MT,Montana,397,1137233,34.91,70.5,17.4,https://archeryrangeatlas.com/stats/
+NV,Nevada,352,3267467,10.77,69.6,22.2,https://archeryrangeatlas.com/stats/
+NE,Nebraska,334,2005465,16.65,62.0,12.3,https://archeryrangeatlas.com/stats/
+ME,Maine,306,1405012,21.78,62.7,13.7,https://archeryrangeatlas.com/stats/
+WV,West Virginia,287,1769979,16.21,51.9,18.5,https://archeryrangeatlas.com/stats/
+NH,New Hampshire,270,1409032,19.16,66.7,17.8,https://archeryrangeatlas.com/stats/
+WY,Wyoming,254,587618,43.23,66.9,18.5,https://archeryrangeatlas.com/stats/
+NM,New Mexico,234,2130256,10.98,60.7,25.6,https://archeryrangeatlas.com/stats/
+SD,South Dakota,229,924669,24.77,65.9,16.2,https://archeryrangeatlas.com/stats/
+HI,Hawaii,215,1446146,14.87,65.1,15.8,https://archeryrangeatlas.com/stats/
+AK,Alaska,192,740133,25.94,69.8,20.3,https://archeryrangeatlas.com/stats/
+VT,Vermont,191,648493,29.45,62.8,19.4,https://archeryrangeatlas.com/stats/
+ND,North Dakota,134,796568,16.82,62.7,15.7,https://archeryrangeatlas.com/stats/
+DE,Delaware,121,1051917,11.5,57.9,19.8,https://archeryrangeatlas.com/stats/
+RI,Rhode Island,115,1112308,10.34,64.3,20.0,https://archeryrangeatlas.com/stats/
+DC,District of Columbia,23,702250,3.28,87.0,26.1,https://archeryrangeatlas.com/stats/

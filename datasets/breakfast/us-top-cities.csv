@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Chicago,IL,Illinois,219,https://breakfastatlas.com/illinois/chicago/,https://breakfastatlas.com/stats/
+2,New York,NY,New York,192,https://breakfastatlas.com/new-york/new-york/,https://breakfastatlas.com/stats/
+3,Houston,TX,Texas,156,https://breakfastatlas.com/texas/houston/,https://breakfastatlas.com/stats/
+4,Las Vegas,NV,Nevada,149,https://breakfastatlas.com/nevada/las-vegas/,https://breakfastatlas.com/stats/
+5,Philadelphia,PA,Pennsylvania,145,https://breakfastatlas.com/pennsylvania/philadelphia/,https://breakfastatlas.com/stats/
+6,San Diego,CA,California,142,https://breakfastatlas.com/california/san-diego/,https://breakfastatlas.com/stats/
+7,Los Angeles,CA,California,137,https://breakfastatlas.com/california/los-angeles/,https://breakfastatlas.com/stats/
+8,Atlanta,GA,Georgia,115,https://breakfastatlas.com/georgia/atlanta/,https://breakfastatlas.com/stats/
+9,Phoenix,AZ,Arizona,110,https://breakfastatlas.com/arizona/phoenix/,https://breakfastatlas.com/stats/
+10,Denver,CO,Colorado,105,https://breakfastatlas.com/colorado/denver/,https://breakfastatlas.com/stats/
+11,San Francisco,CA,California,105,https://breakfastatlas.com/california/san-francisco/,https://breakfastatlas.com/stats/
+12,San Antonio,TX,Texas,98,https://breakfastatlas.com/texas/san-antonio/,https://breakfastatlas.com/stats/
+13,Dallas,TX,Texas,89,https://breakfastatlas.com/texas/dallas/,https://breakfastatlas.com/stats/
+14,Orlando,FL,Florida,89,https://breakfastatlas.com/florida/orlando/,https://breakfastatlas.com/stats/
+15,Portland,OR,Oregon,82,https://breakfastatlas.com/oregon/portland/,https://breakfastatlas.com/stats/
+16,Miami,FL,Florida,77,https://breakfastatlas.com/florida/miami/,https://breakfastatlas.com/stats/
+17,Indianapolis,IN,Indiana,76,https://breakfastatlas.com/indiana/indianapolis/,https://breakfastatlas.com/stats/
+18,Brooklyn,NY,New York,75,https://breakfastatlas.com/new-york/brooklyn/,https://breakfastatlas.com/stats/
+19,Austin,TX,Texas,73,https://breakfastatlas.com/texas/austin/,https://breakfastatlas.com/stats/
+20,Charlotte,NC,North Carolina,73,https://breakfastatlas.com/north-carolina/charlotte/,https://breakfastatlas.com/stats/
+21,Nashville,TN,Tennessee,68,https://breakfastatlas.com/tennessee/nashville/,https://breakfastatlas.com/stats/
+22,Jacksonville,FL,Florida,66,https://breakfastatlas.com/florida/jacksonville/,https://breakfastatlas.com/stats/
+23,Tampa,FL,Florida,62,https://breakfastatlas.com/florida/tampa/,https://breakfastatlas.com/stats/
+24,Cincinnati,OH,Ohio,60,https://breakfastatlas.com/ohio/cincinnati/,https://breakfastatlas.com/stats/
+25,New Orleans,LA,Louisiana,59,https://breakfastatlas.com/louisiana/new-orleans/,https://breakfastatlas.com/stats/
+26,Tucson,AZ,Arizona,59,https://breakfastatlas.com/arizona/tucson/,https://breakfastatlas.com/stats/
+27,Scottsdale,AZ,Arizona,58,https://breakfastatlas.com/arizona/scottsdale/,https://breakfastatlas.com/stats/
+28,Fort Worth,TX,Texas,55,https://breakfastatlas.com/texas/fort-worth/,https://breakfastatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,55,https://breakfastatlas.com/oklahoma/oklahoma-city/,https://breakfastatlas.com/stats/
+30,Columbus,OH,Ohio,51,https://breakfastatlas.com/ohio/columbus/,https://breakfastatlas.com/stats/
+31,Memphis,TN,Tennessee,49,https://breakfastatlas.com/tennessee/memphis/,https://breakfastatlas.com/stats/
+32,Washington,DC,District of Columbia,49,https://breakfastatlas.com/district-of-columbia/washington/,https://breakfastatlas.com/stats/
+33,Albuquerque,NM,New Mexico,47,https://breakfastatlas.com/new-mexico/albuquerque/,https://breakfastatlas.com/stats/
+34,Sacramento,CA,California,47,https://breakfastatlas.com/california/sacramento/,https://breakfastatlas.com/stats/
+35,Colorado Springs,CO,Colorado,45,https://breakfastatlas.com/colorado/colorado-springs/,https://breakfastatlas.com/stats/
+36,Louisville,KY,Kentucky,44,https://breakfastatlas.com/kentucky/louisville/,https://breakfastatlas.com/stats/
+37,San Jose,CA,California,44,https://breakfastatlas.com/california/san-jose/,https://breakfastatlas.com/stats/
+38,Omaha,NE,Nebraska,43,https://breakfastatlas.com/nebraska/omaha/,https://breakfastatlas.com/stats/
+39,Baltimore,MD,Maryland,41,https://breakfastatlas.com/maryland/baltimore/,https://breakfastatlas.com/stats/
+40,Honolulu,HI,Hawaii,41,https://breakfastatlas.com/hawaii/honolulu/,https://breakfastatlas.com/stats/
+41,Long Beach,CA,California,41,https://breakfastatlas.com/california/long-beach/,https://breakfastatlas.com/stats/
+42,Seattle,WA,Washington,41,https://breakfastatlas.com/washington/seattle/,https://breakfastatlas.com/stats/
+43,Kansas City,MO,Missouri,40,https://breakfastatlas.com/missouri/kansas-city/,https://breakfastatlas.com/stats/
+44,Myrtle Beach,SC,South Carolina,40,https://breakfastatlas.com/south-carolina/myrtle-beach/,https://breakfastatlas.com/stats/
+45,Virginia Beach,VA,Virginia,40,https://breakfastatlas.com/virginia/virginia-beach/,https://breakfastatlas.com/stats/
+46,Richmond,VA,Virginia,38,https://breakfastatlas.com/virginia/richmond/,https://breakfastatlas.com/stats/
+47,Marietta,GA,Georgia,37,https://breakfastatlas.com/georgia/marietta/,https://breakfastatlas.com/stats/
+48,Naples,FL,Florida,35,https://breakfastatlas.com/florida/naples/,https://breakfastatlas.com/stats/
+49,Pittsburgh,PA,Pennsylvania,35,https://breakfastatlas.com/pennsylvania/pittsburgh/,https://breakfastatlas.com/stats/
+50,Sarasota,FL,Florida,35,https://breakfastatlas.com/florida/sarasota/,https://breakfastatlas.com/stats/
+51,Savannah,GA,Georgia,35,https://breakfastatlas.com/georgia/savannah/,https://breakfastatlas.com/stats/
+52,Wichita,KS,Kansas,35,https://breakfastatlas.com/kansas/wichita/,https://breakfastatlas.com/stats/
+53,Bradenton,FL,Florida,34,https://breakfastatlas.com/florida/bradenton/,https://breakfastatlas.com/stats/
+54,Tulsa,OK,Oklahoma,34,https://breakfastatlas.com/oklahoma/tulsa/,https://breakfastatlas.com/stats/
+55,Cleveland,OH,Ohio,31,https://breakfastatlas.com/ohio/cleveland/,https://breakfastatlas.com/stats/
+56,Greenville,SC,South Carolina,31,https://breakfastatlas.com/south-carolina/greenville/,https://breakfastatlas.com/stats/
+57,Pensacola,FL,Florida,31,https://breakfastatlas.com/florida/pensacola/,https://breakfastatlas.com/stats/
+58,Boston,MA,Massachusetts,30,https://breakfastatlas.com/massachusetts/boston/,https://breakfastatlas.com/stats/
+59,Lexington,KY,Kentucky,30,https://breakfastatlas.com/kentucky/lexington/,https://breakfastatlas.com/stats/
+60,Oakland,CA,California,30,https://breakfastatlas.com/california/oakland/,https://breakfastatlas.com/stats/
+61,Detroit,MI,Michigan,29,https://breakfastatlas.com/michigan/detroit/,https://breakfastatlas.com/stats/
+62,Minneapolis,MN,Minnesota,29,https://breakfastatlas.com/minnesota/minneapolis/,https://breakfastatlas.com/stats/
+63,Mesa,AZ,Arizona,28,https://breakfastatlas.com/arizona/mesa/,https://breakfastatlas.com/stats/
+64,Plano,TX,Texas,28,https://breakfastatlas.com/texas/plano/,https://breakfastatlas.com/stats/
+65,Raleigh,NC,North Carolina,28,https://breakfastatlas.com/north-carolina/raleigh/,https://breakfastatlas.com/stats/
+66,Charleston,SC,South Carolina,27,https://breakfastatlas.com/south-carolina/charleston/,https://breakfastatlas.com/stats/
+67,Fort Myers,FL,Florida,27,https://breakfastatlas.com/florida/fort-myers/,https://breakfastatlas.com/stats/
+68,Fresno,CA,California,27,https://breakfastatlas.com/california/fresno/,https://breakfastatlas.com/stats/
+69,Greensboro,NC,North Carolina,27,https://breakfastatlas.com/north-carolina/greensboro/,https://breakfastatlas.com/stats/
+70,Knoxville,TN,Tennessee,27,https://breakfastatlas.com/tennessee/knoxville/,https://breakfastatlas.com/stats/
+71,Tallahassee,FL,Florida,27,https://breakfastatlas.com/florida/tallahassee/,https://breakfastatlas.com/stats/
+72,Baton Rouge,LA,Louisiana,26,https://breakfastatlas.com/louisiana/baton-rouge/,https://breakfastatlas.com/stats/
+73,Chandler,AZ,Arizona,26,https://breakfastatlas.com/arizona/chandler/,https://breakfastatlas.com/stats/
+74,Columbia,SC,South Carolina,26,https://breakfastatlas.com/south-carolina/columbia/,https://breakfastatlas.com/stats/
+75,El Paso,TX,Texas,26,https://breakfastatlas.com/texas/el-paso/,https://breakfastatlas.com/stats/
+76,Frisco,TX,Texas,26,https://breakfastatlas.com/texas/frisco/,https://breakfastatlas.com/stats/
+77,Santa Monica,CA,California,26,https://breakfastatlas.com/california/santa-monica/,https://breakfastatlas.com/stats/
+78,Springfield,MO,Missouri,26,https://breakfastatlas.com/missouri/springfield/,https://breakfastatlas.com/stats/
+79,Alpharetta,GA,Georgia,25,https://breakfastatlas.com/georgia/alpharetta/,https://breakfastatlas.com/stats/
+80,McKinney,TX,Texas,25,https://breakfastatlas.com/texas/mckinney/,https://breakfastatlas.com/stats/
+81,Milwaukee,WI,Wisconsin,25,https://breakfastatlas.com/wisconsin/milwaukee/,https://breakfastatlas.com/stats/
+82,North Myrtle Beach,SC,South Carolina,25,https://breakfastatlas.com/south-carolina/north-myrtle-beach/,https://breakfastatlas.com/stats/
+83,Overland Park,KS,Kansas,25,https://breakfastatlas.com/kansas/overland-park/,https://breakfastatlas.com/stats/
+84,Tempe,AZ,Arizona,25,https://breakfastatlas.com/arizona/tempe/,https://breakfastatlas.com/stats/
+85,Chattanooga,TN,Tennessee,24,https://breakfastatlas.com/tennessee/chattanooga/,https://breakfastatlas.com/stats/
+86,Clearwater,FL,Florida,24,https://breakfastatlas.com/florida/clearwater/,https://breakfastatlas.com/stats/
+87,Durham,NC,North Carolina,24,https://breakfastatlas.com/north-carolina/durham/,https://breakfastatlas.com/stats/
+88,Gilbert,AZ,Arizona,24,https://breakfastatlas.com/arizona/gilbert/,https://breakfastatlas.com/stats/
+89,Kissimmee,FL,Florida,24,https://breakfastatlas.com/florida/kissimmee/,https://breakfastatlas.com/stats/
+90,Salt Lake City,UT,Utah,24,https://breakfastatlas.com/utah/salt-lake-city/,https://breakfastatlas.com/stats/
+91,St Louis,MO,Missouri,24,https://breakfastatlas.com/missouri/st-louis/,https://breakfastatlas.com/stats/
+92,Dayton,OH,Ohio,23,https://breakfastatlas.com/ohio/dayton/,https://breakfastatlas.com/stats/
+93,Fort Lauderdale,FL,Florida,23,https://breakfastatlas.com/florida/fort-lauderdale/,https://breakfastatlas.com/stats/
+94,Kalamazoo,MI,Michigan,23,https://breakfastatlas.com/michigan/kalamazoo/,https://breakfastatlas.com/stats/
+95,Melbourne,FL,Florida,23,https://breakfastatlas.com/florida/melbourne/,https://breakfastatlas.com/stats/
+96,Winston-Salem,NC,North Carolina,23,https://breakfastatlas.com/north-carolina/winston-salem/,https://breakfastatlas.com/stats/
+97,Bakersfield,CA,California,22,https://breakfastatlas.com/california/bakersfield/,https://breakfastatlas.com/stats/
+98,Grand Rapids,MI,Michigan,22,https://breakfastatlas.com/michigan/grand-rapids/,https://breakfastatlas.com/stats/
+99,Henderson,NV,Nevada,22,https://breakfastatlas.com/nevada/henderson/,https://breakfastatlas.com/stats/
+100,Mobile,AL,Alabama,22,https://breakfastatlas.com/alabama/mobile/,https://breakfastatlas.com/stats/
+101,Reno,NV,Nevada,22,https://breakfastatlas.com/nevada/reno/,https://breakfastatlas.com/stats/
+102,Anchorage,AK,Alaska,21,https://breakfastatlas.com/alaska/anchorage/,https://breakfastatlas.com/stats/
+103,Madison,WI,Wisconsin,21,https://breakfastatlas.com/wisconsin/madison/,https://breakfastatlas.com/stats/
+104,North Charleston,SC,South Carolina,21,https://breakfastatlas.com/south-carolina/north-charleston/,https://breakfastatlas.com/stats/
+105,Aurora,CO,Colorado,20,https://breakfastatlas.com/colorado/aurora/,https://breakfastatlas.com/stats/
+106,Boca Raton,FL,Florida,20,https://breakfastatlas.com/florida/boca-raton/,https://breakfastatlas.com/stats/
+107,Daytona Beach,FL,Florida,20,https://breakfastatlas.com/florida/daytona-beach/,https://breakfastatlas.com/stats/
+108,Lubbock,TX,Texas,20,https://breakfastatlas.com/texas/lubbock/,https://breakfastatlas.com/stats/
+109,Naperville,IL,Illinois,20,https://breakfastatlas.com/illinois/naperville/,https://breakfastatlas.com/stats/
+110,Spokane,WA,Washington,20,https://breakfastatlas.com/washington/spokane/,https://breakfastatlas.com/stats/
+111,Anaheim,CA,California,19,https://breakfastatlas.com/california/anaheim/,https://breakfastatlas.com/stats/
+112,Arlington,TX,Texas,19,https://breakfastatlas.com/texas/arlington/,https://breakfastatlas.com/stats/
+113,Asheville,NC,North Carolina,19,https://breakfastatlas.com/north-carolina/asheville/,https://breakfastatlas.com/stats/
+114,Augusta,GA,Georgia,19,https://breakfastatlas.com/georgia/augusta/,https://breakfastatlas.com/stats/
+115,Boise,ID,Idaho,19,https://breakfastatlas.com/idaho/boise/,https://breakfastatlas.com/stats/
+116,Cary,NC,North Carolina,19,https://breakfastatlas.com/north-carolina/cary/,https://breakfastatlas.com/stats/
+117,Fayetteville,NC,North Carolina,19,https://breakfastatlas.com/north-carolina/fayetteville/,https://breakfastatlas.com/stats/
+118,Fort Collins,CO,Colorado,19,https://breakfastatlas.com/colorado/fort-collins/,https://breakfastatlas.com/stats/
+119,Katy,TX,Texas,19,https://breakfastatlas.com/texas/katy/,https://breakfastatlas.com/stats/
+120,Lincoln,NE,Nebraska,19,https://breakfastatlas.com/nebraska/lincoln/,https://breakfastatlas.com/stats/
+121,Oceanside,CA,California,19,https://breakfastatlas.com/california/oceanside/,https://breakfastatlas.com/stats/
+122,St Petersburg,FL,Florida,19,https://breakfastatlas.com/florida/st-petersburg/,https://breakfastatlas.com/stats/
+123,Toledo,OH,Ohio,19,https://breakfastatlas.com/ohio/toledo/,https://breakfastatlas.com/stats/
+124,West Palm Beach,FL,Florida,19,https://breakfastatlas.com/florida/west-palm-beach/,https://breakfastatlas.com/stats/
+125,Wilmington,NC,North Carolina,19,https://breakfastatlas.com/north-carolina/wilmington/,https://breakfastatlas.com/stats/
+126,Birmingham,AL,Alabama,18,https://breakfastatlas.com/alabama/birmingham/,https://breakfastatlas.com/stats/
+127,Irvine,CA,California,18,https://breakfastatlas.com/california/irvine/,https://breakfastatlas.com/stats/
+128,Little Rock,AR,Arkansas,18,https://breakfastatlas.com/arkansas/little-rock/,https://breakfastatlas.com/stats/
+129,Montgomery,AL,Alabama,18,https://breakfastatlas.com/alabama/montgomery/,https://breakfastatlas.com/stats/
+130,Norfolk,VA,Virginia,18,https://breakfastatlas.com/virginia/norfolk/,https://breakfastatlas.com/stats/
+131,Ocala,FL,Florida,18,https://breakfastatlas.com/florida/ocala/,https://breakfastatlas.com/stats/
+132,Pigeon Forge,TN,Tennessee,18,https://breakfastatlas.com/tennessee/pigeon-forge/,https://breakfastatlas.com/stats/
+133,Saint Louis,MO,Missouri,18,https://breakfastatlas.com/missouri/saint-louis/,https://breakfastatlas.com/stats/
+134,Williamsburg,VA,Virginia,18,https://breakfastatlas.com/virginia/williamsburg/,https://breakfastatlas.com/stats/
+135,Gainesville,FL,Florida,17,https://breakfastatlas.com/florida/gainesville/,https://breakfastatlas.com/stats/
+136,Huntsville,AL,Alabama,17,https://breakfastatlas.com/alabama/huntsville/,https://breakfastatlas.com/stats/
+137,Rochester,NY,New York,17,https://breakfastatlas.com/new-york/rochester/,https://breakfastatlas.com/stats/
+138,Amarillo,TX,Texas,16,https://breakfastatlas.com/texas/amarillo/,https://breakfastatlas.com/stats/
+139,Decatur,GA,Georgia,16,https://breakfastatlas.com/georgia/decatur/,https://breakfastatlas.com/stats/
+140,Fort Wayne,IN,Indiana,16,https://breakfastatlas.com/indiana/fort-wayne/,https://breakfastatlas.com/stats/
+141,Glendale,AZ,Arizona,16,https://breakfastatlas.com/arizona/glendale/,https://breakfastatlas.com/stats/
+142,Jackson,MS,Mississippi,16,https://breakfastatlas.com/mississippi/jackson/,https://breakfastatlas.com/stats/
+143,Lakeland,FL,Florida,16,https://breakfastatlas.com/florida/lakeland/,https://breakfastatlas.com/stats/
+144,Macon,GA,Georgia,16,https://breakfastatlas.com/georgia/macon/,https://breakfastatlas.com/stats/
+145,Miami Beach,FL,Florida,16,https://breakfastatlas.com/florida/miami-beach/,https://breakfastatlas.com/stats/
+146,Roseville,CA,California,16,https://breakfastatlas.com/california/roseville/,https://breakfastatlas.com/stats/
+147,Spring,TX,Texas,16,https://breakfastatlas.com/texas/spring/,https://breakfastatlas.com/stats/
+148,Traverse City,MI,Michigan,16,https://breakfastatlas.com/michigan/traverse-city/,https://breakfastatlas.com/stats/
+149,Athens,GA,Georgia,15,https://breakfastatlas.com/georgia/athens/,https://breakfastatlas.com/stats/
+150,Bend,OR,Oregon,15,https://breakfastatlas.com/oregon/bend/,https://breakfastatlas.com/stats/
+151,Berkeley,CA,California,15,https://breakfastatlas.com/california/berkeley/,https://breakfastatlas.com/stats/
+152,Carlsbad,CA,California,15,https://breakfastatlas.com/california/carlsbad/,https://breakfastatlas.com/stats/
+153,Columbus,GA,Georgia,15,https://breakfastatlas.com/georgia/columbus/,https://breakfastatlas.com/stats/
+154,Delray Beach,FL,Florida,15,https://breakfastatlas.com/florida/delray-beach/,https://breakfastatlas.com/stats/
+155,Denton,TX,Texas,15,https://breakfastatlas.com/texas/denton/,https://breakfastatlas.com/stats/
+156,Huntington Beach,CA,California,15,https://breakfastatlas.com/california/huntington-beach/,https://breakfastatlas.com/stats/
+157,Littleton,CO,Colorado,15,https://breakfastatlas.com/colorado/littleton/,https://breakfastatlas.com/stats/
+158,McAllen,TX,Texas,15,https://breakfastatlas.com/texas/mcallen/,https://breakfastatlas.com/stats/
+159,New Port Richey,FL,Florida,15,https://breakfastatlas.com/florida/new-port-richey/,https://breakfastatlas.com/stats/
+160,Ocean City,MD,Maryland,15,https://breakfastatlas.com/maryland/ocean-city/,https://breakfastatlas.com/stats/
+161,Ocean City,NJ,New Jersey,15,https://breakfastatlas.com/new-jersey/ocean-city/,https://breakfastatlas.com/stats/
+162,Panama City Beach,FL,Florida,15,https://breakfastatlas.com/florida/panama-city-beach/,https://breakfastatlas.com/stats/
+163,Providence,RI,Rhode Island,15,https://breakfastatlas.com/rhode-island/providence/,https://breakfastatlas.com/stats/
+164,Santa Barbara,CA,California,15,https://breakfastatlas.com/california/santa-barbara/,https://breakfastatlas.com/stats/
+165,Temecula,CA,California,15,https://breakfastatlas.com/california/temecula/,https://breakfastatlas.com/stats/
+166,Albany,NY,New York,14,https://breakfastatlas.com/new-york/albany/,https://breakfastatlas.com/stats/
+167,Anderson,SC,South Carolina,14,https://breakfastatlas.com/south-carolina/anderson/,https://breakfastatlas.com/stats/
+168,Concord,NC,North Carolina,14,https://breakfastatlas.com/north-carolina/concord/,https://breakfastatlas.com/stats/
+169,Fort Walton Beach,FL,Florida,14,https://breakfastatlas.com/florida/fort-walton-beach/,https://breakfastatlas.com/stats/
+170,Irving,TX,Texas,14,https://breakfastatlas.com/texas/irving/,https://breakfastatlas.com/stats/
+171,Jersey City,NJ,New Jersey,14,https://breakfastatlas.com/new-jersey/jersey-city/,https://breakfastatlas.com/stats/
+172,Key West,FL,Florida,14,https://breakfastatlas.com/florida/key-west/,https://breakfastatlas.com/stats/
+173,Lafayette,LA,Louisiana,14,https://breakfastatlas.com/louisiana/lafayette/,https://breakfastatlas.com/stats/
+174,Meridian,ID,Idaho,14,https://breakfastatlas.com/idaho/meridian/,https://breakfastatlas.com/stats/
+175,Orland Park,IL,Illinois,14,https://breakfastatlas.com/illinois/orland-park/,https://breakfastatlas.com/stats/
+176,Pearland,TX,Texas,14,https://breakfastatlas.com/texas/pearland/,https://breakfastatlas.com/stats/
+177,Richardson,TX,Texas,14,https://breakfastatlas.com/texas/richardson/,https://breakfastatlas.com/stats/
+178,Riverview,FL,Florida,14,https://breakfastatlas.com/florida/riverview/,https://breakfastatlas.com/stats/
+179,Roanoke,VA,Virginia,14,https://breakfastatlas.com/virginia/roanoke/,https://breakfastatlas.com/stats/
+180,Rock Hill,SC,South Carolina,14,https://breakfastatlas.com/south-carolina/rock-hill/,https://breakfastatlas.com/stats/
+181,Santa Rosa,CA,California,14,https://breakfastatlas.com/california/santa-rosa/,https://breakfastatlas.com/stats/
+182,Vancouver,WA,Washington,14,https://breakfastatlas.com/washington/vancouver/,https://breakfastatlas.com/stats/
+183,Alexandria,VA,Virginia,13,https://breakfastatlas.com/virginia/alexandria/,https://breakfastatlas.com/stats/
+184,Aurora,IL,Illinois,13,https://breakfastatlas.com/illinois/aurora/,https://breakfastatlas.com/stats/
+185,Boulder,CO,Colorado,13,https://breakfastatlas.com/colorado/boulder/,https://breakfastatlas.com/stats/
+186,Bronx,NY,New York,13,https://breakfastatlas.com/new-york/bronx/,https://breakfastatlas.com/stats/
+187,Burlington,VT,Vermont,13,https://breakfastatlas.com/vermont/burlington/,https://breakfastatlas.com/stats/
+188,Cape Coral,FL,Florida,13,https://breakfastatlas.com/florida/cape-coral/,https://breakfastatlas.com/stats/
+189,Clarksville,TN,Tennessee,13,https://breakfastatlas.com/tennessee/clarksville/,https://breakfastatlas.com/stats/
+190,Cypress,TX,Texas,13,https://breakfastatlas.com/texas/cypress/,https://breakfastatlas.com/stats/
+191,Fayetteville,AR,Arkansas,13,https://breakfastatlas.com/arkansas/fayetteville/,https://breakfastatlas.com/stats/
+192,Folsom,CA,California,13,https://breakfastatlas.com/california/folsom/,https://breakfastatlas.com/stats/
+193,Franklin,TN,Tennessee,13,https://breakfastatlas.com/tennessee/franklin/,https://breakfastatlas.com/stats/
+194,Gatlinburg,TN,Tennessee,13,https://breakfastatlas.com/tennessee/gatlinburg/,https://breakfastatlas.com/stats/
+195,Glendale,CA,California,13,https://breakfastatlas.com/california/glendale/,https://breakfastatlas.com/stats/
+196,Greeley,CO,Colorado,13,https://breakfastatlas.com/colorado/greeley/,https://breakfastatlas.com/stats/
+197,Humble,TX,Texas,13,https://breakfastatlas.com/texas/humble/,https://breakfastatlas.com/stats/
+198,Largo,FL,Florida,13,https://breakfastatlas.com/florida/largo/,https://breakfastatlas.com/stats/
+199,Ormond Beach,FL,Florida,13,https://breakfastatlas.com/florida/ormond-beach/,https://breakfastatlas.com/stats/
+200,Roswell,GA,Georgia,13,https://breakfastatlas.com/georgia/roswell/,https://breakfastatlas.com/stats/
+201,Sugar Land,TX,Texas,13,https://breakfastatlas.com/texas/sugar-land/,https://breakfastatlas.com/stats/
+202,Tacoma,WA,Washington,13,https://breakfastatlas.com/washington/tacoma/,https://breakfastatlas.com/stats/
+203,Waco,TX,Texas,13,https://breakfastatlas.com/texas/waco/,https://breakfastatlas.com/stats/
+204,Ann Arbor,MI,Michigan,12,https://breakfastatlas.com/michigan/ann-arbor/,https://breakfastatlas.com/stats/
+205,Beaumont,TX,Texas,12,https://breakfastatlas.com/texas/beaumont/,https://breakfastatlas.com/stats/
+206,Boynton Beach,FL,Florida,12,https://breakfastatlas.com/florida/boynton-beach/,https://breakfastatlas.com/stats/
+207,Chula Vista,CA,California,12,https://breakfastatlas.com/california/chula-vista/,https://breakfastatlas.com/stats/
+208,Evanston,IL,Illinois,12,https://breakfastatlas.com/illinois/evanston/,https://breakfastatlas.com/stats/
+209,Gainesville,GA,Georgia,12,https://breakfastatlas.com/georgia/gainesville/,https://breakfastatlas.com/stats/
+210,Gastonia,NC,North Carolina,12,https://breakfastatlas.com/north-carolina/gastonia/,https://breakfastatlas.com/stats/
+211,Hattiesburg,MS,Mississippi,12,https://breakfastatlas.com/mississippi/hattiesburg/,https://breakfastatlas.com/stats/
+212,Kennesaw,GA,Georgia,12,https://breakfastatlas.com/georgia/kennesaw/,https://breakfastatlas.com/stats/
+213,Murfreesboro,TN,Tennessee,12,https://breakfastatlas.com/tennessee/murfreesboro/,https://breakfastatlas.com/stats/
+214,Norman,OK,Oklahoma,12,https://breakfastatlas.com/oklahoma/norman/,https://breakfastatlas.com/stats/
+215,Orange,CA,California,12,https://breakfastatlas.com/california/orange/,https://breakfastatlas.com/stats/
+216,Panama City,FL,Florida,12,https://breakfastatlas.com/florida/panama-city/,https://breakfastatlas.com/stats/
+217,Peoria,AZ,Arizona,12,https://breakfastatlas.com/arizona/peoria/,https://breakfastatlas.com/stats/
+218,Santa Clarita,CA,California,12,https://breakfastatlas.com/california/santa-clarita/,https://breakfastatlas.com/stats/
+219,Santa Fe,NM,New Mexico,12,https://breakfastatlas.com/new-mexico/santa-fe/,https://breakfastatlas.com/stats/
+220,Spartanburg,SC,South Carolina,12,https://breakfastatlas.com/south-carolina/spartanburg/,https://breakfastatlas.com/stats/
+221,St Augustine,FL,Florida,12,https://breakfastatlas.com/florida/st-augustine/,https://breakfastatlas.com/stats/
+222,Syracuse,NY,New York,12,https://breakfastatlas.com/new-york/syracuse/,https://breakfastatlas.com/stats/
+223,Ventura,CA,California,12,https://breakfastatlas.com/california/ventura/,https://breakfastatlas.com/stats/
+224,Worcester,MA,Massachusetts,12,https://breakfastatlas.com/massachusetts/worcester/,https://breakfastatlas.com/stats/
+225,Akron,OH,Ohio,11,https://breakfastatlas.com/ohio/akron/,https://breakfastatlas.com/stats/
+226,Bellevue,WA,Washington,11,https://breakfastatlas.com/washington/bellevue/,https://breakfastatlas.com/stats/
+227,Buffalo,NY,New York,11,https://breakfastatlas.com/new-york/buffalo/,https://breakfastatlas.com/stats/
+228,Carmel,IN,Indiana,11,https://breakfastatlas.com/indiana/carmel/,https://breakfastatlas.com/stats/
+229,Cartersville,GA,Georgia,11,https://breakfastatlas.com/georgia/cartersville/,https://breakfastatlas.com/stats/
+230,Corpus Christi,TX,Texas,11,https://breakfastatlas.com/texas/corpus-christi/,https://breakfastatlas.com/stats/
+231,Costa Mesa,CA,California,11,https://breakfastatlas.com/california/costa-mesa/,https://breakfastatlas.com/stats/
+232,Destin,FL,Florida,11,https://breakfastatlas.com/florida/destin/,https://breakfastatlas.com/stats/
+233,Doral,FL,Florida,11,https://breakfastatlas.com/florida/doral/,https://breakfastatlas.com/stats/
+234,Duluth,GA,Georgia,11,https://breakfastatlas.com/georgia/duluth/,https://breakfastatlas.com/stats/
+235,Flagstaff,AZ,Arizona,11,https://breakfastatlas.com/arizona/flagstaff/,https://breakfastatlas.com/stats/
+236,High Point,NC,North Carolina,11,https://breakfastatlas.com/north-carolina/high-point/,https://breakfastatlas.com/stats/
+237,Lancaster,PA,Pennsylvania,11,https://breakfastatlas.com/pennsylvania/lancaster/,https://breakfastatlas.com/stats/
+238,Loveland,CO,Colorado,11,https://breakfastatlas.com/colorado/loveland/,https://breakfastatlas.com/stats/
+239,Lynchburg,VA,Virginia,11,https://breakfastatlas.com/virginia/lynchburg/,https://breakfastatlas.com/stats/
+240,Mt Pleasant,SC,South Carolina,11,https://breakfastatlas.com/south-carolina/mt-pleasant/,https://breakfastatlas.com/stats/
+241,Norcross,GA,Georgia,11,https://breakfastatlas.com/georgia/norcross/,https://breakfastatlas.com/stats/
+242,Plantation,FL,Florida,11,https://breakfastatlas.com/florida/plantation/,https://breakfastatlas.com/stats/
+243,Pompano Beach,FL,Florida,11,https://breakfastatlas.com/florida/pompano-beach/,https://breakfastatlas.com/stats/
+244,Rancho Cucamonga,CA,California,11,https://breakfastatlas.com/california/rancho-cucamonga/,https://breakfastatlas.com/stats/
+245,Riverside,CA,California,11,https://breakfastatlas.com/california/riverside/,https://breakfastatlas.com/stats/
+246,Round Rock,TX,Texas,11,https://breakfastatlas.com/texas/round-rock/,https://breakfastatlas.com/stats/
+247,Santa Ana,CA,California,11,https://breakfastatlas.com/california/santa-ana/,https://breakfastatlas.com/stats/
+248,Schaumburg,IL,Illinois,11,https://breakfastatlas.com/illinois/schaumburg/,https://breakfastatlas.com/stats/
+249,Torrance,CA,California,11,https://breakfastatlas.com/california/torrance/,https://breakfastatlas.com/stats/
+250,Tuscaloosa,AL,Alabama,11,https://breakfastatlas.com/alabama/tuscaloosa/,https://breakfastatlas.com/stats/

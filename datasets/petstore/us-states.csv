@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2136,39431263,5.42,62.1,20.3,https://petstoreatlas.com/stats/
+FL,Florida,1581,23372215,6.76,54.8,14.3,https://petstoreatlas.com/stats/
+TX,Texas,1308,31290831,4.18,59.4,16.4,https://petstoreatlas.com/stats/
+NY,New York,949,19867248,4.78,56.0,12.3,https://petstoreatlas.com/stats/
+PA,Pennsylvania,732,13078751,5.6,56.3,14.2,https://petstoreatlas.com/stats/
+IL,Illinois,608,12710158,4.78,63.7,17.1,https://petstoreatlas.com/stats/
+OH,Ohio,596,11883304,5.02,63.9,13.6,https://petstoreatlas.com/stats/
+NC,North Carolina,521,11046024,4.72,61.8,18.0,https://petstoreatlas.com/stats/
+WA,Washington,492,7958180,6.18,72.2,19.9,https://petstoreatlas.com/stats/
+NJ,New Jersey,489,9500851,5.15,60.5,16.2,https://petstoreatlas.com/stats/
+GA,Georgia,477,11180878,4.27,58.3,17.6,https://petstoreatlas.com/stats/
+MI,Michigan,474,10140459,4.67,61.2,15.6,https://petstoreatlas.com/stats/
+CO,Colorado,433,5957493,7.27,64.9,21.5,https://petstoreatlas.com/stats/
+VA,Virginia,386,8811195,4.38,59.6,22.0,https://petstoreatlas.com/stats/
+AZ,Arizona,384,7582384,5.06,65.9,15.4,https://petstoreatlas.com/stats/
+WI,Wisconsin,356,5960975,5.97,62.6,19.1,https://petstoreatlas.com/stats/
+MA,Massachusetts,339,7136171,4.75,68.1,20.9,https://petstoreatlas.com/stats/
+OR,Oregon,330,4272371,7.72,67.3,18.8,https://petstoreatlas.com/stats/
+IN,Indiana,324,6924275,4.68,63.3,16.7,https://petstoreatlas.com/stats/
+MO,Missouri,307,6245466,4.92,59.6,19.2,https://petstoreatlas.com/stats/
+TN,Tennessee,289,7227750,4.0,54.7,15.9,https://petstoreatlas.com/stats/
+MN,Minnesota,278,5793151,4.8,62.6,22.7,https://petstoreatlas.com/stats/
+SC,South Carolina,271,5478831,4.95,63.8,18.1,https://petstoreatlas.com/stats/
+MD,Maryland,263,6263220,4.2,59.3,20.5,https://petstoreatlas.com/stats/
+CT,Connecticut,260,3675069,7.07,58.5,18.8,https://petstoreatlas.com/stats/
+KY,Kentucky,235,4588372,5.12,62.1,11.9,https://petstoreatlas.com/stats/
+NV,Nevada,187,3267467,5.72,62.6,14.4,https://petstoreatlas.com/stats/
+AL,Alabama,184,5157699,3.57,53.8,16.3,https://petstoreatlas.com/stats/
+OK,Oklahoma,179,4095393,4.37,53.1,15.1,https://petstoreatlas.com/stats/
+LA,Louisiana,168,4597740,3.65,61.9,22.6,https://petstoreatlas.com/stats/
+KS,Kansas,163,2970606,5.49,63.2,23.9,https://petstoreatlas.com/stats/
+IA,Iowa,153,3241488,4.72,56.2,15.7,https://petstoreatlas.com/stats/
+AR,Arkansas,132,3088354,4.27,58.3,12.9,https://petstoreatlas.com/stats/
+UT,Utah,120,3503613,3.43,66.7,30.8,https://petstoreatlas.com/stats/
+NH,New Hampshire,115,1409032,8.16,72.2,25.2,https://petstoreatlas.com/stats/
+NE,Nebraska,112,2005465,5.58,56.2,14.3,https://petstoreatlas.com/stats/
+ID,Idaho,106,2001619,5.3,67.0,20.8,https://petstoreatlas.com/stats/
+NM,New Mexico,105,2130256,4.93,60.0,17.1,https://petstoreatlas.com/stats/
+MS,Mississippi,93,2943045,3.16,49.5,12.9,https://petstoreatlas.com/stats/
+ME,Maine,76,1405012,5.41,63.2,19.7,https://petstoreatlas.com/stats/
+HI,Hawaii,74,1446146,5.12,60.8,28.4,https://petstoreatlas.com/stats/
+DE,Delaware,73,1051917,6.94,60.3,15.1,https://petstoreatlas.com/stats/
+RI,Rhode Island,63,1112308,5.66,50.8,20.6,https://petstoreatlas.com/stats/
+MT,Montana,59,1137233,5.19,45.8,23.7,https://petstoreatlas.com/stats/
+WV,West Virginia,55,1769979,3.11,40.0,12.7,https://petstoreatlas.com/stats/
+WY,Wyoming,50,587618,8.51,48.0,20.0,https://petstoreatlas.com/stats/
+AK,Alaska,45,740133,6.08,73.3,26.7,https://petstoreatlas.com/stats/
+ND,North Dakota,41,796568,5.15,53.7,22.0,https://petstoreatlas.com/stats/
+SD,South Dakota,41,924669,4.43,61.0,14.6,https://petstoreatlas.com/stats/
+VT,Vermont,41,648493,6.32,58.5,12.2,https://petstoreatlas.com/stats/
+DC,District of Columbia,13,702250,1.85,38.5,30.8,https://petstoreatlas.com/stats/

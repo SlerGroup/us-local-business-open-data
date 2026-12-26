@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,3310,https://jewelrystoresatlas.com/new-york/new-york/,https://jewelrystoresatlas.com/stats/
+2,Los Angeles,CA,California,1634,https://jewelrystoresatlas.com/california/los-angeles/,https://jewelrystoresatlas.com/stats/
+3,Houston,TX,Texas,798,https://jewelrystoresatlas.com/texas/houston/,https://jewelrystoresatlas.com/stats/
+4,Miami,FL,Florida,784,https://jewelrystoresatlas.com/florida/miami/,https://jewelrystoresatlas.com/stats/
+5,Chicago,IL,Illinois,596,https://jewelrystoresatlas.com/illinois/chicago/,https://jewelrystoresatlas.com/stats/
+6,Las Vegas,NV,Nevada,457,https://jewelrystoresatlas.com/nevada/las-vegas/,https://jewelrystoresatlas.com/stats/
+7,Dallas,TX,Texas,406,https://jewelrystoresatlas.com/texas/dallas/,https://jewelrystoresatlas.com/stats/
+8,San Francisco,CA,California,387,https://jewelrystoresatlas.com/california/san-francisco/,https://jewelrystoresatlas.com/stats/
+9,Atlanta,GA,Georgia,347,https://jewelrystoresatlas.com/georgia/atlanta/,https://jewelrystoresatlas.com/stats/
+10,San Diego,CA,California,325,https://jewelrystoresatlas.com/california/san-diego/,https://jewelrystoresatlas.com/stats/
+11,Brooklyn,NY,New York,302,https://jewelrystoresatlas.com/new-york/brooklyn/,https://jewelrystoresatlas.com/stats/
+12,San Antonio,TX,Texas,302,https://jewelrystoresatlas.com/texas/san-antonio/,https://jewelrystoresatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,296,https://jewelrystoresatlas.com/pennsylvania/philadelphia/,https://jewelrystoresatlas.com/stats/
+14,Austin,TX,Texas,245,https://jewelrystoresatlas.com/texas/austin/,https://jewelrystoresatlas.com/stats/
+15,Honolulu,HI,Hawaii,240,https://jewelrystoresatlas.com/hawaii/honolulu/,https://jewelrystoresatlas.com/stats/
+16,Boston,MA,Massachusetts,229,https://jewelrystoresatlas.com/massachusetts/boston/,https://jewelrystoresatlas.com/stats/
+17,Orlando,FL,Florida,225,https://jewelrystoresatlas.com/florida/orlando/,https://jewelrystoresatlas.com/stats/
+18,Boca Raton,FL,Florida,202,https://jewelrystoresatlas.com/florida/boca-raton/,https://jewelrystoresatlas.com/stats/
+19,Tampa,FL,Florida,202,https://jewelrystoresatlas.com/florida/tampa/,https://jewelrystoresatlas.com/stats/
+20,Phoenix,AZ,Arizona,199,https://jewelrystoresatlas.com/arizona/phoenix/,https://jewelrystoresatlas.com/stats/
+21,Scottsdale,AZ,Arizona,194,https://jewelrystoresatlas.com/arizona/scottsdale/,https://jewelrystoresatlas.com/stats/
+22,Denver,CO,Colorado,186,https://jewelrystoresatlas.com/colorado/denver/,https://jewelrystoresatlas.com/stats/
+23,Beverly Hills,CA,California,185,https://jewelrystoresatlas.com/california/beverly-hills/,https://jewelrystoresatlas.com/stats/
+24,Portland,OR,Oregon,177,https://jewelrystoresatlas.com/oregon/portland/,https://jewelrystoresatlas.com/stats/
+25,Seattle,WA,Washington,174,https://jewelrystoresatlas.com/washington/seattle/,https://jewelrystoresatlas.com/stats/
+26,Tucson,AZ,Arizona,153,https://jewelrystoresatlas.com/arizona/tucson/,https://jewelrystoresatlas.com/stats/
+27,Albuquerque,NM,New Mexico,148,https://jewelrystoresatlas.com/new-mexico/albuquerque/,https://jewelrystoresatlas.com/stats/
+28,Charlotte,NC,North Carolina,145,https://jewelrystoresatlas.com/north-carolina/charlotte/,https://jewelrystoresatlas.com/stats/
+29,Fort Worth,TX,Texas,141,https://jewelrystoresatlas.com/texas/fort-worth/,https://jewelrystoresatlas.com/stats/
+30,Indianapolis,IN,Indiana,140,https://jewelrystoresatlas.com/indiana/indianapolis/,https://jewelrystoresatlas.com/stats/
+31,Nashville,TN,Tennessee,138,https://jewelrystoresatlas.com/tennessee/nashville/,https://jewelrystoresatlas.com/stats/
+32,Jacksonville,FL,Florida,135,https://jewelrystoresatlas.com/florida/jacksonville/,https://jewelrystoresatlas.com/stats/
+33,Pittsburgh,PA,Pennsylvania,129,https://jewelrystoresatlas.com/pennsylvania/pittsburgh/,https://jewelrystoresatlas.com/stats/
+34,Columbus,OH,Ohio,126,https://jewelrystoresatlas.com/ohio/columbus/,https://jewelrystoresatlas.com/stats/
+35,Sarasota,FL,Florida,120,https://jewelrystoresatlas.com/florida/sarasota/,https://jewelrystoresatlas.com/stats/
+36,Cincinnati,OH,Ohio,113,https://jewelrystoresatlas.com/ohio/cincinnati/,https://jewelrystoresatlas.com/stats/
+37,Hialeah,FL,Florida,113,https://jewelrystoresatlas.com/florida/hialeah/,https://jewelrystoresatlas.com/stats/
+38,Naples,FL,Florida,109,https://jewelrystoresatlas.com/florida/naples/,https://jewelrystoresatlas.com/stats/
+39,San Jose,CA,California,109,https://jewelrystoresatlas.com/california/san-jose/,https://jewelrystoresatlas.com/stats/
+40,Baltimore,MD,Maryland,108,https://jewelrystoresatlas.com/maryland/baltimore/,https://jewelrystoresatlas.com/stats/
+41,Santa Fe,NM,New Mexico,106,https://jewelrystoresatlas.com/new-mexico/santa-fe/,https://jewelrystoresatlas.com/stats/
+42,New Orleans,LA,Louisiana,105,https://jewelrystoresatlas.com/louisiana/new-orleans/,https://jewelrystoresatlas.com/stats/
+43,Raleigh,NC,North Carolina,103,https://jewelrystoresatlas.com/north-carolina/raleigh/,https://jewelrystoresatlas.com/stats/
+44,Sacramento,CA,California,103,https://jewelrystoresatlas.com/california/sacramento/,https://jewelrystoresatlas.com/stats/
+45,Louisville,KY,Kentucky,101,https://jewelrystoresatlas.com/kentucky/louisville/,https://jewelrystoresatlas.com/stats/
+46,Minneapolis,MN,Minnesota,100,https://jewelrystoresatlas.com/minnesota/minneapolis/,https://jewelrystoresatlas.com/stats/
+47,El Paso,TX,Texas,97,https://jewelrystoresatlas.com/texas/el-paso/,https://jewelrystoresatlas.com/stats/
+48,Memphis,TN,Tennessee,95,https://jewelrystoresatlas.com/tennessee/memphis/,https://jewelrystoresatlas.com/stats/
+49,Richmond,VA,Virginia,94,https://jewelrystoresatlas.com/virginia/richmond/,https://jewelrystoresatlas.com/stats/
+50,Colorado Springs,CO,Colorado,91,https://jewelrystoresatlas.com/colorado/colorado-springs/,https://jewelrystoresatlas.com/stats/
+51,Oklahoma City,OK,Oklahoma,91,https://jewelrystoresatlas.com/oklahoma/oklahoma-city/,https://jewelrystoresatlas.com/stats/
+52,Tulsa,OK,Oklahoma,90,https://jewelrystoresatlas.com/oklahoma/tulsa/,https://jewelrystoresatlas.com/stats/
+53,Bronx,NY,New York,84,https://jewelrystoresatlas.com/new-york/bronx/,https://jewelrystoresatlas.com/stats/
+54,McAllen,TX,Texas,83,https://jewelrystoresatlas.com/texas/mcallen/,https://jewelrystoresatlas.com/stats/
+55,Baton Rouge,LA,Louisiana,80,https://jewelrystoresatlas.com/louisiana/baton-rouge/,https://jewelrystoresatlas.com/stats/
+56,Fort Lauderdale,FL,Florida,79,https://jewelrystoresatlas.com/florida/fort-lauderdale/,https://jewelrystoresatlas.com/stats/
+57,Fort Myers,FL,Florida,79,https://jewelrystoresatlas.com/florida/fort-myers/,https://jewelrystoresatlas.com/stats/
+58,Kansas City,MO,Missouri,76,https://jewelrystoresatlas.com/missouri/kansas-city/,https://jewelrystoresatlas.com/stats/
+59,Washington,DC,District of Columbia,76,https://jewelrystoresatlas.com/district-of-columbia/washington/,https://jewelrystoresatlas.com/stats/
+60,Fresno,CA,California,75,https://jewelrystoresatlas.com/california/fresno/,https://jewelrystoresatlas.com/stats/
+61,Plano,TX,Texas,75,https://jewelrystoresatlas.com/texas/plano/,https://jewelrystoresatlas.com/stats/
+62,Charleston,SC,South Carolina,74,https://jewelrystoresatlas.com/south-carolina/charleston/,https://jewelrystoresatlas.com/stats/
+63,Rochester,NY,New York,74,https://jewelrystoresatlas.com/new-york/rochester/,https://jewelrystoresatlas.com/stats/
+64,Salt Lake City,UT,Utah,73,https://jewelrystoresatlas.com/utah/salt-lake-city/,https://jewelrystoresatlas.com/stats/
+65,Virginia Beach,VA,Virginia,72,https://jewelrystoresatlas.com/virginia/virginia-beach/,https://jewelrystoresatlas.com/stats/
+66,Aventura,FL,Florida,71,https://jewelrystoresatlas.com/florida/aventura/,https://jewelrystoresatlas.com/stats/
+67,Frisco,TX,Texas,71,https://jewelrystoresatlas.com/texas/frisco/,https://jewelrystoresatlas.com/stats/
+68,Lexington,KY,Kentucky,69,https://jewelrystoresatlas.com/kentucky/lexington/,https://jewelrystoresatlas.com/stats/
+69,Omaha,NE,Nebraska,69,https://jewelrystoresatlas.com/nebraska/omaha/,https://jewelrystoresatlas.com/stats/
+70,Paramus,NJ,New Jersey,69,https://jewelrystoresatlas.com/new-jersey/paramus/,https://jewelrystoresatlas.com/stats/
+71,Newport Beach,CA,California,68,https://jewelrystoresatlas.com/california/newport-beach/,https://jewelrystoresatlas.com/stats/
+72,Palm Beach,FL,Florida,68,https://jewelrystoresatlas.com/florida/palm-beach/,https://jewelrystoresatlas.com/stats/
+73,Bakersfield,CA,California,67,https://jewelrystoresatlas.com/california/bakersfield/,https://jewelrystoresatlas.com/stats/
+74,Glendale,CA,California,67,https://jewelrystoresatlas.com/california/glendale/,https://jewelrystoresatlas.com/stats/
+75,Greenville,SC,South Carolina,67,https://jewelrystoresatlas.com/south-carolina/greenville/,https://jewelrystoresatlas.com/stats/
+76,St Louis,MO,Missouri,67,https://jewelrystoresatlas.com/missouri/st-louis/,https://jewelrystoresatlas.com/stats/
+77,Costa Mesa,CA,California,66,https://jewelrystoresatlas.com/california/costa-mesa/,https://jewelrystoresatlas.com/stats/
+78,Asheville,NC,North Carolina,65,https://jewelrystoresatlas.com/north-carolina/asheville/,https://jewelrystoresatlas.com/stats/
+79,Mesa,AZ,Arizona,65,https://jewelrystoresatlas.com/arizona/mesa/,https://jewelrystoresatlas.com/stats/
+80,West Palm Beach,FL,Florida,64,https://jewelrystoresatlas.com/florida/west-palm-beach/,https://jewelrystoresatlas.com/stats/
+81,Corpus Christi,TX,Texas,62,https://jewelrystoresatlas.com/texas/corpus-christi/,https://jewelrystoresatlas.com/stats/
+82,Reno,NV,Nevada,62,https://jewelrystoresatlas.com/nevada/reno/,https://jewelrystoresatlas.com/stats/
+83,Troy,MI,Michigan,62,https://jewelrystoresatlas.com/michigan/troy/,https://jewelrystoresatlas.com/stats/
+84,Wichita,KS,Kansas,62,https://jewelrystoresatlas.com/kansas/wichita/,https://jewelrystoresatlas.com/stats/
+85,Greensboro,NC,North Carolina,60,https://jewelrystoresatlas.com/north-carolina/greensboro/,https://jewelrystoresatlas.com/stats/
+86,Huntsville,AL,Alabama,60,https://jewelrystoresatlas.com/alabama/huntsville/,https://jewelrystoresatlas.com/stats/
+87,Bellevue,WA,Washington,59,https://jewelrystoresatlas.com/washington/bellevue/,https://jewelrystoresatlas.com/stats/
+88,Buffalo,NY,New York,58,https://jewelrystoresatlas.com/new-york/buffalo/,https://jewelrystoresatlas.com/stats/
+89,Knoxville,TN,Tennessee,58,https://jewelrystoresatlas.com/tennessee/knoxville/,https://jewelrystoresatlas.com/stats/
+90,Milwaukee,WI,Wisconsin,57,https://jewelrystoresatlas.com/wisconsin/milwaukee/,https://jewelrystoresatlas.com/stats/
+91,Overland Park,KS,Kansas,57,https://jewelrystoresatlas.com/kansas/overland-park/,https://jewelrystoresatlas.com/stats/
+92,Carlsbad,CA,California,56,https://jewelrystoresatlas.com/california/carlsbad/,https://jewelrystoresatlas.com/stats/
+93,Marietta,GA,Georgia,56,https://jewelrystoresatlas.com/georgia/marietta/,https://jewelrystoresatlas.com/stats/
+94,Savannah,GA,Georgia,56,https://jewelrystoresatlas.com/georgia/savannah/,https://jewelrystoresatlas.com/stats/
+95,Columbia,SC,South Carolina,55,https://jewelrystoresatlas.com/south-carolina/columbia/,https://jewelrystoresatlas.com/stats/
+96,Palm Desert,CA,California,55,https://jewelrystoresatlas.com/california/palm-desert/,https://jewelrystoresatlas.com/stats/
+97,Chandler,AZ,Arizona,54,https://jewelrystoresatlas.com/arizona/chandler/,https://jewelrystoresatlas.com/stats/
+98,Great Neck,NY,New York,54,https://jewelrystoresatlas.com/new-york/great-neck/,https://jewelrystoresatlas.com/stats/
+99,Wilmington,NC,North Carolina,54,https://jewelrystoresatlas.com/north-carolina/wilmington/,https://jewelrystoresatlas.com/stats/
+100,Clearwater,FL,Florida,53,https://jewelrystoresatlas.com/florida/clearwater/,https://jewelrystoresatlas.com/stats/
+101,Metairie,LA,Louisiana,53,https://jewelrystoresatlas.com/louisiana/metairie/,https://jewelrystoresatlas.com/stats/
+102,St Petersburg,FL,Florida,53,https://jewelrystoresatlas.com/florida/st-petersburg/,https://jewelrystoresatlas.com/stats/
+103,Oakland,CA,California,52,https://jewelrystoresatlas.com/california/oakland/,https://jewelrystoresatlas.com/stats/
+104,Arlington,TX,Texas,51,https://jewelrystoresatlas.com/texas/arlington/,https://jewelrystoresatlas.com/stats/
+105,Brownsville,TX,Texas,51,https://jewelrystoresatlas.com/texas/brownsville/,https://jewelrystoresatlas.com/stats/
+106,Chattanooga,TN,Tennessee,51,https://jewelrystoresatlas.com/tennessee/chattanooga/,https://jewelrystoresatlas.com/stats/
+107,Mobile,AL,Alabama,51,https://jewelrystoresatlas.com/alabama/mobile/,https://jewelrystoresatlas.com/stats/
+108,Pasadena,CA,California,51,https://jewelrystoresatlas.com/california/pasadena/,https://jewelrystoresatlas.com/stats/
+109,Pembroke Pines,FL,Florida,51,https://jewelrystoresatlas.com/florida/pembroke-pines/,https://jewelrystoresatlas.com/stats/
+110,Torrance,CA,California,50,https://jewelrystoresatlas.com/california/torrance/,https://jewelrystoresatlas.com/stats/
+111,Grand Rapids,MI,Michigan,49,https://jewelrystoresatlas.com/michigan/grand-rapids/,https://jewelrystoresatlas.com/stats/
+112,Lincoln,NE,Nebraska,49,https://jewelrystoresatlas.com/nebraska/lincoln/,https://jewelrystoresatlas.com/stats/
+113,Southfield,MI,Michigan,49,https://jewelrystoresatlas.com/michigan/southfield/,https://jewelrystoresatlas.com/stats/
+114,Dayton,OH,Ohio,48,https://jewelrystoresatlas.com/ohio/dayton/,https://jewelrystoresatlas.com/stats/
+115,Myrtle Beach,SC,South Carolina,48,https://jewelrystoresatlas.com/south-carolina/myrtle-beach/,https://jewelrystoresatlas.com/stats/
+116,Kissimmee,FL,Florida,47,https://jewelrystoresatlas.com/florida/kissimmee/,https://jewelrystoresatlas.com/stats/
+117,Laredo,TX,Texas,47,https://jewelrystoresatlas.com/texas/laredo/,https://jewelrystoresatlas.com/stats/
+118,Santa Monica,CA,California,47,https://jewelrystoresatlas.com/california/santa-monica/,https://jewelrystoresatlas.com/stats/
+119,Tyler,TX,Texas,47,https://jewelrystoresatlas.com/texas/tyler/,https://jewelrystoresatlas.com/stats/
+120,Little Rock,AR,Arkansas,46,https://jewelrystoresatlas.com/arkansas/little-rock/,https://jewelrystoresatlas.com/stats/
+121,Saint Louis,MO,Missouri,46,https://jewelrystoresatlas.com/missouri/saint-louis/,https://jewelrystoresatlas.com/stats/
+122,Tallahassee,FL,Florida,46,https://jewelrystoresatlas.com/florida/tallahassee/,https://jewelrystoresatlas.com/stats/
+123,Anchorage,AK,Alaska,45,https://jewelrystoresatlas.com/alaska/anchorage/,https://jewelrystoresatlas.com/stats/
+124,Lafayette,LA,Louisiana,45,https://jewelrystoresatlas.com/louisiana/lafayette/,https://jewelrystoresatlas.com/stats/
+125,Lahaina,HI,Hawaii,45,https://jewelrystoresatlas.com/hawaii/lahaina/,https://jewelrystoresatlas.com/stats/
+126,Madison,WI,Wisconsin,45,https://jewelrystoresatlas.com/wisconsin/madison/,https://jewelrystoresatlas.com/stats/
+127,Ocala,FL,Florida,45,https://jewelrystoresatlas.com/florida/ocala/,https://jewelrystoresatlas.com/stats/
+128,Pompano Beach,FL,Florida,45,https://jewelrystoresatlas.com/florida/pompano-beach/,https://jewelrystoresatlas.com/stats/
+129,Providence,RI,Rhode Island,45,https://jewelrystoresatlas.com/rhode-island/providence/,https://jewelrystoresatlas.com/stats/
+130,Roseville,CA,California,45,https://jewelrystoresatlas.com/california/roseville/,https://jewelrystoresatlas.com/stats/
+131,Sedona,AZ,Arizona,45,https://jewelrystoresatlas.com/arizona/sedona/,https://jewelrystoresatlas.com/stats/
+132,Albany,NY,New York,44,https://jewelrystoresatlas.com/new-york/albany/,https://jewelrystoresatlas.com/stats/
+133,Annapolis,MD,Maryland,44,https://jewelrystoresatlas.com/maryland/annapolis/,https://jewelrystoresatlas.com/stats/
+134,Birmingham,AL,Alabama,44,https://jewelrystoresatlas.com/alabama/birmingham/,https://jewelrystoresatlas.com/stats/
+135,Cleveland,OH,Ohio,44,https://jewelrystoresatlas.com/ohio/cleveland/,https://jewelrystoresatlas.com/stats/
+136,Fayetteville,NC,North Carolina,44,https://jewelrystoresatlas.com/north-carolina/fayetteville/,https://jewelrystoresatlas.com/stats/
+137,Irvine,CA,California,44,https://jewelrystoresatlas.com/california/irvine/,https://jewelrystoresatlas.com/stats/
+138,Pensacola,FL,Florida,44,https://jewelrystoresatlas.com/florida/pensacola/,https://jewelrystoresatlas.com/stats/
+139,Tacoma,WA,Washington,44,https://jewelrystoresatlas.com/washington/tacoma/,https://jewelrystoresatlas.com/stats/
+140,Tempe,AZ,Arizona,44,https://jewelrystoresatlas.com/arizona/tempe/,https://jewelrystoresatlas.com/stats/
+141,Westminster,CA,California,44,https://jewelrystoresatlas.com/california/westminster/,https://jewelrystoresatlas.com/stats/
+142,Columbus,GA,Georgia,43,https://jewelrystoresatlas.com/georgia/columbus/,https://jewelrystoresatlas.com/stats/
+143,Doral,FL,Florida,43,https://jewelrystoresatlas.com/florida/doral/,https://jewelrystoresatlas.com/stats/
+144,Long Beach,CA,California,43,https://jewelrystoresatlas.com/california/long-beach/,https://jewelrystoresatlas.com/stats/
+145,Boise,ID,Idaho,42,https://jewelrystoresatlas.com/idaho/boise/,https://jewelrystoresatlas.com/stats/
+146,Coral Gables,FL,Florida,42,https://jewelrystoresatlas.com/florida/coral-gables/,https://jewelrystoresatlas.com/stats/
+147,Gainesville,FL,Florida,42,https://jewelrystoresatlas.com/florida/gainesville/,https://jewelrystoresatlas.com/stats/
+148,Henderson,NV,Nevada,42,https://jewelrystoresatlas.com/nevada/henderson/,https://jewelrystoresatlas.com/stats/
+149,Lancaster,PA,Pennsylvania,42,https://jewelrystoresatlas.com/pennsylvania/lancaster/,https://jewelrystoresatlas.com/stats/
+150,Stockton,CA,California,42,https://jewelrystoresatlas.com/california/stockton/,https://jewelrystoresatlas.com/stats/
+151,Toledo,OH,Ohio,42,https://jewelrystoresatlas.com/ohio/toledo/,https://jewelrystoresatlas.com/stats/
+152,Winston-Salem,NC,North Carolina,42,https://jewelrystoresatlas.com/north-carolina/winston-salem/,https://jewelrystoresatlas.com/stats/
+153,Alexandria,VA,Virginia,41,https://jewelrystoresatlas.com/virginia/alexandria/,https://jewelrystoresatlas.com/stats/
+154,Augusta,GA,Georgia,41,https://jewelrystoresatlas.com/georgia/augusta/,https://jewelrystoresatlas.com/stats/
+155,Flushing,NY,New York,41,https://jewelrystoresatlas.com/new-york/flushing/,https://jewelrystoresatlas.com/stats/
+156,Fullerton,CA,California,41,https://jewelrystoresatlas.com/california/fullerton/,https://jewelrystoresatlas.com/stats/
+157,Glendale,AZ,Arizona,41,https://jewelrystoresatlas.com/arizona/glendale/,https://jewelrystoresatlas.com/stats/
+158,McLean,VA,Virginia,41,https://jewelrystoresatlas.com/virginia/mclean/,https://jewelrystoresatlas.com/stats/
+159,Santa Barbara,CA,California,41,https://jewelrystoresatlas.com/california/santa-barbara/,https://jewelrystoresatlas.com/stats/
+160,Wilmington,DE,Delaware,41,https://jewelrystoresatlas.com/delaware/wilmington/,https://jewelrystoresatlas.com/stats/
+161,Daytona Beach,FL,Florida,40,https://jewelrystoresatlas.com/florida/daytona-beach/,https://jewelrystoresatlas.com/stats/
+162,Key West,FL,Florida,40,https://jewelrystoresatlas.com/florida/key-west/,https://jewelrystoresatlas.com/stats/
+163,King of Prussia,PA,Pennsylvania,40,https://jewelrystoresatlas.com/pennsylvania/king-of-prussia/,https://jewelrystoresatlas.com/stats/
+164,Santa Clara,CA,California,40,https://jewelrystoresatlas.com/california/santa-clara/,https://jewelrystoresatlas.com/stats/
+165,Springfield,MO,Missouri,40,https://jewelrystoresatlas.com/missouri/springfield/,https://jewelrystoresatlas.com/stats/
+166,Alpharetta,GA,Georgia,39,https://jewelrystoresatlas.com/georgia/alpharetta/,https://jewelrystoresatlas.com/stats/
+167,Miami Beach,FL,Florida,39,https://jewelrystoresatlas.com/florida/miami-beach/,https://jewelrystoresatlas.com/stats/
+168,Novi,MI,Michigan,39,https://jewelrystoresatlas.com/michigan/novi/,https://jewelrystoresatlas.com/stats/
+169,Orange,CA,California,39,https://jewelrystoresatlas.com/california/orange/,https://jewelrystoresatlas.com/stats/
+170,Santa Ana,CA,California,39,https://jewelrystoresatlas.com/california/santa-ana/,https://jewelrystoresatlas.com/stats/
+171,Santa Rosa,CA,California,39,https://jewelrystoresatlas.com/california/santa-rosa/,https://jewelrystoresatlas.com/stats/
+172,Schaumburg,IL,Illinois,39,https://jewelrystoresatlas.com/illinois/schaumburg/,https://jewelrystoresatlas.com/stats/
+173,Spokane,WA,Washington,39,https://jewelrystoresatlas.com/washington/spokane/,https://jewelrystoresatlas.com/stats/
+174,Staten Island,NY,New York,39,https://jewelrystoresatlas.com/new-york/staten-island/,https://jewelrystoresatlas.com/stats/
+175,White Plains,NY,New York,39,https://jewelrystoresatlas.com/new-york/white-plains/,https://jewelrystoresatlas.com/stats/
+176,Woodbridge,NJ,New Jersey,39,https://jewelrystoresatlas.com/new-jersey/woodbridge/,https://jewelrystoresatlas.com/stats/
+177,Woodbridge,VA,Virginia,39,https://jewelrystoresatlas.com/virginia/woodbridge/,https://jewelrystoresatlas.com/stats/
+178,Aurora,IL,Illinois,38,https://jewelrystoresatlas.com/illinois/aurora/,https://jewelrystoresatlas.com/stats/
+179,Norfolk,VA,Virginia,38,https://jewelrystoresatlas.com/virginia/norfolk/,https://jewelrystoresatlas.com/stats/
+180,St Augustine,FL,Florida,38,https://jewelrystoresatlas.com/florida/st-augustine/,https://jewelrystoresatlas.com/stats/
+181,Sugar Land,TX,Texas,38,https://jewelrystoresatlas.com/texas/sugar-land/,https://jewelrystoresatlas.com/stats/
+182,Temecula,CA,California,38,https://jewelrystoresatlas.com/california/temecula/,https://jewelrystoresatlas.com/stats/
+183,Aurora,CO,Colorado,37,https://jewelrystoresatlas.com/colorado/aurora/,https://jewelrystoresatlas.com/stats/
+184,Burbank,CA,California,37,https://jewelrystoresatlas.com/california/burbank/,https://jewelrystoresatlas.com/stats/
+185,Lakewood,CO,Colorado,37,https://jewelrystoresatlas.com/colorado/lakewood/,https://jewelrystoresatlas.com/stats/
+186,Modesto,CA,California,37,https://jewelrystoresatlas.com/california/modesto/,https://jewelrystoresatlas.com/stats/
+187,Orland Park,IL,Illinois,37,https://jewelrystoresatlas.com/illinois/orland-park/,https://jewelrystoresatlas.com/stats/
+188,Riverside,CA,California,37,https://jewelrystoresatlas.com/california/riverside/,https://jewelrystoresatlas.com/stats/
+189,Akron,OH,Ohio,36,https://jewelrystoresatlas.com/ohio/akron/,https://jewelrystoresatlas.com/stats/
+190,Aspen,CO,Colorado,36,https://jewelrystoresatlas.com/colorado/aspen/,https://jewelrystoresatlas.com/stats/
+191,Bloomington,MN,Minnesota,36,https://jewelrystoresatlas.com/minnesota/bloomington/,https://jewelrystoresatlas.com/stats/
+192,Durham,NC,North Carolina,36,https://jewelrystoresatlas.com/north-carolina/durham/,https://jewelrystoresatlas.com/stats/
+193,Garden City,NY,New York,36,https://jewelrystoresatlas.com/new-york/garden-city/,https://jewelrystoresatlas.com/stats/
+194,Sunrise,FL,Florida,36,https://jewelrystoresatlas.com/florida/sunrise/,https://jewelrystoresatlas.com/stats/
+195,Tustin,CA,California,36,https://jewelrystoresatlas.com/california/tustin/,https://jewelrystoresatlas.com/stats/
+196,Ventura,CA,California,36,https://jewelrystoresatlas.com/california/ventura/,https://jewelrystoresatlas.com/stats/
+197,Amarillo,TX,Texas,35,https://jewelrystoresatlas.com/texas/amarillo/,https://jewelrystoresatlas.com/stats/
+198,Bethesda,MD,Maryland,35,https://jewelrystoresatlas.com/maryland/bethesda/,https://jewelrystoresatlas.com/stats/
+199,Fort Wayne,IN,Indiana,35,https://jewelrystoresatlas.com/indiana/fort-wayne/,https://jewelrystoresatlas.com/stats/
+200,Garland,TX,Texas,35,https://jewelrystoresatlas.com/texas/garland/,https://jewelrystoresatlas.com/stats/
+201,Gilbert,AZ,Arizona,35,https://jewelrystoresatlas.com/arizona/gilbert/,https://jewelrystoresatlas.com/stats/
+202,Irving,TX,Texas,35,https://jewelrystoresatlas.com/texas/irving/,https://jewelrystoresatlas.com/stats/
+203,Palo Alto,CA,California,35,https://jewelrystoresatlas.com/california/palo-alto/,https://jewelrystoresatlas.com/stats/
+204,Spring,TX,Texas,35,https://jewelrystoresatlas.com/texas/spring/,https://jewelrystoresatlas.com/stats/
+205,The Woodlands,TX,Texas,35,https://jewelrystoresatlas.com/texas/the-woodlands/,https://jewelrystoresatlas.com/stats/
+206,Walnut Creek,CA,California,35,https://jewelrystoresatlas.com/california/walnut-creek/,https://jewelrystoresatlas.com/stats/
+207,Boulder,CO,Colorado,34,https://jewelrystoresatlas.com/colorado/boulder/,https://jewelrystoresatlas.com/stats/
+208,Bradenton,FL,Florida,34,https://jewelrystoresatlas.com/florida/bradenton/,https://jewelrystoresatlas.com/stats/
+209,Chesapeake,VA,Virginia,34,https://jewelrystoresatlas.com/virginia/chesapeake/,https://jewelrystoresatlas.com/stats/
+210,Decatur,GA,Georgia,34,https://jewelrystoresatlas.com/georgia/decatur/,https://jewelrystoresatlas.com/stats/
+211,Des Moines,IA,Iowa,34,https://jewelrystoresatlas.com/iowa/des-moines/,https://jewelrystoresatlas.com/stats/
+212,Fort Collins,CO,Colorado,34,https://jewelrystoresatlas.com/colorado/fort-collins/,https://jewelrystoresatlas.com/stats/
+213,Jersey City,NJ,New Jersey,34,https://jewelrystoresatlas.com/new-jersey/jersey-city/,https://jewelrystoresatlas.com/stats/
+214,Katy,TX,Texas,34,https://jewelrystoresatlas.com/texas/katy/,https://jewelrystoresatlas.com/stats/
+215,National City,CA,California,34,https://jewelrystoresatlas.com/california/national-city/,https://jewelrystoresatlas.com/stats/
+216,Newark,DE,Delaware,34,https://jewelrystoresatlas.com/delaware/newark/,https://jewelrystoresatlas.com/stats/
+217,Anaheim,CA,California,33,https://jewelrystoresatlas.com/california/anaheim/,https://jewelrystoresatlas.com/stats/
+218,Bend,OR,Oregon,33,https://jewelrystoresatlas.com/oregon/bend/,https://jewelrystoresatlas.com/stats/
+219,Cherry Hill,NJ,New Jersey,33,https://jewelrystoresatlas.com/new-jersey/cherry-hill/,https://jewelrystoresatlas.com/stats/
+220,Cranston,RI,Rhode Island,33,https://jewelrystoresatlas.com/rhode-island/cranston/,https://jewelrystoresatlas.com/stats/
+221,Delray Beach,FL,Florida,33,https://jewelrystoresatlas.com/florida/delray-beach/,https://jewelrystoresatlas.com/stats/
+222,Eugene,OR,Oregon,33,https://jewelrystoresatlas.com/oregon/eugene/,https://jewelrystoresatlas.com/stats/
+223,Laguna Beach,CA,California,33,https://jewelrystoresatlas.com/california/laguna-beach/,https://jewelrystoresatlas.com/stats/
+224,Lubbock,TX,Texas,33,https://jewelrystoresatlas.com/texas/lubbock/,https://jewelrystoresatlas.com/stats/
+225,Melbourne,FL,Florida,33,https://jewelrystoresatlas.com/florida/melbourne/,https://jewelrystoresatlas.com/stats/
+226,Mission Viejo,CA,California,33,https://jewelrystoresatlas.com/california/mission-viejo/,https://jewelrystoresatlas.com/stats/
+227,Rancho Cucamonga,CA,California,33,https://jewelrystoresatlas.com/california/rancho-cucamonga/,https://jewelrystoresatlas.com/stats/
+228,Silver Spring,MD,Maryland,33,https://jewelrystoresatlas.com/maryland/silver-spring/,https://jewelrystoresatlas.com/stats/
+229,Warwick,RI,Rhode Island,33,https://jewelrystoresatlas.com/rhode-island/warwick/,https://jewelrystoresatlas.com/stats/
+230,Wayne,NJ,New Jersey,33,https://jewelrystoresatlas.com/new-jersey/wayne/,https://jewelrystoresatlas.com/stats/
+231,Beaumont,TX,Texas,32,https://jewelrystoresatlas.com/texas/beaumont/,https://jewelrystoresatlas.com/stats/
+232,Brea,CA,California,32,https://jewelrystoresatlas.com/california/brea/,https://jewelrystoresatlas.com/stats/
+233,Cape Coral,FL,Florida,32,https://jewelrystoresatlas.com/florida/cape-coral/,https://jewelrystoresatlas.com/stats/
+234,Columbia,MD,Maryland,32,https://jewelrystoresatlas.com/maryland/columbia/,https://jewelrystoresatlas.com/stats/
+235,Franklin,TN,Tennessee,32,https://jewelrystoresatlas.com/tennessee/franklin/,https://jewelrystoresatlas.com/stats/
+236,Greenwich,CT,Connecticut,32,https://jewelrystoresatlas.com/connecticut/greenwich/,https://jewelrystoresatlas.com/stats/
+237,Ontario,CA,California,32,https://jewelrystoresatlas.com/california/ontario/,https://jewelrystoresatlas.com/stats/
+238,Palm Beach Gardens,FL,Florida,32,https://jewelrystoresatlas.com/florida/palm-beach-gardens/,https://jewelrystoresatlas.com/stats/
+239,Stuart,FL,Florida,32,https://jewelrystoresatlas.com/florida/stuart/,https://jewelrystoresatlas.com/stats/
+240,Ann Arbor,MI,Michigan,31,https://jewelrystoresatlas.com/michigan/ann-arbor/,https://jewelrystoresatlas.com/stats/
+241,Arlington,VA,Virginia,31,https://jewelrystoresatlas.com/virginia/arlington/,https://jewelrystoresatlas.com/stats/
+242,Boynton Beach,FL,Florida,31,https://jewelrystoresatlas.com/florida/boynton-beach/,https://jewelrystoresatlas.com/stats/
+243,Buford,GA,Georgia,31,https://jewelrystoresatlas.com/georgia/buford/,https://jewelrystoresatlas.com/stats/
+244,Canoga Park,CA,California,31,https://jewelrystoresatlas.com/california/canoga-park/,https://jewelrystoresatlas.com/stats/
+245,El Cajon,CA,California,31,https://jewelrystoresatlas.com/california/el-cajon/,https://jewelrystoresatlas.com/stats/
+246,Elizabeth,NJ,New Jersey,31,https://jewelrystoresatlas.com/new-jersey/elizabeth/,https://jewelrystoresatlas.com/stats/
+247,Fairfax,VA,Virginia,31,https://jewelrystoresatlas.com/virginia/fairfax/,https://jewelrystoresatlas.com/stats/
+248,Humble,TX,Texas,31,https://jewelrystoresatlas.com/texas/humble/,https://jewelrystoresatlas.com/stats/
+249,Montgomery,AL,Alabama,31,https://jewelrystoresatlas.com/alabama/montgomery/,https://jewelrystoresatlas.com/stats/
+250,Newport,RI,Rhode Island,31,https://jewelrystoresatlas.com/rhode-island/newport/,https://jewelrystoresatlas.com/stats/

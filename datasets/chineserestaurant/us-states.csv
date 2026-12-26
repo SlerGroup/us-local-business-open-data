@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,5610,39431263,14.23,64.3,1.6,https://chineserestaurantatlas.com/stats/
+NY,New York,3960,19867248,19.93,58.1,0.6,https://chineserestaurantatlas.com/stats/
+TX,Texas,2611,31290831,8.34,65.5,1.1,https://chineserestaurantatlas.com/stats/
+FL,Florida,2400,23372215,10.27,65.4,1.2,https://chineserestaurantatlas.com/stats/
+PA,Pennsylvania,1708,13078751,13.06,63.9,1.9,https://chineserestaurantatlas.com/stats/
+NJ,New Jersey,1583,9500851,16.66,62.1,1.5,https://chineserestaurantatlas.com/stats/
+IL,Illinois,1427,12710158,11.23,69.2,0.9,https://chineserestaurantatlas.com/stats/
+GA,Georgia,1178,11180878,10.54,64.1,1.4,https://chineserestaurantatlas.com/stats/
+VA,Virginia,1142,8811195,12.96,68.0,0.8,https://chineserestaurantatlas.com/stats/
+OH,Ohio,1082,11883304,9.11,68.4,1.7,https://chineserestaurantatlas.com/stats/
+NC,North Carolina,1071,11046024,9.7,65.5,2.0,https://chineserestaurantatlas.com/stats/
+MA,Massachusetts,990,7136171,13.87,66.8,1.4,https://chineserestaurantatlas.com/stats/
+MI,Michigan,881,10140459,8.69,68.7,0.9,https://chineserestaurantatlas.com/stats/
+MD,Maryland,814,6263220,13.0,65.8,1.2,https://chineserestaurantatlas.com/stats/
+WA,Washington,767,7958180,9.64,66.4,1.3,https://chineserestaurantatlas.com/stats/
+MO,Missouri,750,6245466,12.01,59.3,1.1,https://chineserestaurantatlas.com/stats/
+AZ,Arizona,628,7582384,8.28,69.6,1.0,https://chineserestaurantatlas.com/stats/
+SC,South Carolina,574,5478831,10.48,65.3,1.4,https://chineserestaurantatlas.com/stats/
+IN,Indiana,558,6924275,8.06,63.3,0.2,https://chineserestaurantatlas.com/stats/
+CT,Connecticut,547,3675069,14.88,70.4,0.9,https://chineserestaurantatlas.com/stats/
+TN,Tennessee,531,7227750,7.35,64.8,2.4,https://chineserestaurantatlas.com/stats/
+CO,Colorado,514,5957493,8.63,65.2,2.1,https://chineserestaurantatlas.com/stats/
+OR,Oregon,488,4272371,11.42,70.3,1.4,https://chineserestaurantatlas.com/stats/
+WI,Wisconsin,485,5960975,8.14,69.3,1.2,https://chineserestaurantatlas.com/stats/
+MN,Minnesota,480,5793151,8.29,72.3,2.9,https://chineserestaurantatlas.com/stats/
+NV,Nevada,417,3267467,12.76,66.4,0.5,https://chineserestaurantatlas.com/stats/
+AL,Alabama,410,5157699,7.95,66.6,1.5,https://chineserestaurantatlas.com/stats/
+LA,Louisiana,394,4597740,8.57,61.4,1.3,https://chineserestaurantatlas.com/stats/
+OK,Oklahoma,368,4095393,8.99,69.8,0.5,https://chineserestaurantatlas.com/stats/
+KY,Kentucky,319,4588372,6.95,65.2,0.0,https://chineserestaurantatlas.com/stats/
+KS,Kansas,303,2970606,10.2,70.3,0.7,https://chineserestaurantatlas.com/stats/
+UT,Utah,284,3503613,8.11,65.8,1.1,https://chineserestaurantatlas.com/stats/
+IA,Iowa,283,3241488,8.73,60.1,1.1,https://chineserestaurantatlas.com/stats/
+HI,Hawaii,236,1446146,16.32,69.9,3.4,https://chineserestaurantatlas.com/stats/
+MS,Mississippi,219,2943045,7.44,59.8,1.4,https://chineserestaurantatlas.com/stats/
+AR,Arkansas,210,3088354,6.8,56.7,1.9,https://chineserestaurantatlas.com/stats/
+NM,New Mexico,168,2130256,7.89,62.5,0.6,https://chineserestaurantatlas.com/stats/
+NE,Nebraska,167,2005465,8.33,72.5,0.0,https://chineserestaurantatlas.com/stats/
+NH,New Hampshire,162,1409032,11.5,70.4,1.9,https://chineserestaurantatlas.com/stats/
+ME,Maine,154,1405012,10.96,63.6,1.3,https://chineserestaurantatlas.com/stats/
+RI,Rhode Island,151,1112308,13.58,64.9,4.0,https://chineserestaurantatlas.com/stats/
+ID,Idaho,146,2001619,7.29,63.7,0.0,https://chineserestaurantatlas.com/stats/
+DE,Delaware,144,1051917,13.69,63.9,0.7,https://chineserestaurantatlas.com/stats/
+WV,West Virginia,131,1769979,7.4,61.1,0.8,https://chineserestaurantatlas.com/stats/
+DC,District of Columbia,122,702250,17.37,73.0,0.8,https://chineserestaurantatlas.com/stats/
+MT,Montana,83,1137233,7.3,61.4,6.0,https://chineserestaurantatlas.com/stats/
+VT,Vermont,71,648493,10.95,66.2,1.4,https://chineserestaurantatlas.com/stats/
+AK,Alaska,59,740133,7.97,66.1,1.7,https://chineserestaurantatlas.com/stats/
+SD,South Dakota,54,924669,5.84,57.4,0.0,https://chineserestaurantatlas.com/stats/
+ND,North Dakota,46,796568,5.77,67.4,0.0,https://chineserestaurantatlas.com/stats/
+WY,Wyoming,44,587618,7.49,59.1,4.5,https://chineserestaurantatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,609,39431263,1.54,80.3,0.0,https://movietheateratlas.com/stats/
+TX,Texas,423,31290831,1.35,79.0,0.0,https://movietheateratlas.com/stats/
+NY,New York,337,19867248,1.7,75.4,0.3,https://movietheateratlas.com/stats/
+FL,Florida,294,23372215,1.26,74.8,0.0,https://movietheateratlas.com/stats/
+PA,Pennsylvania,205,13078751,1.57,79.5,0.0,https://movietheateratlas.com/stats/
+OH,Ohio,197,11883304,1.66,84.8,0.0,https://movietheateratlas.com/stats/
+IL,Illinois,190,12710158,1.49,83.2,0.0,https://movietheateratlas.com/stats/
+GA,Georgia,158,11180878,1.41,74.1,0.0,https://movietheateratlas.com/stats/
+MI,Michigan,155,10140459,1.53,81.9,0.0,https://movietheateratlas.com/stats/
+NC,North Carolina,149,11046024,1.35,80.5,0.0,https://movietheateratlas.com/stats/
+NJ,New Jersey,134,9500851,1.41,76.1,0.0,https://movietheateratlas.com/stats/
+WA,Washington,130,7958180,1.63,84.6,0.0,https://movietheateratlas.com/stats/
+VA,Virginia,129,8811195,1.46,79.1,0.0,https://movietheateratlas.com/stats/
+TN,Tennessee,124,7227750,1.72,79.8,0.8,https://movietheateratlas.com/stats/
+IN,Indiana,122,6924275,1.76,86.1,0.0,https://movietheateratlas.com/stats/
+MO,Missouri,115,6245466,1.84,87.0,0.0,https://movietheateratlas.com/stats/
+MN,Minnesota,110,5793151,1.9,85.5,0.0,https://movietheateratlas.com/stats/
+WI,Wisconsin,102,5960975,1.71,87.3,0.0,https://movietheateratlas.com/stats/
+MA,Massachusetts,98,7136171,1.37,78.6,0.0,https://movietheateratlas.com/stats/
+AZ,Arizona,94,7582384,1.24,81.9,0.0,https://movietheateratlas.com/stats/
+MD,Maryland,94,6263220,1.5,80.9,0.0,https://movietheateratlas.com/stats/
+CO,Colorado,93,5957493,1.56,76.3,0.0,https://movietheateratlas.com/stats/
+OR,Oregon,83,4272371,1.94,86.7,0.0,https://movietheateratlas.com/stats/
+KY,Kentucky,73,4588372,1.59,82.2,0.0,https://movietheateratlas.com/stats/
+OK,Oklahoma,73,4095393,1.78,80.8,0.0,https://movietheateratlas.com/stats/
+IA,Iowa,70,3241488,2.16,85.7,0.0,https://movietheateratlas.com/stats/
+KS,Kansas,65,2970606,2.19,78.5,0.0,https://movietheateratlas.com/stats/
+SC,South Carolina,65,5478831,1.19,72.3,0.0,https://movietheateratlas.com/stats/
+CT,Connecticut,63,3675069,1.71,63.5,0.0,https://movietheateratlas.com/stats/
+AL,Alabama,59,5157699,1.14,76.3,0.0,https://movietheateratlas.com/stats/
+NE,Nebraska,58,2005465,2.89,86.2,0.0,https://movietheateratlas.com/stats/
+UT,Utah,56,3503613,1.6,91.1,0.0,https://movietheateratlas.com/stats/
+AR,Arkansas,55,3088354,1.78,81.8,0.0,https://movietheateratlas.com/stats/
+NV,Nevada,43,3267467,1.32,79.1,0.0,https://movietheateratlas.com/stats/
+ID,Idaho,39,2001619,1.95,89.7,0.0,https://movietheateratlas.com/stats/
+WV,West Virginia,38,1769979,2.15,89.5,0.0,https://movietheateratlas.com/stats/
+LA,Louisiana,37,4597740,0.8,78.4,0.0,https://movietheateratlas.com/stats/
+MS,Mississippi,37,2943045,1.26,70.3,0.0,https://movietheateratlas.com/stats/
+NH,New Hampshire,35,1409032,2.48,85.7,0.0,https://movietheateratlas.com/stats/
+NM,New Mexico,35,2130256,1.64,88.6,0.0,https://movietheateratlas.com/stats/
+ME,Maine,32,1405012,2.28,90.6,0.0,https://movietheateratlas.com/stats/
+MT,Montana,31,1137233,2.73,80.6,0.0,https://movietheateratlas.com/stats/
+HI,Hawaii,28,1446146,1.94,75.0,0.0,https://movietheateratlas.com/stats/
+SD,South Dakota,24,924669,2.6,87.5,0.0,https://movietheateratlas.com/stats/
+WY,Wyoming,23,587618,3.91,87.0,0.0,https://movietheateratlas.com/stats/
+ND,North Dakota,21,796568,2.64,85.7,0.0,https://movietheateratlas.com/stats/
+VT,Vermont,19,648493,2.93,84.2,0.0,https://movietheateratlas.com/stats/
+RI,Rhode Island,18,1112308,1.62,83.3,0.0,https://movietheateratlas.com/stats/
+DE,Delaware,17,1051917,1.62,70.6,0.0,https://movietheateratlas.com/stats/
+AK,Alaska,14,740133,1.89,85.7,0.0,https://movietheateratlas.com/stats/
+DC,District of Columbia,9,702250,1.28,88.9,0.0,https://movietheateratlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,291,https://thebookstoreatlas.com/new-york/new-york/,https://thebookstoreatlas.com/stats/
+2,Chicago,IL,Illinois,155,https://thebookstoreatlas.com/illinois/chicago/,https://thebookstoreatlas.com/stats/
+3,Los Angeles,CA,California,145,https://thebookstoreatlas.com/california/los-angeles/,https://thebookstoreatlas.com/stats/
+4,Houston,TX,Texas,107,https://thebookstoreatlas.com/texas/houston/,https://thebookstoreatlas.com/stats/
+5,Brooklyn,NY,New York,95,https://thebookstoreatlas.com/new-york/brooklyn/,https://thebookstoreatlas.com/stats/
+6,Seattle,WA,Washington,95,https://thebookstoreatlas.com/washington/seattle/,https://thebookstoreatlas.com/stats/
+7,San Francisco,CA,California,92,https://thebookstoreatlas.com/california/san-francisco/,https://thebookstoreatlas.com/stats/
+8,Portland,OR,Oregon,90,https://thebookstoreatlas.com/oregon/portland/,https://thebookstoreatlas.com/stats/
+9,Philadelphia,PA,Pennsylvania,83,https://thebookstoreatlas.com/pennsylvania/philadelphia/,https://thebookstoreatlas.com/stats/
+10,San Antonio,TX,Texas,78,https://thebookstoreatlas.com/texas/san-antonio/,https://thebookstoreatlas.com/stats/
+11,Las Vegas,NV,Nevada,74,https://thebookstoreatlas.com/nevada/las-vegas/,https://thebookstoreatlas.com/stats/
+12,Austin,TX,Texas,65,https://thebookstoreatlas.com/texas/austin/,https://thebookstoreatlas.com/stats/
+13,San Diego,CA,California,65,https://thebookstoreatlas.com/california/san-diego/,https://thebookstoreatlas.com/stats/
+14,Denver,CO,Colorado,63,https://thebookstoreatlas.com/colorado/denver/,https://thebookstoreatlas.com/stats/
+15,Dallas,TX,Texas,54,https://thebookstoreatlas.com/texas/dallas/,https://thebookstoreatlas.com/stats/
+16,Minneapolis,MN,Minnesota,50,https://thebookstoreatlas.com/minnesota/minneapolis/,https://thebookstoreatlas.com/stats/
+17,Washington,DC,District of Columbia,50,https://thebookstoreatlas.com/district-of-columbia/washington/,https://thebookstoreatlas.com/stats/
+18,Indianapolis,IN,Indiana,48,https://thebookstoreatlas.com/indiana/indianapolis/,https://thebookstoreatlas.com/stats/
+19,Cincinnati,OH,Ohio,47,https://thebookstoreatlas.com/ohio/cincinnati/,https://thebookstoreatlas.com/stats/
+20,Miami,FL,Florida,47,https://thebookstoreatlas.com/florida/miami/,https://thebookstoreatlas.com/stats/
+21,Orlando,FL,Florida,44,https://thebookstoreatlas.com/florida/orlando/,https://thebookstoreatlas.com/stats/
+22,Raleigh,NC,North Carolina,44,https://thebookstoreatlas.com/north-carolina/raleigh/,https://thebookstoreatlas.com/stats/
+23,Nashville,TN,Tennessee,43,https://thebookstoreatlas.com/tennessee/nashville/,https://thebookstoreatlas.com/stats/
+24,Baltimore,MD,Maryland,42,https://thebookstoreatlas.com/maryland/baltimore/,https://thebookstoreatlas.com/stats/
+25,Phoenix,AZ,Arizona,42,https://thebookstoreatlas.com/arizona/phoenix/,https://thebookstoreatlas.com/stats/
+26,Boston,MA,Massachusetts,41,https://thebookstoreatlas.com/massachusetts/boston/,https://thebookstoreatlas.com/stats/
+27,Jacksonville,FL,Florida,41,https://thebookstoreatlas.com/florida/jacksonville/,https://thebookstoreatlas.com/stats/
+28,Pittsburgh,PA,Pennsylvania,41,https://thebookstoreatlas.com/pennsylvania/pittsburgh/,https://thebookstoreatlas.com/stats/
+29,Tampa,FL,Florida,41,https://thebookstoreatlas.com/florida/tampa/,https://thebookstoreatlas.com/stats/
+30,Albuquerque,NM,New Mexico,40,https://thebookstoreatlas.com/new-mexico/albuquerque/,https://thebookstoreatlas.com/stats/
+31,Atlanta,GA,Georgia,39,https://thebookstoreatlas.com/georgia/atlanta/,https://thebookstoreatlas.com/stats/
+32,Charlotte,NC,North Carolina,39,https://thebookstoreatlas.com/north-carolina/charlotte/,https://thebookstoreatlas.com/stats/
+33,Colorado Springs,CO,Colorado,39,https://thebookstoreatlas.com/colorado/colorado-springs/,https://thebookstoreatlas.com/stats/
+34,Columbus,OH,Ohio,37,https://thebookstoreatlas.com/ohio/columbus/,https://thebookstoreatlas.com/stats/
+35,Tucson,AZ,Arizona,37,https://thebookstoreatlas.com/arizona/tucson/,https://thebookstoreatlas.com/stats/
+36,Richmond,VA,Virginia,36,https://thebookstoreatlas.com/virginia/richmond/,https://thebookstoreatlas.com/stats/
+37,Sacramento,CA,California,36,https://thebookstoreatlas.com/california/sacramento/,https://thebookstoreatlas.com/stats/
+38,Knoxville,TN,Tennessee,35,https://thebookstoreatlas.com/tennessee/knoxville/,https://thebookstoreatlas.com/stats/
+39,Oklahoma City,OK,Oklahoma,34,https://thebookstoreatlas.com/oklahoma/oklahoma-city/,https://thebookstoreatlas.com/stats/
+40,Louisville,KY,Kentucky,33,https://thebookstoreatlas.com/kentucky/louisville/,https://thebookstoreatlas.com/stats/
+41,Milwaukee,WI,Wisconsin,33,https://thebookstoreatlas.com/wisconsin/milwaukee/,https://thebookstoreatlas.com/stats/
+42,Tulsa,OK,Oklahoma,33,https://thebookstoreatlas.com/oklahoma/tulsa/,https://thebookstoreatlas.com/stats/
+43,Oakland,CA,California,32,https://thebookstoreatlas.com/california/oakland/,https://thebookstoreatlas.com/stats/
+44,Salt Lake City,UT,Utah,31,https://thebookstoreatlas.com/utah/salt-lake-city/,https://thebookstoreatlas.com/stats/
+45,Detroit,MI,Michigan,30,https://thebookstoreatlas.com/michigan/detroit/,https://thebookstoreatlas.com/stats/
+46,Rochester,NY,New York,30,https://thebookstoreatlas.com/new-york/rochester/,https://thebookstoreatlas.com/stats/
+47,Bakersfield,CA,California,28,https://thebookstoreatlas.com/california/bakersfield/,https://thebookstoreatlas.com/stats/
+48,Berkeley,CA,California,28,https://thebookstoreatlas.com/california/berkeley/,https://thebookstoreatlas.com/stats/
+49,Buffalo,NY,New York,28,https://thebookstoreatlas.com/new-york/buffalo/,https://thebookstoreatlas.com/stats/
+50,Memphis,TN,Tennessee,28,https://thebookstoreatlas.com/tennessee/memphis/,https://thebookstoreatlas.com/stats/
+51,Cambridge,MA,Massachusetts,27,https://thebookstoreatlas.com/massachusetts/cambridge/,https://thebookstoreatlas.com/stats/
+52,Grand Rapids,MI,Michigan,27,https://thebookstoreatlas.com/michigan/grand-rapids/,https://thebookstoreatlas.com/stats/
+53,Lexington,KY,Kentucky,27,https://thebookstoreatlas.com/kentucky/lexington/,https://thebookstoreatlas.com/stats/
+54,Madison,WI,Wisconsin,27,https://thebookstoreatlas.com/wisconsin/madison/,https://thebookstoreatlas.com/stats/
+55,Spokane,WA,Washington,27,https://thebookstoreatlas.com/washington/spokane/,https://thebookstoreatlas.com/stats/
+56,Virginia Beach,VA,Virginia,27,https://thebookstoreatlas.com/virginia/virginia-beach/,https://thebookstoreatlas.com/stats/
+57,Kansas City,MO,Missouri,26,https://thebookstoreatlas.com/missouri/kansas-city/,https://thebookstoreatlas.com/stats/
+58,Mesa,AZ,Arizona,26,https://thebookstoreatlas.com/arizona/mesa/,https://thebookstoreatlas.com/stats/
+59,Omaha,NE,Nebraska,26,https://thebookstoreatlas.com/nebraska/omaha/,https://thebookstoreatlas.com/stats/
+60,San Jose,CA,California,26,https://thebookstoreatlas.com/california/san-jose/,https://thebookstoreatlas.com/stats/
+61,Savannah,GA,Georgia,26,https://thebookstoreatlas.com/georgia/savannah/,https://thebookstoreatlas.com/stats/
+62,Asheville,NC,North Carolina,25,https://thebookstoreatlas.com/north-carolina/asheville/,https://thebookstoreatlas.com/stats/
+63,Birmingham,AL,Alabama,25,https://thebookstoreatlas.com/alabama/birmingham/,https://thebookstoreatlas.com/stats/
+64,Fort Worth,TX,Texas,25,https://thebookstoreatlas.com/texas/fort-worth/,https://thebookstoreatlas.com/stats/
+65,New Orleans,LA,Louisiana,25,https://thebookstoreatlas.com/louisiana/new-orleans/,https://thebookstoreatlas.com/stats/
+66,El Paso,TX,Texas,24,https://thebookstoreatlas.com/texas/el-paso/,https://thebookstoreatlas.com/stats/
+67,Fresno,CA,California,24,https://thebookstoreatlas.com/california/fresno/,https://thebookstoreatlas.com/stats/
+68,Wichita,KS,Kansas,24,https://thebookstoreatlas.com/kansas/wichita/,https://thebookstoreatlas.com/stats/
+69,Wilmington,NC,North Carolina,24,https://thebookstoreatlas.com/north-carolina/wilmington/,https://thebookstoreatlas.com/stats/
+70,Long Beach,CA,California,23,https://thebookstoreatlas.com/california/long-beach/,https://thebookstoreatlas.com/stats/
+71,Marietta,GA,Georgia,23,https://thebookstoreatlas.com/georgia/marietta/,https://thebookstoreatlas.com/stats/
+72,Santa Fe,NM,New Mexico,23,https://thebookstoreatlas.com/new-mexico/santa-fe/,https://thebookstoreatlas.com/stats/
+73,Baton Rouge,LA,Louisiana,22,https://thebookstoreatlas.com/louisiana/baton-rouge/,https://thebookstoreatlas.com/stats/
+74,Fort Wayne,IN,Indiana,22,https://thebookstoreatlas.com/indiana/fort-wayne/,https://thebookstoreatlas.com/stats/
+75,St Louis,MO,Missouri,22,https://thebookstoreatlas.com/missouri/st-louis/,https://thebookstoreatlas.com/stats/
+76,Durham,NC,North Carolina,21,https://thebookstoreatlas.com/north-carolina/durham/,https://thebookstoreatlas.com/stats/
+77,Fort Myers,FL,Florida,21,https://thebookstoreatlas.com/florida/fort-myers/,https://thebookstoreatlas.com/stats/
+78,Lincoln,NE,Nebraska,21,https://thebookstoreatlas.com/nebraska/lincoln/,https://thebookstoreatlas.com/stats/
+79,Ann Arbor,MI,Michigan,20,https://thebookstoreatlas.com/michigan/ann-arbor/,https://thebookstoreatlas.com/stats/
+80,Columbia,SC,South Carolina,20,https://thebookstoreatlas.com/south-carolina/columbia/,https://thebookstoreatlas.com/stats/
+81,Honolulu,HI,Hawaii,20,https://thebookstoreatlas.com/hawaii/honolulu/,https://thebookstoreatlas.com/stats/
+82,Lansing,MI,Michigan,20,https://thebookstoreatlas.com/michigan/lansing/,https://thebookstoreatlas.com/stats/
+83,Tempe,AZ,Arizona,20,https://thebookstoreatlas.com/arizona/tempe/,https://thebookstoreatlas.com/stats/
+84,Charlottesville,VA,Virginia,19,https://thebookstoreatlas.com/virginia/charlottesville/,https://thebookstoreatlas.com/stats/
+85,Cleveland,OH,Ohio,19,https://thebookstoreatlas.com/ohio/cleveland/,https://thebookstoreatlas.com/stats/
+86,Corpus Christi,TX,Texas,19,https://thebookstoreatlas.com/texas/corpus-christi/,https://thebookstoreatlas.com/stats/
+87,Lancaster,PA,Pennsylvania,19,https://thebookstoreatlas.com/pennsylvania/lancaster/,https://thebookstoreatlas.com/stats/
+88,Providence,RI,Rhode Island,19,https://thebookstoreatlas.com/rhode-island/providence/,https://thebookstoreatlas.com/stats/
+89,Tacoma,WA,Washington,19,https://thebookstoreatlas.com/washington/tacoma/,https://thebookstoreatlas.com/stats/
+90,Tallahassee,FL,Florida,19,https://thebookstoreatlas.com/florida/tallahassee/,https://thebookstoreatlas.com/stats/
+91,Boise,ID,Idaho,18,https://thebookstoreatlas.com/idaho/boise/,https://thebookstoreatlas.com/stats/
+92,Chattanooga,TN,Tennessee,18,https://thebookstoreatlas.com/tennessee/chattanooga/,https://thebookstoreatlas.com/stats/
+93,Eugene,OR,Oregon,18,https://thebookstoreatlas.com/oregon/eugene/,https://thebookstoreatlas.com/stats/
+94,Lakeland,FL,Florida,18,https://thebookstoreatlas.com/florida/lakeland/,https://thebookstoreatlas.com/stats/
+95,Pasadena,CA,California,18,https://thebookstoreatlas.com/california/pasadena/,https://thebookstoreatlas.com/stats/
+96,Portland,ME,Maine,18,https://thebookstoreatlas.com/maine/portland/,https://thebookstoreatlas.com/stats/
+97,Reno,NV,Nevada,18,https://thebookstoreatlas.com/nevada/reno/,https://thebookstoreatlas.com/stats/
+98,Scottsdale,AZ,Arizona,18,https://thebookstoreatlas.com/arizona/scottsdale/,https://thebookstoreatlas.com/stats/
+99,Gainesville,FL,Florida,17,https://thebookstoreatlas.com/florida/gainesville/,https://thebookstoreatlas.com/stats/
+100,Greenville,SC,South Carolina,17,https://thebookstoreatlas.com/south-carolina/greenville/,https://thebookstoreatlas.com/stats/
+101,McAllen,TX,Texas,17,https://thebookstoreatlas.com/texas/mcallen/,https://thebookstoreatlas.com/stats/
+102,Myrtle Beach,SC,South Carolina,17,https://thebookstoreatlas.com/south-carolina/myrtle-beach/,https://thebookstoreatlas.com/stats/
+103,Winston-Salem,NC,North Carolina,17,https://thebookstoreatlas.com/north-carolina/winston-salem/,https://thebookstoreatlas.com/stats/
+104,Glendale,CA,California,16,https://thebookstoreatlas.com/california/glendale/,https://thebookstoreatlas.com/stats/
+105,Overland Park,KS,Kansas,16,https://thebookstoreatlas.com/kansas/overland-park/,https://thebookstoreatlas.com/stats/
+106,Roanoke,VA,Virginia,16,https://thebookstoreatlas.com/virginia/roanoke/,https://thebookstoreatlas.com/stats/
+107,Sarasota,FL,Florida,16,https://thebookstoreatlas.com/florida/sarasota/,https://thebookstoreatlas.com/stats/
+108,Springfield,MO,Missouri,16,https://thebookstoreatlas.com/missouri/springfield/,https://thebookstoreatlas.com/stats/
+109,Augusta,GA,Georgia,15,https://thebookstoreatlas.com/georgia/augusta/,https://thebookstoreatlas.com/stats/
+110,Charleston,SC,South Carolina,15,https://thebookstoreatlas.com/south-carolina/charleston/,https://thebookstoreatlas.com/stats/
+111,Dayton,OH,Ohio,15,https://thebookstoreatlas.com/ohio/dayton/,https://thebookstoreatlas.com/stats/
+112,Lakewood,CO,Colorado,15,https://thebookstoreatlas.com/colorado/lakewood/,https://thebookstoreatlas.com/stats/
+113,Little Rock,AR,Arkansas,15,https://thebookstoreatlas.com/arkansas/little-rock/,https://thebookstoreatlas.com/stats/
+114,Norfolk,VA,Virginia,15,https://thebookstoreatlas.com/virginia/norfolk/,https://thebookstoreatlas.com/stats/
+115,Riverside,CA,California,15,https://thebookstoreatlas.com/california/riverside/,https://thebookstoreatlas.com/stats/
+116,Silver Spring,MD,Maryland,15,https://thebookstoreatlas.com/maryland/silver-spring/,https://thebookstoreatlas.com/stats/
+117,St Paul,MN,Minnesota,15,https://thebookstoreatlas.com/minnesota/st-paul/,https://thebookstoreatlas.com/stats/
+118,Torrance,CA,California,15,https://thebookstoreatlas.com/california/torrance/,https://thebookstoreatlas.com/stats/
+119,Wilmington,DE,Delaware,15,https://thebookstoreatlas.com/delaware/wilmington/,https://thebookstoreatlas.com/stats/
+120,Anchorage,AK,Alaska,14,https://thebookstoreatlas.com/alaska/anchorage/,https://thebookstoreatlas.com/stats/
+121,Bloomington,IN,Indiana,14,https://thebookstoreatlas.com/indiana/bloomington/,https://thebookstoreatlas.com/stats/
+122,Boulder,CO,Colorado,14,https://thebookstoreatlas.com/colorado/boulder/,https://thebookstoreatlas.com/stats/
+123,Bronx,NY,New York,14,https://thebookstoreatlas.com/new-york/bronx/,https://thebookstoreatlas.com/stats/
+124,Columbus,GA,Georgia,14,https://thebookstoreatlas.com/georgia/columbus/,https://thebookstoreatlas.com/stats/
+125,Decatur,GA,Georgia,14,https://thebookstoreatlas.com/georgia/decatur/,https://thebookstoreatlas.com/stats/
+126,Fredericksburg,VA,Virginia,14,https://thebookstoreatlas.com/virginia/fredericksburg/,https://thebookstoreatlas.com/stats/
+127,Lubbock,TX,Texas,14,https://thebookstoreatlas.com/texas/lubbock/,https://thebookstoreatlas.com/stats/
+128,New Haven,CT,Connecticut,14,https://thebookstoreatlas.com/connecticut/new-haven/,https://thebookstoreatlas.com/stats/
+129,Pensacola,FL,Florida,14,https://thebookstoreatlas.com/florida/pensacola/,https://thebookstoreatlas.com/stats/
+130,St Petersburg,FL,Florida,14,https://thebookstoreatlas.com/florida/st-petersburg/,https://thebookstoreatlas.com/stats/
+131,Toledo,OH,Ohio,14,https://thebookstoreatlas.com/ohio/toledo/,https://thebookstoreatlas.com/stats/
+132,Ventura,CA,California,14,https://thebookstoreatlas.com/california/ventura/,https://thebookstoreatlas.com/stats/
+133,Akron,OH,Ohio,13,https://thebookstoreatlas.com/ohio/akron/,https://thebookstoreatlas.com/stats/
+134,Alexandria,VA,Virginia,13,https://thebookstoreatlas.com/virginia/alexandria/,https://thebookstoreatlas.com/stats/
+135,Amarillo,TX,Texas,13,https://thebookstoreatlas.com/texas/amarillo/,https://thebookstoreatlas.com/stats/
+136,Athens,GA,Georgia,13,https://thebookstoreatlas.com/georgia/athens/,https://thebookstoreatlas.com/stats/
+137,Columbia,MO,Missouri,13,https://thebookstoreatlas.com/missouri/columbia/,https://thebookstoreatlas.com/stats/
+138,Denton,TX,Texas,13,https://thebookstoreatlas.com/texas/denton/,https://thebookstoreatlas.com/stats/
+139,Fargo,ND,North Dakota,13,https://thebookstoreatlas.com/north-dakota/fargo/,https://thebookstoreatlas.com/stats/
+140,Fayetteville,NC,North Carolina,13,https://thebookstoreatlas.com/north-carolina/fayetteville/,https://thebookstoreatlas.com/stats/
+141,Fort Collins,CO,Colorado,13,https://thebookstoreatlas.com/colorado/fort-collins/,https://thebookstoreatlas.com/stats/
+142,Greensboro,NC,North Carolina,13,https://thebookstoreatlas.com/north-carolina/greensboro/,https://thebookstoreatlas.com/stats/
+143,Johnson City,TN,Tennessee,13,https://thebookstoreatlas.com/tennessee/johnson-city/,https://thebookstoreatlas.com/stats/
+144,Missoula,MT,Montana,13,https://thebookstoreatlas.com/montana/missoula/,https://thebookstoreatlas.com/stats/
+145,Mobile,AL,Alabama,13,https://thebookstoreatlas.com/alabama/mobile/,https://thebookstoreatlas.com/stats/
+146,Rockford,IL,Illinois,13,https://thebookstoreatlas.com/illinois/rockford/,https://thebookstoreatlas.com/stats/
+147,Syracuse,NY,New York,13,https://thebookstoreatlas.com/new-york/syracuse/,https://thebookstoreatlas.com/stats/
+148,Vancouver,WA,Washington,13,https://thebookstoreatlas.com/washington/vancouver/,https://thebookstoreatlas.com/stats/
+149,Allentown,PA,Pennsylvania,12,https://thebookstoreatlas.com/pennsylvania/allentown/,https://thebookstoreatlas.com/stats/
+150,Annapolis,MD,Maryland,12,https://thebookstoreatlas.com/maryland/annapolis/,https://thebookstoreatlas.com/stats/
+151,Beaumont,TX,Texas,12,https://thebookstoreatlas.com/texas/beaumont/,https://thebookstoreatlas.com/stats/
+152,Bradenton,FL,Florida,12,https://thebookstoreatlas.com/florida/bradenton/,https://thebookstoreatlas.com/stats/
+153,Evansville,IN,Indiana,12,https://thebookstoreatlas.com/indiana/evansville/,https://thebookstoreatlas.com/stats/
+154,Huntsville,AL,Alabama,12,https://thebookstoreatlas.com/alabama/huntsville/,https://thebookstoreatlas.com/stats/
+155,Lafayette,LA,Louisiana,12,https://thebookstoreatlas.com/louisiana/lafayette/,https://thebookstoreatlas.com/stats/
+156,Longmont,CO,Colorado,12,https://thebookstoreatlas.com/colorado/longmont/,https://thebookstoreatlas.com/stats/
+157,Macon,GA,Georgia,12,https://thebookstoreatlas.com/georgia/macon/,https://thebookstoreatlas.com/stats/
+158,Montgomery,AL,Alabama,12,https://thebookstoreatlas.com/alabama/montgomery/,https://thebookstoreatlas.com/stats/
+159,Murfreesboro,TN,Tennessee,12,https://thebookstoreatlas.com/tennessee/murfreesboro/,https://thebookstoreatlas.com/stats/
+160,Newark,NJ,New Jersey,12,https://thebookstoreatlas.com/new-jersey/newark/,https://thebookstoreatlas.com/stats/
+161,Norman,OK,Oklahoma,12,https://thebookstoreatlas.com/oklahoma/norman/,https://thebookstoreatlas.com/stats/
+162,Paducah,KY,Kentucky,12,https://thebookstoreatlas.com/kentucky/paducah/,https://thebookstoreatlas.com/stats/
+163,Saint Paul,MN,Minnesota,12,https://thebookstoreatlas.com/minnesota/saint-paul/,https://thebookstoreatlas.com/stats/
+164,Stockton,CA,California,12,https://thebookstoreatlas.com/california/stockton/,https://thebookstoreatlas.com/stats/
+165,Temecula,CA,California,12,https://thebookstoreatlas.com/california/temecula/,https://thebookstoreatlas.com/stats/
+166,Anaheim,CA,California,11,https://thebookstoreatlas.com/california/anaheim/,https://thebookstoreatlas.com/stats/
+167,Arlington,TX,Texas,11,https://thebookstoreatlas.com/texas/arlington/,https://thebookstoreatlas.com/stats/
+168,Bozeman,MT,Montana,11,https://thebookstoreatlas.com/montana/bozeman/,https://thebookstoreatlas.com/stats/
+169,Conroe,TX,Texas,11,https://thebookstoreatlas.com/texas/conroe/,https://thebookstoreatlas.com/stats/
+170,Davenport,IA,Iowa,11,https://thebookstoreatlas.com/iowa/davenport/,https://thebookstoreatlas.com/stats/
+171,Fairbanks,AK,Alaska,11,https://thebookstoreatlas.com/alaska/fairbanks/,https://thebookstoreatlas.com/stats/
+172,Frederick,MD,Maryland,11,https://thebookstoreatlas.com/maryland/frederick/,https://thebookstoreatlas.com/stats/
+173,Glendale,AZ,Arizona,11,https://thebookstoreatlas.com/arizona/glendale/,https://thebookstoreatlas.com/stats/
+174,Hampton,VA,Virginia,11,https://thebookstoreatlas.com/virginia/hampton/,https://thebookstoreatlas.com/stats/
+175,Harrisburg,PA,Pennsylvania,11,https://thebookstoreatlas.com/pennsylvania/harrisburg/,https://thebookstoreatlas.com/stats/
+176,Henderson,NV,Nevada,11,https://thebookstoreatlas.com/nevada/henderson/,https://thebookstoreatlas.com/stats/
+177,Jackson,MS,Mississippi,11,https://thebookstoreatlas.com/mississippi/jackson/,https://thebookstoreatlas.com/stats/
+178,Metairie,LA,Louisiana,11,https://thebookstoreatlas.com/louisiana/metairie/,https://thebookstoreatlas.com/stats/
+179,Morgantown,WV,West Virginia,11,https://thebookstoreatlas.com/west-virginia/morgantown/,https://thebookstoreatlas.com/stats/
+180,Northampton,MA,Massachusetts,11,https://thebookstoreatlas.com/massachusetts/northampton/,https://thebookstoreatlas.com/stats/
+181,Ocala,FL,Florida,11,https://thebookstoreatlas.com/florida/ocala/,https://thebookstoreatlas.com/stats/
+182,Ogden,UT,Utah,11,https://thebookstoreatlas.com/utah/ogden/,https://thebookstoreatlas.com/stats/
+183,Olympia,WA,Washington,11,https://thebookstoreatlas.com/washington/olympia/,https://thebookstoreatlas.com/stats/
+184,Provo,UT,Utah,11,https://thebookstoreatlas.com/utah/provo/,https://thebookstoreatlas.com/stats/
+185,Richardson,TX,Texas,11,https://thebookstoreatlas.com/texas/richardson/,https://thebookstoreatlas.com/stats/
+186,Salem,OR,Oregon,11,https://thebookstoreatlas.com/oregon/salem/,https://thebookstoreatlas.com/stats/
+187,Santa Ana,CA,California,11,https://thebookstoreatlas.com/california/santa-ana/,https://thebookstoreatlas.com/stats/
+188,Santa Barbara,CA,California,11,https://thebookstoreatlas.com/california/santa-barbara/,https://thebookstoreatlas.com/stats/
+189,Shreveport,LA,Louisiana,11,https://thebookstoreatlas.com/louisiana/shreveport/,https://thebookstoreatlas.com/stats/
+190,Summerville,SC,South Carolina,11,https://thebookstoreatlas.com/south-carolina/summerville/,https://thebookstoreatlas.com/stats/
+191,Topeka,KS,Kansas,11,https://thebookstoreatlas.com/kansas/topeka/,https://thebookstoreatlas.com/stats/
+192,Beaverton,OR,Oregon,10,https://thebookstoreatlas.com/oregon/beaverton/,https://thebookstoreatlas.com/stats/
+193,Burbank,CA,California,10,https://thebookstoreatlas.com/california/burbank/,https://thebookstoreatlas.com/stats/
+194,Cedar Park,TX,Texas,10,https://thebookstoreatlas.com/texas/cedar-park/,https://thebookstoreatlas.com/stats/
+195,Cedar Rapids,IA,Iowa,10,https://thebookstoreatlas.com/iowa/cedar-rapids/,https://thebookstoreatlas.com/stats/
+196,Clarksville,TN,Tennessee,10,https://thebookstoreatlas.com/tennessee/clarksville/,https://thebookstoreatlas.com/stats/
+197,Culver City,CA,California,10,https://thebookstoreatlas.com/california/culver-city/,https://thebookstoreatlas.com/stats/
+198,Duluth,MN,Minnesota,10,https://thebookstoreatlas.com/minnesota/duluth/,https://thebookstoreatlas.com/stats/
+199,Erie,PA,Pennsylvania,10,https://thebookstoreatlas.com/pennsylvania/erie/,https://thebookstoreatlas.com/stats/
+200,Evanston,IL,Illinois,10,https://thebookstoreatlas.com/illinois/evanston/,https://thebookstoreatlas.com/stats/
+201,Flint,MI,Michigan,10,https://thebookstoreatlas.com/michigan/flint/,https://thebookstoreatlas.com/stats/
+202,Flushing,NY,New York,10,https://thebookstoreatlas.com/new-york/flushing/,https://thebookstoreatlas.com/stats/
+203,Fort Lauderdale,FL,Florida,10,https://thebookstoreatlas.com/florida/fort-lauderdale/,https://thebookstoreatlas.com/stats/
+204,Gilbert,AZ,Arizona,10,https://thebookstoreatlas.com/arizona/gilbert/,https://thebookstoreatlas.com/stats/
+205,Henrico,VA,Virginia,10,https://thebookstoreatlas.com/virginia/henrico/,https://thebookstoreatlas.com/stats/
+206,Hobart,NY,New York,10,https://thebookstoreatlas.com/new-york/hobart/,https://thebookstoreatlas.com/stats/
+207,Johnstown,PA,Pennsylvania,10,https://thebookstoreatlas.com/pennsylvania/johnstown/,https://thebookstoreatlas.com/stats/
+208,Kalamazoo,MI,Michigan,10,https://thebookstoreatlas.com/michigan/kalamazoo/,https://thebookstoreatlas.com/stats/
+209,Kissimmee,FL,Florida,10,https://thebookstoreatlas.com/florida/kissimmee/,https://thebookstoreatlas.com/stats/
+210,Littleton,CO,Colorado,10,https://thebookstoreatlas.com/colorado/littleton/,https://thebookstoreatlas.com/stats/
+211,Lynchburg,VA,Virginia,10,https://thebookstoreatlas.com/virginia/lynchburg/,https://thebookstoreatlas.com/stats/
+212,Madison,AL,Alabama,10,https://thebookstoreatlas.com/alabama/madison/,https://thebookstoreatlas.com/stats/
+213,Midlothian,VA,Virginia,10,https://thebookstoreatlas.com/virginia/midlothian/,https://thebookstoreatlas.com/stats/
+214,Naperville,IL,Illinois,10,https://thebookstoreatlas.com/illinois/naperville/,https://thebookstoreatlas.com/stats/
+215,Orange,CA,California,10,https://thebookstoreatlas.com/california/orange/,https://thebookstoreatlas.com/stats/
+216,Rapid City,SD,South Dakota,10,https://thebookstoreatlas.com/south-dakota/rapid-city/,https://thebookstoreatlas.com/stats/
+217,Rochester,MN,Minnesota,10,https://thebookstoreatlas.com/minnesota/rochester/,https://thebookstoreatlas.com/stats/
+218,Rockville,MD,Maryland,10,https://thebookstoreatlas.com/maryland/rockville/,https://thebookstoreatlas.com/stats/
+219,Slidell,LA,Louisiana,10,https://thebookstoreatlas.com/louisiana/slidell/,https://thebookstoreatlas.com/stats/
+220,Williamsburg,VA,Virginia,10,https://thebookstoreatlas.com/virginia/williamsburg/,https://thebookstoreatlas.com/stats/
+221,Worcester,MA,Massachusetts,10,https://thebookstoreatlas.com/massachusetts/worcester/,https://thebookstoreatlas.com/stats/
+222,York,PA,Pennsylvania,10,https://thebookstoreatlas.com/pennsylvania/york/,https://thebookstoreatlas.com/stats/
+223,Abilene,TX,Texas,9,https://thebookstoreatlas.com/texas/abilene/,https://thebookstoreatlas.com/stats/
+224,Albany,NY,New York,9,https://thebookstoreatlas.com/new-york/albany/,https://thebookstoreatlas.com/stats/
+225,Appleton,WI,Wisconsin,9,https://thebookstoreatlas.com/wisconsin/appleton/,https://thebookstoreatlas.com/stats/
+226,Ashland,OR,Oregon,9,https://thebookstoreatlas.com/oregon/ashland/,https://thebookstoreatlas.com/stats/
+227,Bellevue,WA,Washington,9,https://thebookstoreatlas.com/washington/bellevue/,https://thebookstoreatlas.com/stats/
+228,Bismarck,ND,North Dakota,9,https://thebookstoreatlas.com/north-dakota/bismarck/,https://thebookstoreatlas.com/stats/
+229,Brandon,FL,Florida,9,https://thebookstoreatlas.com/florida/brandon/,https://thebookstoreatlas.com/stats/
+230,Brookline,MA,Massachusetts,9,https://thebookstoreatlas.com/massachusetts/brookline/,https://thebookstoreatlas.com/stats/
+231,Brownsville,TX,Texas,9,https://thebookstoreatlas.com/texas/brownsville/,https://thebookstoreatlas.com/stats/
+232,Champaign,IL,Illinois,9,https://thebookstoreatlas.com/illinois/champaign/,https://thebookstoreatlas.com/stats/
+233,Cheyenne,WY,Wyoming,9,https://thebookstoreatlas.com/wyoming/cheyenne/,https://thebookstoreatlas.com/stats/
+234,Chula Vista,CA,California,9,https://thebookstoreatlas.com/california/chula-vista/,https://thebookstoreatlas.com/stats/
+235,Cleveland,TN,Tennessee,9,https://thebookstoreatlas.com/tennessee/cleveland/,https://thebookstoreatlas.com/stats/
+236,College Station,TX,Texas,9,https://thebookstoreatlas.com/texas/college-station/,https://thebookstoreatlas.com/stats/
+237,Des Moines,IA,Iowa,9,https://thebookstoreatlas.com/iowa/des-moines/,https://thebookstoreatlas.com/stats/
+238,Edmond,OK,Oklahoma,9,https://thebookstoreatlas.com/oklahoma/edmond/,https://thebookstoreatlas.com/stats/
+239,Fairfax,VA,Virginia,9,https://thebookstoreatlas.com/virginia/fairfax/,https://thebookstoreatlas.com/stats/
+240,Florence,KY,Kentucky,9,https://thebookstoreatlas.com/kentucky/florence/,https://thebookstoreatlas.com/stats/
+241,Franklin,TN,Tennessee,9,https://thebookstoreatlas.com/tennessee/franklin/,https://thebookstoreatlas.com/stats/
+242,Fremont,CA,California,9,https://thebookstoreatlas.com/california/fremont/,https://thebookstoreatlas.com/stats/
+243,Garden Grove,CA,California,9,https://thebookstoreatlas.com/california/garden-grove/,https://thebookstoreatlas.com/stats/
+244,Grand Forks,ND,North Dakota,9,https://thebookstoreatlas.com/north-dakota/grand-forks/,https://thebookstoreatlas.com/stats/
+245,Green Bay,WI,Wisconsin,9,https://thebookstoreatlas.com/wisconsin/green-bay/,https://thebookstoreatlas.com/stats/
+246,Hanover,PA,Pennsylvania,9,https://thebookstoreatlas.com/pennsylvania/hanover/,https://thebookstoreatlas.com/stats/
+247,Hattiesburg,MS,Mississippi,9,https://thebookstoreatlas.com/mississippi/hattiesburg/,https://thebookstoreatlas.com/stats/
+248,Hickory,NC,North Carolina,9,https://thebookstoreatlas.com/north-carolina/hickory/,https://thebookstoreatlas.com/stats/
+249,Holland,MI,Michigan,9,https://thebookstoreatlas.com/michigan/holland/,https://thebookstoreatlas.com/stats/
+250,Idaho Falls,ID,Idaho,9,https://thebookstoreatlas.com/idaho/idaho-falls/,https://thebookstoreatlas.com/stats/

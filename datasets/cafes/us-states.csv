@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,4650,39431263,11.79,65.6,4.0,https://cafesatlas.com/stats/
+NY,New York,2783,19867248,14.01,60.2,2.7,https://cafesatlas.com/stats/
+TX,Texas,2528,31290831,8.08,58.4,3.8,https://cafesatlas.com/stats/
+FL,Florida,2503,23372215,10.71,57.4,3.9,https://cafesatlas.com/stats/
+PA,Pennsylvania,1326,13078751,10.14,61.6,4.1,https://cafesatlas.com/stats/
+IL,Illinois,1266,12710158,9.96,60.8,4.2,https://cafesatlas.com/stats/
+NJ,New Jersey,974,9500851,10.25,60.9,5.5,https://cafesatlas.com/stats/
+WA,Washington,969,7958180,12.18,65.5,3.7,https://cafesatlas.com/stats/
+MA,Massachusetts,937,7136171,13.13,71.2,4.5,https://cafesatlas.com/stats/
+OH,Ohio,868,11883304,7.3,59.7,4.8,https://cafesatlas.com/stats/
+NC,North Carolina,854,11046024,7.73,57.6,4.8,https://cafesatlas.com/stats/
+MI,Michigan,848,10140459,8.36,59.0,3.9,https://cafesatlas.com/stats/
+GA,Georgia,845,11180878,7.56,54.1,5.0,https://cafesatlas.com/stats/
+VA,Virginia,718,8811195,8.15,63.0,3.6,https://cafesatlas.com/stats/
+WI,Wisconsin,672,5960975,11.27,60.3,5.2,https://cafesatlas.com/stats/
+CO,Colorado,653,5957493,10.96,67.8,5.1,https://cafesatlas.com/stats/
+OR,Oregon,642,4272371,15.03,66.0,4.2,https://cafesatlas.com/stats/
+MO,Missouri,625,6245466,10.01,54.6,2.9,https://cafesatlas.com/stats/
+AZ,Arizona,593,7582384,7.82,58.5,4.0,https://cafesatlas.com/stats/
+IN,Indiana,545,6924275,7.87,55.0,4.6,https://cafesatlas.com/stats/
+TN,Tennessee,537,7227750,7.43,52.9,2.2,https://cafesatlas.com/stats/
+MN,Minnesota,512,5793151,8.84,66.0,3.7,https://cafesatlas.com/stats/
+LA,Louisiana,447,4597740,9.72,54.8,6.3,https://cafesatlas.com/stats/
+SC,South Carolina,436,5478831,7.96,58.9,2.8,https://cafesatlas.com/stats/
+MD,Maryland,417,6263220,6.66,64.0,5.0,https://cafesatlas.com/stats/
+CT,Connecticut,413,3675069,11.24,66.6,5.3,https://cafesatlas.com/stats/
+OK,Oklahoma,385,4095393,9.4,56.6,3.6,https://cafesatlas.com/stats/
+AL,Alabama,364,5157699,7.06,50.8,2.2,https://cafesatlas.com/stats/
+IA,Iowa,340,3241488,10.49,57.1,4.4,https://cafesatlas.com/stats/
+KY,Kentucky,319,4588372,6.95,48.0,2.8,https://cafesatlas.com/stats/
+HI,Hawaii,304,1446146,21.02,62.5,2.6,https://cafesatlas.com/stats/
+NV,Nevada,282,3267467,8.63,64.5,2.5,https://cafesatlas.com/stats/
+NM,New Mexico,275,2130256,12.91,58.5,4.7,https://cafesatlas.com/stats/
+AR,Arkansas,267,3088354,8.65,46.8,3.0,https://cafesatlas.com/stats/
+UT,Utah,267,3503613,7.62,66.3,4.9,https://cafesatlas.com/stats/
+ME,Maine,258,1405012,18.36,63.2,2.3,https://cafesatlas.com/stats/
+MS,Mississippi,239,2943045,8.12,43.9,2.1,https://cafesatlas.com/stats/
+KS,Kansas,236,2970606,7.94,55.5,2.1,https://cafesatlas.com/stats/
+NH,New Hampshire,210,1409032,14.9,73.8,4.3,https://cafesatlas.com/stats/
+MT,Montana,196,1137233,17.23,58.7,7.1,https://cafesatlas.com/stats/
+DC,District of Columbia,189,702250,26.91,69.8,2.1,https://cafesatlas.com/stats/
+ID,Idaho,188,2001619,9.39,57.4,4.3,https://cafesatlas.com/stats/
+WV,West Virginia,187,1769979,10.57,44.4,5.3,https://cafesatlas.com/stats/
+NE,Nebraska,170,2005465,8.48,54.7,6.5,https://cafesatlas.com/stats/
+RI,Rhode Island,160,1112308,14.38,65.0,3.1,https://cafesatlas.com/stats/
+VT,Vermont,154,648493,23.75,61.0,1.3,https://cafesatlas.com/stats/
+AK,Alaska,152,740133,20.54,56.6,9.9,https://cafesatlas.com/stats/
+ND,North Dakota,96,796568,12.05,50.0,6.2,https://cafesatlas.com/stats/
+DE,Delaware,89,1051917,8.46,67.4,2.2,https://cafesatlas.com/stats/
+WY,Wyoming,89,587618,15.15,52.8,5.6,https://cafesatlas.com/stats/
+SD,South Dakota,86,924669,9.3,47.7,1.2,https://cafesatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2505,39431263,6.35,64.3,1.7,https://thaifoodatlas.com/stats/
+TX,Texas,912,31290831,2.91,67.8,4.6,https://thaifoodatlas.com/stats/
+NY,New York,865,19867248,4.35,66.1,1.3,https://thaifoodatlas.com/stats/
+FL,Florida,848,23372215,3.63,64.4,3.2,https://thaifoodatlas.com/stats/
+WA,Washington,661,7958180,8.31,69.1,1.4,https://thaifoodatlas.com/stats/
+OR,Oregon,470,4272371,11.0,66.4,1.5,https://thaifoodatlas.com/stats/
+IL,Illinois,409,12710158,3.22,67.0,1.7,https://thaifoodatlas.com/stats/
+VA,Virginia,372,8811195,4.22,72.8,2.7,https://thaifoodatlas.com/stats/
+MA,Massachusetts,353,7136171,4.95,74.8,1.1,https://thaifoodatlas.com/stats/
+GA,Georgia,299,11180878,2.67,68.2,2.7,https://thaifoodatlas.com/stats/
+MI,Michigan,292,10140459,2.88,65.1,0.7,https://thaifoodatlas.com/stats/
+PA,Pennsylvania,291,13078751,2.22,68.4,2.4,https://thaifoodatlas.com/stats/
+NJ,New Jersey,272,9500851,2.86,68.8,0.7,https://thaifoodatlas.com/stats/
+CO,Colorado,266,5957493,4.46,72.9,1.5,https://thaifoodatlas.com/stats/
+NC,North Carolina,265,11046024,2.4,68.3,2.3,https://thaifoodatlas.com/stats/
+AZ,Arizona,234,7582384,3.09,66.7,2.1,https://thaifoodatlas.com/stats/
+NV,Nevada,220,3267467,6.73,68.2,2.3,https://thaifoodatlas.com/stats/
+OH,Ohio,204,11883304,1.72,61.8,1.5,https://thaifoodatlas.com/stats/
+TN,Tennessee,176,7227750,2.44,66.5,1.7,https://thaifoodatlas.com/stats/
+HI,Hawaii,174,1446146,12.03,58.6,0.0,https://thaifoodatlas.com/stats/
+UT,Utah,174,3503613,4.97,65.5,2.9,https://thaifoodatlas.com/stats/
+MD,Maryland,160,6263220,2.55,75.6,0.6,https://thaifoodatlas.com/stats/
+MN,Minnesota,159,5793151,2.74,69.2,1.3,https://thaifoodatlas.com/stats/
+CT,Connecticut,154,3675069,4.19,75.3,1.9,https://thaifoodatlas.com/stats/
+SC,South Carolina,140,5478831,2.56,65.7,2.1,https://thaifoodatlas.com/stats/
+IN,Indiana,139,6924275,2.01,73.4,0.7,https://thaifoodatlas.com/stats/
+MO,Missouri,137,6245466,2.19,67.9,0.0,https://thaifoodatlas.com/stats/
+WI,Wisconsin,101,5960975,1.69,64.4,0.0,https://thaifoodatlas.com/stats/
+ME,Maine,97,1405012,6.9,78.4,5.2,https://thaifoodatlas.com/stats/
+OK,Oklahoma,94,4095393,2.3,60.6,2.1,https://thaifoodatlas.com/stats/
+AL,Alabama,80,5157699,1.55,65.0,1.2,https://thaifoodatlas.com/stats/
+LA,Louisiana,79,4597740,1.72,63.3,5.1,https://thaifoodatlas.com/stats/
+NH,New Hampshire,76,1409032,5.39,80.3,2.6,https://thaifoodatlas.com/stats/
+AR,Arkansas,69,3088354,2.23,55.1,0.0,https://thaifoodatlas.com/stats/
+DC,District of Columbia,69,702250,9.83,72.5,0.0,https://thaifoodatlas.com/stats/
+AK,Alaska,68,740133,9.19,54.4,8.8,https://thaifoodatlas.com/stats/
+KS,Kansas,63,2970606,2.12,69.8,3.2,https://thaifoodatlas.com/stats/
+ID,Idaho,62,2001619,3.1,67.7,1.6,https://thaifoodatlas.com/stats/
+KY,Kentucky,60,4588372,1.31,70.0,5.0,https://thaifoodatlas.com/stats/
+RI,Rhode Island,57,1112308,5.12,75.4,0.0,https://thaifoodatlas.com/stats/
+IA,Iowa,55,3241488,1.7,61.8,1.8,https://thaifoodatlas.com/stats/
+MS,Mississippi,54,2943045,1.83,40.7,0.0,https://thaifoodatlas.com/stats/
+NM,New Mexico,50,2130256,2.35,48.0,0.0,https://thaifoodatlas.com/stats/
+NE,Nebraska,48,2005465,2.39,72.9,0.0,https://thaifoodatlas.com/stats/
+VT,Vermont,38,648493,5.86,73.7,0.0,https://thaifoodatlas.com/stats/
+MT,Montana,35,1137233,3.08,57.1,0.0,https://thaifoodatlas.com/stats/
+DE,Delaware,24,1051917,2.28,75.0,0.0,https://thaifoodatlas.com/stats/
+WY,Wyoming,24,587618,4.08,54.2,4.2,https://thaifoodatlas.com/stats/
+ND,North Dakota,22,796568,2.76,59.1,0.0,https://thaifoodatlas.com/stats/
+WV,West Virginia,19,1769979,1.07,57.9,0.0,https://thaifoodatlas.com/stats/
+SD,South Dakota,15,924669,1.62,53.3,0.0,https://thaifoodatlas.com/stats/

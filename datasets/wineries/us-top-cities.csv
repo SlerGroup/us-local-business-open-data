@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Napa,CA,California,614,https://wineriesatlas.com/california/napa/,https://wineriesatlas.com/stats/
+2,Paso Robles,CA,California,325,https://wineriesatlas.com/california/paso-robles/,https://wineriesatlas.com/stats/
+3,Healdsburg,CA,California,317,https://wineriesatlas.com/california/healdsburg/,https://wineriesatlas.com/stats/
+4,St Helena,CA,California,277,https://wineriesatlas.com/california/st-helena/,https://wineriesatlas.com/stats/
+5,Sonoma,CA,California,201,https://wineriesatlas.com/california/sonoma/,https://wineriesatlas.com/stats/
+6,Walla Walla,WA,Washington,190,https://wineriesatlas.com/washington/walla-walla/,https://wineriesatlas.com/stats/
+7,Woodinville,WA,Washington,184,https://wineriesatlas.com/washington/woodinville/,https://wineriesatlas.com/stats/
+8,Santa Rosa,CA,California,150,https://wineriesatlas.com/california/santa-rosa/,https://wineriesatlas.com/stats/
+9,Calistoga,CA,California,144,https://wineriesatlas.com/california/calistoga/,https://wineriesatlas.com/stats/
+10,Temecula,CA,California,128,https://wineriesatlas.com/california/temecula/,https://wineriesatlas.com/stats/
+11,Newberg,OR,Oregon,126,https://wineriesatlas.com/oregon/newberg/,https://wineriesatlas.com/stats/
+12,Fredericksburg,TX,Texas,90,https://wineriesatlas.com/texas/fredericksburg/,https://wineriesatlas.com/stats/
+13,Seattle,WA,Washington,89,https://wineriesatlas.com/washington/seattle/,https://wineriesatlas.com/stats/
+14,Portland,OR,Oregon,86,https://wineriesatlas.com/oregon/portland/,https://wineriesatlas.com/stats/
+15,Lodi,CA,California,84,https://wineriesatlas.com/california/lodi/,https://wineriesatlas.com/stats/
+16,Livermore,CA,California,81,https://wineriesatlas.com/california/livermore/,https://wineriesatlas.com/stats/
+17,Sebastopol,CA,California,73,https://wineriesatlas.com/california/sebastopol/,https://wineriesatlas.com/stats/
+18,Lompoc,CA,California,72,https://wineriesatlas.com/california/lompoc/,https://wineriesatlas.com/stats/
+19,Dundee,OR,Oregon,67,https://wineriesatlas.com/oregon/dundee/,https://wineriesatlas.com/stats/
+20,Plymouth,CA,California,67,https://wineriesatlas.com/california/plymouth/,https://wineriesatlas.com/stats/
+21,Salem,OR,Oregon,61,https://wineriesatlas.com/oregon/salem/,https://wineriesatlas.com/stats/
+22,San Diego,CA,California,61,https://wineriesatlas.com/california/san-diego/,https://wineriesatlas.com/stats/
+23,San Francisco,CA,California,61,https://wineriesatlas.com/california/san-francisco/,https://wineriesatlas.com/stats/
+24,San Luis Obispo,CA,California,61,https://wineriesatlas.com/california/san-luis-obispo/,https://wineriesatlas.com/stats/
+25,Templeton,CA,California,58,https://wineriesatlas.com/california/templeton/,https://wineriesatlas.com/stats/
+26,Geyserville,CA,California,57,https://wineriesatlas.com/california/geyserville/,https://wineriesatlas.com/stats/
+27,Windsor,CA,California,57,https://wineriesatlas.com/california/windsor/,https://wineriesatlas.com/stats/
+28,Buellton,CA,California,56,https://wineriesatlas.com/california/buellton/,https://wineriesatlas.com/stats/
+29,Los Olivos,CA,California,56,https://wineriesatlas.com/california/los-olivos/,https://wineriesatlas.com/stats/
+30,Carlton,OR,Oregon,54,https://wineriesatlas.com/oregon/carlton/,https://wineriesatlas.com/stats/
+31,Glen Ellen,CA,California,52,https://wineriesatlas.com/california/glen-ellen/,https://wineriesatlas.com/stats/
+32,Saint Helena,CA,California,51,https://wineriesatlas.com/california/saint-helena/,https://wineriesatlas.com/stats/
+33,Santa Barbara,CA,California,51,https://wineriesatlas.com/california/santa-barbara/,https://wineriesatlas.com/stats/
+34,Prosser,WA,Washington,49,https://wineriesatlas.com/washington/prosser/,https://wineriesatlas.com/stats/
+35,Solvang,CA,California,48,https://wineriesatlas.com/california/solvang/,https://wineriesatlas.com/stats/
+36,Houston,TX,Texas,47,https://wineriesatlas.com/texas/houston/,https://wineriesatlas.com/stats/
+37,McMinnville,OR,Oregon,47,https://wineriesatlas.com/oregon/mcminnville/,https://wineriesatlas.com/stats/
+38,Santa Maria,CA,California,45,https://wineriesatlas.com/california/santa-maria/,https://wineriesatlas.com/stats/
+39,Yountville,CA,California,44,https://wineriesatlas.com/california/yountville/,https://wineriesatlas.com/stats/
+40,Denver,CO,Colorado,42,https://wineriesatlas.com/colorado/denver/,https://wineriesatlas.com/stats/
+41,Charlottesville,VA,Virginia,41,https://wineriesatlas.com/virginia/charlottesville/,https://wineriesatlas.com/stats/
+42,Ramona,CA,California,41,https://wineriesatlas.com/california/ramona/,https://wineriesatlas.com/stats/
+43,Austin,TX,Texas,40,https://wineriesatlas.com/texas/austin/,https://wineriesatlas.com/stats/
+44,Carmel Valley,CA,California,40,https://wineriesatlas.com/california/carmel-valley/,https://wineriesatlas.com/stats/
+45,Benton City,WA,Washington,39,https://wineriesatlas.com/washington/benton-city/,https://wineriesatlas.com/stats/
+46,Hood River,OR,Oregon,39,https://wineriesatlas.com/oregon/hood-river/,https://wineriesatlas.com/stats/
+47,Nashville,TN,Tennessee,39,https://wineriesatlas.com/tennessee/nashville/,https://wineriesatlas.com/stats/
+48,Placerville,CA,California,39,https://wineriesatlas.com/california/placerville/,https://wineriesatlas.com/stats/
+49,Somerset,CA,California,39,https://wineriesatlas.com/california/somerset/,https://wineriesatlas.com/stats/
+50,Louisville,KY,Kentucky,38,https://wineriesatlas.com/kentucky/louisville/,https://wineriesatlas.com/stats/
+51,Palisade,CO,Colorado,38,https://wineriesatlas.com/colorado/palisade/,https://wineriesatlas.com/stats/
+52,Johnson City,TX,Texas,37,https://wineriesatlas.com/texas/johnson-city/,https://wineriesatlas.com/stats/
+53,San Miguel,CA,California,37,https://wineriesatlas.com/california/san-miguel/,https://wineriesatlas.com/stats/
+54,Santa Ynez,CA,California,37,https://wineriesatlas.com/california/santa-ynez/,https://wineriesatlas.com/stats/
+55,Eugene,OR,Oregon,36,https://wineriesatlas.com/oregon/eugene/,https://wineriesatlas.com/stats/
+56,Petaluma,CA,California,36,https://wineriesatlas.com/california/petaluma/,https://wineriesatlas.com/stats/
+57,Traverse City,MI,Michigan,36,https://wineriesatlas.com/michigan/traverse-city/,https://wineriesatlas.com/stats/
+58,Brooklyn,NY,New York,35,https://wineriesatlas.com/new-york/brooklyn/,https://wineriesatlas.com/stats/
+59,Clarksburg,CA,California,35,https://wineriesatlas.com/california/clarksburg/,https://wineriesatlas.com/stats/
+60,Medford,OR,Oregon,35,https://wineriesatlas.com/oregon/medford/,https://wineriesatlas.com/stats/
+61,Angwin,CA,California,34,https://wineriesatlas.com/california/angwin/,https://wineriesatlas.com/stats/
+62,Manson,WA,Washington,34,https://wineriesatlas.com/washington/manson/,https://wineriesatlas.com/stats/
+63,New York,NY,New York,34,https://wineriesatlas.com/new-york/new-york/,https://wineriesatlas.com/stats/
+64,Gilroy,CA,California,33,https://wineriesatlas.com/california/gilroy/,https://wineriesatlas.com/stats/
+65,Los Angeles,CA,California,33,https://wineriesatlas.com/california/los-angeles/,https://wineriesatlas.com/stats/
+66,Cloverdale,CA,California,32,https://wineriesatlas.com/california/cloverdale/,https://wineriesatlas.com/stats/
+67,Murphys,CA,California,32,https://wineriesatlas.com/california/murphys/,https://wineriesatlas.com/stats/
+68,Leavenworth,WA,Washington,31,https://wineriesatlas.com/washington/leavenworth/,https://wineriesatlas.com/stats/
+69,Philo,CA,California,31,https://wineriesatlas.com/california/philo/,https://wineriesatlas.com/stats/
+70,Philadelphia,PA,Pennsylvania,30,https://wineriesatlas.com/pennsylvania/philadelphia/,https://wineriesatlas.com/stats/
+71,Escondido,CA,California,29,https://wineriesatlas.com/california/escondido/,https://wineriesatlas.com/stats/
+72,Fairfield,CA,California,29,https://wineriesatlas.com/california/fairfield/,https://wineriesatlas.com/stats/
+73,Los Gatos,CA,California,29,https://wineriesatlas.com/california/los-gatos/,https://wineriesatlas.com/stats/
+74,Pittsburgh,PA,Pennsylvania,29,https://wineriesatlas.com/pennsylvania/pittsburgh/,https://wineriesatlas.com/stats/
+75,Zillah,WA,Washington,29,https://wineriesatlas.com/washington/zillah/,https://wineriesatlas.com/stats/
+76,Kenwood,CA,California,28,https://wineriesatlas.com/california/kenwood/,https://wineriesatlas.com/stats/
+77,Chicago,IL,Illinois,27,https://wineriesatlas.com/illinois/chicago/,https://wineriesatlas.com/stats/
+78,Dayton,OR,Oregon,27,https://wineriesatlas.com/oregon/dayton/,https://wineriesatlas.com/stats/
+79,Oakville,CA,California,27,https://wineriesatlas.com/california/oakville/,https://wineriesatlas.com/stats/
+80,Penn Yan,NY,New York,27,https://wineriesatlas.com/new-york/penn-yan/,https://wineriesatlas.com/stats/
+81,Rutherford,CA,California,27,https://wineriesatlas.com/california/rutherford/,https://wineriesatlas.com/stats/
+82,Sacramento,CA,California,27,https://wineriesatlas.com/california/sacramento/,https://wineriesatlas.com/stats/
+83,San Antonio,TX,Texas,27,https://wineriesatlas.com/texas/san-antonio/,https://wineriesatlas.com/stats/
+84,Hermann,MO,Missouri,26,https://wineriesatlas.com/missouri/hermann/,https://wineriesatlas.com/stats/
+85,Hillsboro,OR,Oregon,26,https://wineriesatlas.com/oregon/hillsboro/,https://wineriesatlas.com/stats/
+86,Hopland,CA,California,26,https://wineriesatlas.com/california/hopland/,https://wineriesatlas.com/stats/
+87,Santa Cruz,CA,California,26,https://wineriesatlas.com/california/santa-cruz/,https://wineriesatlas.com/stats/
+88,Spokane,WA,Washington,26,https://wineriesatlas.com/washington/spokane/,https://wineriesatlas.com/stats/
+89,Amity,OR,Oregon,25,https://wineriesatlas.com/oregon/amity/,https://wineriesatlas.com/stats/
+90,Dahlonega,GA,Georgia,25,https://wineriesatlas.com/georgia/dahlonega/,https://wineriesatlas.com/stats/
+91,Dallas,TX,Texas,25,https://wineriesatlas.com/texas/dallas/,https://wineriesatlas.com/stats/
+92,Acampo,CA,California,24,https://wineriesatlas.com/california/acampo/,https://wineriesatlas.com/stats/
+93,Chelan,WA,Washington,24,https://wineriesatlas.com/washington/chelan/,https://wineriesatlas.com/stats/
+94,Fresno,CA,California,24,https://wineriesatlas.com/california/fresno/,https://wineriesatlas.com/stats/
+95,Lexington,KY,Kentucky,24,https://wineriesatlas.com/kentucky/lexington/,https://wineriesatlas.com/stats/
+96,Forestville,CA,California,23,https://wineriesatlas.com/california/forestville/,https://wineriesatlas.com/stats/
+97,Jacksonville,OR,Oregon,23,https://wineriesatlas.com/oregon/jacksonville/,https://wineriesatlas.com/stats/
+98,Ukiah,CA,California,23,https://wineriesatlas.com/california/ukiah/,https://wineriesatlas.com/stats/
+99,Willcox,AZ,Arizona,23,https://wineriesatlas.com/arizona/willcox/,https://wineriesatlas.com/stats/
+100,Leesburg,VA,Virginia,22,https://wineriesatlas.com/virginia/leesburg/,https://wineriesatlas.com/stats/
+101,Purcellville,VA,Virginia,22,https://wineriesatlas.com/virginia/purcellville/,https://wineriesatlas.com/stats/
+102,Ventura,CA,California,22,https://wineriesatlas.com/california/ventura/,https://wineriesatlas.com/stats/
+103,Auburn,CA,California,21,https://wineriesatlas.com/california/auburn/,https://wineriesatlas.com/stats/
+104,Caldwell,ID,Idaho,21,https://wineriesatlas.com/idaho/caldwell/,https://wineriesatlas.com/stats/
+105,Carmel-by-the-Sea,CA,California,21,https://wineriesatlas.com/california/carmel-by-the-sea/,https://wineriesatlas.com/stats/
+106,Cincinnati,OH,Ohio,21,https://wineriesatlas.com/ohio/cincinnati/,https://wineriesatlas.com/stats/
+107,Colorado Springs,CO,Colorado,21,https://wineriesatlas.com/colorado/colorado-springs/,https://wineriesatlas.com/stats/
+108,Hector,NY,New York,21,https://wineriesatlas.com/new-york/hector/,https://wineriesatlas.com/stats/
+109,Miami,FL,Florida,21,https://wineriesatlas.com/florida/miami/,https://wineriesatlas.com/stats/
+110,Oakland,CA,California,21,https://wineriesatlas.com/california/oakland/,https://wineriesatlas.com/stats/
+111,Riverhead,NY,New York,21,https://wineriesatlas.com/new-york/riverhead/,https://wineriesatlas.com/stats/
+112,Roseburg,OR,Oregon,21,https://wineriesatlas.com/oregon/roseburg/,https://wineriesatlas.com/stats/
+113,Sherwood,OR,Oregon,21,https://wineriesatlas.com/oregon/sherwood/,https://wineriesatlas.com/stats/
+114,Washington,DC,District of Columbia,21,https://wineriesatlas.com/district-of-columbia/washington/,https://wineriesatlas.com/stats/
+115,Yamhill,OR,Oregon,21,https://wineriesatlas.com/oregon/yamhill/,https://wineriesatlas.com/stats/
+116,Frankfort,KY,Kentucky,20,https://wineriesatlas.com/kentucky/frankfort/,https://wineriesatlas.com/stats/
+117,Geneva,OH,Ohio,20,https://wineriesatlas.com/ohio/geneva/,https://wineriesatlas.com/stats/
+118,Hammondsport,NY,New York,20,https://wineriesatlas.com/new-york/hammondsport/,https://wineriesatlas.com/stats/
+119,Snohomish,WA,Washington,20,https://wineriesatlas.com/washington/snohomish/,https://wineriesatlas.com/stats/
+120,Yakima,WA,Washington,20,https://wineriesatlas.com/washington/yakima/,https://wineriesatlas.com/stats/
+121,Albuquerque,NM,New Mexico,19,https://wineriesatlas.com/new-mexico/albuquerque/,https://wineriesatlas.com/stats/
+122,Elgin,AZ,Arizona,19,https://wineriesatlas.com/arizona/elgin/,https://wineriesatlas.com/stats/
+123,Grapevine,TX,Texas,19,https://wineriesatlas.com/texas/grapevine/,https://wineriesatlas.com/stats/
+124,North East,PA,Pennsylvania,19,https://wineriesatlas.com/pennsylvania/north-east/,https://wineriesatlas.com/stats/
+125,Saratoga,CA,California,19,https://wineriesatlas.com/california/saratoga/,https://wineriesatlas.com/stats/
+126,Scottsdale,AZ,Arizona,19,https://wineriesatlas.com/arizona/scottsdale/,https://wineriesatlas.com/stats/
+127,Sevierville,TN,Tennessee,19,https://wineriesatlas.com/tennessee/sevierville/,https://wineriesatlas.com/stats/
+128,Soledad,CA,California,19,https://wineriesatlas.com/california/soledad/,https://wineriesatlas.com/stats/
+129,Vancouver,WA,Washington,19,https://wineriesatlas.com/washington/vancouver/,https://wineriesatlas.com/stats/
+130,Camino,CA,California,18,https://wineriesatlas.com/california/camino/,https://wineriesatlas.com/stats/
+131,Grants Pass,OR,Oregon,18,https://wineriesatlas.com/oregon/grants-pass/,https://wineriesatlas.com/stats/
+132,Hye,TX,Texas,18,https://wineriesatlas.com/texas/hye/,https://wineriesatlas.com/stats/
+133,Indianapolis,IN,Indiana,18,https://wineriesatlas.com/indiana/indianapolis/,https://wineriesatlas.com/stats/
+134,Madera,CA,California,18,https://wineriesatlas.com/california/madera/,https://wineriesatlas.com/stats/
+135,Asheville,NC,North Carolina,17,https://wineriesatlas.com/north-carolina/asheville/,https://wineriesatlas.com/stats/
+136,Bainbridge Island,WA,Washington,17,https://wineriesatlas.com/washington/bainbridge-island/,https://wineriesatlas.com/stats/
+137,Bardstown,KY,Kentucky,17,https://wineriesatlas.com/kentucky/bardstown/,https://wineriesatlas.com/stats/
+138,Cottonwood,AZ,Arizona,17,https://wineriesatlas.com/arizona/cottonwood/,https://wineriesatlas.com/stats/
+139,Fallbrook,CA,California,17,https://wineriesatlas.com/california/fallbrook/,https://wineriesatlas.com/stats/
+140,Gatlinburg,TN,Tennessee,17,https://wineriesatlas.com/tennessee/gatlinburg/,https://wineriesatlas.com/stats/
+141,Milton-Freewater,OR,Oregon,17,https://wineriesatlas.com/oregon/milton-freewater/,https://wineriesatlas.com/stats/
+142,Morgan Hill,CA,California,17,https://wineriesatlas.com/california/morgan-hill/,https://wineriesatlas.com/stats/
+143,Redwood Valley,CA,California,17,https://wineriesatlas.com/california/redwood-valley/,https://wineriesatlas.com/stats/
+144,Richmond,VA,Virginia,17,https://wineriesatlas.com/virginia/richmond/,https://wineriesatlas.com/stats/
+145,Stonewall,TX,Texas,17,https://wineriesatlas.com/texas/stonewall/,https://wineriesatlas.com/stats/
+146,Sutter Creek,CA,California,17,https://wineriesatlas.com/california/sutter-creek/,https://wineriesatlas.com/stats/
+147,Suttons Bay,MI,Michigan,17,https://wineriesatlas.com/michigan/suttons-bay/,https://wineriesatlas.com/stats/
+148,Watsonville,CA,California,17,https://wineriesatlas.com/california/watsonville/,https://wineriesatlas.com/stats/
+149,Arroyo Grande,CA,California,16,https://wineriesatlas.com/california/arroyo-grande/,https://wineriesatlas.com/stats/
+150,Dripping Springs,TX,Texas,16,https://wineriesatlas.com/texas/dripping-springs/,https://wineriesatlas.com/stats/
+151,Fort Worth,TX,Texas,16,https://wineriesatlas.com/texas/fort-worth/,https://wineriesatlas.com/stats/
+152,Minneapolis,MN,Minnesota,16,https://wineriesatlas.com/minnesota/minneapolis/,https://wineriesatlas.com/stats/
+153,Richland,WA,Washington,16,https://wineriesatlas.com/washington/richland/,https://wineriesatlas.com/stats/
+154,Bend,OR,Oregon,15,https://wineriesatlas.com/oregon/bend/,https://wineriesatlas.com/stats/
+155,Gaston,OR,Oregon,15,https://wineriesatlas.com/oregon/gaston/,https://wineriesatlas.com/stats/
+156,Kansas City,MO,Missouri,15,https://wineriesatlas.com/missouri/kansas-city/,https://wineriesatlas.com/stats/
+157,Southold,NY,New York,15,https://wineriesatlas.com/new-york/southold/,https://wineriesatlas.com/stats/
+158,Berkeley,CA,California,14,https://wineriesatlas.com/california/berkeley/,https://wineriesatlas.com/stats/
+159,Brownfield,TX,Texas,14,https://wineriesatlas.com/texas/brownfield/,https://wineriesatlas.com/stats/
+160,Buffalo,NY,New York,14,https://wineriesatlas.com/new-york/buffalo/,https://wineriesatlas.com/stats/
+161,Chico,CA,California,14,https://wineriesatlas.com/california/chico/,https://wineriesatlas.com/stats/
+162,Cleveland,OH,Ohio,14,https://wineriesatlas.com/ohio/cleveland/,https://wineriesatlas.com/stats/
+163,Cutchogue,NY,New York,14,https://wineriesatlas.com/new-york/cutchogue/,https://wineriesatlas.com/stats/
+164,Dundee,NY,New York,14,https://wineriesatlas.com/new-york/dundee/,https://wineriesatlas.com/stats/
+165,Fort Collins,CO,Colorado,14,https://wineriesatlas.com/colorado/fort-collins/,https://wineriesatlas.com/stats/
+166,Kelseyville,CA,California,14,https://wineriesatlas.com/california/kelseyville/,https://wineriesatlas.com/stats/
+167,Los Alamos,CA,California,14,https://wineriesatlas.com/california/los-alamos/,https://wineriesatlas.com/stats/
+168,Reno,NV,Nevada,14,https://wineriesatlas.com/nevada/reno/,https://wineriesatlas.com/stats/
+169,Tampa,FL,Florida,14,https://wineriesatlas.com/florida/tampa/,https://wineriesatlas.com/stats/
+170,Afton,VA,Virginia,13,https://wineriesatlas.com/virginia/afton/,https://wineriesatlas.com/stats/
+171,Ashland,OR,Oregon,13,https://wineriesatlas.com/oregon/ashland/,https://wineriesatlas.com/stats/
+172,Burdett,NY,New York,13,https://wineriesatlas.com/new-york/burdett/,https://wineriesatlas.com/stats/
+173,Dallas,OR,Oregon,13,https://wineriesatlas.com/oregon/dallas/,https://wineriesatlas.com/stats/
+174,Durham,NC,North Carolina,13,https://wineriesatlas.com/north-carolina/durham/,https://wineriesatlas.com/stats/
+175,Forest Grove,OR,Oregon,13,https://wineriesatlas.com/oregon/forest-grove/,https://wineriesatlas.com/stats/
+176,Garden City,ID,Idaho,13,https://wineriesatlas.com/idaho/garden-city/,https://wineriesatlas.com/stats/
+177,Geneva,NY,New York,13,https://wineriesatlas.com/new-york/geneva/,https://wineriesatlas.com/stats/
+178,Kennewick,WA,Washington,13,https://wineriesatlas.com/washington/kennewick/,https://wineriesatlas.com/stats/
+179,Lancaster,PA,Pennsylvania,13,https://wineriesatlas.com/pennsylvania/lancaster/,https://wineriesatlas.com/stats/
+180,Lodi,NY,New York,13,https://wineriesatlas.com/new-york/lodi/,https://wineriesatlas.com/stats/
+181,Madison,OH,Ohio,13,https://wineriesatlas.com/ohio/madison/,https://wineriesatlas.com/stats/
+182,Orlando,FL,Florida,13,https://wineriesatlas.com/florida/orlando/,https://wineriesatlas.com/stats/
+183,Petoskey,MI,Michigan,13,https://wineriesatlas.com/michigan/petoskey/,https://wineriesatlas.com/stats/
+184,San Jose,CA,California,13,https://wineriesatlas.com/california/san-jose/,https://wineriesatlas.com/stats/
+185,Tacoma,WA,Washington,13,https://wineriesatlas.com/washington/tacoma/,https://wineriesatlas.com/stats/
+186,Aptos,CA,California,12,https://wineriesatlas.com/california/aptos/,https://wineriesatlas.com/stats/
+187,Atlanta,GA,Georgia,12,https://wineriesatlas.com/georgia/atlanta/,https://wineriesatlas.com/stats/
+188,Brentwood,CA,California,12,https://wineriesatlas.com/california/brentwood/,https://wineriesatlas.com/stats/
+189,Charlotte,NC,North Carolina,12,https://wineriesatlas.com/north-carolina/charlotte/,https://wineriesatlas.com/stats/
+190,Ellensburg,WA,Washington,12,https://wineriesatlas.com/washington/ellensburg/,https://wineriesatlas.com/stats/
+191,Ellijay,GA,Georgia,12,https://wineriesatlas.com/georgia/ellijay/,https://wineriesatlas.com/stats/
+192,Frederick,MD,Maryland,12,https://wineriesatlas.com/maryland/frederick/,https://wineriesatlas.com/stats/
+193,Grand Rapids,MI,Michigan,12,https://wineriesatlas.com/michigan/grand-rapids/,https://wineriesatlas.com/stats/
+194,Hendersonville,NC,North Carolina,12,https://wineriesatlas.com/north-carolina/hendersonville/,https://wineriesatlas.com/stats/
+195,Malibu,CA,California,12,https://wineriesatlas.com/california/malibu/,https://wineriesatlas.com/stats/
+196,Mattituck,NY,New York,12,https://wineriesatlas.com/new-york/mattituck/,https://wineriesatlas.com/stats/
+197,Modesto,CA,California,12,https://wineriesatlas.com/california/modesto/,https://wineriesatlas.com/stats/
+198,New Orleans,LA,Louisiana,12,https://wineriesatlas.com/louisiana/new-orleans/,https://wineriesatlas.com/stats/
+199,Novato,CA,California,12,https://wineriesatlas.com/california/novato/,https://wineriesatlas.com/stats/
+200,Portland,ME,Maine,12,https://wineriesatlas.com/maine/portland/,https://wineriesatlas.com/stats/
+201,Santa Clarita,CA,California,12,https://wineriesatlas.com/california/santa-clarita/,https://wineriesatlas.com/stats/
+202,Sarasota,FL,Florida,12,https://wineriesatlas.com/florida/sarasota/,https://wineriesatlas.com/stats/
+203,Vista,CA,California,12,https://wineriesatlas.com/california/vista/,https://wineriesatlas.com/stats/
+204,Atascadero,CA,California,11,https://wineriesatlas.com/california/atascadero/,https://wineriesatlas.com/stats/
+205,Bakersfield,CA,California,11,https://wineriesatlas.com/california/bakersfield/,https://wineriesatlas.com/stats/
+206,Baltimore,MD,Maryland,11,https://wineriesatlas.com/maryland/baltimore/,https://wineriesatlas.com/stats/
+207,Bellingham,WA,Washington,11,https://wineriesatlas.com/washington/bellingham/,https://wineriesatlas.com/stats/
+208,Branson,MO,Missouri,11,https://wineriesatlas.com/missouri/branson/,https://wineriesatlas.com/stats/
+209,Camarillo,CA,California,11,https://wineriesatlas.com/california/camarillo/,https://wineriesatlas.com/stats/
+210,Cupertino,CA,California,11,https://wineriesatlas.com/california/cupertino/,https://wineriesatlas.com/stats/
+211,Elk Grove,CA,California,11,https://wineriesatlas.com/california/elk-grove/,https://wineriesatlas.com/stats/
+212,Grand Junction,CO,Colorado,11,https://wineriesatlas.com/colorado/grand-junction/,https://wineriesatlas.com/stats/
+213,Lake Leelanau,MI,Michigan,11,https://wineriesatlas.com/michigan/lake-leelanau/,https://wineriesatlas.com/stats/
+214,Lakeport,CA,California,11,https://wineriesatlas.com/california/lakeport/,https://wineriesatlas.com/stats/
+215,Loomis,CA,California,11,https://wineriesatlas.com/california/loomis/,https://wineriesatlas.com/stats/
+216,Lower Lake,CA,California,11,https://wineriesatlas.com/california/lower-lake/,https://wineriesatlas.com/stats/
+217,Mason,TX,Texas,11,https://wineriesatlas.com/texas/mason/,https://wineriesatlas.com/stats/
+218,Murrieta,CA,California,11,https://wineriesatlas.com/california/murrieta/,https://wineriesatlas.com/stats/
+219,Oklahoma City,OK,Oklahoma,11,https://wineriesatlas.com/oklahoma/oklahoma-city/,https://wineriesatlas.com/stats/
+220,Port Townsend,WA,Washington,11,https://wineriesatlas.com/washington/port-townsend/,https://wineriesatlas.com/stats/
+221,Salinas,CA,California,11,https://wineriesatlas.com/california/salinas/,https://wineriesatlas.com/stats/
+222,San Martin,CA,California,11,https://wineriesatlas.com/california/san-martin/,https://wineriesatlas.com/stats/
+223,The Dalles,OR,Oregon,11,https://wineriesatlas.com/oregon/the-dalles/,https://wineriesatlas.com/stats/
+224,Underwood,WA,Washington,11,https://wineriesatlas.com/washington/underwood/,https://wineriesatlas.com/stats/
+225,Virginia Beach,VA,Virginia,11,https://wineriesatlas.com/virginia/virginia-beach/,https://wineriesatlas.com/stats/
+226,Wenatchee,WA,Washington,11,https://wineriesatlas.com/washington/wenatchee/,https://wineriesatlas.com/stats/
+227,Angels Camp,CA,California,10,https://wineriesatlas.com/california/angels-camp/,https://wineriesatlas.com/stats/
+228,Baroda,MI,Michigan,10,https://wineriesatlas.com/michigan/baroda/,https://wineriesatlas.com/stats/
+229,Boulder,CO,Colorado,10,https://wineriesatlas.com/colorado/boulder/,https://wineriesatlas.com/stats/
+230,Breckenridge,CO,Colorado,10,https://wineriesatlas.com/colorado/breckenridge/,https://wineriesatlas.com/stats/
+231,Charleston,SC,South Carolina,10,https://wineriesatlas.com/south-carolina/charleston/,https://wineriesatlas.com/stats/
+232,Cleveland,GA,Georgia,10,https://wineriesatlas.com/georgia/cleveland/,https://wineriesatlas.com/stats/
+233,Detroit,MI,Michigan,10,https://wineriesatlas.com/michigan/detroit/,https://wineriesatlas.com/stats/
+234,Grass Valley,CA,California,10,https://wineriesatlas.com/california/grass-valley/,https://wineriesatlas.com/stats/
+235,Jacksonville,FL,Florida,10,https://wineriesatlas.com/florida/jacksonville/,https://wineriesatlas.com/stats/
+236,Littleton,CO,Colorado,10,https://wineriesatlas.com/colorado/littleton/,https://wineriesatlas.com/stats/
+237,Longmont,CO,Colorado,10,https://wineriesatlas.com/colorado/longmont/,https://wineriesatlas.com/stats/
+238,Nashville,IN,Indiana,10,https://wineriesatlas.com/indiana/nashville/,https://wineriesatlas.com/stats/
+239,Newport Beach,CA,California,10,https://wineriesatlas.com/california/newport-beach/,https://wineriesatlas.com/stats/
+240,Pigeon Forge,TN,Tennessee,10,https://wineriesatlas.com/tennessee/pigeon-forge/,https://wineriesatlas.com/stats/
+241,Rancho Cucamonga,CA,California,10,https://wineriesatlas.com/california/rancho-cucamonga/,https://wineriesatlas.com/stats/
+242,Redmond,WA,Washington,10,https://wineriesatlas.com/washington/redmond/,https://wineriesatlas.com/stats/
+243,Scotts Valley,CA,California,10,https://wineriesatlas.com/california/scotts-valley/,https://wineriesatlas.com/stats/
+244,Talent,OR,Oregon,10,https://wineriesatlas.com/oregon/talent/,https://wineriesatlas.com/stats/
+245,Vacaville,CA,California,10,https://wineriesatlas.com/california/vacaville/,https://wineriesatlas.com/stats/
+246,Wapato,WA,Washington,10,https://wineriesatlas.com/washington/wapato/,https://wineriesatlas.com/stats/
+247,West Linn,OR,Oregon,10,https://wineriesatlas.com/oregon/west-linn/,https://wineriesatlas.com/stats/
+248,Akron,OH,Ohio,9,https://wineriesatlas.com/ohio/akron/,https://wineriesatlas.com/stats/
+249,Alameda,CA,California,9,https://wineriesatlas.com/california/alameda/,https://wineriesatlas.com/stats/
+250,Altus,AR,Arkansas,9,https://wineriesatlas.com/arkansas/altus/,https://wineriesatlas.com/stats/

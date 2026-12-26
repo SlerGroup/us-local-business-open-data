@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1454,https://deliatlas.com/new-york/new-york/,https://deliatlas.com/stats/
+2,Houston,TX,Texas,752,https://deliatlas.com/texas/houston/,https://deliatlas.com/stats/
+3,Chicago,IL,Illinois,719,https://deliatlas.com/illinois/chicago/,https://deliatlas.com/stats/
+4,Brooklyn,NY,New York,600,https://deliatlas.com/new-york/brooklyn/,https://deliatlas.com/stats/
+5,Los Angeles,CA,California,486,https://deliatlas.com/california/los-angeles/,https://deliatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,455,https://deliatlas.com/pennsylvania/philadelphia/,https://deliatlas.com/stats/
+7,Las Vegas,NV,Nevada,375,https://deliatlas.com/nevada/las-vegas/,https://deliatlas.com/stats/
+8,San Diego,CA,California,346,https://deliatlas.com/california/san-diego/,https://deliatlas.com/stats/
+9,San Antonio,TX,Texas,345,https://deliatlas.com/texas/san-antonio/,https://deliatlas.com/stats/
+10,Dallas,TX,Texas,321,https://deliatlas.com/texas/dallas/,https://deliatlas.com/stats/
+11,Phoenix,AZ,Arizona,294,https://deliatlas.com/arizona/phoenix/,https://deliatlas.com/stats/
+12,Washington,DC,District of Columbia,286,https://deliatlas.com/district-of-columbia/washington/,https://deliatlas.com/stats/
+13,Atlanta,GA,Georgia,282,https://deliatlas.com/georgia/atlanta/,https://deliatlas.com/stats/
+14,San Francisco,CA,California,280,https://deliatlas.com/california/san-francisco/,https://deliatlas.com/stats/
+15,Jacksonville,FL,Florida,267,https://deliatlas.com/florida/jacksonville/,https://deliatlas.com/stats/
+16,Bronx,NY,New York,266,https://deliatlas.com/new-york/bronx/,https://deliatlas.com/stats/
+17,Austin,TX,Texas,255,https://deliatlas.com/texas/austin/,https://deliatlas.com/stats/
+18,Orlando,FL,Florida,252,https://deliatlas.com/florida/orlando/,https://deliatlas.com/stats/
+19,Miami,FL,Florida,249,https://deliatlas.com/florida/miami/,https://deliatlas.com/stats/
+20,Tampa,FL,Florida,236,https://deliatlas.com/florida/tampa/,https://deliatlas.com/stats/
+21,Denver,CO,Colorado,231,https://deliatlas.com/colorado/denver/,https://deliatlas.com/stats/
+22,Charlotte,NC,North Carolina,226,https://deliatlas.com/north-carolina/charlotte/,https://deliatlas.com/stats/
+23,Portland,OR,Oregon,224,https://deliatlas.com/oregon/portland/,https://deliatlas.com/stats/
+24,Columbus,OH,Ohio,219,https://deliatlas.com/ohio/columbus/,https://deliatlas.com/stats/
+25,Seattle,WA,Washington,217,https://deliatlas.com/washington/seattle/,https://deliatlas.com/stats/
+26,Indianapolis,IN,Indiana,216,https://deliatlas.com/indiana/indianapolis/,https://deliatlas.com/stats/
+27,Baltimore,MD,Maryland,200,https://deliatlas.com/maryland/baltimore/,https://deliatlas.com/stats/
+28,Sacramento,CA,California,200,https://deliatlas.com/california/sacramento/,https://deliatlas.com/stats/
+29,Cleveland,OH,Ohio,181,https://deliatlas.com/ohio/cleveland/,https://deliatlas.com/stats/
+30,San Jose,CA,California,181,https://deliatlas.com/california/san-jose/,https://deliatlas.com/stats/
+31,Louisville,KY,Kentucky,177,https://deliatlas.com/kentucky/louisville/,https://deliatlas.com/stats/
+32,Nashville,TN,Tennessee,176,https://deliatlas.com/tennessee/nashville/,https://deliatlas.com/stats/
+33,Cincinnati,OH,Ohio,170,https://deliatlas.com/ohio/cincinnati/,https://deliatlas.com/stats/
+34,Fort Worth,TX,Texas,170,https://deliatlas.com/texas/fort-worth/,https://deliatlas.com/stats/
+35,Memphis,TN,Tennessee,169,https://deliatlas.com/tennessee/memphis/,https://deliatlas.com/stats/
+36,Pittsburgh,PA,Pennsylvania,160,https://deliatlas.com/pennsylvania/pittsburgh/,https://deliatlas.com/stats/
+37,Tucson,AZ,Arizona,155,https://deliatlas.com/arizona/tucson/,https://deliatlas.com/stats/
+38,Detroit,MI,Michigan,153,https://deliatlas.com/michigan/detroit/,https://deliatlas.com/stats/
+39,Fresno,CA,California,147,https://deliatlas.com/california/fresno/,https://deliatlas.com/stats/
+40,Omaha,NE,Nebraska,141,https://deliatlas.com/nebraska/omaha/,https://deliatlas.com/stats/
+41,Oklahoma City,OK,Oklahoma,140,https://deliatlas.com/oklahoma/oklahoma-city/,https://deliatlas.com/stats/
+42,Boston,MA,Massachusetts,133,https://deliatlas.com/massachusetts/boston/,https://deliatlas.com/stats/
+43,Colorado Springs,CO,Colorado,132,https://deliatlas.com/colorado/colorado-springs/,https://deliatlas.com/stats/
+44,Milwaukee,WI,Wisconsin,132,https://deliatlas.com/wisconsin/milwaukee/,https://deliatlas.com/stats/
+45,Raleigh,NC,North Carolina,131,https://deliatlas.com/north-carolina/raleigh/,https://deliatlas.com/stats/
+46,Knoxville,TN,Tennessee,128,https://deliatlas.com/tennessee/knoxville/,https://deliatlas.com/stats/
+47,Albuquerque,NM,New Mexico,126,https://deliatlas.com/new-mexico/albuquerque/,https://deliatlas.com/stats/
+48,Columbia,SC,South Carolina,118,https://deliatlas.com/south-carolina/columbia/,https://deliatlas.com/stats/
+49,Tulsa,OK,Oklahoma,118,https://deliatlas.com/oklahoma/tulsa/,https://deliatlas.com/stats/
+50,Kansas City,MO,Missouri,112,https://deliatlas.com/missouri/kansas-city/,https://deliatlas.com/stats/
+51,El Paso,TX,Texas,111,https://deliatlas.com/texas/el-paso/,https://deliatlas.com/stats/
+52,Mesa,AZ,Arizona,111,https://deliatlas.com/arizona/mesa/,https://deliatlas.com/stats/
+53,Staten Island,NY,New York,111,https://deliatlas.com/new-york/staten-island/,https://deliatlas.com/stats/
+54,Virginia Beach,VA,Virginia,110,https://deliatlas.com/virginia/virginia-beach/,https://deliatlas.com/stats/
+55,New Orleans,LA,Louisiana,109,https://deliatlas.com/louisiana/new-orleans/,https://deliatlas.com/stats/
+56,Rochester,NY,New York,109,https://deliatlas.com/new-york/rochester/,https://deliatlas.com/stats/
+57,Baton Rouge,LA,Louisiana,108,https://deliatlas.com/louisiana/baton-rouge/,https://deliatlas.com/stats/
+58,Minneapolis,MN,Minnesota,107,https://deliatlas.com/minnesota/minneapolis/,https://deliatlas.com/stats/
+59,St Louis,MO,Missouri,105,https://deliatlas.com/missouri/st-louis/,https://deliatlas.com/stats/
+60,Richmond,VA,Virginia,102,https://deliatlas.com/virginia/richmond/,https://deliatlas.com/stats/
+61,Bakersfield,CA,California,101,https://deliatlas.com/california/bakersfield/,https://deliatlas.com/stats/
+62,Honolulu,HI,Hawaii,99,https://deliatlas.com/hawaii/honolulu/,https://deliatlas.com/stats/
+63,Fort Lauderdale,FL,Florida,94,https://deliatlas.com/florida/fort-lauderdale/,https://deliatlas.com/stats/
+64,Madison,WI,Wisconsin,93,https://deliatlas.com/wisconsin/madison/,https://deliatlas.com/stats/
+65,Wichita,KS,Kansas,92,https://deliatlas.com/kansas/wichita/,https://deliatlas.com/stats/
+66,Salt Lake City,UT,Utah,89,https://deliatlas.com/utah/salt-lake-city/,https://deliatlas.com/stats/
+67,Greensboro,NC,North Carolina,88,https://deliatlas.com/north-carolina/greensboro/,https://deliatlas.com/stats/
+68,Sarasota,FL,Florida,85,https://deliatlas.com/florida/sarasota/,https://deliatlas.com/stats/
+69,Scottsdale,AZ,Arizona,84,https://deliatlas.com/arizona/scottsdale/,https://deliatlas.com/stats/
+70,Reno,NV,Nevada,83,https://deliatlas.com/nevada/reno/,https://deliatlas.com/stats/
+71,Tempe,AZ,Arizona,83,https://deliatlas.com/arizona/tempe/,https://deliatlas.com/stats/
+72,Wilmington,NC,North Carolina,83,https://deliatlas.com/north-carolina/wilmington/,https://deliatlas.com/stats/
+73,Fort Myers,FL,Florida,82,https://deliatlas.com/florida/fort-myers/,https://deliatlas.com/stats/
+74,Lincoln,NE,Nebraska,82,https://deliatlas.com/nebraska/lincoln/,https://deliatlas.com/stats/
+75,Durham,NC,North Carolina,81,https://deliatlas.com/north-carolina/durham/,https://deliatlas.com/stats/
+76,Henderson,NV,Nevada,81,https://deliatlas.com/nevada/henderson/,https://deliatlas.com/stats/
+77,Springfield,MO,Missouri,81,https://deliatlas.com/missouri/springfield/,https://deliatlas.com/stats/
+78,Greenville,SC,South Carolina,80,https://deliatlas.com/south-carolina/greenville/,https://deliatlas.com/stats/
+79,Lexington,KY,Kentucky,80,https://deliatlas.com/kentucky/lexington/,https://deliatlas.com/stats/
+80,Pensacola,FL,Florida,79,https://deliatlas.com/florida/pensacola/,https://deliatlas.com/stats/
+81,Buffalo,NY,New York,77,https://deliatlas.com/new-york/buffalo/,https://deliatlas.com/stats/
+82,Plano,TX,Texas,77,https://deliatlas.com/texas/plano/,https://deliatlas.com/stats/
+83,Birmingham,AL,Alabama,76,https://deliatlas.com/alabama/birmingham/,https://deliatlas.com/stats/
+84,Naples,FL,Florida,76,https://deliatlas.com/florida/naples/,https://deliatlas.com/stats/
+85,Tallahassee,FL,Florida,76,https://deliatlas.com/florida/tallahassee/,https://deliatlas.com/stats/
+86,Grand Rapids,MI,Michigan,75,https://deliatlas.com/michigan/grand-rapids/,https://deliatlas.com/stats/
+87,Hempstead,NY,New York,75,https://deliatlas.com/new-york/hempstead/,https://deliatlas.com/stats/
+88,Jersey City,NJ,New Jersey,75,https://deliatlas.com/new-jersey/jersey-city/,https://deliatlas.com/stats/
+89,Arlington,TX,Texas,73,https://deliatlas.com/texas/arlington/,https://deliatlas.com/stats/
+90,Aurora,CO,Colorado,73,https://deliatlas.com/colorado/aurora/,https://deliatlas.com/stats/
+91,Chattanooga,TN,Tennessee,73,https://deliatlas.com/tennessee/chattanooga/,https://deliatlas.com/stats/
+92,Marietta,GA,Georgia,73,https://deliatlas.com/georgia/marietta/,https://deliatlas.com/stats/
+93,Yonkers,NY,New York,73,https://deliatlas.com/new-york/yonkers/,https://deliatlas.com/stats/
+94,Corpus Christi,TX,Texas,72,https://deliatlas.com/texas/corpus-christi/,https://deliatlas.com/stats/
+95,Dayton,OH,Ohio,72,https://deliatlas.com/ohio/dayton/,https://deliatlas.com/stats/
+96,Fayetteville,NC,North Carolina,72,https://deliatlas.com/north-carolina/fayetteville/,https://deliatlas.com/stats/
+97,Norfolk,VA,Virginia,72,https://deliatlas.com/virginia/norfolk/,https://deliatlas.com/stats/
+98,Fort Wayne,IN,Indiana,71,https://deliatlas.com/indiana/fort-wayne/,https://deliatlas.com/stats/
+99,Mobile,AL,Alabama,71,https://deliatlas.com/alabama/mobile/,https://deliatlas.com/stats/
+100,Newark,NJ,New Jersey,71,https://deliatlas.com/new-jersey/newark/,https://deliatlas.com/stats/
+101,Boise,ID,Idaho,70,https://deliatlas.com/idaho/boise/,https://deliatlas.com/stats/
+102,Irving,TX,Texas,69,https://deliatlas.com/texas/irving/,https://deliatlas.com/stats/
+103,Riverside,CA,California,69,https://deliatlas.com/california/riverside/,https://deliatlas.com/stats/
+104,Clearwater,FL,Florida,68,https://deliatlas.com/florida/clearwater/,https://deliatlas.com/stats/
+105,Jamaica,NY,New York,68,https://deliatlas.com/new-york/jamaica/,https://deliatlas.com/stats/
+106,Katy,TX,Texas,68,https://deliatlas.com/texas/katy/,https://deliatlas.com/stats/
+107,Long Beach,CA,California,68,https://deliatlas.com/california/long-beach/,https://deliatlas.com/stats/
+108,Tacoma,WA,Washington,67,https://deliatlas.com/washington/tacoma/,https://deliatlas.com/stats/
+109,Arlington,VA,Virginia,66,https://deliatlas.com/virginia/arlington/,https://deliatlas.com/stats/
+110,Chandler,AZ,Arizona,66,https://deliatlas.com/arizona/chandler/,https://deliatlas.com/stats/
+111,Oakland,CA,California,66,https://deliatlas.com/california/oakland/,https://deliatlas.com/stats/
+112,Spokane,WA,Washington,66,https://deliatlas.com/washington/spokane/,https://deliatlas.com/stats/
+113,Winston-Salem,NC,North Carolina,66,https://deliatlas.com/north-carolina/winston-salem/,https://deliatlas.com/stats/
+114,Akron,OH,Ohio,65,https://deliatlas.com/ohio/akron/,https://deliatlas.com/stats/
+115,Fort Collins,CO,Colorado,65,https://deliatlas.com/colorado/fort-collins/,https://deliatlas.com/stats/
+116,Toledo,OH,Ohio,65,https://deliatlas.com/ohio/toledo/,https://deliatlas.com/stats/
+117,Charleston,SC,South Carolina,64,https://deliatlas.com/south-carolina/charleston/,https://deliatlas.com/stats/
+118,Gainesville,FL,Florida,64,https://deliatlas.com/florida/gainesville/,https://deliatlas.com/stats/
+119,Huntsville,AL,Alabama,64,https://deliatlas.com/alabama/huntsville/,https://deliatlas.com/stats/
+120,Savannah,GA,Georgia,64,https://deliatlas.com/georgia/savannah/,https://deliatlas.com/stats/
+121,Alexandria,VA,Virginia,62,https://deliatlas.com/virginia/alexandria/,https://deliatlas.com/stats/
+122,Santa Ana,CA,California,62,https://deliatlas.com/california/santa-ana/,https://deliatlas.com/stats/
+123,Little Rock,AR,Arkansas,61,https://deliatlas.com/arkansas/little-rock/,https://deliatlas.com/stats/
+124,Syracuse,NY,New York,61,https://deliatlas.com/new-york/syracuse/,https://deliatlas.com/stats/
+125,Anaheim,CA,California,60,https://deliatlas.com/california/anaheim/,https://deliatlas.com/stats/
+126,Montgomery,AL,Alabama,60,https://deliatlas.com/alabama/montgomery/,https://deliatlas.com/stats/
+127,Lubbock,TX,Texas,59,https://deliatlas.com/texas/lubbock/,https://deliatlas.com/stats/
+128,Myrtle Beach,SC,South Carolina,59,https://deliatlas.com/south-carolina/myrtle-beach/,https://deliatlas.com/stats/
+129,Anchorage,AK,Alaska,58,https://deliatlas.com/alaska/anchorage/,https://deliatlas.com/stats/
+130,Murfreesboro,TN,Tennessee,58,https://deliatlas.com/tennessee/murfreesboro/,https://deliatlas.com/stats/
+131,Irvine,CA,California,57,https://deliatlas.com/california/irvine/,https://deliatlas.com/stats/
+132,Lafayette,LA,Louisiana,57,https://deliatlas.com/louisiana/lafayette/,https://deliatlas.com/stats/
+133,Rockford,IL,Illinois,57,https://deliatlas.com/illinois/rockford/,https://deliatlas.com/stats/
+134,Asheville,NC,North Carolina,56,https://deliatlas.com/north-carolina/asheville/,https://deliatlas.com/stats/
+135,Evansville,IN,Indiana,56,https://deliatlas.com/indiana/evansville/,https://deliatlas.com/stats/
+136,Vancouver,WA,Washington,56,https://deliatlas.com/washington/vancouver/,https://deliatlas.com/stats/
+137,Des Moines,IA,Iowa,55,https://deliatlas.com/iowa/des-moines/,https://deliatlas.com/stats/
+138,Overland Park,KS,Kansas,55,https://deliatlas.com/kansas/overland-park/,https://deliatlas.com/stats/
+139,Roseville,CA,California,55,https://deliatlas.com/california/roseville/,https://deliatlas.com/stats/
+140,Saint Louis,MO,Missouri,55,https://deliatlas.com/missouri/saint-louis/,https://deliatlas.com/stats/
+141,West Palm Beach,FL,Florida,55,https://deliatlas.com/florida/west-palm-beach/,https://deliatlas.com/stats/
+142,Wilmington,DE,Delaware,55,https://deliatlas.com/delaware/wilmington/,https://deliatlas.com/stats/
+143,Augusta,GA,Georgia,54,https://deliatlas.com/georgia/augusta/,https://deliatlas.com/stats/
+144,Trenton,NJ,New Jersey,54,https://deliatlas.com/new-jersey/trenton/,https://deliatlas.com/stats/
+145,Bradenton,FL,Florida,53,https://deliatlas.com/florida/bradenton/,https://deliatlas.com/stats/
+146,Metairie,LA,Louisiana,53,https://deliatlas.com/louisiana/metairie/,https://deliatlas.com/stats/
+147,Lakeland,FL,Florida,52,https://deliatlas.com/florida/lakeland/,https://deliatlas.com/stats/
+148,Lancaster,PA,Pennsylvania,52,https://deliatlas.com/pennsylvania/lancaster/,https://deliatlas.com/stats/
+149,Sioux Falls,SD,South Dakota,52,https://deliatlas.com/south-dakota/sioux-falls/,https://deliatlas.com/stats/
+150,Allentown,PA,Pennsylvania,51,https://deliatlas.com/pennsylvania/allentown/,https://deliatlas.com/stats/
+151,Frisco,TX,Texas,51,https://deliatlas.com/texas/frisco/,https://deliatlas.com/stats/
+152,Lansing,MI,Michigan,51,https://deliatlas.com/michigan/lansing/,https://deliatlas.com/stats/
+153,Ocala,FL,Florida,51,https://deliatlas.com/florida/ocala/,https://deliatlas.com/stats/
+154,Rockville,MD,Maryland,51,https://deliatlas.com/maryland/rockville/,https://deliatlas.com/stats/
+155,Spring,TX,Texas,51,https://deliatlas.com/texas/spring/,https://deliatlas.com/stats/
+156,Springfield,IL,Illinois,51,https://deliatlas.com/illinois/springfield/,https://deliatlas.com/stats/
+157,Albany,NY,New York,50,https://deliatlas.com/new-york/albany/,https://deliatlas.com/stats/
+158,Stockton,CA,California,50,https://deliatlas.com/california/stockton/,https://deliatlas.com/stats/
+159,York,PA,Pennsylvania,50,https://deliatlas.com/pennsylvania/york/,https://deliatlas.com/stats/
+160,Littleton,CO,Colorado,49,https://deliatlas.com/colorado/littleton/,https://deliatlas.com/stats/
+161,Silver Spring,MD,Maryland,49,https://deliatlas.com/maryland/silver-spring/,https://deliatlas.com/stats/
+162,Boca Raton,FL,Florida,48,https://deliatlas.com/florida/boca-raton/,https://deliatlas.com/stats/
+163,Columbus,GA,Georgia,48,https://deliatlas.com/georgia/columbus/,https://deliatlas.com/stats/
+164,Glendale,AZ,Arizona,48,https://deliatlas.com/arizona/glendale/,https://deliatlas.com/stats/
+165,Macon,GA,Georgia,48,https://deliatlas.com/georgia/macon/,https://deliatlas.com/stats/
+166,McAllen,TX,Texas,48,https://deliatlas.com/texas/mcallen/,https://deliatlas.com/stats/
+167,Newport News,VA,Virginia,48,https://deliatlas.com/virginia/newport-news/,https://deliatlas.com/stats/
+168,St Petersburg,FL,Florida,48,https://deliatlas.com/florida/st-petersburg/,https://deliatlas.com/stats/
+169,Worcester,MA,Massachusetts,48,https://deliatlas.com/massachusetts/worcester/,https://deliatlas.com/stats/
+170,Boulder,CO,Colorado,47,https://deliatlas.com/colorado/boulder/,https://deliatlas.com/stats/
+171,Eugene,OR,Oregon,47,https://deliatlas.com/oregon/eugene/,https://deliatlas.com/stats/
+172,Green Bay,WI,Wisconsin,47,https://deliatlas.com/wisconsin/green-bay/,https://deliatlas.com/stats/
+173,Saint Paul,MN,Minnesota,47,https://deliatlas.com/minnesota/saint-paul/,https://deliatlas.com/stats/
+174,Shreveport,LA,Louisiana,47,https://deliatlas.com/louisiana/shreveport/,https://deliatlas.com/stats/
+175,Ann Arbor,MI,Michigan,46,https://deliatlas.com/michigan/ann-arbor/,https://deliatlas.com/stats/
+176,Cary,NC,North Carolina,46,https://deliatlas.com/north-carolina/cary/,https://deliatlas.com/stats/
+177,Duluth,GA,Georgia,46,https://deliatlas.com/georgia/duluth/,https://deliatlas.com/stats/
+178,Fargo,ND,North Dakota,46,https://deliatlas.com/north-dakota/fargo/,https://deliatlas.com/stats/
+179,Lawrenceville,GA,Georgia,46,https://deliatlas.com/georgia/lawrenceville/,https://deliatlas.com/stats/
+180,Naperville,IL,Illinois,46,https://deliatlas.com/illinois/naperville/,https://deliatlas.com/stats/
+181,New Haven,CT,Connecticut,46,https://deliatlas.com/connecticut/new-haven/,https://deliatlas.com/stats/
+182,Roanoke,VA,Virginia,46,https://deliatlas.com/virginia/roanoke/,https://deliatlas.com/stats/
+183,Alpharetta,GA,Georgia,45,https://deliatlas.com/georgia/alpharetta/,https://deliatlas.com/stats/
+184,Cedar Rapids,IA,Iowa,45,https://deliatlas.com/iowa/cedar-rapids/,https://deliatlas.com/stats/
+185,Chesapeake,VA,Virginia,45,https://deliatlas.com/virginia/chesapeake/,https://deliatlas.com/stats/
+186,Spartanburg,SC,South Carolina,45,https://deliatlas.com/south-carolina/spartanburg/,https://deliatlas.com/stats/
+187,Fredericksburg,VA,Virginia,44,https://deliatlas.com/virginia/fredericksburg/,https://deliatlas.com/stats/
+188,Gilbert,AZ,Arizona,44,https://deliatlas.com/arizona/gilbert/,https://deliatlas.com/stats/
+189,Sugar Land,TX,Texas,44,https://deliatlas.com/texas/sugar-land/,https://deliatlas.com/stats/
+190,Charlottesville,VA,Virginia,43,https://deliatlas.com/virginia/charlottesville/,https://deliatlas.com/stats/
+191,Columbia,MO,Missouri,43,https://deliatlas.com/missouri/columbia/,https://deliatlas.com/stats/
+192,Decatur,GA,Georgia,43,https://deliatlas.com/georgia/decatur/,https://deliatlas.com/stats/
+193,Hollywood,FL,Florida,43,https://deliatlas.com/florida/hollywood/,https://deliatlas.com/stats/
+194,Huntington Beach,CA,California,43,https://deliatlas.com/california/huntington-beach/,https://deliatlas.com/stats/
+195,Orange,CA,California,43,https://deliatlas.com/california/orange/,https://deliatlas.com/stats/
+196,Salem,OR,Oregon,43,https://deliatlas.com/oregon/salem/,https://deliatlas.com/stats/
+197,Amarillo,TX,Texas,42,https://deliatlas.com/texas/amarillo/,https://deliatlas.com/stats/
+198,Bellevue,WA,Washington,42,https://deliatlas.com/washington/bellevue/,https://deliatlas.com/stats/
+199,Cypress,TX,Texas,42,https://deliatlas.com/texas/cypress/,https://deliatlas.com/stats/
+200,Denton,TX,Texas,42,https://deliatlas.com/texas/denton/,https://deliatlas.com/stats/
+201,Flushing,NY,New York,42,https://deliatlas.com/new-york/flushing/,https://deliatlas.com/stats/
+202,Livonia,MI,Michigan,42,https://deliatlas.com/michigan/livonia/,https://deliatlas.com/stats/
+203,Visalia,CA,California,42,https://deliatlas.com/california/visalia/,https://deliatlas.com/stats/
+204,Edmond,OK,Oklahoma,41,https://deliatlas.com/oklahoma/edmond/,https://deliatlas.com/stats/
+205,Fairfax,VA,Virginia,41,https://deliatlas.com/virginia/fairfax/,https://deliatlas.com/stats/
+206,Hialeah,FL,Florida,41,https://deliatlas.com/florida/hialeah/,https://deliatlas.com/stats/
+207,Santa Rosa,CA,California,41,https://deliatlas.com/california/santa-rosa/,https://deliatlas.com/stats/
+208,Stamford,CT,Connecticut,41,https://deliatlas.com/connecticut/stamford/,https://deliatlas.com/stats/
+209,Sterling Heights,MI,Michigan,41,https://deliatlas.com/michigan/sterling-heights/,https://deliatlas.com/stats/
+210,Tyler,TX,Texas,41,https://deliatlas.com/texas/tyler/,https://deliatlas.com/stats/
+211,Billings,MT,Montana,40,https://deliatlas.com/montana/billings/,https://deliatlas.com/stats/
+212,Everett,WA,Washington,40,https://deliatlas.com/washington/everett/,https://deliatlas.com/stats/
+213,Jackson,MS,Mississippi,40,https://deliatlas.com/mississippi/jackson/,https://deliatlas.com/stats/
+214,Kalamazoo,MI,Michigan,40,https://deliatlas.com/michigan/kalamazoo/,https://deliatlas.com/stats/
+215,Lake Charles,LA,Louisiana,40,https://deliatlas.com/louisiana/lake-charles/,https://deliatlas.com/stats/
+216,Modesto,CA,California,40,https://deliatlas.com/california/modesto/,https://deliatlas.com/stats/
+217,Richardson,TX,Texas,40,https://deliatlas.com/texas/richardson/,https://deliatlas.com/stats/
+218,Southfield,MI,Michigan,40,https://deliatlas.com/michigan/southfield/,https://deliatlas.com/stats/
+219,Appleton,WI,Wisconsin,39,https://deliatlas.com/wisconsin/appleton/,https://deliatlas.com/stats/
+220,Erie,PA,Pennsylvania,39,https://deliatlas.com/pennsylvania/erie/,https://deliatlas.com/stats/
+221,Harrisburg,PA,Pennsylvania,39,https://deliatlas.com/pennsylvania/harrisburg/,https://deliatlas.com/stats/
+222,Kissimmee,FL,Florida,39,https://deliatlas.com/florida/kissimmee/,https://deliatlas.com/stats/
+223,Pasadena,CA,California,39,https://deliatlas.com/california/pasadena/,https://deliatlas.com/stats/
+224,Providence,RI,Rhode Island,39,https://deliatlas.com/rhode-island/providence/,https://deliatlas.com/stats/
+225,Reading,PA,Pennsylvania,39,https://deliatlas.com/pennsylvania/reading/,https://deliatlas.com/stats/
+226,Rochester,MN,Minnesota,39,https://deliatlas.com/minnesota/rochester/,https://deliatlas.com/stats/
+227,South Bend,IN,Indiana,39,https://deliatlas.com/indiana/south-bend/,https://deliatlas.com/stats/
+228,Troy,MI,Michigan,39,https://deliatlas.com/michigan/troy/,https://deliatlas.com/stats/
+229,Bridgeport,CT,Connecticut,38,https://deliatlas.com/connecticut/bridgeport/,https://deliatlas.com/stats/
+230,Chula Vista,CA,California,38,https://deliatlas.com/california/chula-vista/,https://deliatlas.com/stats/
+231,Hattiesburg,MS,Mississippi,38,https://deliatlas.com/mississippi/hattiesburg/,https://deliatlas.com/stats/
+232,Kennesaw,GA,Georgia,38,https://deliatlas.com/georgia/kennesaw/,https://deliatlas.com/stats/
+233,Lakewood,CO,Colorado,38,https://deliatlas.com/colorado/lakewood/,https://deliatlas.com/stats/
+234,Ontario,CA,California,38,https://deliatlas.com/california/ontario/,https://deliatlas.com/stats/
+235,Pueblo,CO,Colorado,38,https://deliatlas.com/colorado/pueblo/,https://deliatlas.com/stats/
+236,Torrance,CA,California,38,https://deliatlas.com/california/torrance/,https://deliatlas.com/stats/
+237,Waterbury,CT,Connecticut,38,https://deliatlas.com/connecticut/waterbury/,https://deliatlas.com/stats/
+238,Beaverton,OR,Oregon,37,https://deliatlas.com/oregon/beaverton/,https://deliatlas.com/stats/
+239,Burbank,CA,California,37,https://deliatlas.com/california/burbank/,https://deliatlas.com/stats/
+240,Conroe,TX,Texas,37,https://deliatlas.com/texas/conroe/,https://deliatlas.com/stats/
+241,Costa Mesa,CA,California,37,https://deliatlas.com/california/costa-mesa/,https://deliatlas.com/stats/
+242,Franklin,TN,Tennessee,37,https://deliatlas.com/tennessee/franklin/,https://deliatlas.com/stats/
+243,Norwalk,CT,Connecticut,37,https://deliatlas.com/connecticut/norwalk/,https://deliatlas.com/stats/
+244,St Augustine,FL,Florida,37,https://deliatlas.com/florida/st-augustine/,https://deliatlas.com/stats/
+245,Topeka,KS,Kansas,37,https://deliatlas.com/kansas/topeka/,https://deliatlas.com/stats/
+246,Aurora,IL,Illinois,36,https://deliatlas.com/illinois/aurora/,https://deliatlas.com/stats/
+247,Beaumont,TX,Texas,36,https://deliatlas.com/texas/beaumont/,https://deliatlas.com/stats/
+248,Berkeley,CA,California,36,https://deliatlas.com/california/berkeley/,https://deliatlas.com/stats/
+249,Clarksville,TN,Tennessee,36,https://deliatlas.com/tennessee/clarksville/,https://deliatlas.com/stats/
+250,Midland,TX,Texas,36,https://deliatlas.com/texas/midland/,https://deliatlas.com/stats/

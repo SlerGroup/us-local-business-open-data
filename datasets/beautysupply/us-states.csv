@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1702,39431263,4.32,58.0,22.8,https://beautysupplyatlas.com/stats/
+TX,Texas,1373,31290831,4.39,53.5,22.9,https://beautysupplyatlas.com/stats/
+FL,Florida,1311,23372215,5.61,53.5,20.3,https://beautysupplyatlas.com/stats/
+NY,New York,883,19867248,4.44,45.2,11.4,https://beautysupplyatlas.com/stats/
+GA,Georgia,831,11180878,7.43,44.4,13.6,https://beautysupplyatlas.com/stats/
+IL,Illinois,577,12710158,4.54,53.0,23.2,https://beautysupplyatlas.com/stats/
+NC,North Carolina,495,11046024,4.48,47.3,23.0,https://beautysupplyatlas.com/stats/
+OH,Ohio,478,11883304,4.02,51.3,26.4,https://beautysupplyatlas.com/stats/
+MI,Michigan,429,10140459,4.23,50.6,23.3,https://beautysupplyatlas.com/stats/
+PA,Pennsylvania,397,13078751,3.04,52.1,22.2,https://beautysupplyatlas.com/stats/
+NJ,New Jersey,352,9500851,3.7,51.4,17.3,https://beautysupplyatlas.com/stats/
+VA,Virginia,335,8811195,3.8,50.1,22.1,https://beautysupplyatlas.com/stats/
+MD,Maryland,310,6263220,4.95,50.6,18.7,https://beautysupplyatlas.com/stats/
+TN,Tennessee,308,7227750,4.26,51.3,22.1,https://beautysupplyatlas.com/stats/
+LA,Louisiana,307,4597740,6.68,37.8,10.4,https://beautysupplyatlas.com/stats/
+AL,Alabama,293,5157699,5.68,42.7,16.7,https://beautysupplyatlas.com/stats/
+SC,South Carolina,289,5478831,5.27,43.3,19.0,https://beautysupplyatlas.com/stats/
+AZ,Arizona,270,7582384,3.56,63.0,33.3,https://beautysupplyatlas.com/stats/
+MO,Missouri,261,6245466,4.18,50.6,19.5,https://beautysupplyatlas.com/stats/
+IN,Indiana,236,6924275,3.41,54.2,27.5,https://beautysupplyatlas.com/stats/
+MA,Massachusetts,227,7136171,3.18,51.5,24.7,https://beautysupplyatlas.com/stats/
+MS,Mississippi,213,2943045,7.24,35.7,13.1,https://beautysupplyatlas.com/stats/
+WA,Washington,183,7958180,2.3,63.9,36.6,https://beautysupplyatlas.com/stats/
+WI,Wisconsin,173,5960975,2.9,46.2,24.9,https://beautysupplyatlas.com/stats/
+CO,Colorado,170,5957493,2.85,72.4,35.3,https://beautysupplyatlas.com/stats/
+NV,Nevada,170,3267467,5.2,65.9,30.6,https://beautysupplyatlas.com/stats/
+OK,Oklahoma,148,4095393,3.61,66.9,27.0,https://beautysupplyatlas.com/stats/
+MN,Minnesota,143,5793151,2.47,58.0,28.7,https://beautysupplyatlas.com/stats/
+AR,Arkansas,136,3088354,4.4,44.9,21.3,https://beautysupplyatlas.com/stats/
+KY,Kentucky,136,4588372,2.96,47.1,27.2,https://beautysupplyatlas.com/stats/
+CT,Connecticut,122,3675069,3.32,44.3,16.4,https://beautysupplyatlas.com/stats/
+UT,Utah,115,3503613,3.28,74.8,47.8,https://beautysupplyatlas.com/stats/
+OR,Oregon,102,4272371,2.39,70.6,40.2,https://beautysupplyatlas.com/stats/
+IA,Iowa,92,3241488,2.84,57.6,41.3,https://beautysupplyatlas.com/stats/
+KS,Kansas,82,2970606,2.76,65.9,41.5,https://beautysupplyatlas.com/stats/
+NM,New Mexico,68,2130256,3.19,60.3,29.4,https://beautysupplyatlas.com/stats/
+NE,Nebraska,56,2005465,2.79,71.4,44.6,https://beautysupplyatlas.com/stats/
+ID,Idaho,48,2001619,2.4,72.9,52.1,https://beautysupplyatlas.com/stats/
+DE,Delaware,46,1051917,4.37,45.7,17.4,https://beautysupplyatlas.com/stats/
+NH,New Hampshire,40,1409032,2.84,67.5,42.5,https://beautysupplyatlas.com/stats/
+RI,Rhode Island,35,1112308,3.15,45.7,25.7,https://beautysupplyatlas.com/stats/
+WV,West Virginia,34,1769979,1.92,44.1,29.4,https://beautysupplyatlas.com/stats/
+HI,Hawaii,32,1446146,2.21,62.5,18.8,https://beautysupplyatlas.com/stats/
+MT,Montana,31,1137233,2.73,38.7,29.0,https://beautysupplyatlas.com/stats/
+ND,North Dakota,29,796568,3.64,37.9,24.1,https://beautysupplyatlas.com/stats/
+DC,District of Columbia,27,702250,3.84,25.9,11.1,https://beautysupplyatlas.com/stats/
+ME,Maine,24,1405012,1.71,62.5,54.2,https://beautysupplyatlas.com/stats/
+AK,Alaska,21,740133,2.84,38.1,9.5,https://beautysupplyatlas.com/stats/
+SD,South Dakota,21,924669,2.27,61.9,42.9,https://beautysupplyatlas.com/stats/
+WY,Wyoming,13,587618,2.21,53.8,38.5,https://beautysupplyatlas.com/stats/
+VT,Vermont,5,648493,0.77,80.0,20.0,https://beautysupplyatlas.com/stats/

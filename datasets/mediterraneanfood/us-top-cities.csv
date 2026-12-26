@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,839,https://mediterraneanfoodatlas.com/new-york/new-york/,https://mediterraneanfoodatlas.com/stats/
+2,Chicago,IL,Illinois,349,https://mediterraneanfoodatlas.com/illinois/chicago/,https://mediterraneanfoodatlas.com/stats/
+3,Los Angeles,CA,California,322,https://mediterraneanfoodatlas.com/california/los-angeles/,https://mediterraneanfoodatlas.com/stats/
+4,Houston,TX,Texas,311,https://mediterraneanfoodatlas.com/texas/houston/,https://mediterraneanfoodatlas.com/stats/
+5,Brooklyn,NY,New York,307,https://mediterraneanfoodatlas.com/new-york/brooklyn/,https://mediterraneanfoodatlas.com/stats/
+6,San Diego,CA,California,206,https://mediterraneanfoodatlas.com/california/san-diego/,https://mediterraneanfoodatlas.com/stats/
+7,Philadelphia,PA,Pennsylvania,193,https://mediterraneanfoodatlas.com/pennsylvania/philadelphia/,https://mediterraneanfoodatlas.com/stats/
+8,San Francisco,CA,California,190,https://mediterraneanfoodatlas.com/california/san-francisco/,https://mediterraneanfoodatlas.com/stats/
+9,Washington,DC,District of Columbia,189,https://mediterraneanfoodatlas.com/district-of-columbia/washington/,https://mediterraneanfoodatlas.com/stats/
+10,Austin,TX,Texas,154,https://mediterraneanfoodatlas.com/texas/austin/,https://mediterraneanfoodatlas.com/stats/
+11,Seattle,WA,Washington,147,https://mediterraneanfoodatlas.com/washington/seattle/,https://mediterraneanfoodatlas.com/stats/
+12,Las Vegas,NV,Nevada,145,https://mediterraneanfoodatlas.com/nevada/las-vegas/,https://mediterraneanfoodatlas.com/stats/
+13,Portland,OR,Oregon,141,https://mediterraneanfoodatlas.com/oregon/portland/,https://mediterraneanfoodatlas.com/stats/
+14,Atlanta,GA,Georgia,121,https://mediterraneanfoodatlas.com/georgia/atlanta/,https://mediterraneanfoodatlas.com/stats/
+15,Orlando,FL,Florida,118,https://mediterraneanfoodatlas.com/florida/orlando/,https://mediterraneanfoodatlas.com/stats/
+16,Miami,FL,Florida,116,https://mediterraneanfoodatlas.com/florida/miami/,https://mediterraneanfoodatlas.com/stats/
+17,Boston,MA,Massachusetts,114,https://mediterraneanfoodatlas.com/massachusetts/boston/,https://mediterraneanfoodatlas.com/stats/
+18,Tampa,FL,Florida,111,https://mediterraneanfoodatlas.com/florida/tampa/,https://mediterraneanfoodatlas.com/stats/
+19,Columbus,OH,Ohio,106,https://mediterraneanfoodatlas.com/ohio/columbus/,https://mediterraneanfoodatlas.com/stats/
+20,Dallas,TX,Texas,104,https://mediterraneanfoodatlas.com/texas/dallas/,https://mediterraneanfoodatlas.com/stats/
+21,Nashville,TN,Tennessee,101,https://mediterraneanfoodatlas.com/tennessee/nashville/,https://mediterraneanfoodatlas.com/stats/
+22,Glendale,CA,California,97,https://mediterraneanfoodatlas.com/california/glendale/,https://mediterraneanfoodatlas.com/stats/
+23,Phoenix,AZ,Arizona,97,https://mediterraneanfoodatlas.com/arizona/phoenix/,https://mediterraneanfoodatlas.com/stats/
+24,Charlotte,NC,North Carolina,95,https://mediterraneanfoodatlas.com/north-carolina/charlotte/,https://mediterraneanfoodatlas.com/stats/
+25,Denver,CO,Colorado,95,https://mediterraneanfoodatlas.com/colorado/denver/,https://mediterraneanfoodatlas.com/stats/
+26,San Antonio,TX,Texas,95,https://mediterraneanfoodatlas.com/texas/san-antonio/,https://mediterraneanfoodatlas.com/stats/
+27,Sacramento,CA,California,90,https://mediterraneanfoodatlas.com/california/sacramento/,https://mediterraneanfoodatlas.com/stats/
+28,Jacksonville,FL,Florida,84,https://mediterraneanfoodatlas.com/florida/jacksonville/,https://mediterraneanfoodatlas.com/stats/
+29,Pittsburgh,PA,Pennsylvania,81,https://mediterraneanfoodatlas.com/pennsylvania/pittsburgh/,https://mediterraneanfoodatlas.com/stats/
+30,Baltimore,MD,Maryland,80,https://mediterraneanfoodatlas.com/maryland/baltimore/,https://mediterraneanfoodatlas.com/stats/
+31,San Jose,CA,California,76,https://mediterraneanfoodatlas.com/california/san-jose/,https://mediterraneanfoodatlas.com/stats/
+32,Miami Beach,FL,Florida,73,https://mediterraneanfoodatlas.com/florida/miami-beach/,https://mediterraneanfoodatlas.com/stats/
+33,Anaheim,CA,California,68,https://mediterraneanfoodatlas.com/california/anaheim/,https://mediterraneanfoodatlas.com/stats/
+34,Indianapolis,IN,Indiana,66,https://mediterraneanfoodatlas.com/indiana/indianapolis/,https://mediterraneanfoodatlas.com/stats/
+35,Buffalo,NY,New York,65,https://mediterraneanfoodatlas.com/new-york/buffalo/,https://mediterraneanfoodatlas.com/stats/
+36,Plano,TX,Texas,64,https://mediterraneanfoodatlas.com/texas/plano/,https://mediterraneanfoodatlas.com/stats/
+37,Astoria,NY,New York,62,https://mediterraneanfoodatlas.com/new-york/astoria/,https://mediterraneanfoodatlas.com/stats/
+38,Minneapolis,MN,Minnesota,62,https://mediterraneanfoodatlas.com/minnesota/minneapolis/,https://mediterraneanfoodatlas.com/stats/
+39,Cleveland,OH,Ohio,61,https://mediterraneanfoodatlas.com/ohio/cleveland/,https://mediterraneanfoodatlas.com/stats/
+40,Arlington,VA,Virginia,60,https://mediterraneanfoodatlas.com/virginia/arlington/,https://mediterraneanfoodatlas.com/stats/
+41,Dearborn,MI,Michigan,60,https://mediterraneanfoodatlas.com/michigan/dearborn/,https://mediterraneanfoodatlas.com/stats/
+42,Detroit,MI,Michigan,60,https://mediterraneanfoodatlas.com/michigan/detroit/,https://mediterraneanfoodatlas.com/stats/
+43,Raleigh,NC,North Carolina,60,https://mediterraneanfoodatlas.com/north-carolina/raleigh/,https://mediterraneanfoodatlas.com/stats/
+44,Fresno,CA,California,57,https://mediterraneanfoodatlas.com/california/fresno/,https://mediterraneanfoodatlas.com/stats/
+45,Cincinnati,OH,Ohio,56,https://mediterraneanfoodatlas.com/ohio/cincinnati/,https://mediterraneanfoodatlas.com/stats/
+46,Paterson,NJ,New Jersey,54,https://mediterraneanfoodatlas.com/new-jersey/paterson/,https://mediterraneanfoodatlas.com/stats/
+47,Boca Raton,FL,Florida,51,https://mediterraneanfoodatlas.com/florida/boca-raton/,https://mediterraneanfoodatlas.com/stats/
+48,Richardson,TX,Texas,50,https://mediterraneanfoodatlas.com/texas/richardson/,https://mediterraneanfoodatlas.com/stats/
+49,St Louis,MO,Missouri,50,https://mediterraneanfoodatlas.com/missouri/st-louis/,https://mediterraneanfoodatlas.com/stats/
+50,Irvine,CA,California,47,https://mediterraneanfoodatlas.com/california/irvine/,https://mediterraneanfoodatlas.com/stats/
+51,Milwaukee,WI,Wisconsin,47,https://mediterraneanfoodatlas.com/wisconsin/milwaukee/,https://mediterraneanfoodatlas.com/stats/
+52,Richmond,VA,Virginia,47,https://mediterraneanfoodatlas.com/virginia/richmond/,https://mediterraneanfoodatlas.com/stats/
+53,Fort Worth,TX,Texas,46,https://mediterraneanfoodatlas.com/texas/fort-worth/,https://mediterraneanfoodatlas.com/stats/
+54,Scottsdale,AZ,Arizona,46,https://mediterraneanfoodatlas.com/arizona/scottsdale/,https://mediterraneanfoodatlas.com/stats/
+55,Sterling Heights,MI,Michigan,46,https://mediterraneanfoodatlas.com/michigan/sterling-heights/,https://mediterraneanfoodatlas.com/stats/
+56,Louisville,KY,Kentucky,45,https://mediterraneanfoodatlas.com/kentucky/louisville/,https://mediterraneanfoodatlas.com/stats/
+57,Arlington,TX,Texas,44,https://mediterraneanfoodatlas.com/texas/arlington/,https://mediterraneanfoodatlas.com/stats/
+58,Fort Lauderdale,FL,Florida,44,https://mediterraneanfoodatlas.com/florida/fort-lauderdale/,https://mediterraneanfoodatlas.com/stats/
+59,Tempe,AZ,Arizona,44,https://mediterraneanfoodatlas.com/arizona/tempe/,https://mediterraneanfoodatlas.com/stats/
+60,Fairfax,VA,Virginia,42,https://mediterraneanfoodatlas.com/virginia/fairfax/,https://mediterraneanfoodatlas.com/stats/
+61,Alexandria,VA,Virginia,41,https://mediterraneanfoodatlas.com/virginia/alexandria/,https://mediterraneanfoodatlas.com/stats/
+62,Tucson,AZ,Arizona,41,https://mediterraneanfoodatlas.com/arizona/tucson/,https://mediterraneanfoodatlas.com/stats/
+63,Oakland,CA,California,40,https://mediterraneanfoodatlas.com/california/oakland/,https://mediterraneanfoodatlas.com/stats/
+64,New Orleans,LA,Louisiana,39,https://mediterraneanfoodatlas.com/louisiana/new-orleans/,https://mediterraneanfoodatlas.com/stats/
+65,Baton Rouge,LA,Louisiana,38,https://mediterraneanfoodatlas.com/louisiana/baton-rouge/,https://mediterraneanfoodatlas.com/stats/
+66,Cambridge,MA,Massachusetts,38,https://mediterraneanfoodatlas.com/massachusetts/cambridge/,https://mediterraneanfoodatlas.com/stats/
+67,Irving,TX,Texas,38,https://mediterraneanfoodatlas.com/texas/irving/,https://mediterraneanfoodatlas.com/stats/
+68,Kansas City,MO,Missouri,38,https://mediterraneanfoodatlas.com/missouri/kansas-city/,https://mediterraneanfoodatlas.com/stats/
+69,Oklahoma City,OK,Oklahoma,38,https://mediterraneanfoodatlas.com/oklahoma/oklahoma-city/,https://mediterraneanfoodatlas.com/stats/
+70,Vienna,VA,Virginia,38,https://mediterraneanfoodatlas.com/virginia/vienna/,https://mediterraneanfoodatlas.com/stats/
+71,Jersey City,NJ,New Jersey,37,https://mediterraneanfoodatlas.com/new-jersey/jersey-city/,https://mediterraneanfoodatlas.com/stats/
+72,Rochester,NY,New York,37,https://mediterraneanfoodatlas.com/new-york/rochester/,https://mediterraneanfoodatlas.com/stats/
+73,Toledo,OH,Ohio,37,https://mediterraneanfoodatlas.com/ohio/toledo/,https://mediterraneanfoodatlas.com/stats/
+74,Ann Arbor,MI,Michigan,36,https://mediterraneanfoodatlas.com/michigan/ann-arbor/,https://mediterraneanfoodatlas.com/stats/
+75,Katy,TX,Texas,36,https://mediterraneanfoodatlas.com/texas/katy/,https://mediterraneanfoodatlas.com/stats/
+76,Salt Lake City,UT,Utah,36,https://mediterraneanfoodatlas.com/utah/salt-lake-city/,https://mediterraneanfoodatlas.com/stats/
+77,Long Beach,CA,California,35,https://mediterraneanfoodatlas.com/california/long-beach/,https://mediterraneanfoodatlas.com/stats/
+78,Staten Island,NY,New York,35,https://mediterraneanfoodatlas.com/new-york/staten-island/,https://mediterraneanfoodatlas.com/stats/
+79,Tulsa,OK,Oklahoma,35,https://mediterraneanfoodatlas.com/oklahoma/tulsa/,https://mediterraneanfoodatlas.com/stats/
+80,Greensboro,NC,North Carolina,34,https://mediterraneanfoodatlas.com/north-carolina/greensboro/,https://mediterraneanfoodatlas.com/stats/
+81,Bronx,NY,New York,33,https://mediterraneanfoodatlas.com/new-york/bronx/,https://mediterraneanfoodatlas.com/stats/
+82,El Cajon,CA,California,33,https://mediterraneanfoodatlas.com/california/el-cajon/,https://mediterraneanfoodatlas.com/stats/
+83,Falls Church,VA,Virginia,33,https://mediterraneanfoodatlas.com/virginia/falls-church/,https://mediterraneanfoodatlas.com/stats/
+84,Pasadena,CA,California,33,https://mediterraneanfoodatlas.com/california/pasadena/,https://mediterraneanfoodatlas.com/stats/
+85,Sugar Land,TX,Texas,33,https://mediterraneanfoodatlas.com/texas/sugar-land/,https://mediterraneanfoodatlas.com/stats/
+86,Fremont,CA,California,32,https://mediterraneanfoodatlas.com/california/fremont/,https://mediterraneanfoodatlas.com/stats/
+87,Mesa,AZ,Arizona,31,https://mediterraneanfoodatlas.com/arizona/mesa/,https://mediterraneanfoodatlas.com/stats/
+88,Birmingham,AL,Alabama,29,https://mediterraneanfoodatlas.com/alabama/birmingham/,https://mediterraneanfoodatlas.com/stats/
+89,Colorado Springs,CO,Colorado,29,https://mediterraneanfoodatlas.com/colorado/colorado-springs/,https://mediterraneanfoodatlas.com/stats/
+90,Marietta,GA,Georgia,29,https://mediterraneanfoodatlas.com/georgia/marietta/,https://mediterraneanfoodatlas.com/stats/
+91,Naples,FL,Florida,29,https://mediterraneanfoodatlas.com/florida/naples/,https://mediterraneanfoodatlas.com/stats/
+92,Albany,NY,New York,28,https://mediterraneanfoodatlas.com/new-york/albany/,https://mediterraneanfoodatlas.com/stats/
+93,Albuquerque,NM,New Mexico,28,https://mediterraneanfoodatlas.com/new-mexico/albuquerque/,https://mediterraneanfoodatlas.com/stats/
+94,Berkeley,CA,California,28,https://mediterraneanfoodatlas.com/california/berkeley/,https://mediterraneanfoodatlas.com/stats/
+95,Clearwater,FL,Florida,28,https://mediterraneanfoodatlas.com/florida/clearwater/,https://mediterraneanfoodatlas.com/stats/
+96,Newark,NJ,New Jersey,28,https://mediterraneanfoodatlas.com/new-jersey/newark/,https://mediterraneanfoodatlas.com/stats/
+97,North Hollywood,CA,California,28,https://mediterraneanfoodatlas.com/california/north-hollywood/,https://mediterraneanfoodatlas.com/stats/
+98,Worcester,MA,Massachusetts,28,https://mediterraneanfoodatlas.com/massachusetts/worcester/,https://mediterraneanfoodatlas.com/stats/
+99,Alpharetta,GA,Georgia,27,https://mediterraneanfoodatlas.com/georgia/alpharetta/,https://mediterraneanfoodatlas.com/stats/
+100,Kissimmee,FL,Florida,27,https://mediterraneanfoodatlas.com/florida/kissimmee/,https://mediterraneanfoodatlas.com/stats/
+101,Omaha,NE,Nebraska,27,https://mediterraneanfoodatlas.com/nebraska/omaha/,https://mediterraneanfoodatlas.com/stats/
+102,Sarasota,FL,Florida,27,https://mediterraneanfoodatlas.com/florida/sarasota/,https://mediterraneanfoodatlas.com/stats/
+103,Burbank,CA,California,26,https://mediterraneanfoodatlas.com/california/burbank/,https://mediterraneanfoodatlas.com/stats/
+104,Rockville,MD,Maryland,26,https://mediterraneanfoodatlas.com/maryland/rockville/,https://mediterraneanfoodatlas.com/stats/
+105,Virginia Beach,VA,Virginia,26,https://mediterraneanfoodatlas.com/virginia/virginia-beach/,https://mediterraneanfoodatlas.com/stats/
+106,Warren,MI,Michigan,26,https://mediterraneanfoodatlas.com/michigan/warren/,https://mediterraneanfoodatlas.com/stats/
+107,West Palm Beach,FL,Florida,26,https://mediterraneanfoodatlas.com/florida/west-palm-beach/,https://mediterraneanfoodatlas.com/stats/
+108,Columbia,SC,South Carolina,25,https://mediterraneanfoodatlas.com/south-carolina/columbia/,https://mediterraneanfoodatlas.com/stats/
+109,Fredericksburg,VA,Virginia,25,https://mediterraneanfoodatlas.com/virginia/fredericksburg/,https://mediterraneanfoodatlas.com/stats/
+110,Grand Rapids,MI,Michigan,25,https://mediterraneanfoodatlas.com/michigan/grand-rapids/,https://mediterraneanfoodatlas.com/stats/
+111,Memphis,TN,Tennessee,25,https://mediterraneanfoodatlas.com/tennessee/memphis/,https://mediterraneanfoodatlas.com/stats/
+112,Sterling,VA,Virginia,25,https://mediterraneanfoodatlas.com/virginia/sterling/,https://mediterraneanfoodatlas.com/stats/
+113,Torrance,CA,California,25,https://mediterraneanfoodatlas.com/california/torrance/,https://mediterraneanfoodatlas.com/stats/
+114,Allentown,PA,Pennsylvania,24,https://mediterraneanfoodatlas.com/pennsylvania/allentown/,https://mediterraneanfoodatlas.com/stats/
+115,Bethesda,MD,Maryland,24,https://mediterraneanfoodatlas.com/maryland/bethesda/,https://mediterraneanfoodatlas.com/stats/
+116,Cary,NC,North Carolina,24,https://mediterraneanfoodatlas.com/north-carolina/cary/,https://mediterraneanfoodatlas.com/stats/
+117,Greenville,SC,South Carolina,24,https://mediterraneanfoodatlas.com/south-carolina/greenville/,https://mediterraneanfoodatlas.com/stats/
+118,Kirkland,WA,Washington,24,https://mediterraneanfoodatlas.com/washington/kirkland/,https://mediterraneanfoodatlas.com/stats/
+119,Madison,WI,Wisconsin,24,https://mediterraneanfoodatlas.com/wisconsin/madison/,https://mediterraneanfoodatlas.com/stats/
+120,Santa Ana,CA,California,24,https://mediterraneanfoodatlas.com/california/santa-ana/,https://mediterraneanfoodatlas.com/stats/
+121,Santa Clara,CA,California,24,https://mediterraneanfoodatlas.com/california/santa-clara/,https://mediterraneanfoodatlas.com/stats/
+122,Tarpon Springs,FL,Florida,24,https://mediterraneanfoodatlas.com/florida/tarpon-springs/,https://mediterraneanfoodatlas.com/stats/
+123,Durham,NC,North Carolina,23,https://mediterraneanfoodatlas.com/north-carolina/durham/,https://mediterraneanfoodatlas.com/stats/
+124,Knoxville,TN,Tennessee,23,https://mediterraneanfoodatlas.com/tennessee/knoxville/,https://mediterraneanfoodatlas.com/stats/
+125,Riverside,CA,California,23,https://mediterraneanfoodatlas.com/california/riverside/,https://mediterraneanfoodatlas.com/stats/
+126,Wilmington,NC,North Carolina,23,https://mediterraneanfoodatlas.com/north-carolina/wilmington/,https://mediterraneanfoodatlas.com/stats/
+127,Chandler,AZ,Arizona,22,https://mediterraneanfoodatlas.com/arizona/chandler/,https://mediterraneanfoodatlas.com/stats/
+128,Charleston,SC,South Carolina,22,https://mediterraneanfoodatlas.com/south-carolina/charleston/,https://mediterraneanfoodatlas.com/stats/
+129,Cliffside Park,NJ,New Jersey,22,https://mediterraneanfoodatlas.com/new-jersey/cliffside-park/,https://mediterraneanfoodatlas.com/stats/
+130,Clifton,NJ,New Jersey,22,https://mediterraneanfoodatlas.com/new-jersey/clifton/,https://mediterraneanfoodatlas.com/stats/
+131,Frisco,TX,Texas,22,https://mediterraneanfoodatlas.com/texas/frisco/,https://mediterraneanfoodatlas.com/stats/
+132,Glendale,AZ,Arizona,22,https://mediterraneanfoodatlas.com/arizona/glendale/,https://mediterraneanfoodatlas.com/stats/
+133,Honolulu,HI,Hawaii,22,https://mediterraneanfoodatlas.com/hawaii/honolulu/,https://mediterraneanfoodatlas.com/stats/
+134,Livonia,MI,Michigan,22,https://mediterraneanfoodatlas.com/michigan/livonia/,https://mediterraneanfoodatlas.com/stats/
+135,Manassas,VA,Virginia,22,https://mediterraneanfoodatlas.com/virginia/manassas/,https://mediterraneanfoodatlas.com/stats/
+136,Providence,RI,Rhode Island,22,https://mediterraneanfoodatlas.com/rhode-island/providence/,https://mediterraneanfoodatlas.com/stats/
+137,St Petersburg,FL,Florida,22,https://mediterraneanfoodatlas.com/florida/st-petersburg/,https://mediterraneanfoodatlas.com/stats/
+138,Troy,MI,Michigan,22,https://mediterraneanfoodatlas.com/michigan/troy/,https://mediterraneanfoodatlas.com/stats/
+139,Wichita,KS,Kansas,22,https://mediterraneanfoodatlas.com/kansas/wichita/,https://mediterraneanfoodatlas.com/stats/
+140,Charlottesville,VA,Virginia,21,https://mediterraneanfoodatlas.com/virginia/charlottesville/,https://mediterraneanfoodatlas.com/stats/
+141,Hicksville,NY,New York,21,https://mediterraneanfoodatlas.com/new-york/hicksville/,https://mediterraneanfoodatlas.com/stats/
+142,Lincoln,NE,Nebraska,21,https://mediterraneanfoodatlas.com/nebraska/lincoln/,https://mediterraneanfoodatlas.com/stats/
+143,McLean,VA,Virginia,21,https://mediterraneanfoodatlas.com/virginia/mclean/,https://mediterraneanfoodatlas.com/stats/
+144,New Haven,CT,Connecticut,21,https://mediterraneanfoodatlas.com/connecticut/new-haven/,https://mediterraneanfoodatlas.com/stats/
+145,Springfield,VA,Virginia,21,https://mediterraneanfoodatlas.com/virginia/springfield/,https://mediterraneanfoodatlas.com/stats/
+146,Woodbridge,VA,Virginia,21,https://mediterraneanfoodatlas.com/virginia/woodbridge/,https://mediterraneanfoodatlas.com/stats/
+147,Coral Gables,FL,Florida,20,https://mediterraneanfoodatlas.com/florida/coral-gables/,https://mediterraneanfoodatlas.com/stats/
+148,Costa Mesa,CA,California,20,https://mediterraneanfoodatlas.com/california/costa-mesa/,https://mediterraneanfoodatlas.com/stats/
+149,Hollywood,FL,Florida,20,https://mediterraneanfoodatlas.com/florida/hollywood/,https://mediterraneanfoodatlas.com/stats/
+150,Kent,WA,Washington,20,https://mediterraneanfoodatlas.com/washington/kent/,https://mediterraneanfoodatlas.com/stats/
+151,Lexington,KY,Kentucky,20,https://mediterraneanfoodatlas.com/kentucky/lexington/,https://mediterraneanfoodatlas.com/stats/
+152,Little Rock,AR,Arkansas,20,https://mediterraneanfoodatlas.com/arkansas/little-rock/,https://mediterraneanfoodatlas.com/stats/
+153,Newark,DE,Delaware,20,https://mediterraneanfoodatlas.com/delaware/newark/,https://mediterraneanfoodatlas.com/stats/
+154,Palo Alto,CA,California,20,https://mediterraneanfoodatlas.com/california/palo-alto/,https://mediterraneanfoodatlas.com/stats/
+155,Saint Louis,MO,Missouri,20,https://mediterraneanfoodatlas.com/missouri/saint-louis/,https://mediterraneanfoodatlas.com/stats/
+156,Schaumburg,IL,Illinois,20,https://mediterraneanfoodatlas.com/illinois/schaumburg/,https://mediterraneanfoodatlas.com/stats/
+157,Sunnyvale,CA,California,20,https://mediterraneanfoodatlas.com/california/sunnyvale/,https://mediterraneanfoodatlas.com/stats/
+158,Syracuse,NY,New York,20,https://mediterraneanfoodatlas.com/new-york/syracuse/,https://mediterraneanfoodatlas.com/stats/
+159,El Paso,TX,Texas,19,https://mediterraneanfoodatlas.com/texas/el-paso/,https://mediterraneanfoodatlas.com/stats/
+160,Fayetteville,NC,North Carolina,19,https://mediterraneanfoodatlas.com/north-carolina/fayetteville/,https://mediterraneanfoodatlas.com/stats/
+161,Melbourne,FL,Florida,19,https://mediterraneanfoodatlas.com/florida/melbourne/,https://mediterraneanfoodatlas.com/stats/
+162,Murfreesboro,TN,Tennessee,19,https://mediterraneanfoodatlas.com/tennessee/murfreesboro/,https://mediterraneanfoodatlas.com/stats/
+163,Vancouver,WA,Washington,19,https://mediterraneanfoodatlas.com/washington/vancouver/,https://mediterraneanfoodatlas.com/stats/
+164,Aurora,CO,Colorado,18,https://mediterraneanfoodatlas.com/colorado/aurora/,https://mediterraneanfoodatlas.com/stats/
+165,Burlingame,CA,California,18,https://mediterraneanfoodatlas.com/california/burlingame/,https://mediterraneanfoodatlas.com/stats/
+166,Corona,CA,California,18,https://mediterraneanfoodatlas.com/california/corona/,https://mediterraneanfoodatlas.com/stats/
+167,Duluth,GA,Georgia,18,https://mediterraneanfoodatlas.com/georgia/duluth/,https://mediterraneanfoodatlas.com/stats/
+168,Frederick,MD,Maryland,18,https://mediterraneanfoodatlas.com/maryland/frederick/,https://mediterraneanfoodatlas.com/stats/
+169,Gainesville,FL,Florida,18,https://mediterraneanfoodatlas.com/florida/gainesville/,https://mediterraneanfoodatlas.com/stats/
+170,Henderson,NV,Nevada,18,https://mediterraneanfoodatlas.com/nevada/henderson/,https://mediterraneanfoodatlas.com/stats/
+171,Huntington Beach,CA,California,18,https://mediterraneanfoodatlas.com/california/huntington-beach/,https://mediterraneanfoodatlas.com/stats/
+172,Lake Forest,CA,California,18,https://mediterraneanfoodatlas.com/california/lake-forest/,https://mediterraneanfoodatlas.com/stats/
+173,Lansing,MI,Michigan,18,https://mediterraneanfoodatlas.com/michigan/lansing/,https://mediterraneanfoodatlas.com/stats/
+174,Mobile,AL,Alabama,18,https://mediterraneanfoodatlas.com/alabama/mobile/,https://mediterraneanfoodatlas.com/stats/
+175,Myrtle Beach,SC,South Carolina,18,https://mediterraneanfoodatlas.com/south-carolina/myrtle-beach/,https://mediterraneanfoodatlas.com/stats/
+176,Naperville,IL,Illinois,18,https://mediterraneanfoodatlas.com/illinois/naperville/,https://mediterraneanfoodatlas.com/stats/
+177,Pensacola,FL,Florida,18,https://mediterraneanfoodatlas.com/florida/pensacola/,https://mediterraneanfoodatlas.com/stats/
+178,Pompano Beach,FL,Florida,18,https://mediterraneanfoodatlas.com/florida/pompano-beach/,https://mediterraneanfoodatlas.com/stats/
+179,Santa Monica,CA,California,18,https://mediterraneanfoodatlas.com/california/santa-monica/,https://mediterraneanfoodatlas.com/stats/
+180,Silver Spring,MD,Maryland,18,https://mediterraneanfoodatlas.com/maryland/silver-spring/,https://mediterraneanfoodatlas.com/stats/
+181,Spring,TX,Texas,18,https://mediterraneanfoodatlas.com/texas/spring/,https://mediterraneanfoodatlas.com/stats/
+182,Temecula,CA,California,18,https://mediterraneanfoodatlas.com/california/temecula/,https://mediterraneanfoodatlas.com/stats/
+183,Van Nuys,CA,California,18,https://mediterraneanfoodatlas.com/california/van-nuys/,https://mediterraneanfoodatlas.com/stats/
+184,Beverly Hills,CA,California,17,https://mediterraneanfoodatlas.com/california/beverly-hills/,https://mediterraneanfoodatlas.com/stats/
+185,Boise,ID,Idaho,17,https://mediterraneanfoodatlas.com/idaho/boise/,https://mediterraneanfoodatlas.com/stats/
+186,Bridgeview,IL,Illinois,17,https://mediterraneanfoodatlas.com/illinois/bridgeview/,https://mediterraneanfoodatlas.com/stats/
+187,Concord,CA,California,17,https://mediterraneanfoodatlas.com/california/concord/,https://mediterraneanfoodatlas.com/stats/
+188,Dearborn Heights,MI,Michigan,17,https://mediterraneanfoodatlas.com/michigan/dearborn-heights/,https://mediterraneanfoodatlas.com/stats/
+189,Huntington,NY,New York,17,https://mediterraneanfoodatlas.com/new-york/huntington/,https://mediterraneanfoodatlas.com/stats/
+190,Huntsville,AL,Alabama,17,https://mediterraneanfoodatlas.com/alabama/huntsville/,https://mediterraneanfoodatlas.com/stats/
+191,Lancaster,PA,Pennsylvania,17,https://mediterraneanfoodatlas.com/pennsylvania/lancaster/,https://mediterraneanfoodatlas.com/stats/
+192,Lawrenceville,GA,Georgia,17,https://mediterraneanfoodatlas.com/georgia/lawrenceville/,https://mediterraneanfoodatlas.com/stats/
+193,Metairie,LA,Louisiana,17,https://mediterraneanfoodatlas.com/louisiana/metairie/,https://mediterraneanfoodatlas.com/stats/
+194,Northridge,CA,California,17,https://mediterraneanfoodatlas.com/california/northridge/,https://mediterraneanfoodatlas.com/stats/
+195,Rancho Cucamonga,CA,California,17,https://mediterraneanfoodatlas.com/california/rancho-cucamonga/,https://mediterraneanfoodatlas.com/stats/
+196,Royal Oak,MI,Michigan,17,https://mediterraneanfoodatlas.com/michigan/royal-oak/,https://mediterraneanfoodatlas.com/stats/
+197,Santa Clarita,CA,California,17,https://mediterraneanfoodatlas.com/california/santa-clarita/,https://mediterraneanfoodatlas.com/stats/
+198,Tallahassee,FL,Florida,17,https://mediterraneanfoodatlas.com/florida/tallahassee/,https://mediterraneanfoodatlas.com/stats/
+199,Temple Terrace,FL,Florida,17,https://mediterraneanfoodatlas.com/florida/temple-terrace/,https://mediterraneanfoodatlas.com/stats/
+200,Tustin,CA,California,17,https://mediterraneanfoodatlas.com/california/tustin/,https://mediterraneanfoodatlas.com/stats/
+201,Woodland Hills,CA,California,17,https://mediterraneanfoodatlas.com/california/woodland-hills/,https://mediterraneanfoodatlas.com/stats/
+202,Ashburn,VA,Virginia,16,https://mediterraneanfoodatlas.com/virginia/ashburn/,https://mediterraneanfoodatlas.com/stats/
+203,Beaverton,OR,Oregon,16,https://mediterraneanfoodatlas.com/oregon/beaverton/,https://mediterraneanfoodatlas.com/stats/
+204,Boulder,CO,Colorado,16,https://mediterraneanfoodatlas.com/colorado/boulder/,https://mediterraneanfoodatlas.com/stats/
+205,Bradenton,FL,Florida,16,https://mediterraneanfoodatlas.com/florida/bradenton/,https://mediterraneanfoodatlas.com/stats/
+206,Dayton,OH,Ohio,16,https://mediterraneanfoodatlas.com/ohio/dayton/,https://mediterraneanfoodatlas.com/stats/
+207,Delray Beach,FL,Florida,16,https://mediterraneanfoodatlas.com/florida/delray-beach/,https://mediterraneanfoodatlas.com/stats/
+208,Farmington Hills,MI,Michigan,16,https://mediterraneanfoodatlas.com/michigan/farmington-hills/,https://mediterraneanfoodatlas.com/stats/
+209,Fort Wayne,IN,Indiana,16,https://mediterraneanfoodatlas.com/indiana/fort-wayne/,https://mediterraneanfoodatlas.com/stats/
+210,Jamaica,NY,New York,16,https://mediterraneanfoodatlas.com/new-york/jamaica/,https://mediterraneanfoodatlas.com/stats/
+211,Long Island City,NY,New York,16,https://mediterraneanfoodatlas.com/new-york/long-island-city/,https://mediterraneanfoodatlas.com/stats/
+212,Overland Park,KS,Kansas,16,https://mediterraneanfoodatlas.com/kansas/overland-park/,https://mediterraneanfoodatlas.com/stats/
+213,Reno,NV,Nevada,16,https://mediterraneanfoodatlas.com/nevada/reno/,https://mediterraneanfoodatlas.com/stats/
+214,Roseville,CA,California,16,https://mediterraneanfoodatlas.com/california/roseville/,https://mediterraneanfoodatlas.com/stats/
+215,Roswell,GA,Georgia,16,https://mediterraneanfoodatlas.com/georgia/roswell/,https://mediterraneanfoodatlas.com/stats/
+216,Sherman Oaks,CA,California,16,https://mediterraneanfoodatlas.com/california/sherman-oaks/,https://mediterraneanfoodatlas.com/stats/
+217,Somerville,MA,Massachusetts,16,https://mediterraneanfoodatlas.com/massachusetts/somerville/,https://mediterraneanfoodatlas.com/stats/
+218,Southfield,MI,Michigan,16,https://mediterraneanfoodatlas.com/michigan/southfield/,https://mediterraneanfoodatlas.com/stats/
+219,Stamford,CT,Connecticut,16,https://mediterraneanfoodatlas.com/connecticut/stamford/,https://mediterraneanfoodatlas.com/stats/
+220,Thousand Oaks,CA,California,16,https://mediterraneanfoodatlas.com/california/thousand-oaks/,https://mediterraneanfoodatlas.com/stats/
+221,Bethlehem,PA,Pennsylvania,15,https://mediterraneanfoodatlas.com/pennsylvania/bethlehem/,https://mediterraneanfoodatlas.com/stats/
+222,Canton,MI,Michigan,15,https://mediterraneanfoodatlas.com/michigan/canton/,https://mediterraneanfoodatlas.com/stats/
+223,Culver City,CA,California,15,https://mediterraneanfoodatlas.com/california/culver-city/,https://mediterraneanfoodatlas.com/stats/
+224,Herndon,VA,Virginia,15,https://mediterraneanfoodatlas.com/virginia/herndon/,https://mediterraneanfoodatlas.com/stats/
+225,Lombard,IL,Illinois,15,https://mediterraneanfoodatlas.com/illinois/lombard/,https://mediterraneanfoodatlas.com/stats/
+226,Modesto,CA,California,15,https://mediterraneanfoodatlas.com/california/modesto/,https://mediterraneanfoodatlas.com/stats/
+227,Montclair,NJ,New Jersey,15,https://mediterraneanfoodatlas.com/new-jersey/montclair/,https://mediterraneanfoodatlas.com/stats/
+228,Pleasanton,CA,California,15,https://mediterraneanfoodatlas.com/california/pleasanton/,https://mediterraneanfoodatlas.com/stats/
+229,Skokie,IL,Illinois,15,https://mediterraneanfoodatlas.com/illinois/skokie/,https://mediterraneanfoodatlas.com/stats/
+230,Walnut Creek,CA,California,15,https://mediterraneanfoodatlas.com/california/walnut-creek/,https://mediterraneanfoodatlas.com/stats/
+231,Bakersfield,CA,California,14,https://mediterraneanfoodatlas.com/california/bakersfield/,https://mediterraneanfoodatlas.com/stats/
+232,Bayonne,NJ,New Jersey,14,https://mediterraneanfoodatlas.com/new-jersey/bayonne/,https://mediterraneanfoodatlas.com/stats/
+233,Dublin,CA,California,14,https://mediterraneanfoodatlas.com/california/dublin/,https://mediterraneanfoodatlas.com/stats/
+234,Encino,CA,California,14,https://mediterraneanfoodatlas.com/california/encino/,https://mediterraneanfoodatlas.com/stats/
+235,Glendora,CA,California,14,https://mediterraneanfoodatlas.com/california/glendora/,https://mediterraneanfoodatlas.com/stats/
+236,Hamtramck,MI,Michigan,14,https://mediterraneanfoodatlas.com/michigan/hamtramck/,https://mediterraneanfoodatlas.com/stats/
+237,Hoboken,NJ,New Jersey,14,https://mediterraneanfoodatlas.com/new-jersey/hoboken/,https://mediterraneanfoodatlas.com/stats/
+238,Lynnwood,WA,Washington,14,https://mediterraneanfoodatlas.com/washington/lynnwood/,https://mediterraneanfoodatlas.com/stats/
+239,Manchester,NH,New Hampshire,14,https://mediterraneanfoodatlas.com/new-hampshire/manchester/,https://mediterraneanfoodatlas.com/stats/
+240,New Brunswick,NJ,New Jersey,14,https://mediterraneanfoodatlas.com/new-jersey/new-brunswick/,https://mediterraneanfoodatlas.com/stats/
+241,Pembroke Pines,FL,Florida,14,https://mediterraneanfoodatlas.com/florida/pembroke-pines/,https://mediterraneanfoodatlas.com/stats/
+242,Portland,ME,Maine,14,https://mediterraneanfoodatlas.com/maine/portland/,https://mediterraneanfoodatlas.com/stats/
+243,Redondo Beach,CA,California,14,https://mediterraneanfoodatlas.com/california/redondo-beach/,https://mediterraneanfoodatlas.com/stats/
+244,Redwood City,CA,California,14,https://mediterraneanfoodatlas.com/california/redwood-city/,https://mediterraneanfoodatlas.com/stats/
+245,San Carlos,CA,California,14,https://mediterraneanfoodatlas.com/california/san-carlos/,https://mediterraneanfoodatlas.com/stats/
+246,San Mateo,CA,California,14,https://mediterraneanfoodatlas.com/california/san-mateo/,https://mediterraneanfoodatlas.com/stats/
+247,Sandy Springs,GA,Georgia,14,https://mediterraneanfoodatlas.com/georgia/sandy-springs/,https://mediterraneanfoodatlas.com/stats/
+248,Santa Barbara,CA,California,14,https://mediterraneanfoodatlas.com/california/santa-barbara/,https://mediterraneanfoodatlas.com/stats/
+249,West Hollywood,CA,California,14,https://mediterraneanfoodatlas.com/california/west-hollywood/,https://mediterraneanfoodatlas.com/stats/
+250,Winston-Salem,NC,North Carolina,14,https://mediterraneanfoodatlas.com/north-carolina/winston-salem/,https://mediterraneanfoodatlas.com/stats/

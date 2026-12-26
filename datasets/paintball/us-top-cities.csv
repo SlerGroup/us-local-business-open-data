@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Orlando,FL,Florida,544,https://paintballatlas.com/florida/orlando/,https://paintballatlas.com/stats/
+2,Las Vegas,NV,Nevada,267,https://paintballatlas.com/nevada/las-vegas/,https://paintballatlas.com/stats/
+3,Houston,TX,Texas,216,https://paintballatlas.com/texas/houston/,https://paintballatlas.com/stats/
+4,New York,NY,New York,209,https://paintballatlas.com/new-york/new-york/,https://paintballatlas.com/stats/
+5,San Antonio,TX,Texas,202,https://paintballatlas.com/texas/san-antonio/,https://paintballatlas.com/stats/
+6,Anaheim,CA,California,195,https://paintballatlas.com/california/anaheim/,https://paintballatlas.com/stats/
+7,Los Angeles,CA,California,178,https://paintballatlas.com/california/los-angeles/,https://paintballatlas.com/stats/
+8,San Diego,CA,California,144,https://paintballatlas.com/california/san-diego/,https://paintballatlas.com/stats/
+9,Kissimmee,FL,Florida,129,https://paintballatlas.com/florida/kissimmee/,https://paintballatlas.com/stats/
+10,Chicago,IL,Illinois,127,https://paintballatlas.com/illinois/chicago/,https://paintballatlas.com/stats/
+11,Austin,TX,Texas,116,https://paintballatlas.com/texas/austin/,https://paintballatlas.com/stats/
+12,Phoenix,AZ,Arizona,111,https://paintballatlas.com/arizona/phoenix/,https://paintballatlas.com/stats/
+13,Miami,FL,Florida,110,https://paintballatlas.com/florida/miami/,https://paintballatlas.com/stats/
+14,Tampa,FL,Florida,110,https://paintballatlas.com/florida/tampa/,https://paintballatlas.com/stats/
+15,Charlotte,NC,North Carolina,106,https://paintballatlas.com/north-carolina/charlotte/,https://paintballatlas.com/stats/
+16,Kansas City,MO,Missouri,93,https://paintballatlas.com/missouri/kansas-city/,https://paintballatlas.com/stats/
+17,Pigeon Forge,TN,Tennessee,93,https://paintballatlas.com/tennessee/pigeon-forge/,https://paintballatlas.com/stats/
+18,Indianapolis,IN,Indiana,89,https://paintballatlas.com/indiana/indianapolis/,https://paintballatlas.com/stats/
+19,Brooklyn,NY,New York,84,https://paintballatlas.com/new-york/brooklyn/,https://paintballatlas.com/stats/
+20,Colorado Springs,CO,Colorado,84,https://paintballatlas.com/colorado/colorado-springs/,https://paintballatlas.com/stats/
+21,Philadelphia,PA,Pennsylvania,83,https://paintballatlas.com/pennsylvania/philadelphia/,https://paintballatlas.com/stats/
+22,Denver,CO,Colorado,82,https://paintballatlas.com/colorado/denver/,https://paintballatlas.com/stats/
+23,Jacksonville,FL,Florida,82,https://paintballatlas.com/florida/jacksonville/,https://paintballatlas.com/stats/
+24,Oklahoma City,OK,Oklahoma,81,https://paintballatlas.com/oklahoma/oklahoma-city/,https://paintballatlas.com/stats/
+25,Branson,MO,Missouri,80,https://paintballatlas.com/missouri/branson/,https://paintballatlas.com/stats/
+26,Arlington,TX,Texas,78,https://paintballatlas.com/texas/arlington/,https://paintballatlas.com/stats/
+27,Atlanta,GA,Georgia,78,https://paintballatlas.com/georgia/atlanta/,https://paintballatlas.com/stats/
+28,Columbus,OH,Ohio,78,https://paintballatlas.com/ohio/columbus/,https://paintballatlas.com/stats/
+29,Dallas,TX,Texas,76,https://paintballatlas.com/texas/dallas/,https://paintballatlas.com/stats/
+30,El Paso,TX,Texas,71,https://paintballatlas.com/texas/el-paso/,https://paintballatlas.com/stats/
+31,Williamsburg,VA,Virginia,71,https://paintballatlas.com/virginia/williamsburg/,https://paintballatlas.com/stats/
+32,Fort Worth,TX,Texas,70,https://paintballatlas.com/texas/fort-worth/,https://paintballatlas.com/stats/
+33,Myrtle Beach,SC,South Carolina,70,https://paintballatlas.com/south-carolina/myrtle-beach/,https://paintballatlas.com/stats/
+34,San Jose,CA,California,68,https://paintballatlas.com/california/san-jose/,https://paintballatlas.com/stats/
+35,Louisville,KY,Kentucky,66,https://paintballatlas.com/kentucky/louisville/,https://paintballatlas.com/stats/
+36,Hershey,PA,Pennsylvania,65,https://paintballatlas.com/pennsylvania/hershey/,https://paintballatlas.com/stats/
+37,San Francisco,CA,California,64,https://paintballatlas.com/california/san-francisco/,https://paintballatlas.com/stats/
+38,Albuquerque,NM,New Mexico,62,https://paintballatlas.com/new-mexico/albuquerque/,https://paintballatlas.com/stats/
+39,Cincinnati,OH,Ohio,62,https://paintballatlas.com/ohio/cincinnati/,https://paintballatlas.com/stats/
+40,Buena Park,CA,California,59,https://paintballatlas.com/california/buena-park/,https://paintballatlas.com/stats/
+41,Portland,OR,Oregon,59,https://paintballatlas.com/oregon/portland/,https://paintballatlas.com/stats/
+42,Tucson,AZ,Arizona,59,https://paintballatlas.com/arizona/tucson/,https://paintballatlas.com/stats/
+43,Wisconsin Dells,WI,Wisconsin,58,https://paintballatlas.com/wisconsin/wisconsin-dells/,https://paintballatlas.com/stats/
+44,Pittsburgh,PA,Pennsylvania,57,https://paintballatlas.com/pennsylvania/pittsburgh/,https://paintballatlas.com/stats/
+45,Reno,NV,Nevada,57,https://paintballatlas.com/nevada/reno/,https://paintballatlas.com/stats/
+46,Sacramento,CA,California,56,https://paintballatlas.com/california/sacramento/,https://paintballatlas.com/stats/
+47,Gurnee,IL,Illinois,55,https://paintballatlas.com/illinois/gurnee/,https://paintballatlas.com/stats/
+48,Raleigh,NC,North Carolina,55,https://paintballatlas.com/north-carolina/raleigh/,https://paintballatlas.com/stats/
+49,Mesa,AZ,Arizona,54,https://paintballatlas.com/arizona/mesa/,https://paintballatlas.com/stats/
+50,Seattle,WA,Washington,54,https://paintballatlas.com/washington/seattle/,https://paintballatlas.com/stats/
+51,Omaha,NE,Nebraska,53,https://paintballatlas.com/nebraska/omaha/,https://paintballatlas.com/stats/
+52,Lake Buena Vista,FL,Florida,52,https://paintballatlas.com/florida/lake-buena-vista/,https://paintballatlas.com/stats/
+53,Carlsbad,CA,California,51,https://paintballatlas.com/california/carlsbad/,https://paintballatlas.com/stats/
+54,Virginia Beach,VA,Virginia,51,https://paintballatlas.com/virginia/virginia-beach/,https://paintballatlas.com/stats/
+55,Nashville,TN,Tennessee,49,https://paintballatlas.com/tennessee/nashville/,https://paintballatlas.com/stats/
+56,New Orleans,LA,Louisiana,49,https://paintballatlas.com/louisiana/new-orleans/,https://paintballatlas.com/stats/
+57,Memphis,TN,Tennessee,48,https://paintballatlas.com/tennessee/memphis/,https://paintballatlas.com/stats/
+58,Winter Haven,FL,Florida,48,https://paintballatlas.com/florida/winter-haven/,https://paintballatlas.com/stats/
+59,Fort Wayne,IN,Indiana,46,https://paintballatlas.com/indiana/fort-wayne/,https://paintballatlas.com/stats/
+60,Tulsa,OK,Oklahoma,46,https://paintballatlas.com/oklahoma/tulsa/,https://paintballatlas.com/stats/
+61,Mason,OH,Ohio,45,https://paintballatlas.com/ohio/mason/,https://paintballatlas.com/stats/
+62,Scottsdale,AZ,Arizona,45,https://paintballatlas.com/arizona/scottsdale/,https://paintballatlas.com/stats/
+63,Fort Myers,FL,Florida,43,https://paintballatlas.com/florida/fort-myers/,https://paintballatlas.com/stats/
+64,Honolulu,HI,Hawaii,43,https://paintballatlas.com/hawaii/honolulu/,https://paintballatlas.com/stats/
+65,Wichita,KS,Kansas,43,https://paintballatlas.com/kansas/wichita/,https://paintballatlas.com/stats/
+66,Wildwood,NJ,New Jersey,43,https://paintballatlas.com/new-jersey/wildwood/,https://paintballatlas.com/stats/
+67,Corpus Christi,TX,Texas,42,https://paintballatlas.com/texas/corpus-christi/,https://paintballatlas.com/stats/
+68,Valencia,CA,California,42,https://paintballatlas.com/california/valencia/,https://paintballatlas.com/stats/
+69,Boston,MA,Massachusetts,41,https://paintballatlas.com/massachusetts/boston/,https://paintballatlas.com/stats/
+70,Santa Clara,CA,California,41,https://paintballatlas.com/california/santa-clara/,https://paintballatlas.com/stats/
+71,Bay Lake,FL,Florida,40,https://paintballatlas.com/florida/bay-lake/,https://paintballatlas.com/stats/
+72,Greensboro,NC,North Carolina,40,https://paintballatlas.com/north-carolina/greensboro/,https://paintballatlas.com/stats/
+73,Knoxville,TN,Tennessee,40,https://paintballatlas.com/tennessee/knoxville/,https://paintballatlas.com/stats/
+74,Fresno,CA,California,39,https://paintballatlas.com/california/fresno/,https://paintballatlas.com/stats/
+75,St Louis,MO,Missouri,39,https://paintballatlas.com/missouri/st-louis/,https://paintballatlas.com/stats/
+76,Buffalo,NY,New York,38,https://paintballatlas.com/new-york/buffalo/,https://paintballatlas.com/stats/
+77,Rochester,NY,New York,38,https://paintballatlas.com/new-york/rochester/,https://paintballatlas.com/stats/
+78,St Paul,MN,Minnesota,38,https://paintballatlas.com/minnesota/st-paul/,https://paintballatlas.com/stats/
+79,Clearwater,FL,Florida,37,https://paintballatlas.com/florida/clearwater/,https://paintballatlas.com/stats/
+80,Erie,PA,Pennsylvania,37,https://paintballatlas.com/pennsylvania/erie/,https://paintballatlas.com/stats/
+81,Agawam,MA,Massachusetts,36,https://paintballatlas.com/massachusetts/agawam/,https://paintballatlas.com/stats/
+82,Allentown,PA,Pennsylvania,36,https://paintballatlas.com/pennsylvania/allentown/,https://paintballatlas.com/stats/
+83,Aurora,CO,Colorado,36,https://paintballatlas.com/colorado/aurora/,https://paintballatlas.com/stats/
+84,Muskegon,MI,Michigan,36,https://paintballatlas.com/michigan/muskegon/,https://paintballatlas.com/stats/
+85,Washington,DC,District of Columbia,36,https://paintballatlas.com/district-of-columbia/washington/,https://paintballatlas.com/stats/
+86,Winston-Salem,NC,North Carolina,36,https://paintballatlas.com/north-carolina/winston-salem/,https://paintballatlas.com/stats/
+87,Bloomington,MN,Minnesota,35,https://paintballatlas.com/minnesota/bloomington/,https://paintballatlas.com/stats/
+88,Boise,ID,Idaho,35,https://paintballatlas.com/idaho/boise/,https://paintballatlas.com/stats/
+89,Lubbock,TX,Texas,35,https://paintballatlas.com/texas/lubbock/,https://paintballatlas.com/stats/
+90,Milwaukee,WI,Wisconsin,35,https://paintballatlas.com/wisconsin/milwaukee/,https://paintballatlas.com/stats/
+91,New Braunfels,TX,Texas,35,https://paintballatlas.com/texas/new-braunfels/,https://paintballatlas.com/stats/
+92,Pensacola,FL,Florida,35,https://paintballatlas.com/florida/pensacola/,https://paintballatlas.com/stats/
+93,Austell,GA,Georgia,34,https://paintballatlas.com/georgia/austell/,https://paintballatlas.com/stats/
+94,Bakersfield,CA,California,34,https://paintballatlas.com/california/bakersfield/,https://paintballatlas.com/stats/
+95,Baton Rouge,LA,Louisiana,34,https://paintballatlas.com/louisiana/baton-rouge/,https://paintballatlas.com/stats/
+96,Cleveland,OH,Ohio,34,https://paintballatlas.com/ohio/cleveland/,https://paintballatlas.com/stats/
+97,Doswell,VA,Virginia,34,https://paintballatlas.com/virginia/doswell/,https://paintballatlas.com/stats/
+98,Lancaster,PA,Pennsylvania,34,https://paintballatlas.com/pennsylvania/lancaster/,https://paintballatlas.com/stats/
+99,Minneapolis,MN,Minnesota,34,https://paintballatlas.com/minnesota/minneapolis/,https://paintballatlas.com/stats/
+100,Ocean City,MD,Maryland,34,https://paintballatlas.com/maryland/ocean-city/,https://paintballatlas.com/stats/
+101,Wilmington,NC,North Carolina,34,https://paintballatlas.com/north-carolina/wilmington/,https://paintballatlas.com/stats/
+102,Baltimore,MD,Maryland,33,https://paintballatlas.com/maryland/baltimore/,https://paintballatlas.com/stats/
+103,Dayton,OH,Ohio,33,https://paintballatlas.com/ohio/dayton/,https://paintballatlas.com/stats/
+104,Gatlinburg,TN,Tennessee,33,https://paintballatlas.com/tennessee/gatlinburg/,https://paintballatlas.com/stats/
+105,Greenville,SC,South Carolina,33,https://paintballatlas.com/south-carolina/greenville/,https://paintballatlas.com/stats/
+106,Katy,TX,Texas,33,https://paintballatlas.com/texas/katy/,https://paintballatlas.com/stats/
+107,Salt Lake City,UT,Utah,33,https://paintballatlas.com/utah/salt-lake-city/,https://paintballatlas.com/stats/
+108,Sandusky,OH,Ohio,33,https://paintballatlas.com/ohio/sandusky/,https://paintballatlas.com/stats/
+109,Sarasota,FL,Florida,33,https://paintballatlas.com/florida/sarasota/,https://paintballatlas.com/stats/
+110,Spring,TX,Texas,33,https://paintballatlas.com/texas/spring/,https://paintballatlas.com/stats/
+111,Syracuse,NY,New York,33,https://paintballatlas.com/new-york/syracuse/,https://paintballatlas.com/stats/
+112,Elysburg,PA,Pennsylvania,32,https://paintballatlas.com/pennsylvania/elysburg/,https://paintballatlas.com/stats/
+113,Green Bay,WI,Wisconsin,32,https://paintballatlas.com/wisconsin/green-bay/,https://paintballatlas.com/stats/
+114,Ocala,FL,Florida,32,https://paintballatlas.com/florida/ocala/,https://paintballatlas.com/stats/
+115,Sevierville,TN,Tennessee,32,https://paintballatlas.com/tennessee/sevierville/,https://paintballatlas.com/stats/
+116,Chattanooga,TN,Tennessee,31,https://paintballatlas.com/tennessee/chattanooga/,https://paintballatlas.com/stats/
+117,Huntsville,AL,Alabama,31,https://paintballatlas.com/alabama/huntsville/,https://paintballatlas.com/stats/
+118,Laredo,TX,Texas,31,https://paintballatlas.com/texas/laredo/,https://paintballatlas.com/stats/
+119,McAllen,TX,Texas,31,https://paintballatlas.com/texas/mcallen/,https://paintballatlas.com/stats/
+120,Tallahassee,FL,Florida,31,https://paintballatlas.com/florida/tallahassee/,https://paintballatlas.com/stats/
+121,Chandler,AZ,Arizona,30,https://paintballatlas.com/arizona/chandler/,https://paintballatlas.com/stats/
+122,Detroit,MI,Michigan,30,https://paintballatlas.com/michigan/detroit/,https://paintballatlas.com/stats/
+123,Eureka,MO,Missouri,30,https://paintballatlas.com/missouri/eureka/,https://paintballatlas.com/stats/
+124,Fort Collins,CO,Colorado,30,https://paintballatlas.com/colorado/fort-collins/,https://paintballatlas.com/stats/
+125,Lafayette,LA,Louisiana,30,https://paintballatlas.com/louisiana/lafayette/,https://paintballatlas.com/stats/
+126,Shakopee,MN,Minnesota,30,https://paintballatlas.com/minnesota/shakopee/,https://paintballatlas.com/stats/
+127,Grand Junction,CO,Colorado,29,https://paintballatlas.com/colorado/grand-junction/,https://paintballatlas.com/stats/
+128,Plano,TX,Texas,29,https://paintballatlas.com/texas/plano/,https://paintballatlas.com/stats/
+129,Sioux Falls,SD,South Dakota,29,https://paintballatlas.com/south-dakota/sioux-falls/,https://paintballatlas.com/stats/
+130,Spokane,WA,Washington,29,https://paintballatlas.com/washington/spokane/,https://paintballatlas.com/stats/
+131,West Palm Beach,FL,Florida,29,https://paintballatlas.com/florida/west-palm-beach/,https://paintballatlas.com/stats/
+132,Bradenton,FL,Florida,28,https://paintballatlas.com/florida/bradenton/,https://paintballatlas.com/stats/
+133,Columbia,SC,South Carolina,28,https://paintballatlas.com/south-carolina/columbia/,https://paintballatlas.com/stats/
+134,Irvine,CA,California,28,https://paintballatlas.com/california/irvine/,https://paintballatlas.com/stats/
+135,Madison,WI,Wisconsin,28,https://paintballatlas.com/wisconsin/madison/,https://paintballatlas.com/stats/
+136,Queensbury,NY,New York,28,https://paintballatlas.com/new-york/queensbury/,https://paintballatlas.com/stats/
+137,Burbank,CA,California,27,https://paintballatlas.com/california/burbank/,https://paintballatlas.com/stats/
+138,Fort Lauderdale,FL,Florida,27,https://paintballatlas.com/florida/fort-lauderdale/,https://paintballatlas.com/stats/
+139,Gainesville,FL,Florida,27,https://paintballatlas.com/florida/gainesville/,https://paintballatlas.com/stats/
+140,Glendale,AZ,Arizona,27,https://paintballatlas.com/arizona/glendale/,https://paintballatlas.com/stats/
+141,Henderson,NV,Nevada,27,https://paintballatlas.com/nevada/henderson/,https://paintballatlas.com/stats/
+142,Lakeland,FL,Florida,27,https://paintballatlas.com/florida/lakeland/,https://paintballatlas.com/stats/
+143,Lewisville,TX,Texas,27,https://paintballatlas.com/texas/lewisville/,https://paintballatlas.com/stats/
+144,Marietta,GA,Georgia,27,https://paintballatlas.com/georgia/marietta/,https://paintballatlas.com/stats/
+145,Montgomery,AL,Alabama,27,https://paintballatlas.com/alabama/montgomery/,https://paintballatlas.com/stats/
+146,Richmond,VA,Virginia,27,https://paintballatlas.com/virginia/richmond/,https://paintballatlas.com/stats/
+147,Riverside,CA,California,27,https://paintballatlas.com/california/riverside/,https://paintballatlas.com/stats/
+148,Tempe,AZ,Arizona,27,https://paintballatlas.com/arizona/tempe/,https://paintballatlas.com/stats/
+149,Bloomington,IN,Indiana,26,https://paintballatlas.com/indiana/bloomington/,https://paintballatlas.com/stats/
+150,Bowling Green,KY,Kentucky,26,https://paintballatlas.com/kentucky/bowling-green/,https://paintballatlas.com/stats/
+151,Daytona Beach,FL,Florida,26,https://paintballatlas.com/florida/daytona-beach/,https://paintballatlas.com/stats/
+152,Evansville,IN,Indiana,26,https://paintballatlas.com/indiana/evansville/,https://paintballatlas.com/stats/
+153,Grand Rapids,MI,Michigan,26,https://paintballatlas.com/michigan/grand-rapids/,https://paintballatlas.com/stats/
+154,Lexington,KY,Kentucky,26,https://paintballatlas.com/kentucky/lexington/,https://paintballatlas.com/stats/
+155,Little Rock,AR,Arkansas,26,https://paintballatlas.com/arkansas/little-rock/,https://paintballatlas.com/stats/
+156,Pueblo,CO,Colorado,26,https://paintballatlas.com/colorado/pueblo/,https://paintballatlas.com/stats/
+157,Roseville,CA,California,26,https://paintballatlas.com/california/roseville/,https://paintballatlas.com/stats/
+158,Abilene,TX,Texas,25,https://paintballatlas.com/texas/abilene/,https://paintballatlas.com/stats/
+159,Anchorage,AK,Alaska,25,https://paintballatlas.com/alaska/anchorage/,https://paintballatlas.com/stats/
+160,Bellevue,WA,Washington,25,https://paintballatlas.com/washington/bellevue/,https://paintballatlas.com/stats/
+161,Fargo,ND,North Dakota,25,https://paintballatlas.com/north-dakota/fargo/,https://paintballatlas.com/stats/
+162,Fayetteville,NC,North Carolina,25,https://paintballatlas.com/north-carolina/fayetteville/,https://paintballatlas.com/stats/
+163,Frisco,TX,Texas,25,https://paintballatlas.com/texas/frisco/,https://paintballatlas.com/stats/
+164,Lincoln,NE,Nebraska,25,https://paintballatlas.com/nebraska/lincoln/,https://paintballatlas.com/stats/
+165,Oakland,CA,California,25,https://paintballatlas.com/california/oakland/,https://paintballatlas.com/stats/
+166,Saginaw,MI,Michigan,25,https://paintballatlas.com/michigan/saginaw/,https://paintballatlas.com/stats/
+167,Santa Claus,IN,Indiana,25,https://paintballatlas.com/indiana/santa-claus/,https://paintballatlas.com/stats/
+168,Springfield,IL,Illinois,25,https://paintballatlas.com/illinois/springfield/,https://paintballatlas.com/stats/
+169,Stockton,CA,California,25,https://paintballatlas.com/california/stockton/,https://paintballatlas.com/stats/
+170,Vallejo,CA,California,25,https://paintballatlas.com/california/vallejo/,https://paintballatlas.com/stats/
+171,Vancouver,WA,Washington,25,https://paintballatlas.com/washington/vancouver/,https://paintballatlas.com/stats/
+172,Asheville,NC,North Carolina,24,https://paintballatlas.com/north-carolina/asheville/,https://paintballatlas.com/stats/
+173,Augusta,GA,Georgia,24,https://paintballatlas.com/georgia/augusta/,https://paintballatlas.com/stats/
+174,Aurora,IL,Illinois,24,https://paintballatlas.com/illinois/aurora/,https://paintballatlas.com/stats/
+175,Billings,MT,Montana,24,https://paintballatlas.com/montana/billings/,https://paintballatlas.com/stats/
+176,Gilbert,AZ,Arizona,24,https://paintballatlas.com/arizona/gilbert/,https://paintballatlas.com/stats/
+177,Long Beach,CA,California,24,https://paintballatlas.com/california/long-beach/,https://paintballatlas.com/stats/
+178,Murfreesboro,TN,Tennessee,24,https://paintballatlas.com/tennessee/murfreesboro/,https://paintballatlas.com/stats/
+179,Rapid City,SD,South Dakota,24,https://paintballatlas.com/south-dakota/rapid-city/,https://paintballatlas.com/stats/
+180,San Bernardino,CA,California,24,https://paintballatlas.com/california/san-bernardino/,https://paintballatlas.com/stats/
+181,Akron,OH,Ohio,23,https://paintballatlas.com/ohio/akron/,https://paintballatlas.com/stats/
+182,Amarillo,TX,Texas,23,https://paintballatlas.com/texas/amarillo/,https://paintballatlas.com/stats/
+183,Conroe,TX,Texas,23,https://paintballatlas.com/texas/conroe/,https://paintballatlas.com/stats/
+184,Durham,NC,North Carolina,23,https://paintballatlas.com/north-carolina/durham/,https://paintballatlas.com/stats/
+185,Frederick,MD,Maryland,23,https://paintballatlas.com/maryland/frederick/,https://paintballatlas.com/stats/
+186,Mobile,AL,Alabama,23,https://paintballatlas.com/alabama/mobile/,https://paintballatlas.com/stats/
+187,Ogden,UT,Utah,23,https://paintballatlas.com/utah/ogden/,https://paintballatlas.com/stats/
+188,Peoria,IL,Illinois,23,https://paintballatlas.com/illinois/peoria/,https://paintballatlas.com/stats/
+189,West Mifflin,PA,Pennsylvania,23,https://paintballatlas.com/pennsylvania/west-mifflin/,https://paintballatlas.com/stats/
+190,Birmingham,AL,Alabama,22,https://paintballatlas.com/alabama/birmingham/,https://paintballatlas.com/stats/
+191,Des Moines,IA,Iowa,22,https://paintballatlas.com/iowa/des-moines/,https://paintballatlas.com/stats/
+192,Destin,FL,Florida,22,https://paintballatlas.com/florida/destin/,https://paintballatlas.com/stats/
+193,Eugene,OR,Oregon,22,https://paintballatlas.com/oregon/eugene/,https://paintballatlas.com/stats/
+194,Farmington,UT,Utah,22,https://paintballatlas.com/utah/farmington/,https://paintballatlas.com/stats/
+195,Garland,TX,Texas,22,https://paintballatlas.com/texas/garland/,https://paintballatlas.com/stats/
+196,Jackson,NJ,New Jersey,22,https://paintballatlas.com/new-jersey/jackson/,https://paintballatlas.com/stats/
+197,Lake Delton,WI,Wisconsin,22,https://paintballatlas.com/wisconsin/lake-delton/,https://paintballatlas.com/stats/
+198,Toledo,OH,Ohio,22,https://paintballatlas.com/ohio/toledo/,https://paintballatlas.com/stats/
+199,Topeka,KS,Kansas,22,https://paintballatlas.com/kansas/topeka/,https://paintballatlas.com/stats/
+200,Boca Raton,FL,Florida,21,https://paintballatlas.com/florida/boca-raton/,https://paintballatlas.com/stats/
+201,Clovis,CA,California,21,https://paintballatlas.com/california/clovis/,https://paintballatlas.com/stats/
+202,Concord,CA,California,21,https://paintballatlas.com/california/concord/,https://paintballatlas.com/stats/
+203,Conway,AR,Arkansas,21,https://paintballatlas.com/arkansas/conway/,https://paintballatlas.com/stats/
+204,Doral,FL,Florida,21,https://paintballatlas.com/florida/doral/,https://paintballatlas.com/stats/
+205,Fredericksburg,VA,Virginia,21,https://paintballatlas.com/virginia/fredericksburg/,https://paintballatlas.com/stats/
+206,Greeley,CO,Colorado,21,https://paintballatlas.com/colorado/greeley/,https://paintballatlas.com/stats/
+207,Jersey City,NJ,New Jersey,21,https://paintballatlas.com/new-jersey/jersey-city/,https://paintballatlas.com/stats/
+208,Joplin,MO,Missouri,21,https://paintballatlas.com/missouri/joplin/,https://paintballatlas.com/stats/
+209,Lakewood,CO,Colorado,21,https://paintballatlas.com/colorado/lakewood/,https://paintballatlas.com/stats/
+210,Littleton,CO,Colorado,21,https://paintballatlas.com/colorado/littleton/,https://paintballatlas.com/stats/
+211,Missoula,MT,Montana,21,https://paintballatlas.com/montana/missoula/,https://paintballatlas.com/stats/
+212,Rexburg,ID,Idaho,21,https://paintballatlas.com/idaho/rexburg/,https://paintballatlas.com/stats/
+213,Rockford,IL,Illinois,21,https://paintballatlas.com/illinois/rockford/,https://paintballatlas.com/stats/
+214,Santa Clarita,CA,California,21,https://paintballatlas.com/california/santa-clarita/,https://paintballatlas.com/stats/
+215,Savannah,GA,Georgia,21,https://paintballatlas.com/georgia/savannah/,https://paintballatlas.com/stats/
+216,Spring Hill,FL,Florida,21,https://paintballatlas.com/florida/spring-hill/,https://paintballatlas.com/stats/
+217,St Petersburg,FL,Florida,21,https://paintballatlas.com/florida/st-petersburg/,https://paintballatlas.com/stats/
+218,Tacoma,WA,Washington,21,https://paintballatlas.com/washington/tacoma/,https://paintballatlas.com/stats/
+219,Torrance,CA,California,21,https://paintballatlas.com/california/torrance/,https://paintballatlas.com/stats/
+220,Alpharetta,GA,Georgia,20,https://paintballatlas.com/georgia/alpharetta/,https://paintballatlas.com/stats/
+221,Beaverton,OR,Oregon,20,https://paintballatlas.com/oregon/beaverton/,https://paintballatlas.com/stats/
+222,Buford,GA,Georgia,20,https://paintballatlas.com/georgia/buford/,https://paintballatlas.com/stats/
+223,Charleston,SC,South Carolina,20,https://paintballatlas.com/south-carolina/charleston/,https://paintballatlas.com/stats/
+224,Chesapeake,VA,Virginia,20,https://paintballatlas.com/virginia/chesapeake/,https://paintballatlas.com/stats/
+225,Columbus,GA,Georgia,20,https://paintballatlas.com/georgia/columbus/,https://paintballatlas.com/stats/
+226,Concord,NC,North Carolina,20,https://paintballatlas.com/north-carolina/concord/,https://paintballatlas.com/stats/
+227,Denton,TX,Texas,20,https://paintballatlas.com/texas/denton/,https://paintballatlas.com/stats/
+228,Fullerton,CA,California,20,https://paintballatlas.com/california/fullerton/,https://paintballatlas.com/stats/
+229,Grapevine,TX,Texas,20,https://paintballatlas.com/texas/grapevine/,https://paintballatlas.com/stats/
+230,Langhorne,PA,Pennsylvania,20,https://paintballatlas.com/pennsylvania/langhorne/,https://paintballatlas.com/stats/
+231,Modesto,CA,California,20,https://paintballatlas.com/california/modesto/,https://paintballatlas.com/stats/
+232,Naples,FL,Florida,20,https://paintballatlas.com/florida/naples/,https://paintballatlas.com/stats/
+233,Ontario,CA,California,20,https://paintballatlas.com/california/ontario/,https://paintballatlas.com/stats/
+234,Panama City Beach,FL,Florida,20,https://paintballatlas.com/florida/panama-city-beach/,https://paintballatlas.com/stats/
+235,Rock Hill,SC,South Carolina,20,https://paintballatlas.com/south-carolina/rock-hill/,https://paintballatlas.com/stats/
+236,Sparks,NV,Nevada,20,https://paintballatlas.com/nevada/sparks/,https://paintballatlas.com/stats/
+237,Stamford,CT,Connecticut,20,https://paintballatlas.com/connecticut/stamford/,https://paintballatlas.com/stats/
+238,Sugar Land,TX,Texas,20,https://paintballatlas.com/texas/sugar-land/,https://paintballatlas.com/stats/
+239,Terre Haute,IN,Indiana,20,https://paintballatlas.com/indiana/terre-haute/,https://paintballatlas.com/stats/
+240,Wichita Falls,TX,Texas,20,https://paintballatlas.com/texas/wichita-falls/,https://paintballatlas.com/stats/
+241,Atlantic City,NJ,New Jersey,19,https://paintballatlas.com/new-jersey/atlantic-city/,https://paintballatlas.com/stats/
+242,Franklin,TN,Tennessee,19,https://paintballatlas.com/tennessee/franklin/,https://paintballatlas.com/stats/
+243,Lawrenceville,GA,Georgia,19,https://paintballatlas.com/georgia/lawrenceville/,https://paintballatlas.com/stats/
+244,Monticello,IN,Indiana,19,https://paintballatlas.com/indiana/monticello/,https://paintballatlas.com/stats/
+245,Palmdale,CA,California,19,https://paintballatlas.com/california/palmdale/,https://paintballatlas.com/stats/
+246,Providence,RI,Rhode Island,19,https://paintballatlas.com/rhode-island/providence/,https://paintballatlas.com/stats/
+247,Provo,UT,Utah,19,https://paintballatlas.com/utah/provo/,https://paintballatlas.com/stats/
+248,Rancho Cucamonga,CA,California,19,https://paintballatlas.com/california/rancho-cucamonga/,https://paintballatlas.com/stats/
+249,Salem,NH,New Hampshire,19,https://paintballatlas.com/new-hampshire/salem/,https://paintballatlas.com/stats/
+250,Schaumburg,IL,Illinois,19,https://paintballatlas.com/illinois/schaumburg/,https://paintballatlas.com/stats/

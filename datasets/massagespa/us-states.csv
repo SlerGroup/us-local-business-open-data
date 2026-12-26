@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,6692,39431263,16.97,56.7,1.7,https://massagespaatlas.com/stats/
+FL,Florida,4849,23372215,20.75,56.1,1.6,https://massagespaatlas.com/stats/
+TX,Texas,4801,31290831,15.34,60.0,2.0,https://massagespaatlas.com/stats/
+NY,New York,2643,19867248,13.3,59.1,1.1,https://massagespaatlas.com/stats/
+WA,Washington,2603,7958180,32.71,62.4,1.8,https://massagespaatlas.com/stats/
+CO,Colorado,2480,5957493,41.63,64.9,1.8,https://massagespaatlas.com/stats/
+NC,North Carolina,2091,11046024,18.93,68.2,2.1,https://massagespaatlas.com/stats/
+OH,Ohio,1943,11883304,16.35,61.0,1.6,https://massagespaatlas.com/stats/
+IL,Illinois,1837,12710158,14.45,63.5,1.5,https://massagespaatlas.com/stats/
+PA,Pennsylvania,1818,13078751,13.9,65.5,1.7,https://massagespaatlas.com/stats/
+MI,Michigan,1747,10140459,17.23,63.9,1.9,https://massagespaatlas.com/stats/
+VA,Virginia,1694,8811195,19.23,61.5,1.8,https://massagespaatlas.com/stats/
+MA,Massachusetts,1667,7136171,23.36,67.3,2.3,https://massagespaatlas.com/stats/
+GA,Georgia,1607,11180878,14.37,61.0,1.7,https://massagespaatlas.com/stats/
+OR,Oregon,1558,4272371,36.47,66.9,1.8,https://massagespaatlas.com/stats/
+WI,Wisconsin,1537,5960975,25.78,65.6,1.9,https://massagespaatlas.com/stats/
+AZ,Arizona,1483,7582384,19.56,61.0,1.3,https://massagespaatlas.com/stats/
+MN,Minnesota,1310,5793151,22.61,65.0,1.4,https://massagespaatlas.com/stats/
+MO,Missouri,1096,6245466,17.55,62.2,0.7,https://massagespaatlas.com/stats/
+NJ,New Jersey,1042,9500851,10.97,65.4,2.3,https://massagespaatlas.com/stats/
+IN,Indiana,1019,6924275,14.72,65.2,2.8,https://massagespaatlas.com/stats/
+SC,South Carolina,980,5478831,17.89,61.3,1.6,https://massagespaatlas.com/stats/
+TN,Tennessee,931,7227750,12.88,68.0,1.4,https://massagespaatlas.com/stats/
+CT,Connecticut,883,3675069,24.03,61.8,2.5,https://massagespaatlas.com/stats/
+UT,Utah,794,3503613,22.66,60.7,0.8,https://massagespaatlas.com/stats/
+MD,Maryland,790,6263220,12.61,68.1,1.9,https://massagespaatlas.com/stats/
+IA,Iowa,749,3241488,23.11,62.2,0.9,https://massagespaatlas.com/stats/
+OK,Oklahoma,671,4095393,16.38,53.7,1.5,https://massagespaatlas.com/stats/
+LA,Louisiana,631,4597740,13.72,52.9,2.1,https://massagespaatlas.com/stats/
+KY,Kentucky,622,4588372,13.56,59.0,2.7,https://massagespaatlas.com/stats/
+NV,Nevada,579,3267467,17.72,61.0,1.0,https://massagespaatlas.com/stats/
+KS,Kansas,572,2970606,19.26,58.4,1.4,https://massagespaatlas.com/stats/
+AL,Alabama,556,5157699,10.78,67.8,1.8,https://massagespaatlas.com/stats/
+ID,Idaho,538,2001619,26.88,61.2,1.7,https://massagespaatlas.com/stats/
+HI,Hawaii,505,1446146,34.92,64.8,1.6,https://massagespaatlas.com/stats/
+ME,Maine,481,1405012,34.23,71.1,1.7,https://massagespaatlas.com/stats/
+NH,New Hampshire,464,1409032,32.93,67.9,1.5,https://massagespaatlas.com/stats/
+AR,Arkansas,447,3088354,14.47,57.0,1.1,https://massagespaatlas.com/stats/
+NM,New Mexico,409,2130256,19.2,53.5,1.2,https://massagespaatlas.com/stats/
+MT,Montana,402,1137233,35.35,64.9,2.2,https://massagespaatlas.com/stats/
+NE,Nebraska,378,2005465,18.85,65.9,0.5,https://massagespaatlas.com/stats/
+VT,Vermont,236,648493,36.39,69.5,0.0,https://massagespaatlas.com/stats/
+SD,South Dakota,231,924669,24.98,66.2,0.4,https://massagespaatlas.com/stats/
+RI,Rhode Island,228,1112308,20.5,68.4,1.3,https://massagespaatlas.com/stats/
+ND,North Dakota,218,796568,27.37,61.5,4.1,https://massagespaatlas.com/stats/
+WV,West Virginia,196,1769979,11.07,64.3,1.5,https://massagespaatlas.com/stats/
+MS,Mississippi,195,2943045,6.63,62.1,1.5,https://massagespaatlas.com/stats/
+AK,Alaska,176,740133,23.78,72.2,2.3,https://massagespaatlas.com/stats/
+DE,Delaware,151,1051917,14.35,66.9,2.6,https://massagespaatlas.com/stats/
+WY,Wyoming,146,587618,24.85,57.5,4.1,https://massagespaatlas.com/stats/
+DC,District of Columbia,82,702250,11.68,67.1,0.0,https://massagespaatlas.com/stats/

@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,418,https://plumbingatlas.com/texas/houston/,https://plumbingatlas.com/stats/
+2,Los Angeles,CA,California,232,https://plumbingatlas.com/california/los-angeles/,https://plumbingatlas.com/stats/
+3,Chicago,IL,Illinois,204,https://plumbingatlas.com/illinois/chicago/,https://plumbingatlas.com/stats/
+4,Brooklyn,NY,New York,199,https://plumbingatlas.com/new-york/brooklyn/,https://plumbingatlas.com/stats/
+5,San Diego,CA,California,191,https://plumbingatlas.com/california/san-diego/,https://plumbingatlas.com/stats/
+6,Phoenix,AZ,Arizona,179,https://plumbingatlas.com/arizona/phoenix/,https://plumbingatlas.com/stats/
+7,Dallas,TX,Texas,177,https://plumbingatlas.com/texas/dallas/,https://plumbingatlas.com/stats/
+8,San Antonio,TX,Texas,167,https://plumbingatlas.com/texas/san-antonio/,https://plumbingatlas.com/stats/
+9,Miami,FL,Florida,158,https://plumbingatlas.com/florida/miami/,https://plumbingatlas.com/stats/
+10,New York,NY,New York,155,https://plumbingatlas.com/new-york/new-york/,https://plumbingatlas.com/stats/
+11,Las Vegas,NV,Nevada,148,https://plumbingatlas.com/nevada/las-vegas/,https://plumbingatlas.com/stats/
+12,Tampa,FL,Florida,136,https://plumbingatlas.com/florida/tampa/,https://plumbingatlas.com/stats/
+13,San Jose,CA,California,129,https://plumbingatlas.com/california/san-jose/,https://plumbingatlas.com/stats/
+14,Jacksonville,FL,Florida,124,https://plumbingatlas.com/florida/jacksonville/,https://plumbingatlas.com/stats/
+15,Tucson,AZ,Arizona,119,https://plumbingatlas.com/arizona/tucson/,https://plumbingatlas.com/stats/
+16,Fort Worth,TX,Texas,118,https://plumbingatlas.com/texas/fort-worth/,https://plumbingatlas.com/stats/
+17,Denver,CO,Colorado,114,https://plumbingatlas.com/colorado/denver/,https://plumbingatlas.com/stats/
+18,Orlando,FL,Florida,111,https://plumbingatlas.com/florida/orlando/,https://plumbingatlas.com/stats/
+19,Mesa,AZ,Arizona,109,https://plumbingatlas.com/arizona/mesa/,https://plumbingatlas.com/stats/
+20,Philadelphia,PA,Pennsylvania,102,https://plumbingatlas.com/pennsylvania/philadelphia/,https://plumbingatlas.com/stats/
+21,Austin,TX,Texas,100,https://plumbingatlas.com/texas/austin/,https://plumbingatlas.com/stats/
+22,Indianapolis,IN,Indiana,100,https://plumbingatlas.com/indiana/indianapolis/,https://plumbingatlas.com/stats/
+23,Seattle,WA,Washington,98,https://plumbingatlas.com/washington/seattle/,https://plumbingatlas.com/stats/
+24,Bronx,NY,New York,95,https://plumbingatlas.com/new-york/bronx/,https://plumbingatlas.com/stats/
+25,San Francisco,CA,California,92,https://plumbingatlas.com/california/san-francisco/,https://plumbingatlas.com/stats/
+26,Albuquerque,NM,New Mexico,86,https://plumbingatlas.com/new-mexico/albuquerque/,https://plumbingatlas.com/stats/
+27,Anaheim,CA,California,84,https://plumbingatlas.com/california/anaheim/,https://plumbingatlas.com/stats/
+28,Atlanta,GA,Georgia,84,https://plumbingatlas.com/georgia/atlanta/,https://plumbingatlas.com/stats/
+29,Columbus,OH,Ohio,83,https://plumbingatlas.com/ohio/columbus/,https://plumbingatlas.com/stats/
+30,Cincinnati,OH,Ohio,82,https://plumbingatlas.com/ohio/cincinnati/,https://plumbingatlas.com/stats/
+31,Oklahoma City,OK,Oklahoma,82,https://plumbingatlas.com/oklahoma/oklahoma-city/,https://plumbingatlas.com/stats/
+32,Riverside,CA,California,81,https://plumbingatlas.com/california/riverside/,https://plumbingatlas.com/stats/
+33,Colorado Springs,CO,Colorado,78,https://plumbingatlas.com/colorado/colorado-springs/,https://plumbingatlas.com/stats/
+34,Sarasota,FL,Florida,78,https://plumbingatlas.com/florida/sarasota/,https://plumbingatlas.com/stats/
+35,Sacramento,CA,California,76,https://plumbingatlas.com/california/sacramento/,https://plumbingatlas.com/stats/
+36,Fort Myers,FL,Florida,75,https://plumbingatlas.com/florida/fort-myers/,https://plumbingatlas.com/stats/
+37,Katy,TX,Texas,74,https://plumbingatlas.com/texas/katy/,https://plumbingatlas.com/stats/
+38,Charlotte,NC,North Carolina,69,https://plumbingatlas.com/north-carolina/charlotte/,https://plumbingatlas.com/stats/
+39,Pittsburgh,PA,Pennsylvania,68,https://plumbingatlas.com/pennsylvania/pittsburgh/,https://plumbingatlas.com/stats/
+40,Louisville,KY,Kentucky,67,https://plumbingatlas.com/kentucky/louisville/,https://plumbingatlas.com/stats/
+41,Staten Island,NY,New York,66,https://plumbingatlas.com/new-york/staten-island/,https://plumbingatlas.com/stats/
+42,Naples,FL,Florida,64,https://plumbingatlas.com/florida/naples/,https://plumbingatlas.com/stats/
+43,Portland,OR,Oregon,64,https://plumbingatlas.com/oregon/portland/,https://plumbingatlas.com/stats/
+44,Long Beach,CA,California,62,https://plumbingatlas.com/california/long-beach/,https://plumbingatlas.com/stats/
+45,Nashville,TN,Tennessee,62,https://plumbingatlas.com/tennessee/nashville/,https://plumbingatlas.com/stats/
+46,Spring,TX,Texas,61,https://plumbingatlas.com/texas/spring/,https://plumbingatlas.com/stats/
+47,Saint Louis,MO,Missouri,60,https://plumbingatlas.com/missouri/saint-louis/,https://plumbingatlas.com/stats/
+48,Wichita,KS,Kansas,60,https://plumbingatlas.com/kansas/wichita/,https://plumbingatlas.com/stats/
+49,Birmingham,AL,Alabama,59,https://plumbingatlas.com/alabama/birmingham/,https://plumbingatlas.com/stats/
+50,Omaha,NE,Nebraska,59,https://plumbingatlas.com/nebraska/omaha/,https://plumbingatlas.com/stats/
+51,Bakersfield,CA,California,58,https://plumbingatlas.com/california/bakersfield/,https://plumbingatlas.com/stats/
+52,Marietta,GA,Georgia,58,https://plumbingatlas.com/georgia/marietta/,https://plumbingatlas.com/stats/
+53,Baltimore,MD,Maryland,56,https://plumbingatlas.com/maryland/baltimore/,https://plumbingatlas.com/stats/
+54,Gilbert,AZ,Arizona,56,https://plumbingatlas.com/arizona/gilbert/,https://plumbingatlas.com/stats/
+55,Cleveland,OH,Ohio,55,https://plumbingatlas.com/ohio/cleveland/,https://plumbingatlas.com/stats/
+56,Cape Coral,FL,Florida,54,https://plumbingatlas.com/florida/cape-coral/,https://plumbingatlas.com/stats/
+57,El Paso,TX,Texas,54,https://plumbingatlas.com/texas/el-paso/,https://plumbingatlas.com/stats/
+58,Raleigh,NC,North Carolina,53,https://plumbingatlas.com/north-carolina/raleigh/,https://plumbingatlas.com/stats/
+59,West Palm Beach,FL,Florida,53,https://plumbingatlas.com/florida/west-palm-beach/,https://plumbingatlas.com/stats/
+60,Fresno,CA,California,52,https://plumbingatlas.com/california/fresno/,https://plumbingatlas.com/stats/
+61,Murrieta,CA,California,52,https://plumbingatlas.com/california/murrieta/,https://plumbingatlas.com/stats/
+62,Knoxville,TN,Tennessee,51,https://plumbingatlas.com/tennessee/knoxville/,https://plumbingatlas.com/stats/
+63,Plano,TX,Texas,51,https://plumbingatlas.com/texas/plano/,https://plumbingatlas.com/stats/
+64,Lubbock,TX,Texas,50,https://plumbingatlas.com/texas/lubbock/,https://plumbingatlas.com/stats/
+65,Pompano Beach,FL,Florida,50,https://plumbingatlas.com/florida/pompano-beach/,https://plumbingatlas.com/stats/
+66,Tulsa,OK,Oklahoma,49,https://plumbingatlas.com/oklahoma/tulsa/,https://plumbingatlas.com/stats/
+67,Boise,ID,Idaho,48,https://plumbingatlas.com/idaho/boise/,https://plumbingatlas.com/stats/
+68,Van Nuys,CA,California,48,https://plumbingatlas.com/california/van-nuys/,https://plumbingatlas.com/stats/
+69,Vancouver,WA,Washington,48,https://plumbingatlas.com/washington/vancouver/,https://plumbingatlas.com/stats/
+70,Cypress,TX,Texas,47,https://plumbingatlas.com/texas/cypress/,https://plumbingatlas.com/stats/
+71,Torrance,CA,California,47,https://plumbingatlas.com/california/torrance/,https://plumbingatlas.com/stats/
+72,Burbank,CA,California,46,https://plumbingatlas.com/california/burbank/,https://plumbingatlas.com/stats/
+73,Glendale,AZ,Arizona,46,https://plumbingatlas.com/arizona/glendale/,https://plumbingatlas.com/stats/
+74,Honolulu,HI,Hawaii,46,https://plumbingatlas.com/hawaii/honolulu/,https://plumbingatlas.com/stats/
+75,Huntington Beach,CA,California,46,https://plumbingatlas.com/california/huntington-beach/,https://plumbingatlas.com/stats/
+76,Orange,CA,California,46,https://plumbingatlas.com/california/orange/,https://plumbingatlas.com/stats/
+77,Virginia Beach,VA,Virginia,46,https://plumbingatlas.com/virginia/virginia-beach/,https://plumbingatlas.com/stats/
+78,Chula Vista,CA,California,45,https://plumbingatlas.com/california/chula-vista/,https://plumbingatlas.com/stats/
+79,Dayton,OH,Ohio,45,https://plumbingatlas.com/ohio/dayton/,https://plumbingatlas.com/stats/
+80,Santa Rosa,CA,California,45,https://plumbingatlas.com/california/santa-rosa/,https://plumbingatlas.com/stats/
+81,Boca Raton,FL,Florida,44,https://plumbingatlas.com/florida/boca-raton/,https://plumbingatlas.com/stats/
+82,Clearwater,FL,Florida,44,https://plumbingatlas.com/florida/clearwater/,https://plumbingatlas.com/stats/
+83,Mesquite,TX,Texas,44,https://plumbingatlas.com/texas/mesquite/,https://plumbingatlas.com/stats/
+84,Oakland,CA,California,44,https://plumbingatlas.com/california/oakland/,https://plumbingatlas.com/stats/
+85,Salt Lake City,UT,Utah,44,https://plumbingatlas.com/utah/salt-lake-city/,https://plumbingatlas.com/stats/
+86,Santa Ana,CA,California,44,https://plumbingatlas.com/california/santa-ana/,https://plumbingatlas.com/stats/
+87,Minneapolis,MN,Minnesota,43,https://plumbingatlas.com/minnesota/minneapolis/,https://plumbingatlas.com/stats/
+88,Spokane,WA,Washington,43,https://plumbingatlas.com/washington/spokane/,https://plumbingatlas.com/stats/
+89,Baton Rouge,LA,Louisiana,42,https://plumbingatlas.com/louisiana/baton-rouge/,https://plumbingatlas.com/stats/
+90,Chandler,AZ,Arizona,42,https://plumbingatlas.com/arizona/chandler/,https://plumbingatlas.com/stats/
+91,Garland,TX,Texas,42,https://plumbingatlas.com/texas/garland/,https://plumbingatlas.com/stats/
+92,McKinney,TX,Texas,42,https://plumbingatlas.com/texas/mckinney/,https://plumbingatlas.com/stats/
+93,Rochester,NY,New York,42,https://plumbingatlas.com/new-york/rochester/,https://plumbingatlas.com/stats/
+94,Costa Mesa,CA,California,41,https://plumbingatlas.com/california/costa-mesa/,https://plumbingatlas.com/stats/
+95,Irving,TX,Texas,41,https://plumbingatlas.com/texas/irving/,https://plumbingatlas.com/stats/
+96,Rancho Cucamonga,CA,California,41,https://plumbingatlas.com/california/rancho-cucamonga/,https://plumbingatlas.com/stats/
+97,Corona,CA,California,39,https://plumbingatlas.com/california/corona/,https://plumbingatlas.com/stats/
+98,Flushing,NY,New York,39,https://plumbingatlas.com/new-york/flushing/,https://plumbingatlas.com/stats/
+99,Greensboro,NC,North Carolina,39,https://plumbingatlas.com/north-carolina/greensboro/,https://plumbingatlas.com/stats/
+100,Tacoma,WA,Washington,39,https://plumbingatlas.com/washington/tacoma/,https://plumbingatlas.com/stats/
+101,Alexandria,VA,Virginia,38,https://plumbingatlas.com/virginia/alexandria/,https://plumbingatlas.com/stats/
+102,Buffalo,NY,New York,38,https://plumbingatlas.com/new-york/buffalo/,https://plumbingatlas.com/stats/
+103,Detroit,MI,Michigan,38,https://plumbingatlas.com/michigan/detroit/,https://plumbingatlas.com/stats/
+104,Pearland,TX,Texas,38,https://plumbingatlas.com/texas/pearland/,https://plumbingatlas.com/stats/
+105,Tallahassee,FL,Florida,38,https://plumbingatlas.com/florida/tallahassee/,https://plumbingatlas.com/stats/
+106,Tempe,AZ,Arizona,38,https://plumbingatlas.com/arizona/tempe/,https://plumbingatlas.com/stats/
+107,Chattanooga,TN,Tennessee,37,https://plumbingatlas.com/tennessee/chattanooga/,https://plumbingatlas.com/stats/
+108,Corpus Christi,TX,Texas,37,https://plumbingatlas.com/texas/corpus-christi/,https://plumbingatlas.com/stats/
+109,Nampa,ID,Idaho,37,https://plumbingatlas.com/idaho/nampa/,https://plumbingatlas.com/stats/
+110,Sparks,NV,Nevada,37,https://plumbingatlas.com/nevada/sparks/,https://plumbingatlas.com/stats/
+111,Arlington,TX,Texas,36,https://plumbingatlas.com/texas/arlington/,https://plumbingatlas.com/stats/
+112,Aurora,CO,Colorado,36,https://plumbingatlas.com/colorado/aurora/,https://plumbingatlas.com/stats/
+113,Carrollton,TX,Texas,36,https://plumbingatlas.com/texas/carrollton/,https://plumbingatlas.com/stats/
+114,Durham,NC,North Carolina,36,https://plumbingatlas.com/north-carolina/durham/,https://plumbingatlas.com/stats/
+115,Fort Lauderdale,FL,Florida,36,https://plumbingatlas.com/florida/fort-lauderdale/,https://plumbingatlas.com/stats/
+116,Lincoln,NE,Nebraska,36,https://plumbingatlas.com/nebraska/lincoln/,https://plumbingatlas.com/stats/
+117,Springfield,MO,Missouri,36,https://plumbingatlas.com/missouri/springfield/,https://plumbingatlas.com/stats/
+118,Sugar Land,TX,Texas,36,https://plumbingatlas.com/texas/sugar-land/,https://plumbingatlas.com/stats/
+119,Wilmington,DE,Delaware,36,https://plumbingatlas.com/delaware/wilmington/,https://plumbingatlas.com/stats/
+120,Amarillo,TX,Texas,35,https://plumbingatlas.com/texas/amarillo/,https://plumbingatlas.com/stats/
+121,Bend,OR,Oregon,35,https://plumbingatlas.com/oregon/bend/,https://plumbingatlas.com/stats/
+122,Bradenton,FL,Florida,35,https://plumbingatlas.com/florida/bradenton/,https://plumbingatlas.com/stats/
+123,Glendale,CA,California,35,https://plumbingatlas.com/california/glendale/,https://plumbingatlas.com/stats/
+124,Lexington,KY,Kentucky,35,https://plumbingatlas.com/kentucky/lexington/,https://plumbingatlas.com/stats/
+125,Manassas,VA,Virginia,35,https://plumbingatlas.com/virginia/manassas/,https://plumbingatlas.com/stats/
+126,Melbourne,FL,Florida,35,https://plumbingatlas.com/florida/melbourne/,https://plumbingatlas.com/stats/
+127,Richardson,TX,Texas,35,https://plumbingatlas.com/texas/richardson/,https://plumbingatlas.com/stats/
+128,Santa Fe,NM,New Mexico,35,https://plumbingatlas.com/new-mexico/santa-fe/,https://plumbingatlas.com/stats/
+129,Simi Valley,CA,California,35,https://plumbingatlas.com/california/simi-valley/,https://plumbingatlas.com/stats/
+130,El Cajon,CA,California,34,https://plumbingatlas.com/california/el-cajon/,https://plumbingatlas.com/stats/
+131,Memphis,TN,Tennessee,34,https://plumbingatlas.com/tennessee/memphis/,https://plumbingatlas.com/stats/
+132,Ocala,FL,Florida,34,https://plumbingatlas.com/florida/ocala/,https://plumbingatlas.com/stats/
+133,Round Rock,TX,Texas,34,https://plumbingatlas.com/texas/round-rock/,https://plumbingatlas.com/stats/
+134,Toledo,OH,Ohio,34,https://plumbingatlas.com/ohio/toledo/,https://plumbingatlas.com/stats/
+135,Concord,CA,California,33,https://plumbingatlas.com/california/concord/,https://plumbingatlas.com/stats/
+136,Fort Wayne,IN,Indiana,33,https://plumbingatlas.com/indiana/fort-wayne/,https://plumbingatlas.com/stats/
+137,Lakeland,FL,Florida,33,https://plumbingatlas.com/florida/lakeland/,https://plumbingatlas.com/stats/
+138,Littleton,CO,Colorado,33,https://plumbingatlas.com/colorado/littleton/,https://plumbingatlas.com/stats/
+139,Redwood City,CA,California,33,https://plumbingatlas.com/california/redwood-city/,https://plumbingatlas.com/stats/
+140,Reno,NV,Nevada,33,https://plumbingatlas.com/nevada/reno/,https://plumbingatlas.com/stats/
+141,Anchorage,AK,Alaska,32,https://plumbingatlas.com/alaska/anchorage/,https://plumbingatlas.com/stats/
+142,Fullerton,CA,California,32,https://plumbingatlas.com/california/fullerton/,https://plumbingatlas.com/stats/
+143,Greenville,SC,South Carolina,32,https://plumbingatlas.com/south-carolina/greenville/,https://plumbingatlas.com/stats/
+144,Ventura,CA,California,32,https://plumbingatlas.com/california/ventura/,https://plumbingatlas.com/stats/
+145,Vista,CA,California,32,https://plumbingatlas.com/california/vista/,https://plumbingatlas.com/stats/
+146,Davie,FL,Florida,31,https://plumbingatlas.com/florida/davie/,https://plumbingatlas.com/stats/
+147,Escondido,CA,California,31,https://plumbingatlas.com/california/escondido/,https://plumbingatlas.com/stats/
+148,Gardena,CA,California,31,https://plumbingatlas.com/california/gardena/,https://plumbingatlas.com/stats/
+149,Grand Rapids,MI,Michigan,31,https://plumbingatlas.com/michigan/grand-rapids/,https://plumbingatlas.com/stats/
+150,Irvine,CA,California,31,https://plumbingatlas.com/california/irvine/,https://plumbingatlas.com/stats/
+151,Kansas City,MO,Missouri,31,https://plumbingatlas.com/missouri/kansas-city/,https://plumbingatlas.com/stats/
+152,Mobile,AL,Alabama,31,https://plumbingatlas.com/alabama/mobile/,https://plumbingatlas.com/stats/
+153,Scottsdale,AZ,Arizona,31,https://plumbingatlas.com/arizona/scottsdale/,https://plumbingatlas.com/stats/
+154,Fayetteville,NC,North Carolina,30,https://plumbingatlas.com/north-carolina/fayetteville/,https://plumbingatlas.com/stats/
+155,Hayward,CA,California,30,https://plumbingatlas.com/california/hayward/,https://plumbingatlas.com/stats/
+156,Modesto,CA,California,30,https://plumbingatlas.com/california/modesto/,https://plumbingatlas.com/stats/
+157,Oceanside,CA,California,30,https://plumbingatlas.com/california/oceanside/,https://plumbingatlas.com/stats/
+158,Columbia,MO,Missouri,29,https://plumbingatlas.com/missouri/columbia/,https://plumbingatlas.com/stats/
+159,Conroe,TX,Texas,29,https://plumbingatlas.com/texas/conroe/,https://plumbingatlas.com/stats/
+160,Green Bay,WI,Wisconsin,29,https://plumbingatlas.com/wisconsin/green-bay/,https://plumbingatlas.com/stats/
+161,Henderson,NV,Nevada,29,https://plumbingatlas.com/nevada/henderson/,https://plumbingatlas.com/stats/
+162,League City,TX,Texas,29,https://plumbingatlas.com/texas/league-city/,https://plumbingatlas.com/stats/
+163,Milwaukee,WI,Wisconsin,29,https://plumbingatlas.com/wisconsin/milwaukee/,https://plumbingatlas.com/stats/
+164,New Orleans,LA,Louisiana,29,https://plumbingatlas.com/louisiana/new-orleans/,https://plumbingatlas.com/stats/
+165,Pasadena,CA,California,29,https://plumbingatlas.com/california/pasadena/,https://plumbingatlas.com/stats/
+166,Pasadena,TX,Texas,29,https://plumbingatlas.com/texas/pasadena/,https://plumbingatlas.com/stats/
+167,Pensacola,FL,Florida,29,https://plumbingatlas.com/florida/pensacola/,https://plumbingatlas.com/stats/
+168,Redding,CA,California,29,https://plumbingatlas.com/california/redding/,https://plumbingatlas.com/stats/
+169,Santa Barbara,CA,California,29,https://plumbingatlas.com/california/santa-barbara/,https://plumbingatlas.com/stats/
+170,Santa Clara,CA,California,29,https://plumbingatlas.com/california/santa-clara/,https://plumbingatlas.com/stats/
+171,Arvada,CO,Colorado,28,https://plumbingatlas.com/colorado/arvada/,https://plumbingatlas.com/stats/
+172,Chatsworth,CA,California,28,https://plumbingatlas.com/california/chatsworth/,https://plumbingatlas.com/stats/
+173,Chesapeake,VA,Virginia,28,https://plumbingatlas.com/virginia/chesapeake/,https://plumbingatlas.com/stats/
+174,Denton,TX,Texas,28,https://plumbingatlas.com/texas/denton/,https://plumbingatlas.com/stats/
+175,Lafayette,LA,Louisiana,28,https://plumbingatlas.com/louisiana/lafayette/,https://plumbingatlas.com/stats/
+176,Midland,TX,Texas,28,https://plumbingatlas.com/texas/midland/,https://plumbingatlas.com/stats/
+177,Richmond,VA,Virginia,28,https://plumbingatlas.com/virginia/richmond/,https://plumbingatlas.com/stats/
+178,St Petersburg,FL,Florida,28,https://plumbingatlas.com/florida/st-petersburg/,https://plumbingatlas.com/stats/
+179,Wilmington,NC,North Carolina,28,https://plumbingatlas.com/north-carolina/wilmington/,https://plumbingatlas.com/stats/
+180,Woodstock,GA,Georgia,28,https://plumbingatlas.com/georgia/woodstock/,https://plumbingatlas.com/stats/
+181,Akron,OH,Ohio,27,https://plumbingatlas.com/ohio/akron/,https://plumbingatlas.com/stats/
+182,Boston,MA,Massachusetts,27,https://plumbingatlas.com/massachusetts/boston/,https://plumbingatlas.com/stats/
+183,Edmond,OK,Oklahoma,27,https://plumbingatlas.com/oklahoma/edmond/,https://plumbingatlas.com/stats/
+184,Stockton,CA,California,27,https://plumbingatlas.com/california/stockton/,https://plumbingatlas.com/stats/
+185,Tyler,TX,Texas,27,https://plumbingatlas.com/texas/tyler/,https://plumbingatlas.com/stats/
+186,Bellevue,WA,Washington,26,https://plumbingatlas.com/washington/bellevue/,https://plumbingatlas.com/stats/
+187,Covina,CA,California,26,https://plumbingatlas.com/california/covina/,https://plumbingatlas.com/stats/
+188,Eugene,OR,Oregon,26,https://plumbingatlas.com/oregon/eugene/,https://plumbingatlas.com/stats/
+189,Frisco,TX,Texas,26,https://plumbingatlas.com/texas/frisco/,https://plumbingatlas.com/stats/
+190,Humble,TX,Texas,26,https://plumbingatlas.com/texas/humble/,https://plumbingatlas.com/stats/
+191,Jupiter,FL,Florida,26,https://plumbingatlas.com/florida/jupiter/,https://plumbingatlas.com/stats/
+192,Rockwall,TX,Texas,26,https://plumbingatlas.com/texas/rockwall/,https://plumbingatlas.com/stats/
+193,San Clemente,CA,California,26,https://plumbingatlas.com/california/san-clemente/,https://plumbingatlas.com/stats/
+194,Temecula,CA,California,26,https://plumbingatlas.com/california/temecula/,https://plumbingatlas.com/stats/
+195,Whittier,CA,California,26,https://plumbingatlas.com/california/whittier/,https://plumbingatlas.com/stats/
+196,Athens,GA,Georgia,25,https://plumbingatlas.com/georgia/athens/,https://plumbingatlas.com/stats/
+197,Englewood,CO,Colorado,25,https://plumbingatlas.com/colorado/englewood/,https://plumbingatlas.com/stats/
+198,Erie,PA,Pennsylvania,25,https://plumbingatlas.com/pennsylvania/erie/,https://plumbingatlas.com/stats/
+199,Fort Collins,CO,Colorado,25,https://plumbingatlas.com/colorado/fort-collins/,https://plumbingatlas.com/stats/
+200,Fredericksburg,VA,Virginia,25,https://plumbingatlas.com/virginia/fredericksburg/,https://plumbingatlas.com/stats/
+201,Fremont,CA,California,25,https://plumbingatlas.com/california/fremont/,https://plumbingatlas.com/stats/
+202,Gaithersburg,MD,Maryland,25,https://plumbingatlas.com/maryland/gaithersburg/,https://plumbingatlas.com/stats/
+203,Grand Junction,CO,Colorado,25,https://plumbingatlas.com/colorado/grand-junction/,https://plumbingatlas.com/stats/
+204,Grand Prairie,TX,Texas,25,https://plumbingatlas.com/texas/grand-prairie/,https://plumbingatlas.com/stats/
+205,Lexington,SC,South Carolina,25,https://plumbingatlas.com/south-carolina/lexington/,https://plumbingatlas.com/stats/
+206,Metairie,LA,Louisiana,25,https://plumbingatlas.com/louisiana/metairie/,https://plumbingatlas.com/stats/
+207,North Hollywood,CA,California,25,https://plumbingatlas.com/california/north-hollywood/,https://plumbingatlas.com/stats/
+208,Roseville,CA,California,25,https://plumbingatlas.com/california/roseville/,https://plumbingatlas.com/stats/
+209,Saint Paul,MN,Minnesota,25,https://plumbingatlas.com/minnesota/saint-paul/,https://plumbingatlas.com/stats/
+210,Santa Clarita,CA,California,25,https://plumbingatlas.com/california/santa-clarita/,https://plumbingatlas.com/stats/
+211,Sioux Falls,SD,South Dakota,25,https://plumbingatlas.com/south-dakota/sioux-falls/,https://plumbingatlas.com/stats/
+212,Waco,TX,Texas,25,https://plumbingatlas.com/texas/waco/,https://plumbingatlas.com/stats/
+213,Yonkers,NY,New York,25,https://plumbingatlas.com/new-york/yonkers/,https://plumbingatlas.com/stats/
+214,Abilene,TX,Texas,24,https://plumbingatlas.com/texas/abilene/,https://plumbingatlas.com/stats/
+215,Augusta,GA,Georgia,24,https://plumbingatlas.com/georgia/augusta/,https://plumbingatlas.com/stats/
+216,Elgin,IL,Illinois,24,https://plumbingatlas.com/illinois/elgin/,https://plumbingatlas.com/stats/
+217,Flagstaff,AZ,Arizona,24,https://plumbingatlas.com/arizona/flagstaff/,https://plumbingatlas.com/stats/
+218,Gainesville,FL,Florida,24,https://plumbingatlas.com/florida/gainesville/,https://plumbingatlas.com/stats/
+219,Joliet,IL,Illinois,24,https://plumbingatlas.com/illinois/joliet/,https://plumbingatlas.com/stats/
+220,Largo,FL,Florida,24,https://plumbingatlas.com/florida/largo/,https://plumbingatlas.com/stats/
+221,Lewisville,TX,Texas,24,https://plumbingatlas.com/texas/lewisville/,https://plumbingatlas.com/stats/
+222,Little Rock,AR,Arkansas,24,https://plumbingatlas.com/arkansas/little-rock/,https://plumbingatlas.com/stats/
+223,Olympia,WA,Washington,24,https://plumbingatlas.com/washington/olympia/,https://plumbingatlas.com/stats/
+224,Palm Desert,CA,California,24,https://plumbingatlas.com/california/palm-desert/,https://plumbingatlas.com/stats/
+225,San Rafael,CA,California,24,https://plumbingatlas.com/california/san-rafael/,https://plumbingatlas.com/stats/
+226,Santa Maria,CA,California,24,https://plumbingatlas.com/california/santa-maria/,https://plumbingatlas.com/stats/
+227,Savannah,GA,Georgia,24,https://plumbingatlas.com/georgia/savannah/,https://plumbingatlas.com/stats/
+228,Columbia,SC,South Carolina,23,https://plumbingatlas.com/south-carolina/columbia/,https://plumbingatlas.com/stats/
+229,Culver City,CA,California,23,https://plumbingatlas.com/california/culver-city/,https://plumbingatlas.com/stats/
+230,Everett,WA,Washington,23,https://plumbingatlas.com/washington/everett/,https://plumbingatlas.com/stats/
+231,Hollywood,FL,Florida,23,https://plumbingatlas.com/florida/hollywood/,https://plumbingatlas.com/stats/
+232,Lombard,IL,Illinois,23,https://plumbingatlas.com/illinois/lombard/,https://plumbingatlas.com/stats/
+233,Missouri City,TX,Texas,23,https://plumbingatlas.com/texas/missouri-city/,https://plumbingatlas.com/stats/
+234,Montgomery,AL,Alabama,23,https://plumbingatlas.com/alabama/montgomery/,https://plumbingatlas.com/stats/
+235,Panama City,FL,Florida,23,https://plumbingatlas.com/florida/panama-city/,https://plumbingatlas.com/stats/
+236,Shreveport,LA,Louisiana,23,https://plumbingatlas.com/louisiana/shreveport/,https://plumbingatlas.com/stats/
+237,Stamford,CT,Connecticut,23,https://plumbingatlas.com/connecticut/stamford/,https://plumbingatlas.com/stats/
+238,Sun Valley,CA,California,23,https://plumbingatlas.com/california/sun-valley/,https://plumbingatlas.com/stats/
+239,Upland,CA,California,23,https://plumbingatlas.com/california/upland/,https://plumbingatlas.com/stats/
+240,Worcester,MA,Massachusetts,23,https://plumbingatlas.com/massachusetts/worcester/,https://plumbingatlas.com/stats/
+241,Billings,MT,Montana,22,https://plumbingatlas.com/montana/billings/,https://plumbingatlas.com/stats/
+242,Broken Arrow,OK,Oklahoma,22,https://plumbingatlas.com/oklahoma/broken-arrow/,https://plumbingatlas.com/stats/
+243,College Station,TX,Texas,22,https://plumbingatlas.com/texas/college-station/,https://plumbingatlas.com/stats/
+244,Dallas,GA,Georgia,22,https://plumbingatlas.com/georgia/dallas/,https://plumbingatlas.com/stats/
+245,Des Moines,IA,Iowa,22,https://plumbingatlas.com/iowa/des-moines/,https://plumbingatlas.com/stats/
+246,Loveland,CO,Colorado,22,https://plumbingatlas.com/colorado/loveland/,https://plumbingatlas.com/stats/
+247,Myrtle Beach,SC,South Carolina,22,https://plumbingatlas.com/south-carolina/myrtle-beach/,https://plumbingatlas.com/stats/
+248,Naperville,IL,Illinois,22,https://plumbingatlas.com/illinois/naperville/,https://plumbingatlas.com/stats/
+249,New Braunfels,TX,Texas,22,https://plumbingatlas.com/texas/new-braunfels/,https://plumbingatlas.com/stats/
+250,North Las Vegas,NV,Nevada,22,https://plumbingatlas.com/nevada/north-las-vegas/,https://plumbingatlas.com/stats/

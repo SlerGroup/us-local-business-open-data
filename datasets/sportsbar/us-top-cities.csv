@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,289,https://sportsbaratlas.com/texas/houston/,https://sportsbaratlas.com/stats/
+2,Chicago,IL,Illinois,189,https://sportsbaratlas.com/illinois/chicago/,https://sportsbaratlas.com/stats/
+3,New York,NY,New York,179,https://sportsbaratlas.com/new-york/new-york/,https://sportsbaratlas.com/stats/
+4,San Antonio,TX,Texas,161,https://sportsbaratlas.com/texas/san-antonio/,https://sportsbaratlas.com/stats/
+5,Las Vegas,NV,Nevada,157,https://sportsbaratlas.com/nevada/las-vegas/,https://sportsbaratlas.com/stats/
+6,Dallas,TX,Texas,128,https://sportsbaratlas.com/texas/dallas/,https://sportsbaratlas.com/stats/
+7,Philadelphia,PA,Pennsylvania,99,https://sportsbaratlas.com/pennsylvania/philadelphia/,https://sportsbaratlas.com/stats/
+8,Portland,OR,Oregon,91,https://sportsbaratlas.com/oregon/portland/,https://sportsbaratlas.com/stats/
+9,Atlanta,GA,Georgia,87,https://sportsbaratlas.com/georgia/atlanta/,https://sportsbaratlas.com/stats/
+10,Phoenix,AZ,Arizona,87,https://sportsbaratlas.com/arizona/phoenix/,https://sportsbaratlas.com/stats/
+11,Orlando,FL,Florida,83,https://sportsbaratlas.com/florida/orlando/,https://sportsbaratlas.com/stats/
+12,San Diego,CA,California,80,https://sportsbaratlas.com/california/san-diego/,https://sportsbaratlas.com/stats/
+13,Columbus,OH,Ohio,78,https://sportsbaratlas.com/ohio/columbus/,https://sportsbaratlas.com/stats/
+14,Omaha,NE,Nebraska,78,https://sportsbaratlas.com/nebraska/omaha/,https://sportsbaratlas.com/stats/
+15,Los Angeles,CA,California,77,https://sportsbaratlas.com/california/los-angeles/,https://sportsbaratlas.com/stats/
+16,Seattle,WA,Washington,76,https://sportsbaratlas.com/washington/seattle/,https://sportsbaratlas.com/stats/
+17,Denver,CO,Colorado,70,https://sportsbaratlas.com/colorado/denver/,https://sportsbaratlas.com/stats/
+18,Austin,TX,Texas,69,https://sportsbaratlas.com/texas/austin/,https://sportsbaratlas.com/stats/
+19,Milwaukee,WI,Wisconsin,66,https://sportsbaratlas.com/wisconsin/milwaukee/,https://sportsbaratlas.com/stats/
+20,Cincinnati,OH,Ohio,65,https://sportsbaratlas.com/ohio/cincinnati/,https://sportsbaratlas.com/stats/
+21,Charlotte,NC,North Carolina,64,https://sportsbaratlas.com/north-carolina/charlotte/,https://sportsbaratlas.com/stats/
+22,Indianapolis,IN,Indiana,63,https://sportsbaratlas.com/indiana/indianapolis/,https://sportsbaratlas.com/stats/
+23,Jacksonville,FL,Florida,62,https://sportsbaratlas.com/florida/jacksonville/,https://sportsbaratlas.com/stats/
+24,Tucson,AZ,Arizona,62,https://sportsbaratlas.com/arizona/tucson/,https://sportsbaratlas.com/stats/
+25,Tampa,FL,Florida,60,https://sportsbaratlas.com/florida/tampa/,https://sportsbaratlas.com/stats/
+26,San Francisco,CA,California,59,https://sportsbaratlas.com/california/san-francisco/,https://sportsbaratlas.com/stats/
+27,Fort Worth,TX,Texas,57,https://sportsbaratlas.com/texas/fort-worth/,https://sportsbaratlas.com/stats/
+28,Brooklyn,NY,New York,55,https://sportsbaratlas.com/new-york/brooklyn/,https://sportsbaratlas.com/stats/
+29,St Louis,MO,Missouri,55,https://sportsbaratlas.com/missouri/st-louis/,https://sportsbaratlas.com/stats/
+30,Baltimore,MD,Maryland,54,https://sportsbaratlas.com/maryland/baltimore/,https://sportsbaratlas.com/stats/
+31,El Paso,TX,Texas,54,https://sportsbaratlas.com/texas/el-paso/,https://sportsbaratlas.com/stats/
+32,Nashville,TN,Tennessee,49,https://sportsbaratlas.com/tennessee/nashville/,https://sportsbaratlas.com/stats/
+33,Pittsburgh,PA,Pennsylvania,48,https://sportsbaratlas.com/pennsylvania/pittsburgh/,https://sportsbaratlas.com/stats/
+34,Louisville,KY,Kentucky,46,https://sportsbaratlas.com/kentucky/louisville/,https://sportsbaratlas.com/stats/
+35,Miami,FL,Florida,45,https://sportsbaratlas.com/florida/miami/,https://sportsbaratlas.com/stats/
+36,Washington,DC,District of Columbia,45,https://sportsbaratlas.com/district-of-columbia/washington/,https://sportsbaratlas.com/stats/
+37,Arlington,TX,Texas,43,https://sportsbaratlas.com/texas/arlington/,https://sportsbaratlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,42,https://sportsbaratlas.com/oklahoma/oklahoma-city/,https://sportsbaratlas.com/stats/
+39,Mesa,AZ,Arizona,39,https://sportsbaratlas.com/arizona/mesa/,https://sportsbaratlas.com/stats/
+40,Raleigh,NC,North Carolina,39,https://sportsbaratlas.com/north-carolina/raleigh/,https://sportsbaratlas.com/stats/
+41,New Orleans,LA,Louisiana,37,https://sportsbaratlas.com/louisiana/new-orleans/,https://sportsbaratlas.com/stats/
+42,Scottsdale,AZ,Arizona,37,https://sportsbaratlas.com/arizona/scottsdale/,https://sportsbaratlas.com/stats/
+43,Detroit,MI,Michigan,36,https://sportsbaratlas.com/michigan/detroit/,https://sportsbaratlas.com/stats/
+44,Memphis,TN,Tennessee,36,https://sportsbaratlas.com/tennessee/memphis/,https://sportsbaratlas.com/stats/
+45,Colorado Springs,CO,Colorado,35,https://sportsbaratlas.com/colorado/colorado-springs/,https://sportsbaratlas.com/stats/
+46,Green Bay,WI,Wisconsin,35,https://sportsbaratlas.com/wisconsin/green-bay/,https://sportsbaratlas.com/stats/
+47,Kansas City,MO,Missouri,35,https://sportsbaratlas.com/missouri/kansas-city/,https://sportsbaratlas.com/stats/
+48,Boston,MA,Massachusetts,34,https://sportsbaratlas.com/massachusetts/boston/,https://sportsbaratlas.com/stats/
+49,Lincoln,NE,Nebraska,34,https://sportsbaratlas.com/nebraska/lincoln/,https://sportsbaratlas.com/stats/
+50,Wichita,KS,Kansas,34,https://sportsbaratlas.com/kansas/wichita/,https://sportsbaratlas.com/stats/
+51,Akron,OH,Ohio,33,https://sportsbaratlas.com/ohio/akron/,https://sportsbaratlas.com/stats/
+52,Glendale,AZ,Arizona,33,https://sportsbaratlas.com/arizona/glendale/,https://sportsbaratlas.com/stats/
+53,Lubbock,TX,Texas,33,https://sportsbaratlas.com/texas/lubbock/,https://sportsbaratlas.com/stats/
+54,Minneapolis,MN,Minnesota,33,https://sportsbaratlas.com/minnesota/minneapolis/,https://sportsbaratlas.com/stats/
+55,Virginia Beach,VA,Virginia,33,https://sportsbaratlas.com/virginia/virginia-beach/,https://sportsbaratlas.com/stats/
+56,Corpus Christi,TX,Texas,32,https://sportsbaratlas.com/texas/corpus-christi/,https://sportsbaratlas.com/stats/
+57,Myrtle Beach,SC,South Carolina,32,https://sportsbaratlas.com/south-carolina/myrtle-beach/,https://sportsbaratlas.com/stats/
+58,Columbia,SC,South Carolina,31,https://sportsbaratlas.com/south-carolina/columbia/,https://sportsbaratlas.com/stats/
+59,Knoxville,TN,Tennessee,31,https://sportsbaratlas.com/tennessee/knoxville/,https://sportsbaratlas.com/stats/
+60,Tempe,AZ,Arizona,31,https://sportsbaratlas.com/arizona/tempe/,https://sportsbaratlas.com/stats/
+61,Birmingham,AL,Alabama,30,https://sportsbaratlas.com/alabama/birmingham/,https://sportsbaratlas.com/stats/
+62,St Petersburg,FL,Florida,30,https://sportsbaratlas.com/florida/st-petersburg/,https://sportsbaratlas.com/stats/
+63,Toledo,OH,Ohio,30,https://sportsbaratlas.com/ohio/toledo/,https://sportsbaratlas.com/stats/
+64,Baton Rouge,LA,Louisiana,29,https://sportsbaratlas.com/louisiana/baton-rouge/,https://sportsbaratlas.com/stats/
+65,Henderson,NV,Nevada,29,https://sportsbaratlas.com/nevada/henderson/,https://sportsbaratlas.com/stats/
+66,Metairie,LA,Louisiana,29,https://sportsbaratlas.com/louisiana/metairie/,https://sportsbaratlas.com/stats/
+67,Reno,NV,Nevada,29,https://sportsbaratlas.com/nevada/reno/,https://sportsbaratlas.com/stats/
+68,Sacramento,CA,California,29,https://sportsbaratlas.com/california/sacramento/,https://sportsbaratlas.com/stats/
+69,San Jose,CA,California,29,https://sportsbaratlas.com/california/san-jose/,https://sportsbaratlas.com/stats/
+70,Clearwater,FL,Florida,28,https://sportsbaratlas.com/florida/clearwater/,https://sportsbaratlas.com/stats/
+71,Chandler,AZ,Arizona,27,https://sportsbaratlas.com/arizona/chandler/,https://sportsbaratlas.com/stats/
+72,Cleveland,OH,Ohio,27,https://sportsbaratlas.com/ohio/cleveland/,https://sportsbaratlas.com/stats/
+73,Sarasota,FL,Florida,27,https://sportsbaratlas.com/florida/sarasota/,https://sportsbaratlas.com/stats/
+74,Des Moines,IA,Iowa,26,https://sportsbaratlas.com/iowa/des-moines/,https://sportsbaratlas.com/stats/
+75,Fort Myers,FL,Florida,26,https://sportsbaratlas.com/florida/fort-myers/,https://sportsbaratlas.com/stats/
+76,Tallahassee,FL,Florida,26,https://sportsbaratlas.com/florida/tallahassee/,https://sportsbaratlas.com/stats/
+77,Frisco,TX,Texas,25,https://sportsbaratlas.com/texas/frisco/,https://sportsbaratlas.com/stats/
+78,Spring,TX,Texas,25,https://sportsbaratlas.com/texas/spring/,https://sportsbaratlas.com/stats/
+79,Buffalo,NY,New York,24,https://sportsbaratlas.com/new-york/buffalo/,https://sportsbaratlas.com/stats/
+80,Fort Lauderdale,FL,Florida,24,https://sportsbaratlas.com/florida/fort-lauderdale/,https://sportsbaratlas.com/stats/
+81,Katy,TX,Texas,24,https://sportsbaratlas.com/texas/katy/,https://sportsbaratlas.com/stats/
+82,Salt Lake City,UT,Utah,24,https://sportsbaratlas.com/utah/salt-lake-city/,https://sportsbaratlas.com/stats/
+83,Wilmington,NC,North Carolina,24,https://sportsbaratlas.com/north-carolina/wilmington/,https://sportsbaratlas.com/stats/
+84,Grand Rapids,MI,Michigan,23,https://sportsbaratlas.com/michigan/grand-rapids/,https://sportsbaratlas.com/stats/
+85,Greensboro,NC,North Carolina,23,https://sportsbaratlas.com/north-carolina/greensboro/,https://sportsbaratlas.com/stats/
+86,Greenville,SC,South Carolina,23,https://sportsbaratlas.com/south-carolina/greenville/,https://sportsbaratlas.com/stats/
+87,Huntsville,AL,Alabama,23,https://sportsbaratlas.com/alabama/huntsville/,https://sportsbaratlas.com/stats/
+88,Largo,FL,Florida,23,https://sportsbaratlas.com/florida/largo/,https://sportsbaratlas.com/stats/
+89,Madison,WI,Wisconsin,23,https://sportsbaratlas.com/wisconsin/madison/,https://sportsbaratlas.com/stats/
+90,Rochester,NY,New York,23,https://sportsbaratlas.com/new-york/rochester/,https://sportsbaratlas.com/stats/
+91,Tulsa,OK,Oklahoma,23,https://sportsbaratlas.com/oklahoma/tulsa/,https://sportsbaratlas.com/stats/
+92,Kissimmee,FL,Florida,22,https://sportsbaratlas.com/florida/kissimmee/,https://sportsbaratlas.com/stats/
+93,Odessa,TX,Texas,22,https://sportsbaratlas.com/texas/odessa/,https://sportsbaratlas.com/stats/
+94,Appleton,WI,Wisconsin,21,https://sportsbaratlas.com/wisconsin/appleton/,https://sportsbaratlas.com/stats/
+95,Boise,ID,Idaho,21,https://sportsbaratlas.com/idaho/boise/,https://sportsbaratlas.com/stats/
+96,Fort Wayne,IN,Indiana,21,https://sportsbaratlas.com/indiana/fort-wayne/,https://sportsbaratlas.com/stats/
+97,Gilbert,AZ,Arizona,21,https://sportsbaratlas.com/arizona/gilbert/,https://sportsbaratlas.com/stats/
+98,Honolulu,HI,Hawaii,21,https://sportsbaratlas.com/hawaii/honolulu/,https://sportsbaratlas.com/stats/
+99,Saint Louis,MO,Missouri,21,https://sportsbaratlas.com/missouri/saint-louis/,https://sportsbaratlas.com/stats/
+100,Albuquerque,NM,New Mexico,20,https://sportsbaratlas.com/new-mexico/albuquerque/,https://sportsbaratlas.com/stats/
+101,Cedar Rapids,IA,Iowa,20,https://sportsbaratlas.com/iowa/cedar-rapids/,https://sportsbaratlas.com/stats/
+102,Lexington,KY,Kentucky,20,https://sportsbaratlas.com/kentucky/lexington/,https://sportsbaratlas.com/stats/
+103,Overland Park,KS,Kansas,20,https://sportsbaratlas.com/kansas/overland-park/,https://sportsbaratlas.com/stats/
+104,Springfield,MO,Missouri,20,https://sportsbaratlas.com/missouri/springfield/,https://sportsbaratlas.com/stats/
+105,Aurora,CO,Colorado,19,https://sportsbaratlas.com/colorado/aurora/,https://sportsbaratlas.com/stats/
+106,Charleston,SC,South Carolina,19,https://sportsbaratlas.com/south-carolina/charleston/,https://sportsbaratlas.com/stats/
+107,Marietta,GA,Georgia,19,https://sportsbaratlas.com/georgia/marietta/,https://sportsbaratlas.com/stats/
+108,Mobile,AL,Alabama,19,https://sportsbaratlas.com/alabama/mobile/,https://sportsbaratlas.com/stats/
+109,Plano,TX,Texas,19,https://sportsbaratlas.com/texas/plano/,https://sportsbaratlas.com/stats/
+110,Richmond,VA,Virginia,19,https://sportsbaratlas.com/virginia/richmond/,https://sportsbaratlas.com/stats/
+111,Salem,OR,Oregon,19,https://sportsbaratlas.com/oregon/salem/,https://sportsbaratlas.com/stats/
+112,Sioux Falls,SD,South Dakota,19,https://sportsbaratlas.com/south-dakota/sioux-falls/,https://sportsbaratlas.com/stats/
+113,Alpharetta,GA,Georgia,18,https://sportsbaratlas.com/georgia/alpharetta/,https://sportsbaratlas.com/stats/
+114,Bakersfield,CA,California,18,https://sportsbaratlas.com/california/bakersfield/,https://sportsbaratlas.com/stats/
+115,Bradenton,FL,Florida,18,https://sportsbaratlas.com/florida/bradenton/,https://sportsbaratlas.com/stats/
+116,Cape Coral,FL,Florida,18,https://sportsbaratlas.com/florida/cape-coral/,https://sportsbaratlas.com/stats/
+117,Chattanooga,TN,Tennessee,18,https://sportsbaratlas.com/tennessee/chattanooga/,https://sportsbaratlas.com/stats/
+118,Huntington Beach,CA,California,18,https://sportsbaratlas.com/california/huntington-beach/,https://sportsbaratlas.com/stats/
+119,Naples,FL,Florida,18,https://sportsbaratlas.com/florida/naples/,https://sportsbaratlas.com/stats/
+120,North Charleston,SC,South Carolina,18,https://sportsbaratlas.com/south-carolina/north-charleston/,https://sportsbaratlas.com/stats/
+121,Allentown,PA,Pennsylvania,17,https://sportsbaratlas.com/pennsylvania/allentown/,https://sportsbaratlas.com/stats/
+122,Bronx,NY,New York,17,https://sportsbaratlas.com/new-york/bronx/,https://sportsbaratlas.com/stats/
+123,Dayton,OH,Ohio,17,https://sportsbaratlas.com/ohio/dayton/,https://sportsbaratlas.com/stats/
+124,Eugene,OR,Oregon,17,https://sportsbaratlas.com/oregon/eugene/,https://sportsbaratlas.com/stats/
+125,Fargo,ND,North Dakota,17,https://sportsbaratlas.com/north-dakota/fargo/,https://sportsbaratlas.com/stats/
+126,Fayetteville,NC,North Carolina,17,https://sportsbaratlas.com/north-carolina/fayetteville/,https://sportsbaratlas.com/stats/
+127,Joliet,IL,Illinois,17,https://sportsbaratlas.com/illinois/joliet/,https://sportsbaratlas.com/stats/
+128,Kenosha,WI,Wisconsin,17,https://sportsbaratlas.com/wisconsin/kenosha/,https://sportsbaratlas.com/stats/
+129,Lakeland,FL,Florida,17,https://sportsbaratlas.com/florida/lakeland/,https://sportsbaratlas.com/stats/
+130,Spokane,WA,Washington,17,https://sportsbaratlas.com/washington/spokane/,https://sportsbaratlas.com/stats/
+131,West Allis,WI,Wisconsin,17,https://sportsbaratlas.com/wisconsin/west-allis/,https://sportsbaratlas.com/stats/
+132,Westminster,CO,Colorado,17,https://sportsbaratlas.com/colorado/westminster/,https://sportsbaratlas.com/stats/
+133,Amarillo,TX,Texas,16,https://sportsbaratlas.com/texas/amarillo/,https://sportsbaratlas.com/stats/
+134,Arlington,VA,Virginia,16,https://sportsbaratlas.com/virginia/arlington/,https://sportsbaratlas.com/stats/
+135,Chesapeake,VA,Virginia,16,https://sportsbaratlas.com/virginia/chesapeake/,https://sportsbaratlas.com/stats/
+136,Durham,NC,North Carolina,16,https://sportsbaratlas.com/north-carolina/durham/,https://sportsbaratlas.com/stats/
+137,Lafayette,LA,Louisiana,16,https://sportsbaratlas.com/louisiana/lafayette/,https://sportsbaratlas.com/stats/
+138,Midland,TX,Texas,16,https://sportsbaratlas.com/texas/midland/,https://sportsbaratlas.com/stats/
+139,Tacoma,WA,Washington,16,https://sportsbaratlas.com/washington/tacoma/,https://sportsbaratlas.com/stats/
+140,Cary,NC,North Carolina,15,https://sportsbaratlas.com/north-carolina/cary/,https://sportsbaratlas.com/stats/
+141,Daytona Beach,FL,Florida,15,https://sportsbaratlas.com/florida/daytona-beach/,https://sportsbaratlas.com/stats/
+142,Erie,PA,Pennsylvania,15,https://sportsbaratlas.com/pennsylvania/erie/,https://sportsbaratlas.com/stats/
+143,Humble,TX,Texas,15,https://sportsbaratlas.com/texas/humble/,https://sportsbaratlas.com/stats/
+144,Jackson,MS,Mississippi,15,https://sportsbaratlas.com/mississippi/jackson/,https://sportsbaratlas.com/stats/
+145,Lakewood,CO,Colorado,15,https://sportsbaratlas.com/colorado/lakewood/,https://sportsbaratlas.com/stats/
+146,Lansing,MI,Michigan,15,https://sportsbaratlas.com/michigan/lansing/,https://sportsbaratlas.com/stats/
+147,Newark,NJ,New Jersey,15,https://sportsbaratlas.com/new-jersey/newark/,https://sportsbaratlas.com/stats/
+148,Norfolk,VA,Virginia,15,https://sportsbaratlas.com/virginia/norfolk/,https://sportsbaratlas.com/stats/
+149,Savannah,GA,Georgia,15,https://sportsbaratlas.com/georgia/savannah/,https://sportsbaratlas.com/stats/
+150,Sparks,NV,Nevada,15,https://sportsbaratlas.com/nevada/sparks/,https://sportsbaratlas.com/stats/
+151,St Paul,MN,Minnesota,15,https://sportsbaratlas.com/minnesota/st-paul/,https://sportsbaratlas.com/stats/
+152,Surprise,AZ,Arizona,15,https://sportsbaratlas.com/arizona/surprise/,https://sportsbaratlas.com/stats/
+153,Syracuse,NY,New York,15,https://sportsbaratlas.com/new-york/syracuse/,https://sportsbaratlas.com/stats/
+154,Vancouver,WA,Washington,15,https://sportsbaratlas.com/washington/vancouver/,https://sportsbaratlas.com/stats/
+155,Columbia,MO,Missouri,14,https://sportsbaratlas.com/missouri/columbia/,https://sportsbaratlas.com/stats/
+156,Columbus,GA,Georgia,14,https://sportsbaratlas.com/georgia/columbus/,https://sportsbaratlas.com/stats/
+157,Fishers,IN,Indiana,14,https://sportsbaratlas.com/indiana/fishers/,https://sportsbaratlas.com/stats/
+158,Florissant,MO,Missouri,14,https://sportsbaratlas.com/missouri/florissant/,https://sportsbaratlas.com/stats/
+159,Fresno,CA,California,14,https://sportsbaratlas.com/california/fresno/,https://sportsbaratlas.com/stats/
+160,Killeen,TX,Texas,14,https://sportsbaratlas.com/texas/killeen/,https://sportsbaratlas.com/stats/
+161,Lafayette,IN,Indiana,14,https://sportsbaratlas.com/indiana/lafayette/,https://sportsbaratlas.com/stats/
+162,Lewisville,TX,Texas,14,https://sportsbaratlas.com/texas/lewisville/,https://sportsbaratlas.com/stats/
+163,Little Rock,AR,Arkansas,14,https://sportsbaratlas.com/arkansas/little-rock/,https://sportsbaratlas.com/stats/
+164,Morgantown,WV,West Virginia,14,https://sportsbaratlas.com/west-virginia/morgantown/,https://sportsbaratlas.com/stats/
+165,Murfreesboro,TN,Tennessee,14,https://sportsbaratlas.com/tennessee/murfreesboro/,https://sportsbaratlas.com/stats/
+166,Pensacola,FL,Florida,14,https://sportsbaratlas.com/florida/pensacola/,https://sportsbaratlas.com/stats/
+167,Providence,RI,Rhode Island,14,https://sportsbaratlas.com/rhode-island/providence/,https://sportsbaratlas.com/stats/
+168,Racine,WI,Wisconsin,14,https://sportsbaratlas.com/wisconsin/racine/,https://sportsbaratlas.com/stats/
+169,South Bend,IN,Indiana,14,https://sportsbaratlas.com/indiana/south-bend/,https://sportsbaratlas.com/stats/
+170,Staten Island,NY,New York,14,https://sportsbaratlas.com/new-york/staten-island/,https://sportsbaratlas.com/stats/
+171,Youngstown,OH,Ohio,14,https://sportsbaratlas.com/ohio/youngstown/,https://sportsbaratlas.com/stats/
+172,Beaverton,OR,Oregon,13,https://sportsbaratlas.com/oregon/beaverton/,https://sportsbaratlas.com/stats/
+173,Evansville,IN,Indiana,13,https://sportsbaratlas.com/indiana/evansville/,https://sportsbaratlas.com/stats/
+174,Houma,LA,Louisiana,13,https://sportsbaratlas.com/louisiana/houma/,https://sportsbaratlas.com/stats/
+175,Kennesaw,GA,Georgia,13,https://sportsbaratlas.com/georgia/kennesaw/,https://sportsbaratlas.com/stats/
+176,La Crosse,WI,Wisconsin,13,https://sportsbaratlas.com/wisconsin/la-crosse/,https://sportsbaratlas.com/stats/
+177,Long Beach,CA,California,13,https://sportsbaratlas.com/california/long-beach/,https://sportsbaratlas.com/stats/
+178,North Myrtle Beach,SC,South Carolina,13,https://sportsbaratlas.com/south-carolina/north-myrtle-beach/,https://sportsbaratlas.com/stats/
+179,Roseville,CA,California,13,https://sportsbaratlas.com/california/roseville/,https://sportsbaratlas.com/stats/
+180,Springfield,IL,Illinois,13,https://sportsbaratlas.com/illinois/springfield/,https://sportsbaratlas.com/stats/
+181,Tuscaloosa,AL,Alabama,13,https://sportsbaratlas.com/alabama/tuscaloosa/,https://sportsbaratlas.com/stats/
+182,Alexandria,VA,Virginia,12,https://sportsbaratlas.com/virginia/alexandria/,https://sportsbaratlas.com/stats/
+183,Augusta,GA,Georgia,12,https://sportsbaratlas.com/georgia/augusta/,https://sportsbaratlas.com/stats/
+184,Boca Raton,FL,Florida,12,https://sportsbaratlas.com/florida/boca-raton/,https://sportsbaratlas.com/stats/
+185,Harrisburg,PA,Pennsylvania,12,https://sportsbaratlas.com/pennsylvania/harrisburg/,https://sportsbaratlas.com/stats/
+186,Irving,TX,Texas,12,https://sportsbaratlas.com/texas/irving/,https://sportsbaratlas.com/stats/
+187,Lake Charles,LA,Louisiana,12,https://sportsbaratlas.com/louisiana/lake-charles/,https://sportsbaratlas.com/stats/
+188,Lancaster,PA,Pennsylvania,12,https://sportsbaratlas.com/pennsylvania/lancaster/,https://sportsbaratlas.com/stats/
+189,McAllen,TX,Texas,12,https://sportsbaratlas.com/texas/mcallen/,https://sportsbaratlas.com/stats/
+190,Melbourne,FL,Florida,12,https://sportsbaratlas.com/florida/melbourne/,https://sportsbaratlas.com/stats/
+191,Mooresville,NC,North Carolina,12,https://sportsbaratlas.com/north-carolina/mooresville/,https://sportsbaratlas.com/stats/
+192,New Port Richey,FL,Florida,12,https://sportsbaratlas.com/florida/new-port-richey/,https://sportsbaratlas.com/stats/
+193,Newark,DE,Delaware,12,https://sportsbaratlas.com/delaware/newark/,https://sportsbaratlas.com/stats/
+194,Peoria,AZ,Arizona,12,https://sportsbaratlas.com/arizona/peoria/,https://sportsbaratlas.com/stats/
+195,Roanoke,VA,Virginia,12,https://sportsbaratlas.com/virginia/roanoke/,https://sportsbaratlas.com/stats/
+196,Shreveport,LA,Louisiana,12,https://sportsbaratlas.com/louisiana/shreveport/,https://sportsbaratlas.com/stats/
+197,Topeka,KS,Kansas,12,https://sportsbaratlas.com/kansas/topeka/,https://sportsbaratlas.com/stats/
+198,Winston-Salem,NC,North Carolina,12,https://sportsbaratlas.com/north-carolina/winston-salem/,https://sportsbaratlas.com/stats/
+199,Worcester,MA,Massachusetts,12,https://sportsbaratlas.com/massachusetts/worcester/,https://sportsbaratlas.com/stats/
+200,Abilene,TX,Texas,11,https://sportsbaratlas.com/texas/abilene/,https://sportsbaratlas.com/stats/
+201,Anaheim,CA,California,11,https://sportsbaratlas.com/california/anaheim/,https://sportsbaratlas.com/stats/
+202,Brownsville,TX,Texas,11,https://sportsbaratlas.com/texas/brownsville/,https://sportsbaratlas.com/stats/
+203,Canton,OH,Ohio,11,https://sportsbaratlas.com/ohio/canton/,https://sportsbaratlas.com/stats/
+204,Fort Mill,SC,South Carolina,11,https://sportsbaratlas.com/south-carolina/fort-mill/,https://sportsbaratlas.com/stats/
+205,Frederick,MD,Maryland,11,https://sportsbaratlas.com/maryland/frederick/,https://sportsbaratlas.com/stats/
+206,Fredericksburg,VA,Virginia,11,https://sportsbaratlas.com/virginia/fredericksburg/,https://sportsbaratlas.com/stats/
+207,Gainesville,FL,Florida,11,https://sportsbaratlas.com/florida/gainesville/,https://sportsbaratlas.com/stats/
+208,Grand Island,NE,Nebraska,11,https://sportsbaratlas.com/nebraska/grand-island/,https://sportsbaratlas.com/stats/
+209,Grand Prairie,TX,Texas,11,https://sportsbaratlas.com/texas/grand-prairie/,https://sportsbaratlas.com/stats/
+210,Hoboken,NJ,New Jersey,11,https://sportsbaratlas.com/new-jersey/hoboken/,https://sportsbaratlas.com/stats/
+211,Jacksonville,NC,North Carolina,11,https://sportsbaratlas.com/north-carolina/jacksonville/,https://sportsbaratlas.com/stats/
+212,La Vista,NE,Nebraska,11,https://sportsbaratlas.com/nebraska/la-vista/,https://sportsbaratlas.com/stats/
+213,Laredo,TX,Texas,11,https://sportsbaratlas.com/texas/laredo/,https://sportsbaratlas.com/stats/
+214,Livonia,MI,Michigan,11,https://sportsbaratlas.com/michigan/livonia/,https://sportsbaratlas.com/stats/
+215,Manhattan,KS,Kansas,11,https://sportsbaratlas.com/kansas/manhattan/,https://sportsbaratlas.com/stats/
+216,New Bedford,MA,Massachusetts,11,https://sportsbaratlas.com/massachusetts/new-bedford/,https://sportsbaratlas.com/stats/
+217,Newport News,VA,Virginia,11,https://sportsbaratlas.com/virginia/newport-news/,https://sportsbaratlas.com/stats/
+218,Oceanside,CA,California,11,https://sportsbaratlas.com/california/oceanside/,https://sportsbaratlas.com/stats/
+219,Oshkosh,WI,Wisconsin,11,https://sportsbaratlas.com/wisconsin/oshkosh/,https://sportsbaratlas.com/stats/
+220,Palm Harbor,FL,Florida,11,https://sportsbaratlas.com/florida/palm-harbor/,https://sportsbaratlas.com/stats/
+221,Pembroke Pines,FL,Florida,11,https://sportsbaratlas.com/florida/pembroke-pines/,https://sportsbaratlas.com/stats/
+222,Port St Lucie,FL,Florida,11,https://sportsbaratlas.com/florida/port-st-lucie/,https://sportsbaratlas.com/stats/
+223,Renton,WA,Washington,11,https://sportsbaratlas.com/washington/renton/,https://sportsbaratlas.com/stats/
+224,Richardson,TX,Texas,11,https://sportsbaratlas.com/texas/richardson/,https://sportsbaratlas.com/stats/
+225,Rochester,MN,Minnesota,11,https://sportsbaratlas.com/minnesota/rochester/,https://sportsbaratlas.com/stats/
+226,Round Rock,TX,Texas,11,https://sportsbaratlas.com/texas/round-rock/,https://sportsbaratlas.com/stats/
+227,Webster,TX,Texas,11,https://sportsbaratlas.com/texas/webster/,https://sportsbaratlas.com/stats/
+228,West Des Moines,IA,Iowa,11,https://sportsbaratlas.com/iowa/west-des-moines/,https://sportsbaratlas.com/stats/
+229,West Palm Beach,FL,Florida,11,https://sportsbaratlas.com/florida/west-palm-beach/,https://sportsbaratlas.com/stats/
+230,Albany,NY,New York,10,https://sportsbaratlas.com/new-york/albany/,https://sportsbaratlas.com/stats/
+231,Anchorage,AK,Alaska,10,https://sportsbaratlas.com/alaska/anchorage/,https://sportsbaratlas.com/stats/
+232,Athens,GA,Georgia,10,https://sportsbaratlas.com/georgia/athens/,https://sportsbaratlas.com/stats/
+233,Baytown,TX,Texas,10,https://sportsbaratlas.com/texas/baytown/,https://sportsbaratlas.com/stats/
+234,Bethlehem,PA,Pennsylvania,10,https://sportsbaratlas.com/pennsylvania/bethlehem/,https://sportsbaratlas.com/stats/
+235,Bowling Green,KY,Kentucky,10,https://sportsbaratlas.com/kentucky/bowling-green/,https://sportsbaratlas.com/stats/
+236,Chula Vista,CA,California,10,https://sportsbaratlas.com/california/chula-vista/,https://sportsbaratlas.com/stats/
+237,Decatur,GA,Georgia,10,https://sportsbaratlas.com/georgia/decatur/,https://sportsbaratlas.com/stats/
+238,Franklin,TN,Tennessee,10,https://sportsbaratlas.com/tennessee/franklin/,https://sportsbaratlas.com/stats/
+239,Garland,TX,Texas,10,https://sportsbaratlas.com/texas/garland/,https://sportsbaratlas.com/stats/
+240,Grapevine,TX,Texas,10,https://sportsbaratlas.com/texas/grapevine/,https://sportsbaratlas.com/stats/
+241,Hickory,NC,North Carolina,10,https://sportsbaratlas.com/north-carolina/hickory/,https://sportsbaratlas.com/stats/
+242,Hollywood,FL,Florida,10,https://sportsbaratlas.com/florida/hollywood/,https://sportsbaratlas.com/stats/
+243,Kearney,NE,Nebraska,10,https://sportsbaratlas.com/nebraska/kearney/,https://sportsbaratlas.com/stats/
+244,Kent,WA,Washington,10,https://sportsbaratlas.com/washington/kent/,https://sportsbaratlas.com/stats/
+245,Lee's Summit,MO,Missouri,10,https://sportsbaratlas.com/missouri/lee-s-summit/,https://sportsbaratlas.com/stats/
+246,Manchester,NH,New Hampshire,10,https://sportsbaratlas.com/new-hampshire/manchester/,https://sportsbaratlas.com/stats/
+247,O'Fallon,MO,Missouri,10,https://sportsbaratlas.com/missouri/o-fallon/,https://sportsbaratlas.com/stats/
+248,Pflugerville,TX,Texas,10,https://sportsbaratlas.com/texas/pflugerville/,https://sportsbaratlas.com/stats/
+249,Pompano Beach,FL,Florida,10,https://sportsbaratlas.com/florida/pompano-beach/,https://sportsbaratlas.com/stats/
+250,Reading,PA,Pennsylvania,10,https://sportsbaratlas.com/pennsylvania/reading/,https://sportsbaratlas.com/stats/

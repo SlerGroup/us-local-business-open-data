@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,3079,19867248,15.5,73.2,2.0,https://italianrestaurantatlas.com/stats/
+CA,California,2848,39431263,7.22,75.1,3.5,https://italianrestaurantatlas.com/stats/
+FL,Florida,2206,23372215,9.44,71.1,4.0,https://italianrestaurantatlas.com/stats/
+TX,Texas,1548,31290831,4.95,73.6,3.4,https://italianrestaurantatlas.com/stats/
+NJ,New Jersey,1546,9500851,16.27,70.8,3.4,https://italianrestaurantatlas.com/stats/
+PA,Pennsylvania,1346,13078751,10.29,71.2,2.2,https://italianrestaurantatlas.com/stats/
+IL,Illinois,979,12710158,7.7,75.1,3.0,https://italianrestaurantatlas.com/stats/
+MA,Massachusetts,900,7136171,12.61,78.1,3.6,https://italianrestaurantatlas.com/stats/
+OH,Ohio,685,11883304,5.76,76.5,3.5,https://italianrestaurantatlas.com/stats/
+VA,Virginia,610,8811195,6.92,74.8,6.7,https://italianrestaurantatlas.com/stats/
+NC,North Carolina,581,11046024,5.26,72.6,4.8,https://italianrestaurantatlas.com/stats/
+CT,Connecticut,541,3675069,14.72,77.8,5.2,https://italianrestaurantatlas.com/stats/
+MI,Michigan,490,10140459,4.83,82.0,4.7,https://italianrestaurantatlas.com/stats/
+GA,Georgia,484,11180878,4.33,75.8,5.4,https://italianrestaurantatlas.com/stats/
+AZ,Arizona,421,7582384,5.55,77.0,4.0,https://italianrestaurantatlas.com/stats/
+MD,Maryland,414,6263220,6.61,80.2,5.1,https://italianrestaurantatlas.com/stats/
+WA,Washington,398,7958180,5.0,75.4,3.8,https://italianrestaurantatlas.com/stats/
+MO,Missouri,395,6245466,6.32,73.7,2.3,https://italianrestaurantatlas.com/stats/
+CO,Colorado,391,5957493,6.56,77.2,4.3,https://italianrestaurantatlas.com/stats/
+TN,Tennessee,313,7227750,4.33,74.8,2.2,https://italianrestaurantatlas.com/stats/
+SC,South Carolina,308,5478831,5.62,76.0,3.2,https://italianrestaurantatlas.com/stats/
+IN,Indiana,305,6924275,4.4,72.8,3.9,https://italianrestaurantatlas.com/stats/
+WI,Wisconsin,271,5960975,4.55,75.3,4.4,https://italianrestaurantatlas.com/stats/
+NV,Nevada,240,3267467,7.35,75.0,2.5,https://italianrestaurantatlas.com/stats/
+OR,Oregon,225,4272371,5.27,76.4,0.4,https://italianrestaurantatlas.com/stats/
+LA,Louisiana,201,4597740,4.37,80.6,5.5,https://italianrestaurantatlas.com/stats/
+KY,Kentucky,191,4588372,4.16,71.2,5.2,https://italianrestaurantatlas.com/stats/
+MN,Minnesota,187,5793151,3.23,77.0,3.7,https://italianrestaurantatlas.com/stats/
+OK,Oklahoma,184,4095393,4.49,76.1,0.0,https://italianrestaurantatlas.com/stats/
+RI,Rhode Island,166,1112308,14.92,75.9,6.6,https://italianrestaurantatlas.com/stats/
+UT,Utah,159,3503613,4.54,79.9,0.6,https://italianrestaurantatlas.com/stats/
+AR,Arkansas,149,3088354,4.82,66.4,3.4,https://italianrestaurantatlas.com/stats/
+IA,Iowa,149,3241488,4.6,69.1,2.0,https://italianrestaurantatlas.com/stats/
+AL,Alabama,146,5157699,2.83,67.8,6.8,https://italianrestaurantatlas.com/stats/
+DC,District of Columbia,129,702250,18.37,76.7,5.4,https://italianrestaurantatlas.com/stats/
+NH,New Hampshire,118,1409032,8.37,69.5,1.7,https://italianrestaurantatlas.com/stats/
+ME,Maine,106,1405012,7.54,83.0,1.9,https://italianrestaurantatlas.com/stats/
+WV,West Virginia,106,1769979,5.99,75.5,0.9,https://italianrestaurantatlas.com/stats/
+KS,Kansas,103,2970606,3.47,74.8,8.7,https://italianrestaurantatlas.com/stats/
+HI,Hawaii,95,1446146,6.57,64.2,1.1,https://italianrestaurantatlas.com/stats/
+DE,Delaware,94,1051917,8.94,74.5,5.3,https://italianrestaurantatlas.com/stats/
+NE,Nebraska,93,2005465,4.64,78.5,2.2,https://italianrestaurantatlas.com/stats/
+MS,Mississippi,88,2943045,2.99,59.1,0.0,https://italianrestaurantatlas.com/stats/
+NM,New Mexico,71,2130256,3.33,80.3,2.8,https://italianrestaurantatlas.com/stats/
+VT,Vermont,60,648493,9.25,68.3,0.0,https://italianrestaurantatlas.com/stats/
+ID,Idaho,51,2001619,2.55,86.3,7.8,https://italianrestaurantatlas.com/stats/
+MT,Montana,47,1137233,4.13,78.7,4.3,https://italianrestaurantatlas.com/stats/
+SD,South Dakota,29,924669,3.14,62.1,0.0,https://italianrestaurantatlas.com/stats/
+AK,Alaska,27,740133,3.65,66.7,0.0,https://italianrestaurantatlas.com/stats/
+WY,Wyoming,21,587618,3.57,61.9,0.0,https://italianrestaurantatlas.com/stats/
+ND,North Dakota,19,796568,2.39,52.6,0.0,https://italianrestaurantatlas.com/stats/

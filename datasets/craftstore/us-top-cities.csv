@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,210,https://craftstoreatlas.com/new-york/new-york/,https://craftstoreatlas.com/stats/
+2,Los Angeles,CA,California,188,https://craftstoreatlas.com/california/los-angeles/,https://craftstoreatlas.com/stats/
+3,Houston,TX,Texas,131,https://craftstoreatlas.com/texas/houston/,https://craftstoreatlas.com/stats/
+4,Chicago,IL,Illinois,102,https://craftstoreatlas.com/illinois/chicago/,https://craftstoreatlas.com/stats/
+5,Portland,OR,Oregon,97,https://craftstoreatlas.com/oregon/portland/,https://craftstoreatlas.com/stats/
+6,San Antonio,TX,Texas,76,https://craftstoreatlas.com/texas/san-antonio/,https://craftstoreatlas.com/stats/
+7,Brooklyn,NY,New York,72,https://craftstoreatlas.com/new-york/brooklyn/,https://craftstoreatlas.com/stats/
+8,Tucson,AZ,Arizona,71,https://craftstoreatlas.com/arizona/tucson/,https://craftstoreatlas.com/stats/
+9,Las Vegas,NV,Nevada,70,https://craftstoreatlas.com/nevada/las-vegas/,https://craftstoreatlas.com/stats/
+10,San Diego,CA,California,70,https://craftstoreatlas.com/california/san-diego/,https://craftstoreatlas.com/stats/
+11,Austin,TX,Texas,68,https://craftstoreatlas.com/texas/austin/,https://craftstoreatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,65,https://craftstoreatlas.com/pennsylvania/philadelphia/,https://craftstoreatlas.com/stats/
+13,San Francisco,CA,California,65,https://craftstoreatlas.com/california/san-francisco/,https://craftstoreatlas.com/stats/
+14,Dallas,TX,Texas,64,https://craftstoreatlas.com/texas/dallas/,https://craftstoreatlas.com/stats/
+15,Colorado Springs,CO,Colorado,62,https://craftstoreatlas.com/colorado/colorado-springs/,https://craftstoreatlas.com/stats/
+16,Phoenix,AZ,Arizona,62,https://craftstoreatlas.com/arizona/phoenix/,https://craftstoreatlas.com/stats/
+17,Denver,CO,Colorado,61,https://craftstoreatlas.com/colorado/denver/,https://craftstoreatlas.com/stats/
+18,Seattle,WA,Washington,59,https://craftstoreatlas.com/washington/seattle/,https://craftstoreatlas.com/stats/
+19,Albuquerque,NM,New Mexico,56,https://craftstoreatlas.com/new-mexico/albuquerque/,https://craftstoreatlas.com/stats/
+20,Cincinnati,OH,Ohio,54,https://craftstoreatlas.com/ohio/cincinnati/,https://craftstoreatlas.com/stats/
+21,Atlanta,GA,Georgia,52,https://craftstoreatlas.com/georgia/atlanta/,https://craftstoreatlas.com/stats/
+22,Miami,FL,Florida,52,https://craftstoreatlas.com/florida/miami/,https://craftstoreatlas.com/stats/
+23,Indianapolis,IN,Indiana,49,https://craftstoreatlas.com/indiana/indianapolis/,https://craftstoreatlas.com/stats/
+24,Sacramento,CA,California,49,https://craftstoreatlas.com/california/sacramento/,https://craftstoreatlas.com/stats/
+25,Louisville,KY,Kentucky,47,https://craftstoreatlas.com/kentucky/louisville/,https://craftstoreatlas.com/stats/
+26,Raleigh,NC,North Carolina,47,https://craftstoreatlas.com/north-carolina/raleigh/,https://craftstoreatlas.com/stats/
+27,Oklahoma City,OK,Oklahoma,46,https://craftstoreatlas.com/oklahoma/oklahoma-city/,https://craftstoreatlas.com/stats/
+28,Columbus,OH,Ohio,45,https://craftstoreatlas.com/ohio/columbus/,https://craftstoreatlas.com/stats/
+29,Charlotte,NC,North Carolina,44,https://craftstoreatlas.com/north-carolina/charlotte/,https://craftstoreatlas.com/stats/
+30,Jacksonville,FL,Florida,44,https://craftstoreatlas.com/florida/jacksonville/,https://craftstoreatlas.com/stats/
+31,Minneapolis,MN,Minnesota,44,https://craftstoreatlas.com/minnesota/minneapolis/,https://craftstoreatlas.com/stats/
+32,Nashville,TN,Tennessee,41,https://craftstoreatlas.com/tennessee/nashville/,https://craftstoreatlas.com/stats/
+33,Orlando,FL,Florida,41,https://craftstoreatlas.com/florida/orlando/,https://craftstoreatlas.com/stats/
+34,Omaha,NE,Nebraska,40,https://craftstoreatlas.com/nebraska/omaha/,https://craftstoreatlas.com/stats/
+35,Knoxville,TN,Tennessee,39,https://craftstoreatlas.com/tennessee/knoxville/,https://craftstoreatlas.com/stats/
+36,San Jose,CA,California,39,https://craftstoreatlas.com/california/san-jose/,https://craftstoreatlas.com/stats/
+37,Mesa,AZ,Arizona,38,https://craftstoreatlas.com/arizona/mesa/,https://craftstoreatlas.com/stats/
+38,Kansas City,MO,Missouri,37,https://craftstoreatlas.com/missouri/kansas-city/,https://craftstoreatlas.com/stats/
+39,Fort Worth,TX,Texas,36,https://craftstoreatlas.com/texas/fort-worth/,https://craftstoreatlas.com/stats/
+40,Gatlinburg,TN,Tennessee,36,https://craftstoreatlas.com/tennessee/gatlinburg/,https://craftstoreatlas.com/stats/
+41,New Orleans,LA,Louisiana,36,https://craftstoreatlas.com/louisiana/new-orleans/,https://craftstoreatlas.com/stats/
+42,Pittsburgh,PA,Pennsylvania,35,https://craftstoreatlas.com/pennsylvania/pittsburgh/,https://craftstoreatlas.com/stats/
+43,Tampa,FL,Florida,35,https://craftstoreatlas.com/florida/tampa/,https://craftstoreatlas.com/stats/
+44,Asheville,NC,North Carolina,34,https://craftstoreatlas.com/north-carolina/asheville/,https://craftstoreatlas.com/stats/
+45,Tulsa,OK,Oklahoma,34,https://craftstoreatlas.com/oklahoma/tulsa/,https://craftstoreatlas.com/stats/
+46,Washington,DC,District of Columbia,34,https://craftstoreatlas.com/district-of-columbia/washington/,https://craftstoreatlas.com/stats/
+47,Eugene,OR,Oregon,32,https://craftstoreatlas.com/oregon/eugene/,https://craftstoreatlas.com/stats/
+48,Virginia Beach,VA,Virginia,31,https://craftstoreatlas.com/virginia/virginia-beach/,https://craftstoreatlas.com/stats/
+49,Baton Rouge,LA,Louisiana,30,https://craftstoreatlas.com/louisiana/baton-rouge/,https://craftstoreatlas.com/stats/
+50,Honolulu,HI,Hawaii,29,https://craftstoreatlas.com/hawaii/honolulu/,https://craftstoreatlas.com/stats/
+51,Tacoma,WA,Washington,29,https://craftstoreatlas.com/washington/tacoma/,https://craftstoreatlas.com/stats/
+52,Boston,MA,Massachusetts,28,https://craftstoreatlas.com/massachusetts/boston/,https://craftstoreatlas.com/stats/
+53,Cleveland,OH,Ohio,28,https://craftstoreatlas.com/ohio/cleveland/,https://craftstoreatlas.com/stats/
+54,Berkeley,CA,California,27,https://craftstoreatlas.com/california/berkeley/,https://craftstoreatlas.com/stats/
+55,Plano,TX,Texas,27,https://craftstoreatlas.com/texas/plano/,https://craftstoreatlas.com/stats/
+56,Spokane,WA,Washington,27,https://craftstoreatlas.com/washington/spokane/,https://craftstoreatlas.com/stats/
+57,Seagrove,NC,North Carolina,26,https://craftstoreatlas.com/north-carolina/seagrove/,https://craftstoreatlas.com/stats/
+58,Madison,WI,Wisconsin,25,https://craftstoreatlas.com/wisconsin/madison/,https://craftstoreatlas.com/stats/
+59,Memphis,TN,Tennessee,25,https://craftstoreatlas.com/tennessee/memphis/,https://craftstoreatlas.com/stats/
+60,Scottsdale,AZ,Arizona,25,https://craftstoreatlas.com/arizona/scottsdale/,https://craftstoreatlas.com/stats/
+61,El Paso,TX,Texas,24,https://craftstoreatlas.com/texas/el-paso/,https://craftstoreatlas.com/stats/
+62,Salt Lake City,UT,Utah,24,https://craftstoreatlas.com/utah/salt-lake-city/,https://craftstoreatlas.com/stats/
+63,Santa Fe,NM,New Mexico,24,https://craftstoreatlas.com/new-mexico/santa-fe/,https://craftstoreatlas.com/stats/
+64,Wilmington,NC,North Carolina,24,https://craftstoreatlas.com/north-carolina/wilmington/,https://craftstoreatlas.com/stats/
+65,Boise,ID,Idaho,23,https://craftstoreatlas.com/idaho/boise/,https://craftstoreatlas.com/stats/
+66,Lexington,KY,Kentucky,23,https://craftstoreatlas.com/kentucky/lexington/,https://craftstoreatlas.com/stats/
+67,Springfield,MO,Missouri,23,https://craftstoreatlas.com/missouri/springfield/,https://craftstoreatlas.com/stats/
+68,Anchorage,AK,Alaska,22,https://craftstoreatlas.com/alaska/anchorage/,https://craftstoreatlas.com/stats/
+69,Appleton,WI,Wisconsin,22,https://craftstoreatlas.com/wisconsin/appleton/,https://craftstoreatlas.com/stats/
+70,Chattanooga,TN,Tennessee,22,https://craftstoreatlas.com/tennessee/chattanooga/,https://craftstoreatlas.com/stats/
+71,Durham,NC,North Carolina,22,https://craftstoreatlas.com/north-carolina/durham/,https://craftstoreatlas.com/stats/
+72,Baltimore,MD,Maryland,21,https://craftstoreatlas.com/maryland/baltimore/,https://craftstoreatlas.com/stats/
+73,Charleston,SC,South Carolina,21,https://craftstoreatlas.com/south-carolina/charleston/,https://craftstoreatlas.com/stats/
+74,Fort Wayne,IN,Indiana,21,https://craftstoreatlas.com/indiana/fort-wayne/,https://craftstoreatlas.com/stats/
+75,Greenville,SC,South Carolina,21,https://craftstoreatlas.com/south-carolina/greenville/,https://craftstoreatlas.com/stats/
+76,Long Beach,CA,California,21,https://craftstoreatlas.com/california/long-beach/,https://craftstoreatlas.com/stats/
+77,Macon,GA,Georgia,21,https://craftstoreatlas.com/georgia/macon/,https://craftstoreatlas.com/stats/
+78,Naples,FL,Florida,21,https://craftstoreatlas.com/florida/naples/,https://craftstoreatlas.com/stats/
+79,Richmond,VA,Virginia,21,https://craftstoreatlas.com/virginia/richmond/,https://craftstoreatlas.com/stats/
+80,Sarasota,FL,Florida,21,https://craftstoreatlas.com/florida/sarasota/,https://craftstoreatlas.com/stats/
+81,Spring,TX,Texas,21,https://craftstoreatlas.com/texas/spring/,https://craftstoreatlas.com/stats/
+82,St Louis,MO,Missouri,21,https://craftstoreatlas.com/missouri/st-louis/,https://craftstoreatlas.com/stats/
+83,Corpus Christi,TX,Texas,20,https://craftstoreatlas.com/texas/corpus-christi/,https://craftstoreatlas.com/stats/
+84,Fort Collins,CO,Colorado,20,https://craftstoreatlas.com/colorado/fort-collins/,https://craftstoreatlas.com/stats/
+85,Fort Myers,FL,Florida,20,https://craftstoreatlas.com/florida/fort-myers/,https://craftstoreatlas.com/stats/
+86,Gainesville,FL,Florida,20,https://craftstoreatlas.com/florida/gainesville/,https://craftstoreatlas.com/stats/
+87,Green Bay,WI,Wisconsin,20,https://craftstoreatlas.com/wisconsin/green-bay/,https://craftstoreatlas.com/stats/
+88,Greensboro,NC,North Carolina,20,https://craftstoreatlas.com/north-carolina/greensboro/,https://craftstoreatlas.com/stats/
+89,Lancaster,PA,Pennsylvania,20,https://craftstoreatlas.com/pennsylvania/lancaster/,https://craftstoreatlas.com/stats/
+90,Lincoln,NE,Nebraska,20,https://craftstoreatlas.com/nebraska/lincoln/,https://craftstoreatlas.com/stats/
+91,Milwaukee,WI,Wisconsin,20,https://craftstoreatlas.com/wisconsin/milwaukee/,https://craftstoreatlas.com/stats/
+92,Pensacola,FL,Florida,20,https://craftstoreatlas.com/florida/pensacola/,https://craftstoreatlas.com/stats/
+93,Wichita,KS,Kansas,20,https://craftstoreatlas.com/kansas/wichita/,https://craftstoreatlas.com/stats/
+94,Fresno,CA,California,19,https://craftstoreatlas.com/california/fresno/,https://craftstoreatlas.com/stats/
+95,McAllen,TX,Texas,19,https://craftstoreatlas.com/texas/mcallen/,https://craftstoreatlas.com/stats/
+96,Oakland,CA,California,19,https://craftstoreatlas.com/california/oakland/,https://craftstoreatlas.com/stats/
+97,Riverside,CA,California,19,https://craftstoreatlas.com/california/riverside/,https://craftstoreatlas.com/stats/
+98,Rochester,NY,New York,19,https://craftstoreatlas.com/new-york/rochester/,https://craftstoreatlas.com/stats/
+99,Santa Monica,CA,California,19,https://craftstoreatlas.com/california/santa-monica/,https://craftstoreatlas.com/stats/
+100,Torrance,CA,California,19,https://craftstoreatlas.com/california/torrance/,https://craftstoreatlas.com/stats/
+101,Waco,TX,Texas,19,https://craftstoreatlas.com/texas/waco/,https://craftstoreatlas.com/stats/
+102,Akron,OH,Ohio,18,https://craftstoreatlas.com/ohio/akron/,https://craftstoreatlas.com/stats/
+103,Dayton,OH,Ohio,18,https://craftstoreatlas.com/ohio/dayton/,https://craftstoreatlas.com/stats/
+104,Erie,PA,Pennsylvania,18,https://craftstoreatlas.com/pennsylvania/erie/,https://craftstoreatlas.com/stats/
+105,Huntsville,AL,Alabama,18,https://craftstoreatlas.com/alabama/huntsville/,https://craftstoreatlas.com/stats/
+106,Lakeland,FL,Florida,18,https://craftstoreatlas.com/florida/lakeland/,https://craftstoreatlas.com/stats/
+107,Little Rock,AR,Arkansas,18,https://craftstoreatlas.com/arkansas/little-rock/,https://craftstoreatlas.com/stats/
+108,Sioux Falls,SD,South Dakota,18,https://craftstoreatlas.com/south-dakota/sioux-falls/,https://craftstoreatlas.com/stats/
+109,Tallahassee,FL,Florida,18,https://craftstoreatlas.com/florida/tallahassee/,https://craftstoreatlas.com/stats/
+110,Toledo,OH,Ohio,18,https://craftstoreatlas.com/ohio/toledo/,https://craftstoreatlas.com/stats/
+111,Arlington,TX,Texas,17,https://craftstoreatlas.com/texas/arlington/,https://craftstoreatlas.com/stats/
+112,Evansville,IN,Indiana,17,https://craftstoreatlas.com/indiana/evansville/,https://craftstoreatlas.com/stats/
+113,Frederick,MD,Maryland,17,https://craftstoreatlas.com/maryland/frederick/,https://craftstoreatlas.com/stats/
+114,Grand Rapids,MI,Michigan,17,https://craftstoreatlas.com/michigan/grand-rapids/,https://craftstoreatlas.com/stats/
+115,Mobile,AL,Alabama,17,https://craftstoreatlas.com/alabama/mobile/,https://craftstoreatlas.com/stats/
+116,Overland Park,KS,Kansas,17,https://craftstoreatlas.com/kansas/overland-park/,https://craftstoreatlas.com/stats/
+117,Pasadena,CA,California,17,https://craftstoreatlas.com/california/pasadena/,https://craftstoreatlas.com/stats/
+118,Roswell,GA,Georgia,17,https://craftstoreatlas.com/georgia/roswell/,https://craftstoreatlas.com/stats/
+119,Santa Rosa,CA,California,17,https://craftstoreatlas.com/california/santa-rosa/,https://craftstoreatlas.com/stats/
+120,Tempe,AZ,Arizona,17,https://craftstoreatlas.com/arizona/tempe/,https://craftstoreatlas.com/stats/
+121,Vancouver,WA,Washington,17,https://craftstoreatlas.com/washington/vancouver/,https://craftstoreatlas.com/stats/
+122,Winston-Salem,NC,North Carolina,17,https://craftstoreatlas.com/north-carolina/winston-salem/,https://craftstoreatlas.com/stats/
+123,Alexandria,VA,Virginia,16,https://craftstoreatlas.com/virginia/alexandria/,https://craftstoreatlas.com/stats/
+124,Annapolis,MD,Maryland,16,https://craftstoreatlas.com/maryland/annapolis/,https://craftstoreatlas.com/stats/
+125,Bakersfield,CA,California,16,https://craftstoreatlas.com/california/bakersfield/,https://craftstoreatlas.com/stats/
+126,Buffalo,NY,New York,16,https://craftstoreatlas.com/new-york/buffalo/,https://craftstoreatlas.com/stats/
+127,Cary,NC,North Carolina,16,https://craftstoreatlas.com/north-carolina/cary/,https://craftstoreatlas.com/stats/
+128,Columbia,SC,South Carolina,16,https://craftstoreatlas.com/south-carolina/columbia/,https://craftstoreatlas.com/stats/
+129,Des Moines,IA,Iowa,16,https://craftstoreatlas.com/iowa/des-moines/,https://craftstoreatlas.com/stats/
+130,Lafayette,LA,Louisiana,16,https://craftstoreatlas.com/louisiana/lafayette/,https://craftstoreatlas.com/stats/
+131,Littleton,CO,Colorado,16,https://craftstoreatlas.com/colorado/littleton/,https://craftstoreatlas.com/stats/
+132,Loveland,CO,Colorado,16,https://craftstoreatlas.com/colorado/loveland/,https://craftstoreatlas.com/stats/
+133,Montgomery,AL,Alabama,16,https://craftstoreatlas.com/alabama/montgomery/,https://craftstoreatlas.com/stats/
+134,Myrtle Beach,SC,South Carolina,16,https://craftstoreatlas.com/south-carolina/myrtle-beach/,https://craftstoreatlas.com/stats/
+135,New Braunfels,TX,Texas,16,https://craftstoreatlas.com/texas/new-braunfels/,https://craftstoreatlas.com/stats/
+136,Ventura,CA,California,16,https://craftstoreatlas.com/california/ventura/,https://craftstoreatlas.com/stats/
+137,Beaverton,OR,Oregon,15,https://craftstoreatlas.com/oregon/beaverton/,https://craftstoreatlas.com/stats/
+138,Bozeman,MT,Montana,15,https://craftstoreatlas.com/montana/bozeman/,https://craftstoreatlas.com/stats/
+139,Charlottesville,VA,Virginia,15,https://craftstoreatlas.com/virginia/charlottesville/,https://craftstoreatlas.com/stats/
+140,Englewood,CO,Colorado,15,https://craftstoreatlas.com/colorado/englewood/,https://craftstoreatlas.com/stats/
+141,Fredericksburg,VA,Virginia,15,https://craftstoreatlas.com/virginia/fredericksburg/,https://craftstoreatlas.com/stats/
+142,Hagerstown,MD,Maryland,15,https://craftstoreatlas.com/maryland/hagerstown/,https://craftstoreatlas.com/stats/
+143,Lawrence,KS,Kansas,15,https://craftstoreatlas.com/kansas/lawrence/,https://craftstoreatlas.com/stats/
+144,Missoula,MT,Montana,15,https://craftstoreatlas.com/montana/missoula/,https://craftstoreatlas.com/stats/
+145,Orem,UT,Utah,15,https://craftstoreatlas.com/utah/orem/,https://craftstoreatlas.com/stats/
+146,Reno,NV,Nevada,15,https://craftstoreatlas.com/nevada/reno/,https://craftstoreatlas.com/stats/
+147,Salem,OR,Oregon,15,https://craftstoreatlas.com/oregon/salem/,https://craftstoreatlas.com/stats/
+148,Statesville,NC,North Carolina,15,https://craftstoreatlas.com/north-carolina/statesville/,https://craftstoreatlas.com/stats/
+149,West Palm Beach,FL,Florida,15,https://craftstoreatlas.com/florida/west-palm-beach/,https://craftstoreatlas.com/stats/
+150,Aurora,CO,Colorado,14,https://craftstoreatlas.com/colorado/aurora/,https://craftstoreatlas.com/stats/
+151,Bellingham,WA,Washington,14,https://craftstoreatlas.com/washington/bellingham/,https://craftstoreatlas.com/stats/
+152,Boulder,CO,Colorado,14,https://craftstoreatlas.com/colorado/boulder/,https://craftstoreatlas.com/stats/
+153,Brownsville,TX,Texas,14,https://craftstoreatlas.com/texas/brownsville/,https://craftstoreatlas.com/stats/
+154,Cedar Rapids,IA,Iowa,14,https://craftstoreatlas.com/iowa/cedar-rapids/,https://craftstoreatlas.com/stats/
+155,Chico,CA,California,14,https://craftstoreatlas.com/california/chico/,https://craftstoreatlas.com/stats/
+156,Clarksville,TN,Tennessee,14,https://craftstoreatlas.com/tennessee/clarksville/,https://craftstoreatlas.com/stats/
+157,Fayetteville,NC,North Carolina,14,https://craftstoreatlas.com/north-carolina/fayetteville/,https://craftstoreatlas.com/stats/
+158,Grand Junction,CO,Colorado,14,https://craftstoreatlas.com/colorado/grand-junction/,https://craftstoreatlas.com/stats/
+159,Harlingen,TX,Texas,14,https://craftstoreatlas.com/texas/harlingen/,https://craftstoreatlas.com/stats/
+160,Hillsboro,OR,Oregon,14,https://craftstoreatlas.com/oregon/hillsboro/,https://craftstoreatlas.com/stats/
+161,Idaho Falls,ID,Idaho,14,https://craftstoreatlas.com/idaho/idaho-falls/,https://craftstoreatlas.com/stats/
+162,Katy,TX,Texas,14,https://craftstoreatlas.com/texas/katy/,https://craftstoreatlas.com/stats/
+163,Lansing,MI,Michigan,14,https://craftstoreatlas.com/michigan/lansing/,https://craftstoreatlas.com/stats/
+164,Portland,ME,Maine,14,https://craftstoreatlas.com/maine/portland/,https://craftstoreatlas.com/stats/
+165,Santa Ana,CA,California,14,https://craftstoreatlas.com/california/santa-ana/,https://craftstoreatlas.com/stats/
+166,Savannah,GA,Georgia,14,https://craftstoreatlas.com/georgia/savannah/,https://craftstoreatlas.com/stats/
+167,Spartanburg,SC,South Carolina,14,https://craftstoreatlas.com/south-carolina/spartanburg/,https://craftstoreatlas.com/stats/
+168,St Augustine,FL,Florida,14,https://craftstoreatlas.com/florida/st-augustine/,https://craftstoreatlas.com/stats/
+169,Aiken,SC,South Carolina,13,https://craftstoreatlas.com/south-carolina/aiken/,https://craftstoreatlas.com/stats/
+170,Alpharetta,GA,Georgia,13,https://craftstoreatlas.com/georgia/alpharetta/,https://craftstoreatlas.com/stats/
+171,Amarillo,TX,Texas,13,https://craftstoreatlas.com/texas/amarillo/,https://craftstoreatlas.com/stats/
+172,Augusta,GA,Georgia,13,https://craftstoreatlas.com/georgia/augusta/,https://craftstoreatlas.com/stats/
+173,Birmingham,AL,Alabama,13,https://craftstoreatlas.com/alabama/birmingham/,https://craftstoreatlas.com/stats/
+174,Bismarck,ND,North Dakota,13,https://craftstoreatlas.com/north-dakota/bismarck/,https://craftstoreatlas.com/stats/
+175,Fairfax,VA,Virginia,13,https://craftstoreatlas.com/virginia/fairfax/,https://craftstoreatlas.com/stats/
+176,Huntington Beach,CA,California,13,https://craftstoreatlas.com/california/huntington-beach/,https://craftstoreatlas.com/stats/
+177,Laredo,TX,Texas,13,https://craftstoreatlas.com/texas/laredo/,https://craftstoreatlas.com/stats/
+178,Marietta,GA,Georgia,13,https://craftstoreatlas.com/georgia/marietta/,https://craftstoreatlas.com/stats/
+179,Ogden,UT,Utah,13,https://craftstoreatlas.com/utah/ogden/,https://craftstoreatlas.com/stats/
+180,Paducah,KY,Kentucky,13,https://craftstoreatlas.com/kentucky/paducah/,https://craftstoreatlas.com/stats/
+181,Provo,UT,Utah,13,https://craftstoreatlas.com/utah/provo/,https://craftstoreatlas.com/stats/
+182,Saint Louis,MO,Missouri,13,https://craftstoreatlas.com/missouri/saint-louis/,https://craftstoreatlas.com/stats/
+183,Shreveport,LA,Louisiana,13,https://craftstoreatlas.com/louisiana/shreveport/,https://craftstoreatlas.com/stats/
+184,Springfield,IL,Illinois,13,https://craftstoreatlas.com/illinois/springfield/,https://craftstoreatlas.com/stats/
+185,Westminster,CO,Colorado,13,https://craftstoreatlas.com/colorado/westminster/,https://craftstoreatlas.com/stats/
+186,York,PA,Pennsylvania,13,https://craftstoreatlas.com/pennsylvania/york/,https://craftstoreatlas.com/stats/
+187,Alameda,CA,California,12,https://craftstoreatlas.com/california/alameda/,https://craftstoreatlas.com/stats/
+188,Allentown,PA,Pennsylvania,12,https://craftstoreatlas.com/pennsylvania/allentown/,https://craftstoreatlas.com/stats/
+189,Billings,MT,Montana,12,https://craftstoreatlas.com/montana/billings/,https://craftstoreatlas.com/stats/
+190,Bloomington,IN,Indiana,12,https://craftstoreatlas.com/indiana/bloomington/,https://craftstoreatlas.com/stats/
+191,Boca Raton,FL,Florida,12,https://craftstoreatlas.com/florida/boca-raton/,https://craftstoreatlas.com/stats/
+192,Bradenton,FL,Florida,12,https://craftstoreatlas.com/florida/bradenton/,https://craftstoreatlas.com/stats/
+193,Clearwater,FL,Florida,12,https://craftstoreatlas.com/florida/clearwater/,https://craftstoreatlas.com/stats/
+194,Detroit,MI,Michigan,12,https://craftstoreatlas.com/michigan/detroit/,https://craftstoreatlas.com/stats/
+195,Everett,WA,Washington,12,https://craftstoreatlas.com/washington/everett/,https://craftstoreatlas.com/stats/
+196,Fort Lauderdale,FL,Florida,12,https://craftstoreatlas.com/florida/fort-lauderdale/,https://craftstoreatlas.com/stats/
+197,Hanover,PA,Pennsylvania,12,https://craftstoreatlas.com/pennsylvania/hanover/,https://craftstoreatlas.com/stats/
+198,Hot Springs,AR,Arkansas,12,https://craftstoreatlas.com/arkansas/hot-springs/,https://craftstoreatlas.com/stats/
+199,Iowa City,IA,Iowa,12,https://craftstoreatlas.com/iowa/iowa-city/,https://craftstoreatlas.com/stats/
+200,Issaquah,WA,Washington,12,https://craftstoreatlas.com/washington/issaquah/,https://craftstoreatlas.com/stats/
+201,Kalamazoo,MI,Michigan,12,https://craftstoreatlas.com/michigan/kalamazoo/,https://craftstoreatlas.com/stats/
+202,Lakewood,CO,Colorado,12,https://craftstoreatlas.com/colorado/lakewood/,https://craftstoreatlas.com/stats/
+203,Longmont,CO,Colorado,12,https://craftstoreatlas.com/colorado/longmont/,https://craftstoreatlas.com/stats/
+204,Olympia,WA,Washington,12,https://craftstoreatlas.com/washington/olympia/,https://craftstoreatlas.com/stats/
+205,Ontario,CA,California,12,https://craftstoreatlas.com/california/ontario/,https://craftstoreatlas.com/stats/
+206,Pueblo,CO,Colorado,12,https://craftstoreatlas.com/colorado/pueblo/,https://craftstoreatlas.com/stats/
+207,Santa Clarita,CA,California,12,https://craftstoreatlas.com/california/santa-clarita/,https://craftstoreatlas.com/stats/
+208,Spokane Valley,WA,Washington,12,https://craftstoreatlas.com/washington/spokane-valley/,https://craftstoreatlas.com/stats/
+209,St Paul,MN,Minnesota,12,https://craftstoreatlas.com/minnesota/st-paul/,https://craftstoreatlas.com/stats/
+210,Syracuse,NY,New York,12,https://craftstoreatlas.com/new-york/syracuse/,https://craftstoreatlas.com/stats/
+211,Topeka,KS,Kansas,12,https://craftstoreatlas.com/kansas/topeka/,https://craftstoreatlas.com/stats/
+212,Ann Arbor,MI,Michigan,11,https://craftstoreatlas.com/michigan/ann-arbor/,https://craftstoreatlas.com/stats/
+213,Athens,GA,Georgia,11,https://craftstoreatlas.com/georgia/athens/,https://craftstoreatlas.com/stats/
+214,Branson,MO,Missouri,11,https://craftstoreatlas.com/missouri/branson/,https://craftstoreatlas.com/stats/
+215,Cambridge,MA,Massachusetts,11,https://craftstoreatlas.com/massachusetts/cambridge/,https://craftstoreatlas.com/stats/
+216,Casper,WY,Wyoming,11,https://craftstoreatlas.com/wyoming/casper/,https://craftstoreatlas.com/stats/
+217,Columbus,GA,Georgia,11,https://craftstoreatlas.com/georgia/columbus/,https://craftstoreatlas.com/stats/
+218,Conroe,TX,Texas,11,https://craftstoreatlas.com/texas/conroe/,https://craftstoreatlas.com/stats/
+219,Costa Mesa,CA,California,11,https://craftstoreatlas.com/california/costa-mesa/,https://craftstoreatlas.com/stats/
+220,Downers Grove,IL,Illinois,11,https://craftstoreatlas.com/illinois/downers-grove/,https://craftstoreatlas.com/stats/
+221,Easthampton,MA,Massachusetts,11,https://craftstoreatlas.com/massachusetts/easthampton/,https://craftstoreatlas.com/stats/
+222,Glendale,AZ,Arizona,11,https://craftstoreatlas.com/arizona/glendale/,https://craftstoreatlas.com/stats/
+223,Gulfport,MS,Mississippi,11,https://craftstoreatlas.com/mississippi/gulfport/,https://craftstoreatlas.com/stats/
+224,Humble,TX,Texas,11,https://craftstoreatlas.com/texas/humble/,https://craftstoreatlas.com/stats/
+225,Johnson City,TN,Tennessee,11,https://craftstoreatlas.com/tennessee/johnson-city/,https://craftstoreatlas.com/stats/
+226,Jonesboro,AR,Arkansas,11,https://craftstoreatlas.com/arkansas/jonesboro/,https://craftstoreatlas.com/stats/
+227,Kissimmee,FL,Florida,11,https://craftstoreatlas.com/florida/kissimmee/,https://craftstoreatlas.com/stats/
+228,Las Cruces,NM,New Mexico,11,https://craftstoreatlas.com/new-mexico/las-cruces/,https://craftstoreatlas.com/stats/
+229,Lawrenceville,GA,Georgia,11,https://craftstoreatlas.com/georgia/lawrenceville/,https://craftstoreatlas.com/stats/
+230,Mesquite,TX,Texas,11,https://craftstoreatlas.com/texas/mesquite/,https://craftstoreatlas.com/stats/
+231,Metairie,LA,Louisiana,11,https://craftstoreatlas.com/louisiana/metairie/,https://craftstoreatlas.com/stats/
+232,Milton,FL,Florida,11,https://craftstoreatlas.com/florida/milton/,https://craftstoreatlas.com/stats/
+233,Ocala,FL,Florida,11,https://craftstoreatlas.com/florida/ocala/,https://craftstoreatlas.com/stats/
+234,Rapid City,SD,South Dakota,11,https://craftstoreatlas.com/south-dakota/rapid-city/,https://craftstoreatlas.com/stats/
+235,Redding,CA,California,11,https://craftstoreatlas.com/california/redding/,https://craftstoreatlas.com/stats/
+236,Redlands,CA,California,11,https://craftstoreatlas.com/california/redlands/,https://craftstoreatlas.com/stats/
+237,Sevierville,TN,Tennessee,11,https://craftstoreatlas.com/tennessee/sevierville/,https://craftstoreatlas.com/stats/
+238,Silver Spring,MD,Maryland,11,https://craftstoreatlas.com/maryland/silver-spring/,https://craftstoreatlas.com/stats/
+239,St Petersburg,FL,Florida,11,https://craftstoreatlas.com/florida/st-petersburg/,https://craftstoreatlas.com/stats/
+240,Temecula,CA,California,11,https://craftstoreatlas.com/california/temecula/,https://craftstoreatlas.com/stats/
+241,Tyler,TX,Texas,11,https://craftstoreatlas.com/texas/tyler/,https://craftstoreatlas.com/stats/
+242,Arvada,CO,Colorado,10,https://craftstoreatlas.com/colorado/arvada/,https://craftstoreatlas.com/stats/
+243,Brookfield,WI,Wisconsin,10,https://craftstoreatlas.com/wisconsin/brookfield/,https://craftstoreatlas.com/stats/
+244,Burbank,CA,California,10,https://craftstoreatlas.com/california/burbank/,https://craftstoreatlas.com/stats/
+245,Cedar Park,TX,Texas,10,https://craftstoreatlas.com/texas/cedar-park/,https://craftstoreatlas.com/stats/
+246,Centennial,CO,Colorado,10,https://craftstoreatlas.com/colorado/centennial/,https://craftstoreatlas.com/stats/
+247,Chapel Hill,NC,North Carolina,10,https://craftstoreatlas.com/north-carolina/chapel-hill/,https://craftstoreatlas.com/stats/
+248,Columbia,MO,Missouri,10,https://craftstoreatlas.com/missouri/columbia/,https://craftstoreatlas.com/stats/
+249,Concord,NC,North Carolina,10,https://craftstoreatlas.com/north-carolina/concord/,https://craftstoreatlas.com/stats/
+250,Elk Grove,CA,California,10,https://craftstoreatlas.com/california/elk-grove/,https://craftstoreatlas.com/stats/

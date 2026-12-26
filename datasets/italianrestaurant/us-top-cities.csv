@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1043,https://italianrestaurantatlas.com/new-york/new-york/,https://italianrestaurantatlas.com/stats/
+2,Chicago,IL,Illinois,275,https://italianrestaurantatlas.com/illinois/chicago/,https://italianrestaurantatlas.com/stats/
+3,Los Angeles,CA,California,254,https://italianrestaurantatlas.com/california/los-angeles/,https://italianrestaurantatlas.com/stats/
+4,San Francisco,CA,California,214,https://italianrestaurantatlas.com/california/san-francisco/,https://italianrestaurantatlas.com/stats/
+5,Brooklyn,NY,New York,213,https://italianrestaurantatlas.com/new-york/brooklyn/,https://italianrestaurantatlas.com/stats/
+6,Houston,TX,Texas,208,https://italianrestaurantatlas.com/texas/houston/,https://italianrestaurantatlas.com/stats/
+7,Miami,FL,Florida,189,https://italianrestaurantatlas.com/florida/miami/,https://italianrestaurantatlas.com/stats/
+8,Philadelphia,PA,Pennsylvania,185,https://italianrestaurantatlas.com/pennsylvania/philadelphia/,https://italianrestaurantatlas.com/stats/
+9,San Diego,CA,California,173,https://italianrestaurantatlas.com/california/san-diego/,https://italianrestaurantatlas.com/stats/
+10,Boston,MA,Massachusetts,172,https://italianrestaurantatlas.com/massachusetts/boston/,https://italianrestaurantatlas.com/stats/
+11,Las Vegas,NV,Nevada,162,https://italianrestaurantatlas.com/nevada/las-vegas/,https://italianrestaurantatlas.com/stats/
+12,Dallas,TX,Texas,135,https://italianrestaurantatlas.com/texas/dallas/,https://italianrestaurantatlas.com/stats/
+13,Washington,DC,District of Columbia,128,https://italianrestaurantatlas.com/district-of-columbia/washington/,https://italianrestaurantatlas.com/stats/
+14,Pittsburgh,PA,Pennsylvania,111,https://italianrestaurantatlas.com/pennsylvania/pittsburgh/,https://italianrestaurantatlas.com/stats/
+15,Seattle,WA,Washington,107,https://italianrestaurantatlas.com/washington/seattle/,https://italianrestaurantatlas.com/stats/
+16,Miami Beach,FL,Florida,104,https://italianrestaurantatlas.com/florida/miami-beach/,https://italianrestaurantatlas.com/stats/
+17,San Antonio,TX,Texas,103,https://italianrestaurantatlas.com/texas/san-antonio/,https://italianrestaurantatlas.com/stats/
+18,Austin,TX,Texas,96,https://italianrestaurantatlas.com/texas/austin/,https://italianrestaurantatlas.com/stats/
+19,Orlando,FL,Florida,94,https://italianrestaurantatlas.com/florida/orlando/,https://italianrestaurantatlas.com/stats/
+20,Atlanta,GA,Georgia,91,https://italianrestaurantatlas.com/georgia/atlanta/,https://italianrestaurantatlas.com/stats/
+21,Portland,OR,Oregon,89,https://italianrestaurantatlas.com/oregon/portland/,https://italianrestaurantatlas.com/stats/
+22,Tampa,FL,Florida,85,https://italianrestaurantatlas.com/florida/tampa/,https://italianrestaurantatlas.com/stats/
+23,Phoenix,AZ,Arizona,82,https://italianrestaurantatlas.com/arizona/phoenix/,https://italianrestaurantatlas.com/stats/
+24,Fort Lauderdale,FL,Florida,80,https://italianrestaurantatlas.com/florida/fort-lauderdale/,https://italianrestaurantatlas.com/stats/
+25,Scottsdale,AZ,Arizona,75,https://italianrestaurantatlas.com/arizona/scottsdale/,https://italianrestaurantatlas.com/stats/
+26,Charlotte,NC,North Carolina,74,https://italianrestaurantatlas.com/north-carolina/charlotte/,https://italianrestaurantatlas.com/stats/
+27,Baltimore,MD,Maryland,73,https://italianrestaurantatlas.com/maryland/baltimore/,https://italianrestaurantatlas.com/stats/
+28,Boca Raton,FL,Florida,70,https://italianrestaurantatlas.com/florida/boca-raton/,https://italianrestaurantatlas.com/stats/
+29,Naples,FL,Florida,70,https://italianrestaurantatlas.com/florida/naples/,https://italianrestaurantatlas.com/stats/
+30,Sarasota,FL,Florida,70,https://italianrestaurantatlas.com/florida/sarasota/,https://italianrestaurantatlas.com/stats/
+31,Denver,CO,Colorado,69,https://italianrestaurantatlas.com/colorado/denver/,https://italianrestaurantatlas.com/stats/
+32,Staten Island,NY,New York,65,https://italianrestaurantatlas.com/new-york/staten-island/,https://italianrestaurantatlas.com/stats/
+33,Rochester,NY,New York,61,https://italianrestaurantatlas.com/new-york/rochester/,https://italianrestaurantatlas.com/stats/
+34,Columbus,OH,Ohio,60,https://italianrestaurantatlas.com/ohio/columbus/,https://italianrestaurantatlas.com/stats/
+35,St Louis,MO,Missouri,55,https://italianrestaurantatlas.com/missouri/st-louis/,https://italianrestaurantatlas.com/stats/
+36,Oklahoma City,OK,Oklahoma,52,https://italianrestaurantatlas.com/oklahoma/oklahoma-city/,https://italianrestaurantatlas.com/stats/
+37,Jacksonville,FL,Florida,50,https://italianrestaurantatlas.com/florida/jacksonville/,https://italianrestaurantatlas.com/stats/
+38,Louisville,KY,Kentucky,50,https://italianrestaurantatlas.com/kentucky/louisville/,https://italianrestaurantatlas.com/stats/
+39,Raleigh,NC,North Carolina,49,https://italianrestaurantatlas.com/north-carolina/raleigh/,https://italianrestaurantatlas.com/stats/
+40,Indianapolis,IN,Indiana,48,https://italianrestaurantatlas.com/indiana/indianapolis/,https://italianrestaurantatlas.com/stats/
+41,Nashville,TN,Tennessee,48,https://italianrestaurantatlas.com/tennessee/nashville/,https://italianrestaurantatlas.com/stats/
+42,Bronx,NY,New York,47,https://italianrestaurantatlas.com/new-york/bronx/,https://italianrestaurantatlas.com/stats/
+43,Buffalo,NY,New York,47,https://italianrestaurantatlas.com/new-york/buffalo/,https://italianrestaurantatlas.com/stats/
+44,Honolulu,HI,Hawaii,47,https://italianrestaurantatlas.com/hawaii/honolulu/,https://italianrestaurantatlas.com/stats/
+45,Cincinnati,OH,Ohio,45,https://italianrestaurantatlas.com/ohio/cincinnati/,https://italianrestaurantatlas.com/stats/
+46,Fort Worth,TX,Texas,45,https://italianrestaurantatlas.com/texas/fort-worth/,https://italianrestaurantatlas.com/stats/
+47,Salt Lake City,UT,Utah,45,https://italianrestaurantatlas.com/utah/salt-lake-city/,https://italianrestaurantatlas.com/stats/
+48,Cleveland,OH,Ohio,43,https://italianrestaurantatlas.com/ohio/cleveland/,https://italianrestaurantatlas.com/stats/
+49,Tucson,AZ,Arizona,43,https://italianrestaurantatlas.com/arizona/tucson/,https://italianrestaurantatlas.com/stats/
+50,San Jose,CA,California,42,https://italianrestaurantatlas.com/california/san-jose/,https://italianrestaurantatlas.com/stats/
+51,Providence,RI,Rhode Island,41,https://italianrestaurantatlas.com/rhode-island/providence/,https://italianrestaurantatlas.com/stats/
+52,Sacramento,CA,California,41,https://italianrestaurantatlas.com/california/sacramento/,https://italianrestaurantatlas.com/stats/
+53,Saint Louis,MO,Missouri,41,https://italianrestaurantatlas.com/missouri/saint-louis/,https://italianrestaurantatlas.com/stats/
+54,Santa Monica,CA,California,41,https://italianrestaurantatlas.com/california/santa-monica/,https://italianrestaurantatlas.com/stats/
+55,Fort Myers,FL,Florida,39,https://italianrestaurantatlas.com/florida/fort-myers/,https://italianrestaurantatlas.com/stats/
+56,Milwaukee,WI,Wisconsin,39,https://italianrestaurantatlas.com/wisconsin/milwaukee/,https://italianrestaurantatlas.com/stats/
+57,Minneapolis,MN,Minnesota,39,https://italianrestaurantatlas.com/minnesota/minneapolis/,https://italianrestaurantatlas.com/stats/
+58,New Orleans,LA,Louisiana,39,https://italianrestaurantatlas.com/louisiana/new-orleans/,https://italianrestaurantatlas.com/stats/
+59,Omaha,NE,Nebraska,38,https://italianrestaurantatlas.com/nebraska/omaha/,https://italianrestaurantatlas.com/stats/
+60,Plano,TX,Texas,38,https://italianrestaurantatlas.com/texas/plano/,https://italianrestaurantatlas.com/stats/
+61,Kansas City,MO,Missouri,37,https://italianrestaurantatlas.com/missouri/kansas-city/,https://italianrestaurantatlas.com/stats/
+62,Richmond,VA,Virginia,36,https://italianrestaurantatlas.com/virginia/richmond/,https://italianrestaurantatlas.com/stats/
+63,Charleston,SC,South Carolina,35,https://italianrestaurantatlas.com/south-carolina/charleston/,https://italianrestaurantatlas.com/stats/
+64,Memphis,TN,Tennessee,35,https://italianrestaurantatlas.com/tennessee/memphis/,https://italianrestaurantatlas.com/stats/
+65,Virginia Beach,VA,Virginia,34,https://italianrestaurantatlas.com/virginia/virginia-beach/,https://italianrestaurantatlas.com/stats/
+66,Wilmington,DE,Delaware,34,https://italianrestaurantatlas.com/delaware/wilmington/,https://italianrestaurantatlas.com/stats/
+67,El Paso,TX,Texas,33,https://italianrestaurantatlas.com/texas/el-paso/,https://italianrestaurantatlas.com/stats/
+68,Delray Beach,FL,Florida,32,https://italianrestaurantatlas.com/florida/delray-beach/,https://italianrestaurantatlas.com/stats/
+69,Beverly Hills,CA,California,31,https://italianrestaurantatlas.com/california/beverly-hills/,https://italianrestaurantatlas.com/stats/
+70,Colorado Springs,CO,Colorado,31,https://italianrestaurantatlas.com/colorado/colorado-springs/,https://italianrestaurantatlas.com/stats/
+71,Huntington Beach,CA,California,31,https://italianrestaurantatlas.com/california/huntington-beach/,https://italianrestaurantatlas.com/stats/
+72,Myrtle Beach,SC,South Carolina,31,https://italianrestaurantatlas.com/south-carolina/myrtle-beach/,https://italianrestaurantatlas.com/stats/
+73,Arlington,VA,Virginia,30,https://italianrestaurantatlas.com/virginia/arlington/,https://italianrestaurantatlas.com/stats/
+74,Henderson,NV,Nevada,30,https://italianrestaurantatlas.com/nevada/henderson/,https://italianrestaurantatlas.com/stats/
+75,Stamford,CT,Connecticut,30,https://italianrestaurantatlas.com/connecticut/stamford/,https://italianrestaurantatlas.com/stats/
+76,Alexandria,VA,Virginia,29,https://italianrestaurantatlas.com/virginia/alexandria/,https://italianrestaurantatlas.com/stats/
+77,West Palm Beach,FL,Florida,29,https://italianrestaurantatlas.com/florida/west-palm-beach/,https://italianrestaurantatlas.com/stats/
+78,Fresno,CA,California,28,https://italianrestaurantatlas.com/california/fresno/,https://italianrestaurantatlas.com/stats/
+79,Hollywood,FL,Florida,28,https://italianrestaurantatlas.com/florida/hollywood/,https://italianrestaurantatlas.com/stats/
+80,Newport Beach,CA,California,28,https://italianrestaurantatlas.com/california/newport-beach/,https://italianrestaurantatlas.com/stats/
+81,Syracuse,NY,New York,28,https://italianrestaurantatlas.com/new-york/syracuse/,https://italianrestaurantatlas.com/stats/
+82,Coral Gables,FL,Florida,27,https://italianrestaurantatlas.com/florida/coral-gables/,https://italianrestaurantatlas.com/stats/
+83,Greenville,SC,South Carolina,27,https://italianrestaurantatlas.com/south-carolina/greenville/,https://italianrestaurantatlas.com/stats/
+84,Long Beach,CA,California,27,https://italianrestaurantatlas.com/california/long-beach/,https://italianrestaurantatlas.com/stats/
+85,Mesa,AZ,Arizona,27,https://italianrestaurantatlas.com/arizona/mesa/,https://italianrestaurantatlas.com/stats/
+86,Pasadena,CA,California,27,https://italianrestaurantatlas.com/california/pasadena/,https://italianrestaurantatlas.com/stats/
+87,Albany,NY,New York,26,https://italianrestaurantatlas.com/new-york/albany/,https://italianrestaurantatlas.com/stats/
+88,Clearwater,FL,Florida,26,https://italianrestaurantatlas.com/florida/clearwater/,https://italianrestaurantatlas.com/stats/
+89,Cranston,RI,Rhode Island,26,https://italianrestaurantatlas.com/rhode-island/cranston/,https://italianrestaurantatlas.com/stats/
+90,Durham,NC,North Carolina,26,https://italianrestaurantatlas.com/north-carolina/durham/,https://italianrestaurantatlas.com/stats/
+91,Springfield,MO,Missouri,26,https://italianrestaurantatlas.com/missouri/springfield/,https://italianrestaurantatlas.com/stats/
+92,Yonkers,NY,New York,26,https://italianrestaurantatlas.com/new-york/yonkers/,https://italianrestaurantatlas.com/stats/
+93,Columbia,SC,South Carolina,25,https://italianrestaurantatlas.com/south-carolina/columbia/,https://italianrestaurantatlas.com/stats/
+94,Grand Rapids,MI,Michigan,25,https://italianrestaurantatlas.com/michigan/grand-rapids/,https://italianrestaurantatlas.com/stats/
+95,Katy,TX,Texas,25,https://italianrestaurantatlas.com/texas/katy/,https://italianrestaurantatlas.com/stats/
+96,Kissimmee,FL,Florida,25,https://italianrestaurantatlas.com/florida/kissimmee/,https://italianrestaurantatlas.com/stats/
+97,Oakland,CA,California,25,https://italianrestaurantatlas.com/california/oakland/,https://italianrestaurantatlas.com/stats/
+98,Santa Barbara,CA,California,25,https://italianrestaurantatlas.com/california/santa-barbara/,https://italianrestaurantatlas.com/stats/
+99,St Petersburg,FL,Florida,25,https://italianrestaurantatlas.com/florida/st-petersburg/,https://italianrestaurantatlas.com/stats/
+100,Lexington,KY,Kentucky,24,https://italianrestaurantatlas.com/kentucky/lexington/,https://italianrestaurantatlas.com/stats/
+101,Madison,WI,Wisconsin,24,https://italianrestaurantatlas.com/wisconsin/madison/,https://italianrestaurantatlas.com/stats/
+102,Baton Rouge,LA,Louisiana,23,https://italianrestaurantatlas.com/louisiana/baton-rouge/,https://italianrestaurantatlas.com/stats/
+103,Berkeley,CA,California,23,https://italianrestaurantatlas.com/california/berkeley/,https://italianrestaurantatlas.com/stats/
+104,Detroit,MI,Michigan,23,https://italianrestaurantatlas.com/michigan/detroit/,https://italianrestaurantatlas.com/stats/
+105,Fort Wayne,IN,Indiana,23,https://italianrestaurantatlas.com/indiana/fort-wayne/,https://italianrestaurantatlas.com/stats/
+106,Jersey City,NJ,New Jersey,23,https://italianrestaurantatlas.com/new-jersey/jersey-city/,https://italianrestaurantatlas.com/stats/
+107,Montclair,NJ,New Jersey,23,https://italianrestaurantatlas.com/new-jersey/montclair/,https://italianrestaurantatlas.com/stats/
+108,Tulsa,OK,Oklahoma,23,https://italianrestaurantatlas.com/oklahoma/tulsa/,https://italianrestaurantatlas.com/stats/
+109,Wilmington,NC,North Carolina,23,https://italianrestaurantatlas.com/north-carolina/wilmington/,https://italianrestaurantatlas.com/stats/
+110,Worcester,MA,Massachusetts,23,https://italianrestaurantatlas.com/massachusetts/worcester/,https://italianrestaurantatlas.com/stats/
+111,Albuquerque,NM,New Mexico,22,https://italianrestaurantatlas.com/new-mexico/albuquerque/,https://italianrestaurantatlas.com/stats/
+112,Asheville,NC,North Carolina,22,https://italianrestaurantatlas.com/north-carolina/asheville/,https://italianrestaurantatlas.com/stats/
+113,Boulder,CO,Colorado,22,https://italianrestaurantatlas.com/colorado/boulder/,https://italianrestaurantatlas.com/stats/
+114,Bradenton,FL,Florida,22,https://italianrestaurantatlas.com/florida/bradenton/,https://italianrestaurantatlas.com/stats/
+115,Des Moines,IA,Iowa,22,https://italianrestaurantatlas.com/iowa/des-moines/,https://italianrestaurantatlas.com/stats/
+116,Huntington,NY,New York,22,https://italianrestaurantatlas.com/new-york/huntington/,https://italianrestaurantatlas.com/stats/
+117,Irvine,CA,California,22,https://italianrestaurantatlas.com/california/irvine/,https://italianrestaurantatlas.com/stats/
+118,Napa,CA,California,22,https://italianrestaurantatlas.com/california/napa/,https://italianrestaurantatlas.com/stats/
+119,Trenton,NJ,New Jersey,22,https://italianrestaurantatlas.com/new-jersey/trenton/,https://italianrestaurantatlas.com/stats/
+120,West Hollywood,CA,California,22,https://italianrestaurantatlas.com/california/west-hollywood/,https://italianrestaurantatlas.com/stats/
+121,Atlantic City,NJ,New Jersey,21,https://italianrestaurantatlas.com/new-jersey/atlantic-city/,https://italianrestaurantatlas.com/stats/
+122,New Haven,CT,Connecticut,21,https://italianrestaurantatlas.com/connecticut/new-haven/,https://italianrestaurantatlas.com/stats/
+123,Palm Desert,CA,California,21,https://italianrestaurantatlas.com/california/palm-desert/,https://italianrestaurantatlas.com/stats/
+124,Reno,NV,Nevada,21,https://italianrestaurantatlas.com/nevada/reno/,https://italianrestaurantatlas.com/stats/
+125,Toms River,NJ,New Jersey,21,https://italianrestaurantatlas.com/new-jersey/toms-river/,https://italianrestaurantatlas.com/stats/
+126,Cambridge,MA,Massachusetts,20,https://italianrestaurantatlas.com/massachusetts/cambridge/,https://italianrestaurantatlas.com/stats/
+127,Fairfield,CT,Connecticut,20,https://italianrestaurantatlas.com/connecticut/fairfield/,https://italianrestaurantatlas.com/stats/
+128,Ocean City,MD,Maryland,20,https://italianrestaurantatlas.com/maryland/ocean-city/,https://italianrestaurantatlas.com/stats/
+129,Red Bank,NJ,New Jersey,20,https://italianrestaurantatlas.com/new-jersey/red-bank/,https://italianrestaurantatlas.com/stats/
+130,Stuart,FL,Florida,20,https://italianrestaurantatlas.com/florida/stuart/,https://italianrestaurantatlas.com/stats/
+131,West Chester,PA,Pennsylvania,20,https://italianrestaurantatlas.com/pennsylvania/west-chester/,https://italianrestaurantatlas.com/stats/
+132,Youngstown,OH,Ohio,20,https://italianrestaurantatlas.com/ohio/youngstown/,https://italianrestaurantatlas.com/stats/
+133,Akron,OH,Ohio,19,https://italianrestaurantatlas.com/ohio/akron/,https://italianrestaurantatlas.com/stats/
+134,Bakersfield,CA,California,19,https://italianrestaurantatlas.com/california/bakersfield/,https://italianrestaurantatlas.com/stats/
+135,Freehold,NJ,New Jersey,19,https://italianrestaurantatlas.com/new-jersey/freehold/,https://italianrestaurantatlas.com/stats/
+136,Glendale,CA,California,19,https://italianrestaurantatlas.com/california/glendale/,https://italianrestaurantatlas.com/stats/
+137,Henrico,VA,Virginia,19,https://italianrestaurantatlas.com/virginia/henrico/,https://italianrestaurantatlas.com/stats/
+138,Hoboken,NJ,New Jersey,19,https://italianrestaurantatlas.com/new-jersey/hoboken/,https://italianrestaurantatlas.com/stats/
+139,La Jolla,CA,California,19,https://italianrestaurantatlas.com/california/la-jolla/,https://italianrestaurantatlas.com/stats/
+140,Naperville,IL,Illinois,19,https://italianrestaurantatlas.com/illinois/naperville/,https://italianrestaurantatlas.com/stats/
+141,Newark,NJ,New Jersey,19,https://italianrestaurantatlas.com/new-jersey/newark/,https://italianrestaurantatlas.com/stats/
+142,Pompano Beach,FL,Florida,19,https://italianrestaurantatlas.com/florida/pompano-beach/,https://italianrestaurantatlas.com/stats/
+143,Roswell,GA,Georgia,19,https://italianrestaurantatlas.com/georgia/roswell/,https://italianrestaurantatlas.com/stats/
+144,Savannah,GA,Georgia,19,https://italianrestaurantatlas.com/georgia/savannah/,https://italianrestaurantatlas.com/stats/
+145,Tempe,AZ,Arizona,19,https://italianrestaurantatlas.com/arizona/tempe/,https://italianrestaurantatlas.com/stats/
+146,Birmingham,AL,Alabama,18,https://italianrestaurantatlas.com/alabama/birmingham/,https://italianrestaurantatlas.com/stats/
+147,Chesterfield,MO,Missouri,18,https://italianrestaurantatlas.com/missouri/chesterfield/,https://italianrestaurantatlas.com/stats/
+148,Coral Springs,FL,Florida,18,https://italianrestaurantatlas.com/florida/coral-springs/,https://italianrestaurantatlas.com/stats/
+149,Doral,FL,Florida,18,https://italianrestaurantatlas.com/florida/doral/,https://italianrestaurantatlas.com/stats/
+150,Frederick,MD,Maryland,18,https://italianrestaurantatlas.com/maryland/frederick/,https://italianrestaurantatlas.com/stats/
+151,Frisco,TX,Texas,18,https://italianrestaurantatlas.com/texas/frisco/,https://italianrestaurantatlas.com/stats/
+152,Lancaster,PA,Pennsylvania,18,https://italianrestaurantatlas.com/pennsylvania/lancaster/,https://italianrestaurantatlas.com/stats/
+153,Portland,ME,Maine,18,https://italianrestaurantatlas.com/maine/portland/,https://italianrestaurantatlas.com/stats/
+154,Torrance,CA,California,18,https://italianrestaurantatlas.com/california/torrance/,https://italianrestaurantatlas.com/stats/
+155,Astoria,NY,New York,17,https://italianrestaurantatlas.com/new-york/astoria/,https://italianrestaurantatlas.com/stats/
+156,Cherry Hill,NJ,New Jersey,17,https://italianrestaurantatlas.com/new-jersey/cherry-hill/,https://italianrestaurantatlas.com/stats/
+157,Costa Mesa,CA,California,17,https://italianrestaurantatlas.com/california/costa-mesa/,https://italianrestaurantatlas.com/stats/
+158,Fort Collins,CO,Colorado,17,https://italianrestaurantatlas.com/colorado/fort-collins/,https://italianrestaurantatlas.com/stats/
+159,Hilton Head Island,SC,South Carolina,17,https://italianrestaurantatlas.com/south-carolina/hilton-head-island/,https://italianrestaurantatlas.com/stats/
+160,Orange,CA,California,17,https://italianrestaurantatlas.com/california/orange/,https://italianrestaurantatlas.com/stats/
+161,Palo Alto,CA,California,17,https://italianrestaurantatlas.com/california/palo-alto/,https://italianrestaurantatlas.com/stats/
+162,Schenectady,NY,New York,17,https://italianrestaurantatlas.com/new-york/schenectady/,https://italianrestaurantatlas.com/stats/
+163,Scranton,PA,Pennsylvania,17,https://italianrestaurantatlas.com/pennsylvania/scranton/,https://italianrestaurantatlas.com/stats/
+164,Shelton,CT,Connecticut,17,https://italianrestaurantatlas.com/connecticut/shelton/,https://italianrestaurantatlas.com/stats/
+165,Spring,TX,Texas,17,https://italianrestaurantatlas.com/texas/spring/,https://italianrestaurantatlas.com/stats/
+166,Utica,NY,New York,17,https://italianrestaurantatlas.com/new-york/utica/,https://italianrestaurantatlas.com/stats/
+167,Vero Beach,FL,Florida,17,https://italianrestaurantatlas.com/florida/vero-beach/,https://italianrestaurantatlas.com/stats/
+168,White Plains,NY,New York,17,https://italianrestaurantatlas.com/new-york/white-plains/,https://italianrestaurantatlas.com/stats/
+169,Wichita,KS,Kansas,17,https://italianrestaurantatlas.com/kansas/wichita/,https://italianrestaurantatlas.com/stats/
+170,Bloomington,IL,Illinois,16,https://italianrestaurantatlas.com/illinois/bloomington/,https://italianrestaurantatlas.com/stats/
+171,Boynton Beach,FL,Florida,16,https://italianrestaurantatlas.com/florida/boynton-beach/,https://italianrestaurantatlas.com/stats/
+172,Chattanooga,TN,Tennessee,16,https://italianrestaurantatlas.com/tennessee/chattanooga/,https://italianrestaurantatlas.com/stats/
+173,Columbus,GA,Georgia,16,https://italianrestaurantatlas.com/georgia/columbus/,https://italianrestaurantatlas.com/stats/
+174,Corpus Christi,TX,Texas,16,https://italianrestaurantatlas.com/texas/corpus-christi/,https://italianrestaurantatlas.com/stats/
+175,Culver City,CA,California,16,https://italianrestaurantatlas.com/california/culver-city/,https://italianrestaurantatlas.com/stats/
+176,Glendale,AZ,Arizona,16,https://italianrestaurantatlas.com/arizona/glendale/,https://italianrestaurantatlas.com/stats/
+177,Greensboro,NC,North Carolina,16,https://italianrestaurantatlas.com/north-carolina/greensboro/,https://italianrestaurantatlas.com/stats/
+178,Hartford,CT,Connecticut,16,https://italianrestaurantatlas.com/connecticut/hartford/,https://italianrestaurantatlas.com/stats/
+179,Lincoln,NE,Nebraska,16,https://italianrestaurantatlas.com/nebraska/lincoln/,https://italianrestaurantatlas.com/stats/
+180,Little Rock,AR,Arkansas,16,https://italianrestaurantatlas.com/arkansas/little-rock/,https://italianrestaurantatlas.com/stats/
+181,Mamaroneck,NY,New York,16,https://italianrestaurantatlas.com/new-york/mamaroneck/,https://italianrestaurantatlas.com/stats/
+182,Marietta,GA,Georgia,16,https://italianrestaurantatlas.com/georgia/marietta/,https://italianrestaurantatlas.com/stats/
+183,Metairie,LA,Louisiana,16,https://italianrestaurantatlas.com/louisiana/metairie/,https://italianrestaurantatlas.com/stats/
+184,Modesto,CA,California,16,https://italianrestaurantatlas.com/california/modesto/,https://italianrestaurantatlas.com/stats/
+185,Ocala,FL,Florida,16,https://italianrestaurantatlas.com/florida/ocala/,https://italianrestaurantatlas.com/stats/
+186,St Augustine,FL,Florida,16,https://italianrestaurantatlas.com/florida/st-augustine/,https://italianrestaurantatlas.com/stats/
+187,Tallahassee,FL,Florida,16,https://italianrestaurantatlas.com/florida/tallahassee/,https://italianrestaurantatlas.com/stats/
+188,Venice,FL,Florida,16,https://italianrestaurantatlas.com/florida/venice/,https://italianrestaurantatlas.com/stats/
+189,Walnut Creek,CA,California,16,https://italianrestaurantatlas.com/california/walnut-creek/,https://italianrestaurantatlas.com/stats/
+190,Winter Park,FL,Florida,16,https://italianrestaurantatlas.com/florida/winter-park/,https://italianrestaurantatlas.com/stats/
+191,Alpharetta,GA,Georgia,15,https://italianrestaurantatlas.com/georgia/alpharetta/,https://italianrestaurantatlas.com/stats/
+192,Annapolis,MD,Maryland,15,https://italianrestaurantatlas.com/maryland/annapolis/,https://italianrestaurantatlas.com/stats/
+193,Arlington,TX,Texas,15,https://italianrestaurantatlas.com/texas/arlington/,https://italianrestaurantatlas.com/stats/
+194,Aventura,FL,Florida,15,https://italianrestaurantatlas.com/florida/aventura/,https://italianrestaurantatlas.com/stats/
+195,Chandler,AZ,Arizona,15,https://italianrestaurantatlas.com/arizona/chandler/,https://italianrestaurantatlas.com/stats/
+196,Dayton,OH,Ohio,15,https://italianrestaurantatlas.com/ohio/dayton/,https://italianrestaurantatlas.com/stats/
+197,Deerfield Beach,FL,Florida,15,https://italianrestaurantatlas.com/florida/deerfield-beach/,https://italianrestaurantatlas.com/stats/
+198,Harrisburg,PA,Pennsylvania,15,https://italianrestaurantatlas.com/pennsylvania/harrisburg/,https://italianrestaurantatlas.com/stats/
+199,Jupiter,FL,Florida,15,https://italianrestaurantatlas.com/florida/jupiter/,https://italianrestaurantatlas.com/stats/
+200,Knoxville,TN,Tennessee,15,https://italianrestaurantatlas.com/tennessee/knoxville/,https://italianrestaurantatlas.com/stats/
+201,Littleton,CO,Colorado,15,https://italianrestaurantatlas.com/colorado/littleton/,https://italianrestaurantatlas.com/stats/
+202,Marlton,NJ,New Jersey,15,https://italianrestaurantatlas.com/new-jersey/marlton/,https://italianrestaurantatlas.com/stats/
+203,Newport News,VA,Virginia,15,https://italianrestaurantatlas.com/virginia/newport-news/,https://italianrestaurantatlas.com/stats/
+204,Norfolk,VA,Virginia,15,https://italianrestaurantatlas.com/virginia/norfolk/,https://italianrestaurantatlas.com/stats/
+205,Overland Park,KS,Kansas,15,https://italianrestaurantatlas.com/kansas/overland-park/,https://italianrestaurantatlas.com/stats/
+206,Palm Beach,FL,Florida,15,https://italianrestaurantatlas.com/florida/palm-beach/,https://italianrestaurantatlas.com/stats/
+207,Palm Springs,CA,California,15,https://italianrestaurantatlas.com/california/palm-springs/,https://italianrestaurantatlas.com/stats/
+208,Pembroke Pines,FL,Florida,15,https://italianrestaurantatlas.com/florida/pembroke-pines/,https://italianrestaurantatlas.com/stats/
+209,Port St Lucie,FL,Florida,15,https://italianrestaurantatlas.com/florida/port-st-lucie/,https://italianrestaurantatlas.com/stats/
+210,Roseville,CA,California,15,https://italianrestaurantatlas.com/california/roseville/,https://italianrestaurantatlas.com/stats/
+211,Santa Rosa,CA,California,15,https://italianrestaurantatlas.com/california/santa-rosa/,https://italianrestaurantatlas.com/stats/
+212,Smithtown,NY,New York,15,https://italianrestaurantatlas.com/new-york/smithtown/,https://italianrestaurantatlas.com/stats/
+213,Toledo,OH,Ohio,15,https://italianrestaurantatlas.com/ohio/toledo/,https://italianrestaurantatlas.com/stats/
+214,Troy,MI,Michigan,15,https://italianrestaurantatlas.com/michigan/troy/,https://italianrestaurantatlas.com/stats/
+215,Westbury,NY,New York,15,https://italianrestaurantatlas.com/new-york/westbury/,https://italianrestaurantatlas.com/stats/
+216,Westport,CT,Connecticut,15,https://italianrestaurantatlas.com/connecticut/westport/,https://italianrestaurantatlas.com/stats/
+217,Winston-Salem,NC,North Carolina,15,https://italianrestaurantatlas.com/north-carolina/winston-salem/,https://italianrestaurantatlas.com/stats/
+218,Allentown,PA,Pennsylvania,14,https://italianrestaurantatlas.com/pennsylvania/allentown/,https://italianrestaurantatlas.com/stats/
+219,Bellingham,WA,Washington,14,https://italianrestaurantatlas.com/washington/bellingham/,https://italianrestaurantatlas.com/stats/
+220,Branford,CT,Connecticut,14,https://italianrestaurantatlas.com/connecticut/branford/,https://italianrestaurantatlas.com/stats/
+221,Canton,OH,Ohio,14,https://italianrestaurantatlas.com/ohio/canton/,https://italianrestaurantatlas.com/stats/
+222,Cape Coral,FL,Florida,14,https://italianrestaurantatlas.com/florida/cape-coral/,https://italianrestaurantatlas.com/stats/
+223,Danbury,CT,Connecticut,14,https://italianrestaurantatlas.com/connecticut/danbury/,https://italianrestaurantatlas.com/stats/
+224,Daytona Beach,FL,Florida,14,https://italianrestaurantatlas.com/florida/daytona-beach/,https://italianrestaurantatlas.com/stats/
+225,Erie,PA,Pennsylvania,14,https://italianrestaurantatlas.com/pennsylvania/erie/,https://italianrestaurantatlas.com/stats/
+226,Eugene,OR,Oregon,14,https://italianrestaurantatlas.com/oregon/eugene/,https://italianrestaurantatlas.com/stats/
+227,Fairfax,VA,Virginia,14,https://italianrestaurantatlas.com/virginia/fairfax/,https://italianrestaurantatlas.com/stats/
+228,Lakewood,CO,Colorado,14,https://italianrestaurantatlas.com/colorado/lakewood/,https://italianrestaurantatlas.com/stats/
+229,Melbourne,FL,Florida,14,https://italianrestaurantatlas.com/florida/melbourne/,https://italianrestaurantatlas.com/stats/
+230,Norwalk,CT,Connecticut,14,https://italianrestaurantatlas.com/connecticut/norwalk/,https://italianrestaurantatlas.com/stats/
+231,Reading,PA,Pennsylvania,14,https://italianrestaurantatlas.com/pennsylvania/reading/,https://italianrestaurantatlas.com/stats/
+232,Ridgewood,NJ,New Jersey,14,https://italianrestaurantatlas.com/new-jersey/ridgewood/,https://italianrestaurantatlas.com/stats/
+233,San Mateo,CA,California,14,https://italianrestaurantatlas.com/california/san-mateo/,https://italianrestaurantatlas.com/stats/
+234,Santa Fe,NM,New Mexico,14,https://italianrestaurantatlas.com/new-mexico/santa-fe/,https://italianrestaurantatlas.com/stats/
+235,Somerville,MA,Massachusetts,14,https://italianrestaurantatlas.com/massachusetts/somerville/,https://italianrestaurantatlas.com/stats/
+236,Spokane,WA,Washington,14,https://italianrestaurantatlas.com/washington/spokane/,https://italianrestaurantatlas.com/stats/
+237,St Paul,MN,Minnesota,14,https://italianrestaurantatlas.com/minnesota/st-paul/,https://italianrestaurantatlas.com/stats/
+238,Tacoma,WA,Washington,14,https://italianrestaurantatlas.com/washington/tacoma/,https://italianrestaurantatlas.com/stats/
+239,Temecula,CA,California,14,https://italianrestaurantatlas.com/california/temecula/,https://italianrestaurantatlas.com/stats/
+240,Wildwood,NJ,New Jersey,14,https://italianrestaurantatlas.com/new-jersey/wildwood/,https://italianrestaurantatlas.com/stats/
+241,Williamsburg,VA,Virginia,14,https://italianrestaurantatlas.com/virginia/williamsburg/,https://italianrestaurantatlas.com/stats/
+242,Augusta,GA,Georgia,13,https://italianrestaurantatlas.com/georgia/augusta/,https://italianrestaurantatlas.com/stats/
+243,Bellevue,WA,Washington,13,https://italianrestaurantatlas.com/washington/bellevue/,https://italianrestaurantatlas.com/stats/
+244,Carmel,IN,Indiana,13,https://italianrestaurantatlas.com/indiana/carmel/,https://italianrestaurantatlas.com/stats/
+245,Chico,CA,California,13,https://italianrestaurantatlas.com/california/chico/,https://italianrestaurantatlas.com/stats/
+246,Cypress,TX,Texas,13,https://italianrestaurantatlas.com/texas/cypress/,https://italianrestaurantatlas.com/stats/
+247,Fayetteville,AR,Arkansas,13,https://italianrestaurantatlas.com/arkansas/fayetteville/,https://italianrestaurantatlas.com/stats/
+248,Gainesville,FL,Florida,13,https://italianrestaurantatlas.com/florida/gainesville/,https://italianrestaurantatlas.com/stats/
+249,Greenwich,CT,Connecticut,13,https://italianrestaurantatlas.com/connecticut/greenwich/,https://italianrestaurantatlas.com/stats/
+250,Herndon,VA,Virginia,13,https://italianrestaurantatlas.com/virginia/herndon/,https://italianrestaurantatlas.com/stats/

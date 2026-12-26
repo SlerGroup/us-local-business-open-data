@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1279,39431263,3.24,73.4,3.7,https://appliancestoreatlas.com/stats/
+TX,Texas,1087,31290831,3.47,66.1,3.2,https://appliancestoreatlas.com/stats/
+FL,Florida,1038,23372215,4.44,72.8,5.0,https://appliancestoreatlas.com/stats/
+NY,New York,592,19867248,2.98,71.5,2.9,https://appliancestoreatlas.com/stats/
+PA,Pennsylvania,491,13078751,3.75,69.7,5.3,https://appliancestoreatlas.com/stats/
+IL,Illinois,460,12710158,3.62,68.9,3.0,https://appliancestoreatlas.com/stats/
+GA,Georgia,437,11180878,3.91,71.6,3.9,https://appliancestoreatlas.com/stats/
+NC,North Carolina,418,11046024,3.78,75.4,4.3,https://appliancestoreatlas.com/stats/
+OH,Ohio,418,11883304,3.52,69.6,3.1,https://appliancestoreatlas.com/stats/
+MI,Michigan,349,10140459,3.44,73.6,4.3,https://appliancestoreatlas.com/stats/
+NJ,New Jersey,296,9500851,3.12,73.3,1.0,https://appliancestoreatlas.com/stats/
+VA,Virginia,294,8811195,3.34,76.5,2.4,https://appliancestoreatlas.com/stats/
+MO,Missouri,280,6245466,4.48,67.9,0.7,https://appliancestoreatlas.com/stats/
+WI,Wisconsin,279,5960975,4.68,70.6,1.4,https://appliancestoreatlas.com/stats/
+IN,Indiana,269,6924275,3.88,64.7,3.7,https://appliancestoreatlas.com/stats/
+TN,Tennessee,267,7227750,3.69,71.2,1.9,https://appliancestoreatlas.com/stats/
+WA,Washington,266,7958180,3.34,76.3,5.3,https://appliancestoreatlas.com/stats/
+CO,Colorado,264,5957493,4.43,79.9,2.7,https://appliancestoreatlas.com/stats/
+MA,Massachusetts,262,7136171,3.67,75.2,3.4,https://appliancestoreatlas.com/stats/
+MN,Minnesota,255,5793151,4.4,72.9,2.4,https://appliancestoreatlas.com/stats/
+AZ,Arizona,249,7582384,3.28,66.3,2.8,https://appliancestoreatlas.com/stats/
+AL,Alabama,224,5157699,4.34,71.9,2.7,https://appliancestoreatlas.com/stats/
+MD,Maryland,221,6263220,3.53,70.1,2.7,https://appliancestoreatlas.com/stats/
+SC,South Carolina,198,5478831,3.61,79.3,5.1,https://appliancestoreatlas.com/stats/
+IA,Iowa,194,3241488,5.98,76.3,7.2,https://appliancestoreatlas.com/stats/
+OR,Oregon,190,4272371,4.45,72.6,4.7,https://appliancestoreatlas.com/stats/
+KY,Kentucky,172,4588372,3.75,70.3,2.3,https://appliancestoreatlas.com/stats/
+LA,Louisiana,169,4597740,3.68,74.6,3.0,https://appliancestoreatlas.com/stats/
+CT,Connecticut,161,3675069,4.38,72.7,6.8,https://appliancestoreatlas.com/stats/
+OK,Oklahoma,159,4095393,3.88,67.9,7.5,https://appliancestoreatlas.com/stats/
+UT,Utah,150,3503613,4.28,76.0,5.3,https://appliancestoreatlas.com/stats/
+KS,Kansas,139,2970606,4.68,61.2,2.2,https://appliancestoreatlas.com/stats/
+MS,Mississippi,132,2943045,4.49,70.5,4.5,https://appliancestoreatlas.com/stats/
+AR,Arkansas,118,3088354,3.82,65.3,0.0,https://appliancestoreatlas.com/stats/
+NV,Nevada,96,3267467,2.94,70.8,6.2,https://appliancestoreatlas.com/stats/
+ID,Idaho,77,2001619,3.85,77.9,0.0,https://appliancestoreatlas.com/stats/
+NE,Nebraska,73,2005465,3.64,68.5,1.4,https://appliancestoreatlas.com/stats/
+MT,Montana,71,1137233,6.24,59.2,5.6,https://appliancestoreatlas.com/stats/
+NH,New Hampshire,70,1409032,4.97,72.9,2.9,https://appliancestoreatlas.com/stats/
+NM,New Mexico,70,2130256,3.29,68.6,0.0,https://appliancestoreatlas.com/stats/
+ME,Maine,69,1405012,4.91,72.5,1.4,https://appliancestoreatlas.com/stats/
+HI,Hawaii,53,1446146,3.66,75.5,7.5,https://appliancestoreatlas.com/stats/
+WV,West Virginia,51,1769979,2.88,62.7,0.0,https://appliancestoreatlas.com/stats/
+DE,Delaware,44,1051917,4.18,72.7,2.3,https://appliancestoreatlas.com/stats/
+SD,South Dakota,44,924669,4.76,75.0,4.5,https://appliancestoreatlas.com/stats/
+ND,North Dakota,43,796568,5.4,76.7,2.3,https://appliancestoreatlas.com/stats/
+RI,Rhode Island,38,1112308,3.42,65.8,0.0,https://appliancestoreatlas.com/stats/
+VT,Vermont,30,648493,4.63,73.3,3.3,https://appliancestoreatlas.com/stats/
+AK,Alaska,29,740133,3.92,82.8,3.4,https://appliancestoreatlas.com/stats/
+WY,Wyoming,28,587618,4.77,78.6,7.1,https://appliancestoreatlas.com/stats/
+DC,District of Columbia,7,702250,1.0,71.4,0.0,https://appliancestoreatlas.com/stats/

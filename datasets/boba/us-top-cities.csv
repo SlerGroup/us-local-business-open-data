@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,193,https://bobaatlas.com/new-york/new-york/,https://bobaatlas.com/stats/
+2,Houston,TX,Texas,147,https://bobaatlas.com/texas/houston/,https://bobaatlas.com/stats/
+3,Los Angeles,CA,California,122,https://bobaatlas.com/california/los-angeles/,https://bobaatlas.com/stats/
+4,San Jose,CA,California,116,https://bobaatlas.com/california/san-jose/,https://bobaatlas.com/stats/
+5,San Francisco,CA,California,107,https://bobaatlas.com/california/san-francisco/,https://bobaatlas.com/stats/
+6,Las Vegas,NV,Nevada,93,https://bobaatlas.com/nevada/las-vegas/,https://bobaatlas.com/stats/
+7,San Diego,CA,California,72,https://bobaatlas.com/california/san-diego/,https://bobaatlas.com/stats/
+8,Seattle,WA,Washington,62,https://bobaatlas.com/washington/seattle/,https://bobaatlas.com/stats/
+9,Brooklyn,NY,New York,57,https://bobaatlas.com/new-york/brooklyn/,https://bobaatlas.com/stats/
+10,Chicago,IL,Illinois,56,https://bobaatlas.com/illinois/chicago/,https://bobaatlas.com/stats/
+11,Honolulu,HI,Hawaii,51,https://bobaatlas.com/hawaii/honolulu/,https://bobaatlas.com/stats/
+12,Portland,OR,Oregon,50,https://bobaatlas.com/oregon/portland/,https://bobaatlas.com/stats/
+13,Philadelphia,PA,Pennsylvania,45,https://bobaatlas.com/pennsylvania/philadelphia/,https://bobaatlas.com/stats/
+14,Sacramento,CA,California,42,https://bobaatlas.com/california/sacramento/,https://bobaatlas.com/stats/
+15,San Antonio,TX,Texas,42,https://bobaatlas.com/texas/san-antonio/,https://bobaatlas.com/stats/
+16,Boston,MA,Massachusetts,39,https://bobaatlas.com/massachusetts/boston/,https://bobaatlas.com/stats/
+17,Austin,TX,Texas,37,https://bobaatlas.com/texas/austin/,https://bobaatlas.com/stats/
+18,Garden Grove,CA,California,35,https://bobaatlas.com/california/garden-grove/,https://bobaatlas.com/stats/
+19,Orlando,FL,Florida,33,https://bobaatlas.com/florida/orlando/,https://bobaatlas.com/stats/
+20,Irvine,CA,California,32,https://bobaatlas.com/california/irvine/,https://bobaatlas.com/stats/
+21,Katy,TX,Texas,30,https://bobaatlas.com/texas/katy/,https://bobaatlas.com/stats/
+22,Plano,TX,Texas,29,https://bobaatlas.com/texas/plano/,https://bobaatlas.com/stats/
+23,Cupertino,CA,California,27,https://bobaatlas.com/california/cupertino/,https://bobaatlas.com/stats/
+24,Denver,CO,Colorado,27,https://bobaatlas.com/colorado/denver/,https://bobaatlas.com/stats/
+25,Albuquerque,NM,New Mexico,26,https://bobaatlas.com/new-mexico/albuquerque/,https://bobaatlas.com/stats/
+26,Flushing,NY,New York,26,https://bobaatlas.com/new-york/flushing/,https://bobaatlas.com/stats/
+27,Fresno,CA,California,26,https://bobaatlas.com/california/fresno/,https://bobaatlas.com/stats/
+28,Fremont,CA,California,25,https://bobaatlas.com/california/fremont/,https://bobaatlas.com/stats/
+29,Arcadia,CA,California,24,https://bobaatlas.com/california/arcadia/,https://bobaatlas.com/stats/
+30,San Gabriel,CA,California,24,https://bobaatlas.com/california/san-gabriel/,https://bobaatlas.com/stats/
+31,Duluth,GA,Georgia,23,https://bobaatlas.com/georgia/duluth/,https://bobaatlas.com/stats/
+32,Milpitas,CA,California,23,https://bobaatlas.com/california/milpitas/,https://bobaatlas.com/stats/
+33,Riverside,CA,California,23,https://bobaatlas.com/california/riverside/,https://bobaatlas.com/stats/
+34,Tampa,FL,Florida,22,https://bobaatlas.com/florida/tampa/,https://bobaatlas.com/stats/
+35,Dallas,TX,Texas,21,https://bobaatlas.com/texas/dallas/,https://bobaatlas.com/stats/
+36,Arlington,TX,Texas,20,https://bobaatlas.com/texas/arlington/,https://bobaatlas.com/stats/
+37,Fort Worth,TX,Texas,20,https://bobaatlas.com/texas/fort-worth/,https://bobaatlas.com/stats/
+38,Fullerton,CA,California,20,https://bobaatlas.com/california/fullerton/,https://bobaatlas.com/stats/
+39,Pasadena,CA,California,20,https://bobaatlas.com/california/pasadena/,https://bobaatlas.com/stats/
+40,Phoenix,AZ,Arizona,20,https://bobaatlas.com/arizona/phoenix/,https://bobaatlas.com/stats/
+41,Rowland Heights,CA,California,20,https://bobaatlas.com/california/rowland-heights/,https://bobaatlas.com/stats/
+42,Santa Clara,CA,California,20,https://bobaatlas.com/california/santa-clara/,https://bobaatlas.com/stats/
+43,Sugar Land,TX,Texas,20,https://bobaatlas.com/texas/sugar-land/,https://bobaatlas.com/stats/
+44,Tucson,AZ,Arizona,20,https://bobaatlas.com/arizona/tucson/,https://bobaatlas.com/stats/
+45,Chandler,AZ,Arizona,19,https://bobaatlas.com/arizona/chandler/,https://bobaatlas.com/stats/
+46,El Paso,TX,Texas,19,https://bobaatlas.com/texas/el-paso/,https://bobaatlas.com/stats/
+47,Nashville,TN,Tennessee,19,https://bobaatlas.com/tennessee/nashville/,https://bobaatlas.com/stats/
+48,Tempe,AZ,Arizona,19,https://bobaatlas.com/arizona/tempe/,https://bobaatlas.com/stats/
+49,Charlotte,NC,North Carolina,18,https://bobaatlas.com/north-carolina/charlotte/,https://bobaatlas.com/stats/
+50,Oakland,CA,California,18,https://bobaatlas.com/california/oakland/,https://bobaatlas.com/stats/
+51,Rockville,MD,Maryland,18,https://bobaatlas.com/maryland/rockville/,https://bobaatlas.com/stats/
+52,Temecula,CA,California,18,https://bobaatlas.com/california/temecula/,https://bobaatlas.com/stats/
+53,Westminster,CA,California,18,https://bobaatlas.com/california/westminster/,https://bobaatlas.com/stats/
+54,Columbus,OH,Ohio,17,https://bobaatlas.com/ohio/columbus/,https://bobaatlas.com/stats/
+55,Cypress,TX,Texas,17,https://bobaatlas.com/texas/cypress/,https://bobaatlas.com/stats/
+56,Mountain View,CA,California,17,https://bobaatlas.com/california/mountain-view/,https://bobaatlas.com/stats/
+57,Beaverton,OR,Oregon,16,https://bobaatlas.com/oregon/beaverton/,https://bobaatlas.com/stats/
+58,Berkeley,CA,California,16,https://bobaatlas.com/california/berkeley/,https://bobaatlas.com/stats/
+59,Oklahoma City,OK,Oklahoma,16,https://bobaatlas.com/oklahoma/oklahoma-city/,https://bobaatlas.com/stats/
+60,Alhambra,CA,California,15,https://bobaatlas.com/california/alhambra/,https://bobaatlas.com/stats/
+61,Anaheim,CA,California,15,https://bobaatlas.com/california/anaheim/,https://bobaatlas.com/stats/
+62,Carrollton,TX,Texas,15,https://bobaatlas.com/texas/carrollton/,https://bobaatlas.com/stats/
+63,Elk Grove,CA,California,15,https://bobaatlas.com/california/elk-grove/,https://bobaatlas.com/stats/
+64,Miami,FL,Florida,15,https://bobaatlas.com/florida/miami/,https://bobaatlas.com/stats/
+65,Newark,CA,California,15,https://bobaatlas.com/california/newark/,https://bobaatlas.com/stats/
+66,Rancho Cucamonga,CA,California,15,https://bobaatlas.com/california/rancho-cucamonga/,https://bobaatlas.com/stats/
+67,Richardson,TX,Texas,15,https://bobaatlas.com/texas/richardson/,https://bobaatlas.com/stats/
+68,Sunnyvale,CA,California,15,https://bobaatlas.com/california/sunnyvale/,https://bobaatlas.com/stats/
+69,Torrance,CA,California,15,https://bobaatlas.com/california/torrance/,https://bobaatlas.com/stats/
+70,Washington,DC,District of Columbia,15,https://bobaatlas.com/district-of-columbia/washington/,https://bobaatlas.com/stats/
+71,Frisco,TX,Texas,14,https://bobaatlas.com/texas/frisco/,https://bobaatlas.com/stats/
+72,Mesa,AZ,Arizona,14,https://bobaatlas.com/arizona/mesa/,https://bobaatlas.com/stats/
+73,Monterey Park,CA,California,14,https://bobaatlas.com/california/monterey-park/,https://bobaatlas.com/stats/
+74,Pearland,TX,Texas,14,https://bobaatlas.com/texas/pearland/,https://bobaatlas.com/stats/
+75,Santa Ana,CA,California,14,https://bobaatlas.com/california/santa-ana/,https://bobaatlas.com/stats/
+76,Spring,TX,Texas,14,https://bobaatlas.com/texas/spring/,https://bobaatlas.com/stats/
+77,Vancouver,WA,Washington,14,https://bobaatlas.com/washington/vancouver/,https://bobaatlas.com/stats/
+78,Atlanta,GA,Georgia,13,https://bobaatlas.com/georgia/atlanta/,https://bobaatlas.com/stats/
+79,Bakersfield,CA,California,13,https://bobaatlas.com/california/bakersfield/,https://bobaatlas.com/stats/
+80,Bellevue,WA,Washington,13,https://bobaatlas.com/washington/bellevue/,https://bobaatlas.com/stats/
+81,Chula Vista,CA,California,13,https://bobaatlas.com/california/chula-vista/,https://bobaatlas.com/stats/
+82,Edison,NJ,New Jersey,13,https://bobaatlas.com/new-jersey/edison/,https://bobaatlas.com/stats/
+83,Fairfax,VA,Virginia,13,https://bobaatlas.com/virginia/fairfax/,https://bobaatlas.com/stats/
+84,Fayetteville,NC,North Carolina,13,https://bobaatlas.com/north-carolina/fayetteville/,https://bobaatlas.com/stats/
+85,Grand Rapids,MI,Michigan,13,https://bobaatlas.com/michigan/grand-rapids/,https://bobaatlas.com/stats/
+86,Henderson,NV,Nevada,13,https://bobaatlas.com/nevada/henderson/,https://bobaatlas.com/stats/
+87,Long Beach,CA,California,13,https://bobaatlas.com/california/long-beach/,https://bobaatlas.com/stats/
+88,Roseville,CA,California,13,https://bobaatlas.com/california/roseville/,https://bobaatlas.com/stats/
+89,San Mateo,CA,California,13,https://bobaatlas.com/california/san-mateo/,https://bobaatlas.com/stats/
+90,Stockton,CA,California,13,https://bobaatlas.com/california/stockton/,https://bobaatlas.com/stats/
+91,Tacoma,WA,Washington,13,https://bobaatlas.com/washington/tacoma/,https://bobaatlas.com/stats/
+92,Costa Mesa,CA,California,12,https://bobaatlas.com/california/costa-mesa/,https://bobaatlas.com/stats/
+93,Dublin,CA,California,12,https://bobaatlas.com/california/dublin/,https://bobaatlas.com/stats/
+94,Jacksonville,FL,Florida,12,https://bobaatlas.com/florida/jacksonville/,https://bobaatlas.com/stats/
+95,McAllen,TX,Texas,12,https://bobaatlas.com/texas/mcallen/,https://bobaatlas.com/stats/
+96,Minneapolis,MN,Minnesota,12,https://bobaatlas.com/minnesota/minneapolis/,https://bobaatlas.com/stats/
+97,Palo Alto,CA,California,12,https://bobaatlas.com/california/palo-alto/,https://bobaatlas.com/stats/
+98,Salt Lake City,UT,Utah,12,https://bobaatlas.com/utah/salt-lake-city/,https://bobaatlas.com/stats/
+99,San Leandro,CA,California,12,https://bobaatlas.com/california/san-leandro/,https://bobaatlas.com/stats/
+100,Wichita,KS,Kansas,12,https://bobaatlas.com/kansas/wichita/,https://bobaatlas.com/stats/
+101,Artesia,CA,California,11,https://bobaatlas.com/california/artesia/,https://bobaatlas.com/stats/
+102,Baton Rouge,LA,Louisiana,11,https://bobaatlas.com/louisiana/baton-rouge/,https://bobaatlas.com/stats/
+103,Boca Raton,FL,Florida,11,https://bobaatlas.com/florida/boca-raton/,https://bobaatlas.com/stats/
+104,Doraville,GA,Georgia,11,https://bobaatlas.com/georgia/doraville/,https://bobaatlas.com/stats/
+105,Fountain Valley,CA,California,11,https://bobaatlas.com/california/fountain-valley/,https://bobaatlas.com/stats/
+106,Garland,TX,Texas,11,https://bobaatlas.com/texas/garland/,https://bobaatlas.com/stats/
+107,Indianapolis,IN,Indiana,11,https://bobaatlas.com/indiana/indianapolis/,https://bobaatlas.com/stats/
+108,Jersey City,NJ,New Jersey,11,https://bobaatlas.com/new-jersey/jersey-city/,https://bobaatlas.com/stats/
+109,Kirkland,WA,Washington,11,https://bobaatlas.com/washington/kirkland/,https://bobaatlas.com/stats/
+110,Santa Clarita,CA,California,11,https://bobaatlas.com/california/santa-clarita/,https://bobaatlas.com/stats/
+111,West Covina,CA,California,11,https://bobaatlas.com/california/west-covina/,https://bobaatlas.com/stats/
+112,Aiea,HI,Hawaii,10,https://bobaatlas.com/hawaii/aiea/,https://bobaatlas.com/stats/
+113,Alameda,CA,California,10,https://bobaatlas.com/california/alameda/,https://bobaatlas.com/stats/
+114,Ann Arbor,MI,Michigan,10,https://bobaatlas.com/michigan/ann-arbor/,https://bobaatlas.com/stats/
+115,Cerritos,CA,California,10,https://bobaatlas.com/california/cerritos/,https://bobaatlas.com/stats/
+116,Cincinnati,OH,Ohio,10,https://bobaatlas.com/ohio/cincinnati/,https://bobaatlas.com/stats/
+117,Corona,CA,California,10,https://bobaatlas.com/california/corona/,https://bobaatlas.com/stats/
+118,Davis,CA,California,10,https://bobaatlas.com/california/davis/,https://bobaatlas.com/stats/
+119,Elmhurst,NY,New York,10,https://bobaatlas.com/new-york/elmhurst/,https://bobaatlas.com/stats/
+120,Eugene,OR,Oregon,10,https://bobaatlas.com/oregon/eugene/,https://bobaatlas.com/stats/
+121,Federal Way,WA,Washington,10,https://bobaatlas.com/washington/federal-way/,https://bobaatlas.com/stats/
+122,Gardena,CA,California,10,https://bobaatlas.com/california/gardena/,https://bobaatlas.com/stats/
+123,Glendale,CA,California,10,https://bobaatlas.com/california/glendale/,https://bobaatlas.com/stats/
+124,Hayward,CA,California,10,https://bobaatlas.com/california/hayward/,https://bobaatlas.com/stats/
+125,Kent,WA,Washington,10,https://bobaatlas.com/washington/kent/,https://bobaatlas.com/stats/
+126,Lynnwood,WA,Washington,10,https://bobaatlas.com/washington/lynnwood/,https://bobaatlas.com/stats/
+127,Modesto,CA,California,10,https://bobaatlas.com/california/modesto/,https://bobaatlas.com/stats/
+128,Murrieta,CA,California,10,https://bobaatlas.com/california/murrieta/,https://bobaatlas.com/stats/
+129,National City,CA,California,10,https://bobaatlas.com/california/national-city/,https://bobaatlas.com/stats/
+130,Omaha,NE,Nebraska,10,https://bobaatlas.com/nebraska/omaha/,https://bobaatlas.com/stats/
+131,Ontario,CA,California,10,https://bobaatlas.com/california/ontario/,https://bobaatlas.com/stats/
+132,Overland Park,KS,Kansas,10,https://bobaatlas.com/kansas/overland-park/,https://bobaatlas.com/stats/
+133,Pittsburgh,PA,Pennsylvania,10,https://bobaatlas.com/pennsylvania/pittsburgh/,https://bobaatlas.com/stats/
+134,Raleigh,NC,North Carolina,10,https://bobaatlas.com/north-carolina/raleigh/,https://bobaatlas.com/stats/
+135,Richmond,VA,Virginia,10,https://bobaatlas.com/virginia/richmond/,https://bobaatlas.com/stats/
+136,Salem,OR,Oregon,10,https://bobaatlas.com/oregon/salem/,https://bobaatlas.com/stats/
+137,San Marcos,CA,California,10,https://bobaatlas.com/california/san-marcos/,https://bobaatlas.com/stats/
+138,St. Louis,MO,Missouri,10,https://bobaatlas.com/missouri/st-louis/,https://bobaatlas.com/stats/
+139,Virginia Beach,VA,Virginia,10,https://bobaatlas.com/virginia/virginia-beach/,https://bobaatlas.com/stats/
+140,Aurora,CO,Colorado,9,https://bobaatlas.com/colorado/aurora/,https://bobaatlas.com/stats/
+141,Buena Park,CA,California,9,https://bobaatlas.com/california/buena-park/,https://bobaatlas.com/stats/
+142,Burlingame,CA,California,9,https://bobaatlas.com/california/burlingame/,https://bobaatlas.com/stats/
+143,Chino Hills,CA,California,9,https://bobaatlas.com/california/chino-hills/,https://bobaatlas.com/stats/
+144,Concord,CA,California,9,https://bobaatlas.com/california/concord/,https://bobaatlas.com/stats/
+145,Livermore,CA,California,9,https://bobaatlas.com/california/livermore/,https://bobaatlas.com/stats/
+146,Long Island City,NY,New York,9,https://bobaatlas.com/new-york/long-island-city/,https://bobaatlas.com/stats/
+147,Louisville,KY,Kentucky,9,https://bobaatlas.com/kentucky/louisville/,https://bobaatlas.com/stats/
+148,Pleasanton,CA,California,9,https://bobaatlas.com/california/pleasanton/,https://bobaatlas.com/stats/
+149,Providence,RI,Rhode Island,9,https://bobaatlas.com/rhode-island/providence/,https://bobaatlas.com/stats/
+150,Quincy,MA,Massachusetts,9,https://bobaatlas.com/massachusetts/quincy/,https://bobaatlas.com/stats/
+151,Reno,NV,Nevada,9,https://bobaatlas.com/nevada/reno/,https://bobaatlas.com/stats/
+152,Tulsa,OK,Oklahoma,9,https://bobaatlas.com/oklahoma/tulsa/,https://bobaatlas.com/stats/
+153,Union City,CA,California,9,https://bobaatlas.com/california/union-city/,https://bobaatlas.com/stats/
+154,Walnut,CA,California,9,https://bobaatlas.com/california/walnut/,https://bobaatlas.com/stats/
+155,Cary,NC,North Carolina,8,https://bobaatlas.com/north-carolina/cary/,https://bobaatlas.com/stats/
+156,City of Industry,CA,California,8,https://bobaatlas.com/california/city-of-industry/,https://bobaatlas.com/stats/
+157,Colorado Springs,CO,Colorado,8,https://bobaatlas.com/colorado/colorado-springs/,https://bobaatlas.com/stats/
+158,Falls Church,VA,Virginia,8,https://bobaatlas.com/virginia/falls-church/,https://bobaatlas.com/stats/
+159,Gainesville,FL,Florida,8,https://bobaatlas.com/florida/gainesville/,https://bobaatlas.com/stats/
+160,Glendale,AZ,Arizona,8,https://bobaatlas.com/arizona/glendale/,https://bobaatlas.com/stats/
+161,McKinney,TX,Texas,8,https://bobaatlas.com/texas/mckinney/,https://bobaatlas.com/stats/
+162,Medford,OR,Oregon,8,https://bobaatlas.com/oregon/medford/,https://bobaatlas.com/stats/
+163,Pinellas Park,FL,Florida,8,https://bobaatlas.com/florida/pinellas-park/,https://bobaatlas.com/stats/
+164,Round Rock,TX,Texas,8,https://bobaatlas.com/texas/round-rock/,https://bobaatlas.com/stats/
+165,Scottsdale,AZ,Arizona,8,https://bobaatlas.com/arizona/scottsdale/,https://bobaatlas.com/stats/
+166,St Paul,MN,Minnesota,8,https://bobaatlas.com/minnesota/st-paul/,https://bobaatlas.com/stats/
+167,Walnut Creek,CA,California,8,https://bobaatlas.com/california/walnut-creek/,https://bobaatlas.com/stats/
+168,Annandale,VA,Virginia,7,https://bobaatlas.com/virginia/annandale/,https://bobaatlas.com/stats/
+169,Astoria,NY,New York,7,https://bobaatlas.com/new-york/astoria/,https://bobaatlas.com/stats/
+170,Bellingham,WA,Washington,7,https://bobaatlas.com/washington/bellingham/,https://bobaatlas.com/stats/
+171,Boise,ID,Idaho,7,https://bobaatlas.com/idaho/boise/,https://bobaatlas.com/stats/
+172,Cedar Park,TX,Texas,7,https://bobaatlas.com/texas/cedar-park/,https://bobaatlas.com/stats/
+173,Daly City,CA,California,7,https://bobaatlas.com/california/daly-city/,https://bobaatlas.com/stats/
+174,Dayton,OH,Ohio,7,https://bobaatlas.com/ohio/dayton/,https://bobaatlas.com/stats/
+175,Denton,TX,Texas,7,https://bobaatlas.com/texas/denton/,https://bobaatlas.com/stats/
+176,Folsom,CA,California,7,https://bobaatlas.com/california/folsom/,https://bobaatlas.com/stats/
+177,Fort Smith,AR,Arkansas,7,https://bobaatlas.com/arkansas/fort-smith/,https://bobaatlas.com/stats/
+178,Fredericksburg,VA,Virginia,7,https://bobaatlas.com/virginia/fredericksburg/,https://bobaatlas.com/stats/
+179,Hillsboro,OR,Oregon,7,https://bobaatlas.com/oregon/hillsboro/,https://bobaatlas.com/stats/
+180,Hollywood,FL,Florida,7,https://bobaatlas.com/florida/hollywood/,https://bobaatlas.com/stats/
+181,Johns Creek,GA,Georgia,7,https://bobaatlas.com/georgia/johns-creek/,https://bobaatlas.com/stats/
+182,Kansas City,MO,Missouri,7,https://bobaatlas.com/missouri/kansas-city/,https://bobaatlas.com/stats/
+183,Lakewood,CO,Colorado,7,https://bobaatlas.com/colorado/lakewood/,https://bobaatlas.com/stats/
+184,Lancaster,CA,California,7,https://bobaatlas.com/california/lancaster/,https://bobaatlas.com/stats/
+185,Lexington,KY,Kentucky,7,https://bobaatlas.com/kentucky/lexington/,https://bobaatlas.com/stats/
+186,Lowell,MA,Massachusetts,7,https://bobaatlas.com/massachusetts/lowell/,https://bobaatlas.com/stats/
+187,Mansfield,TX,Texas,7,https://bobaatlas.com/texas/mansfield/,https://bobaatlas.com/stats/
+188,Newark,DE,Delaware,7,https://bobaatlas.com/delaware/newark/,https://bobaatlas.com/stats/
+189,Northridge,CA,California,7,https://bobaatlas.com/california/northridge/,https://bobaatlas.com/stats/
+190,Orange,CA,California,7,https://bobaatlas.com/california/orange/,https://bobaatlas.com/stats/
+191,Redmond,WA,Washington,7,https://bobaatlas.com/washington/redmond/,https://bobaatlas.com/stats/
+192,Richmond,TX,Texas,7,https://bobaatlas.com/texas/richmond/,https://bobaatlas.com/stats/
+193,Rochester,NY,New York,7,https://bobaatlas.com/new-york/rochester/,https://bobaatlas.com/stats/
+194,Rocklin,CA,California,7,https://bobaatlas.com/california/rocklin/,https://bobaatlas.com/stats/
+195,Santa Monica,CA,California,7,https://bobaatlas.com/california/santa-monica/,https://bobaatlas.com/stats/
+196,Schaumburg,IL,Illinois,7,https://bobaatlas.com/illinois/schaumburg/,https://bobaatlas.com/stats/
+197,Staten Island,NY,New York,7,https://bobaatlas.com/new-york/staten-island/,https://bobaatlas.com/stats/
+198,Suwanee,GA,Georgia,7,https://bobaatlas.com/georgia/suwanee/,https://bobaatlas.com/stats/
+199,Syracuse,NY,New York,7,https://bobaatlas.com/new-york/syracuse/,https://bobaatlas.com/stats/
+200,Toledo,OH,Ohio,7,https://bobaatlas.com/ohio/toledo/,https://bobaatlas.com/stats/
+201,Tukwila,WA,Washington,7,https://bobaatlas.com/washington/tukwila/,https://bobaatlas.com/stats/
+202,Vacaville,CA,California,7,https://bobaatlas.com/california/vacaville/,https://bobaatlas.com/stats/
+203,Westminster,CO,Colorado,7,https://bobaatlas.com/colorado/westminster/,https://bobaatlas.com/stats/
+204,Winston-Salem,NC,North Carolina,7,https://bobaatlas.com/north-carolina/winston-salem/,https://bobaatlas.com/stats/
+205,Winter Park,FL,Florida,7,https://bobaatlas.com/florida/winter-park/,https://bobaatlas.com/stats/
+206,Alexandria,VA,Virginia,6,https://bobaatlas.com/virginia/alexandria/,https://bobaatlas.com/stats/
+207,Appleton,WI,Wisconsin,6,https://bobaatlas.com/wisconsin/appleton/,https://bobaatlas.com/stats/
+208,Arvada,CO,Colorado,6,https://bobaatlas.com/colorado/arvada/,https://bobaatlas.com/stats/
+209,Aurora,IL,Illinois,6,https://bobaatlas.com/illinois/aurora/,https://bobaatlas.com/stats/
+210,Brea,CA,California,6,https://bobaatlas.com/california/brea/,https://bobaatlas.com/stats/
+211,Buford,GA,Georgia,6,https://bobaatlas.com/georgia/buford/,https://bobaatlas.com/stats/
+212,Burbank,CA,California,6,https://bobaatlas.com/california/burbank/,https://bobaatlas.com/stats/
+213,Champaign,IL,Illinois,6,https://bobaatlas.com/illinois/champaign/,https://bobaatlas.com/stats/
+214,Cherry Hill,NJ,New Jersey,6,https://bobaatlas.com/new-jersey/cherry-hill/,https://bobaatlas.com/stats/
+215,Clearwater,FL,Florida,6,https://bobaatlas.com/florida/clearwater/,https://bobaatlas.com/stats/
+216,Clovis,CA,California,6,https://bobaatlas.com/california/clovis/,https://bobaatlas.com/stats/
+217,Edmond,OK,Oklahoma,6,https://bobaatlas.com/oklahoma/edmond/,https://bobaatlas.com/stats/
+218,Gilbert,AZ,Arizona,6,https://bobaatlas.com/arizona/gilbert/,https://bobaatlas.com/stats/
+219,Glenview,IL,Illinois,6,https://bobaatlas.com/illinois/glenview/,https://bobaatlas.com/stats/
+220,Great Neck,NY,New York,6,https://bobaatlas.com/new-york/great-neck/,https://bobaatlas.com/stats/
+221,Greensboro,NC,North Carolina,6,https://bobaatlas.com/north-carolina/greensboro/,https://bobaatlas.com/stats/
+222,Hilo,HI,Hawaii,6,https://bobaatlas.com/hawaii/hilo/,https://bobaatlas.com/stats/
+223,Issaquah,WA,Washington,6,https://bobaatlas.com/washington/issaquah/,https://bobaatlas.com/stats/
+224,Kennesaw,GA,Georgia,6,https://bobaatlas.com/georgia/kennesaw/,https://bobaatlas.com/stats/
+225,Lake Forest,CA,California,6,https://bobaatlas.com/california/lake-forest/,https://bobaatlas.com/stats/
+226,Las Cruces,NM,New Mexico,6,https://bobaatlas.com/new-mexico/las-cruces/,https://bobaatlas.com/stats/
+227,Madison,WI,Wisconsin,6,https://bobaatlas.com/wisconsin/madison/,https://bobaatlas.com/stats/
+228,Malden,MA,Massachusetts,6,https://bobaatlas.com/massachusetts/malden/,https://bobaatlas.com/stats/
+229,Manteca,CA,California,6,https://bobaatlas.com/california/manteca/,https://bobaatlas.com/stats/
+230,Marietta,GA,Georgia,6,https://bobaatlas.com/georgia/marietta/,https://bobaatlas.com/stats/
+231,Metairie,LA,Louisiana,6,https://bobaatlas.com/louisiana/metairie/,https://bobaatlas.com/stats/
+232,Millbrae,CA,California,6,https://bobaatlas.com/california/millbrae/,https://bobaatlas.com/stats/
+233,Pembroke Pines,FL,Florida,6,https://bobaatlas.com/florida/pembroke-pines/,https://bobaatlas.com/stats/
+234,Queens,NY,New York,6,https://bobaatlas.com/new-york/queens/,https://bobaatlas.com/stats/
+235,Renton,WA,Washington,6,https://bobaatlas.com/washington/renton/,https://bobaatlas.com/stats/
+236,San Bernardino,CA,California,6,https://bobaatlas.com/california/san-bernardino/,https://bobaatlas.com/stats/
+237,Sioux Falls,SD,South Dakota,6,https://bobaatlas.com/south-dakota/sioux-falls/,https://bobaatlas.com/stats/
+238,Spokane,WA,Washington,6,https://bobaatlas.com/washington/spokane/,https://bobaatlas.com/stats/
+239,Temple City,CA,California,6,https://bobaatlas.com/california/temple-city/,https://bobaatlas.com/stats/
+240,Tustin,CA,California,6,https://bobaatlas.com/california/tustin/,https://bobaatlas.com/stats/
+241,Visalia,CA,California,6,https://bobaatlas.com/california/visalia/,https://bobaatlas.com/stats/
+242,Whittier,CA,California,6,https://bobaatlas.com/california/whittier/,https://bobaatlas.com/stats/
+243,Woodbridge,VA,Virginia,6,https://bobaatlas.com/virginia/woodbridge/,https://bobaatlas.com/stats/
+244,Albany,NY,New York,5,https://bobaatlas.com/new-york/albany/,https://bobaatlas.com/stats/
+245,Arlington,VA,Virginia,5,https://bobaatlas.com/virginia/arlington/,https://bobaatlas.com/stats/
+246,Athens,GA,Georgia,5,https://bobaatlas.com/georgia/athens/,https://bobaatlas.com/stats/
+247,Baltimore,MD,Maryland,5,https://bobaatlas.com/maryland/baltimore/,https://bobaatlas.com/stats/
+248,Baytown,TX,Texas,5,https://bobaatlas.com/texas/baytown/,https://bobaatlas.com/stats/
+249,Birmingham,AL,Alabama,5,https://bobaatlas.com/alabama/birmingham/,https://bobaatlas.com/stats/
+250,Brandon,FL,Florida,5,https://bobaatlas.com/florida/brandon/,https://bobaatlas.com/stats/

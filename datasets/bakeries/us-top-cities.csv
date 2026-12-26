@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1174,https://bakeriesatlas.com/new-york/new-york/,https://bakeriesatlas.com/stats/
+2,Los Angeles,CA,California,592,https://bakeriesatlas.com/california/los-angeles/,https://bakeriesatlas.com/stats/
+3,Chicago,IL,Illinois,554,https://bakeriesatlas.com/illinois/chicago/,https://bakeriesatlas.com/stats/
+4,Houston,TX,Texas,554,https://bakeriesatlas.com/texas/houston/,https://bakeriesatlas.com/stats/
+5,Brooklyn,NY,New York,441,https://bakeriesatlas.com/new-york/brooklyn/,https://bakeriesatlas.com/stats/
+6,Miami,FL,Florida,405,https://bakeriesatlas.com/florida/miami/,https://bakeriesatlas.com/stats/
+7,San Francisco,CA,California,300,https://bakeriesatlas.com/california/san-francisco/,https://bakeriesatlas.com/stats/
+8,San Antonio,TX,Texas,274,https://bakeriesatlas.com/texas/san-antonio/,https://bakeriesatlas.com/stats/
+9,Philadelphia,PA,Pennsylvania,264,https://bakeriesatlas.com/pennsylvania/philadelphia/,https://bakeriesatlas.com/stats/
+10,Dallas,TX,Texas,237,https://bakeriesatlas.com/texas/dallas/,https://bakeriesatlas.com/stats/
+11,Seattle,WA,Washington,220,https://bakeriesatlas.com/washington/seattle/,https://bakeriesatlas.com/stats/
+12,Las Vegas,NV,Nevada,217,https://bakeriesatlas.com/nevada/las-vegas/,https://bakeriesatlas.com/stats/
+13,San Diego,CA,California,217,https://bakeriesatlas.com/california/san-diego/,https://bakeriesatlas.com/stats/
+14,Austin,TX,Texas,197,https://bakeriesatlas.com/texas/austin/,https://bakeriesatlas.com/stats/
+15,Portland,OR,Oregon,189,https://bakeriesatlas.com/oregon/portland/,https://bakeriesatlas.com/stats/
+16,Atlanta,GA,Georgia,185,https://bakeriesatlas.com/georgia/atlanta/,https://bakeriesatlas.com/stats/
+17,Phoenix,AZ,Arizona,173,https://bakeriesatlas.com/arizona/phoenix/,https://bakeriesatlas.com/stats/
+18,Orlando,FL,Florida,169,https://bakeriesatlas.com/florida/orlando/,https://bakeriesatlas.com/stats/
+19,Denver,CO,Colorado,158,https://bakeriesatlas.com/colorado/denver/,https://bakeriesatlas.com/stats/
+20,Indianapolis,IN,Indiana,152,https://bakeriesatlas.com/indiana/indianapolis/,https://bakeriesatlas.com/stats/
+21,San Jose,CA,California,151,https://bakeriesatlas.com/california/san-jose/,https://bakeriesatlas.com/stats/
+22,Washington,DC,District of Columbia,149,https://bakeriesatlas.com/district-of-columbia/washington/,https://bakeriesatlas.com/stats/
+23,Charlotte,NC,North Carolina,147,https://bakeriesatlas.com/north-carolina/charlotte/,https://bakeriesatlas.com/stats/
+24,Honolulu,HI,Hawaii,139,https://bakeriesatlas.com/hawaii/honolulu/,https://bakeriesatlas.com/stats/
+25,Baltimore,MD,Maryland,137,https://bakeriesatlas.com/maryland/baltimore/,https://bakeriesatlas.com/stats/
+26,Columbus,OH,Ohio,133,https://bakeriesatlas.com/ohio/columbus/,https://bakeriesatlas.com/stats/
+27,Boston,MA,Massachusetts,129,https://bakeriesatlas.com/massachusetts/boston/,https://bakeriesatlas.com/stats/
+28,Tampa,FL,Florida,129,https://bakeriesatlas.com/florida/tampa/,https://bakeriesatlas.com/stats/
+29,Cincinnati,OH,Ohio,124,https://bakeriesatlas.com/ohio/cincinnati/,https://bakeriesatlas.com/stats/
+30,Bronx,NY,New York,122,https://bakeriesatlas.com/new-york/bronx/,https://bakeriesatlas.com/stats/
+31,Jacksonville,FL,Florida,121,https://bakeriesatlas.com/florida/jacksonville/,https://bakeriesatlas.com/stats/
+32,Louisville,KY,Kentucky,116,https://bakeriesatlas.com/kentucky/louisville/,https://bakeriesatlas.com/stats/
+33,El Paso,TX,Texas,109,https://bakeriesatlas.com/texas/el-paso/,https://bakeriesatlas.com/stats/
+34,Sacramento,CA,California,104,https://bakeriesatlas.com/california/sacramento/,https://bakeriesatlas.com/stats/
+35,Nashville,TN,Tennessee,100,https://bakeriesatlas.com/tennessee/nashville/,https://bakeriesatlas.com/stats/
+36,Pittsburgh,PA,Pennsylvania,100,https://bakeriesatlas.com/pennsylvania/pittsburgh/,https://bakeriesatlas.com/stats/
+37,Raleigh,NC,North Carolina,97,https://bakeriesatlas.com/north-carolina/raleigh/,https://bakeriesatlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,93,https://bakeriesatlas.com/oklahoma/oklahoma-city/,https://bakeriesatlas.com/stats/
+39,Fort Worth,TX,Texas,92,https://bakeriesatlas.com/texas/fort-worth/,https://bakeriesatlas.com/stats/
+40,Omaha,NE,Nebraska,90,https://bakeriesatlas.com/nebraska/omaha/,https://bakeriesatlas.com/stats/
+41,New Orleans,LA,Louisiana,89,https://bakeriesatlas.com/louisiana/new-orleans/,https://bakeriesatlas.com/stats/
+42,Oakland,CA,California,88,https://bakeriesatlas.com/california/oakland/,https://bakeriesatlas.com/stats/
+43,Cleveland,OH,Ohio,86,https://bakeriesatlas.com/ohio/cleveland/,https://bakeriesatlas.com/stats/
+44,Minneapolis,MN,Minnesota,85,https://bakeriesatlas.com/minnesota/minneapolis/,https://bakeriesatlas.com/stats/
+45,St Louis,MO,Missouri,85,https://bakeriesatlas.com/missouri/st-louis/,https://bakeriesatlas.com/stats/
+46,Hialeah,FL,Florida,84,https://bakeriesatlas.com/florida/hialeah/,https://bakeriesatlas.com/stats/
+47,Richmond,VA,Virginia,84,https://bakeriesatlas.com/virginia/richmond/,https://bakeriesatlas.com/stats/
+48,Fresno,CA,California,83,https://bakeriesatlas.com/california/fresno/,https://bakeriesatlas.com/stats/
+49,Memphis,TN,Tennessee,83,https://bakeriesatlas.com/tennessee/memphis/,https://bakeriesatlas.com/stats/
+50,Salt Lake City,UT,Utah,81,https://bakeriesatlas.com/utah/salt-lake-city/,https://bakeriesatlas.com/stats/
+51,Detroit,MI,Michigan,76,https://bakeriesatlas.com/michigan/detroit/,https://bakeriesatlas.com/stats/
+52,Rochester,NY,New York,76,https://bakeriesatlas.com/new-york/rochester/,https://bakeriesatlas.com/stats/
+53,Tulsa,OK,Oklahoma,75,https://bakeriesatlas.com/oklahoma/tulsa/,https://bakeriesatlas.com/stats/
+54,Glendale,CA,California,73,https://bakeriesatlas.com/california/glendale/,https://bakeriesatlas.com/stats/
+55,Albuquerque,NM,New Mexico,71,https://bakeriesatlas.com/new-mexico/albuquerque/,https://bakeriesatlas.com/stats/
+56,Kansas City,MO,Missouri,71,https://bakeriesatlas.com/missouri/kansas-city/,https://bakeriesatlas.com/stats/
+57,Katy,TX,Texas,70,https://bakeriesatlas.com/texas/katy/,https://bakeriesatlas.com/stats/
+58,Milwaukee,WI,Wisconsin,68,https://bakeriesatlas.com/wisconsin/milwaukee/,https://bakeriesatlas.com/stats/
+59,Colorado Springs,CO,Colorado,66,https://bakeriesatlas.com/colorado/colorado-springs/,https://bakeriesatlas.com/stats/
+60,Long Beach,CA,California,66,https://bakeriesatlas.com/california/long-beach/,https://bakeriesatlas.com/stats/
+61,Mesa,AZ,Arizona,65,https://bakeriesatlas.com/arizona/mesa/,https://bakeriesatlas.com/stats/
+62,Virginia Beach,VA,Virginia,65,https://bakeriesatlas.com/virginia/virginia-beach/,https://bakeriesatlas.com/stats/
+63,Tucson,AZ,Arizona,64,https://bakeriesatlas.com/arizona/tucson/,https://bakeriesatlas.com/stats/
+64,Plano,TX,Texas,63,https://bakeriesatlas.com/texas/plano/,https://bakeriesatlas.com/stats/
+65,Newark,NJ,New Jersey,61,https://bakeriesatlas.com/new-jersey/newark/,https://bakeriesatlas.com/stats/
+66,Winston-Salem,NC,North Carolina,61,https://bakeriesatlas.com/north-carolina/winston-salem/,https://bakeriesatlas.com/stats/
+67,Fort Lauderdale,FL,Florida,60,https://bakeriesatlas.com/florida/fort-lauderdale/,https://bakeriesatlas.com/stats/
+68,Grand Rapids,MI,Michigan,59,https://bakeriesatlas.com/michigan/grand-rapids/,https://bakeriesatlas.com/stats/
+69,Santa Ana,CA,California,59,https://bakeriesatlas.com/california/santa-ana/,https://bakeriesatlas.com/stats/
+70,Flushing,NY,New York,58,https://bakeriesatlas.com/new-york/flushing/,https://bakeriesatlas.com/stats/
+71,Bakersfield,CA,California,54,https://bakeriesatlas.com/california/bakersfield/,https://bakeriesatlas.com/stats/
+72,Greenville,SC,South Carolina,54,https://bakeriesatlas.com/south-carolina/greenville/,https://bakeriesatlas.com/stats/
+73,Alexandria,VA,Virginia,53,https://bakeriesatlas.com/virginia/alexandria/,https://bakeriesatlas.com/stats/
+74,Anaheim,CA,California,53,https://bakeriesatlas.com/california/anaheim/,https://bakeriesatlas.com/stats/
+75,Buffalo,NY,New York,52,https://bakeriesatlas.com/new-york/buffalo/,https://bakeriesatlas.com/stats/
+76,Greensboro,NC,North Carolina,52,https://bakeriesatlas.com/north-carolina/greensboro/,https://bakeriesatlas.com/stats/
+77,Baton Rouge,LA,Louisiana,51,https://bakeriesatlas.com/louisiana/baton-rouge/,https://bakeriesatlas.com/stats/
+78,Marietta,GA,Georgia,51,https://bakeriesatlas.com/georgia/marietta/,https://bakeriesatlas.com/stats/
+79,Sarasota,FL,Florida,51,https://bakeriesatlas.com/florida/sarasota/,https://bakeriesatlas.com/stats/
+80,Charleston,SC,South Carolina,50,https://bakeriesatlas.com/south-carolina/charleston/,https://bakeriesatlas.com/stats/
+81,Columbia,SC,South Carolina,50,https://bakeriesatlas.com/south-carolina/columbia/,https://bakeriesatlas.com/stats/
+82,Durham,NC,North Carolina,50,https://bakeriesatlas.com/north-carolina/durham/,https://bakeriesatlas.com/stats/
+83,Fort Wayne,IN,Indiana,50,https://bakeriesatlas.com/indiana/fort-wayne/,https://bakeriesatlas.com/stats/
+84,McAllen,TX,Texas,50,https://bakeriesatlas.com/texas/mcallen/,https://bakeriesatlas.com/stats/
+85,Scottsdale,AZ,Arizona,50,https://bakeriesatlas.com/arizona/scottsdale/,https://bakeriesatlas.com/stats/
+86,Spring,TX,Texas,50,https://bakeriesatlas.com/texas/spring/,https://bakeriesatlas.com/stats/
+87,Jersey City,NJ,New Jersey,49,https://bakeriesatlas.com/new-jersey/jersey-city/,https://bakeriesatlas.com/stats/
+88,Arlington,TX,Texas,48,https://bakeriesatlas.com/texas/arlington/,https://bakeriesatlas.com/stats/
+89,Irvine,CA,California,48,https://bakeriesatlas.com/california/irvine/,https://bakeriesatlas.com/stats/
+90,Savannah,GA,Georgia,48,https://bakeriesatlas.com/georgia/savannah/,https://bakeriesatlas.com/stats/
+91,St Paul,MN,Minnesota,48,https://bakeriesatlas.com/minnesota/st-paul/,https://bakeriesatlas.com/stats/
+92,Dearborn,MI,Michigan,47,https://bakeriesatlas.com/michigan/dearborn/,https://bakeriesatlas.com/stats/
+93,Knoxville,TN,Tennessee,47,https://bakeriesatlas.com/tennessee/knoxville/,https://bakeriesatlas.com/stats/
+94,Lafayette,LA,Louisiana,47,https://bakeriesatlas.com/louisiana/lafayette/,https://bakeriesatlas.com/stats/
+95,Aurora,CO,Colorado,46,https://bakeriesatlas.com/colorado/aurora/,https://bakeriesatlas.com/stats/
+96,Berkeley,CA,California,46,https://bakeriesatlas.com/california/berkeley/,https://bakeriesatlas.com/stats/
+97,Laredo,TX,Texas,46,https://bakeriesatlas.com/texas/laredo/,https://bakeriesatlas.com/stats/
+98,Anchorage,AK,Alaska,45,https://bakeriesatlas.com/alaska/anchorage/,https://bakeriesatlas.com/stats/
+99,Brownsville,TX,Texas,45,https://bakeriesatlas.com/texas/brownsville/,https://bakeriesatlas.com/stats/
+100,Lexington,KY,Kentucky,45,https://bakeriesatlas.com/kentucky/lexington/,https://bakeriesatlas.com/stats/
+101,Madison,WI,Wisconsin,45,https://bakeriesatlas.com/wisconsin/madison/,https://bakeriesatlas.com/stats/
+102,Pasadena,CA,California,45,https://bakeriesatlas.com/california/pasadena/,https://bakeriesatlas.com/stats/
+103,Riverside,CA,California,45,https://bakeriesatlas.com/california/riverside/,https://bakeriesatlas.com/stats/
+104,Wichita,KS,Kansas,45,https://bakeriesatlas.com/kansas/wichita/,https://bakeriesatlas.com/stats/
+105,Boca Raton,FL,Florida,43,https://bakeriesatlas.com/florida/boca-raton/,https://bakeriesatlas.com/stats/
+106,Providence,RI,Rhode Island,43,https://bakeriesatlas.com/rhode-island/providence/,https://bakeriesatlas.com/stats/
+107,Worcester,MA,Massachusetts,43,https://bakeriesatlas.com/massachusetts/worcester/,https://bakeriesatlas.com/stats/
+108,Kissimmee,FL,Florida,42,https://bakeriesatlas.com/florida/kissimmee/,https://bakeriesatlas.com/stats/
+109,Paterson,NJ,New Jersey,42,https://bakeriesatlas.com/new-jersey/paterson/,https://bakeriesatlas.com/stats/
+110,Staten Island,NY,New York,42,https://bakeriesatlas.com/new-york/staten-island/,https://bakeriesatlas.com/stats/
+111,Alpharetta,GA,Georgia,41,https://bakeriesatlas.com/georgia/alpharetta/,https://bakeriesatlas.com/stats/
+112,Little Rock,AR,Arkansas,41,https://bakeriesatlas.com/arkansas/little-rock/,https://bakeriesatlas.com/stats/
+113,Chattanooga,TN,Tennessee,40,https://bakeriesatlas.com/tennessee/chattanooga/,https://bakeriesatlas.com/stats/
+114,Frisco,TX,Texas,40,https://bakeriesatlas.com/texas/frisco/,https://bakeriesatlas.com/stats/
+115,Hollywood,FL,Florida,40,https://bakeriesatlas.com/florida/hollywood/,https://bakeriesatlas.com/stats/
+116,Reno,NV,Nevada,40,https://bakeriesatlas.com/nevada/reno/,https://bakeriesatlas.com/stats/
+117,Spokane,WA,Washington,40,https://bakeriesatlas.com/washington/spokane/,https://bakeriesatlas.com/stats/
+118,Bellevue,WA,Washington,39,https://bakeriesatlas.com/washington/bellevue/,https://bakeriesatlas.com/stats/
+119,Corpus Christi,TX,Texas,39,https://bakeriesatlas.com/texas/corpus-christi/,https://bakeriesatlas.com/stats/
+120,Naples,FL,Florida,39,https://bakeriesatlas.com/florida/naples/,https://bakeriesatlas.com/stats/
+121,St Petersburg,FL,Florida,39,https://bakeriesatlas.com/florida/st-petersburg/,https://bakeriesatlas.com/stats/
+122,West Palm Beach,FL,Florida,39,https://bakeriesatlas.com/florida/west-palm-beach/,https://bakeriesatlas.com/stats/
+123,Westminster,CA,California,39,https://bakeriesatlas.com/california/westminster/,https://bakeriesatlas.com/stats/
+124,Wilmington,NC,North Carolina,39,https://bakeriesatlas.com/north-carolina/wilmington/,https://bakeriesatlas.com/stats/
+125,Duluth,GA,Georgia,38,https://bakeriesatlas.com/georgia/duluth/,https://bakeriesatlas.com/stats/
+126,Elizabeth,NJ,New Jersey,38,https://bakeriesatlas.com/new-jersey/elizabeth/,https://bakeriesatlas.com/stats/
+127,Garden Grove,CA,California,38,https://bakeriesatlas.com/california/garden-grove/,https://bakeriesatlas.com/stats/
+128,Rockville,MD,Maryland,38,https://bakeriesatlas.com/maryland/rockville/,https://bakeriesatlas.com/stats/
+129,Ann Arbor,MI,Michigan,37,https://bakeriesatlas.com/michigan/ann-arbor/,https://bakeriesatlas.com/stats/
+130,Clearwater,FL,Florida,37,https://bakeriesatlas.com/florida/clearwater/,https://bakeriesatlas.com/stats/
+131,Costa Mesa,CA,California,37,https://bakeriesatlas.com/california/costa-mesa/,https://bakeriesatlas.com/stats/
+132,Doral,FL,Florida,37,https://bakeriesatlas.com/florida/doral/,https://bakeriesatlas.com/stats/
+133,Garland,TX,Texas,37,https://bakeriesatlas.com/texas/garland/,https://bakeriesatlas.com/stats/
+134,Lancaster,PA,Pennsylvania,37,https://bakeriesatlas.com/pennsylvania/lancaster/,https://bakeriesatlas.com/stats/
+135,Asheville,NC,North Carolina,36,https://bakeriesatlas.com/north-carolina/asheville/,https://bakeriesatlas.com/stats/
+136,Fort Myers,FL,Florida,36,https://bakeriesatlas.com/florida/fort-myers/,https://bakeriesatlas.com/stats/
+137,Springfield,MO,Missouri,36,https://bakeriesatlas.com/missouri/springfield/,https://bakeriesatlas.com/stats/
+138,Tallahassee,FL,Florida,36,https://bakeriesatlas.com/florida/tallahassee/,https://bakeriesatlas.com/stats/
+139,Toledo,OH,Ohio,36,https://bakeriesatlas.com/ohio/toledo/,https://bakeriesatlas.com/stats/
+140,Boise,ID,Idaho,35,https://bakeriesatlas.com/idaho/boise/,https://bakeriesatlas.com/stats/
+141,Cambridge,MA,Massachusetts,35,https://bakeriesatlas.com/massachusetts/cambridge/,https://bakeriesatlas.com/stats/
+142,Dayton,OH,Ohio,35,https://bakeriesatlas.com/ohio/dayton/,https://bakeriesatlas.com/stats/
+143,Lubbock,TX,Texas,35,https://bakeriesatlas.com/texas/lubbock/,https://bakeriesatlas.com/stats/
+144,Miami Beach,FL,Florida,35,https://bakeriesatlas.com/florida/miami-beach/,https://bakeriesatlas.com/stats/
+145,Santa Barbara,CA,California,35,https://bakeriesatlas.com/california/santa-barbara/,https://bakeriesatlas.com/stats/
+146,Birmingham,AL,Alabama,34,https://bakeriesatlas.com/alabama/birmingham/,https://bakeriesatlas.com/stats/
+147,Decatur,GA,Georgia,34,https://bakeriesatlas.com/georgia/decatur/,https://bakeriesatlas.com/stats/
+148,Mission,TX,Texas,34,https://bakeriesatlas.com/texas/mission/,https://bakeriesatlas.com/stats/
+149,Saint Louis,MO,Missouri,34,https://bakeriesatlas.com/missouri/saint-louis/,https://bakeriesatlas.com/stats/
+150,Torrance,CA,California,34,https://bakeriesatlas.com/california/torrance/,https://bakeriesatlas.com/stats/
+151,Amarillo,TX,Texas,33,https://bakeriesatlas.com/texas/amarillo/,https://bakeriesatlas.com/stats/
+152,Chesapeake,VA,Virginia,33,https://bakeriesatlas.com/virginia/chesapeake/,https://bakeriesatlas.com/stats/
+153,Eugene,OR,Oregon,33,https://bakeriesatlas.com/oregon/eugene/,https://bakeriesatlas.com/stats/
+154,Fort Collins,CO,Colorado,33,https://bakeriesatlas.com/colorado/fort-collins/,https://bakeriesatlas.com/stats/
+155,Lansing,MI,Michigan,33,https://bakeriesatlas.com/michigan/lansing/,https://bakeriesatlas.com/stats/
+156,Lawrenceville,GA,Georgia,33,https://bakeriesatlas.com/georgia/lawrenceville/,https://bakeriesatlas.com/stats/
+157,Lincoln,NE,Nebraska,33,https://bakeriesatlas.com/nebraska/lincoln/,https://bakeriesatlas.com/stats/
+158,Salem,OR,Oregon,33,https://bakeriesatlas.com/oregon/salem/,https://bakeriesatlas.com/stats/
+159,Henderson,NV,Nevada,32,https://bakeriesatlas.com/nevada/henderson/,https://bakeriesatlas.com/stats/
+160,Huntsville,AL,Alabama,32,https://bakeriesatlas.com/alabama/huntsville/,https://bakeriesatlas.com/stats/
+161,Kent,WA,Washington,32,https://bakeriesatlas.com/washington/kent/,https://bakeriesatlas.com/stats/
+162,Sioux Falls,SD,South Dakota,32,https://bakeriesatlas.com/south-dakota/sioux-falls/,https://bakeriesatlas.com/stats/
+163,Syracuse,NY,New York,32,https://bakeriesatlas.com/new-york/syracuse/,https://bakeriesatlas.com/stats/
+164,Burbank,CA,California,31,https://bakeriesatlas.com/california/burbank/,https://bakeriesatlas.com/stats/
+165,Falls Church,VA,Virginia,31,https://bakeriesatlas.com/virginia/falls-church/,https://bakeriesatlas.com/stats/
+166,Gainesville,FL,Florida,31,https://bakeriesatlas.com/florida/gainesville/,https://bakeriesatlas.com/stats/
+167,Gilbert,AZ,Arizona,31,https://bakeriesatlas.com/arizona/gilbert/,https://bakeriesatlas.com/stats/
+168,Rancho Cucamonga,CA,California,31,https://bakeriesatlas.com/california/rancho-cucamonga/,https://bakeriesatlas.com/stats/
+169,Stockton,CA,California,31,https://bakeriesatlas.com/california/stockton/,https://bakeriesatlas.com/stats/
+170,Bridgeport,CT,Connecticut,30,https://bakeriesatlas.com/connecticut/bridgeport/,https://bakeriesatlas.com/stats/
+171,Charlottesville,VA,Virginia,30,https://bakeriesatlas.com/virginia/charlottesville/,https://bakeriesatlas.com/stats/
+172,Fall River,MA,Massachusetts,30,https://bakeriesatlas.com/massachusetts/fall-river/,https://bakeriesatlas.com/stats/
+173,Frederick,MD,Maryland,30,https://bakeriesatlas.com/maryland/frederick/,https://bakeriesatlas.com/stats/
+174,Lakeland,FL,Florida,30,https://bakeriesatlas.com/florida/lakeland/,https://bakeriesatlas.com/stats/
+175,Naperville,IL,Illinois,30,https://bakeriesatlas.com/illinois/naperville/,https://bakeriesatlas.com/stats/
+176,Pearland,TX,Texas,30,https://bakeriesatlas.com/texas/pearland/,https://bakeriesatlas.com/stats/
+177,Pembroke Pines,FL,Florida,30,https://bakeriesatlas.com/florida/pembroke-pines/,https://bakeriesatlas.com/stats/
+178,Santa Fe,NM,New Mexico,30,https://bakeriesatlas.com/new-mexico/santa-fe/,https://bakeriesatlas.com/stats/
+179,Santa Rosa,CA,California,30,https://bakeriesatlas.com/california/santa-rosa/,https://bakeriesatlas.com/stats/
+180,Vancouver,WA,Washington,30,https://bakeriesatlas.com/washington/vancouver/,https://bakeriesatlas.com/stats/
+181,Augusta,GA,Georgia,29,https://bakeriesatlas.com/georgia/augusta/,https://bakeriesatlas.com/stats/
+182,Chandler,AZ,Arizona,29,https://bakeriesatlas.com/arizona/chandler/,https://bakeriesatlas.com/stats/
+183,College Station,TX,Texas,29,https://bakeriesatlas.com/texas/college-station/,https://bakeriesatlas.com/stats/
+184,Coral Gables,FL,Florida,29,https://bakeriesatlas.com/florida/coral-gables/,https://bakeriesatlas.com/stats/
+185,Des Moines,IA,Iowa,29,https://bakeriesatlas.com/iowa/des-moines/,https://bakeriesatlas.com/stats/
+186,Gaithersburg,MD,Maryland,29,https://bakeriesatlas.com/maryland/gaithersburg/,https://bakeriesatlas.com/stats/
+187,Manassas,VA,Virginia,29,https://bakeriesatlas.com/virginia/manassas/,https://bakeriesatlas.com/stats/
+188,Richardson,TX,Texas,29,https://bakeriesatlas.com/texas/richardson/,https://bakeriesatlas.com/stats/
+189,Salinas,CA,California,29,https://bakeriesatlas.com/california/salinas/,https://bakeriesatlas.com/stats/
+190,Waco,TX,Texas,29,https://bakeriesatlas.com/texas/waco/,https://bakeriesatlas.com/stats/
+191,York,PA,Pennsylvania,29,https://bakeriesatlas.com/pennsylvania/york/,https://bakeriesatlas.com/stats/
+192,Abilene,TX,Texas,28,https://bakeriesatlas.com/texas/abilene/,https://bakeriesatlas.com/stats/
+193,Arlington,VA,Virginia,28,https://bakeriesatlas.com/virginia/arlington/,https://bakeriesatlas.com/stats/
+194,Astoria,NY,New York,28,https://bakeriesatlas.com/new-york/astoria/,https://bakeriesatlas.com/stats/
+195,Bellingham,WA,Washington,28,https://bakeriesatlas.com/washington/bellingham/,https://bakeriesatlas.com/stats/
+196,Fairfax,VA,Virginia,28,https://bakeriesatlas.com/virginia/fairfax/,https://bakeriesatlas.com/stats/
+197,Metairie,LA,Louisiana,28,https://bakeriesatlas.com/louisiana/metairie/,https://bakeriesatlas.com/stats/
+198,Norfolk,VA,Virginia,28,https://bakeriesatlas.com/virginia/norfolk/,https://bakeriesatlas.com/stats/
+199,Overland Park,KS,Kansas,28,https://bakeriesatlas.com/kansas/overland-park/,https://bakeriesatlas.com/stats/
+200,Pensacola,FL,Florida,28,https://bakeriesatlas.com/florida/pensacola/,https://bakeriesatlas.com/stats/
+201,Silver Spring,MD,Maryland,28,https://bakeriesatlas.com/maryland/silver-spring/,https://bakeriesatlas.com/stats/
+202,Bethlehem,PA,Pennsylvania,27,https://bakeriesatlas.com/pennsylvania/bethlehem/,https://bakeriesatlas.com/stats/
+203,Beverly Hills,CA,California,27,https://bakeriesatlas.com/california/beverly-hills/,https://bakeriesatlas.com/stats/
+204,Carrollton,TX,Texas,27,https://bakeriesatlas.com/texas/carrollton/,https://bakeriesatlas.com/stats/
+205,Cary,NC,North Carolina,27,https://bakeriesatlas.com/north-carolina/cary/,https://bakeriesatlas.com/stats/
+206,Cypress,TX,Texas,27,https://bakeriesatlas.com/texas/cypress/,https://bakeriesatlas.com/stats/
+207,Gainesville,GA,Georgia,27,https://bakeriesatlas.com/georgia/gainesville/,https://bakeriesatlas.com/stats/
+208,Hartford,CT,Connecticut,27,https://bakeriesatlas.com/connecticut/hartford/,https://bakeriesatlas.com/stats/
+209,Hayward,CA,California,27,https://bakeriesatlas.com/california/hayward/,https://bakeriesatlas.com/stats/
+210,Irving,TX,Texas,27,https://bakeriesatlas.com/texas/irving/,https://bakeriesatlas.com/stats/
+211,Lake Charles,LA,Louisiana,27,https://bakeriesatlas.com/louisiana/lake-charles/,https://bakeriesatlas.com/stats/
+212,Melbourne,FL,Florida,27,https://bakeriesatlas.com/florida/melbourne/,https://bakeriesatlas.com/stats/
+213,Mobile,AL,Alabama,27,https://bakeriesatlas.com/alabama/mobile/,https://bakeriesatlas.com/stats/
+214,Montgomery,AL,Alabama,27,https://bakeriesatlas.com/alabama/montgomery/,https://bakeriesatlas.com/stats/
+215,Passaic,NJ,New Jersey,27,https://bakeriesatlas.com/new-jersey/passaic/,https://bakeriesatlas.com/stats/
+216,Temecula,CA,California,27,https://bakeriesatlas.com/california/temecula/,https://bakeriesatlas.com/stats/
+217,Tempe,AZ,Arizona,27,https://bakeriesatlas.com/arizona/tempe/,https://bakeriesatlas.com/stats/
+218,Beaverton,OR,Oregon,26,https://bakeriesatlas.com/oregon/beaverton/,https://bakeriesatlas.com/stats/
+219,Bend,OR,Oregon,26,https://bakeriesatlas.com/oregon/bend/,https://bakeriesatlas.com/stats/
+220,Carmel,IN,Indiana,26,https://bakeriesatlas.com/indiana/carmel/,https://bakeriesatlas.com/stats/
+221,Delray Beach,FL,Florida,26,https://bakeriesatlas.com/florida/delray-beach/,https://bakeriesatlas.com/stats/
+222,Green Bay,WI,Wisconsin,26,https://bakeriesatlas.com/wisconsin/green-bay/,https://bakeriesatlas.com/stats/
+223,Huntington Beach,CA,California,26,https://bakeriesatlas.com/california/huntington-beach/,https://bakeriesatlas.com/stats/
+224,Long Island City,NY,New York,26,https://bakeriesatlas.com/new-york/long-island-city/,https://bakeriesatlas.com/stats/
+225,Murfreesboro,TN,Tennessee,26,https://bakeriesatlas.com/tennessee/murfreesboro/,https://bakeriesatlas.com/stats/
+226,Norcross,GA,Georgia,26,https://bakeriesatlas.com/georgia/norcross/,https://bakeriesatlas.com/stats/
+227,Oxnard,CA,California,26,https://bakeriesatlas.com/california/oxnard/,https://bakeriesatlas.com/stats/
+228,Round Rock,TX,Texas,26,https://bakeriesatlas.com/texas/round-rock/,https://bakeriesatlas.com/stats/
+229,San Mateo,CA,California,26,https://bakeriesatlas.com/california/san-mateo/,https://bakeriesatlas.com/stats/
+230,Chula Vista,CA,California,25,https://bakeriesatlas.com/california/chula-vista/,https://bakeriesatlas.com/stats/
+231,Concord,NC,North Carolina,25,https://bakeriesatlas.com/north-carolina/concord/,https://bakeriesatlas.com/stats/
+232,Everett,WA,Washington,25,https://bakeriesatlas.com/washington/everett/,https://bakeriesatlas.com/stats/
+233,Hempstead,NY,New York,25,https://bakeriesatlas.com/new-york/hempstead/,https://bakeriesatlas.com/stats/
+234,North Hollywood,CA,California,25,https://bakeriesatlas.com/california/north-hollywood/,https://bakeriesatlas.com/stats/
+235,Petaluma,CA,California,25,https://bakeriesatlas.com/california/petaluma/,https://bakeriesatlas.com/stats/
+236,Tacoma,WA,Washington,25,https://bakeriesatlas.com/washington/tacoma/,https://bakeriesatlas.com/stats/
+237,Union City,NJ,New Jersey,25,https://bakeriesatlas.com/new-jersey/union-city/,https://bakeriesatlas.com/stats/
+238,Wilmington,DE,Delaware,25,https://bakeriesatlas.com/delaware/wilmington/,https://bakeriesatlas.com/stats/
+239,Billings,MT,Montana,24,https://bakeriesatlas.com/montana/billings/,https://bakeriesatlas.com/stats/
+240,Bloomington,IN,Indiana,24,https://bakeriesatlas.com/indiana/bloomington/,https://bakeriesatlas.com/stats/
+241,Boulder,CO,Colorado,24,https://bakeriesatlas.com/colorado/boulder/,https://bakeriesatlas.com/stats/
+242,Bradenton,FL,Florida,24,https://bakeriesatlas.com/florida/bradenton/,https://bakeriesatlas.com/stats/
+243,Columbus,GA,Georgia,24,https://bakeriesatlas.com/georgia/columbus/,https://bakeriesatlas.com/stats/
+244,Conroe,TX,Texas,24,https://bakeriesatlas.com/texas/conroe/,https://bakeriesatlas.com/stats/
+245,Evansville,IN,Indiana,24,https://bakeriesatlas.com/indiana/evansville/,https://bakeriesatlas.com/stats/
+246,Fredericksburg,VA,Virginia,24,https://bakeriesatlas.com/virginia/fredericksburg/,https://bakeriesatlas.com/stats/
+247,Fremont,CA,California,24,https://bakeriesatlas.com/california/fremont/,https://bakeriesatlas.com/stats/
+248,Glendale,AZ,Arizona,24,https://bakeriesatlas.com/arizona/glendale/,https://bakeriesatlas.com/stats/
+249,Hyattsville,MD,Maryland,24,https://bakeriesatlas.com/maryland/hyattsville/,https://bakeriesatlas.com/stats/
+250,Jackson Heights,NY,New York,24,https://bakeriesatlas.com/new-york/jackson-heights/,https://bakeriesatlas.com/stats/

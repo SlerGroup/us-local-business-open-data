@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Los Angeles,CA,California,1062,https://mexicanrestaurantatlas.com/california/los-angeles/,https://mexicanrestaurantatlas.com/stats/
+2,Houston,TX,Texas,1029,https://mexicanrestaurantatlas.com/texas/houston/,https://mexicanrestaurantatlas.com/stats/
+3,San Antonio,TX,Texas,987,https://mexicanrestaurantatlas.com/texas/san-antonio/,https://mexicanrestaurantatlas.com/stats/
+4,Chicago,IL,Illinois,863,https://mexicanrestaurantatlas.com/illinois/chicago/,https://mexicanrestaurantatlas.com/stats/
+5,New York,NY,New York,756,https://mexicanrestaurantatlas.com/new-york/new-york/,https://mexicanrestaurantatlas.com/stats/
+6,Dallas,TX,Texas,578,https://mexicanrestaurantatlas.com/texas/dallas/,https://mexicanrestaurantatlas.com/stats/
+7,Phoenix,AZ,Arizona,577,https://mexicanrestaurantatlas.com/arizona/phoenix/,https://mexicanrestaurantatlas.com/stats/
+8,El Paso,TX,Texas,543,https://mexicanrestaurantatlas.com/texas/el-paso/,https://mexicanrestaurantatlas.com/stats/
+9,San Diego,CA,California,513,https://mexicanrestaurantatlas.com/california/san-diego/,https://mexicanrestaurantatlas.com/stats/
+10,Austin,TX,Texas,476,https://mexicanrestaurantatlas.com/texas/austin/,https://mexicanrestaurantatlas.com/stats/
+11,Las Vegas,NV,Nevada,468,https://mexicanrestaurantatlas.com/nevada/las-vegas/,https://mexicanrestaurantatlas.com/stats/
+12,Denver,CO,Colorado,370,https://mexicanrestaurantatlas.com/colorado/denver/,https://mexicanrestaurantatlas.com/stats/
+13,Tucson,AZ,Arizona,329,https://mexicanrestaurantatlas.com/arizona/tucson/,https://mexicanrestaurantatlas.com/stats/
+14,Brooklyn,NY,New York,318,https://mexicanrestaurantatlas.com/new-york/brooklyn/,https://mexicanrestaurantatlas.com/stats/
+15,Fort Worth,TX,Texas,301,https://mexicanrestaurantatlas.com/texas/fort-worth/,https://mexicanrestaurantatlas.com/stats/
+16,San Jose,CA,California,272,https://mexicanrestaurantatlas.com/california/san-jose/,https://mexicanrestaurantatlas.com/stats/
+17,Albuquerque,NM,New Mexico,266,https://mexicanrestaurantatlas.com/new-mexico/albuquerque/,https://mexicanrestaurantatlas.com/stats/
+18,Portland,OR,Oregon,264,https://mexicanrestaurantatlas.com/oregon/portland/,https://mexicanrestaurantatlas.com/stats/
+19,Indianapolis,IN,Indiana,261,https://mexicanrestaurantatlas.com/indiana/indianapolis/,https://mexicanrestaurantatlas.com/stats/
+20,San Francisco,CA,California,215,https://mexicanrestaurantatlas.com/california/san-francisco/,https://mexicanrestaurantatlas.com/stats/
+21,Sacramento,CA,California,214,https://mexicanrestaurantatlas.com/california/sacramento/,https://mexicanrestaurantatlas.com/stats/
+22,Brownsville,TX,Texas,213,https://mexicanrestaurantatlas.com/texas/brownsville/,https://mexicanrestaurantatlas.com/stats/
+23,Bakersfield,CA,California,212,https://mexicanrestaurantatlas.com/california/bakersfield/,https://mexicanrestaurantatlas.com/stats/
+24,Atlanta,GA,Georgia,204,https://mexicanrestaurantatlas.com/georgia/atlanta/,https://mexicanrestaurantatlas.com/stats/
+25,Laredo,TX,Texas,200,https://mexicanrestaurantatlas.com/texas/laredo/,https://mexicanrestaurantatlas.com/stats/
+26,Philadelphia,PA,Pennsylvania,197,https://mexicanrestaurantatlas.com/pennsylvania/philadelphia/,https://mexicanrestaurantatlas.com/stats/
+27,Miami,FL,Florida,194,https://mexicanrestaurantatlas.com/florida/miami/,https://mexicanrestaurantatlas.com/stats/
+28,Oklahoma City,OK,Oklahoma,193,https://mexicanrestaurantatlas.com/oklahoma/oklahoma-city/,https://mexicanrestaurantatlas.com/stats/
+29,Fresno,CA,California,188,https://mexicanrestaurantatlas.com/california/fresno/,https://mexicanrestaurantatlas.com/stats/
+30,Nashville,TN,Tennessee,185,https://mexicanrestaurantatlas.com/tennessee/nashville/,https://mexicanrestaurantatlas.com/stats/
+31,Orlando,FL,Florida,184,https://mexicanrestaurantatlas.com/florida/orlando/,https://mexicanrestaurantatlas.com/stats/
+32,Santa Ana,CA,California,181,https://mexicanrestaurantatlas.com/california/santa-ana/,https://mexicanrestaurantatlas.com/stats/
+33,Louisville,KY,Kentucky,176,https://mexicanrestaurantatlas.com/kentucky/louisville/,https://mexicanrestaurantatlas.com/stats/
+34,Charlotte,NC,North Carolina,172,https://mexicanrestaurantatlas.com/north-carolina/charlotte/,https://mexicanrestaurantatlas.com/stats/
+35,Seattle,WA,Washington,172,https://mexicanrestaurantatlas.com/washington/seattle/,https://mexicanrestaurantatlas.com/stats/
+36,Mesa,AZ,Arizona,168,https://mexicanrestaurantatlas.com/arizona/mesa/,https://mexicanrestaurantatlas.com/stats/
+37,Columbus,OH,Ohio,165,https://mexicanrestaurantatlas.com/ohio/columbus/,https://mexicanrestaurantatlas.com/stats/
+38,Tulsa,OK,Oklahoma,164,https://mexicanrestaurantatlas.com/oklahoma/tulsa/,https://mexicanrestaurantatlas.com/stats/
+39,Washington,DC,District of Columbia,155,https://mexicanrestaurantatlas.com/district-of-columbia/washington/,https://mexicanrestaurantatlas.com/stats/
+40,Corpus Christi,TX,Texas,147,https://mexicanrestaurantatlas.com/texas/corpus-christi/,https://mexicanrestaurantatlas.com/stats/
+41,Omaha,NE,Nebraska,146,https://mexicanrestaurantatlas.com/nebraska/omaha/,https://mexicanrestaurantatlas.com/stats/
+42,Jacksonville,FL,Florida,144,https://mexicanrestaurantatlas.com/florida/jacksonville/,https://mexicanrestaurantatlas.com/stats/
+43,McAllen,TX,Texas,142,https://mexicanrestaurantatlas.com/texas/mcallen/,https://mexicanrestaurantatlas.com/stats/
+44,Colorado Springs,CO,Colorado,139,https://mexicanrestaurantatlas.com/colorado/colorado-springs/,https://mexicanrestaurantatlas.com/stats/
+45,Bronx,NY,New York,136,https://mexicanrestaurantatlas.com/new-york/bronx/,https://mexicanrestaurantatlas.com/stats/
+46,Tampa,FL,Florida,134,https://mexicanrestaurantatlas.com/florida/tampa/,https://mexicanrestaurantatlas.com/stats/
+47,Anaheim,CA,California,131,https://mexicanrestaurantatlas.com/california/anaheim/,https://mexicanrestaurantatlas.com/stats/
+48,Long Beach,CA,California,130,https://mexicanrestaurantatlas.com/california/long-beach/,https://mexicanrestaurantatlas.com/stats/
+49,Milwaukee,WI,Wisconsin,129,https://mexicanrestaurantatlas.com/wisconsin/milwaukee/,https://mexicanrestaurantatlas.com/stats/
+50,Wichita,KS,Kansas,129,https://mexicanrestaurantatlas.com/kansas/wichita/,https://mexicanrestaurantatlas.com/stats/
+51,Odessa,TX,Texas,123,https://mexicanrestaurantatlas.com/texas/odessa/,https://mexicanrestaurantatlas.com/stats/
+52,Midland,TX,Texas,122,https://mexicanrestaurantatlas.com/texas/midland/,https://mexicanrestaurantatlas.com/stats/
+53,Chula Vista,CA,California,121,https://mexicanrestaurantatlas.com/california/chula-vista/,https://mexicanrestaurantatlas.com/stats/
+54,Kansas City,MO,Missouri,121,https://mexicanrestaurantatlas.com/missouri/kansas-city/,https://mexicanrestaurantatlas.com/stats/
+55,Aurora,CO,Colorado,119,https://mexicanrestaurantatlas.com/colorado/aurora/,https://mexicanrestaurantatlas.com/stats/
+56,Riverside,CA,California,119,https://mexicanrestaurantatlas.com/california/riverside/,https://mexicanrestaurantatlas.com/stats/
+57,Raleigh,NC,North Carolina,115,https://mexicanrestaurantatlas.com/north-carolina/raleigh/,https://mexicanrestaurantatlas.com/stats/
+58,Cincinnati,OH,Ohio,111,https://mexicanrestaurantatlas.com/ohio/cincinnati/,https://mexicanrestaurantatlas.com/stats/
+59,Pittsburgh,PA,Pennsylvania,111,https://mexicanrestaurantatlas.com/pennsylvania/pittsburgh/,https://mexicanrestaurantatlas.com/stats/
+60,Scottsdale,AZ,Arizona,111,https://mexicanrestaurantatlas.com/arizona/scottsdale/,https://mexicanrestaurantatlas.com/stats/
+61,Mission,TX,Texas,108,https://mexicanrestaurantatlas.com/texas/mission/,https://mexicanrestaurantatlas.com/stats/
+62,Glendale,AZ,Arizona,107,https://mexicanrestaurantatlas.com/arizona/glendale/,https://mexicanrestaurantatlas.com/stats/
+63,Salt Lake City,UT,Utah,107,https://mexicanrestaurantatlas.com/utah/salt-lake-city/,https://mexicanrestaurantatlas.com/stats/
+64,Memphis,TN,Tennessee,106,https://mexicanrestaurantatlas.com/tennessee/memphis/,https://mexicanrestaurantatlas.com/stats/
+65,Baltimore,MD,Maryland,103,https://mexicanrestaurantatlas.com/maryland/baltimore/,https://mexicanrestaurantatlas.com/stats/
+66,Oakland,CA,California,101,https://mexicanrestaurantatlas.com/california/oakland/,https://mexicanrestaurantatlas.com/stats/
+67,Richmond,VA,Virginia,100,https://mexicanrestaurantatlas.com/virginia/richmond/,https://mexicanrestaurantatlas.com/stats/
+68,Stockton,CA,California,99,https://mexicanrestaurantatlas.com/california/stockton/,https://mexicanrestaurantatlas.com/stats/
+69,Knoxville,TN,Tennessee,98,https://mexicanrestaurantatlas.com/tennessee/knoxville/,https://mexicanrestaurantatlas.com/stats/
+70,Lexington,KY,Kentucky,95,https://mexicanrestaurantatlas.com/kentucky/lexington/,https://mexicanrestaurantatlas.com/stats/
+71,Minneapolis,MN,Minnesota,94,https://mexicanrestaurantatlas.com/minnesota/minneapolis/,https://mexicanrestaurantatlas.com/stats/
+72,Oxnard,CA,California,94,https://mexicanrestaurantatlas.com/california/oxnard/,https://mexicanrestaurantatlas.com/stats/
+73,Tempe,AZ,Arizona,94,https://mexicanrestaurantatlas.com/arizona/tempe/,https://mexicanrestaurantatlas.com/stats/
+74,Boston,MA,Massachusetts,93,https://mexicanrestaurantatlas.com/massachusetts/boston/,https://mexicanrestaurantatlas.com/stats/
+75,Santa Fe,NM,New Mexico,93,https://mexicanrestaurantatlas.com/new-mexico/santa-fe/,https://mexicanrestaurantatlas.com/stats/
+76,Chandler,AZ,Arizona,91,https://mexicanrestaurantatlas.com/arizona/chandler/,https://mexicanrestaurantatlas.com/stats/
+77,Lubbock,TX,Texas,91,https://mexicanrestaurantatlas.com/texas/lubbock/,https://mexicanrestaurantatlas.com/stats/
+78,Edinburg,TX,Texas,90,https://mexicanrestaurantatlas.com/texas/edinburg/,https://mexicanrestaurantatlas.com/stats/
+79,San Bernardino,CA,California,90,https://mexicanrestaurantatlas.com/california/san-bernardino/,https://mexicanrestaurantatlas.com/stats/
+80,Arlington,TX,Texas,89,https://mexicanrestaurantatlas.com/texas/arlington/,https://mexicanrestaurantatlas.com/stats/
+81,Modesto,CA,California,89,https://mexicanrestaurantatlas.com/california/modesto/,https://mexicanrestaurantatlas.com/stats/
+82,Spring,TX,Texas,89,https://mexicanrestaurantatlas.com/texas/spring/,https://mexicanrestaurantatlas.com/stats/
+83,Amarillo,TX,Texas,88,https://mexicanrestaurantatlas.com/texas/amarillo/,https://mexicanrestaurantatlas.com/stats/
+84,Greenville,SC,South Carolina,88,https://mexicanrestaurantatlas.com/south-carolina/greenville/,https://mexicanrestaurantatlas.com/stats/
+85,Katy,TX,Texas,85,https://mexicanrestaurantatlas.com/texas/katy/,https://mexicanrestaurantatlas.com/stats/
+86,Marietta,GA,Georgia,82,https://mexicanrestaurantatlas.com/georgia/marietta/,https://mexicanrestaurantatlas.com/stats/
+87,Reno,NV,Nevada,80,https://mexicanrestaurantatlas.com/nevada/reno/,https://mexicanrestaurantatlas.com/stats/
+88,Virginia Beach,VA,Virginia,80,https://mexicanrestaurantatlas.com/virginia/virginia-beach/,https://mexicanrestaurantatlas.com/stats/
+89,Plano,TX,Texas,79,https://mexicanrestaurantatlas.com/texas/plano/,https://mexicanrestaurantatlas.com/stats/
+90,Fontana,CA,California,78,https://mexicanrestaurantatlas.com/california/fontana/,https://mexicanrestaurantatlas.com/stats/
+91,Garland,TX,Texas,78,https://mexicanrestaurantatlas.com/texas/garland/,https://mexicanrestaurantatlas.com/stats/
+92,Escondido,CA,California,76,https://mexicanrestaurantatlas.com/california/escondido/,https://mexicanrestaurantatlas.com/stats/
+93,St Louis,MO,Missouri,76,https://mexicanrestaurantatlas.com/missouri/st-louis/,https://mexicanrestaurantatlas.com/stats/
+94,Waco,TX,Texas,76,https://mexicanrestaurantatlas.com/texas/waco/,https://mexicanrestaurantatlas.com/stats/
+95,Irving,TX,Texas,75,https://mexicanrestaurantatlas.com/texas/irving/,https://mexicanrestaurantatlas.com/stats/
+96,Fort Wayne,IN,Indiana,73,https://mexicanrestaurantatlas.com/indiana/fort-wayne/,https://mexicanrestaurantatlas.com/stats/
+97,Las Cruces,NM,New Mexico,73,https://mexicanrestaurantatlas.com/new-mexico/las-cruces/,https://mexicanrestaurantatlas.com/stats/
+98,Chattanooga,TN,Tennessee,72,https://mexicanrestaurantatlas.com/tennessee/chattanooga/,https://mexicanrestaurantatlas.com/stats/
+99,Greensboro,NC,North Carolina,71,https://mexicanrestaurantatlas.com/north-carolina/greensboro/,https://mexicanrestaurantatlas.com/stats/
+100,Little Rock,AR,Arkansas,70,https://mexicanrestaurantatlas.com/arkansas/little-rock/,https://mexicanrestaurantatlas.com/stats/
+101,Kansas City,KS,Kansas,68,https://mexicanrestaurantatlas.com/kansas/kansas-city/,https://mexicanrestaurantatlas.com/stats/
+102,Santa Rosa,CA,California,68,https://mexicanrestaurantatlas.com/california/santa-rosa/,https://mexicanrestaurantatlas.com/stats/
+103,Durham,NC,North Carolina,67,https://mexicanrestaurantatlas.com/north-carolina/durham/,https://mexicanrestaurantatlas.com/stats/
+104,Madison,WI,Wisconsin,67,https://mexicanrestaurantatlas.com/wisconsin/madison/,https://mexicanrestaurantatlas.com/stats/
+105,Salem,OR,Oregon,67,https://mexicanrestaurantatlas.com/oregon/salem/,https://mexicanrestaurantatlas.com/stats/
+106,Baton Rouge,LA,Louisiana,66,https://mexicanrestaurantatlas.com/louisiana/baton-rouge/,https://mexicanrestaurantatlas.com/stats/
+107,Oceanside,CA,California,66,https://mexicanrestaurantatlas.com/california/oceanside/,https://mexicanrestaurantatlas.com/stats/
+108,Tyler,TX,Texas,66,https://mexicanrestaurantatlas.com/texas/tyler/,https://mexicanrestaurantatlas.com/stats/
+109,Whittier,CA,California,66,https://mexicanrestaurantatlas.com/california/whittier/,https://mexicanrestaurantatlas.com/stats/
+110,Des Moines,IA,Iowa,65,https://mexicanrestaurantatlas.com/iowa/des-moines/,https://mexicanrestaurantatlas.com/stats/
+111,Detroit,MI,Michigan,65,https://mexicanrestaurantatlas.com/michigan/detroit/,https://mexicanrestaurantatlas.com/stats/
+112,North Las Vegas,NV,Nevada,65,https://mexicanrestaurantatlas.com/nevada/north-las-vegas/,https://mexicanrestaurantatlas.com/stats/
+113,Huntington Beach,CA,California,64,https://mexicanrestaurantatlas.com/california/huntington-beach/,https://mexicanrestaurantatlas.com/stats/
+114,Ontario,CA,California,64,https://mexicanrestaurantatlas.com/california/ontario/,https://mexicanrestaurantatlas.com/stats/
+115,Salinas,CA,California,64,https://mexicanrestaurantatlas.com/california/salinas/,https://mexicanrestaurantatlas.com/stats/
+116,Harlingen,TX,Texas,63,https://mexicanrestaurantatlas.com/texas/harlingen/,https://mexicanrestaurantatlas.com/stats/
+117,Passaic,NJ,New Jersey,63,https://mexicanrestaurantatlas.com/new-jersey/passaic/,https://mexicanrestaurantatlas.com/stats/
+118,Springfield,MO,Missouri,63,https://mexicanrestaurantatlas.com/missouri/springfield/,https://mexicanrestaurantatlas.com/stats/
+119,Gilbert,AZ,Arizona,62,https://mexicanrestaurantatlas.com/arizona/gilbert/,https://mexicanrestaurantatlas.com/stats/
+120,Lakewood,CO,Colorado,62,https://mexicanrestaurantatlas.com/colorado/lakewood/,https://mexicanrestaurantatlas.com/stats/
+121,Tallahassee,FL,Florida,62,https://mexicanrestaurantatlas.com/florida/tallahassee/,https://mexicanrestaurantatlas.com/stats/
+122,Wilmington,NC,North Carolina,62,https://mexicanrestaurantatlas.com/north-carolina/wilmington/,https://mexicanrestaurantatlas.com/stats/
+123,Yuma,AZ,Arizona,62,https://mexicanrestaurantatlas.com/arizona/yuma/,https://mexicanrestaurantatlas.com/stats/
+124,Columbia,SC,South Carolina,61,https://mexicanrestaurantatlas.com/south-carolina/columbia/,https://mexicanrestaurantatlas.com/stats/
+125,Huntsville,AL,Alabama,60,https://mexicanrestaurantatlas.com/alabama/huntsville/,https://mexicanrestaurantatlas.com/stats/
+126,Pharr,TX,Texas,60,https://mexicanrestaurantatlas.com/texas/pharr/,https://mexicanrestaurantatlas.com/stats/
+127,Vancouver,WA,Washington,60,https://mexicanrestaurantatlas.com/washington/vancouver/,https://mexicanrestaurantatlas.com/stats/
+128,Corona,CA,California,59,https://mexicanrestaurantatlas.com/california/corona/,https://mexicanrestaurantatlas.com/stats/
+129,Fort Myers,FL,Florida,59,https://mexicanrestaurantatlas.com/florida/fort-myers/,https://mexicanrestaurantatlas.com/stats/
+130,Pomona,CA,California,59,https://mexicanrestaurantatlas.com/california/pomona/,https://mexicanrestaurantatlas.com/stats/
+131,Pueblo,CO,Colorado,59,https://mexicanrestaurantatlas.com/colorado/pueblo/,https://mexicanrestaurantatlas.com/stats/
+132,San Angelo,TX,Texas,59,https://mexicanrestaurantatlas.com/texas/san-angelo/,https://mexicanrestaurantatlas.com/stats/
+133,Asheville,NC,North Carolina,58,https://mexicanrestaurantatlas.com/north-carolina/asheville/,https://mexicanrestaurantatlas.com/stats/
+134,Henderson,NV,Nevada,58,https://mexicanrestaurantatlas.com/nevada/henderson/,https://mexicanrestaurantatlas.com/stats/
+135,Pasadena,TX,Texas,57,https://mexicanrestaurantatlas.com/texas/pasadena/,https://mexicanrestaurantatlas.com/stats/
+136,Tacoma,WA,Washington,57,https://mexicanrestaurantatlas.com/washington/tacoma/,https://mexicanrestaurantatlas.com/stats/
+137,El Cajon,CA,California,55,https://mexicanrestaurantatlas.com/california/el-cajon/,https://mexicanrestaurantatlas.com/stats/
+138,Grand Rapids,MI,Michigan,55,https://mexicanrestaurantatlas.com/michigan/grand-rapids/,https://mexicanrestaurantatlas.com/stats/
+139,Lincoln,NE,Nebraska,55,https://mexicanrestaurantatlas.com/nebraska/lincoln/,https://mexicanrestaurantatlas.com/stats/
+140,Pasadena,CA,California,55,https://mexicanrestaurantatlas.com/california/pasadena/,https://mexicanrestaurantatlas.com/stats/
+141,Spokane,WA,Washington,55,https://mexicanrestaurantatlas.com/washington/spokane/,https://mexicanrestaurantatlas.com/stats/
+142,Topeka,KS,Kansas,55,https://mexicanrestaurantatlas.com/kansas/topeka/,https://mexicanrestaurantatlas.com/stats/
+143,West Valley City,UT,Utah,55,https://mexicanrestaurantatlas.com/utah/west-valley-city/,https://mexicanrestaurantatlas.com/stats/
+144,Boise,ID,Idaho,54,https://mexicanrestaurantatlas.com/idaho/boise/,https://mexicanrestaurantatlas.com/stats/
+145,El Monte,CA,California,54,https://mexicanrestaurantatlas.com/california/el-monte/,https://mexicanrestaurantatlas.com/stats/
+146,La Puente,CA,California,54,https://mexicanrestaurantatlas.com/california/la-puente/,https://mexicanrestaurantatlas.com/stats/
+147,Orange,CA,California,54,https://mexicanrestaurantatlas.com/california/orange/,https://mexicanrestaurantatlas.com/stats/
+148,Yakima,WA,Washington,54,https://mexicanrestaurantatlas.com/washington/yakima/,https://mexicanrestaurantatlas.com/stats/
+149,Longview,TX,Texas,53,https://mexicanrestaurantatlas.com/texas/longview/,https://mexicanrestaurantatlas.com/stats/
+150,Moreno Valley,CA,California,53,https://mexicanrestaurantatlas.com/california/moreno-valley/,https://mexicanrestaurantatlas.com/stats/
+151,Wilmington,DE,Delaware,53,https://mexicanrestaurantatlas.com/delaware/wilmington/,https://mexicanrestaurantatlas.com/stats/
+152,Birmingham,AL,Alabama,52,https://mexicanrestaurantatlas.com/alabama/birmingham/,https://mexicanrestaurantatlas.com/stats/
+153,Eugene,OR,Oregon,52,https://mexicanrestaurantatlas.com/oregon/eugene/,https://mexicanrestaurantatlas.com/stats/
+154,Fort Collins,CO,Colorado,52,https://mexicanrestaurantatlas.com/colorado/fort-collins/,https://mexicanrestaurantatlas.com/stats/
+155,Huntington Park,CA,California,52,https://mexicanrestaurantatlas.com/california/huntington-park/,https://mexicanrestaurantatlas.com/stats/
+156,Murfreesboro,TN,Tennessee,52,https://mexicanrestaurantatlas.com/tennessee/murfreesboro/,https://mexicanrestaurantatlas.com/stats/
+157,Vista,CA,California,52,https://mexicanrestaurantatlas.com/california/vista/,https://mexicanrestaurantatlas.com/stats/
+158,Norcross,GA,Georgia,51,https://mexicanrestaurantatlas.com/georgia/norcross/,https://mexicanrestaurantatlas.com/stats/
+159,Santa Barbara,CA,California,51,https://mexicanrestaurantatlas.com/california/santa-barbara/,https://mexicanrestaurantatlas.com/stats/
+160,Temecula,CA,California,51,https://mexicanrestaurantatlas.com/california/temecula/,https://mexicanrestaurantatlas.com/stats/
+161,Victorville,CA,California,51,https://mexicanrestaurantatlas.com/california/victorville/,https://mexicanrestaurantatlas.com/stats/
+162,Winston-Salem,NC,North Carolina,51,https://mexicanrestaurantatlas.com/north-carolina/winston-salem/,https://mexicanrestaurantatlas.com/stats/
+163,Palmdale,CA,California,50,https://mexicanrestaurantatlas.com/california/palmdale/,https://mexicanrestaurantatlas.com/stats/
+164,Aurora,IL,Illinois,49,https://mexicanrestaurantatlas.com/illinois/aurora/,https://mexicanrestaurantatlas.com/stats/
+165,Clearwater,FL,Florida,49,https://mexicanrestaurantatlas.com/florida/clearwater/,https://mexicanrestaurantatlas.com/stats/
+166,Humble,TX,Texas,49,https://mexicanrestaurantatlas.com/texas/humble/,https://mexicanrestaurantatlas.com/stats/
+167,Inglewood,CA,California,49,https://mexicanrestaurantatlas.com/california/inglewood/,https://mexicanrestaurantatlas.com/stats/
+168,Joliet,IL,Illinois,49,https://mexicanrestaurantatlas.com/illinois/joliet/,https://mexicanrestaurantatlas.com/stats/
+169,Littleton,CO,Colorado,49,https://mexicanrestaurantatlas.com/colorado/littleton/,https://mexicanrestaurantatlas.com/stats/
+170,Naples,FL,Florida,49,https://mexicanrestaurantatlas.com/florida/naples/,https://mexicanrestaurantatlas.com/stats/
+171,Pensacola,FL,Florida,49,https://mexicanrestaurantatlas.com/florida/pensacola/,https://mexicanrestaurantatlas.com/stats/
+172,Ventura,CA,California,49,https://mexicanrestaurantatlas.com/california/ventura/,https://mexicanrestaurantatlas.com/stats/
+173,Visalia,CA,California,49,https://mexicanrestaurantatlas.com/california/visalia/,https://mexicanrestaurantatlas.com/stats/
+174,Baytown,TX,Texas,48,https://mexicanrestaurantatlas.com/texas/baytown/,https://mexicanrestaurantatlas.com/stats/
+175,Lancaster,CA,California,48,https://mexicanrestaurantatlas.com/california/lancaster/,https://mexicanrestaurantatlas.com/stats/
+176,Staten Island,NY,New York,48,https://mexicanrestaurantatlas.com/new-york/staten-island/,https://mexicanrestaurantatlas.com/stats/
+177,Dayton,OH,Ohio,47,https://mexicanrestaurantatlas.com/ohio/dayton/,https://mexicanrestaurantatlas.com/stats/
+178,Grand Prairie,TX,Texas,47,https://mexicanrestaurantatlas.com/texas/grand-prairie/,https://mexicanrestaurantatlas.com/stats/
+179,Honolulu,HI,Hawaii,47,https://mexicanrestaurantatlas.com/hawaii/honolulu/,https://mexicanrestaurantatlas.com/stats/
+180,Kissimmee,FL,Florida,47,https://mexicanrestaurantatlas.com/florida/kissimmee/,https://mexicanrestaurantatlas.com/stats/
+181,New Orleans,LA,Louisiana,47,https://mexicanrestaurantatlas.com/louisiana/new-orleans/,https://mexicanrestaurantatlas.com/stats/
+182,Rochester,NY,New York,47,https://mexicanrestaurantatlas.com/new-york/rochester/,https://mexicanrestaurantatlas.com/stats/
+183,Santa Clarita,CA,California,47,https://mexicanrestaurantatlas.com/california/santa-clarita/,https://mexicanrestaurantatlas.com/stats/
+184,Jersey City,NJ,New Jersey,46,https://mexicanrestaurantatlas.com/new-jersey/jersey-city/,https://mexicanrestaurantatlas.com/stats/
+185,Longmont,CO,Colorado,46,https://mexicanrestaurantatlas.com/colorado/longmont/,https://mexicanrestaurantatlas.com/stats/
+186,New Braunfels,TX,Texas,46,https://mexicanrestaurantatlas.com/texas/new-braunfels/,https://mexicanrestaurantatlas.com/stats/
+187,Yonkers,NY,New York,46,https://mexicanrestaurantatlas.com/new-york/yonkers/,https://mexicanrestaurantatlas.com/stats/
+188,Anchorage,AK,Alaska,45,https://mexicanrestaurantatlas.com/alaska/anchorage/,https://mexicanrestaurantatlas.com/stats/
+189,Arlington,VA,Virginia,45,https://mexicanrestaurantatlas.com/virginia/arlington/,https://mexicanrestaurantatlas.com/stats/
+190,Charleston,SC,South Carolina,45,https://mexicanrestaurantatlas.com/south-carolina/charleston/,https://mexicanrestaurantatlas.com/stats/
+191,Cleveland,OH,Ohio,45,https://mexicanrestaurantatlas.com/ohio/cleveland/,https://mexicanrestaurantatlas.com/stats/
+192,Costa Mesa,CA,California,45,https://mexicanrestaurantatlas.com/california/costa-mesa/,https://mexicanrestaurantatlas.com/stats/
+193,Springdale,AR,Arkansas,45,https://mexicanrestaurantatlas.com/arkansas/springdale/,https://mexicanrestaurantatlas.com/stats/
+194,Toledo,OH,Ohio,45,https://mexicanrestaurantatlas.com/ohio/toledo/,https://mexicanrestaurantatlas.com/stats/
+195,Victoria,TX,Texas,45,https://mexicanrestaurantatlas.com/texas/victoria/,https://mexicanrestaurantatlas.com/stats/
+196,Westminster,CO,Colorado,45,https://mexicanrestaurantatlas.com/colorado/westminster/,https://mexicanrestaurantatlas.com/stats/
+197,Boulder,CO,Colorado,44,https://mexicanrestaurantatlas.com/colorado/boulder/,https://mexicanrestaurantatlas.com/stats/
+198,Chesapeake,VA,Virginia,44,https://mexicanrestaurantatlas.com/virginia/chesapeake/,https://mexicanrestaurantatlas.com/stats/
+199,Clarksville,TN,Tennessee,44,https://mexicanrestaurantatlas.com/tennessee/clarksville/,https://mexicanrestaurantatlas.com/stats/
+200,Everett,WA,Washington,44,https://mexicanrestaurantatlas.com/washington/everett/,https://mexicanrestaurantatlas.com/stats/
+201,South Gate,CA,California,44,https://mexicanrestaurantatlas.com/california/south-gate/,https://mexicanrestaurantatlas.com/stats/
+202,Conroe,TX,Texas,43,https://mexicanrestaurantatlas.com/texas/conroe/,https://mexicanrestaurantatlas.com/stats/
+203,Dalton,GA,Georgia,43,https://mexicanrestaurantatlas.com/georgia/dalton/,https://mexicanrestaurantatlas.com/stats/
+204,Denton,TX,Texas,43,https://mexicanrestaurantatlas.com/texas/denton/,https://mexicanrestaurantatlas.com/stats/
+205,Lewisville,TX,Texas,43,https://mexicanrestaurantatlas.com/texas/lewisville/,https://mexicanrestaurantatlas.com/stats/
+206,Myrtle Beach,SC,South Carolina,43,https://mexicanrestaurantatlas.com/south-carolina/myrtle-beach/,https://mexicanrestaurantatlas.com/stats/
+207,Beaverton,OR,Oregon,42,https://mexicanrestaurantatlas.com/oregon/beaverton/,https://mexicanrestaurantatlas.com/stats/
+208,Cypress,TX,Texas,42,https://mexicanrestaurantatlas.com/texas/cypress/,https://mexicanrestaurantatlas.com/stats/
+209,Frisco,TX,Texas,42,https://mexicanrestaurantatlas.com/texas/frisco/,https://mexicanrestaurantatlas.com/stats/
+210,Lawrenceville,GA,Georgia,42,https://mexicanrestaurantatlas.com/georgia/lawrenceville/,https://mexicanrestaurantatlas.com/stats/
+211,Norfolk,VA,Virginia,42,https://mexicanrestaurantatlas.com/virginia/norfolk/,https://mexicanrestaurantatlas.com/stats/
+212,Rancho Cucamonga,CA,California,42,https://mexicanrestaurantatlas.com/california/rancho-cucamonga/,https://mexicanrestaurantatlas.com/stats/
+213,Alexandria,VA,Virginia,41,https://mexicanrestaurantatlas.com/virginia/alexandria/,https://mexicanrestaurantatlas.com/stats/
+214,Compton,CA,California,41,https://mexicanrestaurantatlas.com/california/compton/,https://mexicanrestaurantatlas.com/stats/
+215,Fort Lauderdale,FL,Florida,41,https://mexicanrestaurantatlas.com/florida/fort-lauderdale/,https://mexicanrestaurantatlas.com/stats/
+216,Gainesville,GA,Georgia,41,https://mexicanrestaurantatlas.com/georgia/gainesville/,https://mexicanrestaurantatlas.com/stats/
+217,Greeley,CO,Colorado,41,https://mexicanrestaurantatlas.com/colorado/greeley/,https://mexicanrestaurantatlas.com/stats/
+218,Hillsboro,OR,Oregon,41,https://mexicanrestaurantatlas.com/oregon/hillsboro/,https://mexicanrestaurantatlas.com/stats/
+219,Lynwood,CA,California,41,https://mexicanrestaurantatlas.com/california/lynwood/,https://mexicanrestaurantatlas.com/stats/
+220,Sparks,NV,Nevada,41,https://mexicanrestaurantatlas.com/nevada/sparks/,https://mexicanrestaurantatlas.com/stats/
+221,West Palm Beach,FL,Florida,41,https://mexicanrestaurantatlas.com/florida/west-palm-beach/,https://mexicanrestaurantatlas.com/stats/
+222,Cedar Rapids,IA,Iowa,40,https://mexicanrestaurantatlas.com/iowa/cedar-rapids/,https://mexicanrestaurantatlas.com/stats/
+223,Eagle Pass,TX,Texas,40,https://mexicanrestaurantatlas.com/texas/eagle-pass/,https://mexicanrestaurantatlas.com/stats/
+224,Irvine,CA,California,40,https://mexicanrestaurantatlas.com/california/irvine/,https://mexicanrestaurantatlas.com/stats/
+225,Ogden,UT,Utah,40,https://mexicanrestaurantatlas.com/utah/ogden/,https://mexicanrestaurantatlas.com/stats/
+226,Overland Park,KS,Kansas,40,https://mexicanrestaurantatlas.com/kansas/overland-park/,https://mexicanrestaurantatlas.com/stats/
+227,Pico Rivera,CA,California,40,https://mexicanrestaurantatlas.com/california/pico-rivera/,https://mexicanrestaurantatlas.com/stats/
+228,Round Rock,TX,Texas,40,https://mexicanrestaurantatlas.com/texas/round-rock/,https://mexicanrestaurantatlas.com/stats/
+229,San Marcos,TX,Texas,40,https://mexicanrestaurantatlas.com/texas/san-marcos/,https://mexicanrestaurantatlas.com/stats/
+230,Sugar Land,TX,Texas,40,https://mexicanrestaurantatlas.com/texas/sugar-land/,https://mexicanrestaurantatlas.com/stats/
+231,Charlottesville,VA,Virginia,39,https://mexicanrestaurantatlas.com/virginia/charlottesville/,https://mexicanrestaurantatlas.com/stats/
+232,Davenport,IA,Iowa,39,https://mexicanrestaurantatlas.com/iowa/davenport/,https://mexicanrestaurantatlas.com/stats/
+233,Downey,CA,California,39,https://mexicanrestaurantatlas.com/california/downey/,https://mexicanrestaurantatlas.com/stats/
+234,Fayetteville,NC,North Carolina,39,https://mexicanrestaurantatlas.com/north-carolina/fayetteville/,https://mexicanrestaurantatlas.com/stats/
+235,Fredericksburg,VA,Virginia,39,https://mexicanrestaurantatlas.com/virginia/fredericksburg/,https://mexicanrestaurantatlas.com/stats/
+236,Medford,OR,Oregon,39,https://mexicanrestaurantatlas.com/oregon/medford/,https://mexicanrestaurantatlas.com/stats/
+237,National City,CA,California,39,https://mexicanrestaurantatlas.com/california/national-city/,https://mexicanrestaurantatlas.com/stats/
+238,Pasco,WA,Washington,39,https://mexicanrestaurantatlas.com/washington/pasco/,https://mexicanrestaurantatlas.com/stats/
+239,Peoria,AZ,Arizona,39,https://mexicanrestaurantatlas.com/arizona/peoria/,https://mexicanrestaurantatlas.com/stats/
+240,Saint Louis,MO,Missouri,39,https://mexicanrestaurantatlas.com/missouri/saint-louis/,https://mexicanrestaurantatlas.com/stats/
+241,Santa Maria,CA,California,39,https://mexicanrestaurantatlas.com/california/santa-maria/,https://mexicanrestaurantatlas.com/stats/
+242,Savannah,GA,Georgia,39,https://mexicanrestaurantatlas.com/georgia/savannah/,https://mexicanrestaurantatlas.com/stats/
+243,Torrance,CA,California,39,https://mexicanrestaurantatlas.com/california/torrance/,https://mexicanrestaurantatlas.com/stats/
+244,Abilene,TX,Texas,38,https://mexicanrestaurantatlas.com/texas/abilene/,https://mexicanrestaurantatlas.com/stats/
+245,Cicero,IL,Illinois,38,https://mexicanrestaurantatlas.com/illinois/cicero/,https://mexicanrestaurantatlas.com/stats/
+246,Evansville,IN,Indiana,38,https://mexicanrestaurantatlas.com/indiana/evansville/,https://mexicanrestaurantatlas.com/stats/
+247,McKinney,TX,Texas,38,https://mexicanrestaurantatlas.com/texas/mckinney/,https://mexicanrestaurantatlas.com/stats/
+248,North Hollywood,CA,California,38,https://mexicanrestaurantatlas.com/california/north-hollywood/,https://mexicanrestaurantatlas.com/stats/
+249,Perris,CA,California,38,https://mexicanrestaurantatlas.com/california/perris/,https://mexicanrestaurantatlas.com/stats/
+250,Roseville,CA,California,38,https://mexicanrestaurantatlas.com/california/roseville/,https://mexicanrestaurantatlas.com/stats/

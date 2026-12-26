@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1052,39431263,2.67,84.1,2.9,https://musicstoreatlas.com/stats/
+TX,Texas,612,31290831,1.96,84.0,4.2,https://musicstoreatlas.com/stats/
+NY,New York,546,19867248,2.75,84.2,2.9,https://musicstoreatlas.com/stats/
+FL,Florida,437,23372215,1.87,80.3,3.2,https://musicstoreatlas.com/stats/
+PA,Pennsylvania,387,13078751,2.96,84.5,2.6,https://musicstoreatlas.com/stats/
+IL,Illinois,365,12710158,2.87,82.5,1.4,https://musicstoreatlas.com/stats/
+OH,Ohio,309,11883304,2.6,82.8,4.5,https://musicstoreatlas.com/stats/
+NC,North Carolina,290,11046024,2.63,84.1,4.1,https://musicstoreatlas.com/stats/
+TN,Tennessee,286,7227750,3.96,80.4,5.9,https://musicstoreatlas.com/stats/
+MI,Michigan,255,10140459,2.51,80.0,1.2,https://musicstoreatlas.com/stats/
+GA,Georgia,254,11180878,2.27,88.6,2.0,https://musicstoreatlas.com/stats/
+NJ,New Jersey,228,9500851,2.4,81.6,2.6,https://musicstoreatlas.com/stats/
+MA,Massachusetts,225,7136171,3.15,87.6,3.1,https://musicstoreatlas.com/stats/
+WA,Washington,222,7958180,2.79,88.3,2.7,https://musicstoreatlas.com/stats/
+VA,Virginia,208,8811195,2.36,88.0,4.8,https://musicstoreatlas.com/stats/
+OR,Oregon,190,4272371,4.45,84.2,1.1,https://musicstoreatlas.com/stats/
+CO,Colorado,187,5957493,3.14,85.0,2.7,https://musicstoreatlas.com/stats/
+IN,Indiana,182,6924275,2.63,76.4,1.6,https://musicstoreatlas.com/stats/
+WI,Wisconsin,180,5960975,3.02,80.0,1.7,https://musicstoreatlas.com/stats/
+MD,Maryland,170,6263220,2.71,84.1,2.4,https://musicstoreatlas.com/stats/
+MO,Missouri,166,6245466,2.66,80.7,2.4,https://musicstoreatlas.com/stats/
+MN,Minnesota,160,5793151,2.76,85.6,2.5,https://musicstoreatlas.com/stats/
+AZ,Arizona,146,7582384,1.93,82.9,0.0,https://musicstoreatlas.com/stats/
+CT,Connecticut,139,3675069,3.78,86.3,2.2,https://musicstoreatlas.com/stats/
+SC,South Carolina,115,5478831,2.1,76.5,12.2,https://musicstoreatlas.com/stats/
+UT,Utah,112,3503613,3.2,89.3,4.5,https://musicstoreatlas.com/stats/
+AL,Alabama,109,5157699,2.11,76.1,0.0,https://musicstoreatlas.com/stats/
+IA,Iowa,108,3241488,3.33,81.5,0.9,https://musicstoreatlas.com/stats/
+KY,Kentucky,107,4588372,2.33,77.6,6.5,https://musicstoreatlas.com/stats/
+LA,Louisiana,96,4597740,2.09,80.2,1.0,https://musicstoreatlas.com/stats/
+OK,Oklahoma,84,4095393,2.05,79.8,1.2,https://musicstoreatlas.com/stats/
+KS,Kansas,76,2970606,2.56,78.9,2.6,https://musicstoreatlas.com/stats/
+AR,Arkansas,68,3088354,2.2,70.6,1.5,https://musicstoreatlas.com/stats/
+NV,Nevada,68,3267467,2.08,88.2,0.0,https://musicstoreatlas.com/stats/
+NM,New Mexico,62,2130256,2.91,77.4,0.0,https://musicstoreatlas.com/stats/
+NE,Nebraska,58,2005465,2.89,86.2,8.6,https://musicstoreatlas.com/stats/
+NH,New Hampshire,58,1409032,4.12,82.8,0.0,https://musicstoreatlas.com/stats/
+HI,Hawaii,54,1446146,3.73,85.2,7.4,https://musicstoreatlas.com/stats/
+MS,Mississippi,53,2943045,1.8,67.9,0.0,https://musicstoreatlas.com/stats/
+ID,Idaho,50,2001619,2.5,84.0,2.0,https://musicstoreatlas.com/stats/
+ME,Maine,47,1405012,3.35,89.4,2.1,https://musicstoreatlas.com/stats/
+WV,West Virginia,43,1769979,2.43,62.8,0.0,https://musicstoreatlas.com/stats/
+MT,Montana,41,1137233,3.61,70.7,0.0,https://musicstoreatlas.com/stats/
+RI,Rhode Island,37,1112308,3.33,83.8,5.4,https://musicstoreatlas.com/stats/
+VT,Vermont,37,648493,5.71,73.0,8.1,https://musicstoreatlas.com/stats/
+DE,Delaware,25,1051917,2.38,92.0,0.0,https://musicstoreatlas.com/stats/
+AK,Alaska,20,740133,2.7,75.0,0.0,https://musicstoreatlas.com/stats/
+SD,South Dakota,20,924669,2.16,70.0,5.0,https://musicstoreatlas.com/stats/
+WY,Wyoming,20,587618,3.4,80.0,0.0,https://musicstoreatlas.com/stats/
+ND,North Dakota,18,796568,2.26,83.3,0.0,https://musicstoreatlas.com/stats/
+DC,District of Columbia,4,702250,0.57,100.0,25.0,https://musicstoreatlas.com/stats/

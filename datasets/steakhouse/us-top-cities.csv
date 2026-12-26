@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,211,https://steakhouseatlas.com/new-york/new-york/,https://steakhouseatlas.com/stats/
+2,Las Vegas,NV,Nevada,147,https://steakhouseatlas.com/nevada/las-vegas/,https://steakhouseatlas.com/stats/
+3,Houston,TX,Texas,133,https://steakhouseatlas.com/texas/houston/,https://steakhouseatlas.com/stats/
+4,Dallas,TX,Texas,96,https://steakhouseatlas.com/texas/dallas/,https://steakhouseatlas.com/stats/
+5,Chicago,IL,Illinois,92,https://steakhouseatlas.com/illinois/chicago/,https://steakhouseatlas.com/stats/
+6,Miami,FL,Florida,89,https://steakhouseatlas.com/florida/miami/,https://steakhouseatlas.com/stats/
+7,Orlando,FL,Florida,89,https://steakhouseatlas.com/florida/orlando/,https://steakhouseatlas.com/stats/
+8,San Antonio,TX,Texas,84,https://steakhouseatlas.com/texas/san-antonio/,https://steakhouseatlas.com/stats/
+9,Atlanta,GA,Georgia,68,https://steakhouseatlas.com/georgia/atlanta/,https://steakhouseatlas.com/stats/
+10,Philadelphia,PA,Pennsylvania,67,https://steakhouseatlas.com/pennsylvania/philadelphia/,https://steakhouseatlas.com/stats/
+11,Los Angeles,CA,California,66,https://steakhouseatlas.com/california/los-angeles/,https://steakhouseatlas.com/stats/
+12,Austin,TX,Texas,63,https://steakhouseatlas.com/texas/austin/,https://steakhouseatlas.com/stats/
+13,Nashville,TN,Tennessee,63,https://steakhouseatlas.com/tennessee/nashville/,https://steakhouseatlas.com/stats/
+14,San Diego,CA,California,58,https://steakhouseatlas.com/california/san-diego/,https://steakhouseatlas.com/stats/
+15,Tampa,FL,Florida,54,https://steakhouseatlas.com/florida/tampa/,https://steakhouseatlas.com/stats/
+16,Indianapolis,IN,Indiana,52,https://steakhouseatlas.com/indiana/indianapolis/,https://steakhouseatlas.com/stats/
+17,Charlotte,NC,North Carolina,51,https://steakhouseatlas.com/north-carolina/charlotte/,https://steakhouseatlas.com/stats/
+18,Denver,CO,Colorado,51,https://steakhouseatlas.com/colorado/denver/,https://steakhouseatlas.com/stats/
+19,El Paso,TX,Texas,51,https://steakhouseatlas.com/texas/el-paso/,https://steakhouseatlas.com/stats/
+20,Scottsdale,AZ,Arizona,51,https://steakhouseatlas.com/arizona/scottsdale/,https://steakhouseatlas.com/stats/
+21,Columbus,OH,Ohio,49,https://steakhouseatlas.com/ohio/columbus/,https://steakhouseatlas.com/stats/
+22,Louisville,KY,Kentucky,49,https://steakhouseatlas.com/kentucky/louisville/,https://steakhouseatlas.com/stats/
+23,Jacksonville,FL,Florida,48,https://steakhouseatlas.com/florida/jacksonville/,https://steakhouseatlas.com/stats/
+24,Cincinnati,OH,Ohio,45,https://steakhouseatlas.com/ohio/cincinnati/,https://steakhouseatlas.com/stats/
+25,Washington,DC,District of Columbia,45,https://steakhouseatlas.com/district-of-columbia/washington/,https://steakhouseatlas.com/stats/
+26,Fort Worth,TX,Texas,44,https://steakhouseatlas.com/texas/fort-worth/,https://steakhouseatlas.com/stats/
+27,Omaha,NE,Nebraska,41,https://steakhouseatlas.com/nebraska/omaha/,https://steakhouseatlas.com/stats/
+28,Phoenix,AZ,Arizona,41,https://steakhouseatlas.com/arizona/phoenix/,https://steakhouseatlas.com/stats/
+29,Honolulu,HI,Hawaii,40,https://steakhouseatlas.com/hawaii/honolulu/,https://steakhouseatlas.com/stats/
+30,Oklahoma City,OK,Oklahoma,40,https://steakhouseatlas.com/oklahoma/oklahoma-city/,https://steakhouseatlas.com/stats/
+31,San Francisco,CA,California,39,https://steakhouseatlas.com/california/san-francisco/,https://steakhouseatlas.com/stats/
+32,Tucson,AZ,Arizona,37,https://steakhouseatlas.com/arizona/tucson/,https://steakhouseatlas.com/stats/
+33,Tulsa,OK,Oklahoma,37,https://steakhouseatlas.com/oklahoma/tulsa/,https://steakhouseatlas.com/stats/
+34,Fort Lauderdale,FL,Florida,36,https://steakhouseatlas.com/florida/fort-lauderdale/,https://steakhouseatlas.com/stats/
+35,Pittsburgh,PA,Pennsylvania,35,https://steakhouseatlas.com/pennsylvania/pittsburgh/,https://steakhouseatlas.com/stats/
+36,Boston,MA,Massachusetts,32,https://steakhouseatlas.com/massachusetts/boston/,https://steakhouseatlas.com/stats/
+37,New Orleans,LA,Louisiana,31,https://steakhouseatlas.com/louisiana/new-orleans/,https://steakhouseatlas.com/stats/
+38,Albuquerque,NM,New Mexico,29,https://steakhouseatlas.com/new-mexico/albuquerque/,https://steakhouseatlas.com/stats/
+39,Brooklyn,NY,New York,29,https://steakhouseatlas.com/new-york/brooklyn/,https://steakhouseatlas.com/stats/
+40,Buffalo,NY,New York,29,https://steakhouseatlas.com/new-york/buffalo/,https://steakhouseatlas.com/stats/
+41,Cleveland,OH,Ohio,29,https://steakhouseatlas.com/ohio/cleveland/,https://steakhouseatlas.com/stats/
+42,Kissimmee,FL,Florida,29,https://steakhouseatlas.com/florida/kissimmee/,https://steakhouseatlas.com/stats/
+43,Colorado Springs,CO,Colorado,28,https://steakhouseatlas.com/colorado/colorado-springs/,https://steakhouseatlas.com/stats/
+44,Myrtle Beach,SC,South Carolina,28,https://steakhouseatlas.com/south-carolina/myrtle-beach/,https://steakhouseatlas.com/stats/
+45,Naples,FL,Florida,28,https://steakhouseatlas.com/florida/naples/,https://steakhouseatlas.com/stats/
+46,Lexington,KY,Kentucky,27,https://steakhouseatlas.com/kentucky/lexington/,https://steakhouseatlas.com/stats/
+47,Miami Beach,FL,Florida,27,https://steakhouseatlas.com/florida/miami-beach/,https://steakhouseatlas.com/stats/
+48,Knoxville,TN,Tennessee,26,https://steakhouseatlas.com/tennessee/knoxville/,https://steakhouseatlas.com/stats/
+49,Amarillo,TX,Texas,25,https://steakhouseatlas.com/texas/amarillo/,https://steakhouseatlas.com/stats/
+50,Detroit,MI,Michigan,25,https://steakhouseatlas.com/michigan/detroit/,https://steakhouseatlas.com/stats/
+51,Kansas City,MO,Missouri,25,https://steakhouseatlas.com/missouri/kansas-city/,https://steakhouseatlas.com/stats/
+52,Plano,TX,Texas,25,https://steakhouseatlas.com/texas/plano/,https://steakhouseatlas.com/stats/
+53,Raleigh,NC,North Carolina,25,https://steakhouseatlas.com/north-carolina/raleigh/,https://steakhouseatlas.com/stats/
+54,Sarasota,FL,Florida,25,https://steakhouseatlas.com/florida/sarasota/,https://steakhouseatlas.com/stats/
+55,Seattle,WA,Washington,25,https://steakhouseatlas.com/washington/seattle/,https://steakhouseatlas.com/stats/
+56,Memphis,TN,Tennessee,24,https://steakhouseatlas.com/tennessee/memphis/,https://steakhouseatlas.com/stats/
+57,Greenville,SC,South Carolina,23,https://steakhouseatlas.com/south-carolina/greenville/,https://steakhouseatlas.com/stats/
+58,Minneapolis,MN,Minnesota,23,https://steakhouseatlas.com/minnesota/minneapolis/,https://steakhouseatlas.com/stats/
+59,Alpharetta,GA,Georgia,22,https://steakhouseatlas.com/georgia/alpharetta/,https://steakhouseatlas.com/stats/
+60,Baton Rouge,LA,Louisiana,22,https://steakhouseatlas.com/louisiana/baton-rouge/,https://steakhouseatlas.com/stats/
+61,Lubbock,TX,Texas,22,https://steakhouseatlas.com/texas/lubbock/,https://steakhouseatlas.com/stats/
+62,San Jose,CA,California,22,https://steakhouseatlas.com/california/san-jose/,https://steakhouseatlas.com/stats/
+63,St Louis,MO,Missouri,22,https://steakhouseatlas.com/missouri/st-louis/,https://steakhouseatlas.com/stats/
+64,Wichita,KS,Kansas,22,https://steakhouseatlas.com/kansas/wichita/,https://steakhouseatlas.com/stats/
+65,Boca Raton,FL,Florida,21,https://steakhouseatlas.com/florida/boca-raton/,https://steakhouseatlas.com/stats/
+66,Chattanooga,TN,Tennessee,21,https://steakhouseatlas.com/tennessee/chattanooga/,https://steakhouseatlas.com/stats/
+67,Columbia,SC,South Carolina,21,https://steakhouseatlas.com/south-carolina/columbia/,https://steakhouseatlas.com/stats/
+68,Portland,OR,Oregon,21,https://steakhouseatlas.com/oregon/portland/,https://steakhouseatlas.com/stats/
+69,Greensboro,NC,North Carolina,20,https://steakhouseatlas.com/north-carolina/greensboro/,https://steakhouseatlas.com/stats/
+70,Huntsville,AL,Alabama,20,https://steakhouseatlas.com/alabama/huntsville/,https://steakhouseatlas.com/stats/
+71,McAllen,TX,Texas,20,https://steakhouseatlas.com/texas/mcallen/,https://steakhouseatlas.com/stats/
+72,Milwaukee,WI,Wisconsin,20,https://steakhouseatlas.com/wisconsin/milwaukee/,https://steakhouseatlas.com/stats/
+73,Richmond,VA,Virginia,20,https://steakhouseatlas.com/virginia/richmond/,https://steakhouseatlas.com/stats/
+74,Virginia Beach,VA,Virginia,20,https://steakhouseatlas.com/virginia/virginia-beach/,https://steakhouseatlas.com/stats/
+75,Bakersfield,CA,California,19,https://steakhouseatlas.com/california/bakersfield/,https://steakhouseatlas.com/stats/
+76,Fresno,CA,California,19,https://steakhouseatlas.com/california/fresno/,https://steakhouseatlas.com/stats/
+77,Rochester,NY,New York,19,https://steakhouseatlas.com/new-york/rochester/,https://steakhouseatlas.com/stats/
+78,Corpus Christi,TX,Texas,18,https://steakhouseatlas.com/texas/corpus-christi/,https://steakhouseatlas.com/stats/
+79,Dayton,OH,Ohio,18,https://steakhouseatlas.com/ohio/dayton/,https://steakhouseatlas.com/stats/
+80,Doral,FL,Florida,18,https://steakhouseatlas.com/florida/doral/,https://steakhouseatlas.com/stats/
+81,Fort Wayne,IN,Indiana,18,https://steakhouseatlas.com/indiana/fort-wayne/,https://steakhouseatlas.com/stats/
+82,Henderson,NV,Nevada,18,https://steakhouseatlas.com/nevada/henderson/,https://steakhouseatlas.com/stats/
+83,Roanoke,VA,Virginia,18,https://steakhouseatlas.com/virginia/roanoke/,https://steakhouseatlas.com/stats/
+84,Sacramento,CA,California,18,https://steakhouseatlas.com/california/sacramento/,https://steakhouseatlas.com/stats/
+85,Chandler,AZ,Arizona,17,https://steakhouseatlas.com/arizona/chandler/,https://steakhouseatlas.com/stats/
+86,Charleston,SC,South Carolina,17,https://steakhouseatlas.com/south-carolina/charleston/,https://steakhouseatlas.com/stats/
+87,Reno,NV,Nevada,17,https://steakhouseatlas.com/nevada/reno/,https://steakhouseatlas.com/stats/
+88,Salt Lake City,UT,Utah,17,https://steakhouseatlas.com/utah/salt-lake-city/,https://steakhouseatlas.com/stats/
+89,Augusta,GA,Georgia,16,https://steakhouseatlas.com/georgia/augusta/,https://steakhouseatlas.com/stats/
+90,Baltimore,MD,Maryland,16,https://steakhouseatlas.com/maryland/baltimore/,https://steakhouseatlas.com/stats/
+91,Bronx,NY,New York,16,https://steakhouseatlas.com/new-york/bronx/,https://steakhouseatlas.com/stats/
+92,Clearwater,FL,Florida,16,https://steakhouseatlas.com/florida/clearwater/,https://steakhouseatlas.com/stats/
+93,Fort Myers,FL,Florida,16,https://steakhouseatlas.com/florida/fort-myers/,https://steakhouseatlas.com/stats/
+94,Little Rock,AR,Arkansas,16,https://steakhouseatlas.com/arkansas/little-rock/,https://steakhouseatlas.com/stats/
+95,Rancho Cucamonga,CA,California,16,https://steakhouseatlas.com/california/rancho-cucamonga/,https://steakhouseatlas.com/stats/
+96,Shreveport,LA,Louisiana,16,https://steakhouseatlas.com/louisiana/shreveport/,https://steakhouseatlas.com/stats/
+97,Springfield,MO,Missouri,16,https://steakhouseatlas.com/missouri/springfield/,https://steakhouseatlas.com/stats/
+98,Arlington,TX,Texas,15,https://steakhouseatlas.com/texas/arlington/,https://steakhouseatlas.com/stats/
+99,Asheville,NC,North Carolina,15,https://steakhouseatlas.com/north-carolina/asheville/,https://steakhouseatlas.com/stats/
+100,Atlantic City,NJ,New Jersey,15,https://steakhouseatlas.com/new-jersey/atlantic-city/,https://steakhouseatlas.com/stats/
+101,Birmingham,AL,Alabama,15,https://steakhouseatlas.com/alabama/birmingham/,https://steakhouseatlas.com/stats/
+102,Branson,MO,Missouri,15,https://steakhouseatlas.com/missouri/branson/,https://steakhouseatlas.com/stats/
+103,Durham,NC,North Carolina,15,https://steakhouseatlas.com/north-carolina/durham/,https://steakhouseatlas.com/stats/
+104,Grand Rapids,MI,Michigan,15,https://steakhouseatlas.com/michigan/grand-rapids/,https://steakhouseatlas.com/stats/
+105,Katy,TX,Texas,15,https://steakhouseatlas.com/texas/katy/,https://steakhouseatlas.com/stats/
+106,Madison,WI,Wisconsin,15,https://steakhouseatlas.com/wisconsin/madison/,https://steakhouseatlas.com/stats/
+107,Ocala,FL,Florida,15,https://steakhouseatlas.com/florida/ocala/,https://steakhouseatlas.com/stats/
+108,Rogers,AR,Arkansas,15,https://steakhouseatlas.com/arkansas/rogers/,https://steakhouseatlas.com/stats/
+109,St Petersburg,FL,Florida,15,https://steakhouseatlas.com/florida/st-petersburg/,https://steakhouseatlas.com/stats/
+110,West Palm Beach,FL,Florida,15,https://steakhouseatlas.com/florida/west-palm-beach/,https://steakhouseatlas.com/stats/
+111,Akron,OH,Ohio,14,https://steakhouseatlas.com/ohio/akron/,https://steakhouseatlas.com/stats/
+112,Boise,ID,Idaho,14,https://steakhouseatlas.com/idaho/boise/,https://steakhouseatlas.com/stats/
+113,Bradenton,FL,Florida,14,https://steakhouseatlas.com/florida/bradenton/,https://steakhouseatlas.com/stats/
+114,Delray Beach,FL,Florida,14,https://steakhouseatlas.com/florida/delray-beach/,https://steakhouseatlas.com/stats/
+115,Hollywood,FL,Florida,14,https://steakhouseatlas.com/florida/hollywood/,https://steakhouseatlas.com/stats/
+116,Irving,TX,Texas,14,https://steakhouseatlas.com/texas/irving/,https://steakhouseatlas.com/stats/
+117,Lansing,MI,Michigan,14,https://steakhouseatlas.com/michigan/lansing/,https://steakhouseatlas.com/stats/
+118,Mesa,AZ,Arizona,14,https://steakhouseatlas.com/arizona/mesa/,https://steakhouseatlas.com/stats/
+119,Mobile,AL,Alabama,14,https://steakhouseatlas.com/alabama/mobile/,https://steakhouseatlas.com/stats/
+120,Savannah,GA,Georgia,14,https://steakhouseatlas.com/georgia/savannah/,https://steakhouseatlas.com/stats/
+121,Anaheim,CA,California,13,https://steakhouseatlas.com/california/anaheim/,https://steakhouseatlas.com/stats/
+122,Arlington,VA,Virginia,13,https://steakhouseatlas.com/virginia/arlington/,https://steakhouseatlas.com/stats/
+123,College Station,TX,Texas,13,https://steakhouseatlas.com/texas/college-station/,https://steakhouseatlas.com/stats/
+124,Columbia,MO,Missouri,13,https://steakhouseatlas.com/missouri/columbia/,https://steakhouseatlas.com/stats/
+125,Galveston,TX,Texas,13,https://steakhouseatlas.com/texas/galveston/,https://steakhouseatlas.com/stats/
+126,Grapevine,TX,Texas,13,https://steakhouseatlas.com/texas/grapevine/,https://steakhouseatlas.com/stats/
+127,Harrisburg,PA,Pennsylvania,13,https://steakhouseatlas.com/pennsylvania/harrisburg/,https://steakhouseatlas.com/stats/
+128,Lakeland,FL,Florida,13,https://steakhouseatlas.com/florida/lakeland/,https://steakhouseatlas.com/stats/
+129,Long Beach,CA,California,13,https://steakhouseatlas.com/california/long-beach/,https://steakhouseatlas.com/stats/
+130,North Myrtle Beach,SC,South Carolina,13,https://steakhouseatlas.com/south-carolina/north-myrtle-beach/,https://steakhouseatlas.com/stats/
+131,Overland Park,KS,Kansas,13,https://steakhouseatlas.com/kansas/overland-park/,https://steakhouseatlas.com/stats/
+132,Saint Louis,MO,Missouri,13,https://steakhouseatlas.com/missouri/saint-louis/,https://steakhouseatlas.com/stats/
+133,Schaumburg,IL,Illinois,13,https://steakhouseatlas.com/illinois/schaumburg/,https://steakhouseatlas.com/stats/
+134,Springfield,IL,Illinois,13,https://steakhouseatlas.com/illinois/springfield/,https://steakhouseatlas.com/stats/
+135,The Woodlands,TX,Texas,13,https://steakhouseatlas.com/texas/the-woodlands/,https://steakhouseatlas.com/stats/
+136,Addison,TX,Texas,12,https://steakhouseatlas.com/texas/addison/,https://steakhouseatlas.com/stats/
+137,Annapolis,MD,Maryland,12,https://steakhouseatlas.com/maryland/annapolis/,https://steakhouseatlas.com/stats/
+138,Billings,MT,Montana,12,https://steakhouseatlas.com/montana/billings/,https://steakhouseatlas.com/stats/
+139,Canton,OH,Ohio,12,https://steakhouseatlas.com/ohio/canton/,https://steakhouseatlas.com/stats/
+140,Columbus,GA,Georgia,12,https://steakhouseatlas.com/georgia/columbus/,https://steakhouseatlas.com/stats/
+141,Cumming,GA,Georgia,12,https://steakhouseatlas.com/georgia/cumming/,https://steakhouseatlas.com/stats/
+142,Evansville,IN,Indiana,12,https://steakhouseatlas.com/indiana/evansville/,https://steakhouseatlas.com/stats/
+143,Green Bay,WI,Wisconsin,12,https://steakhouseatlas.com/wisconsin/green-bay/,https://steakhouseatlas.com/stats/
+144,Idaho Falls,ID,Idaho,12,https://steakhouseatlas.com/idaho/idaho-falls/,https://steakhouseatlas.com/stats/
+145,Lincoln,NE,Nebraska,12,https://steakhouseatlas.com/nebraska/lincoln/,https://steakhouseatlas.com/stats/
+146,Marietta,GA,Georgia,12,https://steakhouseatlas.com/georgia/marietta/,https://steakhouseatlas.com/stats/
+147,Montgomery,AL,Alabama,12,https://steakhouseatlas.com/alabama/montgomery/,https://steakhouseatlas.com/stats/
+148,Naperville,IL,Illinois,12,https://steakhouseatlas.com/illinois/naperville/,https://steakhouseatlas.com/stats/
+149,Newark,NJ,New Jersey,12,https://steakhouseatlas.com/new-jersey/newark/,https://steakhouseatlas.com/stats/
+150,Tallahassee,FL,Florida,12,https://steakhouseatlas.com/florida/tallahassee/,https://steakhouseatlas.com/stats/
+151,Toledo,OH,Ohio,12,https://steakhouseatlas.com/ohio/toledo/,https://steakhouseatlas.com/stats/
+152,Wilmington,DE,Delaware,12,https://steakhouseatlas.com/delaware/wilmington/,https://steakhouseatlas.com/stats/
+153,Anchorage,AK,Alaska,11,https://steakhouseatlas.com/alaska/anchorage/,https://steakhouseatlas.com/stats/
+154,Athens,GA,Georgia,11,https://steakhouseatlas.com/georgia/athens/,https://steakhouseatlas.com/stats/
+155,Bellevue,WA,Washington,11,https://steakhouseatlas.com/washington/bellevue/,https://steakhouseatlas.com/stats/
+156,Burlington,MA,Massachusetts,11,https://steakhouseatlas.com/massachusetts/burlington/,https://steakhouseatlas.com/stats/
+157,Danbury,CT,Connecticut,11,https://steakhouseatlas.com/connecticut/danbury/,https://steakhouseatlas.com/stats/
+158,Duluth,GA,Georgia,11,https://steakhouseatlas.com/georgia/duluth/,https://steakhouseatlas.com/stats/
+159,Fairfax,VA,Virginia,11,https://steakhouseatlas.com/virginia/fairfax/,https://steakhouseatlas.com/stats/
+160,Flint,MI,Michigan,11,https://steakhouseatlas.com/michigan/flint/,https://steakhouseatlas.com/stats/
+161,Greenville,NC,North Carolina,11,https://steakhouseatlas.com/north-carolina/greenville/,https://steakhouseatlas.com/stats/
+162,Irvine,CA,California,11,https://steakhouseatlas.com/california/irvine/,https://steakhouseatlas.com/stats/
+163,Jackson,MS,Mississippi,11,https://steakhouseatlas.com/mississippi/jackson/,https://steakhouseatlas.com/stats/
+164,King of Prussia,PA,Pennsylvania,11,https://steakhouseatlas.com/pennsylvania/king-of-prussia/,https://steakhouseatlas.com/stats/
+165,Lynchburg,VA,Virginia,11,https://steakhouseatlas.com/virginia/lynchburg/,https://steakhouseatlas.com/stats/
+166,Murfreesboro,TN,Tennessee,11,https://steakhouseatlas.com/tennessee/murfreesboro/,https://steakhouseatlas.com/stats/
+167,Palm Beach Gardens,FL,Florida,11,https://steakhouseatlas.com/florida/palm-beach-gardens/,https://steakhouseatlas.com/stats/
+168,Roswell,GA,Georgia,11,https://steakhouseatlas.com/georgia/roswell/,https://steakhouseatlas.com/stats/
+169,San Angelo,TX,Texas,11,https://steakhouseatlas.com/texas/san-angelo/,https://steakhouseatlas.com/stats/
+170,Syracuse,NY,New York,11,https://steakhouseatlas.com/new-york/syracuse/,https://steakhouseatlas.com/stats/
+171,Troy,MI,Michigan,11,https://steakhouseatlas.com/michigan/troy/,https://steakhouseatlas.com/stats/
+172,West Des Moines,IA,Iowa,11,https://steakhouseatlas.com/iowa/west-des-moines/,https://steakhouseatlas.com/stats/
+173,Winston-Salem,NC,North Carolina,11,https://steakhouseatlas.com/north-carolina/winston-salem/,https://steakhouseatlas.com/stats/
+174,Abilene,TX,Texas,10,https://steakhouseatlas.com/texas/abilene/,https://steakhouseatlas.com/stats/
+175,Beverly Hills,CA,California,10,https://steakhouseatlas.com/california/beverly-hills/,https://steakhouseatlas.com/stats/
+176,Bismarck,ND,North Dakota,10,https://steakhouseatlas.com/north-dakota/bismarck/,https://steakhouseatlas.com/stats/
+177,Clarksville,TN,Tennessee,10,https://steakhouseatlas.com/tennessee/clarksville/,https://steakhouseatlas.com/stats/
+178,Coral Gables,FL,Florida,10,https://steakhouseatlas.com/florida/coral-gables/,https://steakhouseatlas.com/stats/
+179,Erie,PA,Pennsylvania,10,https://steakhouseatlas.com/pennsylvania/erie/,https://steakhouseatlas.com/stats/
+180,Everett,WA,Washington,10,https://steakhouseatlas.com/washington/everett/,https://steakhouseatlas.com/stats/
+181,Frederick,MD,Maryland,10,https://steakhouseatlas.com/maryland/frederick/,https://steakhouseatlas.com/stats/
+182,Gilbert,AZ,Arizona,10,https://steakhouseatlas.com/arizona/gilbert/,https://steakhouseatlas.com/stats/
+183,Gulfport,MS,Mississippi,10,https://steakhouseatlas.com/mississippi/gulfport/,https://steakhouseatlas.com/stats/
+184,Hilton Head Island,SC,South Carolina,10,https://steakhouseatlas.com/south-carolina/hilton-head-island/,https://steakhouseatlas.com/stats/
+185,Lafayette,LA,Louisiana,10,https://steakhouseatlas.com/louisiana/lafayette/,https://steakhouseatlas.com/stats/
+186,Lancaster,PA,Pennsylvania,10,https://steakhouseatlas.com/pennsylvania/lancaster/,https://steakhouseatlas.com/stats/
+187,Laredo,TX,Texas,10,https://steakhouseatlas.com/texas/laredo/,https://steakhouseatlas.com/stats/
+188,Newport Beach,CA,California,10,https://steakhouseatlas.com/california/newport-beach/,https://steakhouseatlas.com/stats/
+189,Newport News,VA,Virginia,10,https://steakhouseatlas.com/virginia/newport-news/,https://steakhouseatlas.com/stats/
+190,Palm Desert,CA,California,10,https://steakhouseatlas.com/california/palm-desert/,https://steakhouseatlas.com/stats/
+191,Park City,UT,Utah,10,https://steakhouseatlas.com/utah/park-city/,https://steakhouseatlas.com/stats/
+192,Pasadena,CA,California,10,https://steakhouseatlas.com/california/pasadena/,https://steakhouseatlas.com/stats/
+193,Pensacola,FL,Florida,10,https://steakhouseatlas.com/florida/pensacola/,https://steakhouseatlas.com/stats/
+194,Pompano Beach,FL,Florida,10,https://steakhouseatlas.com/florida/pompano-beach/,https://steakhouseatlas.com/stats/
+195,Roseville,CA,California,10,https://steakhouseatlas.com/california/roseville/,https://steakhouseatlas.com/stats/
+196,Sanford,FL,Florida,10,https://steakhouseatlas.com/florida/sanford/,https://steakhouseatlas.com/stats/
+197,Santa Monica,CA,California,10,https://steakhouseatlas.com/california/santa-monica/,https://steakhouseatlas.com/stats/
+198,Tacoma,WA,Washington,10,https://steakhouseatlas.com/washington/tacoma/,https://steakhouseatlas.com/stats/
+199,Temecula,CA,California,10,https://steakhouseatlas.com/california/temecula/,https://steakhouseatlas.com/stats/
+200,Tyler,TX,Texas,10,https://steakhouseatlas.com/texas/tyler/,https://steakhouseatlas.com/stats/
+201,Waco,TX,Texas,10,https://steakhouseatlas.com/texas/waco/,https://steakhouseatlas.com/stats/
+202,Alexandria,VA,Virginia,9,https://steakhouseatlas.com/virginia/alexandria/,https://steakhouseatlas.com/stats/
+203,Bonita Springs,FL,Florida,9,https://steakhouseatlas.com/florida/bonita-springs/,https://steakhouseatlas.com/stats/
+204,Bowling Green,KY,Kentucky,9,https://steakhouseatlas.com/kentucky/bowling-green/,https://steakhouseatlas.com/stats/
+205,Buford,GA,Georgia,9,https://steakhouseatlas.com/georgia/buford/,https://steakhouseatlas.com/stats/
+206,Charlottesville,VA,Virginia,9,https://steakhouseatlas.com/virginia/charlottesville/,https://steakhouseatlas.com/stats/
+207,Cheyenne,WY,Wyoming,9,https://steakhouseatlas.com/wyoming/cheyenne/,https://steakhouseatlas.com/stats/
+208,Conway,AR,Arkansas,9,https://steakhouseatlas.com/arkansas/conway/,https://steakhouseatlas.com/stats/
+209,Corona,CA,California,9,https://steakhouseatlas.com/california/corona/,https://steakhouseatlas.com/stats/
+210,Costa Mesa,CA,California,9,https://steakhouseatlas.com/california/costa-mesa/,https://steakhouseatlas.com/stats/
+211,Davenport,IA,Iowa,9,https://steakhouseatlas.com/iowa/davenport/,https://steakhouseatlas.com/stats/
+212,Dothan,AL,Alabama,9,https://steakhouseatlas.com/alabama/dothan/,https://steakhouseatlas.com/stats/
+213,Fayetteville,NC,North Carolina,9,https://steakhouseatlas.com/north-carolina/fayetteville/,https://steakhouseatlas.com/stats/
+214,Florence,SC,South Carolina,9,https://steakhouseatlas.com/south-carolina/florence/,https://steakhouseatlas.com/stats/
+215,Fort Collins,CO,Colorado,9,https://steakhouseatlas.com/colorado/fort-collins/,https://steakhouseatlas.com/stats/
+216,Frisco,TX,Texas,9,https://steakhouseatlas.com/texas/frisco/,https://steakhouseatlas.com/stats/
+217,Goldsboro,NC,North Carolina,9,https://steakhouseatlas.com/north-carolina/goldsboro/,https://steakhouseatlas.com/stats/
+218,Greenwood Village,CO,Colorado,9,https://steakhouseatlas.com/colorado/greenwood-village/,https://steakhouseatlas.com/stats/
+219,Hattiesburg,MS,Mississippi,9,https://steakhouseatlas.com/mississippi/hattiesburg/,https://steakhouseatlas.com/stats/
+220,High Point,NC,North Carolina,9,https://steakhouseatlas.com/north-carolina/high-point/,https://steakhouseatlas.com/stats/
+221,Hot Springs,AR,Arkansas,9,https://steakhouseatlas.com/arkansas/hot-springs/,https://steakhouseatlas.com/stats/
+222,Johnson City,TN,Tennessee,9,https://steakhouseatlas.com/tennessee/johnson-city/,https://steakhouseatlas.com/stats/
+223,Kennesaw,GA,Georgia,9,https://steakhouseatlas.com/georgia/kennesaw/,https://steakhouseatlas.com/stats/
+224,McLean,VA,Virginia,9,https://steakhouseatlas.com/virginia/mclean/,https://steakhouseatlas.com/stats/
+225,Metairie,LA,Louisiana,9,https://steakhouseatlas.com/louisiana/metairie/,https://steakhouseatlas.com/stats/
+226,Midland,TX,Texas,9,https://steakhouseatlas.com/texas/midland/,https://steakhouseatlas.com/stats/
+227,Mishawaka,IN,Indiana,9,https://steakhouseatlas.com/indiana/mishawaka/,https://steakhouseatlas.com/stats/
+228,Modesto,CA,California,9,https://steakhouseatlas.com/california/modesto/,https://steakhouseatlas.com/stats/
+229,O'Fallon,MO,Missouri,9,https://steakhouseatlas.com/missouri/o-fallon/,https://steakhouseatlas.com/stats/
+230,Oak Brook,IL,Illinois,9,https://steakhouseatlas.com/illinois/oak-brook/,https://steakhouseatlas.com/stats/
+231,Odessa,TX,Texas,9,https://steakhouseatlas.com/texas/odessa/,https://steakhouseatlas.com/stats/
+232,Ontario,CA,California,9,https://steakhouseatlas.com/california/ontario/,https://steakhouseatlas.com/stats/
+233,Palm Springs,CA,California,9,https://steakhouseatlas.com/california/palm-springs/,https://steakhouseatlas.com/stats/
+234,Panama City,FL,Florida,9,https://steakhouseatlas.com/florida/panama-city/,https://steakhouseatlas.com/stats/
+235,Peoria,IL,Illinois,9,https://steakhouseatlas.com/illinois/peoria/,https://steakhouseatlas.com/stats/
+236,Port St Lucie,FL,Florida,9,https://steakhouseatlas.com/florida/port-st-lucie/,https://steakhouseatlas.com/stats/
+237,Rapid City,SD,South Dakota,9,https://steakhouseatlas.com/south-dakota/rapid-city/,https://steakhouseatlas.com/stats/
+238,Richardson,TX,Texas,9,https://steakhouseatlas.com/texas/richardson/,https://steakhouseatlas.com/stats/
+239,Rocky Mount,NC,North Carolina,9,https://steakhouseatlas.com/north-carolina/rocky-mount/,https://steakhouseatlas.com/stats/
+240,Sandy,UT,Utah,9,https://steakhouseatlas.com/utah/sandy/,https://steakhouseatlas.com/stats/
+241,Santa Barbara,CA,California,9,https://steakhouseatlas.com/california/santa-barbara/,https://steakhouseatlas.com/stats/
+242,Santa Fe,NM,New Mexico,9,https://steakhouseatlas.com/new-mexico/santa-fe/,https://steakhouseatlas.com/stats/
+243,Stamford,CT,Connecticut,9,https://steakhouseatlas.com/connecticut/stamford/,https://steakhouseatlas.com/stats/
+244,Sugar Land,TX,Texas,9,https://steakhouseatlas.com/texas/sugar-land/,https://steakhouseatlas.com/stats/
+245,Terre Haute,IN,Indiana,9,https://steakhouseatlas.com/indiana/terre-haute/,https://steakhouseatlas.com/stats/
+246,Thousand Oaks,CA,California,9,https://steakhouseatlas.com/california/thousand-oaks/,https://steakhouseatlas.com/stats/
+247,Tupelo,MS,Mississippi,9,https://steakhouseatlas.com/mississippi/tupelo/,https://steakhouseatlas.com/stats/
+248,Vancouver,WA,Washington,9,https://steakhouseatlas.com/washington/vancouver/,https://steakhouseatlas.com/stats/
+249,White Plains,NY,New York,9,https://steakhouseatlas.com/new-york/white-plains/,https://steakhouseatlas.com/stats/
+250,Wilmington,NC,North Carolina,9,https://steakhouseatlas.com/north-carolina/wilmington/,https://steakhouseatlas.com/stats/

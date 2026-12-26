@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,23013,39431263,58.36,46.0,21.4,https://automechanicatlas.com/stats/
+TX,Texas,19554,31290831,62.49,42.0,19.5,https://automechanicatlas.com/stats/
+FL,Florida,12733,23372215,54.48,41.7,18.9,https://automechanicatlas.com/stats/
+PA,Pennsylvania,9042,13078751,69.14,39.1,19.2,https://automechanicatlas.com/stats/
+NY,New York,8734,19867248,43.96,36.3,15.6,https://automechanicatlas.com/stats/
+IL,Illinois,7808,12710158,61.43,44.8,21.2,https://automechanicatlas.com/stats/
+OH,Ohio,7080,11883304,59.58,41.7,18.9,https://automechanicatlas.com/stats/
+NC,North Carolina,6596,11046024,59.71,40.9,19.1,https://automechanicatlas.com/stats/
+GA,Georgia,6566,11180878,58.73,40.8,19.2,https://automechanicatlas.com/stats/
+MI,Michigan,6102,10140459,60.17,42.1,20.6,https://automechanicatlas.com/stats/
+VA,Virginia,4836,8811195,54.88,45.5,23.9,https://automechanicatlas.com/stats/
+NJ,New Jersey,4514,9500851,47.51,40.3,21.1,https://automechanicatlas.com/stats/
+IN,Indiana,4412,6924275,63.72,40.4,20.4,https://automechanicatlas.com/stats/
+AZ,Arizona,4323,7582384,57.01,52.2,26.9,https://automechanicatlas.com/stats/
+MO,Missouri,3990,6245466,63.89,40.8,19.8,https://automechanicatlas.com/stats/
+TN,Tennessee,3963,7227750,54.83,40.3,20.1,https://automechanicatlas.com/stats/
+MA,Massachusetts,3906,7136171,54.74,44.9,22.2,https://automechanicatlas.com/stats/
+WA,Washington,3833,7958180,48.16,54.1,29.1,https://automechanicatlas.com/stats/
+WI,Wisconsin,3814,5960975,63.98,45.3,24.4,https://automechanicatlas.com/stats/
+CO,Colorado,3704,5957493,62.17,52.9,27.6,https://automechanicatlas.com/stats/
+MD,Maryland,3413,6263220,54.49,45.9,24.5,https://automechanicatlas.com/stats/
+MN,Minnesota,3210,5793151,55.41,48.3,26.6,https://automechanicatlas.com/stats/
+SC,South Carolina,3008,5478831,54.9,41.5,19.1,https://automechanicatlas.com/stats/
+OK,Oklahoma,2765,4095393,67.51,35.3,17.1,https://automechanicatlas.com/stats/
+KY,Kentucky,2763,4588372,60.22,34.1,15.9,https://automechanicatlas.com/stats/
+AL,Alabama,2649,5157699,51.36,35.5,15.6,https://automechanicatlas.com/stats/
+OR,Oregon,2587,4272371,60.55,49.9,27.4,https://automechanicatlas.com/stats/
+LA,Louisiana,2440,4597740,53.07,37.5,17.7,https://automechanicatlas.com/stats/
+IA,Iowa,2272,3241488,70.09,39.0,23.2,https://automechanicatlas.com/stats/
+UT,Utah,1978,3503613,56.46,51.0,27.2,https://automechanicatlas.com/stats/
+KS,Kansas,1874,2970606,63.08,39.8,20.1,https://automechanicatlas.com/stats/
+AR,Arkansas,1831,3088354,59.29,34.2,17.6,https://automechanicatlas.com/stats/
+NV,Nevada,1788,3267467,54.72,51.3,25.0,https://automechanicatlas.com/stats/
+CT,Connecticut,1734,3675069,47.18,48.9,22.9,https://automechanicatlas.com/stats/
+MS,Mississippi,1550,2943045,52.67,32.2,13.4,https://automechanicatlas.com/stats/
+NE,Nebraska,1280,2005465,63.83,41.8,25.2,https://automechanicatlas.com/stats/
+NH,New Hampshire,1261,1409032,89.49,44.4,23.0,https://automechanicatlas.com/stats/
+ID,Idaho,1252,2001619,62.55,47.6,26.8,https://automechanicatlas.com/stats/
+NM,New Mexico,1252,2130256,58.77,40.7,21.1,https://automechanicatlas.com/stats/
+ME,Maine,1225,1405012,87.19,32.0,14.2,https://automechanicatlas.com/stats/
+WV,West Virginia,1052,1769979,59.44,27.9,9.8,https://automechanicatlas.com/stats/
+MT,Montana,857,1137233,75.36,43.4,23.2,https://automechanicatlas.com/stats/
+SD,South Dakota,648,924669,70.08,42.7,18.2,https://automechanicatlas.com/stats/
+RI,Rhode Island,612,1112308,55.02,35.5,20.8,https://automechanicatlas.com/stats/
+HI,Hawaii,564,1446146,39.0,42.4,19.7,https://automechanicatlas.com/stats/
+DE,Delaware,546,1051917,51.91,44.3,22.9,https://automechanicatlas.com/stats/
+VT,Vermont,543,648493,83.73,34.8,14.4,https://automechanicatlas.com/stats/
+ND,North Dakota,515,796568,64.65,43.7,23.3,https://automechanicatlas.com/stats/
+WY,Wyoming,465,587618,79.13,39.8,16.8,https://automechanicatlas.com/stats/
+AK,Alaska,420,740133,56.75,46.9,20.7,https://automechanicatlas.com/stats/
+DC,District of Columbia,77,702250,10.96,45.5,16.9,https://automechanicatlas.com/stats/

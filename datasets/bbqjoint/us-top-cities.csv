@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,285,https://bbqjointatlas.com/texas/houston/,https://bbqjointatlas.com/stats/
+2,San Antonio,TX,Texas,231,https://bbqjointatlas.com/texas/san-antonio/,https://bbqjointatlas.com/stats/
+3,Chicago,IL,Illinois,190,https://bbqjointatlas.com/illinois/chicago/,https://bbqjointatlas.com/stats/
+4,Austin,TX,Texas,172,https://bbqjointatlas.com/texas/austin/,https://bbqjointatlas.com/stats/
+5,Dallas,TX,Texas,168,https://bbqjointatlas.com/texas/dallas/,https://bbqjointatlas.com/stats/
+6,New York,NY,New York,139,https://bbqjointatlas.com/new-york/new-york/,https://bbqjointatlas.com/stats/
+7,Los Angeles,CA,California,122,https://bbqjointatlas.com/california/los-angeles/,https://bbqjointatlas.com/stats/
+8,Las Vegas,NV,Nevada,118,https://bbqjointatlas.com/nevada/las-vegas/,https://bbqjointatlas.com/stats/
+9,Fort Worth,TX,Texas,114,https://bbqjointatlas.com/texas/fort-worth/,https://bbqjointatlas.com/stats/
+10,Atlanta,GA,Georgia,108,https://bbqjointatlas.com/georgia/atlanta/,https://bbqjointatlas.com/stats/
+11,Memphis,TN,Tennessee,105,https://bbqjointatlas.com/tennessee/memphis/,https://bbqjointatlas.com/stats/
+12,Jacksonville,FL,Florida,104,https://bbqjointatlas.com/florida/jacksonville/,https://bbqjointatlas.com/stats/
+13,Miami,FL,Florida,85,https://bbqjointatlas.com/florida/miami/,https://bbqjointatlas.com/stats/
+14,Nashville,TN,Tennessee,83,https://bbqjointatlas.com/tennessee/nashville/,https://bbqjointatlas.com/stats/
+15,Tampa,FL,Florida,83,https://bbqjointatlas.com/florida/tampa/,https://bbqjointatlas.com/stats/
+16,Indianapolis,IN,Indiana,81,https://bbqjointatlas.com/indiana/indianapolis/,https://bbqjointatlas.com/stats/
+17,Orlando,FL,Florida,81,https://bbqjointatlas.com/florida/orlando/,https://bbqjointatlas.com/stats/
+18,San Diego,CA,California,79,https://bbqjointatlas.com/california/san-diego/,https://bbqjointatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,77,https://bbqjointatlas.com/pennsylvania/philadelphia/,https://bbqjointatlas.com/stats/
+20,Phoenix,AZ,Arizona,74,https://bbqjointatlas.com/arizona/phoenix/,https://bbqjointatlas.com/stats/
+21,Louisville,KY,Kentucky,73,https://bbqjointatlas.com/kentucky/louisville/,https://bbqjointatlas.com/stats/
+22,Tulsa,OK,Oklahoma,70,https://bbqjointatlas.com/oklahoma/tulsa/,https://bbqjointatlas.com/stats/
+23,Portland,OR,Oregon,68,https://bbqjointatlas.com/oregon/portland/,https://bbqjointatlas.com/stats/
+24,Denver,CO,Colorado,67,https://bbqjointatlas.com/colorado/denver/,https://bbqjointatlas.com/stats/
+25,Oklahoma City,OK,Oklahoma,62,https://bbqjointatlas.com/oklahoma/oklahoma-city/,https://bbqjointatlas.com/stats/
+26,Charlotte,NC,North Carolina,59,https://bbqjointatlas.com/north-carolina/charlotte/,https://bbqjointatlas.com/stats/
+27,Kansas City,MO,Missouri,56,https://bbqjointatlas.com/missouri/kansas-city/,https://bbqjointatlas.com/stats/
+28,Seattle,WA,Washington,56,https://bbqjointatlas.com/washington/seattle/,https://bbqjointatlas.com/stats/
+29,Sacramento,CA,California,55,https://bbqjointatlas.com/california/sacramento/,https://bbqjointatlas.com/stats/
+30,Knoxville,TN,Tennessee,51,https://bbqjointatlas.com/tennessee/knoxville/,https://bbqjointatlas.com/stats/
+31,Brooklyn,NY,New York,50,https://bbqjointatlas.com/new-york/brooklyn/,https://bbqjointatlas.com/stats/
+32,Cincinnati,OH,Ohio,50,https://bbqjointatlas.com/ohio/cincinnati/,https://bbqjointatlas.com/stats/
+33,Colorado Springs,CO,Colorado,48,https://bbqjointatlas.com/colorado/colorado-springs/,https://bbqjointatlas.com/stats/
+34,Honolulu,HI,Hawaii,48,https://bbqjointatlas.com/hawaii/honolulu/,https://bbqjointatlas.com/stats/
+35,Corpus Christi,TX,Texas,46,https://bbqjointatlas.com/texas/corpus-christi/,https://bbqjointatlas.com/stats/
+36,Milwaukee,WI,Wisconsin,45,https://bbqjointatlas.com/wisconsin/milwaukee/,https://bbqjointatlas.com/stats/
+37,Omaha,NE,Nebraska,45,https://bbqjointatlas.com/nebraska/omaha/,https://bbqjointatlas.com/stats/
+38,San Francisco,CA,California,45,https://bbqjointatlas.com/california/san-francisco/,https://bbqjointatlas.com/stats/
+39,St Louis,MO,Missouri,45,https://bbqjointatlas.com/missouri/st-louis/,https://bbqjointatlas.com/stats/
+40,Albuquerque,NM,New Mexico,44,https://bbqjointatlas.com/new-mexico/albuquerque/,https://bbqjointatlas.com/stats/
+41,Columbus,OH,Ohio,44,https://bbqjointatlas.com/ohio/columbus/,https://bbqjointatlas.com/stats/
+42,Detroit,MI,Michigan,44,https://bbqjointatlas.com/michigan/detroit/,https://bbqjointatlas.com/stats/
+43,Tucson,AZ,Arizona,44,https://bbqjointatlas.com/arizona/tucson/,https://bbqjointatlas.com/stats/
+44,Richmond,VA,Virginia,42,https://bbqjointatlas.com/virginia/richmond/,https://bbqjointatlas.com/stats/
+45,Shreveport,LA,Louisiana,42,https://bbqjointatlas.com/louisiana/shreveport/,https://bbqjointatlas.com/stats/
+46,Savannah,GA,Georgia,41,https://bbqjointatlas.com/georgia/savannah/,https://bbqjointatlas.com/stats/
+47,Baton Rouge,LA,Louisiana,40,https://bbqjointatlas.com/louisiana/baton-rouge/,https://bbqjointatlas.com/stats/
+48,Birmingham,AL,Alabama,40,https://bbqjointatlas.com/alabama/birmingham/,https://bbqjointatlas.com/stats/
+49,Chattanooga,TN,Tennessee,40,https://bbqjointatlas.com/tennessee/chattanooga/,https://bbqjointatlas.com/stats/
+50,Columbia,SC,South Carolina,40,https://bbqjointatlas.com/south-carolina/columbia/,https://bbqjointatlas.com/stats/
+51,Greenville,SC,South Carolina,40,https://bbqjointatlas.com/south-carolina/greenville/,https://bbqjointatlas.com/stats/
+52,Baltimore,MD,Maryland,39,https://bbqjointatlas.com/maryland/baltimore/,https://bbqjointatlas.com/stats/
+53,Huntsville,AL,Alabama,39,https://bbqjointatlas.com/alabama/huntsville/,https://bbqjointatlas.com/stats/
+54,Oakland,CA,California,39,https://bbqjointatlas.com/california/oakland/,https://bbqjointatlas.com/stats/
+55,Pittsburgh,PA,Pennsylvania,39,https://bbqjointatlas.com/pennsylvania/pittsburgh/,https://bbqjointatlas.com/stats/
+56,Raleigh,NC,North Carolina,39,https://bbqjointatlas.com/north-carolina/raleigh/,https://bbqjointatlas.com/stats/
+57,Washington,DC,District of Columbia,38,https://bbqjointatlas.com/district-of-columbia/washington/,https://bbqjointatlas.com/stats/
+58,Arlington,TX,Texas,37,https://bbqjointatlas.com/texas/arlington/,https://bbqjointatlas.com/stats/
+59,Cleveland,OH,Ohio,37,https://bbqjointatlas.com/ohio/cleveland/,https://bbqjointatlas.com/stats/
+60,Marietta,GA,Georgia,37,https://bbqjointatlas.com/georgia/marietta/,https://bbqjointatlas.com/stats/
+61,San Jose,CA,California,37,https://bbqjointatlas.com/california/san-jose/,https://bbqjointatlas.com/stats/
+62,Springfield,MO,Missouri,36,https://bbqjointatlas.com/missouri/springfield/,https://bbqjointatlas.com/stats/
+63,Little Rock,AR,Arkansas,34,https://bbqjointatlas.com/arkansas/little-rock/,https://bbqjointatlas.com/stats/
+64,Plano,TX,Texas,34,https://bbqjointatlas.com/texas/plano/,https://bbqjointatlas.com/stats/
+65,Bakersfield,CA,California,33,https://bbqjointatlas.com/california/bakersfield/,https://bbqjointatlas.com/stats/
+66,El Paso,TX,Texas,33,https://bbqjointatlas.com/texas/el-paso/,https://bbqjointatlas.com/stats/
+67,Minneapolis,MN,Minnesota,33,https://bbqjointatlas.com/minnesota/minneapolis/,https://bbqjointatlas.com/stats/
+68,Pensacola,FL,Florida,33,https://bbqjointatlas.com/florida/pensacola/,https://bbqjointatlas.com/stats/
+69,Virginia Beach,VA,Virginia,32,https://bbqjointatlas.com/virginia/virginia-beach/,https://bbqjointatlas.com/stats/
+70,Waco,TX,Texas,32,https://bbqjointatlas.com/texas/waco/,https://bbqjointatlas.com/stats/
+71,Kansas City,KS,Kansas,31,https://bbqjointatlas.com/kansas/kansas-city/,https://bbqjointatlas.com/stats/
+72,Katy,TX,Texas,31,https://bbqjointatlas.com/texas/katy/,https://bbqjointatlas.com/stats/
+73,Lubbock,TX,Texas,31,https://bbqjointatlas.com/texas/lubbock/,https://bbqjointatlas.com/stats/
+74,New Orleans,LA,Louisiana,31,https://bbqjointatlas.com/louisiana/new-orleans/,https://bbqjointatlas.com/stats/
+75,Spring,TX,Texas,31,https://bbqjointatlas.com/texas/spring/,https://bbqjointatlas.com/stats/
+76,Tallahassee,FL,Florida,31,https://bbqjointatlas.com/florida/tallahassee/,https://bbqjointatlas.com/stats/
+77,Lakeland,FL,Florida,30,https://bbqjointatlas.com/florida/lakeland/,https://bbqjointatlas.com/stats/
+78,Buffalo,NY,New York,29,https://bbqjointatlas.com/new-york/buffalo/,https://bbqjointatlas.com/stats/
+79,Columbus,GA,Georgia,29,https://bbqjointatlas.com/georgia/columbus/,https://bbqjointatlas.com/stats/
+80,Fort Myers,FL,Florida,29,https://bbqjointatlas.com/florida/fort-myers/,https://bbqjointatlas.com/stats/
+81,Lexington,KY,Kentucky,29,https://bbqjointatlas.com/kentucky/lexington/,https://bbqjointatlas.com/stats/
+82,Wichita,KS,Kansas,29,https://bbqjointatlas.com/kansas/wichita/,https://bbqjointatlas.com/stats/
+83,Amarillo,TX,Texas,28,https://bbqjointatlas.com/texas/amarillo/,https://bbqjointatlas.com/stats/
+84,Sarasota,FL,Florida,28,https://bbqjointatlas.com/florida/sarasota/,https://bbqjointatlas.com/stats/
+85,Fort Wayne,IN,Indiana,26,https://bbqjointatlas.com/indiana/fort-wayne/,https://bbqjointatlas.com/stats/
+86,Jackson,MS,Mississippi,26,https://bbqjointatlas.com/mississippi/jackson/,https://bbqjointatlas.com/stats/
+87,Mobile,AL,Alabama,26,https://bbqjointatlas.com/alabama/mobile/,https://bbqjointatlas.com/stats/
+88,New Braunfels,TX,Texas,26,https://bbqjointatlas.com/texas/new-braunfels/,https://bbqjointatlas.com/stats/
+89,Newark,NJ,New Jersey,26,https://bbqjointatlas.com/new-jersey/newark/,https://bbqjointatlas.com/stats/
+90,Ocala,FL,Florida,26,https://bbqjointatlas.com/florida/ocala/,https://bbqjointatlas.com/stats/
+91,Flushing,NY,New York,25,https://bbqjointatlas.com/new-york/flushing/,https://bbqjointatlas.com/stats/
+92,Lincoln,NE,Nebraska,25,https://bbqjointatlas.com/nebraska/lincoln/,https://bbqjointatlas.com/stats/
+93,Long Beach,CA,California,25,https://bbqjointatlas.com/california/long-beach/,https://bbqjointatlas.com/stats/
+94,Conroe,TX,Texas,24,https://bbqjointatlas.com/texas/conroe/,https://bbqjointatlas.com/stats/
+95,Fort Lauderdale,FL,Florida,24,https://bbqjointatlas.com/florida/fort-lauderdale/,https://bbqjointatlas.com/stats/
+96,Jackson,TN,Tennessee,24,https://bbqjointatlas.com/tennessee/jackson/,https://bbqjointatlas.com/stats/
+97,Mesa,AZ,Arizona,24,https://bbqjointatlas.com/arizona/mesa/,https://bbqjointatlas.com/stats/
+98,Overland Park,KS,Kansas,24,https://bbqjointatlas.com/kansas/overland-park/,https://bbqjointatlas.com/stats/
+99,Rochester,NY,New York,24,https://bbqjointatlas.com/new-york/rochester/,https://bbqjointatlas.com/stats/
+100,Asheville,NC,North Carolina,23,https://bbqjointatlas.com/north-carolina/asheville/,https://bbqjointatlas.com/stats/
+101,Fresno,CA,California,23,https://bbqjointatlas.com/california/fresno/,https://bbqjointatlas.com/stats/
+102,West Palm Beach,FL,Florida,23,https://bbqjointatlas.com/florida/west-palm-beach/,https://bbqjointatlas.com/stats/
+103,Augusta,GA,Georgia,22,https://bbqjointatlas.com/georgia/augusta/,https://bbqjointatlas.com/stats/
+104,Brownsville,TX,Texas,22,https://bbqjointatlas.com/texas/brownsville/,https://bbqjointatlas.com/stats/
+105,Jonesboro,AR,Arkansas,22,https://bbqjointatlas.com/arkansas/jonesboro/,https://bbqjointatlas.com/stats/
+106,Killeen,TX,Texas,22,https://bbqjointatlas.com/texas/killeen/,https://bbqjointatlas.com/stats/
+107,Macon,GA,Georgia,22,https://bbqjointatlas.com/georgia/macon/,https://bbqjointatlas.com/stats/
+108,Baytown,TX,Texas,21,https://bbqjointatlas.com/texas/baytown/,https://bbqjointatlas.com/stats/
+109,Clarksville,TN,Tennessee,21,https://bbqjointatlas.com/tennessee/clarksville/,https://bbqjointatlas.com/stats/
+110,Garland,TX,Texas,21,https://bbqjointatlas.com/texas/garland/,https://bbqjointatlas.com/stats/
+111,St Petersburg,FL,Florida,21,https://bbqjointatlas.com/florida/st-petersburg/,https://bbqjointatlas.com/stats/
+112,Tyler,TX,Texas,21,https://bbqjointatlas.com/texas/tyler/,https://bbqjointatlas.com/stats/
+113,Des Moines,IA,Iowa,20,https://bbqjointatlas.com/iowa/des-moines/,https://bbqjointatlas.com/stats/
+114,Durham,NC,North Carolina,20,https://bbqjointatlas.com/north-carolina/durham/,https://bbqjointatlas.com/stats/
+115,Fayetteville,NC,North Carolina,20,https://bbqjointatlas.com/north-carolina/fayetteville/,https://bbqjointatlas.com/stats/
+116,Fort Pierce,FL,Florida,20,https://bbqjointatlas.com/florida/fort-pierce/,https://bbqjointatlas.com/stats/
+117,Saint Louis,MO,Missouri,20,https://bbqjointatlas.com/missouri/saint-louis/,https://bbqjointatlas.com/stats/
+118,Tacoma,WA,Washington,20,https://bbqjointatlas.com/washington/tacoma/,https://bbqjointatlas.com/stats/
+119,Arlington,VA,Virginia,19,https://bbqjointatlas.com/virginia/arlington/,https://bbqjointatlas.com/stats/
+120,Boston,MA,Massachusetts,19,https://bbqjointatlas.com/massachusetts/boston/,https://bbqjointatlas.com/stats/
+121,Charleston,SC,South Carolina,19,https://bbqjointatlas.com/south-carolina/charleston/,https://bbqjointatlas.com/stats/
+122,Fayetteville,AR,Arkansas,19,https://bbqjointatlas.com/arkansas/fayetteville/,https://bbqjointatlas.com/stats/
+123,Flint,MI,Michigan,19,https://bbqjointatlas.com/michigan/flint/,https://bbqjointatlas.com/stats/
+124,Hattiesburg,MS,Mississippi,19,https://bbqjointatlas.com/mississippi/hattiesburg/,https://bbqjointatlas.com/stats/
+125,North Little Rock,AR,Arkansas,19,https://bbqjointatlas.com/arkansas/north-little-rock/,https://bbqjointatlas.com/stats/
+126,San Angelo,TX,Texas,19,https://bbqjointatlas.com/texas/san-angelo/,https://bbqjointatlas.com/stats/
+127,Winter Haven,FL,Florida,19,https://bbqjointatlas.com/florida/winter-haven/,https://bbqjointatlas.com/stats/
+128,Akron,OH,Ohio,18,https://bbqjointatlas.com/ohio/akron/,https://bbqjointatlas.com/stats/
+129,Aurora,CO,Colorado,18,https://bbqjointatlas.com/colorado/aurora/,https://bbqjointatlas.com/stats/
+130,Dayton,OH,Ohio,18,https://bbqjointatlas.com/ohio/dayton/,https://bbqjointatlas.com/stats/
+131,Decatur,GA,Georgia,18,https://bbqjointatlas.com/georgia/decatur/,https://bbqjointatlas.com/stats/
+132,Evansville,IN,Indiana,18,https://bbqjointatlas.com/indiana/evansville/,https://bbqjointatlas.com/stats/
+133,Florence,SC,South Carolina,18,https://bbqjointatlas.com/south-carolina/florence/,https://bbqjointatlas.com/stats/
+134,Frisco,TX,Texas,18,https://bbqjointatlas.com/texas/frisco/,https://bbqjointatlas.com/stats/
+135,Gainesville,FL,Florida,18,https://bbqjointatlas.com/florida/gainesville/,https://bbqjointatlas.com/stats/
+136,McDonough,GA,Georgia,18,https://bbqjointatlas.com/georgia/mcdonough/,https://bbqjointatlas.com/stats/
+137,Mesquite,TX,Texas,18,https://bbqjointatlas.com/texas/mesquite/,https://bbqjointatlas.com/stats/
+138,Midland,TX,Texas,18,https://bbqjointatlas.com/texas/midland/,https://bbqjointatlas.com/stats/
+139,Montgomery,AL,Alabama,18,https://bbqjointatlas.com/alabama/montgomery/,https://bbqjointatlas.com/stats/
+140,Naples,FL,Florida,18,https://bbqjointatlas.com/florida/naples/,https://bbqjointatlas.com/stats/
+141,Stockton,CA,California,18,https://bbqjointatlas.com/california/stockton/,https://bbqjointatlas.com/stats/
+142,Abilene,TX,Texas,17,https://bbqjointatlas.com/texas/abilene/,https://bbqjointatlas.com/stats/
+143,Beaumont,TX,Texas,17,https://bbqjointatlas.com/texas/beaumont/,https://bbqjointatlas.com/stats/
+144,Boise,ID,Idaho,17,https://bbqjointatlas.com/idaho/boise/,https://bbqjointatlas.com/stats/
+145,Branson,MO,Missouri,17,https://bbqjointatlas.com/missouri/branson/,https://bbqjointatlas.com/stats/
+146,Bronx,NY,New York,17,https://bbqjointatlas.com/new-york/bronx/,https://bbqjointatlas.com/stats/
+147,Carrollton,TX,Texas,17,https://bbqjointatlas.com/texas/carrollton/,https://bbqjointatlas.com/stats/
+148,Erie,PA,Pennsylvania,17,https://bbqjointatlas.com/pennsylvania/erie/,https://bbqjointatlas.com/stats/
+149,Henderson,NV,Nevada,17,https://bbqjointatlas.com/nevada/henderson/,https://bbqjointatlas.com/stats/
+150,Hickory,NC,North Carolina,17,https://bbqjointatlas.com/north-carolina/hickory/,https://bbqjointatlas.com/stats/
+151,Hoover,AL,Alabama,17,https://bbqjointatlas.com/alabama/hoover/,https://bbqjointatlas.com/stats/
+152,Irvine,CA,California,17,https://bbqjointatlas.com/california/irvine/,https://bbqjointatlas.com/stats/
+153,Kissimmee,FL,Florida,17,https://bbqjointatlas.com/florida/kissimmee/,https://bbqjointatlas.com/stats/
+154,Laredo,TX,Texas,17,https://bbqjointatlas.com/texas/laredo/,https://bbqjointatlas.com/stats/
+155,Madison,AL,Alabama,17,https://bbqjointatlas.com/alabama/madison/,https://bbqjointatlas.com/stats/
+156,McAllen,TX,Texas,17,https://bbqjointatlas.com/texas/mcallen/,https://bbqjointatlas.com/stats/
+157,Phenix City,AL,Alabama,17,https://bbqjointatlas.com/alabama/phenix-city/,https://bbqjointatlas.com/stats/
+158,Reno,NV,Nevada,17,https://bbqjointatlas.com/nevada/reno/,https://bbqjointatlas.com/stats/
+159,Riverside,CA,California,17,https://bbqjointatlas.com/california/riverside/,https://bbqjointatlas.com/stats/
+160,Spartanburg,SC,South Carolina,17,https://bbqjointatlas.com/south-carolina/spartanburg/,https://bbqjointatlas.com/stats/
+161,Winston-Salem,NC,North Carolina,17,https://bbqjointatlas.com/north-carolina/winston-salem/,https://bbqjointatlas.com/stats/
+162,Anchorage,AK,Alaska,16,https://bbqjointatlas.com/alaska/anchorage/,https://bbqjointatlas.com/stats/
+163,Athens,GA,Georgia,16,https://bbqjointatlas.com/georgia/athens/,https://bbqjointatlas.com/stats/
+164,Canton,OH,Ohio,16,https://bbqjointatlas.com/ohio/canton/,https://bbqjointatlas.com/stats/
+165,Decatur,AL,Alabama,16,https://bbqjointatlas.com/alabama/decatur/,https://bbqjointatlas.com/stats/
+166,Denton,TX,Texas,16,https://bbqjointatlas.com/texas/denton/,https://bbqjointatlas.com/stats/
+167,Edinburg,TX,Texas,16,https://bbqjointatlas.com/texas/edinburg/,https://bbqjointatlas.com/stats/
+168,Eugene,OR,Oregon,16,https://bbqjointatlas.com/oregon/eugene/,https://bbqjointatlas.com/stats/
+169,Fredericksburg,VA,Virginia,16,https://bbqjointatlas.com/virginia/fredericksburg/,https://bbqjointatlas.com/stats/
+170,Greensboro,NC,North Carolina,16,https://bbqjointatlas.com/north-carolina/greensboro/,https://bbqjointatlas.com/stats/
+171,Lexington,NC,North Carolina,16,https://bbqjointatlas.com/north-carolina/lexington/,https://bbqjointatlas.com/stats/
+172,Madison,WI,Wisconsin,16,https://bbqjointatlas.com/wisconsin/madison/,https://bbqjointatlas.com/stats/
+173,North Richland Hills,TX,Texas,16,https://bbqjointatlas.com/texas/north-richland-hills/,https://bbqjointatlas.com/stats/
+174,Odessa,TX,Texas,16,https://bbqjointatlas.com/texas/odessa/,https://bbqjointatlas.com/stats/
+175,Panama City,FL,Florida,16,https://bbqjointatlas.com/florida/panama-city/,https://bbqjointatlas.com/stats/
+176,San Marcos,TX,Texas,16,https://bbqjointatlas.com/texas/san-marcos/,https://bbqjointatlas.com/stats/
+177,Scottsdale,AZ,Arizona,16,https://bbqjointatlas.com/arizona/scottsdale/,https://bbqjointatlas.com/stats/
+178,Springfield,IL,Illinois,16,https://bbqjointatlas.com/illinois/springfield/,https://bbqjointatlas.com/stats/
+179,Warner Robins,GA,Georgia,16,https://bbqjointatlas.com/georgia/warner-robins/,https://bbqjointatlas.com/stats/
+180,Wilmington,NC,North Carolina,16,https://bbqjointatlas.com/north-carolina/wilmington/,https://bbqjointatlas.com/stats/
+181,Albany,GA,Georgia,15,https://bbqjointatlas.com/georgia/albany/,https://bbqjointatlas.com/stats/
+182,Alexandria,VA,Virginia,15,https://bbqjointatlas.com/virginia/alexandria/,https://bbqjointatlas.com/stats/
+183,Bowling Green,KY,Kentucky,15,https://bbqjointatlas.com/kentucky/bowling-green/,https://bbqjointatlas.com/stats/
+184,Boynton Beach,FL,Florida,15,https://bbqjointatlas.com/florida/boynton-beach/,https://bbqjointatlas.com/stats/
+185,Bradenton,FL,Florida,15,https://bbqjointatlas.com/florida/bradenton/,https://bbqjointatlas.com/stats/
+186,Bryan,TX,Texas,15,https://bbqjointatlas.com/texas/bryan/,https://bbqjointatlas.com/stats/
+187,Cedar Park,TX,Texas,15,https://bbqjointatlas.com/texas/cedar-park/,https://bbqjointatlas.com/stats/
+188,Chandler,AZ,Arizona,15,https://bbqjointatlas.com/arizona/chandler/,https://bbqjointatlas.com/stats/
+189,Clearwater,FL,Florida,15,https://bbqjointatlas.com/florida/clearwater/,https://bbqjointatlas.com/stats/
+190,Cleveland,TX,Texas,15,https://bbqjointatlas.com/texas/cleveland/,https://bbqjointatlas.com/stats/
+191,Corona,CA,California,15,https://bbqjointatlas.com/california/corona/,https://bbqjointatlas.com/stats/
+192,Douglasville,GA,Georgia,15,https://bbqjointatlas.com/georgia/douglasville/,https://bbqjointatlas.com/stats/
+193,Fort Smith,AR,Arkansas,15,https://bbqjointatlas.com/arkansas/fort-smith/,https://bbqjointatlas.com/stats/
+194,Fort Walton Beach,FL,Florida,15,https://bbqjointatlas.com/florida/fort-walton-beach/,https://bbqjointatlas.com/stats/
+195,Grand Rapids,MI,Michigan,15,https://bbqjointatlas.com/michigan/grand-rapids/,https://bbqjointatlas.com/stats/
+196,Independence,MO,Missouri,15,https://bbqjointatlas.com/missouri/independence/,https://bbqjointatlas.com/stats/
+197,Irving,TX,Texas,15,https://bbqjointatlas.com/texas/irving/,https://bbqjointatlas.com/stats/
+198,Lawrenceville,GA,Georgia,15,https://bbqjointatlas.com/georgia/lawrenceville/,https://bbqjointatlas.com/stats/
+199,Norfolk,VA,Virginia,15,https://bbqjointatlas.com/virginia/norfolk/,https://bbqjointatlas.com/stats/
+200,Round Rock,TX,Texas,15,https://bbqjointatlas.com/texas/round-rock/,https://bbqjointatlas.com/stats/
+201,Sevierville,TN,Tennessee,15,https://bbqjointatlas.com/tennessee/sevierville/,https://bbqjointatlas.com/stats/
+202,Tuscaloosa,AL,Alabama,15,https://bbqjointatlas.com/alabama/tuscaloosa/,https://bbqjointatlas.com/stats/
+203,Ventura,CA,California,15,https://bbqjointatlas.com/california/ventura/,https://bbqjointatlas.com/stats/
+204,Boca Raton,FL,Florida,14,https://bbqjointatlas.com/florida/boca-raton/,https://bbqjointatlas.com/stats/
+205,Cedar Rapids,IA,Iowa,14,https://bbqjointatlas.com/iowa/cedar-rapids/,https://bbqjointatlas.com/stats/
+206,Charlottesville,VA,Virginia,14,https://bbqjointatlas.com/virginia/charlottesville/,https://bbqjointatlas.com/stats/
+207,Columbia,MO,Missouri,14,https://bbqjointatlas.com/missouri/columbia/,https://bbqjointatlas.com/stats/
+208,Columbus,MS,Mississippi,14,https://bbqjointatlas.com/mississippi/columbus/,https://bbqjointatlas.com/stats/
+209,Concord,NC,North Carolina,14,https://bbqjointatlas.com/north-carolina/concord/,https://bbqjointatlas.com/stats/
+210,Costa Mesa,CA,California,14,https://bbqjointatlas.com/california/costa-mesa/,https://bbqjointatlas.com/stats/
+211,Cypress,TX,Texas,14,https://bbqjointatlas.com/texas/cypress/,https://bbqjointatlas.com/stats/
+212,Dothan,AL,Alabama,14,https://bbqjointatlas.com/alabama/dothan/,https://bbqjointatlas.com/stats/
+213,Edmond,OK,Oklahoma,14,https://bbqjointatlas.com/oklahoma/edmond/,https://bbqjointatlas.com/stats/
+214,Florence,AL,Alabama,14,https://bbqjointatlas.com/alabama/florence/,https://bbqjointatlas.com/stats/
+215,Fort Collins,CO,Colorado,14,https://bbqjointatlas.com/colorado/fort-collins/,https://bbqjointatlas.com/stats/
+216,Franklin,TN,Tennessee,14,https://bbqjointatlas.com/tennessee/franklin/,https://bbqjointatlas.com/stats/
+217,High Point,NC,North Carolina,14,https://bbqjointatlas.com/north-carolina/high-point/,https://bbqjointatlas.com/stats/
+218,Humble,TX,Texas,14,https://bbqjointatlas.com/texas/humble/,https://bbqjointatlas.com/stats/
+219,Las Cruces,NM,New Mexico,14,https://bbqjointatlas.com/new-mexico/las-cruces/,https://bbqjointatlas.com/stats/
+220,Littleton,CO,Colorado,14,https://bbqjointatlas.com/colorado/littleton/,https://bbqjointatlas.com/stats/
+221,Longview,TX,Texas,14,https://bbqjointatlas.com/texas/longview/,https://bbqjointatlas.com/stats/
+222,Paducah,KY,Kentucky,14,https://bbqjointatlas.com/kentucky/paducah/,https://bbqjointatlas.com/stats/
+223,Port St Lucie,FL,Florida,14,https://bbqjointatlas.com/florida/port-st-lucie/,https://bbqjointatlas.com/stats/
+224,Richardson,TX,Texas,14,https://bbqjointatlas.com/texas/richardson/,https://bbqjointatlas.com/stats/
+225,Salem,OR,Oregon,14,https://bbqjointatlas.com/oregon/salem/,https://bbqjointatlas.com/stats/
+226,Santa Clarita,CA,California,14,https://bbqjointatlas.com/california/santa-clarita/,https://bbqjointatlas.com/stats/
+227,Summerville,SC,South Carolina,14,https://bbqjointatlas.com/south-carolina/summerville/,https://bbqjointatlas.com/stats/
+228,Suwanee,GA,Georgia,14,https://bbqjointatlas.com/georgia/suwanee/,https://bbqjointatlas.com/stats/
+229,Tempe,AZ,Arizona,14,https://bbqjointatlas.com/arizona/tempe/,https://bbqjointatlas.com/stats/
+230,Temple,TX,Texas,14,https://bbqjointatlas.com/texas/temple/,https://bbqjointatlas.com/stats/
+231,Valdosta,GA,Georgia,14,https://bbqjointatlas.com/georgia/valdosta/,https://bbqjointatlas.com/stats/
+232,Anaheim,CA,California,13,https://bbqjointatlas.com/california/anaheim/,https://bbqjointatlas.com/stats/
+233,Anderson,SC,South Carolina,13,https://bbqjointatlas.com/south-carolina/anderson/,https://bbqjointatlas.com/stats/
+234,Bossier City,LA,Louisiana,13,https://bbqjointatlas.com/louisiana/bossier-city/,https://bbqjointatlas.com/stats/
+235,Brooksville,FL,Florida,13,https://bbqjointatlas.com/florida/brooksville/,https://bbqjointatlas.com/stats/
+236,Burleson,TX,Texas,13,https://bbqjointatlas.com/texas/burleson/,https://bbqjointatlas.com/stats/
+237,Cape Coral,FL,Florida,13,https://bbqjointatlas.com/florida/cape-coral/,https://bbqjointatlas.com/stats/
+238,Gadsden,AL,Alabama,13,https://bbqjointatlas.com/alabama/gadsden/,https://bbqjointatlas.com/stats/
+239,Gainesville,GA,Georgia,13,https://bbqjointatlas.com/georgia/gainesville/,https://bbqjointatlas.com/stats/
+240,Garden Grove,CA,California,13,https://bbqjointatlas.com/california/garden-grove/,https://bbqjointatlas.com/stats/
+241,Gary,IN,Indiana,13,https://bbqjointatlas.com/indiana/gary/,https://bbqjointatlas.com/stats/
+242,Johnson City,TN,Tennessee,13,https://bbqjointatlas.com/tennessee/johnson-city/,https://bbqjointatlas.com/stats/
+243,Kingsport,TN,Tennessee,13,https://bbqjointatlas.com/tennessee/kingsport/,https://bbqjointatlas.com/stats/
+244,Lansing,MI,Michigan,13,https://bbqjointatlas.com/michigan/lansing/,https://bbqjointatlas.com/stats/
+245,Lufkin,TX,Texas,13,https://bbqjointatlas.com/texas/lufkin/,https://bbqjointatlas.com/stats/
+246,Meridian,ID,Idaho,13,https://bbqjointatlas.com/idaho/meridian/,https://bbqjointatlas.com/stats/
+247,Murfreesboro,TN,Tennessee,13,https://bbqjointatlas.com/tennessee/murfreesboro/,https://bbqjointatlas.com/stats/
+248,Nacogdoches,TX,Texas,13,https://bbqjointatlas.com/texas/nacogdoches/,https://bbqjointatlas.com/stats/
+249,Newnan,GA,Georgia,13,https://bbqjointatlas.com/georgia/newnan/,https://bbqjointatlas.com/stats/
+250,Orange,CA,California,13,https://bbqjointatlas.com/california/orange/,https://bbqjointatlas.com/stats/

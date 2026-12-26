@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,6833,39431263,17.33,51.9,28.2,https://autobodyatlas.com/stats/
+TX,Texas,5739,31290831,18.34,49.6,27.2,https://autobodyatlas.com/stats/
+FL,Florida,3317,23372215,14.19,45.6,24.6,https://autobodyatlas.com/stats/
+NY,New York,2973,19867248,14.96,46.9,24.2,https://autobodyatlas.com/stats/
+PA,Pennsylvania,2322,13078751,17.75,47.0,24.9,https://autobodyatlas.com/stats/
+IL,Illinois,2143,12710158,16.86,55.5,31.3,https://autobodyatlas.com/stats/
+GA,Georgia,1722,11180878,15.4,47.7,28.0,https://autobodyatlas.com/stats/
+OH,Ohio,1681,11883304,14.15,49.1,26.8,https://autobodyatlas.com/stats/
+NC,North Carolina,1602,11046024,14.5,46.1,28.0,https://autobodyatlas.com/stats/
+MI,Michigan,1534,10140459,15.13,55.6,30.0,https://autobodyatlas.com/stats/
+MA,Massachusetts,1296,7136171,18.16,55.5,28.8,https://autobodyatlas.com/stats/
+NJ,New Jersey,1229,9500851,12.94,56.9,31.9,https://autobodyatlas.com/stats/
+CO,Colorado,1117,5957493,18.75,60.0,33.2,https://autobodyatlas.com/stats/
+VA,Virginia,1073,8811195,12.18,52.7,29.6,https://autobodyatlas.com/stats/
+MO,Missouri,1039,6245466,16.64,51.7,27.8,https://autobodyatlas.com/stats/
+IN,Indiana,1034,6924275,14.93,48.5,28.1,https://autobodyatlas.com/stats/
+WI,Wisconsin,1027,5960975,17.23,56.3,31.5,https://autobodyatlas.com/stats/
+AZ,Arizona,1013,7582384,13.36,53.1,28.1,https://autobodyatlas.com/stats/
+TN,Tennessee,983,7227750,13.6,49.7,28.1,https://autobodyatlas.com/stats/
+MN,Minnesota,958,5793151,16.54,57.0,33.7,https://autobodyatlas.com/stats/
+MD,Maryland,941,6263220,15.02,58.0,35.9,https://autobodyatlas.com/stats/
+AL,Alabama,833,5157699,16.15,40.3,22.3,https://autobodyatlas.com/stats/
+SC,South Carolina,831,5478831,15.17,44.0,24.1,https://autobodyatlas.com/stats/
+WA,Washington,819,7958180,10.29,61.9,37.1,https://autobodyatlas.com/stats/
+OK,Oklahoma,770,4095393,18.8,40.8,21.6,https://autobodyatlas.com/stats/
+LA,Louisiana,767,4597740,16.68,37.3,17.3,https://autobodyatlas.com/stats/
+KY,Kentucky,761,4588372,16.59,39.9,19.7,https://autobodyatlas.com/stats/
+IA,Iowa,675,3241488,20.82,43.6,27.0,https://autobodyatlas.com/stats/
+AR,Arkansas,594,3088354,19.23,40.2,19.9,https://autobodyatlas.com/stats/
+KS,Kansas,536,2970606,18.04,47.8,28.5,https://autobodyatlas.com/stats/
+OR,Oregon,534,4272371,12.5,58.1,32.4,https://autobodyatlas.com/stats/
+CT,Connecticut,531,3675069,14.45,54.2,30.1,https://autobodyatlas.com/stats/
+MS,Mississippi,465,2943045,15.8,34.6,19.1,https://autobodyatlas.com/stats/
+NV,Nevada,431,3267467,13.19,54.1,27.6,https://autobodyatlas.com/stats/
+UT,Utah,412,3503613,11.76,59.2,29.9,https://autobodyatlas.com/stats/
+NE,Nebraska,399,2005465,19.9,53.1,28.6,https://autobodyatlas.com/stats/
+NM,New Mexico,286,2130256,13.43,38.5,20.6,https://autobodyatlas.com/stats/
+ID,Idaho,274,2001619,13.69,56.9,32.8,https://autobodyatlas.com/stats/
+WV,West Virginia,254,1769979,14.35,29.1,17.7,https://autobodyatlas.com/stats/
+NH,New Hampshire,251,1409032,17.81,53.0,29.5,https://autobodyatlas.com/stats/
+MT,Montana,247,1137233,21.72,53.8,30.0,https://autobodyatlas.com/stats/
+ME,Maine,235,1405012,16.73,42.6,23.8,https://autobodyatlas.com/stats/
+RI,Rhode Island,230,1112308,20.68,63.0,33.0,https://autobodyatlas.com/stats/
+SD,South Dakota,215,924669,23.25,51.2,27.4,https://autobodyatlas.com/stats/
+ND,North Dakota,166,796568,20.84,60.2,30.7,https://autobodyatlas.com/stats/
+HI,Hawaii,160,1446146,11.06,42.5,23.1,https://autobodyatlas.com/stats/
+WY,Wyoming,129,587618,21.95,51.9,27.1,https://autobodyatlas.com/stats/
+VT,Vermont,112,648493,17.27,42.0,26.8,https://autobodyatlas.com/stats/
+DE,Delaware,108,1051917,10.27,60.2,36.1,https://autobodyatlas.com/stats/
+AK,Alaska,68,740133,9.19,60.3,36.8,https://autobodyatlas.com/stats/
+DC,District of Columbia,25,702250,3.56,60.0,32.0,https://autobodyatlas.com/stats/

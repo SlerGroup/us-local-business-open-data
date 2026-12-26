@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,820,https://junkyardatlas.com/texas/houston/,https://junkyardatlas.com/stats/
+2,Phoenix,AZ,Arizona,431,https://junkyardatlas.com/arizona/phoenix/,https://junkyardatlas.com/stats/
+3,Los Angeles,CA,California,425,https://junkyardatlas.com/california/los-angeles/,https://junkyardatlas.com/stats/
+4,Miami,FL,Florida,390,https://junkyardatlas.com/florida/miami/,https://junkyardatlas.com/stats/
+5,Dallas,TX,Texas,285,https://junkyardatlas.com/texas/dallas/,https://junkyardatlas.com/stats/
+6,Chicago,IL,Illinois,265,https://junkyardatlas.com/illinois/chicago/,https://junkyardatlas.com/stats/
+7,San Antonio,TX,Texas,243,https://junkyardatlas.com/texas/san-antonio/,https://junkyardatlas.com/stats/
+8,Orlando,FL,Florida,237,https://junkyardatlas.com/florida/orlando/,https://junkyardatlas.com/stats/
+9,San Diego,CA,California,229,https://junkyardatlas.com/california/san-diego/,https://junkyardatlas.com/stats/
+10,Tampa,FL,Florida,220,https://junkyardatlas.com/florida/tampa/,https://junkyardatlas.com/stats/
+11,Las Vegas,NV,Nevada,212,https://junkyardatlas.com/nevada/las-vegas/,https://junkyardatlas.com/stats/
+12,Philadelphia,PA,Pennsylvania,190,https://junkyardatlas.com/pennsylvania/philadelphia/,https://junkyardatlas.com/stats/
+13,New York,NY,New York,186,https://junkyardatlas.com/new-york/new-york/,https://junkyardatlas.com/stats/
+14,Indianapolis,IN,Indiana,184,https://junkyardatlas.com/indiana/indianapolis/,https://junkyardatlas.com/stats/
+15,Sacramento,CA,California,175,https://junkyardatlas.com/california/sacramento/,https://junkyardatlas.com/stats/
+16,Portland,OR,Oregon,172,https://junkyardatlas.com/oregon/portland/,https://junkyardatlas.com/stats/
+17,Jacksonville,FL,Florida,169,https://junkyardatlas.com/florida/jacksonville/,https://junkyardatlas.com/stats/
+18,Denver,CO,Colorado,167,https://junkyardatlas.com/colorado/denver/,https://junkyardatlas.com/stats/
+19,Oklahoma City,OK,Oklahoma,159,https://junkyardatlas.com/oklahoma/oklahoma-city/,https://junkyardatlas.com/stats/
+20,Atlanta,GA,Georgia,155,https://junkyardatlas.com/georgia/atlanta/,https://junkyardatlas.com/stats/
+21,Detroit,MI,Michigan,138,https://junkyardatlas.com/michigan/detroit/,https://junkyardatlas.com/stats/
+22,Charlotte,NC,North Carolina,135,https://junkyardatlas.com/north-carolina/charlotte/,https://junkyardatlas.com/stats/
+23,Fort Worth,TX,Texas,134,https://junkyardatlas.com/texas/fort-worth/,https://junkyardatlas.com/stats/
+24,Tucson,AZ,Arizona,134,https://junkyardatlas.com/arizona/tucson/,https://junkyardatlas.com/stats/
+25,El Paso,TX,Texas,132,https://junkyardatlas.com/texas/el-paso/,https://junkyardatlas.com/stats/
+26,Memphis,TN,Tennessee,132,https://junkyardatlas.com/tennessee/memphis/,https://junkyardatlas.com/stats/
+27,Columbus,OH,Ohio,131,https://junkyardatlas.com/ohio/columbus/,https://junkyardatlas.com/stats/
+28,Rancho Cordova,CA,California,130,https://junkyardatlas.com/california/rancho-cordova/,https://junkyardatlas.com/stats/
+29,Austin,TX,Texas,129,https://junkyardatlas.com/texas/austin/,https://junkyardatlas.com/stats/
+30,Fresno,CA,California,124,https://junkyardatlas.com/california/fresno/,https://junkyardatlas.com/stats/
+31,Louisville,KY,Kentucky,124,https://junkyardatlas.com/kentucky/louisville/,https://junkyardatlas.com/stats/
+32,Ontario,CA,California,123,https://junkyardatlas.com/california/ontario/,https://junkyardatlas.com/stats/
+33,San Jose,CA,California,123,https://junkyardatlas.com/california/san-jose/,https://junkyardatlas.com/stats/
+34,Bakersfield,CA,California,121,https://junkyardatlas.com/california/bakersfield/,https://junkyardatlas.com/stats/
+35,Brooklyn,NY,New York,121,https://junkyardatlas.com/new-york/brooklyn/,https://junkyardatlas.com/stats/
+36,Cleveland,OH,Ohio,119,https://junkyardatlas.com/ohio/cleveland/,https://junkyardatlas.com/stats/
+37,Riverside,CA,California,110,https://junkyardatlas.com/california/riverside/,https://junkyardatlas.com/stats/
+38,Anaheim,CA,California,109,https://junkyardatlas.com/california/anaheim/,https://junkyardatlas.com/stats/
+39,Albuquerque,NM,New Mexico,106,https://junkyardatlas.com/new-mexico/albuquerque/,https://junkyardatlas.com/stats/
+40,Santa Ana,CA,California,106,https://junkyardatlas.com/california/santa-ana/,https://junkyardatlas.com/stats/
+41,Milwaukee,WI,Wisconsin,101,https://junkyardatlas.com/wisconsin/milwaukee/,https://junkyardatlas.com/stats/
+42,Hialeah,FL,Florida,100,https://junkyardatlas.com/florida/hialeah/,https://junkyardatlas.com/stats/
+43,Kansas City,MO,Missouri,98,https://junkyardatlas.com/missouri/kansas-city/,https://junkyardatlas.com/stats/
+44,Tulsa,OK,Oklahoma,94,https://junkyardatlas.com/oklahoma/tulsa/,https://junkyardatlas.com/stats/
+45,Mesa,AZ,Arizona,90,https://junkyardatlas.com/arizona/mesa/,https://junkyardatlas.com/stats/
+46,Chula Vista,CA,California,89,https://junkyardatlas.com/california/chula-vista/,https://junkyardatlas.com/stats/
+47,Opa-Locka,FL,Florida,88,https://junkyardatlas.com/florida/opa-locka/,https://junkyardatlas.com/stats/
+48,Salt Lake City,UT,Utah,88,https://junkyardatlas.com/utah/salt-lake-city/,https://junkyardatlas.com/stats/
+49,Fontana,CA,California,85,https://junkyardatlas.com/california/fontana/,https://junkyardatlas.com/stats/
+50,Wichita,KS,Kansas,85,https://junkyardatlas.com/kansas/wichita/,https://junkyardatlas.com/stats/
+51,Cincinnati,OH,Ohio,84,https://junkyardatlas.com/ohio/cincinnati/,https://junkyardatlas.com/stats/
+52,Nashville,TN,Tennessee,84,https://junkyardatlas.com/tennessee/nashville/,https://junkyardatlas.com/stats/
+53,Baltimore,MD,Maryland,81,https://junkyardatlas.com/maryland/baltimore/,https://junkyardatlas.com/stats/
+54,Doral,FL,Florida,81,https://junkyardatlas.com/florida/doral/,https://junkyardatlas.com/stats/
+55,Knoxville,TN,Tennessee,79,https://junkyardatlas.com/tennessee/knoxville/,https://junkyardatlas.com/stats/
+56,Omaha,NE,Nebraska,78,https://junkyardatlas.com/nebraska/omaha/,https://junkyardatlas.com/stats/
+57,Pompano Beach,FL,Florida,78,https://junkyardatlas.com/florida/pompano-beach/,https://junkyardatlas.com/stats/
+58,Grand Prairie,TX,Texas,77,https://junkyardatlas.com/texas/grand-prairie/,https://junkyardatlas.com/stats/
+59,Medley,FL,Florida,77,https://junkyardatlas.com/florida/medley/,https://junkyardatlas.com/stats/
+60,Sun Valley,CA,California,75,https://junkyardatlas.com/california/sun-valley/,https://junkyardatlas.com/stats/
+61,Fort Lauderdale,FL,Florida,74,https://junkyardatlas.com/florida/fort-lauderdale/,https://junkyardatlas.com/stats/
+62,Arlington,TX,Texas,72,https://junkyardatlas.com/texas/arlington/,https://junkyardatlas.com/stats/
+63,Colorado Springs,CO,Colorado,72,https://junkyardatlas.com/colorado/colorado-springs/,https://junkyardatlas.com/stats/
+64,Newark,NJ,New Jersey,72,https://junkyardatlas.com/new-jersey/newark/,https://junkyardatlas.com/stats/
+65,Huntington Beach,CA,California,71,https://junkyardatlas.com/california/huntington-beach/,https://junkyardatlas.com/stats/
+66,Laredo,TX,Texas,71,https://junkyardatlas.com/texas/laredo/,https://junkyardatlas.com/stats/
+67,Bronx,NY,New York,70,https://junkyardatlas.com/new-york/bronx/,https://junkyardatlas.com/stats/
+68,Stockton,CA,California,68,https://junkyardatlas.com/california/stockton/,https://junkyardatlas.com/stats/
+69,West Palm Beach,FL,Florida,67,https://junkyardatlas.com/florida/west-palm-beach/,https://junkyardatlas.com/stats/
+70,City of Industry,CA,California,66,https://junkyardatlas.com/california/city-of-industry/,https://junkyardatlas.com/stats/
+71,Richmond,VA,Virginia,66,https://junkyardatlas.com/virginia/richmond/,https://junkyardatlas.com/stats/
+72,Toledo,OH,Ohio,66,https://junkyardatlas.com/ohio/toledo/,https://junkyardatlas.com/stats/
+73,Fort Myers,FL,Florida,65,https://junkyardatlas.com/florida/fort-myers/,https://junkyardatlas.com/stats/
+74,Rochester,NY,New York,65,https://junkyardatlas.com/new-york/rochester/,https://junkyardatlas.com/stats/
+75,San Bernardino,CA,California,64,https://junkyardatlas.com/california/san-bernardino/,https://junkyardatlas.com/stats/
+76,St Louis,MO,Missouri,64,https://junkyardatlas.com/missouri/st-louis/,https://junkyardatlas.com/stats/
+77,Birmingham,AL,Alabama,63,https://junkyardatlas.com/alabama/birmingham/,https://junkyardatlas.com/stats/
+78,Ocala,FL,Florida,63,https://junkyardatlas.com/florida/ocala/,https://junkyardatlas.com/stats/
+79,Pittsburgh,PA,Pennsylvania,63,https://junkyardatlas.com/pennsylvania/pittsburgh/,https://junkyardatlas.com/stats/
+80,Fort Wayne,IN,Indiana,62,https://junkyardatlas.com/indiana/fort-wayne/,https://junkyardatlas.com/stats/
+81,Grand Rapids,MI,Michigan,62,https://junkyardatlas.com/michigan/grand-rapids/,https://junkyardatlas.com/stats/
+82,Modesto,CA,California,62,https://junkyardatlas.com/california/modesto/,https://junkyardatlas.com/stats/
+83,Corona,CA,California,61,https://junkyardatlas.com/california/corona/,https://junkyardatlas.com/stats/
+84,Lancaster,CA,California,61,https://junkyardatlas.com/california/lancaster/,https://junkyardatlas.com/stats/
+85,Mobile,AL,Alabama,61,https://junkyardatlas.com/alabama/mobile/,https://junkyardatlas.com/stats/
+86,Lincoln,NE,Nebraska,60,https://junkyardatlas.com/nebraska/lincoln/,https://junkyardatlas.com/stats/
+87,Sarasota,FL,Florida,59,https://junkyardatlas.com/florida/sarasota/,https://junkyardatlas.com/stats/
+88,Chattanooga,TN,Tennessee,58,https://junkyardatlas.com/tennessee/chattanooga/,https://junkyardatlas.com/stats/
+89,Gardena,CA,California,58,https://junkyardatlas.com/california/gardena/,https://junkyardatlas.com/stats/
+90,Long Beach,CA,California,58,https://junkyardatlas.com/california/long-beach/,https://junkyardatlas.com/stats/
+91,Lubbock,TX,Texas,58,https://junkyardatlas.com/texas/lubbock/,https://junkyardatlas.com/stats/
+92,Santa Fe Springs,CA,California,58,https://junkyardatlas.com/california/santa-fe-springs/,https://junkyardatlas.com/stats/
+93,Buffalo,NY,New York,57,https://junkyardatlas.com/new-york/buffalo/,https://junkyardatlas.com/stats/
+94,Hayward,CA,California,57,https://junkyardatlas.com/california/hayward/,https://junkyardatlas.com/stats/
+95,Honolulu,HI,Hawaii,57,https://junkyardatlas.com/hawaii/honolulu/,https://junkyardatlas.com/stats/
+96,Seattle,WA,Washington,56,https://junkyardatlas.com/washington/seattle/,https://junkyardatlas.com/stats/
+97,Springfield,MO,Missouri,56,https://junkyardatlas.com/missouri/springfield/,https://junkyardatlas.com/stats/
+98,Vancouver,WA,Washington,56,https://junkyardatlas.com/washington/vancouver/,https://junkyardatlas.com/stats/
+99,Akron,OH,Ohio,55,https://junkyardatlas.com/ohio/akron/,https://junkyardatlas.com/stats/
+100,Baton Rouge,LA,Louisiana,55,https://junkyardatlas.com/louisiana/baton-rouge/,https://junkyardatlas.com/stats/
+101,Orange,CA,California,55,https://junkyardatlas.com/california/orange/,https://junkyardatlas.com/stats/
+102,Pensacola,FL,Florida,54,https://junkyardatlas.com/florida/pensacola/,https://junkyardatlas.com/stats/
+103,Raleigh,NC,North Carolina,54,https://junkyardatlas.com/north-carolina/raleigh/,https://junkyardatlas.com/stats/
+104,Chino,CA,California,53,https://junkyardatlas.com/california/chino/,https://junkyardatlas.com/stats/
+105,El Cajon,CA,California,53,https://junkyardatlas.com/california/el-cajon/,https://junkyardatlas.com/stats/
+106,Paterson,NJ,New Jersey,53,https://junkyardatlas.com/new-jersey/paterson/,https://junkyardatlas.com/stats/
+107,Warren,MI,Michigan,51,https://junkyardatlas.com/michigan/warren/,https://junkyardatlas.com/stats/
+108,Tacoma,WA,Washington,50,https://junkyardatlas.com/washington/tacoma/,https://junkyardatlas.com/stats/
+109,Garland,TX,Texas,49,https://junkyardatlas.com/texas/garland/,https://junkyardatlas.com/stats/
+110,New Orleans,LA,Louisiana,49,https://junkyardatlas.com/louisiana/new-orleans/,https://junkyardatlas.com/stats/
+111,Minneapolis,MN,Minnesota,48,https://junkyardatlas.com/minnesota/minneapolis/,https://junkyardatlas.com/stats/
+112,Dayton,OH,Ohio,47,https://junkyardatlas.com/ohio/dayton/,https://junkyardatlas.com/stats/
+113,Des Moines,IA,Iowa,47,https://junkyardatlas.com/iowa/des-moines/,https://junkyardatlas.com/stats/
+114,Greenville,SC,South Carolina,47,https://junkyardatlas.com/south-carolina/greenville/,https://junkyardatlas.com/stats/
+115,Lakeland,FL,Florida,47,https://junkyardatlas.com/florida/lakeland/,https://junkyardatlas.com/stats/
+116,Odessa,TX,Texas,47,https://junkyardatlas.com/texas/odessa/,https://junkyardatlas.com/stats/
+117,Shreveport,LA,Louisiana,47,https://junkyardatlas.com/louisiana/shreveport/,https://junkyardatlas.com/stats/
+118,Hesperia,CA,California,46,https://junkyardatlas.com/california/hesperia/,https://junkyardatlas.com/stats/
+119,South El Monte,CA,California,46,https://junkyardatlas.com/california/south-el-monte/,https://junkyardatlas.com/stats/
+120,Amarillo,TX,Texas,45,https://junkyardatlas.com/texas/amarillo/,https://junkyardatlas.com/stats/
+121,Hollywood,FL,Florida,45,https://junkyardatlas.com/florida/hollywood/,https://junkyardatlas.com/stats/
+122,McAllen,TX,Texas,45,https://junkyardatlas.com/texas/mcallen/,https://junkyardatlas.com/stats/
+123,Brownsville,TX,Texas,44,https://junkyardatlas.com/texas/brownsville/,https://junkyardatlas.com/stats/
+124,Corpus Christi,TX,Texas,44,https://junkyardatlas.com/texas/corpus-christi/,https://junkyardatlas.com/stats/
+125,Huntsville,AL,Alabama,44,https://junkyardatlas.com/alabama/huntsville/,https://junkyardatlas.com/stats/
+126,Irvine,CA,California,44,https://junkyardatlas.com/california/irvine/,https://junkyardatlas.com/stats/
+127,Marietta,GA,Georgia,44,https://junkyardatlas.com/georgia/marietta/,https://junkyardatlas.com/stats/
+128,Pasadena,TX,Texas,44,https://junkyardatlas.com/texas/pasadena/,https://junkyardatlas.com/stats/
+129,Rancho Cucamonga,CA,California,44,https://junkyardatlas.com/california/rancho-cucamonga/,https://junkyardatlas.com/stats/
+130,Spartanburg,SC,South Carolina,44,https://junkyardatlas.com/south-carolina/spartanburg/,https://junkyardatlas.com/stats/
+131,Anchorage,AK,Alaska,43,https://junkyardatlas.com/alaska/anchorage/,https://junkyardatlas.com/stats/
+132,Green Bay,WI,Wisconsin,43,https://junkyardatlas.com/wisconsin/green-bay/,https://junkyardatlas.com/stats/
+133,Greensboro,NC,North Carolina,43,https://junkyardatlas.com/north-carolina/greensboro/,https://junkyardatlas.com/stats/
+134,Lexington,KY,Kentucky,43,https://junkyardatlas.com/kentucky/lexington/,https://junkyardatlas.com/stats/
+135,Little Rock,AR,Arkansas,43,https://junkyardatlas.com/arkansas/little-rock/,https://junkyardatlas.com/stats/
+136,North Hollywood,CA,California,43,https://junkyardatlas.com/california/north-hollywood/,https://junkyardatlas.com/stats/
+137,Saint Louis,MO,Missouri,43,https://junkyardatlas.com/missouri/saint-louis/,https://junkyardatlas.com/stats/
+138,San Francisco,CA,California,43,https://junkyardatlas.com/california/san-francisco/,https://junkyardatlas.com/stats/
+139,Torrance,CA,California,43,https://junkyardatlas.com/california/torrance/,https://junkyardatlas.com/stats/
+140,Oakland,CA,California,42,https://junkyardatlas.com/california/oakland/,https://junkyardatlas.com/stats/
+141,Salem,OR,Oregon,42,https://junkyardatlas.com/oregon/salem/,https://junkyardatlas.com/stats/
+142,Tyler,TX,Texas,42,https://junkyardatlas.com/texas/tyler/,https://junkyardatlas.com/stats/
+143,Winston-Salem,NC,North Carolina,42,https://junkyardatlas.com/north-carolina/winston-salem/,https://junkyardatlas.com/stats/
+144,El Monte,CA,California,41,https://junkyardatlas.com/california/el-monte/,https://junkyardatlas.com/stats/
+145,Madison,WI,Wisconsin,41,https://junkyardatlas.com/wisconsin/madison/,https://junkyardatlas.com/stats/
+146,Fremont,CA,California,40,https://junkyardatlas.com/california/fremont/,https://junkyardatlas.com/stats/
+147,Jackson,MS,Mississippi,40,https://junkyardatlas.com/mississippi/jackson/,https://junkyardatlas.com/stats/
+148,Reno,NV,Nevada,40,https://junkyardatlas.com/nevada/reno/,https://junkyardatlas.com/stats/
+149,Tempe,AZ,Arizona,40,https://junkyardatlas.com/arizona/tempe/,https://junkyardatlas.com/stats/
+150,Auburn,WA,Washington,39,https://junkyardatlas.com/washington/auburn/,https://junkyardatlas.com/stats/
+151,Chesapeake,VA,Virginia,39,https://junkyardatlas.com/virginia/chesapeake/,https://junkyardatlas.com/stats/
+152,Clearwater,FL,Florida,39,https://junkyardatlas.com/florida/clearwater/,https://junkyardatlas.com/stats/
+153,Concord,NC,North Carolina,39,https://junkyardatlas.com/north-carolina/concord/,https://junkyardatlas.com/stats/
+154,Eugene,OR,Oregon,39,https://junkyardatlas.com/oregon/eugene/,https://junkyardatlas.com/stats/
+155,Glendale,AZ,Arizona,39,https://junkyardatlas.com/arizona/glendale/,https://junkyardatlas.com/stats/
+156,Tallahassee,FL,Florida,39,https://junkyardatlas.com/florida/tallahassee/,https://junkyardatlas.com/stats/
+157,Billings,MT,Montana,38,https://junkyardatlas.com/montana/billings/,https://junkyardatlas.com/stats/
+158,Chandler,AZ,Arizona,38,https://junkyardatlas.com/arizona/chandler/,https://junkyardatlas.com/stats/
+159,Elkhart,IN,Indiana,38,https://junkyardatlas.com/indiana/elkhart/,https://junkyardatlas.com/stats/
+160,Kansas City,KS,Kansas,38,https://junkyardatlas.com/kansas/kansas-city/,https://junkyardatlas.com/stats/
+161,Kent,WA,Washington,38,https://junkyardatlas.com/washington/kent/,https://junkyardatlas.com/stats/
+162,Manassas,VA,Virginia,38,https://junkyardatlas.com/virginia/manassas/,https://junkyardatlas.com/stats/
+163,North Las Vegas,NV,Nevada,38,https://junkyardatlas.com/nevada/north-las-vegas/,https://junkyardatlas.com/stats/
+164,Appleton,WI,Wisconsin,37,https://junkyardatlas.com/wisconsin/appleton/,https://junkyardatlas.com/stats/
+165,Boise,ID,Idaho,37,https://junkyardatlas.com/idaho/boise/,https://junkyardatlas.com/stats/
+166,Columbia,SC,South Carolina,37,https://junkyardatlas.com/south-carolina/columbia/,https://junkyardatlas.com/stats/
+167,Costa Mesa,CA,California,37,https://junkyardatlas.com/california/costa-mesa/,https://junkyardatlas.com/stats/
+168,Englewood,CO,Colorado,37,https://junkyardatlas.com/colorado/englewood/,https://junkyardatlas.com/stats/
+169,Oakland Park,FL,Florida,37,https://junkyardatlas.com/florida/oakland-park/,https://junkyardatlas.com/stats/
+170,Spokane,WA,Washington,37,https://junkyardatlas.com/washington/spokane/,https://junkyardatlas.com/stats/
+171,Bradenton,FL,Florida,36,https://junkyardatlas.com/florida/bradenton/,https://junkyardatlas.com/stats/
+172,Davie,FL,Florida,36,https://junkyardatlas.com/florida/davie/,https://junkyardatlas.com/stats/
+173,Evansville,IN,Indiana,36,https://junkyardatlas.com/indiana/evansville/,https://junkyardatlas.com/stats/
+174,Flint,MI,Michigan,36,https://junkyardatlas.com/michigan/flint/,https://junkyardatlas.com/stats/
+175,Naples,FL,Florida,36,https://junkyardatlas.com/florida/naples/,https://junkyardatlas.com/stats/
+176,Staten Island,NY,New York,36,https://junkyardatlas.com/new-york/staten-island/,https://junkyardatlas.com/stats/
+177,Escondido,CA,California,35,https://junkyardatlas.com/california/escondido/,https://junkyardatlas.com/stats/
+178,Fayetteville,NC,North Carolina,35,https://junkyardatlas.com/north-carolina/fayetteville/,https://junkyardatlas.com/stats/
+179,Fullerton,CA,California,35,https://junkyardatlas.com/california/fullerton/,https://junkyardatlas.com/stats/
+180,Garden Grove,CA,California,35,https://junkyardatlas.com/california/garden-grove/,https://junkyardatlas.com/stats/
+181,Macon,GA,Georgia,35,https://junkyardatlas.com/georgia/macon/,https://junkyardatlas.com/stats/
+182,Salinas,CA,California,35,https://junkyardatlas.com/california/salinas/,https://junkyardatlas.com/stats/
+183,Sparks,NV,Nevada,35,https://junkyardatlas.com/nevada/sparks/,https://junkyardatlas.com/stats/
+184,Spokane Valley,WA,Washington,35,https://junkyardatlas.com/washington/spokane-valley/,https://junkyardatlas.com/stats/
+185,Yuma,AZ,Arizona,35,https://junkyardatlas.com/arizona/yuma/,https://junkyardatlas.com/stats/
+186,Conroe,TX,Texas,34,https://junkyardatlas.com/texas/conroe/,https://junkyardatlas.com/stats/
+187,Fredericksburg,VA,Virginia,34,https://junkyardatlas.com/virginia/fredericksburg/,https://junkyardatlas.com/stats/
+188,Mooresville,NC,North Carolina,34,https://junkyardatlas.com/north-carolina/mooresville/,https://junkyardatlas.com/stats/
+189,Scottsdale,AZ,Arizona,34,https://junkyardatlas.com/arizona/scottsdale/,https://junkyardatlas.com/stats/
+190,Wilmington,CA,California,34,https://junkyardatlas.com/california/wilmington/,https://junkyardatlas.com/stats/
+191,Aurora,CO,Colorado,33,https://junkyardatlas.com/colorado/aurora/,https://junkyardatlas.com/stats/
+192,Fort Pierce,FL,Florida,33,https://junkyardatlas.com/florida/fort-pierce/,https://junkyardatlas.com/stats/
+193,Harrisburg,PA,Pennsylvania,33,https://junkyardatlas.com/pennsylvania/harrisburg/,https://junkyardatlas.com/stats/
+194,Irving,TX,Texas,33,https://junkyardatlas.com/texas/irving/,https://junkyardatlas.com/stats/
+195,Kissimmee,FL,Florida,33,https://junkyardatlas.com/florida/kissimmee/,https://junkyardatlas.com/stats/
+196,Largo,FL,Florida,33,https://junkyardatlas.com/florida/largo/,https://junkyardatlas.com/stats/
+197,Pomona,CA,California,33,https://junkyardatlas.com/california/pomona/,https://junkyardatlas.com/stats/
+198,Temecula,CA,California,33,https://junkyardatlas.com/california/temecula/,https://junkyardatlas.com/stats/
+199,Virginia Beach,VA,Virginia,33,https://junkyardatlas.com/virginia/virginia-beach/,https://junkyardatlas.com/stats/
+200,Allentown,PA,Pennsylvania,32,https://junkyardatlas.com/pennsylvania/allentown/,https://junkyardatlas.com/stats/
+201,Compton,CA,California,32,https://junkyardatlas.com/california/compton/,https://junkyardatlas.com/stats/
+202,Lewisville,TX,Texas,32,https://junkyardatlas.com/texas/lewisville/,https://junkyardatlas.com/stats/
+203,Orem,UT,Utah,32,https://junkyardatlas.com/utah/orem/,https://junkyardatlas.com/stats/
+204,Savannah,GA,Georgia,32,https://junkyardatlas.com/georgia/savannah/,https://junkyardatlas.com/stats/
+205,Waco,TX,Texas,32,https://junkyardatlas.com/texas/waco/,https://junkyardatlas.com/stats/
+206,Wilmington,NC,North Carolina,32,https://junkyardatlas.com/north-carolina/wilmington/,https://junkyardatlas.com/stats/
+207,Albany,NY,New York,31,https://junkyardatlas.com/new-york/albany/,https://junkyardatlas.com/stats/
+208,Bowling Green,KY,Kentucky,31,https://junkyardatlas.com/kentucky/bowling-green/,https://junkyardatlas.com/stats/
+209,Carson City,NV,Nevada,31,https://junkyardatlas.com/nevada/carson-city/,https://junkyardatlas.com/stats/
+210,Frederick,MD,Maryland,31,https://junkyardatlas.com/maryland/frederick/,https://junkyardatlas.com/stats/
+211,Lithonia,GA,Georgia,31,https://junkyardatlas.com/georgia/lithonia/,https://junkyardatlas.com/stats/
+212,Oceanside,CA,California,31,https://junkyardatlas.com/california/oceanside/,https://junkyardatlas.com/stats/
+213,Sanford,FL,Florida,31,https://junkyardatlas.com/florida/sanford/,https://junkyardatlas.com/stats/
+214,St Petersburg,FL,Florida,31,https://junkyardatlas.com/florida/st-petersburg/,https://junkyardatlas.com/stats/
+215,Van Nuys,CA,California,31,https://junkyardatlas.com/california/van-nuys/,https://junkyardatlas.com/stats/
+216,Beaumont,TX,Texas,30,https://junkyardatlas.com/texas/beaumont/,https://junkyardatlas.com/stats/
+217,Durham,NC,North Carolina,30,https://junkyardatlas.com/north-carolina/durham/,https://junkyardatlas.com/stats/
+218,Glendale,CA,California,30,https://junkyardatlas.com/california/glendale/,https://junkyardatlas.com/stats/
+219,Lansing,MI,Michigan,30,https://junkyardatlas.com/michigan/lansing/,https://junkyardatlas.com/stats/
+220,Livonia,MI,Michigan,30,https://junkyardatlas.com/michigan/livonia/,https://junkyardatlas.com/stats/
+221,Longview,TX,Texas,30,https://junkyardatlas.com/texas/longview/,https://junkyardatlas.com/stats/
+222,Norcross,GA,Georgia,30,https://junkyardatlas.com/georgia/norcross/,https://junkyardatlas.com/stats/
+223,North Little Rock,AR,Arkansas,30,https://junkyardatlas.com/arkansas/north-little-rock/,https://junkyardatlas.com/stats/
+224,Peoria,IL,Illinois,30,https://junkyardatlas.com/illinois/peoria/,https://junkyardatlas.com/stats/
+225,Redding,CA,California,30,https://junkyardatlas.com/california/redding/,https://junkyardatlas.com/stats/
+226,Roanoke,VA,Virginia,30,https://junkyardatlas.com/virginia/roanoke/,https://junkyardatlas.com/stats/
+227,Simi Valley,CA,California,30,https://junkyardatlas.com/california/simi-valley/,https://junkyardatlas.com/stats/
+228,Sioux Falls,SD,South Dakota,30,https://junkyardatlas.com/south-dakota/sioux-falls/,https://junkyardatlas.com/stats/
+229,Carson,CA,California,29,https://junkyardatlas.com/california/carson/,https://junkyardatlas.com/stats/
+230,Gainesville,GA,Georgia,29,https://junkyardatlas.com/georgia/gainesville/,https://junkyardatlas.com/stats/
+231,Grand Junction,CO,Colorado,29,https://junkyardatlas.com/colorado/grand-junction/,https://junkyardatlas.com/stats/
+232,Henderson,NV,Nevada,29,https://junkyardatlas.com/nevada/henderson/,https://junkyardatlas.com/stats/
+233,Kalamazoo,MI,Michigan,29,https://junkyardatlas.com/michigan/kalamazoo/,https://junkyardatlas.com/stats/
+234,Oxnard,CA,California,29,https://junkyardatlas.com/california/oxnard/,https://junkyardatlas.com/stats/
+235,Santa Clarita,CA,California,29,https://junkyardatlas.com/california/santa-clarita/,https://junkyardatlas.com/stats/
+236,Syracuse,NY,New York,29,https://junkyardatlas.com/new-york/syracuse/,https://junkyardatlas.com/stats/
+237,Whittier,CA,California,29,https://junkyardatlas.com/california/whittier/,https://junkyardatlas.com/stats/
+238,Abilene,TX,Texas,28,https://junkyardatlas.com/texas/abilene/,https://junkyardatlas.com/stats/
+239,Augusta,GA,Georgia,28,https://junkyardatlas.com/georgia/augusta/,https://junkyardatlas.com/stats/
+240,Idaho Falls,ID,Idaho,28,https://junkyardatlas.com/idaho/idaho-falls/,https://junkyardatlas.com/stats/
+241,Joplin,MO,Missouri,28,https://junkyardatlas.com/missouri/joplin/,https://junkyardatlas.com/stats/
+242,Montclair,CA,California,28,https://junkyardatlas.com/california/montclair/,https://junkyardatlas.com/stats/
+243,Rockford,IL,Illinois,28,https://junkyardatlas.com/illinois/rockford/,https://junkyardatlas.com/stats/
+244,Santa Rosa,CA,California,28,https://junkyardatlas.com/california/santa-rosa/,https://junkyardatlas.com/stats/
+245,Scranton,PA,Pennsylvania,28,https://junkyardatlas.com/pennsylvania/scranton/,https://junkyardatlas.com/stats/
+246,South Gate,CA,California,28,https://junkyardatlas.com/california/south-gate/,https://junkyardatlas.com/stats/
+247,Toms River,NJ,New Jersey,28,https://junkyardatlas.com/new-jersey/toms-river/,https://junkyardatlas.com/stats/
+248,Troy,MI,Michigan,28,https://junkyardatlas.com/michigan/troy/,https://junkyardatlas.com/stats/
+249,Worcester,MA,Massachusetts,28,https://junkyardatlas.com/massachusetts/worcester/,https://junkyardatlas.com/stats/
+250,Youngstown,OH,Ohio,28,https://junkyardatlas.com/ohio/youngstown/,https://junkyardatlas.com/stats/

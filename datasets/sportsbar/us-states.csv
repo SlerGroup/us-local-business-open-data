@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,1866,31290831,5.96,54.7,11.1,https://sportsbaratlas.com/stats/
+FL,Florida,1356,23372215,5.8,67.0,12.4,https://sportsbaratlas.com/stats/
+CA,California,1234,39431263,3.13,60.5,15.0,https://sportsbaratlas.com/stats/
+IL,Illinois,917,12710158,7.21,60.5,14.3,https://sportsbaratlas.com/stats/
+NY,New York,835,19867248,4.2,57.2,8.9,https://sportsbaratlas.com/stats/
+OH,Ohio,819,11883304,6.89,65.1,16.1,https://sportsbaratlas.com/stats/
+WI,Wisconsin,711,5960975,11.93,53.7,12.8,https://sportsbaratlas.com/stats/
+PA,Pennsylvania,658,13078751,5.03,67.3,11.7,https://sportsbaratlas.com/stats/
+GA,Georgia,536,11180878,4.79,63.8,8.0,https://sportsbaratlas.com/stats/
+MI,Michigan,517,10140459,5.1,66.7,24.0,https://sportsbaratlas.com/stats/
+NC,North Carolina,495,11046024,4.48,61.4,12.1,https://sportsbaratlas.com/stats/
+AZ,Arizona,459,7582384,6.05,65.8,13.1,https://sportsbaratlas.com/stats/
+MO,Missouri,413,6245466,6.61,60.8,13.6,https://sportsbaratlas.com/stats/
+IN,Indiana,368,6924275,5.31,70.1,17.9,https://sportsbaratlas.com/stats/
+WA,Washington,352,7958180,4.42,69.0,13.4,https://sportsbaratlas.com/stats/
+CO,Colorado,345,5957493,5.79,63.5,14.2,https://sportsbaratlas.com/stats/
+TN,Tennessee,338,7227750,4.68,59.8,12.4,https://sportsbaratlas.com/stats/
+SC,South Carolina,332,5478831,6.06,55.7,16.0,https://sportsbaratlas.com/stats/
+VA,Virginia,325,8811195,3.69,71.4,16.6,https://sportsbaratlas.com/stats/
+MN,Minnesota,319,5793151,5.51,72.4,16.9,https://sportsbaratlas.com/stats/
+NJ,New Jersey,319,9500851,3.36,65.2,11.6,https://sportsbaratlas.com/stats/
+LA,Louisiana,314,4597740,6.83,45.5,9.9,https://sportsbaratlas.com/stats/
+OR,Oregon,283,4272371,6.62,59.4,14.1,https://sportsbaratlas.com/stats/
+NV,Nevada,275,3267467,8.42,68.4,9.8,https://sportsbaratlas.com/stats/
+MA,Massachusetts,271,7136171,3.8,68.6,15.9,https://sportsbaratlas.com/stats/
+IA,Iowa,270,3241488,8.33,58.9,8.5,https://sportsbaratlas.com/stats/
+MD,Maryland,242,6263220,3.86,68.2,8.7,https://sportsbaratlas.com/stats/
+AL,Alabama,241,5157699,4.67,56.8,19.1,https://sportsbaratlas.com/stats/
+NE,Nebraska,225,2005465,11.22,68.9,19.6,https://sportsbaratlas.com/stats/
+KS,Kansas,197,2970606,6.63,60.9,11.2,https://sportsbaratlas.com/stats/
+KY,Kentucky,187,4588372,4.08,70.1,15.5,https://sportsbaratlas.com/stats/
+CT,Connecticut,157,3675069,4.27,56.7,14.6,https://sportsbaratlas.com/stats/
+OK,Oklahoma,149,4095393,3.64,50.3,13.4,https://sportsbaratlas.com/stats/
+MS,Mississippi,136,2943045,4.62,47.8,14.7,https://sportsbaratlas.com/stats/
+WV,West Virginia,111,1769979,6.27,50.5,16.2,https://sportsbaratlas.com/stats/
+ID,Idaho,95,2001619,4.75,54.7,3.2,https://sportsbaratlas.com/stats/
+UT,Utah,94,3503613,2.68,70.2,10.6,https://sportsbaratlas.com/stats/
+AR,Arkansas,92,3088354,2.98,62.0,16.3,https://sportsbaratlas.com/stats/
+SD,South Dakota,84,924669,9.08,61.9,15.5,https://sportsbaratlas.com/stats/
+ND,North Dakota,77,796568,9.67,68.8,16.9,https://sportsbaratlas.com/stats/
+MT,Montana,74,1137233,6.51,73.0,28.4,https://sportsbaratlas.com/stats/
+ME,Maine,60,1405012,4.27,66.7,15.0,https://sportsbaratlas.com/stats/
+HI,Hawaii,57,1446146,3.94,57.9,7.0,https://sportsbaratlas.com/stats/
+NH,New Hampshire,53,1409032,3.76,71.7,18.9,https://sportsbaratlas.com/stats/
+RI,Rhode Island,50,1112308,4.5,72.0,10.0,https://sportsbaratlas.com/stats/
+NM,New Mexico,48,2130256,2.25,81.2,16.7,https://sportsbaratlas.com/stats/
+DE,Delaware,47,1051917,4.47,66.0,19.1,https://sportsbaratlas.com/stats/
+DC,District of Columbia,45,702250,6.41,68.9,11.1,https://sportsbaratlas.com/stats/
+AK,Alaska,28,740133,3.78,57.1,3.6,https://sportsbaratlas.com/stats/
+WY,Wyoming,26,587618,4.42,53.8,7.7,https://sportsbaratlas.com/stats/
+VT,Vermont,13,648493,2.0,61.5,7.7,https://sportsbaratlas.com/stats/

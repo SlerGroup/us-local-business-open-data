@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,1398,39431263,3.55,59.6,4.0,https://hospitalsatlas.com/stats/
+TX,Texas,1327,31290831,4.24,63.5,4.6,https://hospitalsatlas.com/stats/
+FL,Florida,1066,23372215,4.56,63.6,3.3,https://hospitalsatlas.com/stats/
+NY,New York,878,19867248,4.42,62.1,3.1,https://hospitalsatlas.com/stats/
+PA,Pennsylvania,828,13078751,6.33,63.9,2.3,https://hospitalsatlas.com/stats/
+OH,Ohio,653,11883304,5.5,66.2,3.7,https://hospitalsatlas.com/stats/
+IL,Illinois,541,12710158,4.26,62.7,3.7,https://hospitalsatlas.com/stats/
+MI,Michigan,507,10140459,5.0,64.3,3.7,https://hospitalsatlas.com/stats/
+NC,North Carolina,506,11046024,4.58,67.0,1.6,https://hospitalsatlas.com/stats/
+GA,Georgia,450,11180878,4.02,64.4,1.8,https://hospitalsatlas.com/stats/
+IN,Indiana,403,6924275,5.82,67.5,3.7,https://hospitalsatlas.com/stats/
+LA,Louisiana,403,4597740,8.77,63.8,5.5,https://hospitalsatlas.com/stats/
+MA,Massachusetts,364,7136171,5.1,65.4,2.5,https://hospitalsatlas.com/stats/
+VA,Virginia,339,8811195,3.85,59.0,2.7,https://hospitalsatlas.com/stats/
+TN,Tennessee,324,7227750,4.48,62.0,5.2,https://hospitalsatlas.com/stats/
+NJ,New Jersey,323,9500851,3.4,58.2,2.5,https://hospitalsatlas.com/stats/
+WI,Wisconsin,308,5960975,5.17,76.0,5.2,https://hospitalsatlas.com/stats/
+MO,Missouri,301,6245466,4.82,69.8,4.3,https://hospitalsatlas.com/stats/
+WA,Washington,256,7958180,3.22,64.1,2.0,https://hospitalsatlas.com/stats/
+AL,Alabama,249,5157699,4.83,56.6,6.4,https://hospitalsatlas.com/stats/
+OK,Oklahoma,242,4095393,5.91,69.8,4.5,https://hospitalsatlas.com/stats/
+KY,Kentucky,239,4588372,5.21,65.3,4.6,https://hospitalsatlas.com/stats/
+SC,South Carolina,228,5478831,4.16,57.0,3.9,https://hospitalsatlas.com/stats/
+MD,Maryland,224,6263220,3.58,57.6,3.1,https://hospitalsatlas.com/stats/
+CO,Colorado,223,5957493,3.74,65.5,4.9,https://hospitalsatlas.com/stats/
+AZ,Arizona,200,7582384,2.64,60.0,6.0,https://hospitalsatlas.com/stats/
+CT,Connecticut,198,3675069,5.39,65.2,2.5,https://hospitalsatlas.com/stats/
+MS,Mississippi,197,2943045,6.69,65.5,3.6,https://hospitalsatlas.com/stats/
+MN,Minnesota,195,5793151,3.37,67.2,1.0,https://hospitalsatlas.com/stats/
+KS,Kansas,186,2970606,6.26,78.0,3.2,https://hospitalsatlas.com/stats/
+AR,Arkansas,175,3088354,5.67,66.9,2.9,https://hospitalsatlas.com/stats/
+IA,Iowa,160,3241488,4.94,70.6,4.4,https://hospitalsatlas.com/stats/
+OR,Oregon,159,4272371,3.72,67.3,2.5,https://hospitalsatlas.com/stats/
+WV,West Virginia,129,1769979,7.29,71.3,6.2,https://hospitalsatlas.com/stats/
+UT,Utah,123,3503613,3.51,80.5,1.6,https://hospitalsatlas.com/stats/
+NV,Nevada,121,3267467,3.7,68.6,9.9,https://hospitalsatlas.com/stats/
+NE,Nebraska,120,2005465,5.98,69.2,4.2,https://hospitalsatlas.com/stats/
+NM,New Mexico,92,2130256,4.32,67.4,6.5,https://hospitalsatlas.com/stats/
+ID,Idaho,76,2001619,3.8,72.4,11.8,https://hospitalsatlas.com/stats/
+ME,Maine,75,1405012,5.34,68.0,2.7,https://hospitalsatlas.com/stats/
+NH,New Hampshire,71,1409032,5.04,69.0,4.2,https://hospitalsatlas.com/stats/
+MT,Montana,61,1137233,5.36,77.0,4.9,https://hospitalsatlas.com/stats/
+SD,South Dakota,61,924669,6.6,75.4,4.9,https://hospitalsatlas.com/stats/
+RI,Rhode Island,57,1112308,5.12,57.9,5.3,https://hospitalsatlas.com/stats/
+DC,District of Columbia,53,702250,7.55,56.6,0.0,https://hospitalsatlas.com/stats/
+HI,Hawaii,51,1446146,3.53,56.9,3.9,https://hospitalsatlas.com/stats/
+VT,Vermont,49,648493,7.56,73.5,0.0,https://hospitalsatlas.com/stats/
+AK,Alaska,43,740133,5.81,65.1,0.0,https://hospitalsatlas.com/stats/
+DE,Delaware,41,1051917,3.9,56.1,2.4,https://hospitalsatlas.com/stats/
+ND,North Dakota,39,796568,4.9,74.4,0.0,https://hospitalsatlas.com/stats/
+WY,Wyoming,36,587618,6.13,63.9,5.6,https://hospitalsatlas.com/stats/

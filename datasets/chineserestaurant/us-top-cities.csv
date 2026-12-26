@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1098,https://chineserestaurantatlas.com/new-york/new-york/,https://chineserestaurantatlas.com/stats/
+2,Brooklyn,NY,New York,481,https://chineserestaurantatlas.com/new-york/brooklyn/,https://chineserestaurantatlas.com/stats/
+3,Philadelphia,PA,Pennsylvania,456,https://chineserestaurantatlas.com/pennsylvania/philadelphia/,https://chineserestaurantatlas.com/stats/
+4,Houston,TX,Texas,448,https://chineserestaurantatlas.com/texas/houston/,https://chineserestaurantatlas.com/stats/
+5,Chicago,IL,Illinois,417,https://chineserestaurantatlas.com/illinois/chicago/,https://chineserestaurantatlas.com/stats/
+6,San Francisco,CA,California,385,https://chineserestaurantatlas.com/california/san-francisco/,https://chineserestaurantatlas.com/stats/
+7,Los Angeles,CA,California,380,https://chineserestaurantatlas.com/california/los-angeles/,https://chineserestaurantatlas.com/stats/
+8,Las Vegas,NV,Nevada,267,https://chineserestaurantatlas.com/nevada/las-vegas/,https://chineserestaurantatlas.com/stats/
+9,Flushing,NY,New York,194,https://chineserestaurantatlas.com/new-york/flushing/,https://chineserestaurantatlas.com/stats/
+10,San Antonio,TX,Texas,187,https://chineserestaurantatlas.com/texas/san-antonio/,https://chineserestaurantatlas.com/stats/
+11,Bronx,NY,New York,176,https://chineserestaurantatlas.com/new-york/bronx/,https://chineserestaurantatlas.com/stats/
+12,Orlando,FL,Florida,173,https://chineserestaurantatlas.com/florida/orlando/,https://chineserestaurantatlas.com/stats/
+13,San Diego,CA,California,170,https://chineserestaurantatlas.com/california/san-diego/,https://chineserestaurantatlas.com/stats/
+14,Austin,TX,Texas,158,https://chineserestaurantatlas.com/texas/austin/,https://chineserestaurantatlas.com/stats/
+15,San Jose,CA,California,156,https://chineserestaurantatlas.com/california/san-jose/,https://chineserestaurantatlas.com/stats/
+16,Seattle,WA,Washington,153,https://chineserestaurantatlas.com/washington/seattle/,https://chineserestaurantatlas.com/stats/
+17,Portland,OR,Oregon,148,https://chineserestaurantatlas.com/oregon/portland/,https://chineserestaurantatlas.com/stats/
+18,Baltimore,MD,Maryland,145,https://chineserestaurantatlas.com/maryland/baltimore/,https://chineserestaurantatlas.com/stats/
+19,Dallas,TX,Texas,143,https://chineserestaurantatlas.com/texas/dallas/,https://chineserestaurantatlas.com/stats/
+20,Phoenix,AZ,Arizona,141,https://chineserestaurantatlas.com/arizona/phoenix/,https://chineserestaurantatlas.com/stats/
+21,Jacksonville,FL,Florida,139,https://chineserestaurantatlas.com/florida/jacksonville/,https://chineserestaurantatlas.com/stats/
+22,Miami,FL,Florida,137,https://chineserestaurantatlas.com/florida/miami/,https://chineserestaurantatlas.com/stats/
+23,Sacramento,CA,California,134,https://chineserestaurantatlas.com/california/sacramento/,https://chineserestaurantatlas.com/stats/
+24,Boston,MA,Massachusetts,130,https://chineserestaurantatlas.com/massachusetts/boston/,https://chineserestaurantatlas.com/stats/
+25,Honolulu,HI,Hawaii,123,https://chineserestaurantatlas.com/hawaii/honolulu/,https://chineserestaurantatlas.com/stats/
+26,Washington,DC,District of Columbia,119,https://chineserestaurantatlas.com/district-of-columbia/washington/,https://chineserestaurantatlas.com/stats/
+27,Tampa,FL,Florida,113,https://chineserestaurantatlas.com/florida/tampa/,https://chineserestaurantatlas.com/stats/
+28,Charlotte,NC,North Carolina,110,https://chineserestaurantatlas.com/north-carolina/charlotte/,https://chineserestaurantatlas.com/stats/
+29,Atlanta,GA,Georgia,103,https://chineserestaurantatlas.com/georgia/atlanta/,https://chineserestaurantatlas.com/stats/
+30,Columbus,OH,Ohio,102,https://chineserestaurantatlas.com/ohio/columbus/,https://chineserestaurantatlas.com/stats/
+31,Indianapolis,IN,Indiana,101,https://chineserestaurantatlas.com/indiana/indianapolis/,https://chineserestaurantatlas.com/stats/
+32,Fresno,CA,California,90,https://chineserestaurantatlas.com/california/fresno/,https://chineserestaurantatlas.com/stats/
+33,St Louis,MO,Missouri,88,https://chineserestaurantatlas.com/missouri/st-louis/,https://chineserestaurantatlas.com/stats/
+34,Oakland,CA,California,86,https://chineserestaurantatlas.com/california/oakland/,https://chineserestaurantatlas.com/stats/
+35,Pittsburgh,PA,Pennsylvania,86,https://chineserestaurantatlas.com/pennsylvania/pittsburgh/,https://chineserestaurantatlas.com/stats/
+36,San Gabriel,CA,California,85,https://chineserestaurantatlas.com/california/san-gabriel/,https://chineserestaurantatlas.com/stats/
+37,Rowland Heights,CA,California,83,https://chineserestaurantatlas.com/california/rowland-heights/,https://chineserestaurantatlas.com/stats/
+38,Virginia Beach,VA,Virginia,83,https://chineserestaurantatlas.com/virginia/virginia-beach/,https://chineserestaurantatlas.com/stats/
+39,Plano,TX,Texas,82,https://chineserestaurantatlas.com/texas/plano/,https://chineserestaurantatlas.com/stats/
+40,Oklahoma City,OK,Oklahoma,80,https://chineserestaurantatlas.com/oklahoma/oklahoma-city/,https://chineserestaurantatlas.com/stats/
+41,Denver,CO,Colorado,79,https://chineserestaurantatlas.com/colorado/denver/,https://chineserestaurantatlas.com/stats/
+42,El Paso,TX,Texas,78,https://chineserestaurantatlas.com/texas/el-paso/,https://chineserestaurantatlas.com/stats/
+43,Tucson,AZ,Arizona,78,https://chineserestaurantatlas.com/arizona/tucson/,https://chineserestaurantatlas.com/stats/
+44,Albuquerque,NM,New Mexico,77,https://chineserestaurantatlas.com/new-mexico/albuquerque/,https://chineserestaurantatlas.com/stats/
+45,Minneapolis,MN,Minnesota,76,https://chineserestaurantatlas.com/minnesota/minneapolis/,https://chineserestaurantatlas.com/stats/
+46,Louisville,KY,Kentucky,71,https://chineserestaurantatlas.com/kentucky/louisville/,https://chineserestaurantatlas.com/stats/
+47,Richmond,VA,Virginia,71,https://chineserestaurantatlas.com/virginia/richmond/,https://chineserestaurantatlas.com/stats/
+48,Cincinnati,OH,Ohio,70,https://chineserestaurantatlas.com/ohio/cincinnati/,https://chineserestaurantatlas.com/stats/
+49,Mesa,AZ,Arizona,69,https://chineserestaurantatlas.com/arizona/mesa/,https://chineserestaurantatlas.com/stats/
+50,Monterey Park,CA,California,69,https://chineserestaurantatlas.com/california/monterey-park/,https://chineserestaurantatlas.com/stats/
+51,Fremont,CA,California,68,https://chineserestaurantatlas.com/california/fremont/,https://chineserestaurantatlas.com/stats/
+52,Kansas City,MO,Missouri,64,https://chineserestaurantatlas.com/missouri/kansas-city/,https://chineserestaurantatlas.com/stats/
+53,Cleveland,OH,Ohio,63,https://chineserestaurantatlas.com/ohio/cleveland/,https://chineserestaurantatlas.com/stats/
+54,Raleigh,NC,North Carolina,61,https://chineserestaurantatlas.com/north-carolina/raleigh/,https://chineserestaurantatlas.com/stats/
+55,Bellevue,WA,Washington,59,https://chineserestaurantatlas.com/washington/bellevue/,https://chineserestaurantatlas.com/stats/
+56,Omaha,NE,Nebraska,59,https://chineserestaurantatlas.com/nebraska/omaha/,https://chineserestaurantatlas.com/stats/
+57,Tulsa,OK,Oklahoma,59,https://chineserestaurantatlas.com/oklahoma/tulsa/,https://chineserestaurantatlas.com/stats/
+58,Colorado Springs,CO,Colorado,58,https://chineserestaurantatlas.com/colorado/colorado-springs/,https://chineserestaurantatlas.com/stats/
+59,Staten Island,NY,New York,58,https://chineserestaurantatlas.com/new-york/staten-island/,https://chineserestaurantatlas.com/stats/
+60,Fort Worth,TX,Texas,57,https://chineserestaurantatlas.com/texas/fort-worth/,https://chineserestaurantatlas.com/stats/
+61,Detroit,MI,Michigan,56,https://chineserestaurantatlas.com/michigan/detroit/,https://chineserestaurantatlas.com/stats/
+62,Irvine,CA,California,56,https://chineserestaurantatlas.com/california/irvine/,https://chineserestaurantatlas.com/stats/
+63,Rochester,NY,New York,56,https://chineserestaurantatlas.com/new-york/rochester/,https://chineserestaurantatlas.com/stats/
+64,Columbia,SC,South Carolina,54,https://chineserestaurantatlas.com/south-carolina/columbia/,https://chineserestaurantatlas.com/stats/
+65,Duluth,GA,Georgia,54,https://chineserestaurantatlas.com/georgia/duluth/,https://chineserestaurantatlas.com/stats/
+66,Jersey City,NJ,New Jersey,54,https://chineserestaurantatlas.com/new-jersey/jersey-city/,https://chineserestaurantatlas.com/stats/
+67,Memphis,TN,Tennessee,54,https://chineserestaurantatlas.com/tennessee/memphis/,https://chineserestaurantatlas.com/stats/
+68,Nashville,TN,Tennessee,54,https://chineserestaurantatlas.com/tennessee/nashville/,https://chineserestaurantatlas.com/stats/
+69,Buffalo,NY,New York,53,https://chineserestaurantatlas.com/new-york/buffalo/,https://chineserestaurantatlas.com/stats/
+70,Norfolk,VA,Virginia,53,https://chineserestaurantatlas.com/virginia/norfolk/,https://chineserestaurantatlas.com/stats/
+71,Baton Rouge,LA,Louisiana,52,https://chineserestaurantatlas.com/louisiana/baton-rouge/,https://chineserestaurantatlas.com/stats/
+72,Wichita,KS,Kansas,51,https://chineserestaurantatlas.com/kansas/wichita/,https://chineserestaurantatlas.com/stats/
+73,Katy,TX,Texas,50,https://chineserestaurantatlas.com/texas/katy/,https://chineserestaurantatlas.com/stats/
+74,Springfield,MO,Missouri,49,https://chineserestaurantatlas.com/missouri/springfield/,https://chineserestaurantatlas.com/stats/
+75,Bakersfield,CA,California,48,https://chineserestaurantatlas.com/california/bakersfield/,https://chineserestaurantatlas.com/stats/
+76,Aurora,CO,Colorado,47,https://chineserestaurantatlas.com/colorado/aurora/,https://chineserestaurantatlas.com/stats/
+77,Milpitas,CA,California,46,https://chineserestaurantatlas.com/california/milpitas/,https://chineserestaurantatlas.com/stats/
+78,Milwaukee,WI,Wisconsin,46,https://chineserestaurantatlas.com/wisconsin/milwaukee/,https://chineserestaurantatlas.com/stats/
+79,San Mateo,CA,California,46,https://chineserestaurantatlas.com/california/san-mateo/,https://chineserestaurantatlas.com/stats/
+80,Alexandria,VA,Virginia,45,https://chineserestaurantatlas.com/virginia/alexandria/,https://chineserestaurantatlas.com/stats/
+81,Marietta,GA,Georgia,44,https://chineserestaurantatlas.com/georgia/marietta/,https://chineserestaurantatlas.com/stats/
+82,Chesapeake,VA,Virginia,43,https://chineserestaurantatlas.com/virginia/chesapeake/,https://chineserestaurantatlas.com/stats/
+83,Edison,NJ,New Jersey,43,https://chineserestaurantatlas.com/new-jersey/edison/,https://chineserestaurantatlas.com/stats/
+84,Long Beach,CA,California,43,https://chineserestaurantatlas.com/california/long-beach/,https://chineserestaurantatlas.com/stats/
+85,Stockton,CA,California,43,https://chineserestaurantatlas.com/california/stockton/,https://chineserestaurantatlas.com/stats/
+86,Arcadia,CA,California,42,https://chineserestaurantatlas.com/california/arcadia/,https://chineserestaurantatlas.com/stats/
+87,Fort Lauderdale,FL,Florida,42,https://chineserestaurantatlas.com/florida/fort-lauderdale/,https://chineserestaurantatlas.com/stats/
+88,Greensboro,NC,North Carolina,42,https://chineserestaurantatlas.com/north-carolina/greensboro/,https://chineserestaurantatlas.com/stats/
+89,San Leandro,CA,California,42,https://chineserestaurantatlas.com/california/san-leandro/,https://chineserestaurantatlas.com/stats/
+90,Fayetteville,NC,North Carolina,41,https://chineserestaurantatlas.com/north-carolina/fayetteville/,https://chineserestaurantatlas.com/stats/
+91,Madison,WI,Wisconsin,41,https://chineserestaurantatlas.com/wisconsin/madison/,https://chineserestaurantatlas.com/stats/
+92,Rockville,MD,Maryland,41,https://chineserestaurantatlas.com/maryland/rockville/,https://chineserestaurantatlas.com/stats/
+93,Arlington,TX,Texas,40,https://chineserestaurantatlas.com/texas/arlington/,https://chineserestaurantatlas.com/stats/
+94,Arlington,VA,Virginia,40,https://chineserestaurantatlas.com/virginia/arlington/,https://chineserestaurantatlas.com/stats/
+95,Durham,NC,North Carolina,40,https://chineserestaurantatlas.com/north-carolina/durham/,https://chineserestaurantatlas.com/stats/
+96,Kissimmee,FL,Florida,40,https://chineserestaurantatlas.com/florida/kissimmee/,https://chineserestaurantatlas.com/stats/
+97,New Orleans,LA,Louisiana,40,https://chineserestaurantatlas.com/louisiana/new-orleans/,https://chineserestaurantatlas.com/stats/
+98,Pasadena,CA,California,40,https://chineserestaurantatlas.com/california/pasadena/,https://chineserestaurantatlas.com/stats/
+99,Scottsdale,AZ,Arizona,40,https://chineserestaurantatlas.com/arizona/scottsdale/,https://chineserestaurantatlas.com/stats/
+100,Syracuse,NY,New York,40,https://chineserestaurantatlas.com/new-york/syracuse/,https://chineserestaurantatlas.com/stats/
+101,Anaheim,CA,California,39,https://chineserestaurantatlas.com/california/anaheim/,https://chineserestaurantatlas.com/stats/
+102,Saint Louis,MO,Missouri,39,https://chineserestaurantatlas.com/missouri/saint-louis/,https://chineserestaurantatlas.com/stats/
+103,Sunnyvale,CA,California,39,https://chineserestaurantatlas.com/california/sunnyvale/,https://chineserestaurantatlas.com/stats/
+104,Wilmington,DE,Delaware,39,https://chineserestaurantatlas.com/delaware/wilmington/,https://chineserestaurantatlas.com/stats/
+105,Knoxville,TN,Tennessee,38,https://chineserestaurantatlas.com/tennessee/knoxville/,https://chineserestaurantatlas.com/stats/
+106,Lexington,KY,Kentucky,38,https://chineserestaurantatlas.com/kentucky/lexington/,https://chineserestaurantatlas.com/stats/
+107,Rosemead,CA,California,38,https://chineserestaurantatlas.com/california/rosemead/,https://chineserestaurantatlas.com/stats/
+108,Augusta,GA,Georgia,37,https://chineserestaurantatlas.com/georgia/augusta/,https://chineserestaurantatlas.com/stats/
+109,Columbus,GA,Georgia,37,https://chineserestaurantatlas.com/georgia/columbus/,https://chineserestaurantatlas.com/stats/
+110,Cupertino,CA,California,37,https://chineserestaurantatlas.com/california/cupertino/,https://chineserestaurantatlas.com/stats/
+111,Jamaica,NY,New York,37,https://chineserestaurantatlas.com/new-york/jamaica/,https://chineserestaurantatlas.com/stats/
+112,Salt Lake City,UT,Utah,37,https://chineserestaurantatlas.com/utah/salt-lake-city/,https://chineserestaurantatlas.com/stats/
+113,Alhambra,CA,California,36,https://chineserestaurantatlas.com/california/alhambra/,https://chineserestaurantatlas.com/stats/
+114,Chandler,AZ,Arizona,36,https://chineserestaurantatlas.com/arizona/chandler/,https://chineserestaurantatlas.com/stats/
+115,Fort Myers,FL,Florida,36,https://chineserestaurantatlas.com/florida/fort-myers/,https://chineserestaurantatlas.com/stats/
+116,Gainesville,FL,Florida,36,https://chineserestaurantatlas.com/florida/gainesville/,https://chineserestaurantatlas.com/stats/
+117,Newark,CA,California,36,https://chineserestaurantatlas.com/california/newark/,https://chineserestaurantatlas.com/stats/
+118,Overland Park,KS,Kansas,36,https://chineserestaurantatlas.com/kansas/overland-park/,https://chineserestaurantatlas.com/stats/
+119,Savannah,GA,Georgia,36,https://chineserestaurantatlas.com/georgia/savannah/,https://chineserestaurantatlas.com/stats/
+120,Tallahassee,FL,Florida,36,https://chineserestaurantatlas.com/florida/tallahassee/,https://chineserestaurantatlas.com/stats/
+121,Toledo,OH,Ohio,36,https://chineserestaurantatlas.com/ohio/toledo/,https://chineserestaurantatlas.com/stats/
+122,Boca Raton,FL,Florida,35,https://chineserestaurantatlas.com/florida/boca-raton/,https://chineserestaurantatlas.com/stats/
+123,Providence,RI,Rhode Island,35,https://chineserestaurantatlas.com/rhode-island/providence/,https://chineserestaurantatlas.com/stats/
+124,Rancho Cucamonga,CA,California,35,https://chineserestaurantatlas.com/california/rancho-cucamonga/,https://chineserestaurantatlas.com/stats/
+125,Sarasota,FL,Florida,35,https://chineserestaurantatlas.com/florida/sarasota/,https://chineserestaurantatlas.com/stats/
+126,Sugar Land,TX,Texas,35,https://chineserestaurantatlas.com/texas/sugar-land/,https://chineserestaurantatlas.com/stats/
+127,Champaign,IL,Illinois,34,https://chineserestaurantatlas.com/illinois/champaign/,https://chineserestaurantatlas.com/stats/
+128,New Haven,CT,Connecticut,34,https://chineserestaurantatlas.com/connecticut/new-haven/,https://chineserestaurantatlas.com/stats/
+129,Santa Ana,CA,California,34,https://chineserestaurantatlas.com/california/santa-ana/,https://chineserestaurantatlas.com/stats/
+130,Vancouver,WA,Washington,34,https://chineserestaurantatlas.com/washington/vancouver/,https://chineserestaurantatlas.com/stats/
+131,Daly City,CA,California,33,https://chineserestaurantatlas.com/california/daly-city/,https://chineserestaurantatlas.com/stats/
+132,Elk Grove,CA,California,33,https://chineserestaurantatlas.com/california/elk-grove/,https://chineserestaurantatlas.com/stats/
+133,Newport News,VA,Virginia,33,https://chineserestaurantatlas.com/virginia/newport-news/,https://chineserestaurantatlas.com/stats/
+134,Winston-Salem,NC,North Carolina,33,https://chineserestaurantatlas.com/north-carolina/winston-salem/,https://chineserestaurantatlas.com/stats/
+135,Worcester,MA,Massachusetts,33,https://chineserestaurantatlas.com/massachusetts/worcester/,https://chineserestaurantatlas.com/stats/
+136,Albany,NY,New York,32,https://chineserestaurantatlas.com/new-york/albany/,https://chineserestaurantatlas.com/stats/
+137,Henderson,NV,Nevada,32,https://chineserestaurantatlas.com/nevada/henderson/,https://chineserestaurantatlas.com/stats/
+138,Modesto,CA,California,32,https://chineserestaurantatlas.com/california/modesto/,https://chineserestaurantatlas.com/stats/
+139,Santa Clara,CA,California,32,https://chineserestaurantatlas.com/california/santa-clara/,https://chineserestaurantatlas.com/stats/
+140,Yonkers,NY,New York,32,https://chineserestaurantatlas.com/new-york/yonkers/,https://chineserestaurantatlas.com/stats/
+141,City of Industry,CA,California,31,https://chineserestaurantatlas.com/california/city-of-industry/,https://chineserestaurantatlas.com/stats/
+142,El Monte,CA,California,31,https://chineserestaurantatlas.com/california/el-monte/,https://chineserestaurantatlas.com/stats/
+143,Lincoln,NE,Nebraska,31,https://chineserestaurantatlas.com/nebraska/lincoln/,https://chineserestaurantatlas.com/stats/
+144,Newark,NJ,New Jersey,31,https://chineserestaurantatlas.com/new-jersey/newark/,https://chineserestaurantatlas.com/stats/
+145,Reno,NV,Nevada,31,https://chineserestaurantatlas.com/nevada/reno/,https://chineserestaurantatlas.com/stats/
+146,Tempe,AZ,Arizona,31,https://chineserestaurantatlas.com/arizona/tempe/,https://chineserestaurantatlas.com/stats/
+147,Anchorage,AK,Alaska,30,https://chineserestaurantatlas.com/alaska/anchorage/,https://chineserestaurantatlas.com/stats/
+148,Mobile,AL,Alabama,30,https://chineserestaurantatlas.com/alabama/mobile/,https://chineserestaurantatlas.com/stats/
+149,Naples,FL,Florida,30,https://chineserestaurantatlas.com/florida/naples/,https://chineserestaurantatlas.com/stats/
+150,Quincy,MA,Massachusetts,30,https://chineserestaurantatlas.com/massachusetts/quincy/,https://chineserestaurantatlas.com/stats/
+151,Spring,TX,Texas,30,https://chineserestaurantatlas.com/texas/spring/,https://chineserestaurantatlas.com/stats/
+152,Berkeley,CA,California,29,https://chineserestaurantatlas.com/california/berkeley/,https://chineserestaurantatlas.com/stats/
+153,Charleston,SC,South Carolina,29,https://chineserestaurantatlas.com/south-carolina/charleston/,https://chineserestaurantatlas.com/stats/
+154,Chattanooga,TN,Tennessee,29,https://chineserestaurantatlas.com/tennessee/chattanooga/,https://chineserestaurantatlas.com/stats/
+155,Chula Vista,CA,California,29,https://chineserestaurantatlas.com/california/chula-vista/,https://chineserestaurantatlas.com/stats/
+156,Gilbert,AZ,Arizona,29,https://chineserestaurantatlas.com/arizona/gilbert/,https://chineserestaurantatlas.com/stats/
+157,Greenville,SC,South Carolina,29,https://chineserestaurantatlas.com/south-carolina/greenville/,https://chineserestaurantatlas.com/stats/
+158,Hartford,CT,Connecticut,29,https://chineserestaurantatlas.com/connecticut/hartford/,https://chineserestaurantatlas.com/stats/
+159,West Palm Beach,FL,Florida,29,https://chineserestaurantatlas.com/florida/west-palm-beach/,https://chineserestaurantatlas.com/stats/
+160,Birmingham,AL,Alabama,28,https://chineserestaurantatlas.com/alabama/birmingham/,https://chineserestaurantatlas.com/stats/
+161,Bradenton,FL,Florida,28,https://chineserestaurantatlas.com/florida/bradenton/,https://chineserestaurantatlas.com/stats/
+162,Fairfax,VA,Virginia,28,https://chineserestaurantatlas.com/virginia/fairfax/,https://chineserestaurantatlas.com/stats/
+163,Fort Wayne,IN,Indiana,28,https://chineserestaurantatlas.com/indiana/fort-wayne/,https://chineserestaurantatlas.com/stats/
+164,Garland,TX,Texas,28,https://chineserestaurantatlas.com/texas/garland/,https://chineserestaurantatlas.com/stats/
+165,Huntsville,AL,Alabama,28,https://chineserestaurantatlas.com/alabama/huntsville/,https://chineserestaurantatlas.com/stats/
+166,Irving,TX,Texas,28,https://chineserestaurantatlas.com/texas/irving/,https://chineserestaurantatlas.com/stats/
+167,Millbrae,CA,California,28,https://chineserestaurantatlas.com/california/millbrae/,https://chineserestaurantatlas.com/stats/
+168,Richardson,TX,Texas,28,https://chineserestaurantatlas.com/texas/richardson/,https://chineserestaurantatlas.com/stats/
+169,Riverside,CA,California,28,https://chineserestaurantatlas.com/california/riverside/,https://chineserestaurantatlas.com/stats/
+170,Spokane,WA,Washington,28,https://chineserestaurantatlas.com/washington/spokane/,https://chineserestaurantatlas.com/stats/
+171,Springfield,MA,Massachusetts,28,https://chineserestaurantatlas.com/massachusetts/springfield/,https://chineserestaurantatlas.com/stats/
+172,Torrance,CA,California,28,https://chineserestaurantatlas.com/california/torrance/,https://chineserestaurantatlas.com/stats/
+173,Ann Arbor,MI,Michigan,27,https://chineserestaurantatlas.com/michigan/ann-arbor/,https://chineserestaurantatlas.com/stats/
+174,Bridgeport,CT,Connecticut,27,https://chineserestaurantatlas.com/connecticut/bridgeport/,https://chineserestaurantatlas.com/stats/
+175,Cary,NC,North Carolina,27,https://chineserestaurantatlas.com/north-carolina/cary/,https://chineserestaurantatlas.com/stats/
+176,Charlottesville,VA,Virginia,27,https://chineserestaurantatlas.com/virginia/charlottesville/,https://chineserestaurantatlas.com/stats/
+177,Decatur,GA,Georgia,27,https://chineserestaurantatlas.com/georgia/decatur/,https://chineserestaurantatlas.com/stats/
+178,Fredericksburg,VA,Virginia,27,https://chineserestaurantatlas.com/virginia/fredericksburg/,https://chineserestaurantatlas.com/stats/
+179,Grand Rapids,MI,Michigan,27,https://chineserestaurantatlas.com/michigan/grand-rapids/,https://chineserestaurantatlas.com/stats/
+180,Hacienda Heights,CA,California,27,https://chineserestaurantatlas.com/california/hacienda-heights/,https://chineserestaurantatlas.com/stats/
+181,Hayward,CA,California,27,https://chineserestaurantatlas.com/california/hayward/,https://chineserestaurantatlas.com/stats/
+182,Lansing,MI,Michigan,27,https://chineserestaurantatlas.com/michigan/lansing/,https://chineserestaurantatlas.com/stats/
+183,Little Rock,AR,Arkansas,27,https://chineserestaurantatlas.com/arkansas/little-rock/,https://chineserestaurantatlas.com/stats/
+184,Ocala,FL,Florida,27,https://chineserestaurantatlas.com/florida/ocala/,https://chineserestaurantatlas.com/stats/
+185,Silver Spring,MD,Maryland,27,https://chineserestaurantatlas.com/maryland/silver-spring/,https://chineserestaurantatlas.com/stats/
+186,Bloomington,IN,Indiana,26,https://chineserestaurantatlas.com/indiana/bloomington/,https://chineserestaurantatlas.com/stats/
+187,Lakeland,FL,Florida,26,https://chineserestaurantatlas.com/florida/lakeland/,https://chineserestaurantatlas.com/stats/
+188,Macon,GA,Georgia,26,https://chineserestaurantatlas.com/georgia/macon/,https://chineserestaurantatlas.com/stats/
+189,Murfreesboro,TN,Tennessee,26,https://chineserestaurantatlas.com/tennessee/murfreesboro/,https://chineserestaurantatlas.com/stats/
+190,Wilmington,NC,North Carolina,26,https://chineserestaurantatlas.com/north-carolina/wilmington/,https://chineserestaurantatlas.com/stats/
+191,Allentown,PA,Pennsylvania,25,https://chineserestaurantatlas.com/pennsylvania/allentown/,https://chineserestaurantatlas.com/stats/
+192,Boise,ID,Idaho,25,https://chineserestaurantatlas.com/idaho/boise/,https://chineserestaurantatlas.com/stats/
+193,Elizabeth,NJ,New Jersey,25,https://chineserestaurantatlas.com/new-jersey/elizabeth/,https://chineserestaurantatlas.com/stats/
+194,Eugene,OR,Oregon,25,https://chineserestaurantatlas.com/oregon/eugene/,https://chineserestaurantatlas.com/stats/
+195,Hialeah,FL,Florida,25,https://chineserestaurantatlas.com/florida/hialeah/,https://chineserestaurantatlas.com/stats/
+196,Montgomery,AL,Alabama,25,https://chineserestaurantatlas.com/alabama/montgomery/,https://chineserestaurantatlas.com/stats/
+197,Naperville,IL,Illinois,25,https://chineserestaurantatlas.com/illinois/naperville/,https://chineserestaurantatlas.com/stats/
+198,San Bernardino,CA,California,25,https://chineserestaurantatlas.com/california/san-bernardino/,https://chineserestaurantatlas.com/stats/
+199,Santa Rosa,CA,California,25,https://chineserestaurantatlas.com/california/santa-rosa/,https://chineserestaurantatlas.com/stats/
+200,St Paul,MN,Minnesota,25,https://chineserestaurantatlas.com/minnesota/st-paul/,https://chineserestaurantatlas.com/stats/
+201,St Petersburg,FL,Florida,25,https://chineserestaurantatlas.com/florida/st-petersburg/,https://chineserestaurantatlas.com/stats/
+202,Astoria,NY,New York,24,https://chineserestaurantatlas.com/new-york/astoria/,https://chineserestaurantatlas.com/stats/
+203,Corpus Christi,TX,Texas,24,https://chineserestaurantatlas.com/texas/corpus-christi/,https://chineserestaurantatlas.com/stats/
+204,Des Moines,IA,Iowa,24,https://chineserestaurantatlas.com/iowa/des-moines/,https://chineserestaurantatlas.com/stats/
+205,Hampton,VA,Virginia,24,https://chineserestaurantatlas.com/virginia/hampton/,https://chineserestaurantatlas.com/stats/
+206,Harrisburg,PA,Pennsylvania,24,https://chineserestaurantatlas.com/pennsylvania/harrisburg/,https://chineserestaurantatlas.com/stats/
+207,Henrico,VA,Virginia,24,https://chineserestaurantatlas.com/virginia/henrico/,https://chineserestaurantatlas.com/stats/
+208,Kent,WA,Washington,24,https://chineserestaurantatlas.com/washington/kent/,https://chineserestaurantatlas.com/stats/
+209,Lawrenceville,GA,Georgia,24,https://chineserestaurantatlas.com/georgia/lawrenceville/,https://chineserestaurantatlas.com/stats/
+210,Myrtle Beach,SC,South Carolina,24,https://chineserestaurantatlas.com/south-carolina/myrtle-beach/,https://chineserestaurantatlas.com/stats/
+211,Newark,DE,Delaware,24,https://chineserestaurantatlas.com/delaware/newark/,https://chineserestaurantatlas.com/stats/
+212,Ontario,CA,California,24,https://chineserestaurantatlas.com/california/ontario/,https://chineserestaurantatlas.com/stats/
+213,Palo Alto,CA,California,24,https://chineserestaurantatlas.com/california/palo-alto/,https://chineserestaurantatlas.com/stats/
+214,Cambridge,MA,Massachusetts,23,https://chineserestaurantatlas.com/massachusetts/cambridge/,https://chineserestaurantatlas.com/stats/
+215,Carrollton,TX,Texas,23,https://chineserestaurantatlas.com/texas/carrollton/,https://chineserestaurantatlas.com/stats/
+216,Falls Church,VA,Virginia,23,https://chineserestaurantatlas.com/virginia/falls-church/,https://chineserestaurantatlas.com/stats/
+217,Frisco,TX,Texas,23,https://chineserestaurantatlas.com/texas/frisco/,https://chineserestaurantatlas.com/stats/
+218,Garden Grove,CA,California,23,https://chineserestaurantatlas.com/california/garden-grove/,https://chineserestaurantatlas.com/stats/
+219,Glendale,AZ,Arizona,23,https://chineserestaurantatlas.com/arizona/glendale/,https://chineserestaurantatlas.com/stats/
+220,Lafayette,LA,Louisiana,23,https://chineserestaurantatlas.com/louisiana/lafayette/,https://chineserestaurantatlas.com/stats/
+221,Orange,CA,California,23,https://chineserestaurantatlas.com/california/orange/,https://chineserestaurantatlas.com/stats/
+222,Paterson,NJ,New Jersey,23,https://chineserestaurantatlas.com/new-jersey/paterson/,https://chineserestaurantatlas.com/stats/
+223,Pensacola,FL,Florida,23,https://chineserestaurantatlas.com/florida/pensacola/,https://chineserestaurantatlas.com/stats/
+224,Salem,OR,Oregon,23,https://chineserestaurantatlas.com/oregon/salem/,https://chineserestaurantatlas.com/stats/
+225,Trenton,NJ,New Jersey,23,https://chineserestaurantatlas.com/new-jersey/trenton/,https://chineserestaurantatlas.com/stats/
+226,Woodbridge,VA,Virginia,23,https://chineserestaurantatlas.com/virginia/woodbridge/,https://chineserestaurantatlas.com/stats/
+227,Boynton Beach,FL,Florida,22,https://chineserestaurantatlas.com/florida/boynton-beach/,https://chineserestaurantatlas.com/stats/
+228,Chino Hills,CA,California,22,https://chineserestaurantatlas.com/california/chino-hills/,https://chineserestaurantatlas.com/stats/
+229,Gaithersburg,MD,Maryland,22,https://chineserestaurantatlas.com/maryland/gaithersburg/,https://chineserestaurantatlas.com/stats/
+230,Glendale,CA,California,22,https://chineserestaurantatlas.com/california/glendale/,https://chineserestaurantatlas.com/stats/
+231,Hempstead,NY,New York,22,https://chineserestaurantatlas.com/new-york/hempstead/,https://chineserestaurantatlas.com/stats/
+232,Lubbock,TX,Texas,22,https://chineserestaurantatlas.com/texas/lubbock/,https://chineserestaurantatlas.com/stats/
+233,Miami Beach,FL,Florida,22,https://chineserestaurantatlas.com/florida/miami-beach/,https://chineserestaurantatlas.com/stats/
+234,Port St Lucie,FL,Florida,22,https://chineserestaurantatlas.com/florida/port-st-lucie/,https://chineserestaurantatlas.com/stats/
+235,Santa Cruz,CA,California,22,https://chineserestaurantatlas.com/california/santa-cruz/,https://chineserestaurantatlas.com/stats/
+236,West Covina,CA,California,22,https://chineserestaurantatlas.com/california/west-covina/,https://chineserestaurantatlas.com/stats/
+237,Alpharetta,GA,Georgia,21,https://chineserestaurantatlas.com/georgia/alpharetta/,https://chineserestaurantatlas.com/stats/
+238,Bethlehem,PA,Pennsylvania,21,https://chineserestaurantatlas.com/pennsylvania/bethlehem/,https://chineserestaurantatlas.com/stats/
+239,Columbia,MO,Missouri,21,https://chineserestaurantatlas.com/missouri/columbia/,https://chineserestaurantatlas.com/stats/
+240,Coral Springs,FL,Florida,21,https://chineserestaurantatlas.com/florida/coral-springs/,https://chineserestaurantatlas.com/stats/
+241,Dayton,OH,Ohio,21,https://chineserestaurantatlas.com/ohio/dayton/,https://chineserestaurantatlas.com/stats/
+242,McAllen,TX,Texas,21,https://chineserestaurantatlas.com/texas/mcallen/,https://chineserestaurantatlas.com/stats/
+243,Metairie,LA,Louisiana,21,https://chineserestaurantatlas.com/louisiana/metairie/,https://chineserestaurantatlas.com/stats/
+244,Mountain View,CA,California,21,https://chineserestaurantatlas.com/california/mountain-view/,https://chineserestaurantatlas.com/stats/
+245,Pearland,TX,Texas,21,https://chineserestaurantatlas.com/texas/pearland/,https://chineserestaurantatlas.com/stats/
+246,Pomona,CA,California,21,https://chineserestaurantatlas.com/california/pomona/,https://chineserestaurantatlas.com/stats/
+247,Portsmouth,VA,Virginia,21,https://chineserestaurantatlas.com/virginia/portsmouth/,https://chineserestaurantatlas.com/stats/
+248,Akron,OH,Ohio,20,https://chineserestaurantatlas.com/ohio/akron/,https://chineserestaurantatlas.com/stats/
+249,Beaverton,OR,Oregon,20,https://chineserestaurantatlas.com/oregon/beaverton/,https://chineserestaurantatlas.com/stats/
+250,Brandon,FL,Florida,20,https://chineserestaurantatlas.com/florida/brandon/,https://chineserestaurantatlas.com/stats/

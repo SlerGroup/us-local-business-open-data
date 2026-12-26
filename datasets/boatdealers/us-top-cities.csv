@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Miami,FL,Florida,445,https://boatdealersatlas.com/florida/miami/,https://boatdealersatlas.com/stats/
+2,Fort Lauderdale,FL,Florida,402,https://boatdealersatlas.com/florida/fort-lauderdale/,https://boatdealersatlas.com/stats/
+3,Houston,TX,Texas,230,https://boatdealersatlas.com/texas/houston/,https://boatdealersatlas.com/stats/
+4,San Diego,CA,California,198,https://boatdealersatlas.com/california/san-diego/,https://boatdealersatlas.com/stats/
+5,Jacksonville,FL,Florida,161,https://boatdealersatlas.com/florida/jacksonville/,https://boatdealersatlas.com/stats/
+6,Phoenix,AZ,Arizona,160,https://boatdealersatlas.com/arizona/phoenix/,https://boatdealersatlas.com/stats/
+7,Mesa,AZ,Arizona,156,https://boatdealersatlas.com/arizona/mesa/,https://boatdealersatlas.com/stats/
+8,Stuart,FL,Florida,153,https://boatdealersatlas.com/florida/stuart/,https://boatdealersatlas.com/stats/
+9,Seattle,WA,Washington,152,https://boatdealersatlas.com/washington/seattle/,https://boatdealersatlas.com/stats/
+10,Tampa,FL,Florida,145,https://boatdealersatlas.com/florida/tampa/,https://boatdealersatlas.com/stats/
+11,Fort Myers,FL,Florida,143,https://boatdealersatlas.com/florida/fort-myers/,https://boatdealersatlas.com/stats/
+12,Las Vegas,NV,Nevada,141,https://boatdealersatlas.com/nevada/las-vegas/,https://boatdealersatlas.com/stats/
+13,Pompano Beach,FL,Florida,123,https://boatdealersatlas.com/florida/pompano-beach/,https://boatdealersatlas.com/stats/
+14,Orlando,FL,Florida,118,https://boatdealersatlas.com/florida/orlando/,https://boatdealersatlas.com/stats/
+15,St Petersburg,FL,Florida,116,https://boatdealersatlas.com/florida/st-petersburg/,https://boatdealersatlas.com/stats/
+16,Elkhart,IN,Indiana,109,https://boatdealersatlas.com/indiana/elkhart/,https://boatdealersatlas.com/stats/
+17,Oklahoma City,OK,Oklahoma,108,https://boatdealersatlas.com/oklahoma/oklahoma-city/,https://boatdealersatlas.com/stats/
+18,Portland,OR,Oregon,108,https://boatdealersatlas.com/oregon/portland/,https://boatdealersatlas.com/stats/
+19,Fort Worth,TX,Texas,106,https://boatdealersatlas.com/texas/fort-worth/,https://boatdealersatlas.com/stats/
+20,Lake Havasu City,AZ,Arizona,104,https://boatdealersatlas.com/arizona/lake-havasu-city/,https://boatdealersatlas.com/stats/
+21,Sarasota,FL,Florida,104,https://boatdealersatlas.com/florida/sarasota/,https://boatdealersatlas.com/stats/
+22,San Antonio,TX,Texas,99,https://boatdealersatlas.com/texas/san-antonio/,https://boatdealersatlas.com/stats/
+23,Pensacola,FL,Florida,94,https://boatdealersatlas.com/florida/pensacola/,https://boatdealersatlas.com/stats/
+24,Clearwater,FL,Florida,92,https://boatdealersatlas.com/florida/clearwater/,https://boatdealersatlas.com/stats/
+25,Dania Beach,FL,Florida,89,https://boatdealersatlas.com/florida/dania-beach/,https://boatdealersatlas.com/stats/
+26,Austin,TX,Texas,88,https://boatdealersatlas.com/texas/austin/,https://boatdealersatlas.com/stats/
+27,Annapolis,MD,Maryland,87,https://boatdealersatlas.com/maryland/annapolis/,https://boatdealersatlas.com/stats/
+28,Ocala,FL,Florida,87,https://boatdealersatlas.com/florida/ocala/,https://boatdealersatlas.com/stats/
+29,Los Angeles,CA,California,86,https://boatdealersatlas.com/california/los-angeles/,https://boatdealersatlas.com/stats/
+30,Albuquerque,NM,New Mexico,84,https://boatdealersatlas.com/new-mexico/albuquerque/,https://boatdealersatlas.com/stats/
+31,Douglas,GA,Georgia,84,https://boatdealersatlas.com/georgia/douglas/,https://boatdealersatlas.com/stats/
+32,Naples,FL,Florida,84,https://boatdealersatlas.com/florida/naples/,https://boatdealersatlas.com/stats/
+33,Tucson,AZ,Arizona,81,https://boatdealersatlas.com/arizona/tucson/,https://boatdealersatlas.com/stats/
+34,Wilmington,NC,North Carolina,77,https://boatdealersatlas.com/north-carolina/wilmington/,https://boatdealersatlas.com/stats/
+35,Sacramento,CA,California,76,https://boatdealersatlas.com/california/sacramento/,https://boatdealersatlas.com/stats/
+36,Knoxville,TN,Tennessee,73,https://boatdealersatlas.com/tennessee/knoxville/,https://boatdealersatlas.com/stats/
+37,St Augustine,FL,Florida,73,https://boatdealersatlas.com/florida/st-augustine/,https://boatdealersatlas.com/stats/
+38,New York,NY,New York,71,https://boatdealersatlas.com/new-york/new-york/,https://boatdealersatlas.com/stats/
+39,Charleston,SC,South Carolina,69,https://boatdealersatlas.com/south-carolina/charleston/,https://boatdealersatlas.com/stats/
+40,Fort Pierce,FL,Florida,67,https://boatdealersatlas.com/florida/fort-pierce/,https://boatdealersatlas.com/stats/
+41,Colorado Springs,CO,Colorado,65,https://boatdealersatlas.com/colorado/colorado-springs/,https://boatdealersatlas.com/stats/
+42,Dallas,TX,Texas,65,https://boatdealersatlas.com/texas/dallas/,https://boatdealersatlas.com/stats/
+43,Fresno,CA,California,65,https://boatdealersatlas.com/california/fresno/,https://boatdealersatlas.com/stats/
+44,Cape Coral,FL,Florida,64,https://boatdealersatlas.com/florida/cape-coral/,https://boatdealersatlas.com/stats/
+45,Indianapolis,IN,Indiana,64,https://boatdealersatlas.com/indiana/indianapolis/,https://boatdealersatlas.com/stats/
+46,Tulsa,OK,Oklahoma,64,https://boatdealersatlas.com/oklahoma/tulsa/,https://boatdealersatlas.com/stats/
+47,West Palm Beach,FL,Florida,64,https://boatdealersatlas.com/florida/west-palm-beach/,https://boatdealersatlas.com/stats/
+48,Buford,GA,Georgia,62,https://boatdealersatlas.com/georgia/buford/,https://boatdealersatlas.com/stats/
+49,Mooresville,NC,North Carolina,62,https://boatdealersatlas.com/north-carolina/mooresville/,https://boatdealersatlas.com/stats/
+50,Riverside,CA,California,61,https://boatdealersatlas.com/california/riverside/,https://boatdealersatlas.com/stats/
+51,Bradenton,FL,Florida,60,https://boatdealersatlas.com/florida/bradenton/,https://boatdealersatlas.com/stats/
+52,Daytona Beach,FL,Florida,60,https://boatdealersatlas.com/florida/daytona-beach/,https://boatdealersatlas.com/stats/
+53,Costa Mesa,CA,California,58,https://boatdealersatlas.com/california/costa-mesa/,https://boatdealersatlas.com/stats/
+54,Denver,CO,Colorado,58,https://boatdealersatlas.com/colorado/denver/,https://boatdealersatlas.com/stats/
+55,Reno,NV,Nevada,58,https://boatdealersatlas.com/nevada/reno/,https://boatdealersatlas.com/stats/
+56,Louisville,KY,Kentucky,57,https://boatdealersatlas.com/kentucky/louisville/,https://boatdealersatlas.com/stats/
+57,Newport Beach,CA,California,57,https://boatdealersatlas.com/california/newport-beach/,https://boatdealersatlas.com/stats/
+58,Panama City,FL,Florida,57,https://boatdealersatlas.com/florida/panama-city/,https://boatdealersatlas.com/stats/
+59,Chicago,IL,Illinois,56,https://boatdealersatlas.com/illinois/chicago/,https://boatdealersatlas.com/stats/
+60,Mobile,AL,Alabama,56,https://boatdealersatlas.com/alabama/mobile/,https://boatdealersatlas.com/stats/
+61,Jupiter,FL,Florida,55,https://boatdealersatlas.com/florida/jupiter/,https://boatdealersatlas.com/stats/
+62,Billings,MT,Montana,53,https://boatdealersatlas.com/montana/billings/,https://boatdealersatlas.com/stats/
+63,Lewisville,TX,Texas,53,https://boatdealersatlas.com/texas/lewisville/,https://boatdealersatlas.com/stats/
+64,Nashville,TN,Tennessee,53,https://boatdealersatlas.com/tennessee/nashville/,https://boatdealersatlas.com/stats/
+65,Riviera Beach,FL,Florida,53,https://boatdealersatlas.com/florida/riviera-beach/,https://boatdealersatlas.com/stats/
+66,Hialeah,FL,Florida,52,https://boatdealersatlas.com/florida/hialeah/,https://boatdealersatlas.com/stats/
+67,Conroe,TX,Texas,51,https://boatdealersatlas.com/texas/conroe/,https://boatdealersatlas.com/stats/
+68,Hollywood,FL,Florida,51,https://boatdealersatlas.com/florida/hollywood/,https://boatdealersatlas.com/stats/
+69,Long Beach,CA,California,51,https://boatdealersatlas.com/california/long-beach/,https://boatdealersatlas.com/stats/
+70,Tacoma,WA,Washington,51,https://boatdealersatlas.com/washington/tacoma/,https://boatdealersatlas.com/stats/
+71,Corpus Christi,TX,Texas,50,https://boatdealersatlas.com/texas/corpus-christi/,https://boatdealersatlas.com/stats/
+72,Springfield,MO,Missouri,50,https://boatdealersatlas.com/missouri/springfield/,https://boatdealersatlas.com/stats/
+73,Virginia Beach,VA,Virginia,50,https://boatdealersatlas.com/virginia/virginia-beach/,https://boatdealersatlas.com/stats/
+74,Lakeland,FL,Florida,49,https://boatdealersatlas.com/florida/lakeland/,https://boatdealersatlas.com/stats/
+75,Largo,FL,Florida,49,https://boatdealersatlas.com/florida/largo/,https://boatdealersatlas.com/stats/
+76,Punta Gorda,FL,Florida,48,https://boatdealersatlas.com/florida/punta-gorda/,https://boatdealersatlas.com/stats/
+77,Wichita,KS,Kansas,48,https://boatdealersatlas.com/kansas/wichita/,https://boatdealersatlas.com/stats/
+78,Deerfield Beach,FL,Florida,47,https://boatdealersatlas.com/florida/deerfield-beach/,https://boatdealersatlas.com/stats/
+79,Lubbock,TX,Texas,46,https://boatdealersatlas.com/texas/lubbock/,https://boatdealersatlas.com/stats/
+80,Salt Lake City,UT,Utah,46,https://boatdealersatlas.com/utah/salt-lake-city/,https://boatdealersatlas.com/stats/
+81,Anchorage,AK,Alaska,45,https://boatdealersatlas.com/alaska/anchorage/,https://boatdealersatlas.com/stats/
+82,Boise,ID,Idaho,45,https://boatdealersatlas.com/idaho/boise/,https://boatdealersatlas.com/stats/
+83,Huntington Beach,CA,California,45,https://boatdealersatlas.com/california/huntington-beach/,https://boatdealersatlas.com/stats/
+84,New Orleans,LA,Louisiana,45,https://boatdealersatlas.com/louisiana/new-orleans/,https://boatdealersatlas.com/stats/
+85,Amarillo,TX,Texas,44,https://boatdealersatlas.com/texas/amarillo/,https://boatdealersatlas.com/stats/
+86,Honolulu,HI,Hawaii,44,https://boatdealersatlas.com/hawaii/honolulu/,https://boatdealersatlas.com/stats/
+87,Kemah,TX,Texas,44,https://boatdealersatlas.com/texas/kemah/,https://boatdealersatlas.com/stats/
+88,Savannah,GA,Georgia,44,https://boatdealersatlas.com/georgia/savannah/,https://boatdealersatlas.com/stats/
+89,Tarpon Springs,FL,Florida,44,https://boatdealersatlas.com/florida/tarpon-springs/,https://boatdealersatlas.com/stats/
+90,Bend,OR,Oregon,43,https://boatdealersatlas.com/oregon/bend/,https://boatdealersatlas.com/stats/
+91,Charlotte,NC,North Carolina,43,https://boatdealersatlas.com/north-carolina/charlotte/,https://boatdealersatlas.com/stats/
+92,Eugene,OR,Oregon,43,https://boatdealersatlas.com/oregon/eugene/,https://boatdealersatlas.com/stats/
+93,Miami Beach,FL,Florida,43,https://boatdealersatlas.com/florida/miami-beach/,https://boatdealersatlas.com/stats/
+94,Anacortes,WA,Washington,42,https://boatdealersatlas.com/washington/anacortes/,https://boatdealersatlas.com/stats/
+95,Bakersfield,CA,California,42,https://boatdealersatlas.com/california/bakersfield/,https://boatdealersatlas.com/stats/
+96,Melbourne,FL,Florida,42,https://boatdealersatlas.com/florida/melbourne/,https://boatdealersatlas.com/stats/
+97,Memphis,TN,Tennessee,42,https://boatdealersatlas.com/tennessee/memphis/,https://boatdealersatlas.com/stats/
+98,Raleigh,NC,North Carolina,42,https://boatdealersatlas.com/north-carolina/raleigh/,https://boatdealersatlas.com/stats/
+99,Pinellas Park,FL,Florida,41,https://boatdealersatlas.com/florida/pinellas-park/,https://boatdealersatlas.com/stats/
+100,Columbus,OH,Ohio,40,https://boatdealersatlas.com/ohio/columbus/,https://boatdealersatlas.com/stats/
+101,El Cajon,CA,California,40,https://boatdealersatlas.com/california/el-cajon/,https://boatdealersatlas.com/stats/
+102,Grand Rapids,MI,Michigan,40,https://boatdealersatlas.com/michigan/grand-rapids/,https://boatdealersatlas.com/stats/
+103,Greensboro,NC,North Carolina,40,https://boatdealersatlas.com/north-carolina/greensboro/,https://boatdealersatlas.com/stats/
+104,Key Largo,FL,Florida,40,https://boatdealersatlas.com/florida/key-largo/,https://boatdealersatlas.com/stats/
+105,Palmetto,FL,Florida,40,https://boatdealersatlas.com/florida/palmetto/,https://boatdealersatlas.com/stats/
+106,Bellingham,WA,Washington,39,https://boatdealersatlas.com/washington/bellingham/,https://boatdealersatlas.com/stats/
+107,Cincinnati,OH,Ohio,39,https://boatdealersatlas.com/ohio/cincinnati/,https://boatdealersatlas.com/stats/
+108,Corona,CA,California,39,https://boatdealersatlas.com/california/corona/,https://boatdealersatlas.com/stats/
+109,Spokane,WA,Washington,39,https://boatdealersatlas.com/washington/spokane/,https://boatdealersatlas.com/stats/
+110,Spokane Valley,WA,Washington,39,https://boatdealersatlas.com/washington/spokane-valley/,https://boatdealersatlas.com/stats/
+111,Ventura,CA,California,39,https://boatdealersatlas.com/california/ventura/,https://boatdealersatlas.com/stats/
+112,Idaho Falls,ID,Idaho,38,https://boatdealersatlas.com/idaho/idaho-falls/,https://boatdealersatlas.com/stats/
+113,Odessa,TX,Texas,38,https://boatdealersatlas.com/texas/odessa/,https://boatdealersatlas.com/stats/
+114,Stockton,CA,California,38,https://boatdealersatlas.com/california/stockton/,https://boatdealersatlas.com/stats/
+115,Apache Junction,AZ,Arizona,37,https://boatdealersatlas.com/arizona/apache-junction/,https://boatdealersatlas.com/stats/
+116,Gainesville,GA,Georgia,37,https://boatdealersatlas.com/georgia/gainesville/,https://boatdealersatlas.com/stats/
+117,Myrtle Beach,SC,South Carolina,37,https://boatdealersatlas.com/south-carolina/myrtle-beach/,https://boatdealersatlas.com/stats/
+118,Ormond Beach,FL,Florida,37,https://boatdealersatlas.com/florida/ormond-beach/,https://boatdealersatlas.com/stats/
+119,Osage Beach,MO,Missouri,37,https://boatdealersatlas.com/missouri/osage-beach/,https://boatdealersatlas.com/stats/
+120,Caldwell,ID,Idaho,36,https://boatdealersatlas.com/idaho/caldwell/,https://boatdealersatlas.com/stats/
+121,Cleveland,OH,Ohio,36,https://boatdealersatlas.com/ohio/cleveland/,https://boatdealersatlas.com/stats/
+122,Everett,WA,Washington,36,https://boatdealersatlas.com/washington/everett/,https://boatdealersatlas.com/stats/
+123,Grand Junction,CO,Colorado,36,https://boatdealersatlas.com/colorado/grand-junction/,https://boatdealersatlas.com/stats/
+124,Newport,RI,Rhode Island,36,https://boatdealersatlas.com/rhode-island/newport/,https://boatdealersatlas.com/stats/
+125,Salem,OR,Oregon,36,https://boatdealersatlas.com/oregon/salem/,https://boatdealersatlas.com/stats/
+126,San Francisco,CA,California,36,https://boatdealersatlas.com/california/san-francisco/,https://boatdealersatlas.com/stats/
+127,Sanford,FL,Florida,36,https://boatdealersatlas.com/florida/sanford/,https://boatdealersatlas.com/stats/
+128,Vero Beach,FL,Florida,36,https://boatdealersatlas.com/florida/vero-beach/,https://boatdealersatlas.com/stats/
+129,Chattanooga,TN,Tennessee,35,https://boatdealersatlas.com/tennessee/chattanooga/,https://boatdealersatlas.com/stats/
+130,Davie,FL,Florida,35,https://boatdealersatlas.com/florida/davie/,https://boatdealersatlas.com/stats/
+131,Houma,LA,Louisiana,35,https://boatdealersatlas.com/louisiana/houma/,https://boatdealersatlas.com/stats/
+132,Rapid City,SD,South Dakota,35,https://boatdealersatlas.com/south-dakota/rapid-city/,https://boatdealersatlas.com/stats/
+133,Santa Ana,CA,California,35,https://boatdealersatlas.com/california/santa-ana/,https://boatdealersatlas.com/stats/
+134,Scottsdale,AZ,Arizona,35,https://boatdealersatlas.com/arizona/scottsdale/,https://boatdealersatlas.com/stats/
+135,Anaheim,CA,California,34,https://boatdealersatlas.com/california/anaheim/,https://boatdealersatlas.com/stats/
+136,Chesapeake,VA,Virginia,34,https://boatdealersatlas.com/virginia/chesapeake/,https://boatdealersatlas.com/stats/
+137,Concord,NC,North Carolina,34,https://boatdealersatlas.com/north-carolina/concord/,https://boatdealersatlas.com/stats/
+138,El Paso,TX,Texas,34,https://boatdealersatlas.com/texas/el-paso/,https://boatdealersatlas.com/stats/
+139,Port St Lucie,FL,Florida,34,https://boatdealersatlas.com/florida/port-st-lucie/,https://boatdealersatlas.com/stats/
+140,Portsmouth,RI,Rhode Island,34,https://boatdealersatlas.com/rhode-island/portsmouth/,https://boatdealersatlas.com/stats/
+141,Brooklyn,NY,New York,33,https://boatdealersatlas.com/new-york/brooklyn/,https://boatdealersatlas.com/stats/
+142,Norfolk,VA,Virginia,33,https://boatdealersatlas.com/virginia/norfolk/,https://boatdealersatlas.com/stats/
+143,Orange Beach,AL,Alabama,33,https://boatdealersatlas.com/alabama/orange-beach/,https://boatdealersatlas.com/stats/
+144,Peoria,AZ,Arizona,33,https://boatdealersatlas.com/arizona/peoria/,https://boatdealersatlas.com/stats/
+145,Temecula,CA,California,33,https://boatdealersatlas.com/california/temecula/,https://boatdealersatlas.com/stats/
+146,Birmingham,AL,Alabama,32,https://boatdealersatlas.com/alabama/birmingham/,https://boatdealersatlas.com/stats/
+147,Cocoa,FL,Florida,32,https://boatdealersatlas.com/florida/cocoa/,https://boatdealersatlas.com/stats/
+148,Fort Collins,CO,Colorado,32,https://boatdealersatlas.com/colorado/fort-collins/,https://boatdealersatlas.com/stats/
+149,Katy,TX,Texas,32,https://boatdealersatlas.com/texas/katy/,https://boatdealersatlas.com/stats/
+150,Key West,FL,Florida,32,https://boatdealersatlas.com/florida/key-west/,https://boatdealersatlas.com/stats/
+151,North Charleston,SC,South Carolina,32,https://boatdealersatlas.com/south-carolina/north-charleston/,https://boatdealersatlas.com/stats/
+152,Omaha,NE,Nebraska,32,https://boatdealersatlas.com/nebraska/omaha/,https://boatdealersatlas.com/stats/
+153,Opa-Locka,FL,Florida,32,https://boatdealersatlas.com/florida/opa-locka/,https://boatdealersatlas.com/stats/
+154,Port Clinton,OH,Ohio,32,https://boatdealersatlas.com/ohio/port-clinton/,https://boatdealersatlas.com/stats/
+155,San Jose,CA,California,32,https://boatdealersatlas.com/california/san-jose/,https://boatdealersatlas.com/stats/
+156,Tallahassee,FL,Florida,32,https://boatdealersatlas.com/florida/tallahassee/,https://boatdealersatlas.com/stats/
+157,Chula Vista,CA,California,31,https://boatdealersatlas.com/california/chula-vista/,https://boatdealersatlas.com/stats/
+158,Holland,MI,Michigan,31,https://boatdealersatlas.com/michigan/holland/,https://boatdealersatlas.com/stats/
+159,Lexington,NC,North Carolina,31,https://boatdealersatlas.com/north-carolina/lexington/,https://boatdealersatlas.com/stats/
+160,Muskegon,MI,Michigan,31,https://boatdealersatlas.com/michigan/muskegon/,https://boatdealersatlas.com/stats/
+161,Oakland Park,FL,Florida,31,https://boatdealersatlas.com/florida/oakland-park/,https://boatdealersatlas.com/stats/
+162,Palm Beach Gardens,FL,Florida,31,https://boatdealersatlas.com/florida/palm-beach-gardens/,https://boatdealersatlas.com/stats/
+163,Vancouver,WA,Washington,31,https://boatdealersatlas.com/washington/vancouver/,https://boatdealersatlas.com/stats/
+164,Alameda,CA,California,30,https://boatdealersatlas.com/california/alameda/,https://boatdealersatlas.com/stats/
+165,Baton Rouge,LA,Louisiana,30,https://boatdealersatlas.com/louisiana/baton-rouge/,https://boatdealersatlas.com/stats/
+166,Gulfport,MS,Mississippi,30,https://boatdealersatlas.com/mississippi/gulfport/,https://boatdealersatlas.com/stats/
+167,Hudson,FL,Florida,30,https://boatdealersatlas.com/florida/hudson/,https://boatdealersatlas.com/stats/
+168,Kansas City,MO,Missouri,30,https://boatdealersatlas.com/missouri/kansas-city/,https://boatdealersatlas.com/stats/
+169,Kissimmee,FL,Florida,30,https://boatdealersatlas.com/florida/kissimmee/,https://boatdealersatlas.com/stats/
+170,Nampa,ID,Idaho,30,https://boatdealersatlas.com/idaho/nampa/,https://boatdealersatlas.com/stats/
+171,New Braunfels,TX,Texas,30,https://boatdealersatlas.com/texas/new-braunfels/,https://boatdealersatlas.com/stats/
+172,St George,UT,Utah,30,https://boatdealersatlas.com/utah/st-george/,https://boatdealersatlas.com/stats/
+173,St Louis,MO,Missouri,30,https://boatdealersatlas.com/missouri/st-louis/,https://boatdealersatlas.com/stats/
+174,Anderson,SC,South Carolina,29,https://boatdealersatlas.com/south-carolina/anderson/,https://boatdealersatlas.com/stats/
+175,Baltimore,MD,Maryland,29,https://boatdealersatlas.com/maryland/baltimore/,https://boatdealersatlas.com/stats/
+176,Boca Raton,FL,Florida,29,https://boatdealersatlas.com/florida/boca-raton/,https://boatdealersatlas.com/stats/
+177,Denton,TX,Texas,29,https://boatdealersatlas.com/texas/denton/,https://boatdealersatlas.com/stats/
+178,Doral,FL,Florida,29,https://boatdealersatlas.com/florida/doral/,https://boatdealersatlas.com/stats/
+179,Dothan,AL,Alabama,29,https://boatdealersatlas.com/alabama/dothan/,https://boatdealersatlas.com/stats/
+180,Glendale,AZ,Arizona,29,https://boatdealersatlas.com/arizona/glendale/,https://boatdealersatlas.com/stats/
+181,Greenville,SC,South Carolina,29,https://boatdealersatlas.com/south-carolina/greenville/,https://boatdealersatlas.com/stats/
+182,Lebanon,TN,Tennessee,29,https://boatdealersatlas.com/tennessee/lebanon/,https://boatdealersatlas.com/stats/
+183,North Miami Beach,FL,Florida,29,https://boatdealersatlas.com/florida/north-miami-beach/,https://boatdealersatlas.com/stats/
+184,Redding,CA,California,29,https://boatdealersatlas.com/california/redding/,https://boatdealersatlas.com/stats/
+185,Rogers,AR,Arkansas,29,https://boatdealersatlas.com/arkansas/rogers/,https://boatdealersatlas.com/stats/
+186,Yuma,AZ,Arizona,29,https://boatdealersatlas.com/arizona/yuma/,https://boatdealersatlas.com/stats/
+187,Beaumont,TX,Texas,28,https://boatdealersatlas.com/texas/beaumont/,https://boatdealersatlas.com/stats/
+188,Bristol,RI,Rhode Island,28,https://boatdealersatlas.com/rhode-island/bristol/,https://boatdealersatlas.com/stats/
+189,Columbia,SC,South Carolina,28,https://boatdealersatlas.com/south-carolina/columbia/,https://boatdealersatlas.com/stats/
+190,Fontana,CA,California,28,https://boatdealersatlas.com/california/fontana/,https://boatdealersatlas.com/stats/
+191,Fort Walton Beach,FL,Florida,28,https://boatdealersatlas.com/florida/fort-walton-beach/,https://boatdealersatlas.com/stats/
+192,Harrison Twp,MI,Michigan,28,https://boatdealersatlas.com/michigan/harrison-twp/,https://boatdealersatlas.com/stats/
+193,Hesperia,CA,California,28,https://boatdealersatlas.com/california/hesperia/,https://boatdealersatlas.com/stats/
+194,Philadelphia,PA,Pennsylvania,28,https://boatdealersatlas.com/pennsylvania/philadelphia/,https://boatdealersatlas.com/stats/
+195,Tyler,TX,Texas,28,https://boatdealersatlas.com/texas/tyler/,https://boatdealersatlas.com/stats/
+196,Winston-Salem,NC,North Carolina,28,https://boatdealersatlas.com/north-carolina/winston-salem/,https://boatdealersatlas.com/stats/
+197,Kalispell,MT,Montana,27,https://boatdealersatlas.com/montana/kalispell/,https://boatdealersatlas.com/stats/
+198,Lexington,SC,South Carolina,27,https://boatdealersatlas.com/south-carolina/lexington/,https://boatdealersatlas.com/stats/
+199,Loveland,CO,Colorado,27,https://boatdealersatlas.com/colorado/loveland/,https://boatdealersatlas.com/stats/
+200,Marina del Rey,CA,California,27,https://boatdealersatlas.com/california/marina-del-rey/,https://boatdealersatlas.com/stats/
+201,Medford,OR,Oregon,27,https://boatdealersatlas.com/oregon/medford/,https://boatdealersatlas.com/stats/
+202,Middlebury,IN,Indiana,27,https://boatdealersatlas.com/indiana/middlebury/,https://boatdealersatlas.com/stats/
+203,Murrieta,CA,California,27,https://boatdealersatlas.com/california/murrieta/,https://boatdealersatlas.com/stats/
+204,New Smyrna Beach,FL,Florida,27,https://boatdealersatlas.com/florida/new-smyrna-beach/,https://boatdealersatlas.com/stats/
+205,Pasadena,TX,Texas,27,https://boatdealersatlas.com/texas/pasadena/,https://boatdealersatlas.com/stats/
+206,Sioux Falls,SD,South Dakota,27,https://boatdealersatlas.com/south-dakota/sioux-falls/,https://boatdealersatlas.com/stats/
+207,Sparks,NV,Nevada,27,https://boatdealersatlas.com/nevada/sparks/,https://boatdealersatlas.com/stats/
+208,Traverse City,MI,Michigan,27,https://boatdealersatlas.com/michigan/traverse-city/,https://boatdealersatlas.com/stats/
+209,DeLand,FL,Florida,26,https://boatdealersatlas.com/florida/deland/,https://boatdealersatlas.com/stats/
+210,Edgewater,FL,Florida,26,https://boatdealersatlas.com/florida/edgewater/,https://boatdealersatlas.com/stats/
+211,Englewood,FL,Florida,26,https://boatdealersatlas.com/florida/englewood/,https://boatdealersatlas.com/stats/
+212,Oceanside,CA,California,26,https://boatdealersatlas.com/california/oceanside/,https://boatdealersatlas.com/stats/
+213,Ogden,UT,Utah,26,https://boatdealersatlas.com/utah/ogden/,https://boatdealersatlas.com/stats/
+214,Ontario,CA,California,26,https://boatdealersatlas.com/california/ontario/,https://boatdealersatlas.com/stats/
+215,Orange,CA,California,26,https://boatdealersatlas.com/california/orange/,https://boatdealersatlas.com/stats/
+216,Port Charlotte,FL,Florida,26,https://boatdealersatlas.com/florida/port-charlotte/,https://boatdealersatlas.com/stats/
+217,Richmond,VA,Virginia,26,https://boatdealersatlas.com/virginia/richmond/,https://boatdealersatlas.com/stats/
+218,Des Moines,IA,Iowa,25,https://boatdealersatlas.com/iowa/des-moines/,https://boatdealersatlas.com/stats/
+219,Green Bay,WI,Wisconsin,25,https://boatdealersatlas.com/wisconsin/green-bay/,https://boatdealersatlas.com/stats/
+220,Lincoln,NE,Nebraska,25,https://boatdealersatlas.com/nebraska/lincoln/,https://boatdealersatlas.com/stats/
+221,Meridian,ID,Idaho,25,https://boatdealersatlas.com/idaho/meridian/,https://boatdealersatlas.com/stats/
+222,Modesto,CA,California,25,https://boatdealersatlas.com/california/modesto/,https://boatdealersatlas.com/stats/
+223,Pasco,WA,Washington,25,https://boatdealersatlas.com/washington/pasco/,https://boatdealersatlas.com/stats/
+224,Rancho Cordova,CA,California,25,https://boatdealersatlas.com/california/rancho-cordova/,https://boatdealersatlas.com/stats/
+225,Spring,TX,Texas,25,https://boatdealersatlas.com/texas/spring/,https://boatdealersatlas.com/stats/
+226,Waterford,MI,Michigan,25,https://boatdealersatlas.com/michigan/waterford/,https://boatdealersatlas.com/stats/
+227,Albany,OR,Oregon,24,https://boatdealersatlas.com/oregon/albany/,https://boatdealersatlas.com/stats/
+228,Beaufort,NC,North Carolina,24,https://boatdealersatlas.com/north-carolina/beaufort/,https://boatdealersatlas.com/stats/
+229,Brooksville,FL,Florida,24,https://boatdealersatlas.com/florida/brooksville/,https://boatdealersatlas.com/stats/
+230,Cleburne,TX,Texas,24,https://boatdealersatlas.com/texas/cleburne/,https://boatdealersatlas.com/stats/
+231,Denver,NC,North Carolina,24,https://boatdealersatlas.com/north-carolina/denver/,https://boatdealersatlas.com/stats/
+232,Evansville,IN,Indiana,24,https://boatdealersatlas.com/indiana/evansville/,https://boatdealersatlas.com/stats/
+233,Grasonville,MD,Maryland,24,https://boatdealersatlas.com/maryland/grasonville/,https://boatdealersatlas.com/stats/
+234,Lafayette,LA,Louisiana,24,https://boatdealersatlas.com/louisiana/lafayette/,https://boatdealersatlas.com/stats/
+235,Marietta,GA,Georgia,24,https://boatdealersatlas.com/georgia/marietta/,https://boatdealersatlas.com/stats/
+236,Merritt Island,FL,Florida,24,https://boatdealersatlas.com/florida/merritt-island/,https://boatdealersatlas.com/stats/
+237,Morehead City,NC,North Carolina,24,https://boatdealersatlas.com/north-carolina/morehead-city/,https://boatdealersatlas.com/stats/
+238,South Salt Lake,UT,Utah,24,https://boatdealersatlas.com/utah/south-salt-lake/,https://boatdealersatlas.com/stats/
+239,Springville,UT,Utah,24,https://boatdealersatlas.com/utah/springville/,https://boatdealersatlas.com/stats/
+240,Venice,FL,Florida,24,https://boatdealersatlas.com/florida/venice/,https://boatdealersatlas.com/stats/
+241,Clarksville,TN,Tennessee,23,https://boatdealersatlas.com/tennessee/clarksville/,https://boatdealersatlas.com/stats/
+242,Fayetteville,NC,North Carolina,23,https://boatdealersatlas.com/north-carolina/fayetteville/,https://boatdealersatlas.com/stats/
+243,Fort Wayne,IN,Indiana,23,https://boatdealersatlas.com/indiana/fort-wayne/,https://boatdealersatlas.com/stats/
+244,Henderson,NV,Nevada,23,https://boatdealersatlas.com/nevada/henderson/,https://boatdealersatlas.com/stats/
+245,Montgomery,TX,Texas,23,https://boatdealersatlas.com/texas/montgomery/,https://boatdealersatlas.com/stats/
+246,Santa Rosa,CA,California,23,https://boatdealersatlas.com/california/santa-rosa/,https://boatdealersatlas.com/stats/
+247,Shreveport,LA,Louisiana,23,https://boatdealersatlas.com/louisiana/shreveport/,https://boatdealersatlas.com/stats/
+248,Slidell,LA,Louisiana,23,https://boatdealersatlas.com/louisiana/slidell/,https://boatdealersatlas.com/stats/
+249,Somerset,KY,Kentucky,23,https://boatdealersatlas.com/kentucky/somerset/,https://boatdealersatlas.com/stats/
+250,Toledo,OH,Ohio,23,https://boatdealersatlas.com/ohio/toledo/,https://boatdealersatlas.com/stats/

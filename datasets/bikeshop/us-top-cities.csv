@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,200,https://bikeshopatlas.com/new-york/new-york/,https://bikeshopatlas.com/stats/
+2,Portland,OR,Oregon,116,https://bikeshopatlas.com/oregon/portland/,https://bikeshopatlas.com/stats/
+3,Chicago,IL,Illinois,112,https://bikeshopatlas.com/illinois/chicago/,https://bikeshopatlas.com/stats/
+4,Los Angeles,CA,California,109,https://bikeshopatlas.com/california/los-angeles/,https://bikeshopatlas.com/stats/
+5,San Francisco,CA,California,96,https://bikeshopatlas.com/california/san-francisco/,https://bikeshopatlas.com/stats/
+6,San Diego,CA,California,93,https://bikeshopatlas.com/california/san-diego/,https://bikeshopatlas.com/stats/
+7,Denver,CO,Colorado,79,https://bikeshopatlas.com/colorado/denver/,https://bikeshopatlas.com/stats/
+8,Seattle,WA,Washington,67,https://bikeshopatlas.com/washington/seattle/,https://bikeshopatlas.com/stats/
+9,Brooklyn,NY,New York,66,https://bikeshopatlas.com/new-york/brooklyn/,https://bikeshopatlas.com/stats/
+10,Houston,TX,Texas,62,https://bikeshopatlas.com/texas/houston/,https://bikeshopatlas.com/stats/
+11,Austin,TX,Texas,59,https://bikeshopatlas.com/texas/austin/,https://bikeshopatlas.com/stats/
+12,Miami,FL,Florida,58,https://bikeshopatlas.com/florida/miami/,https://bikeshopatlas.com/stats/
+13,Phoenix,AZ,Arizona,55,https://bikeshopatlas.com/arizona/phoenix/,https://bikeshopatlas.com/stats/
+14,Tucson,AZ,Arizona,53,https://bikeshopatlas.com/arizona/tucson/,https://bikeshopatlas.com/stats/
+15,Boulder,CO,Colorado,52,https://bikeshopatlas.com/colorado/boulder/,https://bikeshopatlas.com/stats/
+16,Philadelphia,PA,Pennsylvania,51,https://bikeshopatlas.com/pennsylvania/philadelphia/,https://bikeshopatlas.com/stats/
+17,Minneapolis,MN,Minnesota,47,https://bikeshopatlas.com/minnesota/minneapolis/,https://bikeshopatlas.com/stats/
+18,San Antonio,TX,Texas,46,https://bikeshopatlas.com/texas/san-antonio/,https://bikeshopatlas.com/stats/
+19,Colorado Springs,CO,Colorado,39,https://bikeshopatlas.com/colorado/colorado-springs/,https://bikeshopatlas.com/stats/
+20,Hilton Head Island,SC,South Carolina,39,https://bikeshopatlas.com/south-carolina/hilton-head-island/,https://bikeshopatlas.com/stats/
+21,Huntington Beach,CA,California,36,https://bikeshopatlas.com/california/huntington-beach/,https://bikeshopatlas.com/stats/
+22,Las Vegas,NV,Nevada,36,https://bikeshopatlas.com/nevada/las-vegas/,https://bikeshopatlas.com/stats/
+23,Madison,WI,Wisconsin,33,https://bikeshopatlas.com/wisconsin/madison/,https://bikeshopatlas.com/stats/
+24,Bend,OR,Oregon,32,https://bikeshopatlas.com/oregon/bend/,https://bikeshopatlas.com/stats/
+25,Sacramento,CA,California,31,https://bikeshopatlas.com/california/sacramento/,https://bikeshopatlas.com/stats/
+26,Salt Lake City,UT,Utah,31,https://bikeshopatlas.com/utah/salt-lake-city/,https://bikeshopatlas.com/stats/
+27,Boise,ID,Idaho,30,https://bikeshopatlas.com/idaho/boise/,https://bikeshopatlas.com/stats/
+28,Tampa,FL,Florida,30,https://bikeshopatlas.com/florida/tampa/,https://bikeshopatlas.com/stats/
+29,Columbus,OH,Ohio,29,https://bikeshopatlas.com/ohio/columbus/,https://bikeshopatlas.com/stats/
+30,New Orleans,LA,Louisiana,29,https://bikeshopatlas.com/louisiana/new-orleans/,https://bikeshopatlas.com/stats/
+31,Asheville,NC,North Carolina,28,https://bikeshopatlas.com/north-carolina/asheville/,https://bikeshopatlas.com/stats/
+32,Fort Collins,CO,Colorado,28,https://bikeshopatlas.com/colorado/fort-collins/,https://bikeshopatlas.com/stats/
+33,Long Beach,CA,California,28,https://bikeshopatlas.com/california/long-beach/,https://bikeshopatlas.com/stats/
+34,Santa Monica,CA,California,28,https://bikeshopatlas.com/california/santa-monica/,https://bikeshopatlas.com/stats/
+35,Washington,DC,District of Columbia,28,https://bikeshopatlas.com/district-of-columbia/washington/,https://bikeshopatlas.com/stats/
+36,Atlanta,GA,Georgia,27,https://bikeshopatlas.com/georgia/atlanta/,https://bikeshopatlas.com/stats/
+37,Sarasota,FL,Florida,27,https://bikeshopatlas.com/florida/sarasota/,https://bikeshopatlas.com/stats/
+38,Boston,MA,Massachusetts,26,https://bikeshopatlas.com/massachusetts/boston/,https://bikeshopatlas.com/stats/
+39,Newport Beach,CA,California,26,https://bikeshopatlas.com/california/newport-beach/,https://bikeshopatlas.com/stats/
+40,Pittsburgh,PA,Pennsylvania,26,https://bikeshopatlas.com/pennsylvania/pittsburgh/,https://bikeshopatlas.com/stats/
+41,Richmond,VA,Virginia,26,https://bikeshopatlas.com/virginia/richmond/,https://bikeshopatlas.com/stats/
+42,Scottsdale,AZ,Arizona,26,https://bikeshopatlas.com/arizona/scottsdale/,https://bikeshopatlas.com/stats/
+43,Orlando,FL,Florida,25,https://bikeshopatlas.com/florida/orlando/,https://bikeshopatlas.com/stats/
+44,Santa Cruz,CA,California,25,https://bikeshopatlas.com/california/santa-cruz/,https://bikeshopatlas.com/stats/
+45,St Petersburg,FL,Florida,25,https://bikeshopatlas.com/florida/st-petersburg/,https://bikeshopatlas.com/stats/
+46,Indianapolis,IN,Indiana,24,https://bikeshopatlas.com/indiana/indianapolis/,https://bikeshopatlas.com/stats/
+47,Jacksonville,FL,Florida,24,https://bikeshopatlas.com/florida/jacksonville/,https://bikeshopatlas.com/stats/
+48,Albuquerque,NM,New Mexico,23,https://bikeshopatlas.com/new-mexico/albuquerque/,https://bikeshopatlas.com/stats/
+49,Honolulu,HI,Hawaii,23,https://bikeshopatlas.com/hawaii/honolulu/,https://bikeshopatlas.com/stats/
+50,Knoxville,TN,Tennessee,23,https://bikeshopatlas.com/tennessee/knoxville/,https://bikeshopatlas.com/stats/
+51,Louisville,KY,Kentucky,23,https://bikeshopatlas.com/kentucky/louisville/,https://bikeshopatlas.com/stats/
+52,Oakland,CA,California,23,https://bikeshopatlas.com/california/oakland/,https://bikeshopatlas.com/stats/
+53,Berkeley,CA,California,22,https://bikeshopatlas.com/california/berkeley/,https://bikeshopatlas.com/stats/
+54,Cincinnati,OH,Ohio,22,https://bikeshopatlas.com/ohio/cincinnati/,https://bikeshopatlas.com/stats/
+55,San Jose,CA,California,22,https://bikeshopatlas.com/california/san-jose/,https://bikeshopatlas.com/stats/
+56,Santa Barbara,CA,California,22,https://bikeshopatlas.com/california/santa-barbara/,https://bikeshopatlas.com/stats/
+57,Dallas,TX,Texas,21,https://bikeshopatlas.com/texas/dallas/,https://bikeshopatlas.com/stats/
+58,Golden,CO,Colorado,21,https://bikeshopatlas.com/colorado/golden/,https://bikeshopatlas.com/stats/
+59,Greenville,SC,South Carolina,21,https://bikeshopatlas.com/south-carolina/greenville/,https://bikeshopatlas.com/stats/
+60,Key West,FL,Florida,21,https://bikeshopatlas.com/florida/key-west/,https://bikeshopatlas.com/stats/
+61,Mesa,AZ,Arizona,21,https://bikeshopatlas.com/arizona/mesa/,https://bikeshopatlas.com/stats/
+62,Milwaukee,WI,Wisconsin,21,https://bikeshopatlas.com/wisconsin/milwaukee/,https://bikeshopatlas.com/stats/
+63,Raleigh,NC,North Carolina,21,https://bikeshopatlas.com/north-carolina/raleigh/,https://bikeshopatlas.com/stats/
+64,Reno,NV,Nevada,21,https://bikeshopatlas.com/nevada/reno/,https://bikeshopatlas.com/stats/
+65,Anchorage,AK,Alaska,20,https://bikeshopatlas.com/alaska/anchorage/,https://bikeshopatlas.com/stats/
+66,Bellingham,WA,Washington,20,https://bikeshopatlas.com/washington/bellingham/,https://bikeshopatlas.com/stats/
+67,Bentonville,AR,Arkansas,20,https://bikeshopatlas.com/arkansas/bentonville/,https://bikeshopatlas.com/stats/
+68,Eugene,OR,Oregon,20,https://bikeshopatlas.com/oregon/eugene/,https://bikeshopatlas.com/stats/
+69,Nashville,TN,Tennessee,20,https://bikeshopatlas.com/tennessee/nashville/,https://bikeshopatlas.com/stats/
+70,Detroit,MI,Michigan,19,https://bikeshopatlas.com/michigan/detroit/,https://bikeshopatlas.com/stats/
+71,Omaha,NE,Nebraska,19,https://bikeshopatlas.com/nebraska/omaha/,https://bikeshopatlas.com/stats/
+72,Santa Ana,CA,California,19,https://bikeshopatlas.com/california/santa-ana/,https://bikeshopatlas.com/stats/
+73,Charlotte,NC,North Carolina,18,https://bikeshopatlas.com/north-carolina/charlotte/,https://bikeshopatlas.com/stats/
+74,Grand Rapids,MI,Michigan,18,https://bikeshopatlas.com/michigan/grand-rapids/,https://bikeshopatlas.com/stats/
+75,Naples,FL,Florida,18,https://bikeshopatlas.com/florida/naples/,https://bikeshopatlas.com/stats/
+76,Oklahoma City,OK,Oklahoma,18,https://bikeshopatlas.com/oklahoma/oklahoma-city/,https://bikeshopatlas.com/stats/
+77,Santa Rosa Beach,FL,Florida,18,https://bikeshopatlas.com/florida/santa-rosa-beach/,https://bikeshopatlas.com/stats/
+78,Tempe,AZ,Arizona,18,https://bikeshopatlas.com/arizona/tempe/,https://bikeshopatlas.com/stats/
+79,Cleveland,OH,Ohio,17,https://bikeshopatlas.com/ohio/cleveland/,https://bikeshopatlas.com/stats/
+80,Fort Myers,FL,Florida,17,https://bikeshopatlas.com/florida/fort-myers/,https://bikeshopatlas.com/stats/
+81,Lancaster,PA,Pennsylvania,17,https://bikeshopatlas.com/pennsylvania/lancaster/,https://bikeshopatlas.com/stats/
+82,Ventura,CA,California,17,https://bikeshopatlas.com/california/ventura/,https://bikeshopatlas.com/stats/
+83,Chattanooga,TN,Tennessee,16,https://bikeshopatlas.com/tennessee/chattanooga/,https://bikeshopatlas.com/stats/
+84,Longmont,CO,Colorado,16,https://bikeshopatlas.com/colorado/longmont/,https://bikeshopatlas.com/stats/
+85,San Clemente,CA,California,16,https://bikeshopatlas.com/california/san-clemente/,https://bikeshopatlas.com/stats/
+86,Traverse City,MI,Michigan,16,https://bikeshopatlas.com/michigan/traverse-city/,https://bikeshopatlas.com/stats/
+87,Ann Arbor,MI,Michigan,15,https://bikeshopatlas.com/michigan/ann-arbor/,https://bikeshopatlas.com/stats/
+88,Baltimore,MD,Maryland,15,https://bikeshopatlas.com/maryland/baltimore/,https://bikeshopatlas.com/stats/
+89,Costa Mesa,CA,California,15,https://bikeshopatlas.com/california/costa-mesa/,https://bikeshopatlas.com/stats/
+90,El Paso,TX,Texas,15,https://bikeshopatlas.com/texas/el-paso/,https://bikeshopatlas.com/stats/
+91,Fresno,CA,California,15,https://bikeshopatlas.com/california/fresno/,https://bikeshopatlas.com/stats/
+92,Gainesville,FL,Florida,15,https://bikeshopatlas.com/florida/gainesville/,https://bikeshopatlas.com/stats/
+93,Moab,UT,Utah,15,https://bikeshopatlas.com/utah/moab/,https://bikeshopatlas.com/stats/
+94,Portland,ME,Maine,15,https://bikeshopatlas.com/maine/portland/,https://bikeshopatlas.com/stats/
+95,Bakersfield,CA,California,14,https://bikeshopatlas.com/california/bakersfield/,https://bikeshopatlas.com/stats/
+96,Buffalo,NY,New York,14,https://bikeshopatlas.com/new-york/buffalo/,https://bikeshopatlas.com/stats/
+97,Durango,CO,Colorado,14,https://bikeshopatlas.com/colorado/durango/,https://bikeshopatlas.com/stats/
+98,Fort Lauderdale,FL,Florida,14,https://bikeshopatlas.com/florida/fort-lauderdale/,https://bikeshopatlas.com/stats/
+99,Irvine,CA,California,14,https://bikeshopatlas.com/california/irvine/,https://bikeshopatlas.com/stats/
+100,Kansas City,MO,Missouri,14,https://bikeshopatlas.com/missouri/kansas-city/,https://bikeshopatlas.com/stats/
+101,Myrtle Beach,SC,South Carolina,14,https://bikeshopatlas.com/south-carolina/myrtle-beach/,https://bikeshopatlas.com/stats/
+102,Rochester,NY,New York,14,https://bikeshopatlas.com/new-york/rochester/,https://bikeshopatlas.com/stats/
+103,Davis,CA,California,13,https://bikeshopatlas.com/california/davis/,https://bikeshopatlas.com/stats/
+104,Grand Junction,CO,Colorado,13,https://bikeshopatlas.com/colorado/grand-junction/,https://bikeshopatlas.com/stats/
+105,Ocean City,MD,Maryland,13,https://bikeshopatlas.com/maryland/ocean-city/,https://bikeshopatlas.com/stats/
+106,Riverside,CA,California,13,https://bikeshopatlas.com/california/riverside/,https://bikeshopatlas.com/stats/
+107,Santa Rosa,CA,California,13,https://bikeshopatlas.com/california/santa-rosa/,https://bikeshopatlas.com/stats/
+108,Spokane,WA,Washington,13,https://bikeshopatlas.com/washington/spokane/,https://bikeshopatlas.com/stats/
+109,Springfield,MO,Missouri,13,https://bikeshopatlas.com/missouri/springfield/,https://bikeshopatlas.com/stats/
+110,St George,UT,Utah,13,https://bikeshopatlas.com/utah/st-george/,https://bikeshopatlas.com/stats/
+111,Tacoma,WA,Washington,13,https://bikeshopatlas.com/washington/tacoma/,https://bikeshopatlas.com/stats/
+112,Torrance,CA,California,13,https://bikeshopatlas.com/california/torrance/,https://bikeshopatlas.com/stats/
+113,Venice,CA,California,13,https://bikeshopatlas.com/california/venice/,https://bikeshopatlas.com/stats/
+114,Alexandria,VA,Virginia,12,https://bikeshopatlas.com/virginia/alexandria/,https://bikeshopatlas.com/stats/
+115,Anaheim,CA,California,12,https://bikeshopatlas.com/california/anaheim/,https://bikeshopatlas.com/stats/
+116,Ashland,OR,Oregon,12,https://bikeshopatlas.com/oregon/ashland/,https://bikeshopatlas.com/stats/
+117,Aspen,CO,Colorado,12,https://bikeshopatlas.com/colorado/aspen/,https://bikeshopatlas.com/stats/
+118,Carlsbad,CA,California,12,https://bikeshopatlas.com/california/carlsbad/,https://bikeshopatlas.com/stats/
+119,Chico,CA,California,12,https://bikeshopatlas.com/california/chico/,https://bikeshopatlas.com/stats/
+120,Clearwater,FL,Florida,12,https://bikeshopatlas.com/florida/clearwater/,https://bikeshopatlas.com/stats/
+121,Dunedin,FL,Florida,12,https://bikeshopatlas.com/florida/dunedin/,https://bikeshopatlas.com/stats/
+122,Lincoln,NE,Nebraska,12,https://bikeshopatlas.com/nebraska/lincoln/,https://bikeshopatlas.com/stats/
+123,Melbourne,FL,Florida,12,https://bikeshopatlas.com/florida/melbourne/,https://bikeshopatlas.com/stats/
+124,Memphis,TN,Tennessee,12,https://bikeshopatlas.com/tennessee/memphis/,https://bikeshopatlas.com/stats/
+125,Miami Beach,FL,Florida,12,https://bikeshopatlas.com/florida/miami-beach/,https://bikeshopatlas.com/stats/
+126,Oceanside,CA,California,12,https://bikeshopatlas.com/california/oceanside/,https://bikeshopatlas.com/stats/
+127,Pensacola,FL,Florida,12,https://bikeshopatlas.com/florida/pensacola/,https://bikeshopatlas.com/stats/
+128,San Marcos,CA,California,12,https://bikeshopatlas.com/california/san-marcos/,https://bikeshopatlas.com/stats/
+129,Stuart,FL,Florida,12,https://bikeshopatlas.com/florida/stuart/,https://bikeshopatlas.com/stats/
+130,Virginia Beach,VA,Virginia,12,https://bikeshopatlas.com/virginia/virginia-beach/,https://bikeshopatlas.com/stats/
+131,Wichita,KS,Kansas,12,https://bikeshopatlas.com/kansas/wichita/,https://bikeshopatlas.com/stats/
+132,Akron,OH,Ohio,11,https://bikeshopatlas.com/ohio/akron/,https://bikeshopatlas.com/stats/
+133,Arlington,TX,Texas,11,https://bikeshopatlas.com/texas/arlington/,https://bikeshopatlas.com/stats/
+134,Arlington,VA,Virginia,11,https://bikeshopatlas.com/virginia/arlington/,https://bikeshopatlas.com/stats/
+135,Baton Rouge,LA,Louisiana,11,https://bikeshopatlas.com/louisiana/baton-rouge/,https://bikeshopatlas.com/stats/
+136,Boca Raton,FL,Florida,11,https://bikeshopatlas.com/florida/boca-raton/,https://bikeshopatlas.com/stats/
+137,Bozeman,MT,Montana,11,https://bikeshopatlas.com/montana/bozeman/,https://bikeshopatlas.com/stats/
+138,Charleston,SC,South Carolina,11,https://bikeshopatlas.com/south-carolina/charleston/,https://bikeshopatlas.com/stats/
+139,Fernandina Beach,FL,Florida,11,https://bikeshopatlas.com/florida/fernandina-beach/,https://bikeshopatlas.com/stats/
+140,Flagstaff,AZ,Arizona,11,https://bikeshopatlas.com/arizona/flagstaff/,https://bikeshopatlas.com/stats/
+141,Littleton,CO,Colorado,11,https://bikeshopatlas.com/colorado/littleton/,https://bikeshopatlas.com/stats/
+142,Park City,UT,Utah,11,https://bikeshopatlas.com/utah/park-city/,https://bikeshopatlas.com/stats/
+143,Providence,RI,Rhode Island,11,https://bikeshopatlas.com/rhode-island/providence/,https://bikeshopatlas.com/stats/
+144,Redmond,WA,Washington,11,https://bikeshopatlas.com/washington/redmond/,https://bikeshopatlas.com/stats/
+145,Venice,FL,Florida,11,https://bikeshopatlas.com/florida/venice/,https://bikeshopatlas.com/stats/
+146,West Palm Beach,FL,Florida,11,https://bikeshopatlas.com/florida/west-palm-beach/,https://bikeshopatlas.com/stats/
+147,Aurora,CO,Colorado,10,https://bikeshopatlas.com/colorado/aurora/,https://bikeshopatlas.com/stats/
+148,Bronx,NY,New York,10,https://bikeshopatlas.com/new-york/bronx/,https://bikeshopatlas.com/stats/
+149,Burlington,VT,Vermont,10,https://bikeshopatlas.com/vermont/burlington/,https://bikeshopatlas.com/stats/
+150,Cambridge,MA,Massachusetts,10,https://bikeshopatlas.com/massachusetts/cambridge/,https://bikeshopatlas.com/stats/
+151,Denton,TX,Texas,10,https://bikeshopatlas.com/texas/denton/,https://bikeshopatlas.com/stats/
+152,Fayetteville,AR,Arkansas,10,https://bikeshopatlas.com/arkansas/fayetteville/,https://bikeshopatlas.com/stats/
+153,Fort Wayne,IN,Indiana,10,https://bikeshopatlas.com/indiana/fort-wayne/,https://bikeshopatlas.com/stats/
+154,Greensboro,NC,North Carolina,10,https://bikeshopatlas.com/north-carolina/greensboro/,https://bikeshopatlas.com/stats/
+155,Hollywood,FL,Florida,10,https://bikeshopatlas.com/florida/hollywood/,https://bikeshopatlas.com/stats/
+156,Laredo,TX,Texas,10,https://bikeshopatlas.com/texas/laredo/,https://bikeshopatlas.com/stats/
+157,Lexington,KY,Kentucky,10,https://bikeshopatlas.com/kentucky/lexington/,https://bikeshopatlas.com/stats/
+158,Logan,UT,Utah,10,https://bikeshopatlas.com/utah/logan/,https://bikeshopatlas.com/stats/
+159,Napa,CA,California,10,https://bikeshopatlas.com/california/napa/,https://bikeshopatlas.com/stats/
+160,Ontario,CA,California,10,https://bikeshopatlas.com/california/ontario/,https://bikeshopatlas.com/stats/
+161,Palo Alto,CA,California,10,https://bikeshopatlas.com/california/palo-alto/,https://bikeshopatlas.com/stats/
+162,Santa Fe,NM,New Mexico,10,https://bikeshopatlas.com/new-mexico/santa-fe/,https://bikeshopatlas.com/stats/
+163,Savannah,GA,Georgia,10,https://bikeshopatlas.com/georgia/savannah/,https://bikeshopatlas.com/stats/
+164,South Lake Tahoe,CA,California,10,https://bikeshopatlas.com/california/south-lake-tahoe/,https://bikeshopatlas.com/stats/
+165,Sparks,NV,Nevada,10,https://bikeshopatlas.com/nevada/sparks/,https://bikeshopatlas.com/stats/
+166,St Augustine,FL,Florida,10,https://bikeshopatlas.com/florida/st-augustine/,https://bikeshopatlas.com/stats/
+167,Tulsa,OK,Oklahoma,10,https://bikeshopatlas.com/oklahoma/tulsa/,https://bikeshopatlas.com/stats/
+168,Vancouver,WA,Washington,10,https://bikeshopatlas.com/washington/vancouver/,https://bikeshopatlas.com/stats/
+169,Wenatchee,WA,Washington,10,https://bikeshopatlas.com/washington/wenatchee/,https://bikeshopatlas.com/stats/
+170,Wilmington,NC,North Carolina,10,https://bikeshopatlas.com/north-carolina/wilmington/,https://bikeshopatlas.com/stats/
+171,Appleton,WI,Wisconsin,9,https://bikeshopatlas.com/wisconsin/appleton/,https://bikeshopatlas.com/stats/
+172,Bloomington,IN,Indiana,9,https://bikeshopatlas.com/indiana/bloomington/,https://bikeshopatlas.com/stats/
+173,Bradenton,FL,Florida,9,https://bikeshopatlas.com/florida/bradenton/,https://bikeshopatlas.com/stats/
+174,Cape Coral,FL,Florida,9,https://bikeshopatlas.com/florida/cape-coral/,https://bikeshopatlas.com/stats/
+175,Chandler,AZ,Arizona,9,https://bikeshopatlas.com/arizona/chandler/,https://bikeshopatlas.com/stats/
+176,Charlottesville,VA,Virginia,9,https://bikeshopatlas.com/virginia/charlottesville/,https://bikeshopatlas.com/stats/
+177,Deerfield Beach,FL,Florida,9,https://bikeshopatlas.com/florida/deerfield-beach/,https://bikeshopatlas.com/stats/
+178,Doral,FL,Florida,9,https://bikeshopatlas.com/florida/doral/,https://bikeshopatlas.com/stats/
+179,Encinitas,CA,California,9,https://bikeshopatlas.com/california/encinitas/,https://bikeshopatlas.com/stats/
+180,Galveston,TX,Texas,9,https://bikeshopatlas.com/texas/galveston/,https://bikeshopatlas.com/stats/
+181,Green Bay,WI,Wisconsin,9,https://bikeshopatlas.com/wisconsin/green-bay/,https://bikeshopatlas.com/stats/
+182,Hialeah,FL,Florida,9,https://bikeshopatlas.com/florida/hialeah/,https://bikeshopatlas.com/stats/
+183,Lakeland,FL,Florida,9,https://bikeshopatlas.com/florida/lakeland/,https://bikeshopatlas.com/stats/
+184,Missoula,MT,Montana,9,https://bikeshopatlas.com/montana/missoula/,https://bikeshopatlas.com/stats/
+185,Murrieta,CA,California,9,https://bikeshopatlas.com/california/murrieta/,https://bikeshopatlas.com/stats/
+186,Ocean City,NJ,New Jersey,9,https://bikeshopatlas.com/new-jersey/ocean-city/,https://bikeshopatlas.com/stats/
+187,Pasadena,CA,California,9,https://bikeshopatlas.com/california/pasadena/,https://bikeshopatlas.com/stats/
+188,Rehoboth Beach,DE,Delaware,9,https://bikeshopatlas.com/delaware/rehoboth-beach/,https://bikeshopatlas.com/stats/
+189,Roanoke,VA,Virginia,9,https://bikeshopatlas.com/virginia/roanoke/,https://bikeshopatlas.com/stats/
+190,Saint Paul,MN,Minnesota,9,https://bikeshopatlas.com/minnesota/saint-paul/,https://bikeshopatlas.com/stats/
+191,San Rafael,CA,California,9,https://bikeshopatlas.com/california/san-rafael/,https://bikeshopatlas.com/stats/
+192,Somerville,MA,Massachusetts,9,https://bikeshopatlas.com/massachusetts/somerville/,https://bikeshopatlas.com/stats/
+193,St Louis,MO,Missouri,9,https://bikeshopatlas.com/missouri/st-louis/,https://bikeshopatlas.com/stats/
+194,St Paul,MN,Minnesota,9,https://bikeshopatlas.com/minnesota/st-paul/,https://bikeshopatlas.com/stats/
+195,Temecula,CA,California,9,https://bikeshopatlas.com/california/temecula/,https://bikeshopatlas.com/stats/
+196,Winston-Salem,NC,North Carolina,9,https://bikeshopatlas.com/north-carolina/winston-salem/,https://bikeshopatlas.com/stats/
+197,Winter Garden,FL,Florida,9,https://bikeshopatlas.com/florida/winter-garden/,https://bikeshopatlas.com/stats/
+198,Alameda,CA,California,8,https://bikeshopatlas.com/california/alameda/,https://bikeshopatlas.com/stats/
+199,Breckenridge,CO,Colorado,8,https://bikeshopatlas.com/colorado/breckenridge/,https://bikeshopatlas.com/stats/
+200,Chapel Hill,NC,North Carolina,8,https://bikeshopatlas.com/north-carolina/chapel-hill/,https://bikeshopatlas.com/stats/
+201,Duluth,MN,Minnesota,8,https://bikeshopatlas.com/minnesota/duluth/,https://bikeshopatlas.com/stats/
+202,Eau Claire,WI,Wisconsin,8,https://bikeshopatlas.com/wisconsin/eau-claire/,https://bikeshopatlas.com/stats/
+203,El Monte,CA,California,8,https://bikeshopatlas.com/california/el-monte/,https://bikeshopatlas.com/stats/
+204,Falls Church,VA,Virginia,8,https://bikeshopatlas.com/virginia/falls-church/,https://bikeshopatlas.com/stats/
+205,Fort Worth,TX,Texas,8,https://bikeshopatlas.com/texas/fort-worth/,https://bikeshopatlas.com/stats/
+206,Frederick,MD,Maryland,8,https://bikeshopatlas.com/maryland/frederick/,https://bikeshopatlas.com/stats/
+207,Fullerton,CA,California,8,https://bikeshopatlas.com/california/fullerton/,https://bikeshopatlas.com/stats/
+208,Gilbert,AZ,Arizona,8,https://bikeshopatlas.com/arizona/gilbert/,https://bikeshopatlas.com/stats/
+209,Hood River,OR,Oregon,8,https://bikeshopatlas.com/oregon/hood-river/,https://bikeshopatlas.com/stats/
+210,Jackson,WY,Wyoming,8,https://bikeshopatlas.com/wyoming/jackson/,https://bikeshopatlas.com/stats/
+211,Jersey City,NJ,New Jersey,8,https://bikeshopatlas.com/new-jersey/jersey-city/,https://bikeshopatlas.com/stats/
+212,Kailua Kona,HI,Hawaii,8,https://bikeshopatlas.com/hawaii/kailua-kona/,https://bikeshopatlas.com/stats/
+213,Lakewood,CO,Colorado,8,https://bikeshopatlas.com/colorado/lakewood/,https://bikeshopatlas.com/stats/
+214,Nantucket,MA,Massachusetts,8,https://bikeshopatlas.com/massachusetts/nantucket/,https://bikeshopatlas.com/stats/
+215,Naperville,IL,Illinois,8,https://bikeshopatlas.com/illinois/naperville/,https://bikeshopatlas.com/stats/
+216,New Smyrna Beach,FL,Florida,8,https://bikeshopatlas.com/florida/new-smyrna-beach/,https://bikeshopatlas.com/stats/
+217,Norfolk,VA,Virginia,8,https://bikeshopatlas.com/virginia/norfolk/,https://bikeshopatlas.com/stats/
+218,Olympia,WA,Washington,8,https://bikeshopatlas.com/washington/olympia/,https://bikeshopatlas.com/stats/
+219,Overland Park,KS,Kansas,8,https://bikeshopatlas.com/kansas/overland-park/,https://bikeshopatlas.com/stats/
+220,Palm Springs,CA,California,8,https://bikeshopatlas.com/california/palm-springs/,https://bikeshopatlas.com/stats/
+221,Peoria,AZ,Arizona,8,https://bikeshopatlas.com/arizona/peoria/,https://bikeshopatlas.com/stats/
+222,Redding,CA,California,8,https://bikeshopatlas.com/california/redding/,https://bikeshopatlas.com/stats/
+223,Roswell,GA,Georgia,8,https://bikeshopatlas.com/georgia/roswell/,https://bikeshopatlas.com/stats/
+224,Saint Louis,MO,Missouri,8,https://bikeshopatlas.com/missouri/saint-louis/,https://bikeshopatlas.com/stats/
+225,Salem,OR,Oregon,8,https://bikeshopatlas.com/oregon/salem/,https://bikeshopatlas.com/stats/
+226,Santa Clarita,CA,California,8,https://bikeshopatlas.com/california/santa-clarita/,https://bikeshopatlas.com/stats/
+227,Sausalito,CA,California,8,https://bikeshopatlas.com/california/sausalito/,https://bikeshopatlas.com/stats/
+228,Simi Valley,CA,California,8,https://bikeshopatlas.com/california/simi-valley/,https://bikeshopatlas.com/stats/
+229,Steamboat Springs,CO,Colorado,8,https://bikeshopatlas.com/colorado/steamboat-springs/,https://bikeshopatlas.com/stats/
+230,Tallahassee,FL,Florida,8,https://bikeshopatlas.com/florida/tallahassee/,https://bikeshopatlas.com/stats/
+231,Watsonville,CA,California,8,https://bikeshopatlas.com/california/watsonville/,https://bikeshopatlas.com/stats/
+232,Arvada,CO,Colorado,7,https://bikeshopatlas.com/colorado/arvada/,https://bikeshopatlas.com/stats/
+233,Carmel,IN,Indiana,7,https://bikeshopatlas.com/indiana/carmel/,https://bikeshopatlas.com/stats/
+234,Carson City,NV,Nevada,7,https://bikeshopatlas.com/nevada/carson-city/,https://bikeshopatlas.com/stats/
+235,Cedar Rapids,IA,Iowa,7,https://bikeshopatlas.com/iowa/cedar-rapids/,https://bikeshopatlas.com/stats/
+236,Chula Vista,CA,California,7,https://bikeshopatlas.com/california/chula-vista/,https://bikeshopatlas.com/stats/
+237,Claremont,CA,California,7,https://bikeshopatlas.com/california/claremont/,https://bikeshopatlas.com/stats/
+238,Columbia,SC,South Carolina,7,https://bikeshopatlas.com/south-carolina/columbia/,https://bikeshopatlas.com/stats/
+239,Coral Springs,FL,Florida,7,https://bikeshopatlas.com/florida/coral-springs/,https://bikeshopatlas.com/stats/
+240,Coronado,CA,California,7,https://bikeshopatlas.com/california/coronado/,https://bikeshopatlas.com/stats/
+241,Dayton,OH,Ohio,7,https://bikeshopatlas.com/ohio/dayton/,https://bikeshopatlas.com/stats/
+242,Des Moines,IA,Iowa,7,https://bikeshopatlas.com/iowa/des-moines/,https://bikeshopatlas.com/stats/
+243,Everett,WA,Washington,7,https://bikeshopatlas.com/washington/everett/,https://bikeshopatlas.com/stats/
+244,Folsom,CA,California,7,https://bikeshopatlas.com/california/folsom/,https://bikeshopatlas.com/stats/
+245,Fremont,CA,California,7,https://bikeshopatlas.com/california/fremont/,https://bikeshopatlas.com/stats/
+246,Glendale,AZ,Arizona,7,https://bikeshopatlas.com/arizona/glendale/,https://bikeshopatlas.com/stats/
+247,Henrico,VA,Virginia,7,https://bikeshopatlas.com/virginia/henrico/,https://bikeshopatlas.com/stats/
+248,Hermosa Beach,CA,California,7,https://bikeshopatlas.com/california/hermosa-beach/,https://bikeshopatlas.com/stats/
+249,Holland,MI,Michigan,7,https://bikeshopatlas.com/michigan/holland/,https://bikeshopatlas.com/stats/
+250,Laguna Niguel,CA,California,7,https://bikeshopatlas.com/california/laguna-niguel/,https://bikeshopatlas.com/stats/

@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,11718,39431263,29.72,41.4,15.1,https://nailsalonatlas.com/stats/
+TX,Texas,10065,31290831,32.17,41.9,15.3,https://nailsalonatlas.com/stats/
+FL,Florida,8662,23372215,37.06,44.5,15.8,https://nailsalonatlas.com/stats/
+NY,New York,6754,19867248,34.0,31.2,10.9,https://nailsalonatlas.com/stats/
+GA,Georgia,3606,11180878,32.25,45.9,17.5,https://nailsalonatlas.com/stats/
+IL,Illinois,3536,12710158,27.82,41.1,16.3,https://nailsalonatlas.com/stats/
+PA,Pennsylvania,3452,13078751,26.39,39.2,12.4,https://nailsalonatlas.com/stats/
+NC,North Carolina,3380,11046024,30.6,44.5,15.4,https://nailsalonatlas.com/stats/
+NJ,New Jersey,3082,9500851,32.44,39.3,11.4,https://nailsalonatlas.com/stats/
+OH,Ohio,2691,11883304,22.65,45.8,16.3,https://nailsalonatlas.com/stats/
+VA,Virginia,2437,8811195,27.66,46.1,18.4,https://nailsalonatlas.com/stats/
+MI,Michigan,2269,10140459,22.38,44.0,16.7,https://nailsalonatlas.com/stats/
+MA,Massachusetts,2255,7136171,31.6,44.8,16.5,https://nailsalonatlas.com/stats/
+AZ,Arizona,2141,7582384,28.24,42.5,18.9,https://nailsalonatlas.com/stats/
+TN,Tennessee,2114,7227750,29.25,46.9,20.4,https://nailsalonatlas.com/stats/
+WA,Washington,1984,7958180,24.93,41.3,18.5,https://nailsalonatlas.com/stats/
+MD,Maryland,1773,6263220,28.31,45.1,17.8,https://nailsalonatlas.com/stats/
+LA,Louisiana,1672,4597740,36.37,39.1,12.4,https://nailsalonatlas.com/stats/
+SC,South Carolina,1626,5478831,29.68,46.7,18.2,https://nailsalonatlas.com/stats/
+IN,Indiana,1585,6924275,22.89,40.6,14.8,https://nailsalonatlas.com/stats/
+CO,Colorado,1551,5957493,26.03,44.6,16.2,https://nailsalonatlas.com/stats/
+MO,Missouri,1540,6245466,24.66,40.0,15.4,https://nailsalonatlas.com/stats/
+AL,Alabama,1526,5157699,29.59,40.6,12.3,https://nailsalonatlas.com/stats/
+WI,Wisconsin,1452,5960975,24.36,46.5,18.3,https://nailsalonatlas.com/stats/
+CT,Connecticut,1357,3675069,36.92,32.9,8.5,https://nailsalonatlas.com/stats/
+OK,Oklahoma,1197,4095393,29.23,39.6,14.0,https://nailsalonatlas.com/stats/
+MN,Minnesota,1063,5793151,18.35,46.0,19.8,https://nailsalonatlas.com/stats/
+NV,Nevada,1052,3267467,32.2,44.9,18.7,https://nailsalonatlas.com/stats/
+OR,Oregon,988,4272371,23.13,45.3,20.2,https://nailsalonatlas.com/stats/
+KY,Kentucky,964,4588372,21.01,35.7,12.2,https://nailsalonatlas.com/stats/
+MS,Mississippi,879,2943045,29.87,33.6,11.4,https://nailsalonatlas.com/stats/
+AR,Arkansas,851,3088354,27.56,38.7,15.4,https://nailsalonatlas.com/stats/
+UT,Utah,812,3503613,23.18,43.0,15.8,https://nailsalonatlas.com/stats/
+IA,Iowa,665,3241488,20.52,42.0,17.4,https://nailsalonatlas.com/stats/
+KS,Kansas,662,2970606,22.29,47.0,16.2,https://nailsalonatlas.com/stats/
+ID,Idaho,541,2001619,27.03,40.3,14.8,https://nailsalonatlas.com/stats/
+NM,New Mexico,487,2130256,22.86,35.9,14.4,https://nailsalonatlas.com/stats/
+NE,Nebraska,482,2005465,24.03,43.4,14.7,https://nailsalonatlas.com/stats/
+WV,West Virginia,422,1769979,23.84,35.1,12.1,https://nailsalonatlas.com/stats/
+NH,New Hampshire,347,1409032,24.63,45.2,18.4,https://nailsalonatlas.com/stats/
+RI,Rhode Island,342,1112308,30.75,43.3,12.0,https://nailsalonatlas.com/stats/
+HI,Hawaii,304,1446146,21.02,43.8,18.4,https://nailsalonatlas.com/stats/
+MT,Montana,284,1137233,24.97,38.7,13.0,https://nailsalonatlas.com/stats/
+ME,Maine,281,1405012,20.0,39.9,13.2,https://nailsalonatlas.com/stats/
+DE,Delaware,280,1051917,26.62,43.6,19.6,https://nailsalonatlas.com/stats/
+ND,North Dakota,194,796568,24.35,42.8,12.4,https://nailsalonatlas.com/stats/
+DC,District of Columbia,176,702250,25.06,52.3,25.0,https://nailsalonatlas.com/stats/
+SD,South Dakota,175,924669,18.93,49.1,25.7,https://nailsalonatlas.com/stats/
+WY,Wyoming,155,587618,26.38,36.1,10.3,https://nailsalonatlas.com/stats/
+AK,Alaska,149,740133,20.13,37.6,8.7,https://nailsalonatlas.com/stats/
+VT,Vermont,99,648493,15.27,43.4,7.1,https://nailsalonatlas.com/stats/

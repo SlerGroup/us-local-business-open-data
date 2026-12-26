@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,1462,https://printservicesatlas.com/new-york/new-york/,https://printservicesatlas.com/stats/
+2,Houston,TX,Texas,992,https://printservicesatlas.com/texas/houston/,https://printservicesatlas.com/stats/
+3,Los Angeles,CA,California,945,https://printservicesatlas.com/california/los-angeles/,https://printservicesatlas.com/stats/
+4,Chicago,IL,Illinois,921,https://printservicesatlas.com/illinois/chicago/,https://printservicesatlas.com/stats/
+5,Miami,FL,Florida,628,https://printservicesatlas.com/florida/miami/,https://printservicesatlas.com/stats/
+6,Brooklyn,NY,New York,534,https://printservicesatlas.com/new-york/brooklyn/,https://printservicesatlas.com/stats/
+7,San Diego,CA,California,486,https://printservicesatlas.com/california/san-diego/,https://printservicesatlas.com/stats/
+8,Las Vegas,NV,Nevada,467,https://printservicesatlas.com/nevada/las-vegas/,https://printservicesatlas.com/stats/
+9,Philadelphia,PA,Pennsylvania,453,https://printservicesatlas.com/pennsylvania/philadelphia/,https://printservicesatlas.com/stats/
+10,Dallas,TX,Texas,439,https://printservicesatlas.com/texas/dallas/,https://printservicesatlas.com/stats/
+11,Phoenix,AZ,Arizona,399,https://printservicesatlas.com/arizona/phoenix/,https://printservicesatlas.com/stats/
+12,San Antonio,TX,Texas,391,https://printservicesatlas.com/texas/san-antonio/,https://printservicesatlas.com/stats/
+13,Austin,TX,Texas,384,https://printservicesatlas.com/texas/austin/,https://printservicesatlas.com/stats/
+14,San Francisco,CA,California,349,https://printservicesatlas.com/california/san-francisco/,https://printservicesatlas.com/stats/
+15,Atlanta,GA,Georgia,342,https://printservicesatlas.com/georgia/atlanta/,https://printservicesatlas.com/stats/
+16,Orlando,FL,Florida,330,https://printservicesatlas.com/florida/orlando/,https://printservicesatlas.com/stats/
+17,Portland,OR,Oregon,316,https://printservicesatlas.com/oregon/portland/,https://printservicesatlas.com/stats/
+18,Denver,CO,Colorado,296,https://printservicesatlas.com/colorado/denver/,https://printservicesatlas.com/stats/
+19,Tampa,FL,Florida,293,https://printservicesatlas.com/florida/tampa/,https://printservicesatlas.com/stats/
+20,Washington,DC,District of Columbia,291,https://printservicesatlas.com/district-of-columbia/washington/,https://printservicesatlas.com/stats/
+21,Charlotte,NC,North Carolina,286,https://printservicesatlas.com/north-carolina/charlotte/,https://printservicesatlas.com/stats/
+22,Indianapolis,IN,Indiana,284,https://printservicesatlas.com/indiana/indianapolis/,https://printservicesatlas.com/stats/
+23,Seattle,WA,Washington,284,https://printservicesatlas.com/washington/seattle/,https://printservicesatlas.com/stats/
+24,Jacksonville,FL,Florida,268,https://printservicesatlas.com/florida/jacksonville/,https://printservicesatlas.com/stats/
+25,Pittsburgh,PA,Pennsylvania,258,https://printservicesatlas.com/pennsylvania/pittsburgh/,https://printservicesatlas.com/stats/
+26,Sacramento,CA,California,250,https://printservicesatlas.com/california/sacramento/,https://printservicesatlas.com/stats/
+27,Minneapolis,MN,Minnesota,249,https://printservicesatlas.com/minnesota/minneapolis/,https://printservicesatlas.com/stats/
+28,Cincinnati,OH,Ohio,246,https://printservicesatlas.com/ohio/cincinnati/,https://printservicesatlas.com/stats/
+29,Oklahoma City,OK,Oklahoma,245,https://printservicesatlas.com/oklahoma/oklahoma-city/,https://printservicesatlas.com/stats/
+30,San Jose,CA,California,245,https://printservicesatlas.com/california/san-jose/,https://printservicesatlas.com/stats/
+31,Rochester,NY,New York,240,https://printservicesatlas.com/new-york/rochester/,https://printservicesatlas.com/stats/
+32,Tulsa,OK,Oklahoma,228,https://printservicesatlas.com/oklahoma/tulsa/,https://printservicesatlas.com/stats/
+33,Fort Worth,TX,Texas,224,https://printservicesatlas.com/texas/fort-worth/,https://printservicesatlas.com/stats/
+34,Columbus,OH,Ohio,222,https://printservicesatlas.com/ohio/columbus/,https://printservicesatlas.com/stats/
+35,Louisville,KY,Kentucky,222,https://printservicesatlas.com/kentucky/louisville/,https://printservicesatlas.com/stats/
+36,Baltimore,MD,Maryland,221,https://printservicesatlas.com/maryland/baltimore/,https://printservicesatlas.com/stats/
+37,Nashville,TN,Tennessee,221,https://printservicesatlas.com/tennessee/nashville/,https://printservicesatlas.com/stats/
+38,Tucson,AZ,Arizona,216,https://printservicesatlas.com/arizona/tucson/,https://printservicesatlas.com/stats/
+39,Cleveland,OH,Ohio,207,https://printservicesatlas.com/ohio/cleveland/,https://printservicesatlas.com/stats/
+40,St Louis,MO,Missouri,204,https://printservicesatlas.com/missouri/st-louis/,https://printservicesatlas.com/stats/
+41,Boston,MA,Massachusetts,201,https://printservicesatlas.com/massachusetts/boston/,https://printservicesatlas.com/stats/
+42,Bronx,NY,New York,201,https://printservicesatlas.com/new-york/bronx/,https://printservicesatlas.com/stats/
+43,Kansas City,MO,Missouri,191,https://printservicesatlas.com/missouri/kansas-city/,https://printservicesatlas.com/stats/
+44,El Paso,TX,Texas,187,https://printservicesatlas.com/texas/el-paso/,https://printservicesatlas.com/stats/
+45,Omaha,NE,Nebraska,186,https://printservicesatlas.com/nebraska/omaha/,https://printservicesatlas.com/stats/
+46,Memphis,TN,Tennessee,185,https://printservicesatlas.com/tennessee/memphis/,https://printservicesatlas.com/stats/
+47,Albuquerque,NM,New Mexico,184,https://printservicesatlas.com/new-mexico/albuquerque/,https://printservicesatlas.com/stats/
+48,Detroit,MI,Michigan,178,https://printservicesatlas.com/michigan/detroit/,https://printservicesatlas.com/stats/
+49,Raleigh,NC,North Carolina,168,https://printservicesatlas.com/north-carolina/raleigh/,https://printservicesatlas.com/stats/
+50,New Orleans,LA,Louisiana,160,https://printservicesatlas.com/louisiana/new-orleans/,https://printservicesatlas.com/stats/
+51,Milwaukee,WI,Wisconsin,156,https://printservicesatlas.com/wisconsin/milwaukee/,https://printservicesatlas.com/stats/
+52,Richmond,VA,Virginia,154,https://printservicesatlas.com/virginia/richmond/,https://printservicesatlas.com/stats/
+53,Baton Rouge,LA,Louisiana,150,https://printservicesatlas.com/louisiana/baton-rouge/,https://printservicesatlas.com/stats/
+54,Buffalo,NY,New York,149,https://printservicesatlas.com/new-york/buffalo/,https://printservicesatlas.com/stats/
+55,Honolulu,HI,Hawaii,149,https://printservicesatlas.com/hawaii/honolulu/,https://printservicesatlas.com/stats/
+56,Fresno,CA,California,148,https://printservicesatlas.com/california/fresno/,https://printservicesatlas.com/stats/
+57,Anaheim,CA,California,141,https://printservicesatlas.com/california/anaheim/,https://printservicesatlas.com/stats/
+58,Birmingham,AL,Alabama,141,https://printservicesatlas.com/alabama/birmingham/,https://printservicesatlas.com/stats/
+59,Colorado Springs,CO,Colorado,141,https://printservicesatlas.com/colorado/colorado-springs/,https://printservicesatlas.com/stats/
+60,Santa Ana,CA,California,141,https://printservicesatlas.com/california/santa-ana/,https://printservicesatlas.com/stats/
+61,Salt Lake City,UT,Utah,140,https://printservicesatlas.com/utah/salt-lake-city/,https://printservicesatlas.com/stats/
+62,Wichita,KS,Kansas,139,https://printservicesatlas.com/kansas/wichita/,https://printservicesatlas.com/stats/
+63,Knoxville,TN,Tennessee,138,https://printservicesatlas.com/tennessee/knoxville/,https://printservicesatlas.com/stats/
+64,Fort Lauderdale,FL,Florida,136,https://printservicesatlas.com/florida/fort-lauderdale/,https://printservicesatlas.com/stats/
+65,Mesa,AZ,Arizona,127,https://printservicesatlas.com/arizona/mesa/,https://printservicesatlas.com/stats/
+66,Columbia,SC,South Carolina,126,https://printservicesatlas.com/south-carolina/columbia/,https://printservicesatlas.com/stats/
+67,Doral,FL,Florida,126,https://printservicesatlas.com/florida/doral/,https://printservicesatlas.com/stats/
+68,Oakland,CA,California,125,https://printservicesatlas.com/california/oakland/,https://printservicesatlas.com/stats/
+69,Irvine,CA,California,124,https://printservicesatlas.com/california/irvine/,https://printservicesatlas.com/stats/
+70,Long Beach,CA,California,122,https://printservicesatlas.com/california/long-beach/,https://printservicesatlas.com/stats/
+71,Grand Rapids,MI,Michigan,114,https://printservicesatlas.com/michigan/grand-rapids/,https://printservicesatlas.com/stats/
+72,Berkeley,CA,California,112,https://printservicesatlas.com/california/berkeley/,https://printservicesatlas.com/stats/
+73,Lincoln,NE,Nebraska,112,https://printservicesatlas.com/nebraska/lincoln/,https://printservicesatlas.com/stats/
+74,Madison,WI,Wisconsin,110,https://printservicesatlas.com/wisconsin/madison/,https://printservicesatlas.com/stats/
+75,Riverside,CA,California,110,https://printservicesatlas.com/california/riverside/,https://printservicesatlas.com/stats/
+76,St Paul,MN,Minnesota,109,https://printservicesatlas.com/minnesota/st-paul/,https://printservicesatlas.com/stats/
+77,Lexington,KY,Kentucky,106,https://printservicesatlas.com/kentucky/lexington/,https://printservicesatlas.com/stats/
+78,Plano,TX,Texas,106,https://printservicesatlas.com/texas/plano/,https://printservicesatlas.com/stats/
+79,Tempe,AZ,Arizona,106,https://printservicesatlas.com/arizona/tempe/,https://printservicesatlas.com/stats/
+80,St Petersburg,FL,Florida,105,https://printservicesatlas.com/florida/st-petersburg/,https://printservicesatlas.com/stats/
+81,Sarasota,FL,Florida,104,https://printservicesatlas.com/florida/sarasota/,https://printservicesatlas.com/stats/
+82,Scottsdale,AZ,Arizona,104,https://printservicesatlas.com/arizona/scottsdale/,https://printservicesatlas.com/stats/
+83,Virginia Beach,VA,Virginia,104,https://printservicesatlas.com/virginia/virginia-beach/,https://printservicesatlas.com/stats/
+84,Bakersfield,CA,California,103,https://printservicesatlas.com/california/bakersfield/,https://printservicesatlas.com/stats/
+85,Newark,NJ,New Jersey,103,https://printservicesatlas.com/new-jersey/newark/,https://printservicesatlas.com/stats/
+86,Greensboro,NC,North Carolina,102,https://printservicesatlas.com/north-carolina/greensboro/,https://printservicesatlas.com/stats/
+87,Frankfort,KY,Kentucky,99,https://printservicesatlas.com/kentucky/frankfort/,https://printservicesatlas.com/stats/
+88,Little Rock,AR,Arkansas,98,https://printservicesatlas.com/arkansas/little-rock/,https://printservicesatlas.com/stats/
+89,Marietta,GA,Georgia,96,https://printservicesatlas.com/georgia/marietta/,https://printservicesatlas.com/stats/
+90,Dayton,OH,Ohio,95,https://printservicesatlas.com/ohio/dayton/,https://printservicesatlas.com/stats/
+91,Hialeah,FL,Florida,94,https://printservicesatlas.com/florida/hialeah/,https://printservicesatlas.com/stats/
+92,Springfield,MO,Missouri,94,https://printservicesatlas.com/missouri/springfield/,https://printservicesatlas.com/stats/
+93,Jersey City,NJ,New Jersey,92,https://printservicesatlas.com/new-jersey/jersey-city/,https://printservicesatlas.com/stats/
+94,Pasadena,CA,California,92,https://printservicesatlas.com/california/pasadena/,https://printservicesatlas.com/stats/
+95,Durham,NC,North Carolina,90,https://printservicesatlas.com/north-carolina/durham/,https://printservicesatlas.com/stats/
+96,Anchorage,AK,Alaska,89,https://printservicesatlas.com/alaska/anchorage/,https://printservicesatlas.com/stats/
+97,Fort Myers,FL,Florida,88,https://printservicesatlas.com/florida/fort-myers/,https://printservicesatlas.com/stats/
+98,Cambridge,MA,Massachusetts,87,https://printservicesatlas.com/massachusetts/cambridge/,https://printservicesatlas.com/stats/
+99,Des Moines,IA,Iowa,87,https://printservicesatlas.com/iowa/des-moines/,https://printservicesatlas.com/stats/
+100,Savannah,GA,Georgia,87,https://printservicesatlas.com/georgia/savannah/,https://printservicesatlas.com/stats/
+101,Tacoma,WA,Washington,87,https://printservicesatlas.com/washington/tacoma/,https://printservicesatlas.com/stats/
+102,Glendale,CA,California,85,https://printservicesatlas.com/california/glendale/,https://printservicesatlas.com/stats/
+103,Tallahassee,FL,Florida,85,https://printservicesatlas.com/florida/tallahassee/,https://printservicesatlas.com/stats/
+104,Ann Arbor,MI,Michigan,84,https://printservicesatlas.com/michigan/ann-arbor/,https://printservicesatlas.com/stats/
+105,Chattanooga,TN,Tennessee,84,https://printservicesatlas.com/tennessee/chattanooga/,https://printservicesatlas.com/stats/
+106,Toledo,OH,Ohio,84,https://printservicesatlas.com/ohio/toledo/,https://printservicesatlas.com/stats/
+107,Winston-Salem,NC,North Carolina,84,https://printservicesatlas.com/north-carolina/winston-salem/,https://printservicesatlas.com/stats/
+108,Reno,NV,Nevada,83,https://printservicesatlas.com/nevada/reno/,https://printservicesatlas.com/stats/
+109,Arlington,TX,Texas,82,https://printservicesatlas.com/texas/arlington/,https://printservicesatlas.com/stats/
+110,Billings,MT,Montana,82,https://printservicesatlas.com/montana/billings/,https://printservicesatlas.com/stats/
+111,Clearwater,FL,Florida,82,https://printservicesatlas.com/florida/clearwater/,https://printservicesatlas.com/stats/
+112,Providence,RI,Rhode Island,82,https://printservicesatlas.com/rhode-island/providence/,https://printservicesatlas.com/stats/
+113,West Palm Beach,FL,Florida,82,https://printservicesatlas.com/florida/west-palm-beach/,https://printservicesatlas.com/stats/
+114,Greenville,SC,South Carolina,81,https://printservicesatlas.com/south-carolina/greenville/,https://printservicesatlas.com/stats/
+115,Laredo,TX,Texas,81,https://printservicesatlas.com/texas/laredo/,https://printservicesatlas.com/stats/
+116,Syracuse,NY,New York,81,https://printservicesatlas.com/new-york/syracuse/,https://printservicesatlas.com/stats/
+117,Vancouver,WA,Washington,81,https://printservicesatlas.com/washington/vancouver/,https://printservicesatlas.com/stats/
+118,Alexandria,VA,Virginia,80,https://printservicesatlas.com/virginia/alexandria/,https://printservicesatlas.com/stats/
+119,Torrance,CA,California,80,https://printservicesatlas.com/california/torrance/,https://printservicesatlas.com/stats/
+120,Fort Wayne,IN,Indiana,79,https://printservicesatlas.com/indiana/fort-wayne/,https://printservicesatlas.com/stats/
+121,Lawrenceville,GA,Georgia,79,https://printservicesatlas.com/georgia/lawrenceville/,https://printservicesatlas.com/stats/
+122,Lubbock,TX,Texas,79,https://printservicesatlas.com/texas/lubbock/,https://printservicesatlas.com/stats/
+123,Boise,ID,Idaho,78,https://printservicesatlas.com/idaho/boise/,https://printservicesatlas.com/stats/
+124,Boca Raton,FL,Florida,77,https://printservicesatlas.com/florida/boca-raton/,https://printservicesatlas.com/stats/
+125,Jackson,MS,Mississippi,77,https://printservicesatlas.com/mississippi/jackson/,https://printservicesatlas.com/stats/
+126,Naples,FL,Florida,76,https://printservicesatlas.com/florida/naples/,https://printservicesatlas.com/stats/
+127,Spokane,WA,Washington,76,https://printservicesatlas.com/washington/spokane/,https://printservicesatlas.com/stats/
+128,Montgomery,AL,Alabama,75,https://printservicesatlas.com/alabama/montgomery/,https://printservicesatlas.com/stats/
+129,Shreveport,LA,Louisiana,75,https://printservicesatlas.com/louisiana/shreveport/,https://printservicesatlas.com/stats/
+130,Wilmington,DE,Delaware,74,https://printservicesatlas.com/delaware/wilmington/,https://printservicesatlas.com/stats/
+131,Wilmington,NC,North Carolina,74,https://printservicesatlas.com/north-carolina/wilmington/,https://printservicesatlas.com/stats/
+132,Pensacola,FL,Florida,73,https://printservicesatlas.com/florida/pensacola/,https://printservicesatlas.com/stats/
+133,Staten Island,NY,New York,73,https://printservicesatlas.com/new-york/staten-island/,https://printservicesatlas.com/stats/
+134,Mobile,AL,Alabama,72,https://printservicesatlas.com/alabama/mobile/,https://printservicesatlas.com/stats/
+135,Akron,OH,Ohio,71,https://printservicesatlas.com/ohio/akron/,https://printservicesatlas.com/stats/
+136,Katy,TX,Texas,71,https://printservicesatlas.com/texas/katy/,https://printservicesatlas.com/stats/
+137,Albany,NY,New York,70,https://printservicesatlas.com/new-york/albany/,https://printservicesatlas.com/stats/
+138,New Haven,CT,Connecticut,70,https://printservicesatlas.com/connecticut/new-haven/,https://printservicesatlas.com/stats/
+139,Charleston,SC,South Carolina,69,https://printservicesatlas.com/south-carolina/charleston/,https://printservicesatlas.com/stats/
+140,Lakeland,FL,Florida,69,https://printservicesatlas.com/florida/lakeland/,https://printservicesatlas.com/stats/
+141,Modesto,CA,California,69,https://printservicesatlas.com/california/modesto/,https://printservicesatlas.com/stats/
+142,Norfolk,VA,Virginia,69,https://printservicesatlas.com/virginia/norfolk/,https://printservicesatlas.com/stats/
+143,Saint Paul,MN,Minnesota,69,https://printservicesatlas.com/minnesota/saint-paul/,https://printservicesatlas.com/stats/
+144,Aurora,CO,Colorado,68,https://printservicesatlas.com/colorado/aurora/,https://printservicesatlas.com/stats/
+145,Springfield,IL,Illinois,68,https://printservicesatlas.com/illinois/springfield/,https://printservicesatlas.com/stats/
+146,Topeka,KS,Kansas,68,https://printservicesatlas.com/kansas/topeka/,https://printservicesatlas.com/stats/
+147,Asheville,NC,North Carolina,67,https://printservicesatlas.com/north-carolina/asheville/,https://printservicesatlas.com/stats/
+148,Kissimmee,FL,Florida,67,https://printservicesatlas.com/florida/kissimmee/,https://printservicesatlas.com/stats/
+149,Lafayette,LA,Louisiana,67,https://printservicesatlas.com/louisiana/lafayette/,https://printservicesatlas.com/stats/
+150,Burbank,CA,California,66,https://printservicesatlas.com/california/burbank/,https://printservicesatlas.com/stats/
+151,Hayward,CA,California,66,https://printservicesatlas.com/california/hayward/,https://printservicesatlas.com/stats/
+152,Lansing,MI,Michigan,66,https://printservicesatlas.com/michigan/lansing/,https://printservicesatlas.com/stats/
+153,Ontario,CA,California,66,https://printservicesatlas.com/california/ontario/,https://printservicesatlas.com/stats/
+154,Pompano Beach,FL,Florida,66,https://printservicesatlas.com/florida/pompano-beach/,https://printservicesatlas.com/stats/
+155,Eugene,OR,Oregon,65,https://printservicesatlas.com/oregon/eugene/,https://printservicesatlas.com/stats/
+156,Norman,OK,Oklahoma,65,https://printservicesatlas.com/oklahoma/norman/,https://printservicesatlas.com/stats/
+157,Richardson,TX,Texas,65,https://printservicesatlas.com/texas/richardson/,https://printservicesatlas.com/stats/
+158,Stockton,CA,California,65,https://printservicesatlas.com/california/stockton/,https://printservicesatlas.com/stats/
+159,McAllen,TX,Texas,64,https://printservicesatlas.com/texas/mcallen/,https://printservicesatlas.com/stats/
+160,San Bernardino,CA,California,64,https://printservicesatlas.com/california/san-bernardino/,https://printservicesatlas.com/stats/
+161,Spring,TX,Texas,64,https://printservicesatlas.com/texas/spring/,https://printservicesatlas.com/stats/
+162,Waco,TX,Texas,64,https://printservicesatlas.com/texas/waco/,https://printservicesatlas.com/stats/
+163,Corpus Christi,TX,Texas,63,https://printservicesatlas.com/texas/corpus-christi/,https://printservicesatlas.com/stats/
+164,Henderson,NV,Nevada,63,https://printservicesatlas.com/nevada/henderson/,https://printservicesatlas.com/stats/
+165,Aurora,IL,Illinois,62,https://printservicesatlas.com/illinois/aurora/,https://printservicesatlas.com/stats/
+166,Hollywood,FL,Florida,62,https://printservicesatlas.com/florida/hollywood/,https://printservicesatlas.com/stats/
+167,Huntsville,AL,Alabama,62,https://printservicesatlas.com/alabama/huntsville/,https://printservicesatlas.com/stats/
+168,Orange,CA,California,62,https://printservicesatlas.com/california/orange/,https://printservicesatlas.com/stats/
+169,Carrollton,TX,Texas,61,https://printservicesatlas.com/texas/carrollton/,https://printservicesatlas.com/stats/
+170,Huntington Beach,CA,California,61,https://printservicesatlas.com/california/huntington-beach/,https://printservicesatlas.com/stats/
+171,Columbus,GA,Georgia,60,https://printservicesatlas.com/georgia/columbus/,https://printservicesatlas.com/stats/
+172,Erie,PA,Pennsylvania,60,https://printservicesatlas.com/pennsylvania/erie/,https://printservicesatlas.com/stats/
+173,Ithaca,NY,New York,60,https://printservicesatlas.com/new-york/ithaca/,https://printservicesatlas.com/stats/
+174,Jamaica,NY,New York,60,https://printservicesatlas.com/new-york/jamaica/,https://printservicesatlas.com/stats/
+175,Lancaster,PA,Pennsylvania,60,https://printservicesatlas.com/pennsylvania/lancaster/,https://printservicesatlas.com/stats/
+176,Rancho Cucamonga,CA,California,60,https://printservicesatlas.com/california/rancho-cucamonga/,https://printservicesatlas.com/stats/
+177,Salem,OR,Oregon,60,https://printservicesatlas.com/oregon/salem/,https://printservicesatlas.com/stats/
+178,Ventura,CA,California,60,https://printservicesatlas.com/california/ventura/,https://printservicesatlas.com/stats/
+179,Boulder,CO,Colorado,59,https://printservicesatlas.com/colorado/boulder/,https://printservicesatlas.com/stats/
+180,Fairfax,VA,Virginia,59,https://printservicesatlas.com/virginia/fairfax/,https://printservicesatlas.com/stats/
+181,Oxnard,CA,California,59,https://printservicesatlas.com/california/oxnard/,https://printservicesatlas.com/stats/
+182,Santa Rosa,CA,California,59,https://printservicesatlas.com/california/santa-rosa/,https://printservicesatlas.com/stats/
+183,Worcester,MA,Massachusetts,59,https://printservicesatlas.com/massachusetts/worcester/,https://printservicesatlas.com/stats/
+184,Evansville,IN,Indiana,58,https://printservicesatlas.com/indiana/evansville/,https://printservicesatlas.com/stats/
+185,Santa Clara,CA,California,58,https://printservicesatlas.com/california/santa-clara/,https://printservicesatlas.com/stats/
+186,Santa Fe Springs,CA,California,58,https://printservicesatlas.com/california/santa-fe-springs/,https://printservicesatlas.com/stats/
+187,Chula Vista,CA,California,57,https://printservicesatlas.com/california/chula-vista/,https://printservicesatlas.com/stats/
+188,Davie,FL,Florida,56,https://printservicesatlas.com/florida/davie/,https://printservicesatlas.com/stats/
+189,Santa Barbara,CA,California,56,https://printservicesatlas.com/california/santa-barbara/,https://printservicesatlas.com/stats/
+190,Santa Fe,NM,New Mexico,56,https://printservicesatlas.com/new-mexico/santa-fe/,https://printservicesatlas.com/stats/
+191,Long Island City,NY,New York,55,https://printservicesatlas.com/new-york/long-island-city/,https://printservicesatlas.com/stats/
+192,Roanoke,VA,Virginia,55,https://printservicesatlas.com/virginia/roanoke/,https://printservicesatlas.com/stats/
+193,Alpharetta,GA,Georgia,54,https://printservicesatlas.com/georgia/alpharetta/,https://printservicesatlas.com/stats/
+194,Bradenton,FL,Florida,54,https://printservicesatlas.com/florida/bradenton/,https://printservicesatlas.com/stats/
+195,Corona,CA,California,54,https://printservicesatlas.com/california/corona/,https://printservicesatlas.com/stats/
+196,Elgin,IL,Illinois,54,https://printservicesatlas.com/illinois/elgin/,https://printservicesatlas.com/stats/
+197,Gardena,CA,California,54,https://printservicesatlas.com/california/gardena/,https://printservicesatlas.com/stats/
+198,Portland,ME,Maine,54,https://printservicesatlas.com/maine/portland/,https://printservicesatlas.com/stats/
+199,Bloomington,IN,Indiana,53,https://printservicesatlas.com/indiana/bloomington/,https://printservicesatlas.com/stats/
+200,Champaign,IL,Illinois,53,https://printservicesatlas.com/illinois/champaign/,https://printservicesatlas.com/stats/
+201,Columbia,MO,Missouri,53,https://printservicesatlas.com/missouri/columbia/,https://printservicesatlas.com/stats/
+202,Costa Mesa,CA,California,53,https://printservicesatlas.com/california/costa-mesa/,https://printservicesatlas.com/stats/
+203,Fremont,CA,California,53,https://printservicesatlas.com/california/fremont/,https://printservicesatlas.com/stats/
+204,Hartford,CT,Connecticut,53,https://printservicesatlas.com/connecticut/hartford/,https://printservicesatlas.com/stats/
+205,Irving,TX,Texas,53,https://printservicesatlas.com/texas/irving/,https://printservicesatlas.com/stats/
+206,Stamford,CT,Connecticut,53,https://printservicesatlas.com/connecticut/stamford/,https://printservicesatlas.com/stats/
+207,Chesapeake,VA,Virginia,52,https://printservicesatlas.com/virginia/chesapeake/,https://printservicesatlas.com/stats/
+208,Fort Collins,CO,Colorado,52,https://printservicesatlas.com/colorado/fort-collins/,https://printservicesatlas.com/stats/
+209,Green Bay,WI,Wisconsin,52,https://printservicesatlas.com/wisconsin/green-bay/,https://printservicesatlas.com/stats/
+210,Kansas City,KS,Kansas,52,https://printservicesatlas.com/kansas/kansas-city/,https://printservicesatlas.com/stats/
+211,Kent,WA,Washington,52,https://printservicesatlas.com/washington/kent/,https://printservicesatlas.com/stats/
+212,Ocala,FL,Florida,52,https://printservicesatlas.com/florida/ocala/,https://printservicesatlas.com/stats/
+213,Overland Park,KS,Kansas,52,https://printservicesatlas.com/kansas/overland-park/,https://printservicesatlas.com/stats/
+214,Decatur,IL,Illinois,51,https://printservicesatlas.com/illinois/decatur/,https://printservicesatlas.com/stats/
+215,Elizabeth,NJ,New Jersey,51,https://printservicesatlas.com/new-jersey/elizabeth/,https://printservicesatlas.com/stats/
+216,Flushing,NY,New York,51,https://printservicesatlas.com/new-york/flushing/,https://printservicesatlas.com/stats/
+217,Garland,TX,Texas,51,https://printservicesatlas.com/texas/garland/,https://printservicesatlas.com/stats/
+218,Norcross,GA,Georgia,51,https://printservicesatlas.com/georgia/norcross/,https://printservicesatlas.com/stats/
+219,Sioux Falls,SD,South Dakota,51,https://printservicesatlas.com/south-dakota/sioux-falls/,https://printservicesatlas.com/stats/
+220,Myrtle Beach,SC,South Carolina,50,https://printservicesatlas.com/south-carolina/myrtle-beach/,https://printservicesatlas.com/stats/
+221,Santa Clarita,CA,California,50,https://printservicesatlas.com/california/santa-clarita/,https://printservicesatlas.com/stats/
+222,Amarillo,TX,Texas,49,https://printservicesatlas.com/texas/amarillo/,https://printservicesatlas.com/stats/
+223,Arlington,VA,Virginia,49,https://printservicesatlas.com/virginia/arlington/,https://printservicesatlas.com/stats/
+224,Denton,TX,Texas,49,https://printservicesatlas.com/texas/denton/,https://printservicesatlas.com/stats/
+225,Melbourne,FL,Florida,49,https://printservicesatlas.com/florida/melbourne/,https://printservicesatlas.com/stats/
+226,Rockford,IL,Illinois,49,https://printservicesatlas.com/illinois/rockford/,https://printservicesatlas.com/stats/
+227,Rockville,MD,Maryland,49,https://printservicesatlas.com/maryland/rockville/,https://printservicesatlas.com/stats/
+228,Santa Monica,CA,California,49,https://printservicesatlas.com/california/santa-monica/,https://printservicesatlas.com/stats/
+229,Augusta,GA,Georgia,48,https://printservicesatlas.com/georgia/augusta/,https://printservicesatlas.com/stats/
+230,Brownsville,TX,Texas,48,https://printservicesatlas.com/texas/brownsville/,https://printservicesatlas.com/stats/
+231,El Cajon,CA,California,48,https://printservicesatlas.com/california/el-cajon/,https://printservicesatlas.com/stats/
+232,Elk Grove Village,IL,Illinois,48,https://printservicesatlas.com/illinois/elk-grove-village/,https://printservicesatlas.com/stats/
+233,Gainesville,FL,Florida,48,https://printservicesatlas.com/florida/gainesville/,https://printservicesatlas.com/stats/
+234,Garden Grove,CA,California,48,https://printservicesatlas.com/california/garden-grove/,https://printservicesatlas.com/stats/
+235,Harrisburg,PA,Pennsylvania,48,https://printservicesatlas.com/pennsylvania/harrisburg/,https://printservicesatlas.com/stats/
+236,Reading,PA,Pennsylvania,48,https://printservicesatlas.com/pennsylvania/reading/,https://printservicesatlas.com/stats/
+237,Beaumont,TX,Texas,47,https://printservicesatlas.com/texas/beaumont/,https://printservicesatlas.com/stats/
+238,Conroe,TX,Texas,47,https://printservicesatlas.com/texas/conroe/,https://printservicesatlas.com/stats/
+239,Fayetteville,NC,North Carolina,47,https://printservicesatlas.com/north-carolina/fayetteville/,https://printservicesatlas.com/stats/
+240,Humble,TX,Texas,47,https://printservicesatlas.com/texas/humble/,https://printservicesatlas.com/stats/
+241,Lakewood,CO,Colorado,47,https://printservicesatlas.com/colorado/lakewood/,https://printservicesatlas.com/stats/
+242,Naperville,IL,Illinois,47,https://printservicesatlas.com/illinois/naperville/,https://printservicesatlas.com/stats/
+243,Silver Spring,MD,Maryland,47,https://printservicesatlas.com/maryland/silver-spring/,https://printservicesatlas.com/stats/
+244,Broken Arrow,OK,Oklahoma,46,https://printservicesatlas.com/oklahoma/broken-arrow/,https://printservicesatlas.com/stats/
+245,Chandler,AZ,Arizona,46,https://printservicesatlas.com/arizona/chandler/,https://printservicesatlas.com/stats/
+246,Frederick,MD,Maryland,46,https://printservicesatlas.com/maryland/frederick/,https://printservicesatlas.com/stats/
+247,Largo,FL,Florida,46,https://printservicesatlas.com/florida/largo/,https://printservicesatlas.com/stats/
+248,Macon,GA,Georgia,46,https://printservicesatlas.com/georgia/macon/,https://printservicesatlas.com/stats/
+249,Tyler,TX,Texas,46,https://printservicesatlas.com/texas/tyler/,https://printservicesatlas.com/stats/
+250,Van Nuys,CA,California,46,https://printservicesatlas.com/california/van-nuys/,https://printservicesatlas.com/stats/

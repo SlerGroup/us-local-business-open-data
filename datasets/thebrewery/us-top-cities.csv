@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Portland,OR,Oregon,170,https://thebreweryatlas.com/oregon/portland/,https://thebreweryatlas.com/stats/
+2,San Diego,CA,California,168,https://thebreweryatlas.com/california/san-diego/,https://thebreweryatlas.com/stats/
+3,Denver,CO,Colorado,149,https://thebreweryatlas.com/colorado/denver/,https://thebreweryatlas.com/stats/
+4,Chicago,IL,Illinois,129,https://thebreweryatlas.com/illinois/chicago/,https://thebreweryatlas.com/stats/
+5,Seattle,WA,Washington,127,https://thebreweryatlas.com/washington/seattle/,https://thebreweryatlas.com/stats/
+6,Philadelphia,PA,Pennsylvania,108,https://thebreweryatlas.com/pennsylvania/philadelphia/,https://thebreweryatlas.com/stats/
+7,New York,NY,New York,93,https://thebreweryatlas.com/new-york/new-york/,https://thebreweryatlas.com/stats/
+8,Austin,TX,Texas,92,https://thebreweryatlas.com/texas/austin/,https://thebreweryatlas.com/stats/
+9,Milwaukee,WI,Wisconsin,83,https://thebreweryatlas.com/wisconsin/milwaukee/,https://thebreweryatlas.com/stats/
+10,Columbus,OH,Ohio,79,https://thebreweryatlas.com/ohio/columbus/,https://thebreweryatlas.com/stats/
+11,Albuquerque,NM,New Mexico,78,https://thebreweryatlas.com/new-mexico/albuquerque/,https://thebreweryatlas.com/stats/
+12,Charlotte,NC,North Carolina,72,https://thebreweryatlas.com/north-carolina/charlotte/,https://thebreweryatlas.com/stats/
+13,Houston,TX,Texas,69,https://thebreweryatlas.com/texas/houston/,https://thebreweryatlas.com/stats/
+14,Nashville,TN,Tennessee,69,https://thebreweryatlas.com/tennessee/nashville/,https://thebreweryatlas.com/stats/
+15,Pittsburgh,PA,Pennsylvania,68,https://thebreweryatlas.com/pennsylvania/pittsburgh/,https://thebreweryatlas.com/stats/
+16,San Francisco,CA,California,66,https://thebreweryatlas.com/california/san-francisco/,https://thebreweryatlas.com/stats/
+17,Los Angeles,CA,California,63,https://thebreweryatlas.com/california/los-angeles/,https://thebreweryatlas.com/stats/
+18,Cincinnati,OH,Ohio,60,https://thebreweryatlas.com/ohio/cincinnati/,https://thebreweryatlas.com/stats/
+19,Colorado Springs,CO,Colorado,60,https://thebreweryatlas.com/colorado/colorado-springs/,https://thebreweryatlas.com/stats/
+20,Phoenix,AZ,Arizona,60,https://thebreweryatlas.com/arizona/phoenix/,https://thebreweryatlas.com/stats/
+21,Tampa,FL,Florida,60,https://thebreweryatlas.com/florida/tampa/,https://thebreweryatlas.com/stats/
+22,Brooklyn,NY,New York,58,https://thebreweryatlas.com/new-york/brooklyn/,https://thebreweryatlas.com/stats/
+23,Indianapolis,IN,Indiana,58,https://thebreweryatlas.com/indiana/indianapolis/,https://thebreweryatlas.com/stats/
+24,Raleigh,NC,North Carolina,57,https://thebreweryatlas.com/north-carolina/raleigh/,https://thebreweryatlas.com/stats/
+25,San Antonio,TX,Texas,56,https://thebreweryatlas.com/texas/san-antonio/,https://thebreweryatlas.com/stats/
+26,Sacramento,CA,California,55,https://thebreweryatlas.com/california/sacramento/,https://thebreweryatlas.com/stats/
+27,Asheville,NC,North Carolina,54,https://thebreweryatlas.com/north-carolina/asheville/,https://thebreweryatlas.com/stats/
+28,Atlanta,GA,Georgia,54,https://thebreweryatlas.com/georgia/atlanta/,https://thebreweryatlas.com/stats/
+29,Minneapolis,MN,Minnesota,53,https://thebreweryatlas.com/minnesota/minneapolis/,https://thebreweryatlas.com/stats/
+30,Orlando,FL,Florida,52,https://thebreweryatlas.com/florida/orlando/,https://thebreweryatlas.com/stats/
+31,Dallas,TX,Texas,49,https://thebreweryatlas.com/texas/dallas/,https://thebreweryatlas.com/stats/
+32,Fort Collins,CO,Colorado,49,https://thebreweryatlas.com/colorado/fort-collins/,https://thebreweryatlas.com/stats/
+33,Las Vegas,NV,Nevada,49,https://thebreweryatlas.com/nevada/las-vegas/,https://thebreweryatlas.com/stats/
+34,Louisville,KY,Kentucky,48,https://thebreweryatlas.com/kentucky/louisville/,https://thebreweryatlas.com/stats/
+35,Knoxville,TN,Tennessee,47,https://thebreweryatlas.com/tennessee/knoxville/,https://thebreweryatlas.com/stats/
+36,Boston,MA,Massachusetts,45,https://thebreweryatlas.com/massachusetts/boston/,https://thebreweryatlas.com/stats/
+37,Buffalo,NY,New York,43,https://thebreweryatlas.com/new-york/buffalo/,https://thebreweryatlas.com/stats/
+38,Bend,OR,Oregon,42,https://thebreweryatlas.com/oregon/bend/,https://thebreweryatlas.com/stats/
+39,Omaha,NE,Nebraska,42,https://thebreweryatlas.com/nebraska/omaha/,https://thebreweryatlas.com/stats/
+40,Spokane,WA,Washington,42,https://thebreweryatlas.com/washington/spokane/,https://thebreweryatlas.com/stats/
+41,Miami,FL,Florida,41,https://thebreweryatlas.com/florida/miami/,https://thebreweryatlas.com/stats/
+42,Tucson,AZ,Arizona,41,https://thebreweryatlas.com/arizona/tucson/,https://thebreweryatlas.com/stats/
+43,Eugene,OR,Oregon,40,https://thebreweryatlas.com/oregon/eugene/,https://thebreweryatlas.com/stats/
+44,Richmond,VA,Virginia,40,https://thebreweryatlas.com/virginia/richmond/,https://thebreweryatlas.com/stats/
+45,Cleveland,OH,Ohio,38,https://thebreweryatlas.com/ohio/cleveland/,https://thebreweryatlas.com/stats/
+46,Jacksonville,FL,Florida,38,https://thebreweryatlas.com/florida/jacksonville/,https://thebreweryatlas.com/stats/
+47,Baltimore,MD,Maryland,37,https://thebreweryatlas.com/maryland/baltimore/,https://thebreweryatlas.com/stats/
+48,Portland,ME,Maine,37,https://thebreweryatlas.com/maine/portland/,https://thebreweryatlas.com/stats/
+49,Rochester,NY,New York,37,https://thebreweryatlas.com/new-york/rochester/,https://thebreweryatlas.com/stats/
+50,Vista,CA,California,37,https://thebreweryatlas.com/california/vista/,https://thebreweryatlas.com/stats/
+51,St Louis,MO,Missouri,36,https://thebreweryatlas.com/missouri/st-louis/,https://thebreweryatlas.com/stats/
+52,Anaheim,CA,California,35,https://thebreweryatlas.com/california/anaheim/,https://thebreweryatlas.com/stats/
+53,Oakland,CA,California,35,https://thebreweryatlas.com/california/oakland/,https://thebreweryatlas.com/stats/
+54,Kansas City,MO,Missouri,33,https://thebreweryatlas.com/missouri/kansas-city/,https://thebreweryatlas.com/stats/
+55,Boise,ID,Idaho,32,https://thebreweryatlas.com/idaho/boise/,https://thebreweryatlas.com/stats/
+56,Boulder,CO,Colorado,32,https://thebreweryatlas.com/colorado/boulder/,https://thebreweryatlas.com/stats/
+57,Grand Rapids,MI,Michigan,31,https://thebreweryatlas.com/michigan/grand-rapids/,https://thebreweryatlas.com/stats/
+58,Memphis,TN,Tennessee,31,https://thebreweryatlas.com/tennessee/memphis/,https://thebreweryatlas.com/stats/
+59,Oklahoma City,OK,Oklahoma,31,https://thebreweryatlas.com/oklahoma/oklahoma-city/,https://thebreweryatlas.com/stats/
+60,Washington,DC,District of Columbia,31,https://thebreweryatlas.com/district-of-columbia/washington/,https://thebreweryatlas.com/stats/
+61,Wilmington,NC,North Carolina,31,https://thebreweryatlas.com/north-carolina/wilmington/,https://thebreweryatlas.com/stats/
+62,Anchorage,AK,Alaska,29,https://thebreweryatlas.com/alaska/anchorage/,https://thebreweryatlas.com/stats/
+63,Greenville,SC,South Carolina,29,https://thebreweryatlas.com/south-carolina/greenville/,https://thebreweryatlas.com/stats/
+64,Honolulu,HI,Hawaii,29,https://thebreweryatlas.com/hawaii/honolulu/,https://thebreweryatlas.com/stats/
+65,Madison,WI,Wisconsin,29,https://thebreweryatlas.com/wisconsin/madison/,https://thebreweryatlas.com/stats/
+66,New Orleans,LA,Louisiana,29,https://thebreweryatlas.com/louisiana/new-orleans/,https://thebreweryatlas.com/stats/
+67,Tacoma,WA,Washington,29,https://thebreweryatlas.com/washington/tacoma/,https://thebreweryatlas.com/stats/
+68,Reno,NV,Nevada,28,https://thebreweryatlas.com/nevada/reno/,https://thebreweryatlas.com/stats/
+69,St Paul,MN,Minnesota,28,https://thebreweryatlas.com/minnesota/st-paul/,https://thebreweryatlas.com/stats/
+70,Salt Lake City,UT,Utah,27,https://thebreweryatlas.com/utah/salt-lake-city/,https://thebreweryatlas.com/stats/
+71,Detroit,MI,Michigan,26,https://thebreweryatlas.com/michigan/detroit/,https://thebreweryatlas.com/stats/
+72,Durham,NC,North Carolina,26,https://thebreweryatlas.com/north-carolina/durham/,https://thebreweryatlas.com/stats/
+73,Fort Worth,TX,Texas,26,https://thebreweryatlas.com/texas/fort-worth/,https://thebreweryatlas.com/stats/
+74,Vancouver,WA,Washington,26,https://thebreweryatlas.com/washington/vancouver/,https://thebreweryatlas.com/stats/
+75,Chattanooga,TN,Tennessee,25,https://thebreweryatlas.com/tennessee/chattanooga/,https://thebreweryatlas.com/stats/
+76,Traverse City,MI,Michigan,25,https://thebreweryatlas.com/michigan/traverse-city/,https://thebreweryatlas.com/stats/
+77,Charleston,SC,South Carolina,24,https://thebreweryatlas.com/south-carolina/charleston/,https://thebreweryatlas.com/stats/
+78,El Paso,TX,Texas,24,https://thebreweryatlas.com/texas/el-paso/,https://thebreweryatlas.com/stats/
+79,Golden,CO,Colorado,24,https://thebreweryatlas.com/colorado/golden/,https://thebreweryatlas.com/stats/
+80,Littleton,CO,Colorado,24,https://thebreweryatlas.com/colorado/littleton/,https://thebreweryatlas.com/stats/
+81,Wichita,KS,Kansas,24,https://thebreweryatlas.com/kansas/wichita/,https://thebreweryatlas.com/stats/
+82,Bellingham,WA,Washington,23,https://thebreweryatlas.com/washington/bellingham/,https://thebreweryatlas.com/stats/
+83,Long Beach,CA,California,23,https://thebreweryatlas.com/california/long-beach/,https://thebreweryatlas.com/stats/
+84,Longmont,CO,Colorado,23,https://thebreweryatlas.com/colorado/longmont/,https://thebreweryatlas.com/stats/
+85,Sarasota,FL,Florida,23,https://thebreweryatlas.com/florida/sarasota/,https://thebreweryatlas.com/stats/
+86,St Petersburg,FL,Florida,23,https://thebreweryatlas.com/florida/st-petersburg/,https://thebreweryatlas.com/stats/
+87,Bozeman,MT,Montana,22,https://thebreweryatlas.com/montana/bozeman/,https://thebreweryatlas.com/stats/
+88,Greensboro,NC,North Carolina,22,https://thebreweryatlas.com/north-carolina/greensboro/,https://thebreweryatlas.com/stats/
+89,Lexington,KY,Kentucky,22,https://thebreweryatlas.com/kentucky/lexington/,https://thebreweryatlas.com/stats/
+90,Lincoln,NE,Nebraska,22,https://thebreweryatlas.com/nebraska/lincoln/,https://thebreweryatlas.com/stats/
+91,Santa Barbara,CA,California,22,https://thebreweryatlas.com/california/santa-barbara/,https://thebreweryatlas.com/stats/
+92,Santa Rosa,CA,California,22,https://thebreweryatlas.com/california/santa-rosa/,https://thebreweryatlas.com/stats/
+93,Syracuse,NY,New York,22,https://thebreweryatlas.com/new-york/syracuse/,https://thebreweryatlas.com/stats/
+94,Tulsa,OK,Oklahoma,22,https://thebreweryatlas.com/oklahoma/tulsa/,https://thebreweryatlas.com/stats/
+95,Scottsdale,AZ,Arizona,21,https://thebreweryatlas.com/arizona/scottsdale/,https://thebreweryatlas.com/stats/
+96,Oceanside,CA,California,20,https://thebreweryatlas.com/california/oceanside/,https://thebreweryatlas.com/stats/
+97,Santa Fe,NM,New Mexico,20,https://thebreweryatlas.com/new-mexico/santa-fe/,https://thebreweryatlas.com/stats/
+98,Charlottesville,VA,Virginia,19,https://thebreweryatlas.com/virginia/charlottesville/,https://thebreweryatlas.com/stats/
+99,Loveland,CO,Colorado,19,https://thebreweryatlas.com/colorado/loveland/,https://thebreweryatlas.com/stats/
+100,Pensacola,FL,Florida,19,https://thebreweryatlas.com/florida/pensacola/,https://thebreweryatlas.com/stats/
+101,Riverside,CA,California,19,https://thebreweryatlas.com/california/riverside/,https://thebreweryatlas.com/stats/
+102,San Jose,CA,California,19,https://thebreweryatlas.com/california/san-jose/,https://thebreweryatlas.com/stats/
+103,Tallahassee,FL,Florida,19,https://thebreweryatlas.com/florida/tallahassee/,https://thebreweryatlas.com/stats/
+104,Birmingham,AL,Alabama,18,https://thebreweryatlas.com/alabama/birmingham/,https://thebreweryatlas.com/stats/
+105,Fort Myers,FL,Florida,18,https://thebreweryatlas.com/florida/fort-myers/,https://thebreweryatlas.com/stats/
+106,Kalamazoo,MI,Michigan,18,https://thebreweryatlas.com/michigan/kalamazoo/,https://thebreweryatlas.com/stats/
+107,North Charleston,SC,South Carolina,18,https://thebreweryatlas.com/south-carolina/north-charleston/,https://thebreweryatlas.com/stats/
+108,Tempe,AZ,Arizona,18,https://thebreweryatlas.com/arizona/tempe/,https://thebreweryatlas.com/stats/
+109,Torrance,CA,California,18,https://thebreweryatlas.com/california/torrance/,https://thebreweryatlas.com/stats/
+110,Akron,OH,Ohio,17,https://thebreweryatlas.com/ohio/akron/,https://thebreweryatlas.com/stats/
+111,Billings,MT,Montana,17,https://thebreweryatlas.com/montana/billings/,https://thebreweryatlas.com/stats/
+112,Bloomington,IN,Indiana,17,https://thebreweryatlas.com/indiana/bloomington/,https://thebreweryatlas.com/stats/
+113,Fayetteville,AR,Arkansas,17,https://thebreweryatlas.com/arkansas/fayetteville/,https://thebreweryatlas.com/stats/
+114,Flagstaff,AZ,Arizona,17,https://thebreweryatlas.com/arizona/flagstaff/,https://thebreweryatlas.com/stats/
+115,Fort Lauderdale,FL,Florida,17,https://thebreweryatlas.com/florida/fort-lauderdale/,https://thebreweryatlas.com/stats/
+116,Frederick,MD,Maryland,17,https://thebreweryatlas.com/maryland/frederick/,https://thebreweryatlas.com/stats/
+117,Fredericksburg,VA,Virginia,17,https://thebreweryatlas.com/virginia/fredericksburg/,https://thebreweryatlas.com/stats/
+118,Providence,RI,Rhode Island,17,https://thebreweryatlas.com/rhode-island/providence/,https://thebreweryatlas.com/stats/
+119,Virginia Beach,VA,Virginia,17,https://thebreweryatlas.com/virginia/virginia-beach/,https://thebreweryatlas.com/stats/
+120,Berkeley,CA,California,16,https://thebreweryatlas.com/california/berkeley/,https://thebreweryatlas.com/stats/
+121,Fort Wayne,IN,Indiana,16,https://thebreweryatlas.com/indiana/fort-wayne/,https://thebreweryatlas.com/stats/
+122,Fresno,CA,California,16,https://thebreweryatlas.com/california/fresno/,https://thebreweryatlas.com/stats/
+123,Gilbert,AZ,Arizona,16,https://thebreweryatlas.com/arizona/gilbert/,https://thebreweryatlas.com/stats/
+124,Huntsville,AL,Alabama,16,https://thebreweryatlas.com/alabama/huntsville/,https://thebreweryatlas.com/stats/
+125,Lancaster,PA,Pennsylvania,16,https://thebreweryatlas.com/pennsylvania/lancaster/,https://thebreweryatlas.com/stats/
+126,Mesa,AZ,Arizona,16,https://thebreweryatlas.com/arizona/mesa/,https://thebreweryatlas.com/stats/
+127,Salem,OR,Oregon,16,https://thebreweryatlas.com/oregon/salem/,https://thebreweryatlas.com/stats/
+128,Toledo,OH,Ohio,16,https://thebreweryatlas.com/ohio/toledo/,https://thebreweryatlas.com/stats/
+129,Ventura,CA,California,16,https://thebreweryatlas.com/california/ventura/,https://thebreweryatlas.com/stats/
+130,York,PA,Pennsylvania,16,https://thebreweryatlas.com/pennsylvania/york/,https://thebreweryatlas.com/stats/
+131,Ann Arbor,MI,Michigan,15,https://thebreweryatlas.com/michigan/ann-arbor/,https://thebreweryatlas.com/stats/
+132,Aurora,CO,Colorado,15,https://thebreweryatlas.com/colorado/aurora/,https://thebreweryatlas.com/stats/
+133,Bakersfield,CA,California,15,https://thebreweryatlas.com/california/bakersfield/,https://thebreweryatlas.com/stats/
+134,Beaverton,OR,Oregon,15,https://thebreweryatlas.com/oregon/beaverton/,https://thebreweryatlas.com/stats/
+135,Bradenton,FL,Florida,15,https://thebreweryatlas.com/florida/bradenton/,https://thebreweryatlas.com/stats/
+136,Cary,NC,North Carolina,15,https://thebreweryatlas.com/north-carolina/cary/,https://thebreweryatlas.com/stats/
+137,Columbia,SC,South Carolina,15,https://thebreweryatlas.com/south-carolina/columbia/,https://thebreweryatlas.com/stats/
+138,Dayton,OH,Ohio,15,https://thebreweryatlas.com/ohio/dayton/,https://thebreweryatlas.com/stats/
+139,Harrisburg,PA,Pennsylvania,15,https://thebreweryatlas.com/pennsylvania/harrisburg/,https://thebreweryatlas.com/stats/
+140,Missoula,MT,Montana,15,https://thebreweryatlas.com/montana/missoula/,https://thebreweryatlas.com/stats/
+141,Paso Robles,CA,California,15,https://thebreweryatlas.com/california/paso-robles/,https://thebreweryatlas.com/stats/
+142,San Marcos,CA,California,15,https://thebreweryatlas.com/california/san-marcos/,https://thebreweryatlas.com/stats/
+143,Santa Cruz,CA,California,15,https://thebreweryatlas.com/california/santa-cruz/,https://thebreweryatlas.com/stats/
+144,Savannah,GA,Georgia,15,https://thebreweryatlas.com/georgia/savannah/,https://thebreweryatlas.com/stats/
+145,Snohomish,WA,Washington,15,https://thebreweryatlas.com/washington/snohomish/,https://thebreweryatlas.com/stats/
+146,Winston-Salem,NC,North Carolina,15,https://thebreweryatlas.com/north-carolina/winston-salem/,https://thebreweryatlas.com/stats/
+147,Chula Vista,CA,California,14,https://thebreweryatlas.com/california/chula-vista/,https://thebreweryatlas.com/stats/
+148,Des Moines,IA,Iowa,14,https://thebreweryatlas.com/iowa/des-moines/,https://thebreweryatlas.com/stats/
+149,Dunedin,FL,Florida,14,https://thebreweryatlas.com/florida/dunedin/,https://thebreweryatlas.com/stats/
+150,Garden City,ID,Idaho,14,https://thebreweryatlas.com/idaho/garden-city/,https://thebreweryatlas.com/stats/
+151,Lakewood,CO,Colorado,14,https://thebreweryatlas.com/colorado/lakewood/,https://thebreweryatlas.com/stats/
+152,Livermore,CA,California,14,https://thebreweryatlas.com/california/livermore/,https://thebreweryatlas.com/stats/
+153,Mooresville,NC,North Carolina,14,https://thebreweryatlas.com/north-carolina/mooresville/,https://thebreweryatlas.com/stats/
+154,San Luis Obispo,CA,California,14,https://thebreweryatlas.com/california/san-luis-obispo/,https://thebreweryatlas.com/stats/
+155,Sioux Falls,SD,South Dakota,14,https://thebreweryatlas.com/south-dakota/sioux-falls/,https://thebreweryatlas.com/stats/
+156,Albany,NY,New York,13,https://thebreweryatlas.com/new-york/albany/,https://thebreweryatlas.com/stats/
+157,Bremerton,WA,Washington,13,https://thebreweryatlas.com/washington/bremerton/,https://thebreweryatlas.com/stats/
+158,Canton,OH,Ohio,13,https://thebreweryatlas.com/ohio/canton/,https://thebreweryatlas.com/stats/
+159,Cedar Rapids,IA,Iowa,13,https://thebreweryatlas.com/iowa/cedar-rapids/,https://thebreweryatlas.com/stats/
+160,Corpus Christi,TX,Texas,13,https://thebreweryatlas.com/texas/corpus-christi/,https://thebreweryatlas.com/stats/
+161,Erie,PA,Pennsylvania,13,https://thebreweryatlas.com/pennsylvania/erie/,https://thebreweryatlas.com/stats/
+162,Everett,WA,Washington,13,https://thebreweryatlas.com/washington/everett/,https://thebreweryatlas.com/stats/
+163,Huntington Beach,CA,California,13,https://thebreweryatlas.com/california/huntington-beach/,https://thebreweryatlas.com/stats/
+164,Lubbock,TX,Texas,13,https://thebreweryatlas.com/texas/lubbock/,https://thebreweryatlas.com/stats/
+165,Phoenixville,PA,Pennsylvania,13,https://thebreweryatlas.com/pennsylvania/phoenixville/,https://thebreweryatlas.com/stats/
+166,Roanoke,VA,Virginia,13,https://thebreweryatlas.com/virginia/roanoke/,https://thebreweryatlas.com/stats/
+167,Springfield,MO,Missouri,13,https://thebreweryatlas.com/missouri/springfield/,https://thebreweryatlas.com/stats/
+168,Temecula,CA,California,13,https://thebreweryatlas.com/california/temecula/,https://thebreweryatlas.com/stats/
+169,Arlington,VA,Virginia,12,https://thebreweryatlas.com/virginia/arlington/,https://thebreweryatlas.com/stats/
+170,Arvada,CO,Colorado,12,https://thebreweryatlas.com/colorado/arvada/,https://thebreweryatlas.com/stats/
+171,Carlsbad,CA,California,12,https://thebreweryatlas.com/california/carlsbad/,https://thebreweryatlas.com/stats/
+172,Clovis,CA,California,12,https://thebreweryatlas.com/california/clovis/,https://thebreweryatlas.com/stats/
+173,Escondido,CA,California,12,https://thebreweryatlas.com/california/escondido/,https://thebreweryatlas.com/stats/
+174,Fuquay-Varina,NC,North Carolina,12,https://thebreweryatlas.com/north-carolina/fuquay-varina/,https://thebreweryatlas.com/stats/
+175,Gainesville,FL,Florida,12,https://thebreweryatlas.com/florida/gainesville/,https://thebreweryatlas.com/stats/
+176,Green Bay,WI,Wisconsin,12,https://thebreweryatlas.com/wisconsin/green-bay/,https://thebreweryatlas.com/stats/
+177,Little Rock,AR,Arkansas,12,https://thebreweryatlas.com/arkansas/little-rock/,https://thebreweryatlas.com/stats/
+178,Myrtle Beach,SC,South Carolina,12,https://thebreweryatlas.com/south-carolina/myrtle-beach/,https://thebreweryatlas.com/stats/
+179,New Port Richey,FL,Florida,12,https://thebreweryatlas.com/florida/new-port-richey/,https://thebreweryatlas.com/stats/
+180,Norfolk,VA,Virginia,12,https://thebreweryatlas.com/virginia/norfolk/,https://thebreweryatlas.com/stats/
+181,Olympia,WA,Washington,12,https://thebreweryatlas.com/washington/olympia/,https://thebreweryatlas.com/stats/
+182,Ontario,CA,California,12,https://thebreweryatlas.com/california/ontario/,https://thebreweryatlas.com/stats/
+183,Rapid City,SD,South Dakota,12,https://thebreweryatlas.com/south-dakota/rapid-city/,https://thebreweryatlas.com/stats/
+184,Saint Louis,MO,Missouri,12,https://thebreweryatlas.com/missouri/saint-louis/,https://thebreweryatlas.com/stats/
+185,Saint Paul,MN,Minnesota,12,https://thebreweryatlas.com/minnesota/saint-paul/,https://thebreweryatlas.com/stats/
+186,Visalia,CA,California,12,https://thebreweryatlas.com/california/visalia/,https://thebreweryatlas.com/stats/
+187,Woodinville,WA,Washington,12,https://thebreweryatlas.com/washington/woodinville/,https://thebreweryatlas.com/stats/
+188,Yakima,WA,Washington,12,https://thebreweryatlas.com/washington/yakima/,https://thebreweryatlas.com/stats/
+189,Alexandria,VA,Virginia,11,https://thebreweryatlas.com/virginia/alexandria/,https://thebreweryatlas.com/stats/
+190,Astoria,OR,Oregon,11,https://thebreweryatlas.com/oregon/astoria/,https://thebreweryatlas.com/stats/
+191,Casper,WY,Wyoming,11,https://thebreweryatlas.com/wyoming/casper/,https://thebreweryatlas.com/stats/
+192,Chandler,AZ,Arizona,11,https://thebreweryatlas.com/arizona/chandler/,https://thebreweryatlas.com/stats/
+193,Chico,CA,California,11,https://thebreweryatlas.com/california/chico/,https://thebreweryatlas.com/stats/
+194,Clarksville,TN,Tennessee,11,https://thebreweryatlas.com/tennessee/clarksville/,https://thebreweryatlas.com/stats/
+195,Duluth,MN,Minnesota,11,https://thebreweryatlas.com/minnesota/duluth/,https://thebreweryatlas.com/stats/
+196,Easton,PA,Pennsylvania,11,https://thebreweryatlas.com/pennsylvania/easton/,https://thebreweryatlas.com/stats/
+197,Hendersonville,NC,North Carolina,11,https://thebreweryatlas.com/north-carolina/hendersonville/,https://thebreweryatlas.com/stats/
+198,Lansing,MI,Michigan,11,https://thebreweryatlas.com/michigan/lansing/,https://thebreweryatlas.com/stats/
+199,Leesburg,VA,Virginia,11,https://thebreweryatlas.com/virginia/leesburg/,https://thebreweryatlas.com/stats/
+200,Manchester,NH,New Hampshire,11,https://thebreweryatlas.com/new-hampshire/manchester/,https://thebreweryatlas.com/stats/
+201,McMinnville,OR,Oregon,11,https://thebreweryatlas.com/oregon/mcminnville/,https://thebreweryatlas.com/stats/
+202,Mechanicsburg,PA,Pennsylvania,11,https://thebreweryatlas.com/pennsylvania/mechanicsburg/,https://thebreweryatlas.com/stats/
+203,New Braunfels,TX,Texas,11,https://thebreweryatlas.com/texas/new-braunfels/,https://thebreweryatlas.com/stats/
+204,Pompano Beach,FL,Florida,11,https://thebreweryatlas.com/florida/pompano-beach/,https://thebreweryatlas.com/stats/
+205,Puyallup,WA,Washington,11,https://thebreweryatlas.com/washington/puyallup/,https://thebreweryatlas.com/stats/
+206,Rancho Cucamonga,CA,California,11,https://thebreweryatlas.com/california/rancho-cucamonga/,https://thebreweryatlas.com/stats/
+207,Reading,PA,Pennsylvania,11,https://thebreweryatlas.com/pennsylvania/reading/,https://thebreweryatlas.com/stats/
+208,Redding,CA,California,11,https://thebreweryatlas.com/california/redding/,https://thebreweryatlas.com/stats/
+209,Redlands,CA,California,11,https://thebreweryatlas.com/california/redlands/,https://thebreweryatlas.com/stats/
+210,Riverhead,NY,New York,11,https://thebreweryatlas.com/new-york/riverhead/,https://thebreweryatlas.com/stats/
+211,Rogers,AR,Arkansas,11,https://thebreweryatlas.com/arkansas/rogers/,https://thebreweryatlas.com/stats/
+212,Spokane Valley,WA,Washington,11,https://thebreweryatlas.com/washington/spokane-valley/,https://thebreweryatlas.com/stats/
+213,Vero Beach,FL,Florida,11,https://thebreweryatlas.com/florida/vero-beach/,https://thebreweryatlas.com/stats/
+214,Williamsburg,VA,Virginia,11,https://thebreweryatlas.com/virginia/williamsburg/,https://thebreweryatlas.com/stats/
+215,Allentown,PA,Pennsylvania,10,https://thebreweryatlas.com/pennsylvania/allentown/,https://thebreweryatlas.com/stats/
+216,Appleton,WI,Wisconsin,10,https://thebreweryatlas.com/wisconsin/appleton/,https://thebreweryatlas.com/stats/
+217,Athens,GA,Georgia,10,https://thebreweryatlas.com/georgia/athens/,https://thebreweryatlas.com/stats/
+218,Bethlehem,PA,Pennsylvania,10,https://thebreweryatlas.com/pennsylvania/bethlehem/,https://thebreweryatlas.com/stats/
+219,Boone,NC,North Carolina,10,https://thebreweryatlas.com/north-carolina/boone/,https://thebreweryatlas.com/stats/
+220,Burlington,VT,Vermont,10,https://thebreweryatlas.com/vermont/burlington/,https://thebreweryatlas.com/stats/
+221,Centennial,CO,Colorado,10,https://thebreweryatlas.com/colorado/centennial/,https://thebreweryatlas.com/stats/
+222,Coeur D'Alene,ID,Idaho,10,https://thebreweryatlas.com/idaho/coeur-d-alene/,https://thebreweryatlas.com/stats/
+223,Corvallis,OR,Oregon,10,https://thebreweryatlas.com/oregon/corvallis/,https://thebreweryatlas.com/stats/
+224,Davis,CA,California,10,https://thebreweryatlas.com/california/davis/,https://thebreweryatlas.com/stats/
+225,Eureka,CA,California,10,https://thebreweryatlas.com/california/eureka/,https://thebreweryatlas.com/stats/
+226,Geneva,NY,New York,10,https://thebreweryatlas.com/new-york/geneva/,https://thebreweryatlas.com/stats/
+227,Grand Junction,CO,Colorado,10,https://thebreweryatlas.com/colorado/grand-junction/,https://thebreweryatlas.com/stats/
+228,Greeley,CO,Colorado,10,https://thebreweryatlas.com/colorado/greeley/,https://thebreweryatlas.com/stats/
+229,Holland,MI,Michigan,10,https://thebreweryatlas.com/michigan/holland/,https://thebreweryatlas.com/stats/
+230,Hood River,OR,Oregon,10,https://thebreweryatlas.com/oregon/hood-river/,https://thebreweryatlas.com/stats/
+231,Lititz,PA,Pennsylvania,10,https://thebreweryatlas.com/pennsylvania/lititz/,https://thebreweryatlas.com/stats/
+232,Maryville,TN,Tennessee,10,https://thebreweryatlas.com/tennessee/maryville/,https://thebreweryatlas.com/stats/
+233,Medford,OR,Oregon,10,https://thebreweryatlas.com/oregon/medford/,https://thebreweryatlas.com/stats/
+234,Mobile,AL,Alabama,10,https://thebreweryatlas.com/alabama/mobile/,https://thebreweryatlas.com/stats/
+235,Muskegon,MI,Michigan,10,https://thebreweryatlas.com/michigan/muskegon/,https://thebreweryatlas.com/stats/
+236,Norman,OK,Oklahoma,10,https://thebreweryatlas.com/oklahoma/norman/,https://thebreweryatlas.com/stats/
+237,Plymouth,MA,Massachusetts,10,https://thebreweryatlas.com/massachusetts/plymouth/,https://thebreweryatlas.com/stats/
+238,Redmond,OR,Oregon,10,https://thebreweryatlas.com/oregon/redmond/,https://thebreweryatlas.com/stats/
+239,Schenectady,NY,New York,10,https://thebreweryatlas.com/new-york/schenectady/,https://thebreweryatlas.com/stats/
+240,Stamford,CT,Connecticut,10,https://thebreweryatlas.com/connecticut/stamford/,https://thebreweryatlas.com/stats/
+241,Westminster,CO,Colorado,10,https://thebreweryatlas.com/colorado/westminster/,https://thebreweryatlas.com/stats/
+242,Alpharetta,GA,Georgia,9,https://thebreweryatlas.com/georgia/alpharetta/,https://thebreweryatlas.com/stats/
+243,Annapolis,MD,Maryland,9,https://thebreweryatlas.com/maryland/annapolis/,https://thebreweryatlas.com/stats/
+244,Boerne,TX,Texas,9,https://thebreweryatlas.com/texas/boerne/,https://thebreweryatlas.com/stats/
+245,Broomfield,CO,Colorado,9,https://thebreweryatlas.com/colorado/broomfield/,https://thebreweryatlas.com/stats/
+246,Canandaigua,NY,New York,9,https://thebreweryatlas.com/new-york/canandaigua/,https://thebreweryatlas.com/stats/
+247,Carmel,IN,Indiana,9,https://thebreweryatlas.com/indiana/carmel/,https://thebreweryatlas.com/stats/
+248,Clearwater,FL,Florida,9,https://thebreweryatlas.com/florida/clearwater/,https://thebreweryatlas.com/stats/
+249,Dover,NH,New Hampshire,9,https://thebreweryatlas.com/new-hampshire/dover/,https://thebreweryatlas.com/stats/
+250,Durango,CO,Colorado,9,https://thebreweryatlas.com/colorado/durango/,https://thebreweryatlas.com/stats/

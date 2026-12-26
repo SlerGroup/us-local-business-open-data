@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,238,31290831,0.76,95.0,23.1,https://dogwashatlas.com/stats/
+CA,California,179,39431263,0.45,95.5,33.0,https://dogwashatlas.com/stats/
+OH,Ohio,151,11883304,1.27,90.1,8.6,https://dogwashatlas.com/stats/
+MI,Michigan,132,10140459,1.3,95.5,17.4,https://dogwashatlas.com/stats/
+FL,Florida,94,23372215,0.4,100.0,30.9,https://dogwashatlas.com/stats/
+IL,Illinois,91,12710158,0.72,98.9,16.5,https://dogwashatlas.com/stats/
+NY,New York,91,19867248,0.46,98.9,15.4,https://dogwashatlas.com/stats/
+PA,Pennsylvania,90,13078751,0.69,96.7,11.1,https://dogwashatlas.com/stats/
+NC,North Carolina,78,11046024,0.71,88.5,19.2,https://dogwashatlas.com/stats/
+MA,Massachusetts,63,7136171,0.88,88.9,15.9,https://dogwashatlas.com/stats/
+CO,Colorado,62,5957493,1.04,85.5,41.9,https://dogwashatlas.com/stats/
+GA,Georgia,59,11180878,0.53,81.4,13.6,https://dogwashatlas.com/stats/
+TN,Tennessee,53,7227750,0.73,92.5,20.8,https://dogwashatlas.com/stats/
+IN,Indiana,49,6924275,0.71,87.8,6.1,https://dogwashatlas.com/stats/
+VA,Virginia,49,8811195,0.56,95.9,40.8,https://dogwashatlas.com/stats/
+OR,Oregon,44,4272371,1.03,97.7,27.3,https://dogwashatlas.com/stats/
+NJ,New Jersey,42,9500851,0.44,97.6,14.3,https://dogwashatlas.com/stats/
+WA,Washington,41,7958180,0.52,97.6,48.8,https://dogwashatlas.com/stats/
+MN,Minnesota,40,5793151,0.69,97.5,42.5,https://dogwashatlas.com/stats/
+AZ,Arizona,39,7582384,0.51,100.0,46.2,https://dogwashatlas.com/stats/
+WI,Wisconsin,39,5960975,0.65,97.4,33.3,https://dogwashatlas.com/stats/
+MO,Missouri,33,6245466,0.53,97.0,30.3,https://dogwashatlas.com/stats/
+SC,South Carolina,30,5478831,0.55,96.7,20.0,https://dogwashatlas.com/stats/
+AL,Alabama,29,5157699,0.56,89.7,0.0,https://dogwashatlas.com/stats/
+MD,Maryland,28,6263220,0.45,100.0,28.6,https://dogwashatlas.com/stats/
+CT,Connecticut,26,3675069,0.71,100.0,42.3,https://dogwashatlas.com/stats/
+NV,Nevada,23,3267467,0.7,100.0,26.1,https://dogwashatlas.com/stats/
+KY,Kentucky,21,4588372,0.46,95.2,23.8,https://dogwashatlas.com/stats/
+IA,Iowa,20,3241488,0.62,100.0,20.0,https://dogwashatlas.com/stats/
+OK,Oklahoma,20,4095393,0.49,90.0,20.0,https://dogwashatlas.com/stats/
+UT,Utah,19,3503613,0.54,100.0,57.9,https://dogwashatlas.com/stats/
+NE,Nebraska,17,2005465,0.85,100.0,35.3,https://dogwashatlas.com/stats/
+NH,New Hampshire,17,1409032,1.21,100.0,29.4,https://dogwashatlas.com/stats/
+RI,Rhode Island,16,1112308,1.44,81.2,50.0,https://dogwashatlas.com/stats/
+ID,Idaho,13,2001619,0.65,100.0,61.5,https://dogwashatlas.com/stats/
+KS,Kansas,13,2970606,0.44,92.3,23.1,https://dogwashatlas.com/stats/
+LA,Louisiana,13,4597740,0.28,69.2,15.4,https://dogwashatlas.com/stats/
+ME,Maine,13,1405012,0.93,100.0,38.5,https://dogwashatlas.com/stats/
+AR,Arkansas,12,3088354,0.39,91.7,8.3,https://dogwashatlas.com/stats/
+MS,Mississippi,10,2943045,0.34,90.0,10.0,https://dogwashatlas.com/stats/
+WV,West Virginia,8,1769979,0.45,100.0,12.5,https://dogwashatlas.com/stats/
+MT,Montana,5,1137233,0.44,100.0,20.0,https://dogwashatlas.com/stats/
+SD,South Dakota,5,924669,0.54,100.0,60.0,https://dogwashatlas.com/stats/
+NM,New Mexico,4,2130256,0.19,75.0,75.0,https://dogwashatlas.com/stats/
+WY,Wyoming,4,587618,0.68,100.0,50.0,https://dogwashatlas.com/stats/
+DE,Delaware,3,1051917,0.29,100.0,33.3,https://dogwashatlas.com/stats/
+HI,Hawaii,2,1446146,0.14,100.0,50.0,https://dogwashatlas.com/stats/
+ND,North Dakota,2,796568,0.25,100.0,0.0,https://dogwashatlas.com/stats/
+AK,Alaska,1,740133,0.14,100.0,100.0,https://dogwashatlas.com/stats/
+DC,District of Columbia,0,702250,0.0,0.0,0.0,https://dogwashatlas.com/stats/
+VT,Vermont,0,648493,0.0,0.0,0.0,https://dogwashatlas.com/stats/

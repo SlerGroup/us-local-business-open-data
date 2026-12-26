@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,320,https://synagogueatlas.com/new-york/new-york/,https://synagogueatlas.com/stats/
+2,Brooklyn,NY,New York,144,https://synagogueatlas.com/new-york/brooklyn/,https://synagogueatlas.com/stats/
+3,Los Angeles,CA,California,128,https://synagogueatlas.com/california/los-angeles/,https://synagogueatlas.com/stats/
+4,Chicago,IL,Illinois,59,https://synagogueatlas.com/illinois/chicago/,https://synagogueatlas.com/stats/
+5,Philadelphia,PA,Pennsylvania,40,https://synagogueatlas.com/pennsylvania/philadelphia/,https://synagogueatlas.com/stats/
+6,Miami,FL,Florida,34,https://synagogueatlas.com/florida/miami/,https://synagogueatlas.com/stats/
+7,Baltimore,MD,Maryland,30,https://synagogueatlas.com/maryland/baltimore/,https://synagogueatlas.com/stats/
+8,Miami Beach,FL,Florida,26,https://synagogueatlas.com/florida/miami-beach/,https://synagogueatlas.com/stats/
+9,Boca Raton,FL,Florida,24,https://synagogueatlas.com/florida/boca-raton/,https://synagogueatlas.com/stats/
+10,San Francisco,CA,California,24,https://synagogueatlas.com/california/san-francisco/,https://synagogueatlas.com/stats/
+11,Houston,TX,Texas,23,https://synagogueatlas.com/texas/houston/,https://synagogueatlas.com/stats/
+12,Pittsburgh,PA,Pennsylvania,23,https://synagogueatlas.com/pennsylvania/pittsburgh/,https://synagogueatlas.com/stats/
+13,San Diego,CA,California,23,https://synagogueatlas.com/california/san-diego/,https://synagogueatlas.com/stats/
+14,Atlanta,GA,Georgia,20,https://synagogueatlas.com/georgia/atlanta/,https://synagogueatlas.com/stats/
+15,Denver,CO,Colorado,20,https://synagogueatlas.com/colorado/denver/,https://synagogueatlas.com/stats/
+16,Seattle,WA,Washington,20,https://synagogueatlas.com/washington/seattle/,https://synagogueatlas.com/stats/
+17,Teaneck,NJ,New Jersey,18,https://synagogueatlas.com/new-jersey/teaneck/,https://synagogueatlas.com/stats/
+18,Great Neck,NY,New York,17,https://synagogueatlas.com/new-york/great-neck/,https://synagogueatlas.com/stats/
+19,Hollywood,FL,Florida,17,https://synagogueatlas.com/florida/hollywood/,https://synagogueatlas.com/stats/
+20,Skokie,IL,Illinois,16,https://synagogueatlas.com/illinois/skokie/,https://synagogueatlas.com/stats/
+21,Lakewood,NJ,New Jersey,15,https://synagogueatlas.com/new-jersey/lakewood/,https://synagogueatlas.com/stats/
+22,Phoenix,AZ,Arizona,15,https://synagogueatlas.com/arizona/phoenix/,https://synagogueatlas.com/stats/
+23,Portland,OR,Oregon,15,https://synagogueatlas.com/oregon/portland/,https://synagogueatlas.com/stats/
+24,Washington,DC,District of Columbia,15,https://synagogueatlas.com/district-of-columbia/washington/,https://synagogueatlas.com/stats/
+25,Boston,MA,Massachusetts,14,https://synagogueatlas.com/massachusetts/boston/,https://synagogueatlas.com/stats/
+26,Bronx,NY,New York,14,https://synagogueatlas.com/new-york/bronx/,https://synagogueatlas.com/stats/
+27,Dallas,TX,Texas,14,https://synagogueatlas.com/texas/dallas/,https://synagogueatlas.com/stats/
+28,Rochester,NY,New York,14,https://synagogueatlas.com/new-york/rochester/,https://synagogueatlas.com/stats/
+29,Fort Lauderdale,FL,Florida,13,https://synagogueatlas.com/florida/fort-lauderdale/,https://synagogueatlas.com/stats/
+30,Hempstead,NY,New York,13,https://synagogueatlas.com/new-york/hempstead/,https://synagogueatlas.com/stats/
+31,Oak Park,MI,Michigan,13,https://synagogueatlas.com/michigan/oak-park/,https://synagogueatlas.com/stats/
+32,Tampa,FL,Florida,13,https://synagogueatlas.com/florida/tampa/,https://synagogueatlas.com/stats/
+33,Cincinnati,OH,Ohio,12,https://synagogueatlas.com/ohio/cincinnati/,https://synagogueatlas.com/stats/
+34,Milwaukee,WI,Wisconsin,12,https://synagogueatlas.com/wisconsin/milwaukee/,https://synagogueatlas.com/stats/
+35,Monsey,NY,New York,12,https://synagogueatlas.com/new-york/monsey/,https://synagogueatlas.com/stats/
+36,Columbus,OH,Ohio,11,https://synagogueatlas.com/ohio/columbus/,https://synagogueatlas.com/stats/
+37,Delray Beach,FL,Florida,11,https://synagogueatlas.com/florida/delray-beach/,https://synagogueatlas.com/stats/
+38,Encino,CA,California,11,https://synagogueatlas.com/california/encino/,https://synagogueatlas.com/stats/
+39,Las Vegas,NV,Nevada,11,https://synagogueatlas.com/nevada/las-vegas/,https://synagogueatlas.com/stats/
+40,Orlando,FL,Florida,11,https://synagogueatlas.com/florida/orlando/,https://synagogueatlas.com/stats/
+41,Pikesville,MD,Maryland,11,https://synagogueatlas.com/maryland/pikesville/,https://synagogueatlas.com/stats/
+42,San Antonio,TX,Texas,11,https://synagogueatlas.com/texas/san-antonio/,https://synagogueatlas.com/stats/
+43,Silver Spring,MD,Maryland,11,https://synagogueatlas.com/maryland/silver-spring/,https://synagogueatlas.com/stats/
+44,Staten Island,NY,New York,11,https://synagogueatlas.com/new-york/staten-island/,https://synagogueatlas.com/stats/
+45,Tucson,AZ,Arizona,11,https://synagogueatlas.com/arizona/tucson/,https://synagogueatlas.com/stats/
+46,West Bloomfield,MI,Michigan,11,https://synagogueatlas.com/michigan/west-bloomfield/,https://synagogueatlas.com/stats/
+47,Brookline,MA,Massachusetts,10,https://synagogueatlas.com/massachusetts/brookline/,https://synagogueatlas.com/stats/
+48,Buffalo,NY,New York,10,https://synagogueatlas.com/new-york/buffalo/,https://synagogueatlas.com/stats/
+49,Deerfield,IL,Illinois,10,https://synagogueatlas.com/illinois/deerfield/,https://synagogueatlas.com/stats/
+50,Flushing,NY,New York,10,https://synagogueatlas.com/new-york/flushing/,https://synagogueatlas.com/stats/
+51,Long Beach,NY,New York,10,https://synagogueatlas.com/new-york/long-beach/,https://synagogueatlas.com/stats/
+52,Northbrook,IL,Illinois,10,https://synagogueatlas.com/illinois/northbrook/,https://synagogueatlas.com/stats/
+53,Rockville,MD,Maryland,10,https://synagogueatlas.com/maryland/rockville/,https://synagogueatlas.com/stats/
+54,Scottsdale,AZ,Arizona,10,https://synagogueatlas.com/arizona/scottsdale/,https://synagogueatlas.com/stats/
+55,Sunny Isles Beach,FL,Florida,10,https://synagogueatlas.com/florida/sunny-isles-beach/,https://synagogueatlas.com/stats/
+56,West Hartford,CT,Connecticut,10,https://synagogueatlas.com/connecticut/west-hartford/,https://synagogueatlas.com/stats/
+57,Albany,NY,New York,9,https://synagogueatlas.com/new-york/albany/,https://synagogueatlas.com/stats/
+58,Austin,TX,Texas,9,https://synagogueatlas.com/texas/austin/,https://synagogueatlas.com/stats/
+59,Beverly Hills,CA,California,9,https://synagogueatlas.com/california/beverly-hills/,https://synagogueatlas.com/stats/
+60,Elkins Park,PA,Pennsylvania,9,https://synagogueatlas.com/pennsylvania/elkins-park/,https://synagogueatlas.com/stats/
+61,Fair Lawn,NJ,New Jersey,9,https://synagogueatlas.com/new-jersey/fair-lawn/,https://synagogueatlas.com/stats/
+62,Newark,NJ,New Jersey,9,https://synagogueatlas.com/new-jersey/newark/,https://synagogueatlas.com/stats/
+63,Newton,MA,Massachusetts,9,https://synagogueatlas.com/massachusetts/newton/,https://synagogueatlas.com/stats/
+64,Beachwood,OH,Ohio,8,https://synagogueatlas.com/ohio/beachwood/,https://synagogueatlas.com/stats/
+65,Cedarhurst,NY,New York,8,https://synagogueatlas.com/new-york/cedarhurst/,https://synagogueatlas.com/stats/
+66,Cherry Hill,NJ,New Jersey,8,https://synagogueatlas.com/new-jersey/cherry-hill/,https://synagogueatlas.com/stats/
+67,Coral Springs,FL,Florida,8,https://synagogueatlas.com/florida/coral-springs/,https://synagogueatlas.com/stats/
+68,Detroit,MI,Michigan,8,https://synagogueatlas.com/michigan/detroit/,https://synagogueatlas.com/stats/
+69,Irvine,CA,California,8,https://synagogueatlas.com/california/irvine/,https://synagogueatlas.com/stats/
+70,Louisville,KY,Kentucky,8,https://synagogueatlas.com/kentucky/louisville/,https://synagogueatlas.com/stats/
+71,New Haven,CT,Connecticut,8,https://synagogueatlas.com/connecticut/new-haven/,https://synagogueatlas.com/stats/
+72,North Miami Beach,FL,Florida,8,https://synagogueatlas.com/florida/north-miami-beach/,https://synagogueatlas.com/stats/
+73,Potomac,MD,Maryland,8,https://synagogueatlas.com/maryland/potomac/,https://synagogueatlas.com/stats/
+74,Providence,RI,Rhode Island,8,https://synagogueatlas.com/rhode-island/providence/,https://synagogueatlas.com/stats/
+75,St Louis,MO,Missouri,8,https://synagogueatlas.com/missouri/st-louis/,https://synagogueatlas.com/stats/
+76,Boynton Beach,FL,Florida,7,https://synagogueatlas.com/florida/boynton-beach/,https://synagogueatlas.com/stats/
+77,Cleveland,OH,Ohio,7,https://synagogueatlas.com/ohio/cleveland/,https://synagogueatlas.com/stats/
+78,Far Rockaway,NY,New York,7,https://synagogueatlas.com/new-york/far-rockaway/,https://synagogueatlas.com/stats/
+79,Huntington,NY,New York,7,https://synagogueatlas.com/new-york/huntington/,https://synagogueatlas.com/stats/
+80,Memphis,TN,Tennessee,7,https://synagogueatlas.com/tennessee/memphis/,https://synagogueatlas.com/stats/
+81,Overland Park,KS,Kansas,7,https://synagogueatlas.com/kansas/overland-park/,https://synagogueatlas.com/stats/
+82,Palo Alto,CA,California,7,https://synagogueatlas.com/california/palo-alto/,https://synagogueatlas.com/stats/
+83,Passaic,NJ,New Jersey,7,https://synagogueatlas.com/new-jersey/passaic/,https://synagogueatlas.com/stats/
+84,Plainview,NY,New York,7,https://synagogueatlas.com/new-york/plainview/,https://synagogueatlas.com/stats/
+85,Poughkeepsie,NY,New York,7,https://synagogueatlas.com/new-york/poughkeepsie/,https://synagogueatlas.com/stats/
+86,Santa Monica,CA,California,7,https://synagogueatlas.com/california/santa-monica/,https://synagogueatlas.com/stats/
+87,Sharon,MA,Massachusetts,7,https://synagogueatlas.com/massachusetts/sharon/,https://synagogueatlas.com/stats/
+88,West Palm Beach,FL,Florida,7,https://synagogueatlas.com/florida/west-palm-beach/,https://synagogueatlas.com/stats/
+89,Westport,CT,Connecticut,7,https://synagogueatlas.com/connecticut/westport/,https://synagogueatlas.com/stats/
+90,Woodmere,NY,New York,7,https://synagogueatlas.com/new-york/woodmere/,https://synagogueatlas.com/stats/
+91,Ann Arbor,MI,Michigan,6,https://synagogueatlas.com/michigan/ann-arbor/,https://synagogueatlas.com/stats/
+92,Berkeley,CA,California,6,https://synagogueatlas.com/california/berkeley/,https://synagogueatlas.com/stats/
+93,Bethesda,MD,Maryland,6,https://synagogueatlas.com/maryland/bethesda/,https://synagogueatlas.com/stats/
+94,Boulder,CO,Colorado,6,https://synagogueatlas.com/colorado/boulder/,https://synagogueatlas.com/stats/
+95,Charlotte,NC,North Carolina,6,https://synagogueatlas.com/north-carolina/charlotte/,https://synagogueatlas.com/stats/
+96,Edison,NJ,New Jersey,6,https://synagogueatlas.com/new-jersey/edison/,https://synagogueatlas.com/stats/
+97,Englewood,NJ,New Jersey,6,https://synagogueatlas.com/new-jersey/englewood/,https://synagogueatlas.com/stats/
+98,Jacksonville,FL,Florida,6,https://synagogueatlas.com/florida/jacksonville/,https://synagogueatlas.com/stats/
+99,Livingston,NJ,New Jersey,6,https://synagogueatlas.com/new-jersey/livingston/,https://synagogueatlas.com/stats/
+100,Long Beach,CA,California,6,https://synagogueatlas.com/california/long-beach/,https://synagogueatlas.com/stats/
+101,Long Branch,NJ,New Jersey,6,https://synagogueatlas.com/new-jersey/long-branch/,https://synagogueatlas.com/stats/
+102,Madison,WI,Wisconsin,6,https://synagogueatlas.com/wisconsin/madison/,https://synagogueatlas.com/stats/
+103,Minneapolis,MN,Minnesota,6,https://synagogueatlas.com/minnesota/minneapolis/,https://synagogueatlas.com/stats/
+104,New Orleans,LA,Louisiana,6,https://synagogueatlas.com/louisiana/new-orleans/,https://synagogueatlas.com/stats/
+105,Norfolk,VA,Virginia,6,https://synagogueatlas.com/virginia/norfolk/,https://synagogueatlas.com/stats/
+106,Owings Mills,MD,Maryland,6,https://synagogueatlas.com/maryland/owings-mills/,https://synagogueatlas.com/stats/
+107,Pembroke Pines,FL,Florida,6,https://synagogueatlas.com/florida/pembroke-pines/,https://synagogueatlas.com/stats/
+108,Santa Fe,NM,New Mexico,6,https://synagogueatlas.com/new-mexico/santa-fe/,https://synagogueatlas.com/stats/
+109,Sarasota,FL,Florida,6,https://synagogueatlas.com/florida/sarasota/,https://synagogueatlas.com/stats/
+110,Stamford,CT,Connecticut,6,https://synagogueatlas.com/connecticut/stamford/,https://synagogueatlas.com/stats/
+111,Suffern,NY,New York,6,https://synagogueatlas.com/new-york/suffern/,https://synagogueatlas.com/stats/
+112,Syracuse,NY,New York,6,https://synagogueatlas.com/new-york/syracuse/,https://synagogueatlas.com/stats/
+113,Tarzana,CA,California,6,https://synagogueatlas.com/california/tarzana/,https://synagogueatlas.com/stats/
+114,Thousand Oaks,CA,California,6,https://synagogueatlas.com/california/thousand-oaks/,https://synagogueatlas.com/stats/
+115,Valley Stream,NY,New York,6,https://synagogueatlas.com/new-york/valley-stream/,https://synagogueatlas.com/stats/
+116,Valley Village,CA,California,6,https://synagogueatlas.com/california/valley-village/,https://synagogueatlas.com/stats/
+117,West Hollywood,CA,California,6,https://synagogueatlas.com/california/west-hollywood/,https://synagogueatlas.com/stats/
+118,White Plains,NY,New York,6,https://synagogueatlas.com/new-york/white-plains/,https://synagogueatlas.com/stats/
+119,Wilmington,DE,Delaware,6,https://synagogueatlas.com/delaware/wilmington/,https://synagogueatlas.com/stats/
+120,Worcester,MA,Massachusetts,6,https://synagogueatlas.com/massachusetts/worcester/,https://synagogueatlas.com/stats/
+121,Yonkers,NY,New York,6,https://synagogueatlas.com/new-york/yonkers/,https://synagogueatlas.com/stats/
+122,Akron,OH,Ohio,5,https://synagogueatlas.com/ohio/akron/,https://synagogueatlas.com/stats/
+123,Allentown,PA,Pennsylvania,5,https://synagogueatlas.com/pennsylvania/allentown/,https://synagogueatlas.com/stats/
+124,Aventura,FL,Florida,5,https://synagogueatlas.com/florida/aventura/,https://synagogueatlas.com/stats/
+125,Bakersfield,CA,California,5,https://synagogueatlas.com/california/bakersfield/,https://synagogueatlas.com/stats/
+126,Bala Cynwyd,PA,Pennsylvania,5,https://synagogueatlas.com/pennsylvania/bala-cynwyd/,https://synagogueatlas.com/stats/
+127,Buffalo Grove,IL,Illinois,5,https://synagogueatlas.com/illinois/buffalo-grove/,https://synagogueatlas.com/stats/
+128,Cleveland Heights,OH,Ohio,5,https://synagogueatlas.com/ohio/cleveland-heights/,https://synagogueatlas.com/stats/
+129,Coconut Creek,FL,Florida,5,https://synagogueatlas.com/florida/coconut-creek/,https://synagogueatlas.com/stats/
+130,Colorado Springs,CO,Colorado,5,https://synagogueatlas.com/colorado/colorado-springs/,https://synagogueatlas.com/stats/
+131,Columbia,MD,Maryland,5,https://synagogueatlas.com/maryland/columbia/,https://synagogueatlas.com/stats/
+132,Creve Coeur,MO,Missouri,5,https://synagogueatlas.com/missouri/creve-coeur/,https://synagogueatlas.com/stats/
+133,Davie,FL,Florida,5,https://synagogueatlas.com/florida/davie/,https://synagogueatlas.com/stats/
+134,Deerfield Beach,FL,Florida,5,https://synagogueatlas.com/florida/deerfield-beach/,https://synagogueatlas.com/stats/
+135,El Paso,TX,Texas,5,https://synagogueatlas.com/texas/el-paso/,https://synagogueatlas.com/stats/
+136,Evanston,IL,Illinois,5,https://synagogueatlas.com/illinois/evanston/,https://synagogueatlas.com/stats/
+137,Fort Lee,NJ,New Jersey,5,https://synagogueatlas.com/new-jersey/fort-lee/,https://synagogueatlas.com/stats/
+138,Fort Myers,FL,Florida,5,https://synagogueatlas.com/florida/fort-myers/,https://synagogueatlas.com/stats/
+139,Highland Park,IL,Illinois,5,https://synagogueatlas.com/illinois/highland-park/,https://synagogueatlas.com/stats/
+140,Highland Park,NJ,New Jersey,5,https://synagogueatlas.com/new-jersey/highland-park/,https://synagogueatlas.com/stats/
+141,Honolulu,HI,Hawaii,5,https://synagogueatlas.com/hawaii/honolulu/,https://synagogueatlas.com/stats/
+142,La Jolla,CA,California,5,https://synagogueatlas.com/california/la-jolla/,https://synagogueatlas.com/stats/
+143,Lawrence,NY,New York,5,https://synagogueatlas.com/new-york/lawrence/,https://synagogueatlas.com/stats/
+144,Lawrence Twp,NJ,New Jersey,5,https://synagogueatlas.com/new-jersey/lawrence-twp/,https://synagogueatlas.com/stats/
+145,Manalapan Twp,NJ,New Jersey,5,https://synagogueatlas.com/new-jersey/manalapan-twp/,https://synagogueatlas.com/stats/
+146,Minnetonka,MN,Minnesota,5,https://synagogueatlas.com/minnesota/minnetonka/,https://synagogueatlas.com/stats/
+147,Mobile,AL,Alabama,5,https://synagogueatlas.com/alabama/mobile/,https://synagogueatlas.com/stats/
+148,Monroe,NY,New York,5,https://synagogueatlas.com/new-york/monroe/,https://synagogueatlas.com/stats/
+149,Nashville,TN,Tennessee,5,https://synagogueatlas.com/tennessee/nashville/,https://synagogueatlas.com/stats/
+150,Needham,MA,Massachusetts,5,https://synagogueatlas.com/massachusetts/needham/,https://synagogueatlas.com/stats/
+151,New City,NY,New York,5,https://synagogueatlas.com/new-york/new-city/,https://synagogueatlas.com/stats/
+152,New Rochelle,NY,New York,5,https://synagogueatlas.com/new-york/new-rochelle/,https://synagogueatlas.com/stats/
+153,Oakland,CA,California,5,https://synagogueatlas.com/california/oakland/,https://synagogueatlas.com/stats/
+154,Omaha,NE,Nebraska,5,https://synagogueatlas.com/nebraska/omaha/,https://synagogueatlas.com/stats/
+155,Oyster Bay,NY,New York,5,https://synagogueatlas.com/new-york/oyster-bay/,https://synagogueatlas.com/stats/
+156,Plano,TX,Texas,5,https://synagogueatlas.com/texas/plano/,https://synagogueatlas.com/stats/
+157,Plantation,FL,Florida,5,https://synagogueatlas.com/florida/plantation/,https://synagogueatlas.com/stats/
+158,Princeton,NJ,New Jersey,5,https://synagogueatlas.com/new-jersey/princeton/,https://synagogueatlas.com/stats/
+159,Ramapo,NY,New York,5,https://synagogueatlas.com/new-york/ramapo/,https://synagogueatlas.com/stats/
+160,Roslyn Heights,NY,New York,5,https://synagogueatlas.com/new-york/roslyn-heights/,https://synagogueatlas.com/stats/
+161,Sacramento,CA,California,5,https://synagogueatlas.com/california/sacramento/,https://synagogueatlas.com/stats/
+162,Santa Rosa,CA,California,5,https://synagogueatlas.com/california/santa-rosa/,https://synagogueatlas.com/stats/
+163,Savannah,GA,Georgia,5,https://synagogueatlas.com/georgia/savannah/,https://synagogueatlas.com/stats/
+164,Scarsdale,NY,New York,5,https://synagogueatlas.com/new-york/scarsdale/,https://synagogueatlas.com/stats/
+165,Scranton,PA,Pennsylvania,5,https://synagogueatlas.com/pennsylvania/scranton/,https://synagogueatlas.com/stats/
+166,Southfield,MI,Michigan,5,https://synagogueatlas.com/michigan/southfield/,https://synagogueatlas.com/stats/
+167,St Petersburg,FL,Florida,5,https://synagogueatlas.com/florida/st-petersburg/,https://synagogueatlas.com/stats/
+168,Tulsa,OK,Oklahoma,5,https://synagogueatlas.com/oklahoma/tulsa/,https://synagogueatlas.com/stats/
+169,Wichita,KS,Kansas,5,https://synagogueatlas.com/kansas/wichita/,https://synagogueatlas.com/stats/
+170,Airmont,NY,New York,4,https://synagogueatlas.com/new-york/airmont/,https://synagogueatlas.com/stats/
+171,Albuquerque,NM,New Mexico,4,https://synagogueatlas.com/new-mexico/albuquerque/,https://synagogueatlas.com/stats/
+172,Alexandria,VA,Virginia,4,https://synagogueatlas.com/virginia/alexandria/,https://synagogueatlas.com/stats/
+173,Bellevue,WA,Washington,4,https://synagogueatlas.com/washington/bellevue/,https://synagogueatlas.com/stats/
+174,Bradenton,FL,Florida,4,https://synagogueatlas.com/florida/bradenton/,https://synagogueatlas.com/stats/
+175,Cambridge,MA,Massachusetts,4,https://synagogueatlas.com/massachusetts/cambridge/,https://synagogueatlas.com/stats/
+176,Champaign,IL,Illinois,4,https://synagogueatlas.com/illinois/champaign/,https://synagogueatlas.com/stats/
+177,Chandler,AZ,Arizona,4,https://synagogueatlas.com/arizona/chandler/,https://synagogueatlas.com/stats/
+178,Charleston,SC,South Carolina,4,https://synagogueatlas.com/south-carolina/charleston/,https://synagogueatlas.com/stats/
+179,Clearwater,FL,Florida,4,https://synagogueatlas.com/florida/clearwater/,https://synagogueatlas.com/stats/
+180,Columbia,SC,South Carolina,4,https://synagogueatlas.com/south-carolina/columbia/,https://synagogueatlas.com/stats/
+181,Forest Hills,NY,New York,4,https://synagogueatlas.com/new-york/forest-hills/,https://synagogueatlas.com/stats/
+182,Frederick,MD,Maryland,4,https://synagogueatlas.com/maryland/frederick/,https://synagogueatlas.com/stats/
+183,Glencoe,IL,Illinois,4,https://synagogueatlas.com/illinois/glencoe/,https://synagogueatlas.com/stats/
+184,Glendale,CA,California,4,https://synagogueatlas.com/california/glendale/,https://synagogueatlas.com/stats/
+185,Glendale,WI,Wisconsin,4,https://synagogueatlas.com/wisconsin/glendale/,https://synagogueatlas.com/stats/
+186,Greensboro,NC,North Carolina,4,https://synagogueatlas.com/north-carolina/greensboro/,https://synagogueatlas.com/stats/
+187,Greenwich,CT,Connecticut,4,https://synagogueatlas.com/connecticut/greenwich/,https://synagogueatlas.com/stats/
+188,Harrisburg,PA,Pennsylvania,4,https://synagogueatlas.com/pennsylvania/harrisburg/,https://synagogueatlas.com/stats/
+189,Huntsville,AL,Alabama,4,https://synagogueatlas.com/alabama/huntsville/,https://synagogueatlas.com/stats/
+190,Indianapolis,IN,Indiana,4,https://synagogueatlas.com/indiana/indianapolis/,https://synagogueatlas.com/stats/
+191,Islip,NY,New York,4,https://synagogueatlas.com/new-york/islip/,https://synagogueatlas.com/stats/
+192,Jersey City,NJ,New Jersey,4,https://synagogueatlas.com/new-jersey/jersey-city/,https://synagogueatlas.com/stats/
+193,Kansas City,MO,Missouri,4,https://synagogueatlas.com/missouri/kansas-city/,https://synagogueatlas.com/stats/
+194,Knoxville,TN,Tennessee,4,https://synagogueatlas.com/tennessee/knoxville/,https://synagogueatlas.com/stats/
+195,Lancaster,PA,Pennsylvania,4,https://synagogueatlas.com/pennsylvania/lancaster/,https://synagogueatlas.com/stats/
+196,Little Rock,AR,Arkansas,4,https://synagogueatlas.com/arkansas/little-rock/,https://synagogueatlas.com/stats/
+197,Marietta,GA,Georgia,4,https://synagogueatlas.com/georgia/marietta/,https://synagogueatlas.com/stats/
+198,Massapequa,NY,New York,4,https://synagogueatlas.com/new-york/massapequa/,https://synagogueatlas.com/stats/
+199,Mercer Island,WA,Washington,4,https://synagogueatlas.com/washington/mercer-island/,https://synagogueatlas.com/stats/
+200,Merrick,NY,New York,4,https://synagogueatlas.com/new-york/merrick/,https://synagogueatlas.com/stats/
+201,Metairie,LA,Louisiana,4,https://synagogueatlas.com/louisiana/metairie/,https://synagogueatlas.com/stats/
+202,Myrtle Beach,SC,South Carolina,4,https://synagogueatlas.com/south-carolina/myrtle-beach/,https://synagogueatlas.com/stats/
+203,New London,CT,Connecticut,4,https://synagogueatlas.com/connecticut/new-london/,https://synagogueatlas.com/stats/
+204,Newport Beach,CA,California,4,https://synagogueatlas.com/california/newport-beach/,https://synagogueatlas.com/stats/
+205,Newport News,VA,Virginia,4,https://synagogueatlas.com/virginia/newport-news/,https://synagogueatlas.com/stats/
+206,Newtown,PA,Pennsylvania,4,https://synagogueatlas.com/pennsylvania/newtown/,https://synagogueatlas.com/stats/
+207,Northridge,CA,California,4,https://synagogueatlas.com/california/northridge/,https://synagogueatlas.com/stats/
+208,Norwalk,CT,Connecticut,4,https://synagogueatlas.com/connecticut/norwalk/,https://synagogueatlas.com/stats/
+209,Oceanside,NY,New York,4,https://synagogueatlas.com/new-york/oceanside/,https://synagogueatlas.com/stats/
+210,Olney,MD,Maryland,4,https://synagogueatlas.com/maryland/olney/,https://synagogueatlas.com/stats/
+211,Ormond Beach,FL,Florida,4,https://synagogueatlas.com/florida/ormond-beach/,https://synagogueatlas.com/stats/
+212,Palm Beach,FL,Florida,4,https://synagogueatlas.com/florida/palm-beach/,https://synagogueatlas.com/stats/
+213,Palm Springs,CA,California,4,https://synagogueatlas.com/california/palm-springs/,https://synagogueatlas.com/stats/
+214,Paradise Valley,AZ,Arizona,4,https://synagogueatlas.com/arizona/paradise-valley/,https://synagogueatlas.com/stats/
+215,Paterson,NJ,New Jersey,4,https://synagogueatlas.com/new-jersey/paterson/,https://synagogueatlas.com/stats/
+216,Peabody,MA,Massachusetts,4,https://synagogueatlas.com/massachusetts/peabody/,https://synagogueatlas.com/stats/
+217,Reno,NV,Nevada,4,https://synagogueatlas.com/nevada/reno/,https://synagogueatlas.com/stats/
+218,Richmond,VA,Virginia,4,https://synagogueatlas.com/virginia/richmond/,https://synagogueatlas.com/stats/
+219,Roswell,GA,Georgia,4,https://synagogueatlas.com/georgia/roswell/,https://synagogueatlas.com/stats/
+220,San Jose,CA,California,4,https://synagogueatlas.com/california/san-jose/,https://synagogueatlas.com/stats/
+221,Simi Valley,CA,California,4,https://synagogueatlas.com/california/simi-valley/,https://synagogueatlas.com/stats/
+222,South Orange,NJ,New Jersey,4,https://synagogueatlas.com/new-jersey/south-orange/,https://synagogueatlas.com/stats/
+223,Spring Valley,NY,New York,4,https://synagogueatlas.com/new-york/spring-valley/,https://synagogueatlas.com/stats/
+224,Springfield,IL,Illinois,4,https://synagogueatlas.com/illinois/springfield/,https://synagogueatlas.com/stats/
+225,Springfield,NJ,New Jersey,4,https://synagogueatlas.com/new-jersey/springfield/,https://synagogueatlas.com/stats/
+226,St Louis Park,MN,Minnesota,4,https://synagogueatlas.com/minnesota/st-louis-park/,https://synagogueatlas.com/stats/
+227,Sunrise,FL,Florida,4,https://synagogueatlas.com/florida/sunrise/,https://synagogueatlas.com/stats/
+228,Surfside,FL,Florida,4,https://synagogueatlas.com/florida/surfside/,https://synagogueatlas.com/stats/
+229,Temecula,CA,California,4,https://synagogueatlas.com/california/temecula/,https://synagogueatlas.com/stats/
+230,University Heights,OH,Ohio,4,https://synagogueatlas.com/ohio/university-heights/,https://synagogueatlas.com/stats/
+231,Wayne,NJ,New Jersey,4,https://synagogueatlas.com/new-jersey/wayne/,https://synagogueatlas.com/stats/
+232,West Hempstead,NY,New York,4,https://synagogueatlas.com/new-york/west-hempstead/,https://synagogueatlas.com/stats/
+233,Wilmette,IL,Illinois,4,https://synagogueatlas.com/illinois/wilmette/,https://synagogueatlas.com/stats/
+234,Woodbury,NY,New York,4,https://synagogueatlas.com/new-york/woodbury/,https://synagogueatlas.com/stats/
+235,Alameda,CA,California,3,https://synagogueatlas.com/california/alameda/,https://synagogueatlas.com/stats/
+236,Altoona,PA,Pennsylvania,3,https://synagogueatlas.com/pennsylvania/altoona/,https://synagogueatlas.com/stats/
+237,Amarillo,TX,Texas,3,https://synagogueatlas.com/texas/amarillo/,https://synagogueatlas.com/stats/
+238,Amherst,NY,New York,3,https://synagogueatlas.com/new-york/amherst/,https://synagogueatlas.com/stats/
+239,Annapolis,MD,Maryland,3,https://synagogueatlas.com/maryland/annapolis/,https://synagogueatlas.com/stats/
+240,Arlington,VA,Virginia,3,https://synagogueatlas.com/virginia/arlington/,https://synagogueatlas.com/stats/
+241,Asheville,NC,North Carolina,3,https://synagogueatlas.com/north-carolina/asheville/,https://synagogueatlas.com/stats/
+242,Ashland,OR,Oregon,3,https://synagogueatlas.com/oregon/ashland/,https://synagogueatlas.com/stats/
+243,Augusta,GA,Georgia,3,https://synagogueatlas.com/georgia/augusta/,https://synagogueatlas.com/stats/
+244,Bangor,ME,Maine,3,https://synagogueatlas.com/maine/bangor/,https://synagogueatlas.com/stats/
+245,Bayonne,NJ,New Jersey,3,https://synagogueatlas.com/new-jersey/bayonne/,https://synagogueatlas.com/stats/
+246,Bellingham,WA,Washington,3,https://synagogueatlas.com/washington/bellingham/,https://synagogueatlas.com/stats/
+247,Bend,OR,Oregon,3,https://synagogueatlas.com/oregon/bend/,https://synagogueatlas.com/stats/
+248,Bergenfield,NJ,New Jersey,3,https://synagogueatlas.com/new-jersey/bergenfield/,https://synagogueatlas.com/stats/
+249,Bloomfield Hills,MI,Michigan,3,https://synagogueatlas.com/michigan/bloomfield-hills/,https://synagogueatlas.com/stats/
+250,Blue Ash,OH,Ohio,3,https://synagogueatlas.com/ohio/blue-ash/,https://synagogueatlas.com/stats/

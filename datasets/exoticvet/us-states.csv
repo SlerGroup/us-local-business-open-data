@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,356,39431263,0.9,94.4,40.7,https://exoticvetatlas.com/stats/
+TX,Texas,284,31290831,0.91,88.7,40.8,https://exoticvetatlas.com/stats/
+FL,Florida,275,23372215,1.18,95.3,42.5,https://exoticvetatlas.com/stats/
+OH,Ohio,170,11883304,1.43,95.3,31.8,https://exoticvetatlas.com/stats/
+PA,Pennsylvania,147,13078751,1.12,95.2,38.1,https://exoticvetatlas.com/stats/
+IL,Illinois,131,12710158,1.03,96.2,48.1,https://exoticvetatlas.com/stats/
+NY,New York,124,19867248,0.62,95.2,44.4,https://exoticvetatlas.com/stats/
+NC,North Carolina,102,11046024,0.92,95.1,44.1,https://exoticvetatlas.com/stats/
+GA,Georgia,100,11180878,0.89,95.0,35.0,https://exoticvetatlas.com/stats/
+MI,Michigan,87,10140459,0.86,90.8,44.8,https://exoticvetatlas.com/stats/
+CO,Colorado,78,5957493,1.31,94.9,47.4,https://exoticvetatlas.com/stats/
+WI,Wisconsin,77,5960975,1.29,89.6,42.9,https://exoticvetatlas.com/stats/
+MO,Missouri,76,6245466,1.22,93.4,35.5,https://exoticvetatlas.com/stats/
+MD,Maryland,73,6263220,1.17,95.9,52.1,https://exoticvetatlas.com/stats/
+NJ,New Jersey,73,9500851,0.77,93.2,39.7,https://exoticvetatlas.com/stats/
+VA,Virginia,73,8811195,0.83,93.2,35.6,https://exoticvetatlas.com/stats/
+IN,Indiana,69,6924275,1.0,97.1,34.8,https://exoticvetatlas.com/stats/
+AZ,Arizona,66,7582384,0.87,95.5,40.9,https://exoticvetatlas.com/stats/
+TN,Tennessee,66,7227750,0.91,87.9,37.9,https://exoticvetatlas.com/stats/
+KY,Kentucky,62,4588372,1.35,82.3,41.9,https://exoticvetatlas.com/stats/
+MN,Minnesota,62,5793151,1.07,98.4,41.9,https://exoticvetatlas.com/stats/
+WA,Washington,60,7958180,0.75,98.3,35.0,https://exoticvetatlas.com/stats/
+LA,Louisiana,57,4597740,1.24,93.0,56.1,https://exoticvetatlas.com/stats/
+AL,Alabama,52,5157699,1.01,96.2,42.3,https://exoticvetatlas.com/stats/
+IA,Iowa,51,3241488,1.57,92.2,43.1,https://exoticvetatlas.com/stats/
+MA,Massachusetts,50,7136171,0.7,94.0,38.0,https://exoticvetatlas.com/stats/
+OK,Oklahoma,48,4095393,1.17,91.7,27.1,https://exoticvetatlas.com/stats/
+OR,Oregon,45,4272371,1.05,95.6,55.6,https://exoticvetatlas.com/stats/
+AR,Arkansas,43,3088354,1.39,88.4,25.6,https://exoticvetatlas.com/stats/
+SC,South Carolina,42,5478831,0.77,95.2,42.9,https://exoticvetatlas.com/stats/
+CT,Connecticut,40,3675069,1.09,100.0,40.0,https://exoticvetatlas.com/stats/
+KS,Kansas,38,2970606,1.28,97.4,47.4,https://exoticvetatlas.com/stats/
+MS,Mississippi,35,2943045,1.19,82.9,25.7,https://exoticvetatlas.com/stats/
+NE,Nebraska,30,2005465,1.5,96.7,46.7,https://exoticvetatlas.com/stats/
+UT,Utah,24,3503613,0.69,83.3,45.8,https://exoticvetatlas.com/stats/
+NH,New Hampshire,21,1409032,1.49,100.0,23.8,https://exoticvetatlas.com/stats/
+MT,Montana,19,1137233,1.67,100.0,57.9,https://exoticvetatlas.com/stats/
+WV,West Virginia,19,1769979,1.07,89.5,21.1,https://exoticvetatlas.com/stats/
+NM,New Mexico,18,2130256,0.84,94.4,55.6,https://exoticvetatlas.com/stats/
+ID,Idaho,16,2001619,0.8,93.8,37.5,https://exoticvetatlas.com/stats/
+DE,Delaware,15,1051917,1.43,86.7,60.0,https://exoticvetatlas.com/stats/
+ME,Maine,13,1405012,0.93,100.0,53.8,https://exoticvetatlas.com/stats/
+NV,Nevada,13,3267467,0.4,100.0,53.8,https://exoticvetatlas.com/stats/
+HI,Hawaii,10,1446146,0.69,100.0,60.0,https://exoticvetatlas.com/stats/
+SD,South Dakota,9,924669,0.97,88.9,22.2,https://exoticvetatlas.com/stats/
+VT,Vermont,9,648493,1.39,100.0,77.8,https://exoticvetatlas.com/stats/
+WY,Wyoming,7,587618,1.19,100.0,57.1,https://exoticvetatlas.com/stats/
+AK,Alaska,6,740133,0.81,83.3,83.3,https://exoticvetatlas.com/stats/
+ND,North Dakota,6,796568,0.75,100.0,33.3,https://exoticvetatlas.com/stats/
+RI,Rhode Island,5,1112308,0.45,100.0,40.0,https://exoticvetatlas.com/stats/
+DC,District of Columbia,0,702250,0.0,0.0,0.0,https://exoticvetatlas.com/stats/

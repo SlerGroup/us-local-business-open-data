@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+NY,New York,243,19867248,1.22,93.8,35.0,https://upickfarmatlas.com/stats/
+MI,Michigan,168,10140459,1.66,92.3,31.5,https://upickfarmatlas.com/stats/
+CA,California,167,39431263,0.42,92.2,26.9,https://upickfarmatlas.com/stats/
+NC,North Carolina,140,11046024,1.27,95.7,36.4,https://upickfarmatlas.com/stats/
+WA,Washington,131,7958180,1.65,96.2,22.9,https://upickfarmatlas.com/stats/
+WI,Wisconsin,130,5960975,2.18,93.8,29.2,https://upickfarmatlas.com/stats/
+PA,Pennsylvania,127,13078751,0.97,93.7,34.6,https://upickfarmatlas.com/stats/
+FL,Florida,126,23372215,0.54,89.7,18.3,https://upickfarmatlas.com/stats/
+MA,Massachusetts,122,7136171,1.71,99.2,39.3,https://upickfarmatlas.com/stats/
+OH,Ohio,119,11883304,1.0,98.3,34.5,https://upickfarmatlas.com/stats/
+OR,Oregon,118,4272371,2.76,90.7,33.9,https://upickfarmatlas.com/stats/
+MN,Minnesota,100,5793151,1.73,96.0,29.0,https://upickfarmatlas.com/stats/
+NJ,New Jersey,95,9500851,1.0,96.8,28.4,https://upickfarmatlas.com/stats/
+VA,Virginia,86,8811195,0.98,98.8,20.9,https://upickfarmatlas.com/stats/
+IL,Illinois,81,12710158,0.64,90.1,37.0,https://upickfarmatlas.com/stats/
+IN,Indiana,79,6924275,1.14,94.9,24.1,https://upickfarmatlas.com/stats/
+VT,Vermont,65,648493,10.02,96.9,27.7,https://upickfarmatlas.com/stats/
+ME,Maine,64,1405012,4.56,95.3,28.1,https://upickfarmatlas.com/stats/
+MD,Maryland,63,6263220,1.01,90.5,28.6,https://upickfarmatlas.com/stats/
+NH,New Hampshire,60,1409032,4.26,98.3,30.0,https://upickfarmatlas.com/stats/
+GA,Georgia,59,11180878,0.53,89.8,20.3,https://upickfarmatlas.com/stats/
+CT,Connecticut,58,3675069,1.58,96.6,41.4,https://upickfarmatlas.com/stats/
+SC,South Carolina,56,5478831,1.02,91.1,37.5,https://upickfarmatlas.com/stats/
+TX,Texas,54,31290831,0.17,96.3,33.3,https://upickfarmatlas.com/stats/
+TN,Tennessee,52,7227750,0.72,100.0,30.8,https://upickfarmatlas.com/stats/
+MO,Missouri,44,6245466,0.7,90.9,15.9,https://upickfarmatlas.com/stats/
+IA,Iowa,33,3241488,1.02,97.0,21.2,https://upickfarmatlas.com/stats/
+KY,Kentucky,33,4588372,0.72,100.0,30.3,https://upickfarmatlas.com/stats/
+KS,Kansas,32,2970606,1.08,81.2,28.1,https://upickfarmatlas.com/stats/
+AR,Arkansas,29,3088354,0.94,89.7,20.7,https://upickfarmatlas.com/stats/
+ID,Idaho,29,2001619,1.45,86.2,24.1,https://upickfarmatlas.com/stats/
+CO,Colorado,27,5957493,0.45,96.3,29.6,https://upickfarmatlas.com/stats/
+AL,Alabama,22,5157699,0.43,81.8,13.6,https://upickfarmatlas.com/stats/
+UT,Utah,21,3503613,0.6,95.2,28.6,https://upickfarmatlas.com/stats/
+NE,Nebraska,19,2005465,0.95,94.7,26.3,https://upickfarmatlas.com/stats/
+OK,Oklahoma,19,4095393,0.46,100.0,21.1,https://upickfarmatlas.com/stats/
+RI,Rhode Island,19,1112308,1.71,100.0,42.1,https://upickfarmatlas.com/stats/
+LA,Louisiana,16,4597740,0.35,93.8,18.8,https://upickfarmatlas.com/stats/
+MS,Mississippi,13,2943045,0.44,92.3,15.4,https://upickfarmatlas.com/stats/
+MT,Montana,13,1137233,1.14,84.6,23.1,https://upickfarmatlas.com/stats/
+WV,West Virginia,13,1769979,0.73,92.3,30.8,https://upickfarmatlas.com/stats/
+AZ,Arizona,11,7582384,0.15,100.0,54.5,https://upickfarmatlas.com/stats/
+SD,South Dakota,11,924669,1.19,90.9,9.1,https://upickfarmatlas.com/stats/
+DE,Delaware,9,1051917,0.86,100.0,11.1,https://upickfarmatlas.com/stats/
+NM,New Mexico,4,2130256,0.19,75.0,25.0,https://upickfarmatlas.com/stats/
+AK,Alaska,3,740133,0.41,100.0,0.0,https://upickfarmatlas.com/stats/
+NV,Nevada,3,3267467,0.09,100.0,100.0,https://upickfarmatlas.com/stats/
+HI,Hawaii,2,1446146,0.14,100.0,0.0,https://upickfarmatlas.com/stats/
+ND,North Dakota,2,796568,0.25,50.0,0.0,https://upickfarmatlas.com/stats/
+WY,Wyoming,1,587618,0.17,100.0,100.0,https://upickfarmatlas.com/stats/
+DC,District of Columbia,0,702250,0.0,0.0,0.0,https://upickfarmatlas.com/stats/

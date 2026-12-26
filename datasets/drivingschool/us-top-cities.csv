@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,177,https://drivingschoolatlas.com/new-york/new-york/,https://drivingschoolatlas.com/stats/
+2,Houston,TX,Texas,120,https://drivingschoolatlas.com/texas/houston/,https://drivingschoolatlas.com/stats/
+3,Brooklyn,NY,New York,92,https://drivingschoolatlas.com/new-york/brooklyn/,https://drivingschoolatlas.com/stats/
+4,Los Angeles,CA,California,62,https://drivingschoolatlas.com/california/los-angeles/,https://drivingschoolatlas.com/stats/
+5,Phoenix,AZ,Arizona,57,https://drivingschoolatlas.com/arizona/phoenix/,https://drivingschoolatlas.com/stats/
+6,Bronx,NY,New York,53,https://drivingschoolatlas.com/new-york/bronx/,https://drivingschoolatlas.com/stats/
+7,Miami,FL,Florida,45,https://drivingschoolatlas.com/florida/miami/,https://drivingschoolatlas.com/stats/
+8,San Antonio,TX,Texas,42,https://drivingschoolatlas.com/texas/san-antonio/,https://drivingschoolatlas.com/stats/
+9,Baltimore,MD,Maryland,40,https://drivingschoolatlas.com/maryland/baltimore/,https://drivingschoolatlas.com/stats/
+10,Chicago,IL,Illinois,40,https://drivingschoolatlas.com/illinois/chicago/,https://drivingschoolatlas.com/stats/
+11,Austin,TX,Texas,38,https://drivingschoolatlas.com/texas/austin/,https://drivingschoolatlas.com/stats/
+12,Las Vegas,NV,Nevada,38,https://drivingschoolatlas.com/nevada/las-vegas/,https://drivingschoolatlas.com/stats/
+13,Orlando,FL,Florida,36,https://drivingschoolatlas.com/florida/orlando/,https://drivingschoolatlas.com/stats/
+14,San Jose,CA,California,36,https://drivingschoolatlas.com/california/san-jose/,https://drivingschoolatlas.com/stats/
+15,Seattle,WA,Washington,33,https://drivingschoolatlas.com/washington/seattle/,https://drivingschoolatlas.com/stats/
+16,Dallas,TX,Texas,31,https://drivingschoolatlas.com/texas/dallas/,https://drivingschoolatlas.com/stats/
+17,El Paso,TX,Texas,31,https://drivingschoolatlas.com/texas/el-paso/,https://drivingschoolatlas.com/stats/
+18,Bakersfield,CA,California,30,https://drivingschoolatlas.com/california/bakersfield/,https://drivingschoolatlas.com/stats/
+19,Philadelphia,PA,Pennsylvania,30,https://drivingschoolatlas.com/pennsylvania/philadelphia/,https://drivingschoolatlas.com/stats/
+20,Sacramento,CA,California,30,https://drivingschoolatlas.com/california/sacramento/,https://drivingschoolatlas.com/stats/
+21,Flushing,NY,New York,29,https://drivingschoolatlas.com/new-york/flushing/,https://drivingschoolatlas.com/stats/
+22,Fresno,CA,California,29,https://drivingschoolatlas.com/california/fresno/,https://drivingschoolatlas.com/stats/
+23,San Diego,CA,California,29,https://drivingschoolatlas.com/california/san-diego/,https://drivingschoolatlas.com/stats/
+24,Albuquerque,NM,New Mexico,26,https://drivingschoolatlas.com/new-mexico/albuquerque/,https://drivingschoolatlas.com/stats/
+25,Detroit,MI,Michigan,26,https://drivingschoolatlas.com/michigan/detroit/,https://drivingschoolatlas.com/stats/
+26,Richmond,VA,Virginia,26,https://drivingschoolatlas.com/virginia/richmond/,https://drivingschoolatlas.com/stats/
+27,Columbus,OH,Ohio,25,https://drivingschoolatlas.com/ohio/columbus/,https://drivingschoolatlas.com/stats/
+28,Stockton,CA,California,25,https://drivingschoolatlas.com/california/stockton/,https://drivingschoolatlas.com/stats/
+29,Tampa,FL,Florida,25,https://drivingschoolatlas.com/florida/tampa/,https://drivingschoolatlas.com/stats/
+30,Atlanta,GA,Georgia,24,https://drivingschoolatlas.com/georgia/atlanta/,https://drivingschoolatlas.com/stats/
+31,Fort Worth,TX,Texas,23,https://drivingschoolatlas.com/texas/fort-worth/,https://drivingschoolatlas.com/stats/
+32,Jacksonville,FL,Florida,23,https://drivingschoolatlas.com/florida/jacksonville/,https://drivingschoolatlas.com/stats/
+33,Baton Rouge,LA,Louisiana,22,https://drivingschoolatlas.com/louisiana/baton-rouge/,https://drivingschoolatlas.com/stats/
+34,Jamaica,NY,New York,22,https://drivingschoolatlas.com/new-york/jamaica/,https://drivingschoolatlas.com/stats/
+35,Silver Spring,MD,Maryland,22,https://drivingschoolatlas.com/maryland/silver-spring/,https://drivingschoolatlas.com/stats/
+36,Virginia Beach,VA,Virginia,22,https://drivingschoolatlas.com/virginia/virginia-beach/,https://drivingschoolatlas.com/stats/
+37,Irving,TX,Texas,21,https://drivingschoolatlas.com/texas/irving/,https://drivingschoolatlas.com/stats/
+38,Oklahoma City,OK,Oklahoma,21,https://drivingschoolatlas.com/oklahoma/oklahoma-city/,https://drivingschoolatlas.com/stats/
+39,San Francisco,CA,California,21,https://drivingschoolatlas.com/california/san-francisco/,https://drivingschoolatlas.com/stats/
+40,Tucson,AZ,Arizona,21,https://drivingschoolatlas.com/arizona/tucson/,https://drivingschoolatlas.com/stats/
+41,Charlotte,NC,North Carolina,20,https://drivingschoolatlas.com/north-carolina/charlotte/,https://drivingschoolatlas.com/stats/
+42,Cincinnati,OH,Ohio,20,https://drivingschoolatlas.com/ohio/cincinnati/,https://drivingschoolatlas.com/stats/
+43,Fontana,CA,California,19,https://drivingschoolatlas.com/california/fontana/,https://drivingschoolatlas.com/stats/
+44,Indianapolis,IN,Indiana,19,https://drivingschoolatlas.com/indiana/indianapolis/,https://drivingschoolatlas.com/stats/
+45,Hialeah,FL,Florida,18,https://drivingschoolatlas.com/florida/hialeah/,https://drivingschoolatlas.com/stats/
+46,Alexandria,VA,Virginia,17,https://drivingschoolatlas.com/virginia/alexandria/,https://drivingschoolatlas.com/stats/
+47,Denver,CO,Colorado,17,https://drivingschoolatlas.com/colorado/denver/,https://drivingschoolatlas.com/stats/
+48,Hayward,CA,California,17,https://drivingschoolatlas.com/california/hayward/,https://drivingschoolatlas.com/stats/
+49,Dearborn,MI,Michigan,16,https://drivingschoolatlas.com/michigan/dearborn/,https://drivingschoolatlas.com/stats/
+50,Katy,TX,Texas,16,https://drivingschoolatlas.com/texas/katy/,https://drivingschoolatlas.com/stats/
+51,Woodbridge,VA,Virginia,16,https://drivingschoolatlas.com/virginia/woodbridge/,https://drivingschoolatlas.com/stats/
+52,Bellevue,WA,Washington,15,https://drivingschoolatlas.com/washington/bellevue/,https://drivingschoolatlas.com/stats/
+53,Colorado Springs,CO,Colorado,15,https://drivingschoolatlas.com/colorado/colorado-springs/,https://drivingschoolatlas.com/stats/
+54,Jackson Heights,NY,New York,15,https://drivingschoolatlas.com/new-york/jackson-heights/,https://drivingschoolatlas.com/stats/
+55,Kent,WA,Washington,15,https://drivingschoolatlas.com/washington/kent/,https://drivingschoolatlas.com/stats/
+56,Marietta,GA,Georgia,15,https://drivingschoolatlas.com/georgia/marietta/,https://drivingschoolatlas.com/stats/
+57,Tacoma,WA,Washington,15,https://drivingschoolatlas.com/washington/tacoma/,https://drivingschoolatlas.com/stats/
+58,Wichita,KS,Kansas,15,https://drivingschoolatlas.com/kansas/wichita/,https://drivingschoolatlas.com/stats/
+59,Buffalo,NY,New York,14,https://drivingschoolatlas.com/new-york/buffalo/,https://drivingschoolatlas.com/stats/
+60,Cypress,TX,Texas,14,https://drivingschoolatlas.com/texas/cypress/,https://drivingschoolatlas.com/stats/
+61,Garland,TX,Texas,14,https://drivingschoolatlas.com/texas/garland/,https://drivingschoolatlas.com/stats/
+62,Milwaukee,WI,Wisconsin,14,https://drivingschoolatlas.com/wisconsin/milwaukee/,https://drivingschoolatlas.com/stats/
+63,Sugar Land,TX,Texas,14,https://drivingschoolatlas.com/texas/sugar-land/,https://drivingschoolatlas.com/stats/
+64,Tempe,AZ,Arizona,14,https://drivingschoolatlas.com/arizona/tempe/,https://drivingschoolatlas.com/stats/
+65,Kissimmee,FL,Florida,13,https://drivingschoolatlas.com/florida/kissimmee/,https://drivingschoolatlas.com/stats/
+66,McAllen,TX,Texas,13,https://drivingschoolatlas.com/texas/mcallen/,https://drivingschoolatlas.com/stats/
+67,Modesto,CA,California,13,https://drivingschoolatlas.com/california/modesto/,https://drivingschoolatlas.com/stats/
+68,Arlington,TX,Texas,12,https://drivingschoolatlas.com/texas/arlington/,https://drivingschoolatlas.com/stats/
+69,Boston,MA,Massachusetts,12,https://drivingschoolatlas.com/massachusetts/boston/,https://drivingschoolatlas.com/stats/
+70,Columbia,SC,South Carolina,12,https://drivingschoolatlas.com/south-carolina/columbia/,https://drivingschoolatlas.com/stats/
+71,Hyattsville,MD,Maryland,12,https://drivingschoolatlas.com/maryland/hyattsville/,https://drivingschoolatlas.com/stats/
+72,Irvine,CA,California,12,https://drivingschoolatlas.com/california/irvine/,https://drivingschoolatlas.com/stats/
+73,Manassas,VA,Virginia,12,https://drivingschoolatlas.com/virginia/manassas/,https://drivingschoolatlas.com/stats/
+74,Mesa,AZ,Arizona,12,https://drivingschoolatlas.com/arizona/mesa/,https://drivingschoolatlas.com/stats/
+75,Plano,TX,Texas,12,https://drivingschoolatlas.com/texas/plano/,https://drivingschoolatlas.com/stats/
+76,Riverside,CA,California,12,https://drivingschoolatlas.com/california/riverside/,https://drivingschoolatlas.com/stats/
+77,Rochester,NY,New York,12,https://drivingschoolatlas.com/new-york/rochester/,https://drivingschoolatlas.com/stats/
+78,San Bernardino,CA,California,12,https://drivingschoolatlas.com/california/san-bernardino/,https://drivingschoolatlas.com/stats/
+79,Boca Raton,FL,Florida,11,https://drivingschoolatlas.com/florida/boca-raton/,https://drivingschoolatlas.com/stats/
+80,Falls Church,VA,Virginia,11,https://drivingschoolatlas.com/virginia/falls-church/,https://drivingschoolatlas.com/stats/
+81,Flint,MI,Michigan,11,https://drivingschoolatlas.com/michigan/flint/,https://drivingschoolatlas.com/stats/
+82,Fremont,CA,California,11,https://drivingschoolatlas.com/california/fremont/,https://drivingschoolatlas.com/stats/
+83,Henrico,VA,Virginia,11,https://drivingschoolatlas.com/virginia/henrico/,https://drivingschoolatlas.com/stats/
+84,Laredo,TX,Texas,11,https://drivingschoolatlas.com/texas/laredo/,https://drivingschoolatlas.com/stats/
+85,Mesquite,TX,Texas,11,https://drivingschoolatlas.com/texas/mesquite/,https://drivingschoolatlas.com/stats/
+86,Salt Lake City,UT,Utah,11,https://drivingschoolatlas.com/utah/salt-lake-city/,https://drivingschoolatlas.com/stats/
+87,Vancouver,WA,Washington,11,https://drivingschoolatlas.com/washington/vancouver/,https://drivingschoolatlas.com/stats/
+88,Anaheim,CA,California,10,https://drivingschoolatlas.com/california/anaheim/,https://drivingschoolatlas.com/stats/
+89,Boise,ID,Idaho,10,https://drivingschoolatlas.com/idaho/boise/,https://drivingschoolatlas.com/stats/
+90,Brockton,MA,Massachusetts,10,https://drivingschoolatlas.com/massachusetts/brockton/,https://drivingschoolatlas.com/stats/
+91,Chesapeake,VA,Virginia,10,https://drivingschoolatlas.com/virginia/chesapeake/,https://drivingschoolatlas.com/stats/
+92,Corpus Christi,TX,Texas,10,https://drivingschoolatlas.com/texas/corpus-christi/,https://drivingschoolatlas.com/stats/
+93,Fairfax,VA,Virginia,10,https://drivingschoolatlas.com/virginia/fairfax/,https://drivingschoolatlas.com/stats/
+94,Greenville,SC,South Carolina,10,https://drivingschoolatlas.com/south-carolina/greenville/,https://drivingschoolatlas.com/stats/
+95,Lancaster,CA,California,10,https://drivingschoolatlas.com/california/lancaster/,https://drivingschoolatlas.com/stats/
+96,Lynnwood,WA,Washington,10,https://drivingschoolatlas.com/washington/lynnwood/,https://drivingschoolatlas.com/stats/
+97,Naples,FL,Florida,10,https://drivingschoolatlas.com/florida/naples/,https://drivingschoolatlas.com/stats/
+98,Raleigh,NC,North Carolina,10,https://drivingschoolatlas.com/north-carolina/raleigh/,https://drivingschoolatlas.com/stats/
+99,Richardson,TX,Texas,10,https://drivingschoolatlas.com/texas/richardson/,https://drivingschoolatlas.com/stats/
+100,Spring,TX,Texas,10,https://drivingschoolatlas.com/texas/spring/,https://drivingschoolatlas.com/stats/
+101,Springfield,MO,Missouri,10,https://drivingschoolatlas.com/missouri/springfield/,https://drivingschoolatlas.com/stats/
+102,Stamford,CT,Connecticut,10,https://drivingschoolatlas.com/connecticut/stamford/,https://drivingschoolatlas.com/stats/
+103,Staten Island,NY,New York,10,https://drivingschoolatlas.com/new-york/staten-island/,https://drivingschoolatlas.com/stats/
+104,Sterling Heights,MI,Michigan,10,https://drivingschoolatlas.com/michigan/sterling-heights/,https://drivingschoolatlas.com/stats/
+105,Tulsa,OK,Oklahoma,10,https://drivingschoolatlas.com/oklahoma/tulsa/,https://drivingschoolatlas.com/stats/
+106,Washington,DC,District of Columbia,10,https://drivingschoolatlas.com/district-of-columbia/washington/,https://drivingschoolatlas.com/stats/
+107,Auburn,WA,Washington,9,https://drivingschoolatlas.com/washington/auburn/,https://drivingschoolatlas.com/stats/
+108,Carlsbad,CA,California,9,https://drivingschoolatlas.com/california/carlsbad/,https://drivingschoolatlas.com/stats/
+109,Cleveland,OH,Ohio,9,https://drivingschoolatlas.com/ohio/cleveland/,https://drivingschoolatlas.com/stats/
+110,Conyers,GA,Georgia,9,https://drivingschoolatlas.com/georgia/conyers/,https://drivingschoolatlas.com/stats/
+111,Corona,CA,California,9,https://drivingschoolatlas.com/california/corona/,https://drivingschoolatlas.com/stats/
+112,Edinburg,TX,Texas,9,https://drivingschoolatlas.com/texas/edinburg/,https://drivingschoolatlas.com/stats/
+113,Federal Way,WA,Washington,9,https://drivingschoolatlas.com/washington/federal-way/,https://drivingschoolatlas.com/stats/
+114,Frederick,MD,Maryland,9,https://drivingschoolatlas.com/maryland/frederick/,https://drivingschoolatlas.com/stats/
+115,Fredericksburg,VA,Virginia,9,https://drivingschoolatlas.com/virginia/fredericksburg/,https://drivingschoolatlas.com/stats/
+116,Lake Charles,LA,Louisiana,9,https://drivingschoolatlas.com/louisiana/lake-charles/,https://drivingschoolatlas.com/stats/
+117,Lakeland,FL,Florida,9,https://drivingschoolatlas.com/florida/lakeland/,https://drivingschoolatlas.com/stats/
+118,Livonia,MI,Michigan,9,https://drivingschoolatlas.com/michigan/livonia/,https://drivingschoolatlas.com/stats/
+119,New Orleans,LA,Louisiana,9,https://drivingschoolatlas.com/louisiana/new-orleans/,https://drivingschoolatlas.com/stats/
+120,Newport News,VA,Virginia,9,https://drivingschoolatlas.com/virginia/newport-news/,https://drivingschoolatlas.com/stats/
+121,Ocala,FL,Florida,9,https://drivingschoolatlas.com/florida/ocala/,https://drivingschoolatlas.com/stats/
+122,Portland,OR,Oregon,9,https://drivingschoolatlas.com/oregon/portland/,https://drivingschoolatlas.com/stats/
+123,Providence,RI,Rhode Island,9,https://drivingschoolatlas.com/rhode-island/providence/,https://drivingschoolatlas.com/stats/
+124,Rock Hill,SC,South Carolina,9,https://drivingschoolatlas.com/south-carolina/rock-hill/,https://drivingschoolatlas.com/stats/
+125,Santa Ana,CA,California,9,https://drivingschoolatlas.com/california/santa-ana/,https://drivingschoolatlas.com/stats/
+126,Shreveport,LA,Louisiana,9,https://drivingschoolatlas.com/louisiana/shreveport/,https://drivingschoolatlas.com/stats/
+127,Simi Valley,CA,California,9,https://drivingschoolatlas.com/california/simi-valley/,https://drivingschoolatlas.com/stats/
+128,Sterling,VA,Virginia,9,https://drivingschoolatlas.com/virginia/sterling/,https://drivingschoolatlas.com/stats/
+129,Anchorage,AK,Alaska,8,https://drivingschoolatlas.com/alaska/anchorage/,https://drivingschoolatlas.com/stats/
+130,Ann Arbor,MI,Michigan,8,https://drivingschoolatlas.com/michigan/ann-arbor/,https://drivingschoolatlas.com/stats/
+131,Baytown,TX,Texas,8,https://drivingschoolatlas.com/texas/baytown/,https://drivingschoolatlas.com/stats/
+132,Chantilly,VA,Virginia,8,https://drivingschoolatlas.com/virginia/chantilly/,https://drivingschoolatlas.com/stats/
+133,Columbus,GA,Georgia,8,https://drivingschoolatlas.com/georgia/columbus/,https://drivingschoolatlas.com/stats/
+134,El Cajon,CA,California,8,https://drivingschoolatlas.com/california/el-cajon/,https://drivingschoolatlas.com/stats/
+135,Escondido,CA,California,8,https://drivingschoolatlas.com/california/escondido/,https://drivingschoolatlas.com/stats/
+136,Fort Lauderdale,FL,Florida,8,https://drivingschoolatlas.com/florida/fort-lauderdale/,https://drivingschoolatlas.com/stats/
+137,Gainesville,FL,Florida,8,https://drivingschoolatlas.com/florida/gainesville/,https://drivingschoolatlas.com/stats/
+138,Gaithersburg,MD,Maryland,8,https://drivingschoolatlas.com/maryland/gaithersburg/,https://drivingschoolatlas.com/stats/
+139,Garden Grove,CA,California,8,https://drivingschoolatlas.com/california/garden-grove/,https://drivingschoolatlas.com/stats/
+140,Glen Burnie,MD,Maryland,8,https://drivingschoolatlas.com/maryland/glen-burnie/,https://drivingschoolatlas.com/stats/
+141,Glendale,AZ,Arizona,8,https://drivingschoolatlas.com/arizona/glendale/,https://drivingschoolatlas.com/stats/
+142,Grand Rapids,MI,Michigan,8,https://drivingschoolatlas.com/michigan/grand-rapids/,https://drivingschoolatlas.com/stats/
+143,Greenwood,IN,Indiana,8,https://drivingschoolatlas.com/indiana/greenwood/,https://drivingschoolatlas.com/stats/
+144,Long Beach,CA,California,8,https://drivingschoolatlas.com/california/long-beach/,https://drivingschoolatlas.com/stats/
+145,Memphis,TN,Tennessee,8,https://drivingschoolatlas.com/tennessee/memphis/,https://drivingschoolatlas.com/stats/
+146,Metairie,LA,Louisiana,8,https://drivingschoolatlas.com/louisiana/metairie/,https://drivingschoolatlas.com/stats/
+147,Miramar,FL,Florida,8,https://drivingschoolatlas.com/florida/miramar/,https://drivingschoolatlas.com/stats/
+148,New Iberia,LA,Louisiana,8,https://drivingschoolatlas.com/louisiana/new-iberia/,https://drivingschoolatlas.com/stats/
+149,Overland Park,KS,Kansas,8,https://drivingschoolatlas.com/kansas/overland-park/,https://drivingschoolatlas.com/stats/
+150,Pittsburgh,PA,Pennsylvania,8,https://drivingschoolatlas.com/pennsylvania/pittsburgh/,https://drivingschoolatlas.com/stats/
+151,Renton,WA,Washington,8,https://drivingschoolatlas.com/washington/renton/,https://drivingschoolatlas.com/stats/
+152,Round Rock,TX,Texas,8,https://drivingschoolatlas.com/texas/round-rock/,https://drivingschoolatlas.com/stats/
+153,Santa Clara,CA,California,8,https://drivingschoolatlas.com/california/santa-clara/,https://drivingschoolatlas.com/stats/
+154,Scottsdale,AZ,Arizona,8,https://drivingschoolatlas.com/arizona/scottsdale/,https://drivingschoolatlas.com/stats/
+155,Summerville,SC,South Carolina,8,https://drivingschoolatlas.com/south-carolina/summerville/,https://drivingschoolatlas.com/stats/
+156,West Palm Beach,FL,Florida,8,https://drivingschoolatlas.com/florida/west-palm-beach/,https://drivingschoolatlas.com/stats/
+157,West Valley City,UT,Utah,8,https://drivingschoolatlas.com/utah/west-valley-city/,https://drivingschoolatlas.com/stats/
+158,Yuba City,CA,California,8,https://drivingschoolatlas.com/california/yuba-city/,https://drivingschoolatlas.com/stats/
+159,Abilene,TX,Texas,7,https://drivingschoolatlas.com/texas/abilene/,https://drivingschoolatlas.com/stats/
+160,Albany,NY,New York,7,https://drivingschoolatlas.com/new-york/albany/,https://drivingschoolatlas.com/stats/
+161,Alpharetta,GA,Georgia,7,https://drivingschoolatlas.com/georgia/alpharetta/,https://drivingschoolatlas.com/stats/
+162,Aurora,CO,Colorado,7,https://drivingschoolatlas.com/colorado/aurora/,https://drivingschoolatlas.com/stats/
+163,Bridgeport,CT,Connecticut,7,https://drivingschoolatlas.com/connecticut/bridgeport/,https://drivingschoolatlas.com/stats/
+164,Buford,GA,Georgia,7,https://drivingschoolatlas.com/georgia/buford/,https://drivingschoolatlas.com/stats/
+165,Clifton,NJ,New Jersey,7,https://drivingschoolatlas.com/new-jersey/clifton/,https://drivingschoolatlas.com/stats/
+166,Costa Mesa,CA,California,7,https://drivingschoolatlas.com/california/costa-mesa/,https://drivingschoolatlas.com/stats/
+167,Danbury,CT,Connecticut,7,https://drivingschoolatlas.com/connecticut/danbury/,https://drivingschoolatlas.com/stats/
+168,Dayton,OH,Ohio,7,https://drivingschoolatlas.com/ohio/dayton/,https://drivingschoolatlas.com/stats/
+169,Decatur,GA,Georgia,7,https://drivingschoolatlas.com/georgia/decatur/,https://drivingschoolatlas.com/stats/
+170,Dublin,OH,Ohio,7,https://drivingschoolatlas.com/ohio/dublin/,https://drivingschoolatlas.com/stats/
+171,Elizabeth,NJ,New Jersey,7,https://drivingschoolatlas.com/new-jersey/elizabeth/,https://drivingschoolatlas.com/stats/
+172,Everett,WA,Washington,7,https://drivingschoolatlas.com/washington/everett/,https://drivingschoolatlas.com/stats/
+173,Frisco,TX,Texas,7,https://drivingschoolatlas.com/texas/frisco/,https://drivingschoolatlas.com/stats/
+174,Glendale,CA,California,7,https://drivingschoolatlas.com/california/glendale/,https://drivingschoolatlas.com/stats/
+175,Greensboro,NC,North Carolina,7,https://drivingschoolatlas.com/north-carolina/greensboro/,https://drivingschoolatlas.com/stats/
+176,Greer,SC,South Carolina,7,https://drivingschoolatlas.com/south-carolina/greer/,https://drivingschoolatlas.com/stats/
+177,Kennesaw,GA,Georgia,7,https://drivingschoolatlas.com/georgia/kennesaw/,https://drivingschoolatlas.com/stats/
+178,Kenosha,WI,Wisconsin,7,https://drivingschoolatlas.com/wisconsin/kenosha/,https://drivingschoolatlas.com/stats/
+179,Knoxville,TN,Tennessee,7,https://drivingschoolatlas.com/tennessee/knoxville/,https://drivingschoolatlas.com/stats/
+180,Lafayette,LA,Louisiana,7,https://drivingschoolatlas.com/louisiana/lafayette/,https://drivingschoolatlas.com/stats/
+181,Medina,OH,Ohio,7,https://drivingschoolatlas.com/ohio/medina/,https://drivingschoolatlas.com/stats/
+182,Nashville,TN,Tennessee,7,https://drivingschoolatlas.com/tennessee/nashville/,https://drivingschoolatlas.com/stats/
+183,North Andover,MA,Massachusetts,7,https://drivingschoolatlas.com/massachusetts/north-andover/,https://drivingschoolatlas.com/stats/
+184,North Chesterfield,VA,Virginia,7,https://drivingschoolatlas.com/virginia/north-chesterfield/,https://drivingschoolatlas.com/stats/
+185,Oakland,CA,California,7,https://drivingschoolatlas.com/california/oakland/,https://drivingschoolatlas.com/stats/
+186,Oakland Park,FL,Florida,7,https://drivingschoolatlas.com/florida/oakland-park/,https://drivingschoolatlas.com/stats/
+187,Ozone Park,NY,New York,7,https://drivingschoolatlas.com/new-york/ozone-park/,https://drivingschoolatlas.com/stats/
+188,Princeton,NJ,New Jersey,7,https://drivingschoolatlas.com/new-jersey/princeton/,https://drivingschoolatlas.com/stats/
+189,Puyallup,WA,Washington,7,https://drivingschoolatlas.com/washington/puyallup/,https://drivingschoolatlas.com/stats/
+190,Redding,CA,California,7,https://drivingschoolatlas.com/california/redding/,https://drivingschoolatlas.com/stats/
+191,Roanoke,VA,Virginia,7,https://drivingschoolatlas.com/virginia/roanoke/,https://drivingschoolatlas.com/stats/
+192,Salisbury,MD,Maryland,7,https://drivingschoolatlas.com/maryland/salisbury/,https://drivingschoolatlas.com/stats/
+193,St. Louis,MO,Missouri,7,https://drivingschoolatlas.com/missouri/st-louis/,https://drivingschoolatlas.com/stats/
+194,Tallahassee,FL,Florida,7,https://drivingschoolatlas.com/florida/tallahassee/,https://drivingschoolatlas.com/stats/
+195,Trenton,NJ,New Jersey,7,https://drivingschoolatlas.com/new-jersey/trenton/,https://drivingschoolatlas.com/stats/
+196,Union,NJ,New Jersey,7,https://drivingschoolatlas.com/new-jersey/union/,https://drivingschoolatlas.com/stats/
+197,Yonkers,NY,New York,7,https://drivingschoolatlas.com/new-york/yonkers/,https://drivingschoolatlas.com/stats/
+198,Anderson,SC,South Carolina,6,https://drivingschoolatlas.com/south-carolina/anderson/,https://drivingschoolatlas.com/stats/
+199,Bellingham,WA,Washington,6,https://drivingschoolatlas.com/washington/bellingham/,https://drivingschoolatlas.com/stats/
+200,Bloomfield Hills,MI,Michigan,6,https://drivingschoolatlas.com/michigan/bloomfield-hills/,https://drivingschoolatlas.com/stats/
+201,Brooksville,FL,Florida,6,https://drivingschoolatlas.com/florida/brooksville/,https://drivingschoolatlas.com/stats/
+202,Brownsville,TX,Texas,6,https://drivingschoolatlas.com/texas/brownsville/,https://drivingschoolatlas.com/stats/
+203,Campbell,CA,California,6,https://drivingschoolatlas.com/california/campbell/,https://drivingschoolatlas.com/stats/
+204,Canton,OH,Ohio,6,https://drivingschoolatlas.com/ohio/canton/,https://drivingschoolatlas.com/stats/
+205,Carrollton,TX,Texas,6,https://drivingschoolatlas.com/texas/carrollton/,https://drivingschoolatlas.com/stats/
+206,Chandler,AZ,Arizona,6,https://drivingschoolatlas.com/arizona/chandler/,https://drivingschoolatlas.com/stats/
+207,Commerce City,CO,Colorado,6,https://drivingschoolatlas.com/colorado/commerce-city/,https://drivingschoolatlas.com/stats/
+208,Concord,NC,North Carolina,6,https://drivingschoolatlas.com/north-carolina/concord/,https://drivingschoolatlas.com/stats/
+209,Corona,NY,New York,6,https://drivingschoolatlas.com/new-york/corona/,https://drivingschoolatlas.com/stats/
+210,Davie,FL,Florida,6,https://drivingschoolatlas.com/florida/davie/,https://drivingschoolatlas.com/stats/
+211,Denton,TX,Texas,6,https://drivingschoolatlas.com/texas/denton/,https://drivingschoolatlas.com/stats/
+212,Dumont,NJ,New Jersey,6,https://drivingschoolatlas.com/new-jersey/dumont/,https://drivingschoolatlas.com/stats/
+213,Dundalk,MD,Maryland,6,https://drivingschoolatlas.com/maryland/dundalk/,https://drivingschoolatlas.com/stats/
+214,Durham,NC,North Carolina,6,https://drivingschoolatlas.com/north-carolina/durham/,https://drivingschoolatlas.com/stats/
+215,Easley,SC,South Carolina,6,https://drivingschoolatlas.com/south-carolina/easley/,https://drivingschoolatlas.com/stats/
+216,Fort Collins,CO,Colorado,6,https://drivingschoolatlas.com/colorado/fort-collins/,https://drivingschoolatlas.com/stats/
+217,Fort Wayne,IN,Indiana,6,https://drivingschoolatlas.com/indiana/fort-wayne/,https://drivingschoolatlas.com/stats/
+218,Hicksville,NY,New York,6,https://drivingschoolatlas.com/new-york/hicksville/,https://drivingschoolatlas.com/stats/
+219,Hilliard,OH,Ohio,6,https://drivingschoolatlas.com/ohio/hilliard/,https://drivingschoolatlas.com/stats/
+220,Humble,TX,Texas,6,https://drivingschoolatlas.com/texas/humble/,https://drivingschoolatlas.com/stats/
+221,Jersey City,NJ,New Jersey,6,https://drivingschoolatlas.com/new-jersey/jersey-city/,https://drivingschoolatlas.com/stats/
+222,Kennewick,WA,Washington,6,https://drivingschoolatlas.com/washington/kennewick/,https://drivingschoolatlas.com/stats/
+223,Kirkland,WA,Washington,6,https://drivingschoolatlas.com/washington/kirkland/,https://drivingschoolatlas.com/stats/
+224,Laguna Hills,CA,California,6,https://drivingschoolatlas.com/california/laguna-hills/,https://drivingschoolatlas.com/stats/
+225,Lakewood,CO,Colorado,6,https://drivingschoolatlas.com/colorado/lakewood/,https://drivingschoolatlas.com/stats/
+226,Little Rock,AR,Arkansas,6,https://drivingschoolatlas.com/arkansas/little-rock/,https://drivingschoolatlas.com/stats/
+227,Littleton,CO,Colorado,6,https://drivingschoolatlas.com/colorado/littleton/,https://drivingschoolatlas.com/stats/
+228,Louisville,KY,Kentucky,6,https://drivingschoolatlas.com/kentucky/louisville/,https://drivingschoolatlas.com/stats/
+229,Lowell,MA,Massachusetts,6,https://drivingschoolatlas.com/massachusetts/lowell/,https://drivingschoolatlas.com/stats/
+230,Lynn,MA,Massachusetts,6,https://drivingschoolatlas.com/massachusetts/lynn/,https://drivingschoolatlas.com/stats/
+231,Manchester,NH,New Hampshire,6,https://drivingschoolatlas.com/new-hampshire/manchester/,https://drivingschoolatlas.com/stats/
+232,Mission,TX,Texas,6,https://drivingschoolatlas.com/texas/mission/,https://drivingschoolatlas.com/stats/
+233,Mission Viejo,CA,California,6,https://drivingschoolatlas.com/california/mission-viejo/,https://drivingschoolatlas.com/stats/
+234,Missouri City,TX,Texas,6,https://drivingschoolatlas.com/texas/missouri-city/,https://drivingschoolatlas.com/stats/
+235,Mukilteo,WA,Washington,6,https://drivingschoolatlas.com/washington/mukilteo/,https://drivingschoolatlas.com/stats/
+236,Murrieta,CA,California,6,https://drivingschoolatlas.com/california/murrieta/,https://drivingschoolatlas.com/stats/
+237,Naperville,IL,Illinois,6,https://drivingschoolatlas.com/illinois/naperville/,https://drivingschoolatlas.com/stats/
+238,Norcross,GA,Georgia,6,https://drivingschoolatlas.com/georgia/norcross/,https://drivingschoolatlas.com/stats/
+239,North Miami,FL,Florida,6,https://drivingschoolatlas.com/florida/north-miami/,https://drivingschoolatlas.com/stats/
+240,Odessa,TX,Texas,6,https://drivingschoolatlas.com/texas/odessa/,https://drivingschoolatlas.com/stats/
+241,Omaha,NE,Nebraska,6,https://drivingschoolatlas.com/nebraska/omaha/,https://drivingschoolatlas.com/stats/
+242,Oxnard,CA,California,6,https://drivingschoolatlas.com/california/oxnard/,https://drivingschoolatlas.com/stats/
+243,Palmdale,CA,California,6,https://drivingschoolatlas.com/california/palmdale/,https://drivingschoolatlas.com/stats/
+244,Pasadena,CA,California,6,https://drivingschoolatlas.com/california/pasadena/,https://drivingschoolatlas.com/stats/
+245,Pasco,WA,Washington,6,https://drivingschoolatlas.com/washington/pasco/,https://drivingschoolatlas.com/stats/
+246,Portland,ME,Maine,6,https://drivingschoolatlas.com/maine/portland/,https://drivingschoolatlas.com/stats/
+247,Rancho Cucamonga,CA,California,6,https://drivingschoolatlas.com/california/rancho-cucamonga/,https://drivingschoolatlas.com/stats/
+248,Reno,NV,Nevada,6,https://drivingschoolatlas.com/nevada/reno/,https://drivingschoolatlas.com/stats/
+249,Rochester Hills,MI,Michigan,6,https://drivingschoolatlas.com/michigan/rochester-hills/,https://drivingschoolatlas.com/stats/
+250,Rockville,MD,Maryland,6,https://drivingschoolatlas.com/maryland/rockville/,https://drivingschoolatlas.com/stats/

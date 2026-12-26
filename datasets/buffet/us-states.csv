@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+TX,Texas,322,31290831,1.03,88.2,6.8,https://buffetatlas.com/stats/
+FL,Florida,220,23372215,0.94,77.7,4.5,https://buffetatlas.com/stats/
+CA,California,208,39431263,0.53,79.8,1.4,https://buffetatlas.com/stats/
+GA,Georgia,160,11180878,1.43,80.0,7.5,https://buffetatlas.com/stats/
+NY,New York,119,19867248,0.6,72.3,5.9,https://buffetatlas.com/stats/
+PA,Pennsylvania,118,13078751,0.9,77.1,8.5,https://buffetatlas.com/stats/
+NC,North Carolina,112,11046024,1.01,83.0,10.7,https://buffetatlas.com/stats/
+OH,Ohio,108,11883304,0.91,84.3,3.7,https://buffetatlas.com/stats/
+IL,Illinois,105,12710158,0.83,78.1,6.7,https://buffetatlas.com/stats/
+IA,Iowa,98,3241488,3.02,89.8,5.1,https://buffetatlas.com/stats/
+MN,Minnesota,88,5793151,1.52,89.8,5.7,https://buffetatlas.com/stats/
+WI,Wisconsin,79,5960975,1.33,92.4,7.6,https://buffetatlas.com/stats/
+VA,Virginia,78,8811195,0.89,78.2,2.6,https://buffetatlas.com/stats/
+IN,Indiana,77,6924275,1.11,79.2,6.5,https://buffetatlas.com/stats/
+MO,Missouri,77,6245466,1.23,84.4,6.5,https://buffetatlas.com/stats/
+TN,Tennessee,71,7227750,0.98,90.1,1.4,https://buffetatlas.com/stats/
+AL,Alabama,66,5157699,1.28,81.8,4.5,https://buffetatlas.com/stats/
+SC,South Carolina,62,5478831,1.13,75.8,6.5,https://buffetatlas.com/stats/
+MI,Michigan,58,10140459,0.57,79.3,8.6,https://buffetatlas.com/stats/
+LA,Louisiana,52,4597740,1.13,90.4,9.6,https://buffetatlas.com/stats/
+NJ,New Jersey,52,9500851,0.55,80.8,0.0,https://buffetatlas.com/stats/
+AZ,Arizona,51,7582384,0.67,86.3,7.8,https://buffetatlas.com/stats/
+KY,Kentucky,50,4588372,1.09,86.0,0.0,https://buffetatlas.com/stats/
+MD,Maryland,46,6263220,0.73,78.3,0.0,https://buffetatlas.com/stats/
+MS,Mississippi,44,2943045,1.5,70.5,4.5,https://buffetatlas.com/stats/
+OK,Oklahoma,43,4095393,1.05,76.7,7.0,https://buffetatlas.com/stats/
+CO,Colorado,37,5957493,0.62,83.8,2.7,https://buffetatlas.com/stats/
+KS,Kansas,36,2970606,1.21,83.3,2.8,https://buffetatlas.com/stats/
+WA,Washington,36,7958180,0.45,77.8,0.0,https://buffetatlas.com/stats/
+NE,Nebraska,34,2005465,1.7,91.2,8.8,https://buffetatlas.com/stats/
+NV,Nevada,32,3267467,0.98,71.9,9.4,https://buffetatlas.com/stats/
+UT,Utah,31,3503613,0.88,93.5,6.5,https://buffetatlas.com/stats/
+AR,Arkansas,30,3088354,0.97,76.7,6.7,https://buffetatlas.com/stats/
+CT,Connecticut,25,3675069,0.68,68.0,12.0,https://buffetatlas.com/stats/
+SD,South Dakota,23,924669,2.49,100.0,4.3,https://buffetatlas.com/stats/
+ND,North Dakota,22,796568,2.76,95.5,4.5,https://buffetatlas.com/stats/
+MA,Massachusetts,21,7136171,0.29,95.2,0.0,https://buffetatlas.com/stats/
+NM,New Mexico,19,2130256,0.89,89.5,10.5,https://buffetatlas.com/stats/
+OR,Oregon,18,4272371,0.42,61.1,5.6,https://buffetatlas.com/stats/
+WV,West Virginia,14,1769979,0.79,92.9,7.1,https://buffetatlas.com/stats/
+ID,Idaho,12,2001619,0.6,83.3,0.0,https://buffetatlas.com/stats/
+MT,Montana,11,1137233,0.97,100.0,0.0,https://buffetatlas.com/stats/
+DE,Delaware,9,1051917,0.86,66.7,11.1,https://buffetatlas.com/stats/
+ME,Maine,7,1405012,0.5,71.4,0.0,https://buffetatlas.com/stats/
+RI,Rhode Island,7,1112308,0.63,57.1,0.0,https://buffetatlas.com/stats/
+HI,Hawaii,5,1446146,0.35,60.0,0.0,https://buffetatlas.com/stats/
+NH,New Hampshire,5,1409032,0.35,80.0,0.0,https://buffetatlas.com/stats/
+AK,Alaska,3,740133,0.41,33.3,0.0,https://buffetatlas.com/stats/
+WY,Wyoming,3,587618,0.51,66.7,0.0,https://buffetatlas.com/stats/
+VT,Vermont,2,648493,0.31,50.0,0.0,https://buffetatlas.com/stats/
+DC,District of Columbia,0,702250,0.0,0.0,0.0,https://buffetatlas.com/stats/

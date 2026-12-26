@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,2489,39431263,6.31,45.2,10.6,https://drycleaneratlas.com/stats/
+TX,Texas,1985,31290831,6.34,52.2,8.1,https://drycleaneratlas.com/stats/
+NY,New York,1698,19867248,8.55,34.6,9.2,https://drycleaneratlas.com/stats/
+FL,Florida,1450,23372215,6.2,47.5,15.2,https://drycleaneratlas.com/stats/
+IL,Illinois,883,12710158,6.95,43.6,12.7,https://drycleaneratlas.com/stats/
+NJ,New Jersey,760,9500851,8.0,41.8,8.7,https://drycleaneratlas.com/stats/
+GA,Georgia,714,11180878,6.39,40.1,9.4,https://drycleaneratlas.com/stats/
+PA,Pennsylvania,634,13078751,4.85,44.5,12.9,https://drycleaneratlas.com/stats/
+MA,Massachusetts,554,7136171,7.76,49.3,12.3,https://drycleaneratlas.com/stats/
+VA,Virginia,532,8811195,6.04,45.3,14.7,https://drycleaneratlas.com/stats/
+NC,North Carolina,519,11046024,4.7,49.1,12.5,https://drycleaneratlas.com/stats/
+OH,Ohio,475,11883304,4.0,60.4,18.1,https://drycleaneratlas.com/stats/
+MI,Michigan,441,10140459,4.35,48.3,16.3,https://drycleaneratlas.com/stats/
+MD,Maryland,397,6263220,6.34,39.3,11.8,https://drycleaneratlas.com/stats/
+CO,Colorado,326,5957493,5.47,46.3,16.9,https://drycleaneratlas.com/stats/
+TN,Tennessee,316,7227750,4.37,52.5,13.9,https://drycleaneratlas.com/stats/
+WA,Washington,306,7958180,3.85,38.9,8.5,https://drycleaneratlas.com/stats/
+AZ,Arizona,287,7582384,3.79,52.6,14.6,https://drycleaneratlas.com/stats/
+MO,Missouri,262,6245466,4.2,54.2,8.4,https://drycleaneratlas.com/stats/
+SC,South Carolina,259,5478831,4.73,49.4,11.6,https://drycleaneratlas.com/stats/
+IN,Indiana,239,6924275,3.45,60.3,13.0,https://drycleaneratlas.com/stats/
+LA,Louisiana,239,4597740,5.2,43.5,6.3,https://drycleaneratlas.com/stats/
+CT,Connecticut,231,3675069,6.29,50.6,16.0,https://drycleaneratlas.com/stats/
+AL,Alabama,215,5157699,4.17,57.2,14.4,https://drycleaneratlas.com/stats/
+WI,Wisconsin,204,5960975,3.42,51.0,14.2,https://drycleaneratlas.com/stats/
+MN,Minnesota,178,5793151,3.07,70.2,11.8,https://drycleaneratlas.com/stats/
+OK,Oklahoma,176,4095393,4.3,48.9,9.1,https://drycleaneratlas.com/stats/
+NV,Nevada,164,3267467,5.02,54.9,13.4,https://drycleaneratlas.com/stats/
+KY,Kentucky,156,4588372,3.4,57.7,17.9,https://drycleaneratlas.com/stats/
+OR,Oregon,140,4272371,3.28,48.6,12.9,https://drycleaneratlas.com/stats/
+KS,Kansas,135,2970606,4.54,51.9,8.1,https://drycleaneratlas.com/stats/
+AR,Arkansas,127,3088354,4.11,59.1,19.7,https://drycleaneratlas.com/stats/
+MS,Mississippi,126,2943045,4.28,42.1,8.7,https://drycleaneratlas.com/stats/
+UT,Utah,119,3503613,3.4,68.9,37.0,https://drycleaneratlas.com/stats/
+DC,District of Columbia,100,702250,14.24,35.0,8.0,https://drycleaneratlas.com/stats/
+IA,Iowa,83,3241488,2.56,57.8,16.9,https://drycleaneratlas.com/stats/
+NM,New Mexico,82,2130256,3.85,47.6,9.8,https://drycleaneratlas.com/stats/
+NE,Nebraska,71,2005465,3.54,54.9,22.5,https://drycleaneratlas.com/stats/
+RI,Rhode Island,67,1112308,6.02,47.8,23.9,https://drycleaneratlas.com/stats/
+DE,Delaware,60,1051917,5.7,43.3,6.7,https://drycleaneratlas.com/stats/
+NH,New Hampshire,50,1409032,3.55,54.0,4.0,https://drycleaneratlas.com/stats/
+ID,Idaho,48,2001619,2.4,70.8,35.4,https://drycleaneratlas.com/stats/
+HI,Hawaii,41,1446146,2.84,75.6,4.9,https://drycleaneratlas.com/stats/
+WV,West Virginia,28,1769979,1.58,35.7,10.7,https://drycleaneratlas.com/stats/
+ME,Maine,24,1405012,1.71,70.8,20.8,https://drycleaneratlas.com/stats/
+MT,Montana,22,1137233,1.93,59.1,4.5,https://drycleaneratlas.com/stats/
+VT,Vermont,19,648493,2.93,57.9,31.6,https://drycleaneratlas.com/stats/
+AK,Alaska,14,740133,1.89,35.7,14.3,https://drycleaneratlas.com/stats/
+SD,South Dakota,14,924669,1.51,64.3,14.3,https://drycleaneratlas.com/stats/
+ND,North Dakota,13,796568,1.63,61.5,38.5,https://drycleaneratlas.com/stats/
+WY,Wyoming,12,587618,2.04,41.7,25.0,https://drycleaneratlas.com/stats/

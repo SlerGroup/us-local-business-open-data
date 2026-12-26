@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,949,https://hotelmotelatlas.com/new-york/new-york/,https://hotelmotelatlas.com/stats/
+2,Houston,TX,Texas,713,https://hotelmotelatlas.com/texas/houston/,https://hotelmotelatlas.com/stats/
+3,Los Angeles,CA,California,615,https://hotelmotelatlas.com/california/los-angeles/,https://hotelmotelatlas.com/stats/
+4,Orlando,FL,Florida,540,https://hotelmotelatlas.com/florida/orlando/,https://hotelmotelatlas.com/stats/
+5,Las Vegas,NV,Nevada,504,https://hotelmotelatlas.com/nevada/las-vegas/,https://hotelmotelatlas.com/stats/
+6,San Antonio,TX,Texas,480,https://hotelmotelatlas.com/texas/san-antonio/,https://hotelmotelatlas.com/stats/
+7,San Francisco,CA,California,369,https://hotelmotelatlas.com/california/san-francisco/,https://hotelmotelatlas.com/stats/
+8,Kissimmee,FL,Florida,346,https://hotelmotelatlas.com/florida/kissimmee/,https://hotelmotelatlas.com/stats/
+9,Miami Beach,FL,Florida,346,https://hotelmotelatlas.com/florida/miami-beach/,https://hotelmotelatlas.com/stats/
+10,San Diego,CA,California,332,https://hotelmotelatlas.com/california/san-diego/,https://hotelmotelatlas.com/stats/
+11,Miami,FL,Florida,322,https://hotelmotelatlas.com/florida/miami/,https://hotelmotelatlas.com/stats/
+12,Chicago,IL,Illinois,303,https://hotelmotelatlas.com/illinois/chicago/,https://hotelmotelatlas.com/stats/
+13,Dallas,TX,Texas,300,https://hotelmotelatlas.com/texas/dallas/,https://hotelmotelatlas.com/stats/
+14,Austin,TX,Texas,287,https://hotelmotelatlas.com/texas/austin/,https://hotelmotelatlas.com/stats/
+15,Myrtle Beach,SC,South Carolina,275,https://hotelmotelatlas.com/south-carolina/myrtle-beach/,https://hotelmotelatlas.com/stats/
+16,Nashville,TN,Tennessee,259,https://hotelmotelatlas.com/tennessee/nashville/,https://hotelmotelatlas.com/stats/
+17,Atlanta,GA,Georgia,252,https://hotelmotelatlas.com/georgia/atlanta/,https://hotelmotelatlas.com/stats/
+18,New Orleans,LA,Louisiana,248,https://hotelmotelatlas.com/louisiana/new-orleans/,https://hotelmotelatlas.com/stats/
+19,Charlotte,NC,North Carolina,230,https://hotelmotelatlas.com/north-carolina/charlotte/,https://hotelmotelatlas.com/stats/
+20,Indianapolis,IN,Indiana,215,https://hotelmotelatlas.com/indiana/indianapolis/,https://hotelmotelatlas.com/stats/
+21,Portland,OR,Oregon,212,https://hotelmotelatlas.com/oregon/portland/,https://hotelmotelatlas.com/stats/
+22,Denver,CO,Colorado,210,https://hotelmotelatlas.com/colorado/denver/,https://hotelmotelatlas.com/stats/
+23,Phoenix,AZ,Arizona,205,https://hotelmotelatlas.com/arizona/phoenix/,https://hotelmotelatlas.com/stats/
+24,Oklahoma City,OK,Oklahoma,203,https://hotelmotelatlas.com/oklahoma/oklahoma-city/,https://hotelmotelatlas.com/stats/
+25,Memphis,TN,Tennessee,202,https://hotelmotelatlas.com/tennessee/memphis/,https://hotelmotelatlas.com/stats/
+26,Fort Lauderdale,FL,Florida,200,https://hotelmotelatlas.com/florida/fort-lauderdale/,https://hotelmotelatlas.com/stats/
+27,Tampa,FL,Florida,192,https://hotelmotelatlas.com/florida/tampa/,https://hotelmotelatlas.com/stats/
+28,Branson,MO,Missouri,189,https://hotelmotelatlas.com/missouri/branson/,https://hotelmotelatlas.com/stats/
+29,Fort Worth,TX,Texas,177,https://hotelmotelatlas.com/texas/fort-worth/,https://hotelmotelatlas.com/stats/
+30,Ocean City,MD,Maryland,177,https://hotelmotelatlas.com/maryland/ocean-city/,https://hotelmotelatlas.com/stats/
+31,Columbus,OH,Ohio,176,https://hotelmotelatlas.com/ohio/columbus/,https://hotelmotelatlas.com/stats/
+32,Tucson,AZ,Arizona,174,https://hotelmotelatlas.com/arizona/tucson/,https://hotelmotelatlas.com/stats/
+33,Honolulu,HI,Hawaii,171,https://hotelmotelatlas.com/hawaii/honolulu/,https://hotelmotelatlas.com/stats/
+34,Panama City Beach,FL,Florida,171,https://hotelmotelatlas.com/florida/panama-city-beach/,https://hotelmotelatlas.com/stats/
+35,Jacksonville,FL,Florida,168,https://hotelmotelatlas.com/florida/jacksonville/,https://hotelmotelatlas.com/stats/
+36,Albuquerque,NM,New Mexico,167,https://hotelmotelatlas.com/new-mexico/albuquerque/,https://hotelmotelatlas.com/stats/
+37,Savannah,GA,Georgia,156,https://hotelmotelatlas.com/georgia/savannah/,https://hotelmotelatlas.com/stats/
+38,Washington,DC,District of Columbia,153,https://hotelmotelatlas.com/district-of-columbia/washington/,https://hotelmotelatlas.com/stats/
+39,Anaheim,CA,California,151,https://hotelmotelatlas.com/california/anaheim/,https://hotelmotelatlas.com/stats/
+40,Sevierville,TN,Tennessee,148,https://hotelmotelatlas.com/tennessee/sevierville/,https://hotelmotelatlas.com/stats/
+41,Colorado Springs,CO,Colorado,146,https://hotelmotelatlas.com/colorado/colorado-springs/,https://hotelmotelatlas.com/stats/
+42,Seattle,WA,Washington,146,https://hotelmotelatlas.com/washington/seattle/,https://hotelmotelatlas.com/stats/
+43,Louisville,KY,Kentucky,145,https://hotelmotelatlas.com/kentucky/louisville/,https://hotelmotelatlas.com/stats/
+44,Palm Springs,CA,California,144,https://hotelmotelatlas.com/california/palm-springs/,https://hotelmotelatlas.com/stats/
+45,Tulsa,OK,Oklahoma,144,https://hotelmotelatlas.com/oklahoma/tulsa/,https://hotelmotelatlas.com/stats/
+46,Gatlinburg,TN,Tennessee,136,https://hotelmotelatlas.com/tennessee/gatlinburg/,https://hotelmotelatlas.com/stats/
+47,Boston,MA,Massachusetts,131,https://hotelmotelatlas.com/massachusetts/boston/,https://hotelmotelatlas.com/stats/
+48,Corpus Christi,TX,Texas,127,https://hotelmotelatlas.com/texas/corpus-christi/,https://hotelmotelatlas.com/stats/
+49,Pigeon Forge,TN,Tennessee,124,https://hotelmotelatlas.com/tennessee/pigeon-forge/,https://hotelmotelatlas.com/stats/
+50,Daytona Beach,FL,Florida,122,https://hotelmotelatlas.com/florida/daytona-beach/,https://hotelmotelatlas.com/stats/
+51,Hollywood,FL,Florida,118,https://hotelmotelatlas.com/florida/hollywood/,https://hotelmotelatlas.com/stats/
+52,Kansas City,MO,Missouri,118,https://hotelmotelatlas.com/missouri/kansas-city/,https://hotelmotelatlas.com/stats/
+53,El Paso,TX,Texas,117,https://hotelmotelatlas.com/texas/el-paso/,https://hotelmotelatlas.com/stats/
+54,Galveston,TX,Texas,117,https://hotelmotelatlas.com/texas/galveston/,https://hotelmotelatlas.com/stats/
+55,Knoxville,TN,Tennessee,117,https://hotelmotelatlas.com/tennessee/knoxville/,https://hotelmotelatlas.com/stats/
+56,Sacramento,CA,California,116,https://hotelmotelatlas.com/california/sacramento/,https://hotelmotelatlas.com/stats/
+57,Reno,NV,Nevada,115,https://hotelmotelatlas.com/nevada/reno/,https://hotelmotelatlas.com/stats/
+58,Virginia Beach,VA,Virginia,114,https://hotelmotelatlas.com/virginia/virginia-beach/,https://hotelmotelatlas.com/stats/
+59,Chattanooga,TN,Tennessee,113,https://hotelmotelatlas.com/tennessee/chattanooga/,https://hotelmotelatlas.com/stats/
+60,Pittsburgh,PA,Pennsylvania,113,https://hotelmotelatlas.com/pennsylvania/pittsburgh/,https://hotelmotelatlas.com/stats/
+61,St Louis,MO,Missouri,111,https://hotelmotelatlas.com/missouri/st-louis/,https://hotelmotelatlas.com/stats/
+62,Clearwater,FL,Florida,110,https://hotelmotelatlas.com/florida/clearwater/,https://hotelmotelatlas.com/stats/
+63,Wichita,KS,Kansas,110,https://hotelmotelatlas.com/kansas/wichita/,https://hotelmotelatlas.com/stats/
+64,Hilton Head Island,SC,South Carolina,109,https://hotelmotelatlas.com/south-carolina/hilton-head-island/,https://hotelmotelatlas.com/stats/
+65,South Lake Tahoe,CA,California,109,https://hotelmotelatlas.com/california/south-lake-tahoe/,https://hotelmotelatlas.com/stats/
+66,Key West,FL,Florida,107,https://hotelmotelatlas.com/florida/key-west/,https://hotelmotelatlas.com/stats/
+67,Philadelphia,PA,Pennsylvania,107,https://hotelmotelatlas.com/pennsylvania/philadelphia/,https://hotelmotelatlas.com/stats/
+68,Richmond,VA,Virginia,107,https://hotelmotelatlas.com/virginia/richmond/,https://hotelmotelatlas.com/stats/
+69,Sarasota,FL,Florida,106,https://hotelmotelatlas.com/florida/sarasota/,https://hotelmotelatlas.com/stats/
+70,Pensacola,FL,Florida,105,https://hotelmotelatlas.com/florida/pensacola/,https://hotelmotelatlas.com/stats/
+71,Scottsdale,AZ,Arizona,104,https://hotelmotelatlas.com/arizona/scottsdale/,https://hotelmotelatlas.com/stats/
+72,Columbia,SC,South Carolina,103,https://hotelmotelatlas.com/south-carolina/columbia/,https://hotelmotelatlas.com/stats/
+73,St Augustine,FL,Florida,103,https://hotelmotelatlas.com/florida/st-augustine/,https://hotelmotelatlas.com/stats/
+74,Anchorage,AK,Alaska,102,https://hotelmotelatlas.com/alaska/anchorage/,https://hotelmotelatlas.com/stats/
+75,Asheville,NC,North Carolina,101,https://hotelmotelatlas.com/north-carolina/asheville/,https://hotelmotelatlas.com/stats/
+76,Long Beach,CA,California,101,https://hotelmotelatlas.com/california/long-beach/,https://hotelmotelatlas.com/stats/
+77,Omaha,NE,Nebraska,100,https://hotelmotelatlas.com/nebraska/omaha/,https://hotelmotelatlas.com/stats/
+78,Salt Lake City,UT,Utah,100,https://hotelmotelatlas.com/utah/salt-lake-city/,https://hotelmotelatlas.com/stats/
+79,Amarillo,TX,Texas,98,https://hotelmotelatlas.com/texas/amarillo/,https://hotelmotelatlas.com/stats/
+80,Cincinnati,OH,Ohio,98,https://hotelmotelatlas.com/ohio/cincinnati/,https://hotelmotelatlas.com/stats/
+81,Birmingham,AL,Alabama,96,https://hotelmotelatlas.com/alabama/birmingham/,https://hotelmotelatlas.com/stats/
+82,Panama City,FL,Florida,95,https://hotelmotelatlas.com/florida/panama-city/,https://hotelmotelatlas.com/stats/
+83,San Jose,CA,California,95,https://hotelmotelatlas.com/california/san-jose/,https://hotelmotelatlas.com/stats/
+84,Baltimore,MD,Maryland,94,https://hotelmotelatlas.com/maryland/baltimore/,https://hotelmotelatlas.com/stats/
+85,Greensboro,NC,North Carolina,94,https://hotelmotelatlas.com/north-carolina/greensboro/,https://hotelmotelatlas.com/stats/
+86,Wildwood,NJ,New Jersey,93,https://hotelmotelatlas.com/new-jersey/wildwood/,https://hotelmotelatlas.com/stats/
+87,Brooklyn,NY,New York,92,https://hotelmotelatlas.com/new-york/brooklyn/,https://hotelmotelatlas.com/stats/
+88,Naples,FL,Florida,92,https://hotelmotelatlas.com/florida/naples/,https://hotelmotelatlas.com/stats/
+89,Raleigh,NC,North Carolina,92,https://hotelmotelatlas.com/north-carolina/raleigh/,https://hotelmotelatlas.com/stats/
+90,Bakersfield,CA,California,89,https://hotelmotelatlas.com/california/bakersfield/,https://hotelmotelatlas.com/stats/
+91,Montgomery,AL,Alabama,89,https://hotelmotelatlas.com/alabama/montgomery/,https://hotelmotelatlas.com/stats/
+92,Augusta,GA,Georgia,88,https://hotelmotelatlas.com/georgia/augusta/,https://hotelmotelatlas.com/stats/
+93,Irving,TX,Texas,87,https://hotelmotelatlas.com/texas/irving/,https://hotelmotelatlas.com/stats/
+94,Williamsburg,VA,Virginia,87,https://hotelmotelatlas.com/virginia/williamsburg/,https://hotelmotelatlas.com/stats/
+95,St Petersburg,FL,Florida,86,https://hotelmotelatlas.com/florida/st-petersburg/,https://hotelmotelatlas.com/stats/
+96,Charleston,SC,South Carolina,85,https://hotelmotelatlas.com/south-carolina/charleston/,https://hotelmotelatlas.com/stats/
+97,Greenville,SC,South Carolina,82,https://hotelmotelatlas.com/south-carolina/greenville/,https://hotelmotelatlas.com/stats/
+98,Lahaina,HI,Hawaii,82,https://hotelmotelatlas.com/hawaii/lahaina/,https://hotelmotelatlas.com/stats/
+99,Lake George,NY,New York,81,https://hotelmotelatlas.com/new-york/lake-george/,https://hotelmotelatlas.com/stats/
+100,North Myrtle Beach,SC,South Carolina,81,https://hotelmotelatlas.com/south-carolina/north-myrtle-beach/,https://hotelmotelatlas.com/stats/
+101,Baton Rouge,LA,Louisiana,80,https://hotelmotelatlas.com/louisiana/baton-rouge/,https://hotelmotelatlas.com/stats/
+102,Fort Myers,FL,Florida,80,https://hotelmotelatlas.com/florida/fort-myers/,https://hotelmotelatlas.com/stats/
+103,Fresno,CA,California,80,https://hotelmotelatlas.com/california/fresno/,https://hotelmotelatlas.com/stats/
+104,Lexington,KY,Kentucky,80,https://hotelmotelatlas.com/kentucky/lexington/,https://hotelmotelatlas.com/stats/
+105,Minneapolis,MN,Minnesota,80,https://hotelmotelatlas.com/minnesota/minneapolis/,https://hotelmotelatlas.com/stats/
+106,Fredericksburg,TX,Texas,79,https://hotelmotelatlas.com/texas/fredericksburg/,https://hotelmotelatlas.com/stats/
+107,Milwaukee,WI,Wisconsin,79,https://hotelmotelatlas.com/wisconsin/milwaukee/,https://hotelmotelatlas.com/stats/
+108,Davenport,FL,Florida,75,https://hotelmotelatlas.com/florida/davenport/,https://hotelmotelatlas.com/stats/
+109,Detroit,MI,Michigan,75,https://hotelmotelatlas.com/michigan/detroit/,https://hotelmotelatlas.com/stats/
+110,Gulf Shores,AL,Alabama,75,https://hotelmotelatlas.com/alabama/gulf-shores/,https://hotelmotelatlas.com/stats/
+111,Lubbock,TX,Texas,75,https://hotelmotelatlas.com/texas/lubbock/,https://hotelmotelatlas.com/stats/
+112,Tallahassee,FL,Florida,75,https://hotelmotelatlas.com/florida/tallahassee/,https://hotelmotelatlas.com/stats/
+113,Wisconsin Dells,WI,Wisconsin,75,https://hotelmotelatlas.com/wisconsin/wisconsin-dells/,https://hotelmotelatlas.com/stats/
+114,Flagstaff,AZ,Arizona,74,https://hotelmotelatlas.com/arizona/flagstaff/,https://hotelmotelatlas.com/stats/
+115,Springfield,MO,Missouri,73,https://hotelmotelatlas.com/missouri/springfield/,https://hotelmotelatlas.com/stats/
+116,Madison,WI,Wisconsin,72,https://hotelmotelatlas.com/wisconsin/madison/,https://hotelmotelatlas.com/stats/
+117,Santa Fe,NM,New Mexico,71,https://hotelmotelatlas.com/new-mexico/santa-fe/,https://hotelmotelatlas.com/stats/
+118,West Palm Beach,FL,Florida,71,https://hotelmotelatlas.com/florida/west-palm-beach/,https://hotelmotelatlas.com/stats/
+119,Eureka Springs,AR,Arkansas,70,https://hotelmotelatlas.com/arkansas/eureka-springs/,https://hotelmotelatlas.com/stats/
+120,Macon,GA,Georgia,70,https://hotelmotelatlas.com/georgia/macon/,https://hotelmotelatlas.com/stats/
+121,Atlantic City,NJ,New Jersey,69,https://hotelmotelatlas.com/new-jersey/atlantic-city/,https://hotelmotelatlas.com/stats/
+122,Durham,NC,North Carolina,69,https://hotelmotelatlas.com/north-carolina/durham/,https://hotelmotelatlas.com/stats/
+123,Midland,TX,Texas,69,https://hotelmotelatlas.com/texas/midland/,https://hotelmotelatlas.com/stats/
+124,Oakland,CA,California,69,https://hotelmotelatlas.com/california/oakland/,https://hotelmotelatlas.com/stats/
+125,Boise,ID,Idaho,67,https://hotelmotelatlas.com/idaho/boise/,https://hotelmotelatlas.com/stats/
+126,Little Rock,AR,Arkansas,67,https://hotelmotelatlas.com/arkansas/little-rock/,https://hotelmotelatlas.com/stats/
+127,Mobile,AL,Alabama,67,https://hotelmotelatlas.com/alabama/mobile/,https://hotelmotelatlas.com/stats/
+128,Rapid City,SD,South Dakota,67,https://hotelmotelatlas.com/south-dakota/rapid-city/,https://hotelmotelatlas.com/stats/
+129,Arlington,TX,Texas,66,https://hotelmotelatlas.com/texas/arlington/,https://hotelmotelatlas.com/stats/
+130,Mesa,AZ,Arizona,66,https://hotelmotelatlas.com/arizona/mesa/,https://hotelmotelatlas.com/stats/
+131,Old Orchard Beach,ME,Maine,66,https://hotelmotelatlas.com/maine/old-orchard-beach/,https://hotelmotelatlas.com/stats/
+132,Fayetteville,NC,North Carolina,65,https://hotelmotelatlas.com/north-carolina/fayetteville/,https://hotelmotelatlas.com/stats/
+133,Huntsville,AL,Alabama,65,https://hotelmotelatlas.com/alabama/huntsville/,https://hotelmotelatlas.com/stats/
+134,Sioux Falls,SD,South Dakota,65,https://hotelmotelatlas.com/south-dakota/sioux-falls/,https://hotelmotelatlas.com/stats/
+135,South Padre Island,TX,Texas,64,https://hotelmotelatlas.com/texas/south-padre-island/,https://hotelmotelatlas.com/stats/
+136,Park City,UT,Utah,63,https://hotelmotelatlas.com/utah/park-city/,https://hotelmotelatlas.com/stats/
+137,Waco,TX,Texas,63,https://hotelmotelatlas.com/texas/waco/,https://hotelmotelatlas.com/stats/
+138,Destin,FL,Florida,62,https://hotelmotelatlas.com/florida/destin/,https://hotelmotelatlas.com/stats/
+139,Grand Rapids,MI,Michigan,62,https://hotelmotelatlas.com/michigan/grand-rapids/,https://hotelmotelatlas.com/stats/
+140,Miramar Beach,FL,Florida,62,https://hotelmotelatlas.com/florida/miramar-beach/,https://hotelmotelatlas.com/stats/
+141,Plano,TX,Texas,62,https://hotelmotelatlas.com/texas/plano/,https://hotelmotelatlas.com/stats/
+142,Cape May,NJ,New Jersey,61,https://hotelmotelatlas.com/new-jersey/cape-may/,https://hotelmotelatlas.com/stats/
+143,Jackson,MS,Mississippi,61,https://hotelmotelatlas.com/mississippi/jackson/,https://hotelmotelatlas.com/stats/
+144,Lincoln,NE,Nebraska,61,https://hotelmotelatlas.com/nebraska/lincoln/,https://hotelmotelatlas.com/stats/
+145,Tempe,AZ,Arizona,61,https://hotelmotelatlas.com/arizona/tempe/,https://hotelmotelatlas.com/stats/
+146,Wilmington,NC,North Carolina,61,https://hotelmotelatlas.com/north-carolina/wilmington/,https://hotelmotelatlas.com/stats/
+147,Fort Wayne,IN,Indiana,60,https://hotelmotelatlas.com/indiana/fort-wayne/,https://hotelmotelatlas.com/stats/
+148,Odessa,TX,Texas,60,https://hotelmotelatlas.com/texas/odessa/,https://hotelmotelatlas.com/stats/
+149,Spokane,WA,Washington,60,https://hotelmotelatlas.com/washington/spokane/,https://hotelmotelatlas.com/stats/
+150,Dayton,OH,Ohio,59,https://hotelmotelatlas.com/ohio/dayton/,https://hotelmotelatlas.com/stats/
+151,Ocala,FL,Florida,59,https://hotelmotelatlas.com/florida/ocala/,https://hotelmotelatlas.com/stats/
+152,Santa Barbara,CA,California,59,https://hotelmotelatlas.com/california/santa-barbara/,https://hotelmotelatlas.com/stats/
+153,Santa Cruz,CA,California,59,https://hotelmotelatlas.com/california/santa-cruz/,https://hotelmotelatlas.com/stats/
+154,New Braunfels,TX,Texas,58,https://hotelmotelatlas.com/texas/new-braunfels/,https://hotelmotelatlas.com/stats/
+155,Big Bear Lake,CA,California,57,https://hotelmotelatlas.com/california/big-bear-lake/,https://hotelmotelatlas.com/stats/
+156,Breckenridge,CO,Colorado,57,https://hotelmotelatlas.com/colorado/breckenridge/,https://hotelmotelatlas.com/stats/
+157,Hot Springs,AR,Arkansas,57,https://hotelmotelatlas.com/arkansas/hot-springs/,https://hotelmotelatlas.com/stats/
+158,Niagara Falls,NY,New York,57,https://hotelmotelatlas.com/new-york/niagara-falls/,https://hotelmotelatlas.com/stats/
+159,Norfolk,VA,Virginia,57,https://hotelmotelatlas.com/virginia/norfolk/,https://hotelmotelatlas.com/stats/
+160,North Charleston,SC,South Carolina,57,https://hotelmotelatlas.com/south-carolina/north-charleston/,https://hotelmotelatlas.com/stats/
+161,Ontario,CA,California,57,https://hotelmotelatlas.com/california/ontario/,https://hotelmotelatlas.com/stats/
+162,Traverse City,MI,Michigan,57,https://hotelmotelatlas.com/michigan/traverse-city/,https://hotelmotelatlas.com/stats/
+163,Tyler,TX,Texas,56,https://hotelmotelatlas.com/texas/tyler/,https://hotelmotelatlas.com/stats/
+164,Gainesville,FL,Florida,55,https://hotelmotelatlas.com/florida/gainesville/,https://hotelmotelatlas.com/stats/
+165,Bend,OR,Oregon,54,https://hotelmotelatlas.com/oregon/bend/,https://hotelmotelatlas.com/stats/
+166,Fort Walton Beach,FL,Florida,54,https://hotelmotelatlas.com/florida/fort-walton-beach/,https://hotelmotelatlas.com/stats/
+167,Kailua Kona,HI,Hawaii,54,https://hotelmotelatlas.com/hawaii/kailua-kona/,https://hotelmotelatlas.com/stats/
+168,Wildwood Crest,NJ,New Jersey,54,https://hotelmotelatlas.com/new-jersey/wildwood-crest/,https://hotelmotelatlas.com/stats/
+169,Alexandria,VA,Virginia,53,https://hotelmotelatlas.com/virginia/alexandria/,https://hotelmotelatlas.com/stats/
+170,Broken Bow,OK,Oklahoma,53,https://hotelmotelatlas.com/oklahoma/broken-bow/,https://hotelmotelatlas.com/stats/
+171,Brunswick,GA,Georgia,53,https://hotelmotelatlas.com/georgia/brunswick/,https://hotelmotelatlas.com/stats/
+172,Buffalo,NY,New York,53,https://hotelmotelatlas.com/new-york/buffalo/,https://hotelmotelatlas.com/stats/
+173,Columbus,GA,Georgia,53,https://hotelmotelatlas.com/georgia/columbus/,https://hotelmotelatlas.com/stats/
+174,Erie,PA,Pennsylvania,53,https://hotelmotelatlas.com/pennsylvania/erie/,https://hotelmotelatlas.com/stats/
+175,Fargo,ND,North Dakota,53,https://hotelmotelatlas.com/north-dakota/fargo/,https://hotelmotelatlas.com/stats/
+176,Aurora,CO,Colorado,52,https://hotelmotelatlas.com/colorado/aurora/,https://hotelmotelatlas.com/stats/
+177,Missoula,MT,Montana,52,https://hotelmotelatlas.com/montana/missoula/,https://hotelmotelatlas.com/stats/
+178,North Wildwood,NJ,New Jersey,52,https://hotelmotelatlas.com/new-jersey/north-wildwood/,https://hotelmotelatlas.com/stats/
+179,Rochester,NY,New York,52,https://hotelmotelatlas.com/new-york/rochester/,https://hotelmotelatlas.com/stats/
+180,Abilene,TX,Texas,51,https://hotelmotelatlas.com/texas/abilene/,https://hotelmotelatlas.com/stats/
+181,Arlington,VA,Virginia,51,https://hotelmotelatlas.com/virginia/arlington/,https://hotelmotelatlas.com/stats/
+182,Laredo,TX,Texas,51,https://hotelmotelatlas.com/texas/laredo/,https://hotelmotelatlas.com/stats/
+183,Springfield,IL,Illinois,51,https://hotelmotelatlas.com/illinois/springfield/,https://hotelmotelatlas.com/stats/
+184,Charlottesville,VA,Virginia,50,https://hotelmotelatlas.com/virginia/charlottesville/,https://hotelmotelatlas.com/stats/
+185,Cleveland,OH,Ohio,50,https://hotelmotelatlas.com/ohio/cleveland/,https://hotelmotelatlas.com/stats/
+186,Harrisburg,PA,Pennsylvania,50,https://hotelmotelatlas.com/pennsylvania/harrisburg/,https://hotelmotelatlas.com/stats/
+187,Kihei,HI,Hawaii,50,https://hotelmotelatlas.com/hawaii/kihei/,https://hotelmotelatlas.com/stats/
+188,Longview,TX,Texas,50,https://hotelmotelatlas.com/texas/longview/,https://hotelmotelatlas.com/stats/
+189,McAllen,TX,Texas,50,https://hotelmotelatlas.com/texas/mcallen/,https://hotelmotelatlas.com/stats/
+190,Moab,UT,Utah,50,https://hotelmotelatlas.com/utah/moab/,https://hotelmotelatlas.com/stats/
+191,Port Aransas,TX,Texas,50,https://hotelmotelatlas.com/texas/port-aransas/,https://hotelmotelatlas.com/stats/
+192,Billings,MT,Montana,49,https://hotelmotelatlas.com/montana/billings/,https://hotelmotelatlas.com/stats/
+193,Biloxi,MS,Mississippi,49,https://hotelmotelatlas.com/mississippi/biloxi/,https://hotelmotelatlas.com/stats/
+194,Bradenton,FL,Florida,49,https://hotelmotelatlas.com/florida/bradenton/,https://hotelmotelatlas.com/stats/
+195,Pompano Beach,FL,Florida,49,https://hotelmotelatlas.com/florida/pompano-beach/,https://hotelmotelatlas.com/stats/
+196,Rochester,MN,Minnesota,49,https://hotelmotelatlas.com/minnesota/rochester/,https://hotelmotelatlas.com/stats/
+197,Stockton,CA,California,49,https://hotelmotelatlas.com/california/stockton/,https://hotelmotelatlas.com/stats/
+198,Hampton,NH,New Hampshire,48,https://hotelmotelatlas.com/new-hampshire/hampton/,https://hotelmotelatlas.com/stats/
+199,Lincoln City,OR,Oregon,48,https://hotelmotelatlas.com/oregon/lincoln-city/,https://hotelmotelatlas.com/stats/
+200,Monterey,CA,California,48,https://hotelmotelatlas.com/california/monterey/,https://hotelmotelatlas.com/stats/
+201,Newport News,VA,Virginia,48,https://hotelmotelatlas.com/virginia/newport-news/,https://hotelmotelatlas.com/stats/
+202,Orange Beach,AL,Alabama,48,https://hotelmotelatlas.com/alabama/orange-beach/,https://hotelmotelatlas.com/stats/
+203,Yuma,AZ,Arizona,48,https://hotelmotelatlas.com/arizona/yuma/,https://hotelmotelatlas.com/stats/
+204,Ann Arbor,MI,Michigan,47,https://hotelmotelatlas.com/michigan/ann-arbor/,https://hotelmotelatlas.com/stats/
+205,Clarksville,TN,Tennessee,47,https://hotelmotelatlas.com/tennessee/clarksville/,https://hotelmotelatlas.com/stats/
+206,Jamaica,NY,New York,47,https://hotelmotelatlas.com/new-york/jamaica/,https://hotelmotelatlas.com/stats/
+207,Lafayette,LA,Louisiana,47,https://hotelmotelatlas.com/louisiana/lafayette/,https://hotelmotelatlas.com/stats/
+208,Lakeland,FL,Florida,47,https://hotelmotelatlas.com/florida/lakeland/,https://hotelmotelatlas.com/stats/
+209,Napa,CA,California,47,https://hotelmotelatlas.com/california/napa/,https://hotelmotelatlas.com/stats/
+210,Shreveport,LA,Louisiana,47,https://hotelmotelatlas.com/louisiana/shreveport/,https://hotelmotelatlas.com/stats/
+211,St George,UT,Utah,47,https://hotelmotelatlas.com/utah/st-george/,https://hotelmotelatlas.com/stats/
+212,Albany,NY,New York,46,https://hotelmotelatlas.com/new-york/albany/,https://hotelmotelatlas.com/stats/
+213,Bar Harbor,ME,Maine,46,https://hotelmotelatlas.com/maine/bar-harbor/,https://hotelmotelatlas.com/stats/
+214,Carlsbad,CA,California,46,https://hotelmotelatlas.com/california/carlsbad/,https://hotelmotelatlas.com/stats/
+215,Des Moines,IA,Iowa,46,https://hotelmotelatlas.com/iowa/des-moines/,https://hotelmotelatlas.com/stats/
+216,Doral,FL,Florida,46,https://hotelmotelatlas.com/florida/doral/,https://hotelmotelatlas.com/stats/
+217,Evansville,IN,Indiana,46,https://hotelmotelatlas.com/indiana/evansville/,https://hotelmotelatlas.com/stats/
+218,Florence,SC,South Carolina,46,https://hotelmotelatlas.com/south-carolina/florence/,https://hotelmotelatlas.com/stats/
+219,Sedona,AZ,Arizona,46,https://hotelmotelatlas.com/arizona/sedona/,https://hotelmotelatlas.com/stats/
+220,Duluth,MN,Minnesota,45,https://hotelmotelatlas.com/minnesota/duluth/,https://hotelmotelatlas.com/stats/
+221,Lancaster,PA,Pennsylvania,45,https://hotelmotelatlas.com/pennsylvania/lancaster/,https://hotelmotelatlas.com/stats/
+222,Las Cruces,NM,New Mexico,45,https://hotelmotelatlas.com/new-mexico/las-cruces/,https://hotelmotelatlas.com/stats/
+223,Santa Monica,CA,California,45,https://hotelmotelatlas.com/california/santa-monica/,https://hotelmotelatlas.com/stats/
+224,Bowling Green,KY,Kentucky,44,https://hotelmotelatlas.com/kentucky/bowling-green/,https://hotelmotelatlas.com/stats/
+225,Fredericksburg,VA,Virginia,44,https://hotelmotelatlas.com/virginia/fredericksburg/,https://hotelmotelatlas.com/stats/
+226,Medford,OR,Oregon,44,https://hotelmotelatlas.com/oregon/medford/,https://hotelmotelatlas.com/stats/
+227,Rehoboth Beach,DE,Delaware,44,https://hotelmotelatlas.com/delaware/rehoboth-beach/,https://hotelmotelatlas.com/stats/
+228,Santa Ana,CA,California,44,https://hotelmotelatlas.com/california/santa-ana/,https://hotelmotelatlas.com/stats/
+229,Santa Rosa Beach,FL,Florida,44,https://hotelmotelatlas.com/florida/santa-rosa-beach/,https://hotelmotelatlas.com/stats/
+230,Tuscaloosa,AL,Alabama,44,https://hotelmotelatlas.com/alabama/tuscaloosa/,https://hotelmotelatlas.com/stats/
+231,Fairbanks,AK,Alaska,43,https://hotelmotelatlas.com/alaska/fairbanks/,https://hotelmotelatlas.com/stats/
+232,Humble,TX,Texas,43,https://hotelmotelatlas.com/texas/humble/,https://hotelmotelatlas.com/stats/
+233,Killeen,TX,Texas,43,https://hotelmotelatlas.com/texas/killeen/,https://hotelmotelatlas.com/stats/
+234,Mammoth Lakes,CA,California,43,https://hotelmotelatlas.com/california/mammoth-lakes/,https://hotelmotelatlas.com/stats/
+235,Roanoke,VA,Virginia,43,https://hotelmotelatlas.com/virginia/roanoke/,https://hotelmotelatlas.com/stats/
+236,Sandusky,OH,Ohio,43,https://hotelmotelatlas.com/ohio/sandusky/,https://hotelmotelatlas.com/stats/
+237,Steamboat Springs,CO,Colorado,43,https://hotelmotelatlas.com/colorado/steamboat-springs/,https://hotelmotelatlas.com/stats/
+238,Treasure Island,FL,Florida,43,https://hotelmotelatlas.com/florida/treasure-island/,https://hotelmotelatlas.com/stats/
+239,Valdosta,GA,Georgia,43,https://hotelmotelatlas.com/georgia/valdosta/,https://hotelmotelatlas.com/stats/
+240,Columbia,MO,Missouri,42,https://hotelmotelatlas.com/missouri/columbia/,https://hotelmotelatlas.com/stats/
+241,Durango,CO,Colorado,42,https://hotelmotelatlas.com/colorado/durango/,https://hotelmotelatlas.com/stats/
+242,Eugene,OR,Oregon,42,https://hotelmotelatlas.com/oregon/eugene/,https://hotelmotelatlas.com/stats/
+243,Inglewood,CA,California,42,https://hotelmotelatlas.com/california/inglewood/,https://hotelmotelatlas.com/stats/
+244,Redding,CA,California,42,https://hotelmotelatlas.com/california/redding/,https://hotelmotelatlas.com/stats/
+245,Cedar Rapids,IA,Iowa,41,https://hotelmotelatlas.com/iowa/cedar-rapids/,https://hotelmotelatlas.com/stats/
+246,College Station,TX,Texas,41,https://hotelmotelatlas.com/texas/college-station/,https://hotelmotelatlas.com/stats/
+247,Franklin,TN,Tennessee,41,https://hotelmotelatlas.com/tennessee/franklin/,https://hotelmotelatlas.com/stats/
+248,Maggie Valley,NC,North Carolina,41,https://hotelmotelatlas.com/north-carolina/maggie-valley/,https://hotelmotelatlas.com/stats/
+249,Murfreesboro,TN,Tennessee,41,https://hotelmotelatlas.com/tennessee/murfreesboro/,https://hotelmotelatlas.com/stats/
+250,Palm Desert,CA,California,41,https://hotelmotelatlas.com/california/palm-desert/,https://hotelmotelatlas.com/stats/

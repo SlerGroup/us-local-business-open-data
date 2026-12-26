@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Houston,TX,Texas,4188,https://thechurchesatlas.com/texas/houston/,https://thechurchesatlas.com/stats/
+2,New York,NY,New York,3784,https://thechurchesatlas.com/new-york/new-york/,https://thechurchesatlas.com/stats/
+3,Chicago,IL,Illinois,3054,https://thechurchesatlas.com/illinois/chicago/,https://thechurchesatlas.com/stats/
+4,Los Angeles,CA,California,2716,https://thechurchesatlas.com/california/los-angeles/,https://thechurchesatlas.com/stats/
+5,Philadelphia,PA,Pennsylvania,1992,https://thechurchesatlas.com/pennsylvania/philadelphia/,https://thechurchesatlas.com/stats/
+6,Dallas,TX,Texas,1893,https://thechurchesatlas.com/texas/dallas/,https://thechurchesatlas.com/stats/
+7,San Antonio,TX,Texas,1786,https://thechurchesatlas.com/texas/san-antonio/,https://thechurchesatlas.com/stats/
+8,Jacksonville,FL,Florida,1671,https://thechurchesatlas.com/florida/jacksonville/,https://thechurchesatlas.com/stats/
+9,Memphis,TN,Tennessee,1646,https://thechurchesatlas.com/tennessee/memphis/,https://thechurchesatlas.com/stats/
+10,Indianapolis,IN,Indiana,1539,https://thechurchesatlas.com/indiana/indianapolis/,https://thechurchesatlas.com/stats/
+11,Detroit,MI,Michigan,1536,https://thechurchesatlas.com/michigan/detroit/,https://thechurchesatlas.com/stats/
+12,Baltimore,MD,Maryland,1362,https://thechurchesatlas.com/maryland/baltimore/,https://thechurchesatlas.com/stats/
+13,Orlando,FL,Florida,1281,https://thechurchesatlas.com/florida/orlando/,https://thechurchesatlas.com/stats/
+14,Miami,FL,Florida,1257,https://thechurchesatlas.com/florida/miami/,https://thechurchesatlas.com/stats/
+15,Fort Worth,TX,Texas,1237,https://thechurchesatlas.com/texas/fort-worth/,https://thechurchesatlas.com/stats/
+16,Charlotte,NC,North Carolina,1212,https://thechurchesatlas.com/north-carolina/charlotte/,https://thechurchesatlas.com/stats/
+17,Phoenix,AZ,Arizona,1168,https://thechurchesatlas.com/arizona/phoenix/,https://thechurchesatlas.com/stats/
+18,Columbus,OH,Ohio,1132,https://thechurchesatlas.com/ohio/columbus/,https://thechurchesatlas.com/stats/
+19,Atlanta,GA,Georgia,1050,https://thechurchesatlas.com/georgia/atlanta/,https://thechurchesatlas.com/stats/
+20,Tampa,FL,Florida,1024,https://thechurchesatlas.com/florida/tampa/,https://thechurchesatlas.com/stats/
+21,Nashville,TN,Tennessee,1013,https://thechurchesatlas.com/tennessee/nashville/,https://thechurchesatlas.com/stats/
+22,Louisville,KY,Kentucky,998,https://thechurchesatlas.com/kentucky/louisville/,https://thechurchesatlas.com/stats/
+23,Birmingham,AL,Alabama,994,https://thechurchesatlas.com/alabama/birmingham/,https://thechurchesatlas.com/stats/
+24,Oklahoma City,OK,Oklahoma,994,https://thechurchesatlas.com/oklahoma/oklahoma-city/,https://thechurchesatlas.com/stats/
+25,Las Vegas,NV,Nevada,978,https://thechurchesatlas.com/nevada/las-vegas/,https://thechurchesatlas.com/stats/
+26,Brooklyn,NY,New York,946,https://thechurchesatlas.com/new-york/brooklyn/,https://thechurchesatlas.com/stats/
+27,St Louis,MO,Missouri,903,https://thechurchesatlas.com/missouri/st-louis/,https://thechurchesatlas.com/stats/
+28,Cleveland,OH,Ohio,900,https://thechurchesatlas.com/ohio/cleveland/,https://thechurchesatlas.com/stats/
+29,Washington,DC,District of Columbia,870,https://thechurchesatlas.com/district-of-columbia/washington/,https://thechurchesatlas.com/stats/
+30,Milwaukee,WI,Wisconsin,846,https://thechurchesatlas.com/wisconsin/milwaukee/,https://thechurchesatlas.com/stats/
+31,Austin,TX,Texas,837,https://thechurchesatlas.com/texas/austin/,https://thechurchesatlas.com/stats/
+32,Cincinnati,OH,Ohio,837,https://thechurchesatlas.com/ohio/cincinnati/,https://thechurchesatlas.com/stats/
+33,San Diego,CA,California,828,https://thechurchesatlas.com/california/san-diego/,https://thechurchesatlas.com/stats/
+34,Kansas City,MO,Missouri,798,https://thechurchesatlas.com/missouri/kansas-city/,https://thechurchesatlas.com/stats/
+35,Tulsa,OK,Oklahoma,792,https://thechurchesatlas.com/oklahoma/tulsa/,https://thechurchesatlas.com/stats/
+36,Knoxville,TN,Tennessee,787,https://thechurchesatlas.com/tennessee/knoxville/,https://thechurchesatlas.com/stats/
+37,New Orleans,LA,Louisiana,751,https://thechurchesatlas.com/louisiana/new-orleans/,https://thechurchesatlas.com/stats/
+38,Sacramento,CA,California,745,https://thechurchesatlas.com/california/sacramento/,https://thechurchesatlas.com/stats/
+39,Raleigh,NC,North Carolina,704,https://thechurchesatlas.com/north-carolina/raleigh/,https://thechurchesatlas.com/stats/
+40,Baton Rouge,LA,Louisiana,691,https://thechurchesatlas.com/louisiana/baton-rouge/,https://thechurchesatlas.com/stats/
+41,Richmond,VA,Virginia,688,https://thechurchesatlas.com/virginia/richmond/,https://thechurchesatlas.com/stats/
+42,Portland,OR,Oregon,660,https://thechurchesatlas.com/oregon/portland/,https://thechurchesatlas.com/stats/
+43,Columbia,SC,South Carolina,653,https://thechurchesatlas.com/south-carolina/columbia/,https://thechurchesatlas.com/stats/
+44,Greensboro,NC,North Carolina,635,https://thechurchesatlas.com/north-carolina/greensboro/,https://thechurchesatlas.com/stats/
+45,Newark,NJ,New Jersey,631,https://thechurchesatlas.com/new-jersey/newark/,https://thechurchesatlas.com/stats/
+46,Denver,CO,Colorado,607,https://thechurchesatlas.com/colorado/denver/,https://thechurchesatlas.com/stats/
+47,Mobile,AL,Alabama,607,https://thechurchesatlas.com/alabama/mobile/,https://thechurchesatlas.com/stats/
+48,Shreveport,LA,Louisiana,593,https://thechurchesatlas.com/louisiana/shreveport/,https://thechurchesatlas.com/stats/
+49,Fresno,CA,California,589,https://thechurchesatlas.com/california/fresno/,https://thechurchesatlas.com/stats/
+50,Fayetteville,NC,North Carolina,588,https://thechurchesatlas.com/north-carolina/fayetteville/,https://thechurchesatlas.com/stats/
+51,Tucson,AZ,Arizona,585,https://thechurchesatlas.com/arizona/tucson/,https://thechurchesatlas.com/stats/
+52,El Paso,TX,Texas,577,https://thechurchesatlas.com/texas/el-paso/,https://thechurchesatlas.com/stats/
+53,Pittsburgh,PA,Pennsylvania,566,https://thechurchesatlas.com/pennsylvania/pittsburgh/,https://thechurchesatlas.com/stats/
+54,Wichita,KS,Kansas,566,https://thechurchesatlas.com/kansas/wichita/,https://thechurchesatlas.com/stats/
+55,Montgomery,AL,Alabama,565,https://thechurchesatlas.com/alabama/montgomery/,https://thechurchesatlas.com/stats/
+56,Greenville,SC,South Carolina,562,https://thechurchesatlas.com/south-carolina/greenville/,https://thechurchesatlas.com/stats/
+57,Jackson,MS,Mississippi,559,https://thechurchesatlas.com/mississippi/jackson/,https://thechurchesatlas.com/stats/
+58,Colorado Springs,CO,Colorado,558,https://thechurchesatlas.com/colorado/colorado-springs/,https://thechurchesatlas.com/stats/
+59,Winston-Salem,NC,North Carolina,551,https://thechurchesatlas.com/north-carolina/winston-salem/,https://thechurchesatlas.com/stats/
+60,Oakland,CA,California,550,https://thechurchesatlas.com/california/oakland/,https://thechurchesatlas.com/stats/
+61,Chattanooga,TN,Tennessee,539,https://thechurchesatlas.com/tennessee/chattanooga/,https://thechurchesatlas.com/stats/
+62,Little Rock,AR,Arkansas,525,https://thechurchesatlas.com/arkansas/little-rock/,https://thechurchesatlas.com/stats/
+63,Minneapolis,MN,Minnesota,523,https://thechurchesatlas.com/minnesota/minneapolis/,https://thechurchesatlas.com/stats/
+64,Bronx,NY,New York,519,https://thechurchesatlas.com/new-york/bronx/,https://thechurchesatlas.com/stats/
+65,San Jose,CA,California,519,https://thechurchesatlas.com/california/san-jose/,https://thechurchesatlas.com/stats/
+66,Savannah,GA,Georgia,519,https://thechurchesatlas.com/georgia/savannah/,https://thechurchesatlas.com/stats/
+67,Seattle,WA,Washington,519,https://thechurchesatlas.com/washington/seattle/,https://thechurchesatlas.com/stats/
+68,Dayton,OH,Ohio,517,https://thechurchesatlas.com/ohio/dayton/,https://thechurchesatlas.com/stats/
+69,Durham,NC,North Carolina,514,https://thechurchesatlas.com/north-carolina/durham/,https://thechurchesatlas.com/stats/
+70,San Francisco,CA,California,509,https://thechurchesatlas.com/california/san-francisco/,https://thechurchesatlas.com/stats/
+71,Omaha,NE,Nebraska,508,https://thechurchesatlas.com/nebraska/omaha/,https://thechurchesatlas.com/stats/
+72,Albuquerque,NM,New Mexico,501,https://thechurchesatlas.com/new-mexico/albuquerque/,https://thechurchesatlas.com/stats/
+73,Bakersfield,CA,California,498,https://thechurchesatlas.com/california/bakersfield/,https://thechurchesatlas.com/stats/
+74,Pensacola,FL,Florida,498,https://thechurchesatlas.com/florida/pensacola/,https://thechurchesatlas.com/stats/
+75,Rochester,NY,New York,498,https://thechurchesatlas.com/new-york/rochester/,https://thechurchesatlas.com/stats/
+76,Tallahassee,FL,Florida,490,https://thechurchesatlas.com/florida/tallahassee/,https://thechurchesatlas.com/stats/
+77,Augusta,GA,Georgia,479,https://thechurchesatlas.com/georgia/augusta/,https://thechurchesatlas.com/stats/
+78,Macon,GA,Georgia,463,https://thechurchesatlas.com/georgia/macon/,https://thechurchesatlas.com/stats/
+79,Columbus,GA,Georgia,446,https://thechurchesatlas.com/georgia/columbus/,https://thechurchesatlas.com/stats/
+80,Lakeland,FL,Florida,435,https://thechurchesatlas.com/florida/lakeland/,https://thechurchesatlas.com/stats/
+81,Huntsville,AL,Alabama,430,https://thechurchesatlas.com/alabama/huntsville/,https://thechurchesatlas.com/stats/
+82,Buffalo,NY,New York,427,https://thechurchesatlas.com/new-york/buffalo/,https://thechurchesatlas.com/stats/
+83,Mesa,AZ,Arizona,427,https://thechurchesatlas.com/arizona/mesa/,https://thechurchesatlas.com/stats/
+84,Toledo,OH,Ohio,424,https://thechurchesatlas.com/ohio/toledo/,https://thechurchesatlas.com/stats/
+85,Fort Wayne,IN,Indiana,423,https://thechurchesatlas.com/indiana/fort-wayne/,https://thechurchesatlas.com/stats/
+86,Kissimmee,FL,Florida,419,https://thechurchesatlas.com/florida/kissimmee/,https://thechurchesatlas.com/stats/
+87,Norfolk,VA,Virginia,418,https://thechurchesatlas.com/virginia/norfolk/,https://thechurchesatlas.com/stats/
+88,Grand Rapids,MI,Michigan,416,https://thechurchesatlas.com/michigan/grand-rapids/,https://thechurchesatlas.com/stats/
+89,Virginia Beach,VA,Virginia,405,https://thechurchesatlas.com/virginia/virginia-beach/,https://thechurchesatlas.com/stats/
+90,Tyler,TX,Texas,394,https://thechurchesatlas.com/texas/tyler/,https://thechurchesatlas.com/stats/
+91,Tacoma,WA,Washington,390,https://thechurchesatlas.com/washington/tacoma/,https://thechurchesatlas.com/stats/
+92,Boston,MA,Massachusetts,388,https://thechurchesatlas.com/massachusetts/boston/,https://thechurchesatlas.com/stats/
+93,Marietta,GA,Georgia,388,https://thechurchesatlas.com/georgia/marietta/,https://thechurchesatlas.com/stats/
+94,Akron,OH,Ohio,387,https://thechurchesatlas.com/ohio/akron/,https://thechurchesatlas.com/stats/
+95,Long Beach,CA,California,386,https://thechurchesatlas.com/california/long-beach/,https://thechurchesatlas.com/stats/
+96,Lexington,KY,Kentucky,381,https://thechurchesatlas.com/kentucky/lexington/,https://thechurchesatlas.com/stats/
+97,Arlington,TX,Texas,378,https://thechurchesatlas.com/texas/arlington/,https://thechurchesatlas.com/stats/
+98,Lubbock,TX,Texas,377,https://thechurchesatlas.com/texas/lubbock/,https://thechurchesatlas.com/stats/
+99,Ocala,FL,Florida,376,https://thechurchesatlas.com/florida/ocala/,https://thechurchesatlas.com/stats/
+100,Springfield,MO,Missouri,363,https://thechurchesatlas.com/missouri/springfield/,https://thechurchesatlas.com/stats/
+101,Kansas City,KS,Kansas,362,https://thechurchesatlas.com/kansas/kansas-city/,https://thechurchesatlas.com/stats/
+102,Chesapeake,VA,Virginia,361,https://thechurchesatlas.com/virginia/chesapeake/,https://thechurchesatlas.com/stats/
+103,Stockton,CA,California,361,https://thechurchesatlas.com/california/stockton/,https://thechurchesatlas.com/stats/
+104,West Palm Beach,FL,Florida,357,https://thechurchesatlas.com/florida/west-palm-beach/,https://thechurchesatlas.com/stats/
+105,Garland,TX,Texas,353,https://thechurchesatlas.com/texas/garland/,https://thechurchesatlas.com/stats/
+106,Roanoke,VA,Virginia,352,https://thechurchesatlas.com/virginia/roanoke/,https://thechurchesatlas.com/stats/
+107,Fort Lauderdale,FL,Florida,351,https://thechurchesatlas.com/florida/fort-lauderdale/,https://thechurchesatlas.com/stats/
+108,Flint,MI,Michigan,349,https://thechurchesatlas.com/michigan/flint/,https://thechurchesatlas.com/stats/
+109,Honolulu,HI,Hawaii,348,https://thechurchesatlas.com/hawaii/honolulu/,https://thechurchesatlas.com/stats/
+110,Des Moines,IA,Iowa,346,https://thechurchesatlas.com/iowa/des-moines/,https://thechurchesatlas.com/stats/
+111,Corpus Christi,TX,Texas,345,https://thechurchesatlas.com/texas/corpus-christi/,https://thechurchesatlas.com/stats/
+112,Riverside,CA,California,337,https://thechurchesatlas.com/california/riverside/,https://thechurchesatlas.com/stats/
+113,Decatur,GA,Georgia,336,https://thechurchesatlas.com/georgia/decatur/,https://thechurchesatlas.com/stats/
+114,Fort Myers,FL,Florida,335,https://thechurchesatlas.com/florida/fort-myers/,https://thechurchesatlas.com/stats/
+115,St Petersburg,FL,Florida,332,https://thechurchesatlas.com/florida/st-petersburg/,https://thechurchesatlas.com/stats/
+116,Aurora,CO,Colorado,331,https://thechurchesatlas.com/colorado/aurora/,https://thechurchesatlas.com/stats/
+117,Waco,TX,Texas,331,https://thechurchesatlas.com/texas/waco/,https://thechurchesatlas.com/stats/
+118,Wilmington,DE,Delaware,327,https://thechurchesatlas.com/delaware/wilmington/,https://thechurchesatlas.com/stats/
+119,Silver Spring,MD,Maryland,326,https://thechurchesatlas.com/maryland/silver-spring/,https://thechurchesatlas.com/stats/
+120,Amarillo,TX,Texas,324,https://thechurchesatlas.com/texas/amarillo/,https://thechurchesatlas.com/stats/
+121,Spartanburg,SC,South Carolina,317,https://thechurchesatlas.com/south-carolina/spartanburg/,https://thechurchesatlas.com/stats/
+122,Wilmington,NC,North Carolina,310,https://thechurchesatlas.com/north-carolina/wilmington/,https://thechurchesatlas.com/stats/
+123,Beaumont,TX,Texas,307,https://thechurchesatlas.com/texas/beaumont/,https://thechurchesatlas.com/stats/
+124,Gary,IN,Indiana,307,https://thechurchesatlas.com/indiana/gary/,https://thechurchesatlas.com/stats/
+125,Anchorage,AK,Alaska,305,https://thechurchesatlas.com/alaska/anchorage/,https://thechurchesatlas.com/stats/
+126,San Bernardino,CA,California,304,https://thechurchesatlas.com/california/san-bernardino/,https://thechurchesatlas.com/stats/
+127,Clarksville,TN,Tennessee,302,https://thechurchesatlas.com/tennessee/clarksville/,https://thechurchesatlas.com/stats/
+128,Lawrenceville,GA,Georgia,302,https://thechurchesatlas.com/georgia/lawrenceville/,https://thechurchesatlas.com/stats/
+129,Bridgeport,CT,Connecticut,301,https://thechurchesatlas.com/connecticut/bridgeport/,https://thechurchesatlas.com/stats/
+130,Newport News,VA,Virginia,301,https://thechurchesatlas.com/virginia/newport-news/,https://thechurchesatlas.com/stats/
+131,Gainesville,FL,Florida,300,https://thechurchesatlas.com/florida/gainesville/,https://thechurchesatlas.com/stats/
+132,Grand Prairie,TX,Texas,293,https://thechurchesatlas.com/texas/grand-prairie/,https://thechurchesatlas.com/stats/
+133,Bradenton,FL,Florida,290,https://thechurchesatlas.com/florida/bradenton/,https://thechurchesatlas.com/stats/
+134,Alexandria,VA,Virginia,288,https://thechurchesatlas.com/virginia/alexandria/,https://thechurchesatlas.com/stats/
+135,High Point,NC,North Carolina,288,https://thechurchesatlas.com/north-carolina/high-point/,https://thechurchesatlas.com/stats/
+136,Anaheim,CA,California,287,https://thechurchesatlas.com/california/anaheim/,https://thechurchesatlas.com/stats/
+137,Evansville,IN,Indiana,286,https://thechurchesatlas.com/indiana/evansville/,https://thechurchesatlas.com/stats/
+138,Sarasota,FL,Florida,286,https://thechurchesatlas.com/florida/sarasota/,https://thechurchesatlas.com/stats/
+139,Gastonia,NC,North Carolina,284,https://thechurchesatlas.com/north-carolina/gastonia/,https://thechurchesatlas.com/stats/
+140,Spokane,WA,Washington,281,https://thechurchesatlas.com/washington/spokane/,https://thechurchesatlas.com/stats/
+141,Irving,TX,Texas,278,https://thechurchesatlas.com/texas/irving/,https://thechurchesatlas.com/stats/
+142,St Paul,MN,Minnesota,277,https://thechurchesatlas.com/minnesota/st-paul/,https://thechurchesatlas.com/stats/
+143,Cleveland,TN,Tennessee,272,https://thechurchesatlas.com/tennessee/cleveland/,https://thechurchesatlas.com/stats/
+144,Longview,TX,Texas,272,https://thechurchesatlas.com/texas/longview/,https://thechurchesatlas.com/stats/
+145,North Charleston,SC,South Carolina,270,https://thechurchesatlas.com/south-carolina/north-charleston/,https://thechurchesatlas.com/stats/
+146,Rockford,IL,Illinois,269,https://thechurchesatlas.com/illinois/rockford/,https://thechurchesatlas.com/stats/
+147,Salt Lake City,UT,Utah,269,https://thechurchesatlas.com/utah/salt-lake-city/,https://thechurchesatlas.com/stats/
+148,Topeka,KS,Kansas,269,https://thechurchesatlas.com/kansas/topeka/,https://thechurchesatlas.com/stats/
+149,Anderson,SC,South Carolina,267,https://thechurchesatlas.com/south-carolina/anderson/,https://thechurchesatlas.com/stats/
+150,Murfreesboro,TN,Tennessee,267,https://thechurchesatlas.com/tennessee/murfreesboro/,https://thechurchesatlas.com/stats/
+151,Albany,GA,Georgia,265,https://thechurchesatlas.com/georgia/albany/,https://thechurchesatlas.com/stats/
+152,Harrisburg,PA,Pennsylvania,263,https://thechurchesatlas.com/pennsylvania/harrisburg/,https://thechurchesatlas.com/stats/
+153,Hampton,VA,Virginia,262,https://thechurchesatlas.com/virginia/hampton/,https://thechurchesatlas.com/stats/
+154,Charleston,SC,South Carolina,259,https://thechurchesatlas.com/south-carolina/charleston/,https://thechurchesatlas.com/stats/
+155,Fredericksburg,VA,Virginia,259,https://thechurchesatlas.com/virginia/fredericksburg/,https://thechurchesatlas.com/stats/
+156,Sumter,SC,South Carolina,256,https://thechurchesatlas.com/south-carolina/sumter/,https://thechurchesatlas.com/stats/
+157,Killeen,TX,Texas,252,https://thechurchesatlas.com/texas/killeen/,https://thechurchesatlas.com/stats/
+158,Concord,NC,North Carolina,251,https://thechurchesatlas.com/north-carolina/concord/,https://thechurchesatlas.com/stats/
+159,Rocky Mount,NC,North Carolina,247,https://thechurchesatlas.com/north-carolina/rocky-mount/,https://thechurchesatlas.com/stats/
+160,Vancouver,WA,Washington,247,https://thechurchesatlas.com/washington/vancouver/,https://thechurchesatlas.com/stats/
+161,Lake Charles,LA,Louisiana,245,https://thechurchesatlas.com/louisiana/lake-charles/,https://thechurchesatlas.com/stats/
+162,Monroe,LA,Louisiana,245,https://thechurchesatlas.com/louisiana/monroe/,https://thechurchesatlas.com/stats/
+163,Trenton,NJ,New Jersey,243,https://thechurchesatlas.com/new-jersey/trenton/,https://thechurchesatlas.com/stats/
+164,Worcester,MA,Massachusetts,243,https://thechurchesatlas.com/massachusetts/worcester/,https://thechurchesatlas.com/stats/
+165,Kingsport,TN,Tennessee,242,https://thechurchesatlas.com/tennessee/kingsport/,https://thechurchesatlas.com/stats/
+166,Lynchburg,VA,Virginia,241,https://thechurchesatlas.com/virginia/lynchburg/,https://thechurchesatlas.com/stats/
+167,Pine Bluff,AR,Arkansas,240,https://thechurchesatlas.com/arkansas/pine-bluff/,https://thechurchesatlas.com/stats/
+168,Jackson,TN,Tennessee,239,https://thechurchesatlas.com/tennessee/jackson/,https://thechurchesatlas.com/stats/
+169,Hartford,CT,Connecticut,238,https://thechurchesatlas.com/connecticut/hartford/,https://thechurchesatlas.com/stats/
+170,Florence,SC,South Carolina,237,https://thechurchesatlas.com/south-carolina/florence/,https://thechurchesatlas.com/stats/
+171,Providence,RI,Rhode Island,236,https://thechurchesatlas.com/rhode-island/providence/,https://thechurchesatlas.com/stats/
+172,Asheville,NC,North Carolina,235,https://thechurchesatlas.com/north-carolina/asheville/,https://thechurchesatlas.com/stats/
+173,Syracuse,NY,New York,235,https://thechurchesatlas.com/new-york/syracuse/,https://thechurchesatlas.com/stats/
+174,Jersey City,NJ,New Jersey,234,https://thechurchesatlas.com/new-jersey/jersey-city/,https://thechurchesatlas.com/stats/
+175,Katy,TX,Texas,234,https://thechurchesatlas.com/texas/katy/,https://thechurchesatlas.com/stats/
+176,Lansing,MI,Michigan,234,https://thechurchesatlas.com/michigan/lansing/,https://thechurchesatlas.com/stats/
+177,Rock Hill,SC,South Carolina,234,https://thechurchesatlas.com/south-carolina/rock-hill/,https://thechurchesatlas.com/stats/
+178,Valdosta,GA,Georgia,234,https://thechurchesatlas.com/georgia/valdosta/,https://thechurchesatlas.com/stats/
+179,Goldsboro,NC,North Carolina,233,https://thechurchesatlas.com/north-carolina/goldsboro/,https://thechurchesatlas.com/stats/
+180,Portsmouth,VA,Virginia,233,https://thechurchesatlas.com/virginia/portsmouth/,https://thechurchesatlas.com/stats/
+181,Santa Ana,CA,California,233,https://thechurchesatlas.com/california/santa-ana/,https://thechurchesatlas.com/stats/
+182,New Haven,CT,Connecticut,232,https://thechurchesatlas.com/connecticut/new-haven/,https://thechurchesatlas.com/stats/
+183,Lincoln,NE,Nebraska,231,https://thechurchesatlas.com/nebraska/lincoln/,https://thechurchesatlas.com/stats/
+184,Modesto,CA,California,231,https://thechurchesatlas.com/california/modesto/,https://thechurchesatlas.com/stats/
+185,South Bend,IN,Indiana,231,https://thechurchesatlas.com/indiana/south-bend/,https://thechurchesatlas.com/stats/
+186,Tuscaloosa,AL,Alabama,230,https://thechurchesatlas.com/alabama/tuscaloosa/,https://thechurchesatlas.com/stats/
+187,Abilene,TX,Texas,227,https://thechurchesatlas.com/texas/abilene/,https://thechurchesatlas.com/stats/
+188,York,PA,Pennsylvania,227,https://thechurchesatlas.com/pennsylvania/york/,https://thechurchesatlas.com/stats/
+189,Danville,VA,Virginia,225,https://thechurchesatlas.com/virginia/danville/,https://thechurchesatlas.com/stats/
+190,Johnson City,TN,Tennessee,225,https://thechurchesatlas.com/tennessee/johnson-city/,https://thechurchesatlas.com/stats/
+191,Hattiesburg,MS,Mississippi,224,https://thechurchesatlas.com/mississippi/hattiesburg/,https://thechurchesatlas.com/stats/
+192,North Little Rock,AR,Arkansas,223,https://thechurchesatlas.com/arkansas/north-little-rock/,https://thechurchesatlas.com/stats/
+193,Fort Pierce,FL,Florida,222,https://thechurchesatlas.com/florida/fort-pierce/,https://thechurchesatlas.com/stats/
+194,Lancaster,PA,Pennsylvania,222,https://thechurchesatlas.com/pennsylvania/lancaster/,https://thechurchesatlas.com/stats/
+195,Meridian,MS,Mississippi,222,https://thechurchesatlas.com/mississippi/meridian/,https://thechurchesatlas.com/stats/
+196,Odessa,TX,Texas,222,https://thechurchesatlas.com/texas/odessa/,https://thechurchesatlas.com/stats/
+197,Saginaw,MI,Michigan,220,https://thechurchesatlas.com/michigan/saginaw/,https://thechurchesatlas.com/stats/
+198,Brownsville,TX,Texas,219,https://thechurchesatlas.com/texas/brownsville/,https://thechurchesatlas.com/stats/
+199,Charleston,WV,West Virginia,219,https://thechurchesatlas.com/west-virginia/charleston/,https://thechurchesatlas.com/stats/
+200,Youngstown,OH,Ohio,219,https://thechurchesatlas.com/ohio/youngstown/,https://thechurchesatlas.com/stats/
+201,Boise,ID,Idaho,218,https://thechurchesatlas.com/idaho/boise/,https://thechurchesatlas.com/stats/
+202,Canton,OH,Ohio,218,https://thechurchesatlas.com/ohio/canton/,https://thechurchesatlas.com/stats/
+203,Greenville,NC,North Carolina,217,https://thechurchesatlas.com/north-carolina/greenville/,https://thechurchesatlas.com/stats/
+204,Manassas,VA,Virginia,217,https://thechurchesatlas.com/virginia/manassas/,https://thechurchesatlas.com/stats/
+205,Panama City,FL,Florida,217,https://thechurchesatlas.com/florida/panama-city/,https://thechurchesatlas.com/stats/
+206,Conroe,TX,Texas,216,https://thechurchesatlas.com/texas/conroe/,https://thechurchesatlas.com/stats/
+207,Hyattsville,MD,Maryland,216,https://thechurchesatlas.com/maryland/hyattsville/,https://thechurchesatlas.com/stats/
+208,Spring,TX,Texas,216,https://thechurchesatlas.com/texas/spring/,https://thechurchesatlas.com/stats/
+209,Bessemer,AL,Alabama,215,https://thechurchesatlas.com/alabama/bessemer/,https://thechurchesatlas.com/stats/
+210,Griffin,GA,Georgia,215,https://thechurchesatlas.com/georgia/griffin/,https://thechurchesatlas.com/stats/
+211,Dothan,AL,Alabama,213,https://thechurchesatlas.com/alabama/dothan/,https://thechurchesatlas.com/stats/
+212,Naples,FL,Florida,213,https://thechurchesatlas.com/florida/naples/,https://thechurchesatlas.com/stats/
+213,Gainesville,GA,Georgia,212,https://thechurchesatlas.com/georgia/gainesville/,https://thechurchesatlas.com/stats/
+214,Lancaster,CA,California,211,https://thechurchesatlas.com/california/lancaster/,https://thechurchesatlas.com/stats/
+215,Laredo,TX,Texas,211,https://thechurchesatlas.com/texas/laredo/,https://thechurchesatlas.com/stats/
+216,Sanford,NC,North Carolina,211,https://thechurchesatlas.com/north-carolina/sanford/,https://thechurchesatlas.com/stats/
+217,Statesville,NC,North Carolina,211,https://thechurchesatlas.com/north-carolina/statesville/,https://thechurchesatlas.com/stats/
+218,Florence,AL,Alabama,210,https://thechurchesatlas.com/alabama/florence/,https://thechurchesatlas.com/stats/
+219,Gadsden,AL,Alabama,210,https://thechurchesatlas.com/alabama/gadsden/,https://thechurchesatlas.com/stats/
+220,Plano,TX,Texas,210,https://thechurchesatlas.com/texas/plano/,https://thechurchesatlas.com/stats/
+221,Sioux Falls,SD,South Dakota,210,https://thechurchesatlas.com/south-dakota/sioux-falls/,https://thechurchesatlas.com/stats/
+222,Suffolk,VA,Virginia,209,https://thechurchesatlas.com/virginia/suffolk/,https://thechurchesatlas.com/stats/
+223,Hickory,NC,North Carolina,207,https://thechurchesatlas.com/north-carolina/hickory/,https://thechurchesatlas.com/stats/
+224,Madison,WI,Wisconsin,207,https://thechurchesatlas.com/wisconsin/madison/,https://thechurchesatlas.com/stats/
+225,Springfield,MA,Massachusetts,207,https://thechurchesatlas.com/massachusetts/springfield/,https://thechurchesatlas.com/stats/
+226,Lexington,NC,North Carolina,206,https://thechurchesatlas.com/north-carolina/lexington/,https://thechurchesatlas.com/stats/
+227,Conyers,GA,Georgia,205,https://thechurchesatlas.com/georgia/conyers/,https://thechurchesatlas.com/stats/
+228,Allentown,PA,Pennsylvania,204,https://thechurchesatlas.com/pennsylvania/allentown/,https://thechurchesatlas.com/stats/
+229,Compton,CA,California,202,https://thechurchesatlas.com/california/compton/,https://thechurchesatlas.com/stats/
+230,Woodbridge,VA,Virginia,202,https://thechurchesatlas.com/virginia/woodbridge/,https://thechurchesatlas.com/stats/
+231,Glendale,AZ,Arizona,201,https://thechurchesatlas.com/arizona/glendale/,https://thechurchesatlas.com/stats/
+232,Peoria,IL,Illinois,201,https://thechurchesatlas.com/illinois/peoria/,https://thechurchesatlas.com/stats/
+233,Anniston,AL,Alabama,200,https://thechurchesatlas.com/alabama/anniston/,https://thechurchesatlas.com/stats/
+234,Burlington,NC,North Carolina,200,https://thechurchesatlas.com/north-carolina/burlington/,https://thechurchesatlas.com/stats/
+235,Paterson,NJ,New Jersey,200,https://thechurchesatlas.com/new-jersey/paterson/,https://thechurchesatlas.com/stats/
+236,Hollywood,FL,Florida,199,https://thechurchesatlas.com/florida/hollywood/,https://thechurchesatlas.com/stats/
+237,Salem,OR,Oregon,199,https://thechurchesatlas.com/oregon/salem/,https://thechurchesatlas.com/stats/
+238,Midland,TX,Texas,198,https://thechurchesatlas.com/texas/midland/,https://thechurchesatlas.com/stats/
+239,Pasadena,CA,California,198,https://thechurchesatlas.com/california/pasadena/,https://thechurchesatlas.com/stats/
+240,Bowling Green,KY,Kentucky,197,https://thechurchesatlas.com/kentucky/bowling-green/,https://thechurchesatlas.com/stats/
+241,Rome,GA,Georgia,197,https://thechurchesatlas.com/georgia/rome/,https://thechurchesatlas.com/stats/
+242,Pompano Beach,FL,Florida,196,https://thechurchesatlas.com/florida/pompano-beach/,https://thechurchesatlas.com/stats/
+243,Wilson,NC,North Carolina,196,https://thechurchesatlas.com/north-carolina/wilson/,https://thechurchesatlas.com/stats/
+244,East St Louis,IL,Illinois,195,https://thechurchesatlas.com/illinois/east-st-louis/,https://thechurchesatlas.com/stats/
+245,Lawton,OK,Oklahoma,195,https://thechurchesatlas.com/oklahoma/lawton/,https://thechurchesatlas.com/stats/
+246,Gulfport,MS,Mississippi,194,https://thechurchesatlas.com/mississippi/gulfport/,https://thechurchesatlas.com/stats/
+247,Henrico,VA,Virginia,194,https://thechurchesatlas.com/virginia/henrico/,https://thechurchesatlas.com/stats/
+248,Brunswick,GA,Georgia,193,https://thechurchesatlas.com/georgia/brunswick/,https://thechurchesatlas.com/stats/
+249,Fort Smith,AR,Arkansas,193,https://thechurchesatlas.com/arkansas/fort-smith/,https://thechurchesatlas.com/stats/
+250,Salisbury,NC,North Carolina,193,https://thechurchesatlas.com/north-carolina/salisbury/,https://thechurchesatlas.com/stats/

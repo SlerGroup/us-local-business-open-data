@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,Brentwood,CA,California,20,https://upickfarmatlas.com/california/brentwood/,https://upickfarmatlas.com/stats/
+2,Gilroy,CA,California,11,https://upickfarmatlas.com/california/gilroy/,https://upickfarmatlas.com/stats/
+3,Hendersonville,NC,North Carolina,10,https://upickfarmatlas.com/north-carolina/hendersonville/,https://upickfarmatlas.com/stats/
+4,Portland,OR,Oregon,10,https://upickfarmatlas.com/oregon/portland/,https://upickfarmatlas.com/stats/
+5,Hillsboro,OR,Oregon,9,https://upickfarmatlas.com/oregon/hillsboro/,https://upickfarmatlas.com/stats/
+6,Plant City,FL,Florida,9,https://upickfarmatlas.com/florida/plant-city/,https://upickfarmatlas.com/stats/
+7,Salem,OR,Oregon,8,https://upickfarmatlas.com/oregon/salem/,https://upickfarmatlas.com/stats/
+8,Carnation,WA,Washington,7,https://upickfarmatlas.com/washington/carnation/,https://upickfarmatlas.com/stats/
+9,Chester,NJ,New Jersey,7,https://upickfarmatlas.com/new-jersey/chester/,https://upickfarmatlas.com/stats/
+10,Hood River,OR,Oregon,7,https://upickfarmatlas.com/oregon/hood-river/,https://upickfarmatlas.com/stats/
+11,Snohomish,WA,Washington,7,https://upickfarmatlas.com/washington/snohomish/,https://upickfarmatlas.com/stats/
+12,Watsonville,CA,California,7,https://upickfarmatlas.com/california/watsonville/,https://upickfarmatlas.com/stats/
+13,Apex,NC,North Carolina,6,https://upickfarmatlas.com/north-carolina/apex/,https://upickfarmatlas.com/stats/
+14,Grand Rapids,MI,Michigan,6,https://upickfarmatlas.com/michigan/grand-rapids/,https://upickfarmatlas.com/stats/
+15,Hiram,OH,Ohio,6,https://upickfarmatlas.com/ohio/hiram/,https://upickfarmatlas.com/stats/
+16,Stow,MA,Massachusetts,6,https://upickfarmatlas.com/massachusetts/stow/,https://upickfarmatlas.com/stats/
+17,Traverse City,MI,Michigan,6,https://upickfarmatlas.com/michigan/traverse-city/,https://upickfarmatlas.com/stats/
+18,Arlington,WA,Washington,5,https://upickfarmatlas.com/washington/arlington/,https://upickfarmatlas.com/stats/
+19,Brooksville,FL,Florida,5,https://upickfarmatlas.com/florida/brooksville/,https://upickfarmatlas.com/stats/
+20,Emmett,ID,Idaho,5,https://upickfarmatlas.com/idaho/emmett/,https://upickfarmatlas.com/stats/
+21,Hammonton,NJ,New Jersey,5,https://upickfarmatlas.com/new-jersey/hammonton/,https://upickfarmatlas.com/stats/
+22,Hollis,NH,New Hampshire,5,https://upickfarmatlas.com/new-hampshire/hollis/,https://upickfarmatlas.com/stats/
+23,Mead,WA,Washington,5,https://upickfarmatlas.com/washington/mead/,https://upickfarmatlas.com/stats/
+24,Miami,FL,Florida,5,https://upickfarmatlas.com/florida/miami/,https://upickfarmatlas.com/stats/
+25,Palisade,CO,Colorado,5,https://upickfarmatlas.com/colorado/palisade/,https://upickfarmatlas.com/stats/
+26,Riverhead,NY,New York,5,https://upickfarmatlas.com/new-york/riverhead/,https://upickfarmatlas.com/stats/
+27,Sanford,NC,North Carolina,5,https://upickfarmatlas.com/north-carolina/sanford/,https://upickfarmatlas.com/stats/
+28,Sequim,WA,Washington,5,https://upickfarmatlas.com/washington/sequim/,https://upickfarmatlas.com/stats/
+29,Stockton,CA,California,5,https://upickfarmatlas.com/california/stockton/,https://upickfarmatlas.com/stats/
+30,Cabot,VT,Vermont,4,https://upickfarmatlas.com/vermont/cabot/,https://upickfarmatlas.com/stats/
+31,Caldwell,ID,Idaho,4,https://upickfarmatlas.com/idaho/caldwell/,https://upickfarmatlas.com/stats/
+32,Camarillo,CA,California,4,https://upickfarmatlas.com/california/camarillo/,https://upickfarmatlas.com/stats/
+33,Charlotte,VT,Vermont,4,https://upickfarmatlas.com/vermont/charlotte/,https://upickfarmatlas.com/stats/
+34,Charlottesville,VA,Virginia,4,https://upickfarmatlas.com/virginia/charlottesville/,https://upickfarmatlas.com/stats/
+35,Chesterland,OH,Ohio,4,https://upickfarmatlas.com/ohio/chesterland/,https://upickfarmatlas.com/stats/
+36,Coopersburg,PA,Pennsylvania,4,https://upickfarmatlas.com/pennsylvania/coopersburg/,https://upickfarmatlas.com/stats/
+37,Ellijay,GA,Georgia,4,https://upickfarmatlas.com/georgia/ellijay/,https://upickfarmatlas.com/stats/
+38,Goshen,IN,Indiana,4,https://upickfarmatlas.com/indiana/goshen/,https://upickfarmatlas.com/stats/
+39,Guilford,CT,Connecticut,4,https://upickfarmatlas.com/connecticut/guilford/,https://upickfarmatlas.com/stats/
+40,Holland,MI,Michigan,4,https://upickfarmatlas.com/michigan/holland/,https://upickfarmatlas.com/stats/
+41,Hudsonville,MI,Michigan,4,https://upickfarmatlas.com/michigan/hudsonville/,https://upickfarmatlas.com/stats/
+42,Indianapolis,IN,Indiana,4,https://upickfarmatlas.com/indiana/indianapolis/,https://upickfarmatlas.com/stats/
+43,Lynden,WA,Washington,4,https://upickfarmatlas.com/washington/lynden/,https://upickfarmatlas.com/stats/
+44,Middlefield,CT,Connecticut,4,https://upickfarmatlas.com/connecticut/middlefield/,https://upickfarmatlas.com/stats/
+45,Mims,FL,Florida,4,https://upickfarmatlas.com/florida/mims/,https://upickfarmatlas.com/stats/
+46,New Gloucester,ME,Maine,4,https://upickfarmatlas.com/maine/new-gloucester/,https://upickfarmatlas.com/stats/
+47,New Paltz,NY,New York,4,https://upickfarmatlas.com/new-york/new-paltz/,https://upickfarmatlas.com/stats/
+48,Placerville,CA,California,4,https://upickfarmatlas.com/california/placerville/,https://upickfarmatlas.com/stats/
+49,Pottstown,PA,Pennsylvania,4,https://upickfarmatlas.com/pennsylvania/pottstown/,https://upickfarmatlas.com/stats/
+50,Sebastopol,CA,California,4,https://upickfarmatlas.com/california/sebastopol/,https://upickfarmatlas.com/stats/
+51,Shelbyville,KY,Kentucky,4,https://upickfarmatlas.com/kentucky/shelbyville/,https://upickfarmatlas.com/stats/
+52,South Glastonbury,CT,Connecticut,4,https://upickfarmatlas.com/connecticut/south-glastonbury/,https://upickfarmatlas.com/stats/
+53,South Haven,MI,Michigan,4,https://upickfarmatlas.com/michigan/south-haven/,https://upickfarmatlas.com/stats/
+54,Sturgeon Bay,WI,Wisconsin,4,https://upickfarmatlas.com/wisconsin/sturgeon-bay/,https://upickfarmatlas.com/stats/
+55,Trumansburg,NY,New York,4,https://upickfarmatlas.com/new-york/trumansburg/,https://upickfarmatlas.com/stats/
+56,Warwick,NY,New York,4,https://upickfarmatlas.com/new-york/warwick/,https://upickfarmatlas.com/stats/
+57,Woodbine,MD,Maryland,4,https://upickfarmatlas.com/maryland/woodbine/,https://upickfarmatlas.com/stats/
+58,Acton,ME,Maine,3,https://upickfarmatlas.com/maine/acton/,https://upickfarmatlas.com/stats/
+59,Amherst,OH,Ohio,3,https://upickfarmatlas.com/ohio/amherst/,https://upickfarmatlas.com/stats/
+60,Angier,NC,North Carolina,3,https://upickfarmatlas.com/north-carolina/angier/,https://upickfarmatlas.com/stats/
+61,Ann Arbor,MI,Michigan,3,https://upickfarmatlas.com/michigan/ann-arbor/,https://upickfarmatlas.com/stats/
+62,Armada,MI,Michigan,3,https://upickfarmatlas.com/michigan/armada/,https://upickfarmatlas.com/stats/
+63,Baldwinsville,NY,New York,3,https://upickfarmatlas.com/new-york/baldwinsville/,https://upickfarmatlas.com/stats/
+64,Beaverton,OR,Oregon,3,https://upickfarmatlas.com/oregon/beaverton/,https://upickfarmatlas.com/stats/
+65,Berrien Springs,MI,Michigan,3,https://upickfarmatlas.com/michigan/berrien-springs/,https://upickfarmatlas.com/stats/
+66,Bolton,MA,Massachusetts,3,https://upickfarmatlas.com/massachusetts/bolton/,https://upickfarmatlas.com/stats/
+67,Bonita Springs,FL,Florida,3,https://upickfarmatlas.com/florida/bonita-springs/,https://upickfarmatlas.com/stats/
+68,Bowling Green,KY,Kentucky,3,https://upickfarmatlas.com/kentucky/bowling-green/,https://upickfarmatlas.com/stats/
+69,Brookhaven,NY,New York,3,https://upickfarmatlas.com/new-york/brookhaven/,https://upickfarmatlas.com/stats/
+70,Brush Prairie,WA,Washington,3,https://upickfarmatlas.com/washington/brush-prairie/,https://upickfarmatlas.com/stats/
+71,Buxton,ME,Maine,3,https://upickfarmatlas.com/maine/buxton/,https://upickfarmatlas.com/stats/
+72,Canterbury,NH,New Hampshire,3,https://upickfarmatlas.com/new-hampshire/canterbury/,https://upickfarmatlas.com/stats/
+73,Central Lake,MI,Michigan,3,https://upickfarmatlas.com/michigan/central-lake/,https://upickfarmatlas.com/stats/
+74,Cheshire,CT,Connecticut,3,https://upickfarmatlas.com/connecticut/cheshire/,https://upickfarmatlas.com/stats/
+75,Clermont,FL,Florida,3,https://upickfarmatlas.com/florida/clermont/,https://upickfarmatlas.com/stats/
+76,Colbert,WA,Washington,3,https://upickfarmatlas.com/washington/colbert/,https://upickfarmatlas.com/stats/
+77,Coloma,MI,Michigan,3,https://upickfarmatlas.com/michigan/coloma/,https://upickfarmatlas.com/stats/
+78,Concord,NH,New Hampshire,3,https://upickfarmatlas.com/new-hampshire/concord/,https://upickfarmatlas.com/stats/
+79,Dayton,OR,Oregon,3,https://upickfarmatlas.com/oregon/dayton/,https://upickfarmatlas.com/stats/
+80,Dexter,MI,Michigan,3,https://upickfarmatlas.com/michigan/dexter/,https://upickfarmatlas.com/stats/
+81,Dixon,CA,California,3,https://upickfarmatlas.com/california/dixon/,https://upickfarmatlas.com/stats/
+82,Eugene,OR,Oregon,3,https://upickfarmatlas.com/oregon/eugene/,https://upickfarmatlas.com/stats/
+83,Ferndale,WA,Washington,3,https://upickfarmatlas.com/washington/ferndale/,https://upickfarmatlas.com/stats/
+84,Frankford,DE,Delaware,3,https://upickfarmatlas.com/delaware/frankford/,https://upickfarmatlas.com/stats/
+85,Fresno,CA,California,3,https://upickfarmatlas.com/california/fresno/,https://upickfarmatlas.com/stats/
+86,Harrisonburg,VA,Virginia,3,https://upickfarmatlas.com/virginia/harrisonburg/,https://upickfarmatlas.com/stats/
+87,Hillsborough,NC,North Carolina,3,https://upickfarmatlas.com/north-carolina/hillsborough/,https://upickfarmatlas.com/stats/
+88,Hobart,IN,Indiana,3,https://upickfarmatlas.com/indiana/hobart/,https://upickfarmatlas.com/stats/
+89,Hubbard,OR,Oregon,3,https://upickfarmatlas.com/oregon/hubbard/,https://upickfarmatlas.com/stats/
+90,Inman,KS,Kansas,3,https://upickfarmatlas.com/kansas/inman/,https://upickfarmatlas.com/stats/
+91,Ithaca,NY,New York,3,https://upickfarmatlas.com/new-york/ithaca/,https://upickfarmatlas.com/stats/
+92,Jacksonville,FL,Florida,3,https://upickfarmatlas.com/florida/jacksonville/,https://upickfarmatlas.com/stats/
+93,Johnson,VT,Vermont,3,https://upickfarmatlas.com/vermont/johnson/,https://upickfarmatlas.com/stats/
+94,Lafayette,NY,New York,3,https://upickfarmatlas.com/new-york/lafayette/,https://upickfarmatlas.com/stats/
+95,Maple Park,IL,Illinois,3,https://upickfarmatlas.com/illinois/maple-park/,https://upickfarmatlas.com/stats/
+96,Medina,OH,Ohio,3,https://upickfarmatlas.com/ohio/medina/,https://upickfarmatlas.com/stats/
+97,Menomonee Falls,WI,Wisconsin,3,https://upickfarmatlas.com/wisconsin/menomonee-falls/,https://upickfarmatlas.com/stats/
+98,Mequon,WI,Wisconsin,3,https://upickfarmatlas.com/wisconsin/mequon/,https://upickfarmatlas.com/stats/
+99,Milford,NH,New Hampshire,3,https://upickfarmatlas.com/new-hampshire/milford/,https://upickfarmatlas.com/stats/
+100,Milton-Freewater,OR,Oregon,3,https://upickfarmatlas.com/oregon/milton-freewater/,https://upickfarmatlas.com/stats/
+101,Modesto,CA,California,3,https://upickfarmatlas.com/california/modesto/,https://upickfarmatlas.com/stats/
+102,Monroe,NC,North Carolina,3,https://upickfarmatlas.com/north-carolina/monroe/,https://upickfarmatlas.com/stats/
+103,Moravian Falls,NC,North Carolina,3,https://upickfarmatlas.com/north-carolina/moravian-falls/,https://upickfarmatlas.com/stats/
+104,Mosier,OR,Oregon,3,https://upickfarmatlas.com/oregon/mosier/,https://upickfarmatlas.com/stats/
+105,Mountain Dale,NY,New York,3,https://upickfarmatlas.com/new-york/mountain-dale/,https://upickfarmatlas.com/stats/
+106,Mt Hood Parkdale,OR,Oregon,3,https://upickfarmatlas.com/oregon/mt-hood-parkdale/,https://upickfarmatlas.com/stats/
+107,Mukwonago,WI,Wisconsin,3,https://upickfarmatlas.com/wisconsin/mukwonago/,https://upickfarmatlas.com/stats/
+108,Mullica Hill,NJ,New Jersey,3,https://upickfarmatlas.com/new-jersey/mullica-hill/,https://upickfarmatlas.com/stats/
+109,Myakka City,FL,Florida,3,https://upickfarmatlas.com/florida/myakka-city/,https://upickfarmatlas.com/stats/
+110,Newberg,OR,Oregon,3,https://upickfarmatlas.com/oregon/newberg/,https://upickfarmatlas.com/stats/
+111,Nokesville,VA,Virginia,3,https://upickfarmatlas.com/virginia/nokesville/,https://upickfarmatlas.com/stats/
+112,North Kingstown,RI,Rhode Island,3,https://upickfarmatlas.com/rhode-island/north-kingstown/,https://upickfarmatlas.com/stats/
+113,Northfield,MN,Minnesota,3,https://upickfarmatlas.com/minnesota/northfield/,https://upickfarmatlas.com/stats/
+114,Oregon City,OR,Oregon,3,https://upickfarmatlas.com/oregon/oregon-city/,https://upickfarmatlas.com/stats/
+115,Oviedo,FL,Florida,3,https://upickfarmatlas.com/florida/oviedo/,https://upickfarmatlas.com/stats/
+116,Oxford,FL,Florida,3,https://upickfarmatlas.com/florida/oxford/,https://upickfarmatlas.com/stats/
+117,Park Rapids,MN,Minnesota,3,https://upickfarmatlas.com/minnesota/park-rapids/,https://upickfarmatlas.com/stats/
+118,Pataskala,OH,Ohio,3,https://upickfarmatlas.com/ohio/pataskala/,https://upickfarmatlas.com/stats/
+119,Petaluma,CA,California,3,https://upickfarmatlas.com/california/petaluma/,https://upickfarmatlas.com/stats/
+120,Phoenixville,PA,Pennsylvania,3,https://upickfarmatlas.com/pennsylvania/phoenixville/,https://upickfarmatlas.com/stats/
+121,River Falls,WI,Wisconsin,3,https://upickfarmatlas.com/wisconsin/river-falls/,https://upickfarmatlas.com/stats/
+122,Rochester,MN,Minnesota,3,https://upickfarmatlas.com/minnesota/rochester/,https://upickfarmatlas.com/stats/
+123,Rochester,NY,New York,3,https://upickfarmatlas.com/new-york/rochester/,https://upickfarmatlas.com/stats/
+124,Rock Hill,SC,South Carolina,3,https://upickfarmatlas.com/south-carolina/rock-hill/,https://upickfarmatlas.com/stats/
+125,Santaquin,UT,Utah,3,https://upickfarmatlas.com/utah/santaquin/,https://upickfarmatlas.com/stats/
+126,Sarasota,FL,Florida,3,https://upickfarmatlas.com/florida/sarasota/,https://upickfarmatlas.com/stats/
+127,St Louis,MO,Missouri,3,https://upickfarmatlas.com/missouri/st-louis/,https://upickfarmatlas.com/stats/
+128,Vero Beach,FL,Florida,3,https://upickfarmatlas.com/florida/vero-beach/,https://upickfarmatlas.com/stats/
+129,Virginia Beach,VA,Virginia,3,https://upickfarmatlas.com/virginia/virginia-beach/,https://upickfarmatlas.com/stats/
+130,Wapato,WA,Washington,3,https://upickfarmatlas.com/washington/wapato/,https://upickfarmatlas.com/stats/
+131,Westminster,MD,Maryland,3,https://upickfarmatlas.com/maryland/westminster/,https://upickfarmatlas.com/stats/
+132,Winterville,NC,North Carolina,3,https://upickfarmatlas.com/north-carolina/winterville/,https://upickfarmatlas.com/stats/
+133,Woodstock,IL,Illinois,3,https://upickfarmatlas.com/illinois/woodstock/,https://upickfarmatlas.com/stats/
+134,Xenia,OH,Ohio,3,https://upickfarmatlas.com/ohio/xenia/,https://upickfarmatlas.com/stats/
+135,Yucaipa,CA,California,3,https://upickfarmatlas.com/california/yucaipa/,https://upickfarmatlas.com/stats/
+136,Zeeland,MI,Michigan,3,https://upickfarmatlas.com/michigan/zeeland/,https://upickfarmatlas.com/stats/
+137,Accord,NY,New York,2,https://upickfarmatlas.com/new-york/accord/,https://upickfarmatlas.com/stats/
+138,Alexandria,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/alexandria/,https://upickfarmatlas.com/stats/
+139,Amelia Court House,VA,Virginia,2,https://upickfarmatlas.com/virginia/amelia-court-house/,https://upickfarmatlas.com/stats/
+140,Amery,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/amery/,https://upickfarmatlas.com/stats/
+141,Ames,IA,Iowa,2,https://upickfarmatlas.com/iowa/ames/,https://upickfarmatlas.com/stats/
+142,Amite,LA,Louisiana,2,https://upickfarmatlas.com/louisiana/amite/,https://upickfarmatlas.com/stats/
+143,Appleton,NY,New York,2,https://upickfarmatlas.com/new-york/appleton/,https://upickfarmatlas.com/stats/
+144,Ararat,VA,Virginia,2,https://upickfarmatlas.com/virginia/ararat/,https://upickfarmatlas.com/stats/
+145,Atlanta,GA,Georgia,2,https://upickfarmatlas.com/georgia/atlanta/,https://upickfarmatlas.com/stats/
+146,Auburn,WA,Washington,2,https://upickfarmatlas.com/washington/auburn/,https://upickfarmatlas.com/stats/
+147,Aurora,OR,Oregon,2,https://upickfarmatlas.com/oregon/aurora/,https://upickfarmatlas.com/stats/
+148,Bagley,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/bagley/,https://upickfarmatlas.com/stats/
+149,Bangor,MI,Michigan,2,https://upickfarmatlas.com/michigan/bangor/,https://upickfarmatlas.com/stats/
+150,Bartow,FL,Florida,2,https://upickfarmatlas.com/florida/bartow/,https://upickfarmatlas.com/stats/
+151,Bath,PA,Pennsylvania,2,https://upickfarmatlas.com/pennsylvania/bath/,https://upickfarmatlas.com/stats/
+152,Bayfield,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/bayfield/,https://upickfarmatlas.com/stats/
+153,Belchertown,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/belchertown/,https://upickfarmatlas.com/stats/
+154,Belvidere,NJ,New Jersey,2,https://upickfarmatlas.com/new-jersey/belvidere/,https://upickfarmatlas.com/stats/
+155,Bend,OR,Oregon,2,https://upickfarmatlas.com/oregon/bend/,https://upickfarmatlas.com/stats/
+156,Berlin Heights,OH,Ohio,2,https://upickfarmatlas.com/ohio/berlin-heights/,https://upickfarmatlas.com/stats/
+157,Bernardston,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/bernardston/,https://upickfarmatlas.com/stats/
+158,Berryville,VA,Virginia,2,https://upickfarmatlas.com/virginia/berryville/,https://upickfarmatlas.com/stats/
+159,Bigfork,MT,Montana,2,https://upickfarmatlas.com/montana/bigfork/,https://upickfarmatlas.com/stats/
+160,Binghamton,NY,New York,2,https://upickfarmatlas.com/new-york/binghamton/,https://upickfarmatlas.com/stats/
+161,Bloomington,IN,Indiana,2,https://upickfarmatlas.com/indiana/bloomington/,https://upickfarmatlas.com/stats/
+162,Blythewood,SC,South Carolina,2,https://upickfarmatlas.com/south-carolina/blythewood/,https://upickfarmatlas.com/stats/
+163,Bonduel,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/bonduel/,https://upickfarmatlas.com/stats/
+164,Boring,OR,Oregon,2,https://upickfarmatlas.com/oregon/boring/,https://upickfarmatlas.com/stats/
+165,Bowdoinham,ME,Maine,2,https://upickfarmatlas.com/maine/bowdoinham/,https://upickfarmatlas.com/stats/
+166,Boxford,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/boxford/,https://upickfarmatlas.com/stats/
+167,Brainerd,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/brainerd/,https://upickfarmatlas.com/stats/
+168,Broomfield,CO,Colorado,2,https://upickfarmatlas.com/colorado/broomfield/,https://upickfarmatlas.com/stats/
+169,Buckley,MI,Michigan,2,https://upickfarmatlas.com/michigan/buckley/,https://upickfarmatlas.com/stats/
+170,Buffalo,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/buffalo/,https://upickfarmatlas.com/stats/
+171,Burdett,NY,New York,2,https://upickfarmatlas.com/new-york/burdett/,https://upickfarmatlas.com/stats/
+172,Byron,CA,California,2,https://upickfarmatlas.com/california/byron/,https://upickfarmatlas.com/stats/
+173,Calhan,CO,Colorado,2,https://upickfarmatlas.com/colorado/calhan/,https://upickfarmatlas.com/stats/
+174,Cambridge,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/cambridge/,https://upickfarmatlas.com/stats/
+175,Campobello,SC,South Carolina,2,https://upickfarmatlas.com/south-carolina/campobello/,https://upickfarmatlas.com/stats/
+176,Canton,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/canton/,https://upickfarmatlas.com/stats/
+177,Canton,NC,North Carolina,2,https://upickfarmatlas.com/north-carolina/canton/,https://upickfarmatlas.com/stats/
+178,Cedarburg,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/cedarburg/,https://upickfarmatlas.com/stats/
+179,Central Point,OR,Oregon,2,https://upickfarmatlas.com/oregon/central-point/,https://upickfarmatlas.com/stats/
+180,Centralia,MO,Missouri,2,https://upickfarmatlas.com/missouri/centralia/,https://upickfarmatlas.com/stats/
+181,Chardon,OH,Ohio,2,https://upickfarmatlas.com/ohio/chardon/,https://upickfarmatlas.com/stats/
+182,Charlotte,NC,North Carolina,2,https://upickfarmatlas.com/north-carolina/charlotte/,https://upickfarmatlas.com/stats/
+183,Chatham,NY,New York,2,https://upickfarmatlas.com/new-york/chatham/,https://upickfarmatlas.com/stats/
+184,Chelan,WA,Washington,2,https://upickfarmatlas.com/washington/chelan/,https://upickfarmatlas.com/stats/
+185,Chelsea,MI,Michigan,2,https://upickfarmatlas.com/michigan/chelsea/,https://upickfarmatlas.com/stats/
+186,Chesapeake,VA,Virginia,2,https://upickfarmatlas.com/virginia/chesapeake/,https://upickfarmatlas.com/stats/
+187,Chesterfield,NJ,New Jersey,2,https://upickfarmatlas.com/new-jersey/chesterfield/,https://upickfarmatlas.com/stats/
+188,Churchville,MD,Maryland,2,https://upickfarmatlas.com/maryland/churchville/,https://upickfarmatlas.com/stats/
+189,Clarksville,OH,Ohio,2,https://upickfarmatlas.com/ohio/clarksville/,https://upickfarmatlas.com/stats/
+190,Clinton,MD,Maryland,2,https://upickfarmatlas.com/maryland/clinton/,https://upickfarmatlas.com/stats/
+191,Clover,SC,South Carolina,2,https://upickfarmatlas.com/south-carolina/clover/,https://upickfarmatlas.com/stats/
+192,Clovis,CA,California,2,https://upickfarmatlas.com/california/clovis/,https://upickfarmatlas.com/stats/
+193,Coloma,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/coloma/,https://upickfarmatlas.com/stats/
+194,Concord,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/concord/,https://upickfarmatlas.com/stats/
+195,Concord,NC,North Carolina,2,https://upickfarmatlas.com/north-carolina/concord/,https://upickfarmatlas.com/stats/
+196,Corbett,OR,Oregon,2,https://upickfarmatlas.com/oregon/corbett/,https://upickfarmatlas.com/stats/
+197,Corvallis,MT,Montana,2,https://upickfarmatlas.com/montana/corvallis/,https://upickfarmatlas.com/stats/
+198,Cottage Grove,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/cottage-grove/,https://upickfarmatlas.com/stats/
+199,Coupeville,WA,Washington,2,https://upickfarmatlas.com/washington/coupeville/,https://upickfarmatlas.com/stats/
+200,Crawfordsville,IN,Indiana,2,https://upickfarmatlas.com/indiana/crawfordsville/,https://upickfarmatlas.com/stats/
+201,Cream Ridge,NJ,New Jersey,2,https://upickfarmatlas.com/new-jersey/cream-ridge/,https://upickfarmatlas.com/stats/
+202,Cross Plains,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/cross-plains/,https://upickfarmatlas.com/stats/
+203,Dade City,FL,Florida,2,https://upickfarmatlas.com/florida/dade-city/,https://upickfarmatlas.com/stats/
+204,Dayton,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/dayton/,https://upickfarmatlas.com/stats/
+205,De Berry,TX,Texas,2,https://upickfarmatlas.com/texas/de-berry/,https://upickfarmatlas.com/stats/
+206,Decorah,IA,Iowa,2,https://upickfarmatlas.com/iowa/decorah/,https://upickfarmatlas.com/stats/
+207,Delano,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/delano/,https://upickfarmatlas.com/stats/
+208,Delaplane,VA,Virginia,2,https://upickfarmatlas.com/virginia/delaplane/,https://upickfarmatlas.com/stats/
+209,Delray Beach,FL,Florida,2,https://upickfarmatlas.com/florida/delray-beach/,https://upickfarmatlas.com/stats/
+210,Dexter,ME,Maine,2,https://upickfarmatlas.com/maine/dexter/,https://upickfarmatlas.com/stats/
+211,Dickson,TN,Tennessee,2,https://upickfarmatlas.com/tennessee/dickson/,https://upickfarmatlas.com/stats/
+212,Dummerston,VT,Vermont,2,https://upickfarmatlas.com/vermont/dummerston/,https://upickfarmatlas.com/stats/
+213,Eagle,ID,Idaho,2,https://upickfarmatlas.com/idaho/eagle/,https://upickfarmatlas.com/stats/
+214,Eagle Creek,OR,Oregon,2,https://upickfarmatlas.com/oregon/eagle-creek/,https://upickfarmatlas.com/stats/
+215,East Montpelier,VT,Vermont,2,https://upickfarmatlas.com/vermont/east-montpelier/,https://upickfarmatlas.com/stats/
+216,East Windsor,CT,Connecticut,2,https://upickfarmatlas.com/connecticut/east-windsor/,https://upickfarmatlas.com/stats/
+217,Easthampton,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/easthampton/,https://upickfarmatlas.com/stats/
+218,Eau Claire,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/eau-claire/,https://upickfarmatlas.com/stats/
+219,Elgin,TX,Texas,2,https://upickfarmatlas.com/texas/elgin/,https://upickfarmatlas.com/stats/
+220,Elk River,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/elk-river/,https://upickfarmatlas.com/stats/
+221,Elkhorn,WI,Wisconsin,2,https://upickfarmatlas.com/wisconsin/elkhorn/,https://upickfarmatlas.com/stats/
+222,Elysian,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/elysian/,https://upickfarmatlas.com/stats/
+223,Enid,OK,Oklahoma,2,https://upickfarmatlas.com/oklahoma/enid/,https://upickfarmatlas.com/stats/
+224,Enumclaw,WA,Washington,2,https://upickfarmatlas.com/washington/enumclaw/,https://upickfarmatlas.com/stats/
+225,Epping,NH,New Hampshire,2,https://upickfarmatlas.com/new-hampshire/epping/,https://upickfarmatlas.com/stats/
+226,Erie,CO,Colorado,2,https://upickfarmatlas.com/colorado/erie/,https://upickfarmatlas.com/stats/
+227,Erie,PA,Pennsylvania,2,https://upickfarmatlas.com/pennsylvania/erie/,https://upickfarmatlas.com/stats/
+228,Evansville,IN,Indiana,2,https://upickfarmatlas.com/indiana/evansville/,https://upickfarmatlas.com/stats/
+229,Everson,WA,Washington,2,https://upickfarmatlas.com/washington/everson/,https://upickfarmatlas.com/stats/
+230,Fall City,WA,Washington,2,https://upickfarmatlas.com/washington/fall-city/,https://upickfarmatlas.com/stats/
+231,Fallbrook,CA,California,2,https://upickfarmatlas.com/california/fallbrook/,https://upickfarmatlas.com/stats/
+232,Farmington,NH,New Hampshire,2,https://upickfarmatlas.com/new-hampshire/farmington/,https://upickfarmatlas.com/stats/
+233,Fayetteville,AR,Arkansas,2,https://upickfarmatlas.com/arkansas/fayetteville/,https://upickfarmatlas.com/stats/
+234,Flemington,NJ,New Jersey,2,https://upickfarmatlas.com/new-jersey/flemington/,https://upickfarmatlas.com/stats/
+235,Florence,SC,South Carolina,2,https://upickfarmatlas.com/south-carolina/florence/,https://upickfarmatlas.com/stats/
+236,Foley,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/foley/,https://upickfarmatlas.com/stats/
+237,Forest Grove,OR,Oregon,2,https://upickfarmatlas.com/oregon/forest-grove/,https://upickfarmatlas.com/stats/
+238,Forestville,CA,California,2,https://upickfarmatlas.com/california/forestville/,https://upickfarmatlas.com/stats/
+239,Fort Collins,CO,Colorado,2,https://upickfarmatlas.com/colorado/fort-collins/,https://upickfarmatlas.com/stats/
+240,Fort Pierce,FL,Florida,2,https://upickfarmatlas.com/florida/fort-pierce/,https://upickfarmatlas.com/stats/
+241,Foster,RI,Rhode Island,2,https://upickfarmatlas.com/rhode-island/foster/,https://upickfarmatlas.com/stats/
+242,Framingham,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/framingham/,https://upickfarmatlas.com/stats/
+243,Franklin,MA,Massachusetts,2,https://upickfarmatlas.com/massachusetts/franklin/,https://upickfarmatlas.com/stats/
+244,Frazee,MN,Minnesota,2,https://upickfarmatlas.com/minnesota/frazee/,https://upickfarmatlas.com/stats/
+245,Frederick,MD,Maryland,2,https://upickfarmatlas.com/maryland/frederick/,https://upickfarmatlas.com/stats/
+246,Fredericksburg,TX,Texas,2,https://upickfarmatlas.com/texas/fredericksburg/,https://upickfarmatlas.com/stats/
+247,Fredericksburg,VA,Virginia,2,https://upickfarmatlas.com/virginia/fredericksburg/,https://upickfarmatlas.com/stats/
+248,Freehold,NJ,New Jersey,2,https://upickfarmatlas.com/new-jersey/freehold/,https://upickfarmatlas.com/stats/
+249,Fuquay-Varina,NC,North Carolina,2,https://upickfarmatlas.com/north-carolina/fuquay-varina/,https://upickfarmatlas.com/stats/
+250,Gainesville,FL,Florida,2,https://upickfarmatlas.com/florida/gainesville/,https://upickfarmatlas.com/stats/

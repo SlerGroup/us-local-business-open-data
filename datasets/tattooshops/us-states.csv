@@ -1,0 +1,52 @@
+state_code,state_name,listings_count,population_2024,per_100k_residents,with_website_pct,with_hours_pct,source_url
+CA,California,3511,39431263,8.9,49.1,18.3,https://tattooshopsatlas.com/stats/
+TX,Texas,3033,31290831,9.69,42.5,17.3,https://tattooshopsatlas.com/stats/
+FL,Florida,2742,23372215,11.73,49.2,17.4,https://tattooshopsatlas.com/stats/
+NY,New York,1967,19867248,9.9,46.8,19.5,https://tattooshopsatlas.com/stats/
+PA,Pennsylvania,1622,13078751,12.4,47.7,19.5,https://tattooshopsatlas.com/stats/
+OH,Ohio,1436,11883304,12.08,46.7,14.7,https://tattooshopsatlas.com/stats/
+NC,North Carolina,1270,11046024,11.5,44.4,17.8,https://tattooshopsatlas.com/stats/
+WA,Washington,1086,7958180,13.65,46.7,19.7,https://tattooshopsatlas.com/stats/
+IL,Illinois,1024,12710158,8.06,48.6,20.8,https://tattooshopsatlas.com/stats/
+MI,Michigan,1013,10140459,9.99,44.9,15.2,https://tattooshopsatlas.com/stats/
+AZ,Arizona,965,7582384,12.73,44.2,16.6,https://tattooshopsatlas.com/stats/
+CO,Colorado,953,5957493,16.0,48.7,18.8,https://tattooshopsatlas.com/stats/
+GA,Georgia,895,11180878,8.0,49.9,20.2,https://tattooshopsatlas.com/stats/
+IN,Indiana,873,6924275,12.61,43.2,15.3,https://tattooshopsatlas.com/stats/
+MO,Missouri,831,6245466,13.31,39.8,14.1,https://tattooshopsatlas.com/stats/
+TN,Tennessee,805,7227750,11.14,43.1,19.4,https://tattooshopsatlas.com/stats/
+WI,Wisconsin,756,5960975,12.68,49.9,19.3,https://tattooshopsatlas.com/stats/
+OR,Oregon,734,4272371,17.18,55.0,19.3,https://tattooshopsatlas.com/stats/
+NJ,New Jersey,662,9500851,6.97,56.2,24.3,https://tattooshopsatlas.com/stats/
+VA,Virginia,633,8811195,7.18,55.3,27.5,https://tattooshopsatlas.com/stats/
+KY,Kentucky,539,4588372,11.75,35.4,13.5,https://tattooshopsatlas.com/stats/
+MA,Massachusetts,524,7136171,7.34,60.1,27.3,https://tattooshopsatlas.com/stats/
+NV,Nevada,511,3267467,15.64,49.3,18.4,https://tattooshopsatlas.com/stats/
+MN,Minnesota,489,5793151,8.44,59.7,25.8,https://tattooshopsatlas.com/stats/
+MD,Maryland,481,6263220,7.68,55.3,25.6,https://tattooshopsatlas.com/stats/
+UT,Utah,469,3503613,13.39,47.5,16.6,https://tattooshopsatlas.com/stats/
+IA,Iowa,455,3241488,14.04,41.1,18.2,https://tattooshopsatlas.com/stats/
+AL,Alabama,446,5157699,8.65,36.1,17.3,https://tattooshopsatlas.com/stats/
+LA,Louisiana,409,4597740,8.9,40.6,20.3,https://tattooshopsatlas.com/stats/
+ID,Idaho,371,2001619,18.53,42.3,18.6,https://tattooshopsatlas.com/stats/
+OK,Oklahoma,364,4095393,8.89,42.9,15.7,https://tattooshopsatlas.com/stats/
+CT,Connecticut,360,3675069,9.8,55.3,25.6,https://tattooshopsatlas.com/stats/
+SC,South Carolina,327,5478831,5.97,50.2,26.3,https://tattooshopsatlas.com/stats/
+AR,Arkansas,310,3088354,10.04,37.4,11.6,https://tattooshopsatlas.com/stats/
+NE,Nebraska,257,2005465,12.81,45.1,17.1,https://tattooshopsatlas.com/stats/
+NM,New Mexico,246,2130256,11.55,35.8,15.0,https://tattooshopsatlas.com/stats/
+HI,Hawaii,243,1446146,16.8,56.8,24.7,https://tattooshopsatlas.com/stats/
+WV,West Virginia,239,1769979,13.5,35.1,12.6,https://tattooshopsatlas.com/stats/
+MS,Mississippi,213,2943045,7.24,34.3,12.7,https://tattooshopsatlas.com/stats/
+ME,Maine,207,1405012,14.73,41.5,15.0,https://tattooshopsatlas.com/stats/
+NH,New Hampshire,206,1409032,14.62,56.8,28.6,https://tattooshopsatlas.com/stats/
+MT,Montana,189,1137233,16.62,40.7,14.3,https://tattooshopsatlas.com/stats/
+KS,Kansas,184,2970606,6.19,44.0,21.2,https://tattooshopsatlas.com/stats/
+SD,South Dakota,171,924669,18.49,48.5,13.5,https://tattooshopsatlas.com/stats/
+RI,Rhode Island,155,1112308,13.93,55.5,27.1,https://tattooshopsatlas.com/stats/
+WY,Wyoming,137,587618,23.31,39.4,11.7,https://tattooshopsatlas.com/stats/
+ND,North Dakota,123,796568,15.44,58.5,26.8,https://tattooshopsatlas.com/stats/
+AK,Alaska,107,740133,14.46,44.9,12.1,https://tattooshopsatlas.com/stats/
+DE,Delaware,100,1051917,9.51,60.0,31.0,https://tattooshopsatlas.com/stats/
+VT,Vermont,88,648493,13.57,64.8,21.6,https://tattooshopsatlas.com/stats/
+DC,District of Columbia,27,702250,3.84,66.7,29.6,https://tattooshopsatlas.com/stats/

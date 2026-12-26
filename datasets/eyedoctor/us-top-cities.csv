@@ -1,0 +1,251 @@
+rank,city,state_code,state_name,listings_count,directory_url,source_url
+1,New York,NY,New York,571,https://eyedoctoratlas.com/new-york/new-york/,https://eyedoctoratlas.com/stats/
+2,Houston,TX,Texas,400,https://eyedoctoratlas.com/texas/houston/,https://eyedoctoratlas.com/stats/
+3,Chicago,IL,Illinois,296,https://eyedoctoratlas.com/illinois/chicago/,https://eyedoctoratlas.com/stats/
+4,Los Angeles,CA,California,246,https://eyedoctoratlas.com/california/los-angeles/,https://eyedoctoratlas.com/stats/
+5,San Antonio,TX,Texas,232,https://eyedoctoratlas.com/texas/san-antonio/,https://eyedoctoratlas.com/stats/
+6,Brooklyn,NY,New York,185,https://eyedoctoratlas.com/new-york/brooklyn/,https://eyedoctoratlas.com/stats/
+7,Las Vegas,NV,Nevada,173,https://eyedoctoratlas.com/nevada/las-vegas/,https://eyedoctoratlas.com/stats/
+8,Dallas,TX,Texas,162,https://eyedoctoratlas.com/texas/dallas/,https://eyedoctoratlas.com/stats/
+9,Miami,FL,Florida,153,https://eyedoctoratlas.com/florida/miami/,https://eyedoctoratlas.com/stats/
+10,Austin,TX,Texas,150,https://eyedoctoratlas.com/texas/austin/,https://eyedoctoratlas.com/stats/
+11,Philadelphia,PA,Pennsylvania,148,https://eyedoctoratlas.com/pennsylvania/philadelphia/,https://eyedoctoratlas.com/stats/
+12,San Diego,CA,California,145,https://eyedoctoratlas.com/california/san-diego/,https://eyedoctoratlas.com/stats/
+13,Phoenix,AZ,Arizona,133,https://eyedoctoratlas.com/arizona/phoenix/,https://eyedoctoratlas.com/stats/
+14,Jacksonville,FL,Florida,120,https://eyedoctoratlas.com/florida/jacksonville/,https://eyedoctoratlas.com/stats/
+15,San Francisco,CA,California,118,https://eyedoctoratlas.com/california/san-francisco/,https://eyedoctoratlas.com/stats/
+16,Columbus,OH,Ohio,111,https://eyedoctoratlas.com/ohio/columbus/,https://eyedoctoratlas.com/stats/
+17,San Jose,CA,California,109,https://eyedoctoratlas.com/california/san-jose/,https://eyedoctoratlas.com/stats/
+18,Fort Worth,TX,Texas,104,https://eyedoctoratlas.com/texas/fort-worth/,https://eyedoctoratlas.com/stats/
+19,Orlando,FL,Florida,104,https://eyedoctoratlas.com/florida/orlando/,https://eyedoctoratlas.com/stats/
+20,Cincinnati,OH,Ohio,96,https://eyedoctoratlas.com/ohio/cincinnati/,https://eyedoctoratlas.com/stats/
+21,Seattle,WA,Washington,96,https://eyedoctoratlas.com/washington/seattle/,https://eyedoctoratlas.com/stats/
+22,Indianapolis,IN,Indiana,93,https://eyedoctoratlas.com/indiana/indianapolis/,https://eyedoctoratlas.com/stats/
+23,Atlanta,GA,Georgia,92,https://eyedoctoratlas.com/georgia/atlanta/,https://eyedoctoratlas.com/stats/
+24,Tampa,FL,Florida,91,https://eyedoctoratlas.com/florida/tampa/,https://eyedoctoratlas.com/stats/
+25,Tucson,AZ,Arizona,91,https://eyedoctoratlas.com/arizona/tucson/,https://eyedoctoratlas.com/stats/
+26,Denver,CO,Colorado,87,https://eyedoctoratlas.com/colorado/denver/,https://eyedoctoratlas.com/stats/
+27,Portland,OR,Oregon,80,https://eyedoctoratlas.com/oregon/portland/,https://eyedoctoratlas.com/stats/
+28,Charlotte,NC,North Carolina,78,https://eyedoctoratlas.com/north-carolina/charlotte/,https://eyedoctoratlas.com/stats/
+29,Colorado Springs,CO,Colorado,77,https://eyedoctoratlas.com/colorado/colorado-springs/,https://eyedoctoratlas.com/stats/
+30,Plano,TX,Texas,74,https://eyedoctoratlas.com/texas/plano/,https://eyedoctoratlas.com/stats/
+31,Sacramento,CA,California,74,https://eyedoctoratlas.com/california/sacramento/,https://eyedoctoratlas.com/stats/
+32,Katy,TX,Texas,73,https://eyedoctoratlas.com/texas/katy/,https://eyedoctoratlas.com/stats/
+33,Nashville,TN,Tennessee,73,https://eyedoctoratlas.com/tennessee/nashville/,https://eyedoctoratlas.com/stats/
+34,Louisville,KY,Kentucky,72,https://eyedoctoratlas.com/kentucky/louisville/,https://eyedoctoratlas.com/stats/
+35,Oklahoma City,OK,Oklahoma,71,https://eyedoctoratlas.com/oklahoma/oklahoma-city/,https://eyedoctoratlas.com/stats/
+36,Memphis,TN,Tennessee,70,https://eyedoctoratlas.com/tennessee/memphis/,https://eyedoctoratlas.com/stats/
+37,Omaha,NE,Nebraska,67,https://eyedoctoratlas.com/nebraska/omaha/,https://eyedoctoratlas.com/stats/
+38,Pittsburgh,PA,Pennsylvania,67,https://eyedoctoratlas.com/pennsylvania/pittsburgh/,https://eyedoctoratlas.com/stats/
+39,Raleigh,NC,North Carolina,67,https://eyedoctoratlas.com/north-carolina/raleigh/,https://eyedoctoratlas.com/stats/
+40,El Paso,TX,Texas,66,https://eyedoctoratlas.com/texas/el-paso/,https://eyedoctoratlas.com/stats/
+41,Tulsa,OK,Oklahoma,64,https://eyedoctoratlas.com/oklahoma/tulsa/,https://eyedoctoratlas.com/stats/
+42,Wichita,KS,Kansas,64,https://eyedoctoratlas.com/kansas/wichita/,https://eyedoctoratlas.com/stats/
+43,Bronx,NY,New York,63,https://eyedoctoratlas.com/new-york/bronx/,https://eyedoctoratlas.com/stats/
+44,Virginia Beach,VA,Virginia,63,https://eyedoctoratlas.com/virginia/virginia-beach/,https://eyedoctoratlas.com/stats/
+45,St Louis,MO,Missouri,61,https://eyedoctoratlas.com/missouri/st-louis/,https://eyedoctoratlas.com/stats/
+46,Sarasota,FL,Florida,59,https://eyedoctoratlas.com/florida/sarasota/,https://eyedoctoratlas.com/stats/
+47,Honolulu,HI,Hawaii,58,https://eyedoctoratlas.com/hawaii/honolulu/,https://eyedoctoratlas.com/stats/
+48,Scottsdale,AZ,Arizona,58,https://eyedoctoratlas.com/arizona/scottsdale/,https://eyedoctoratlas.com/stats/
+49,Albuquerque,NM,New Mexico,57,https://eyedoctoratlas.com/new-mexico/albuquerque/,https://eyedoctoratlas.com/stats/
+50,Birmingham,AL,Alabama,56,https://eyedoctoratlas.com/alabama/birmingham/,https://eyedoctoratlas.com/stats/
+51,Baltimore,MD,Maryland,53,https://eyedoctoratlas.com/maryland/baltimore/,https://eyedoctoratlas.com/stats/
+52,Knoxville,TN,Tennessee,53,https://eyedoctoratlas.com/tennessee/knoxville/,https://eyedoctoratlas.com/stats/
+53,Grand Rapids,MI,Michigan,52,https://eyedoctoratlas.com/michigan/grand-rapids/,https://eyedoctoratlas.com/stats/
+54,Mesa,AZ,Arizona,52,https://eyedoctoratlas.com/arizona/mesa/,https://eyedoctoratlas.com/stats/
+55,Washington,DC,District of Columbia,52,https://eyedoctoratlas.com/district-of-columbia/washington/,https://eyedoctoratlas.com/stats/
+56,Fort Myers,FL,Florida,51,https://eyedoctoratlas.com/florida/fort-myers/,https://eyedoctoratlas.com/stats/
+57,Lincoln,NE,Nebraska,51,https://eyedoctoratlas.com/nebraska/lincoln/,https://eyedoctoratlas.com/stats/
+58,Naples,FL,Florida,51,https://eyedoctoratlas.com/florida/naples/,https://eyedoctoratlas.com/stats/
+59,Torrance,CA,California,51,https://eyedoctoratlas.com/california/torrance/,https://eyedoctoratlas.com/stats/
+60,Boston,MA,Massachusetts,50,https://eyedoctoratlas.com/massachusetts/boston/,https://eyedoctoratlas.com/stats/
+61,Columbia,SC,South Carolina,50,https://eyedoctoratlas.com/south-carolina/columbia/,https://eyedoctoratlas.com/stats/
+62,Kansas City,MO,Missouri,50,https://eyedoctoratlas.com/missouri/kansas-city/,https://eyedoctoratlas.com/stats/
+63,Fort Wayne,IN,Indiana,49,https://eyedoctoratlas.com/indiana/fort-wayne/,https://eyedoctoratlas.com/stats/
+64,Bellevue,WA,Washington,47,https://eyedoctoratlas.com/washington/bellevue/,https://eyedoctoratlas.com/stats/
+65,Bakersfield,CA,California,46,https://eyedoctoratlas.com/california/bakersfield/,https://eyedoctoratlas.com/stats/
+66,Beverly Hills,CA,California,46,https://eyedoctoratlas.com/california/beverly-hills/,https://eyedoctoratlas.com/stats/
+67,Irvine,CA,California,46,https://eyedoctoratlas.com/california/irvine/,https://eyedoctoratlas.com/stats/
+68,Santa Ana,CA,California,45,https://eyedoctoratlas.com/california/santa-ana/,https://eyedoctoratlas.com/stats/
+69,Arlington,TX,Texas,44,https://eyedoctoratlas.com/texas/arlington/,https://eyedoctoratlas.com/stats/
+70,Overland Park,KS,Kansas,44,https://eyedoctoratlas.com/kansas/overland-park/,https://eyedoctoratlas.com/stats/
+71,Saint Louis,MO,Missouri,44,https://eyedoctoratlas.com/missouri/saint-louis/,https://eyedoctoratlas.com/stats/
+72,Greensboro,NC,North Carolina,43,https://eyedoctoratlas.com/north-carolina/greensboro/,https://eyedoctoratlas.com/stats/
+73,Richmond,VA,Virginia,43,https://eyedoctoratlas.com/virginia/richmond/,https://eyedoctoratlas.com/stats/
+74,Sugar Land,TX,Texas,43,https://eyedoctoratlas.com/texas/sugar-land/,https://eyedoctoratlas.com/stats/
+75,Chattanooga,TN,Tennessee,42,https://eyedoctoratlas.com/tennessee/chattanooga/,https://eyedoctoratlas.com/stats/
+76,Henderson,NV,Nevada,42,https://eyedoctoratlas.com/nevada/henderson/,https://eyedoctoratlas.com/stats/
+77,Charleston,SC,South Carolina,41,https://eyedoctoratlas.com/south-carolina/charleston/,https://eyedoctoratlas.com/stats/
+78,Reno,NV,Nevada,41,https://eyedoctoratlas.com/nevada/reno/,https://eyedoctoratlas.com/stats/
+79,Staten Island,NY,New York,41,https://eyedoctoratlas.com/new-york/staten-island/,https://eyedoctoratlas.com/stats/
+80,Wilmington,NC,North Carolina,41,https://eyedoctoratlas.com/north-carolina/wilmington/,https://eyedoctoratlas.com/stats/
+81,Frisco,TX,Texas,40,https://eyedoctoratlas.com/texas/frisco/,https://eyedoctoratlas.com/stats/
+82,Riverside,CA,California,40,https://eyedoctoratlas.com/california/riverside/,https://eyedoctoratlas.com/stats/
+83,Fairfax,VA,Virginia,39,https://eyedoctoratlas.com/virginia/fairfax/,https://eyedoctoratlas.com/stats/
+84,Glendale,CA,California,39,https://eyedoctoratlas.com/california/glendale/,https://eyedoctoratlas.com/stats/
+85,Lexington,KY,Kentucky,39,https://eyedoctoratlas.com/kentucky/lexington/,https://eyedoctoratlas.com/stats/
+86,Marietta,GA,Georgia,39,https://eyedoctoratlas.com/georgia/marietta/,https://eyedoctoratlas.com/stats/
+87,Minneapolis,MN,Minnesota,39,https://eyedoctoratlas.com/minnesota/minneapolis/,https://eyedoctoratlas.com/stats/
+88,Rochester,NY,New York,39,https://eyedoctoratlas.com/new-york/rochester/,https://eyedoctoratlas.com/stats/
+89,Spring,TX,Texas,39,https://eyedoctoratlas.com/texas/spring/,https://eyedoctoratlas.com/stats/
+90,Winston-Salem,NC,North Carolina,39,https://eyedoctoratlas.com/north-carolina/winston-salem/,https://eyedoctoratlas.com/stats/
+91,Boca Raton,FL,Florida,38,https://eyedoctoratlas.com/florida/boca-raton/,https://eyedoctoratlas.com/stats/
+92,Chandler,AZ,Arizona,38,https://eyedoctoratlas.com/arizona/chandler/,https://eyedoctoratlas.com/stats/
+93,Hialeah,FL,Florida,38,https://eyedoctoratlas.com/florida/hialeah/,https://eyedoctoratlas.com/stats/
+94,Pensacola,FL,Florida,38,https://eyedoctoratlas.com/florida/pensacola/,https://eyedoctoratlas.com/stats/
+95,Frederick,MD,Maryland,37,https://eyedoctoratlas.com/maryland/frederick/,https://eyedoctoratlas.com/stats/
+96,Glendale,AZ,Arizona,37,https://eyedoctoratlas.com/arizona/glendale/,https://eyedoctoratlas.com/stats/
+97,Oakland,CA,California,37,https://eyedoctoratlas.com/california/oakland/,https://eyedoctoratlas.com/stats/
+98,Greenville,SC,South Carolina,36,https://eyedoctoratlas.com/south-carolina/greenville/,https://eyedoctoratlas.com/stats/
+99,McKinney,TX,Texas,36,https://eyedoctoratlas.com/texas/mckinney/,https://eyedoctoratlas.com/stats/
+100,Wilmington,DE,Delaware,36,https://eyedoctoratlas.com/delaware/wilmington/,https://eyedoctoratlas.com/stats/
+101,Arlington,VA,Virginia,35,https://eyedoctoratlas.com/virginia/arlington/,https://eyedoctoratlas.com/stats/
+102,Boise,ID,Idaho,35,https://eyedoctoratlas.com/idaho/boise/,https://eyedoctoratlas.com/stats/
+103,Buffalo,NY,New York,35,https://eyedoctoratlas.com/new-york/buffalo/,https://eyedoctoratlas.com/stats/
+104,Durham,NC,North Carolina,35,https://eyedoctoratlas.com/north-carolina/durham/,https://eyedoctoratlas.com/stats/
+105,Gilbert,AZ,Arizona,35,https://eyedoctoratlas.com/arizona/gilbert/,https://eyedoctoratlas.com/stats/
+106,Little Rock,AR,Arkansas,35,https://eyedoctoratlas.com/arkansas/little-rock/,https://eyedoctoratlas.com/stats/
+107,Long Beach,CA,California,35,https://eyedoctoratlas.com/california/long-beach/,https://eyedoctoratlas.com/stats/
+108,St Petersburg,FL,Florida,35,https://eyedoctoratlas.com/florida/st-petersburg/,https://eyedoctoratlas.com/stats/
+109,Alexandria,VA,Virginia,34,https://eyedoctoratlas.com/virginia/alexandria/,https://eyedoctoratlas.com/stats/
+110,Asheville,NC,North Carolina,34,https://eyedoctoratlas.com/north-carolina/asheville/,https://eyedoctoratlas.com/stats/
+111,Chesapeake,VA,Virginia,34,https://eyedoctoratlas.com/virginia/chesapeake/,https://eyedoctoratlas.com/stats/
+112,Cypress,TX,Texas,34,https://eyedoctoratlas.com/texas/cypress/,https://eyedoctoratlas.com/stats/
+113,Dayton,OH,Ohio,34,https://eyedoctoratlas.com/ohio/dayton/,https://eyedoctoratlas.com/stats/
+114,Fresno,CA,California,34,https://eyedoctoratlas.com/california/fresno/,https://eyedoctoratlas.com/stats/
+115,Newport Beach,CA,California,34,https://eyedoctoratlas.com/california/newport-beach/,https://eyedoctoratlas.com/stats/
+116,Vancouver,WA,Washington,34,https://eyedoctoratlas.com/washington/vancouver/,https://eyedoctoratlas.com/stats/
+117,Evansville,IN,Indiana,33,https://eyedoctoratlas.com/indiana/evansville/,https://eyedoctoratlas.com/stats/
+118,Fort Lauderdale,FL,Florida,33,https://eyedoctoratlas.com/florida/fort-lauderdale/,https://eyedoctoratlas.com/stats/
+119,Fredericksburg,VA,Virginia,33,https://eyedoctoratlas.com/virginia/fredericksburg/,https://eyedoctoratlas.com/stats/
+120,Kissimmee,FL,Florida,33,https://eyedoctoratlas.com/florida/kissimmee/,https://eyedoctoratlas.com/stats/
+121,Pasadena,CA,California,33,https://eyedoctoratlas.com/california/pasadena/,https://eyedoctoratlas.com/stats/
+122,Spokane,WA,Washington,33,https://eyedoctoratlas.com/washington/spokane/,https://eyedoctoratlas.com/stats/
+123,Topeka,KS,Kansas,33,https://eyedoctoratlas.com/kansas/topeka/,https://eyedoctoratlas.com/stats/
+124,Aurora,CO,Colorado,32,https://eyedoctoratlas.com/colorado/aurora/,https://eyedoctoratlas.com/stats/
+125,Cary,NC,North Carolina,32,https://eyedoctoratlas.com/north-carolina/cary/,https://eyedoctoratlas.com/stats/
+126,Corpus Christi,TX,Texas,32,https://eyedoctoratlas.com/texas/corpus-christi/,https://eyedoctoratlas.com/stats/
+127,Gainesville,FL,Florida,32,https://eyedoctoratlas.com/florida/gainesville/,https://eyedoctoratlas.com/stats/
+128,McAllen,TX,Texas,32,https://eyedoctoratlas.com/texas/mcallen/,https://eyedoctoratlas.com/stats/
+129,Melbourne,FL,Florida,32,https://eyedoctoratlas.com/florida/melbourne/,https://eyedoctoratlas.com/stats/
+130,Pearland,TX,Texas,32,https://eyedoctoratlas.com/texas/pearland/,https://eyedoctoratlas.com/stats/
+131,Salt Lake City,UT,Utah,32,https://eyedoctoratlas.com/utah/salt-lake-city/,https://eyedoctoratlas.com/stats/
+132,Santa Monica,CA,California,32,https://eyedoctoratlas.com/california/santa-monica/,https://eyedoctoratlas.com/stats/
+133,West Palm Beach,FL,Florida,32,https://eyedoctoratlas.com/florida/west-palm-beach/,https://eyedoctoratlas.com/stats/
+134,Baton Rouge,LA,Louisiana,31,https://eyedoctoratlas.com/louisiana/baton-rouge/,https://eyedoctoratlas.com/stats/
+135,Cleveland,OH,Ohio,31,https://eyedoctoratlas.com/ohio/cleveland/,https://eyedoctoratlas.com/stats/
+136,Falls Church,VA,Virginia,31,https://eyedoctoratlas.com/virginia/falls-church/,https://eyedoctoratlas.com/stats/
+137,Lafayette,LA,Louisiana,31,https://eyedoctoratlas.com/louisiana/lafayette/,https://eyedoctoratlas.com/stats/
+138,Lakeland,FL,Florida,31,https://eyedoctoratlas.com/florida/lakeland/,https://eyedoctoratlas.com/stats/
+139,Orange,CA,California,31,https://eyedoctoratlas.com/california/orange/,https://eyedoctoratlas.com/stats/
+140,Pembroke Pines,FL,Florida,31,https://eyedoctoratlas.com/florida/pembroke-pines/,https://eyedoctoratlas.com/stats/
+141,Sioux Falls,SD,South Dakota,31,https://eyedoctoratlas.com/south-dakota/sioux-falls/,https://eyedoctoratlas.com/stats/
+142,Clearwater,FL,Florida,30,https://eyedoctoratlas.com/florida/clearwater/,https://eyedoctoratlas.com/stats/
+143,Flushing,NY,New York,30,https://eyedoctoratlas.com/new-york/flushing/,https://eyedoctoratlas.com/stats/
+144,Metairie,LA,Louisiana,30,https://eyedoctoratlas.com/louisiana/metairie/,https://eyedoctoratlas.com/stats/
+145,New Braunfels,TX,Texas,30,https://eyedoctoratlas.com/texas/new-braunfels/,https://eyedoctoratlas.com/stats/
+146,Huntington Beach,CA,California,29,https://eyedoctoratlas.com/california/huntington-beach/,https://eyedoctoratlas.com/stats/
+147,Huntsville,AL,Alabama,29,https://eyedoctoratlas.com/alabama/huntsville/,https://eyedoctoratlas.com/stats/
+148,Littleton,CO,Colorado,29,https://eyedoctoratlas.com/colorado/littleton/,https://eyedoctoratlas.com/stats/
+149,Naperville,IL,Illinois,29,https://eyedoctoratlas.com/illinois/naperville/,https://eyedoctoratlas.com/stats/
+150,Round Rock,TX,Texas,29,https://eyedoctoratlas.com/texas/round-rock/,https://eyedoctoratlas.com/stats/
+151,Savannah,GA,Georgia,29,https://eyedoctoratlas.com/georgia/savannah/,https://eyedoctoratlas.com/stats/
+152,Anaheim,CA,California,28,https://eyedoctoratlas.com/california/anaheim/,https://eyedoctoratlas.com/stats/
+153,Bradenton,FL,Florida,28,https://eyedoctoratlas.com/florida/bradenton/,https://eyedoctoratlas.com/stats/
+154,Coral Springs,FL,Florida,28,https://eyedoctoratlas.com/florida/coral-springs/,https://eyedoctoratlas.com/stats/
+155,Edmond,OK,Oklahoma,28,https://eyedoctoratlas.com/oklahoma/edmond/,https://eyedoctoratlas.com/stats/
+156,Fremont,CA,California,28,https://eyedoctoratlas.com/california/fremont/,https://eyedoctoratlas.com/stats/
+157,Irving,TX,Texas,28,https://eyedoctoratlas.com/texas/irving/,https://eyedoctoratlas.com/stats/
+158,Lakewood,CO,Colorado,28,https://eyedoctoratlas.com/colorado/lakewood/,https://eyedoctoratlas.com/stats/
+159,Lancaster,PA,Pennsylvania,28,https://eyedoctoratlas.com/pennsylvania/lancaster/,https://eyedoctoratlas.com/stats/
+160,Madison,WI,Wisconsin,28,https://eyedoctoratlas.com/wisconsin/madison/,https://eyedoctoratlas.com/stats/
+161,Milwaukee,WI,Wisconsin,28,https://eyedoctoratlas.com/wisconsin/milwaukee/,https://eyedoctoratlas.com/stats/
+162,New Orleans,LA,Louisiana,28,https://eyedoctoratlas.com/louisiana/new-orleans/,https://eyedoctoratlas.com/stats/
+163,Sunrise,FL,Florida,28,https://eyedoctoratlas.com/florida/sunrise/,https://eyedoctoratlas.com/stats/
+164,Anchorage,AK,Alaska,27,https://eyedoctoratlas.com/alaska/anchorage/,https://eyedoctoratlas.com/stats/
+165,Carmel,IN,Indiana,27,https://eyedoctoratlas.com/indiana/carmel/,https://eyedoctoratlas.com/stats/
+166,Fort Collins,CO,Colorado,27,https://eyedoctoratlas.com/colorado/fort-collins/,https://eyedoctoratlas.com/stats/
+167,Lubbock,TX,Texas,27,https://eyedoctoratlas.com/texas/lubbock/,https://eyedoctoratlas.com/stats/
+168,Roseville,CA,California,27,https://eyedoctoratlas.com/california/roseville/,https://eyedoctoratlas.com/stats/
+169,Santa Barbara,CA,California,27,https://eyedoctoratlas.com/california/santa-barbara/,https://eyedoctoratlas.com/stats/
+170,Tacoma,WA,Washington,27,https://eyedoctoratlas.com/washington/tacoma/,https://eyedoctoratlas.com/stats/
+171,Amarillo,TX,Texas,26,https://eyedoctoratlas.com/texas/amarillo/,https://eyedoctoratlas.com/stats/
+172,Ann Arbor,MI,Michigan,26,https://eyedoctoratlas.com/michigan/ann-arbor/,https://eyedoctoratlas.com/stats/
+173,Boynton Beach,FL,Florida,26,https://eyedoctoratlas.com/florida/boynton-beach/,https://eyedoctoratlas.com/stats/
+174,Mobile,AL,Alabama,26,https://eyedoctoratlas.com/alabama/mobile/,https://eyedoctoratlas.com/stats/
+175,Roanoke,VA,Virginia,26,https://eyedoctoratlas.com/virginia/roanoke/,https://eyedoctoratlas.com/stats/
+176,Silver Spring,MD,Maryland,26,https://eyedoctoratlas.com/maryland/silver-spring/,https://eyedoctoratlas.com/stats/
+177,Stockton,CA,California,26,https://eyedoctoratlas.com/california/stockton/,https://eyedoctoratlas.com/stats/
+178,Tyler,TX,Texas,26,https://eyedoctoratlas.com/texas/tyler/,https://eyedoctoratlas.com/stats/
+179,Eugene,OR,Oregon,25,https://eyedoctoratlas.com/oregon/eugene/,https://eyedoctoratlas.com/stats/
+180,Fargo,ND,North Dakota,25,https://eyedoctoratlas.com/north-dakota/fargo/,https://eyedoctoratlas.com/stats/
+181,Franklin,TN,Tennessee,25,https://eyedoctoratlas.com/tennessee/franklin/,https://eyedoctoratlas.com/stats/
+182,Garden Grove,CA,California,25,https://eyedoctoratlas.com/california/garden-grove/,https://eyedoctoratlas.com/stats/
+183,Garland,TX,Texas,25,https://eyedoctoratlas.com/texas/garland/,https://eyedoctoratlas.com/stats/
+184,Humble,TX,Texas,25,https://eyedoctoratlas.com/texas/humble/,https://eyedoctoratlas.com/stats/
+185,Myrtle Beach,SC,South Carolina,25,https://eyedoctoratlas.com/south-carolina/myrtle-beach/,https://eyedoctoratlas.com/stats/
+186,Rockford,IL,Illinois,25,https://eyedoctoratlas.com/illinois/rockford/,https://eyedoctoratlas.com/stats/
+187,Akron,OH,Ohio,24,https://eyedoctoratlas.com/ohio/akron/,https://eyedoctoratlas.com/stats/
+188,Alpharetta,GA,Georgia,24,https://eyedoctoratlas.com/georgia/alpharetta/,https://eyedoctoratlas.com/stats/
+189,Annapolis,MD,Maryland,24,https://eyedoctoratlas.com/maryland/annapolis/,https://eyedoctoratlas.com/stats/
+190,Columbus,GA,Georgia,24,https://eyedoctoratlas.com/georgia/columbus/,https://eyedoctoratlas.com/stats/
+191,Erie,PA,Pennsylvania,24,https://eyedoctoratlas.com/pennsylvania/erie/,https://eyedoctoratlas.com/stats/
+192,Fayetteville,NC,North Carolina,24,https://eyedoctoratlas.com/north-carolina/fayetteville/,https://eyedoctoratlas.com/stats/
+193,Hollywood,FL,Florida,24,https://eyedoctoratlas.com/florida/hollywood/,https://eyedoctoratlas.com/stats/
+194,Manassas,VA,Virginia,24,https://eyedoctoratlas.com/virginia/manassas/,https://eyedoctoratlas.com/stats/
+195,Pasadena,TX,Texas,24,https://eyedoctoratlas.com/texas/pasadena/,https://eyedoctoratlas.com/stats/
+196,Peoria,AZ,Arizona,24,https://eyedoctoratlas.com/arizona/peoria/,https://eyedoctoratlas.com/stats/
+197,Peoria,IL,Illinois,24,https://eyedoctoratlas.com/illinois/peoria/,https://eyedoctoratlas.com/stats/
+198,Rockville,MD,Maryland,24,https://eyedoctoratlas.com/maryland/rockville/,https://eyedoctoratlas.com/stats/
+199,Tallahassee,FL,Florida,24,https://eyedoctoratlas.com/florida/tallahassee/,https://eyedoctoratlas.com/stats/
+200,The Woodlands,TX,Texas,24,https://eyedoctoratlas.com/texas/the-woodlands/,https://eyedoctoratlas.com/stats/
+201,Toledo,OH,Ohio,24,https://eyedoctoratlas.com/ohio/toledo/,https://eyedoctoratlas.com/stats/
+202,Waco,TX,Texas,24,https://eyedoctoratlas.com/texas/waco/,https://eyedoctoratlas.com/stats/
+203,Walnut Creek,CA,California,24,https://eyedoctoratlas.com/california/walnut-creek/,https://eyedoctoratlas.com/stats/
+204,Westminster,CA,California,24,https://eyedoctoratlas.com/california/westminster/,https://eyedoctoratlas.com/stats/
+205,Whittier,CA,California,24,https://eyedoctoratlas.com/california/whittier/,https://eyedoctoratlas.com/stats/
+206,Allen,TX,Texas,23,https://eyedoctoratlas.com/texas/allen/,https://eyedoctoratlas.com/stats/
+207,Brownsville,TX,Texas,23,https://eyedoctoratlas.com/texas/brownsville/,https://eyedoctoratlas.com/stats/
+208,Cedar Park,TX,Texas,23,https://eyedoctoratlas.com/texas/cedar-park/,https://eyedoctoratlas.com/stats/
+209,Chino,CA,California,23,https://eyedoctoratlas.com/california/chino/,https://eyedoctoratlas.com/stats/
+210,Harrisburg,PA,Pennsylvania,23,https://eyedoctoratlas.com/pennsylvania/harrisburg/,https://eyedoctoratlas.com/stats/
+211,Kirkland,WA,Washington,23,https://eyedoctoratlas.com/washington/kirkland/,https://eyedoctoratlas.com/stats/
+212,Murfreesboro,TN,Tennessee,23,https://eyedoctoratlas.com/tennessee/murfreesboro/,https://eyedoctoratlas.com/stats/
+213,Norfolk,VA,Virginia,23,https://eyedoctoratlas.com/virginia/norfolk/,https://eyedoctoratlas.com/stats/
+214,Richmond,TX,Texas,23,https://eyedoctoratlas.com/texas/richmond/,https://eyedoctoratlas.com/stats/
+215,Abilene,TX,Texas,22,https://eyedoctoratlas.com/texas/abilene/,https://eyedoctoratlas.com/stats/
+216,Amherst,NY,New York,22,https://eyedoctoratlas.com/new-york/amherst/,https://eyedoctoratlas.com/stats/
+217,Beaverton,OR,Oregon,22,https://eyedoctoratlas.com/oregon/beaverton/,https://eyedoctoratlas.com/stats/
+218,Columbia,MD,Maryland,22,https://eyedoctoratlas.com/maryland/columbia/,https://eyedoctoratlas.com/stats/
+219,Delray Beach,FL,Florida,22,https://eyedoctoratlas.com/florida/delray-beach/,https://eyedoctoratlas.com/stats/
+220,Georgetown,TX,Texas,22,https://eyedoctoratlas.com/texas/georgetown/,https://eyedoctoratlas.com/stats/
+221,Mt Pleasant,SC,South Carolina,22,https://eyedoctoratlas.com/south-carolina/mt-pleasant/,https://eyedoctoratlas.com/stats/
+222,West Des Moines,IA,Iowa,22,https://eyedoctoratlas.com/iowa/west-des-moines/,https://eyedoctoratlas.com/stats/
+223,Yonkers,NY,New York,22,https://eyedoctoratlas.com/new-york/yonkers/,https://eyedoctoratlas.com/stats/
+224,Albany,NY,New York,21,https://eyedoctoratlas.com/new-york/albany/,https://eyedoctoratlas.com/stats/
+225,Allentown,PA,Pennsylvania,21,https://eyedoctoratlas.com/pennsylvania/allentown/,https://eyedoctoratlas.com/stats/
+226,Arcadia,CA,California,21,https://eyedoctoratlas.com/california/arcadia/,https://eyedoctoratlas.com/stats/
+227,Aurora,IL,Illinois,21,https://eyedoctoratlas.com/illinois/aurora/,https://eyedoctoratlas.com/stats/
+228,Concord,CA,California,21,https://eyedoctoratlas.com/california/concord/,https://eyedoctoratlas.com/stats/
+229,Duluth,GA,Georgia,21,https://eyedoctoratlas.com/georgia/duluth/,https://eyedoctoratlas.com/stats/
+230,Encino,CA,California,21,https://eyedoctoratlas.com/california/encino/,https://eyedoctoratlas.com/stats/
+231,Fayetteville,AR,Arkansas,21,https://eyedoctoratlas.com/arkansas/fayetteville/,https://eyedoctoratlas.com/stats/
+232,Idaho Falls,ID,Idaho,21,https://eyedoctoratlas.com/idaho/idaho-falls/,https://eyedoctoratlas.com/stats/
+233,North Charleston,SC,South Carolina,21,https://eyedoctoratlas.com/south-carolina/north-charleston/,https://eyedoctoratlas.com/stats/
+234,Ocala,FL,Florida,21,https://eyedoctoratlas.com/florida/ocala/,https://eyedoctoratlas.com/stats/
+235,Port St Lucie,FL,Florida,21,https://eyedoctoratlas.com/florida/port-st-lucie/,https://eyedoctoratlas.com/stats/
+236,Rancho Cucamonga,CA,California,21,https://eyedoctoratlas.com/california/rancho-cucamonga/,https://eyedoctoratlas.com/stats/
+237,Springfield,MO,Missouri,21,https://eyedoctoratlas.com/missouri/springfield/,https://eyedoctoratlas.com/stats/
+238,Syracuse,NY,New York,21,https://eyedoctoratlas.com/new-york/syracuse/,https://eyedoctoratlas.com/stats/
+239,Venice,FL,Florida,21,https://eyedoctoratlas.com/florida/venice/,https://eyedoctoratlas.com/stats/
+240,Worcester,MA,Massachusetts,21,https://eyedoctoratlas.com/massachusetts/worcester/,https://eyedoctoratlas.com/stats/
+241,Bellingham,WA,Washington,20,https://eyedoctoratlas.com/washington/bellingham/,https://eyedoctoratlas.com/stats/
+242,Berkeley,CA,California,20,https://eyedoctoratlas.com/california/berkeley/,https://eyedoctoratlas.com/stats/
+243,Bethesda,MD,Maryland,20,https://eyedoctoratlas.com/maryland/bethesda/,https://eyedoctoratlas.com/stats/
+244,Brandon,FL,Florida,20,https://eyedoctoratlas.com/florida/brandon/,https://eyedoctoratlas.com/stats/
+245,Charleston,WV,West Virginia,20,https://eyedoctoratlas.com/west-virginia/charleston/,https://eyedoctoratlas.com/stats/
+246,Corona,CA,California,20,https://eyedoctoratlas.com/california/corona/,https://eyedoctoratlas.com/stats/
+247,Cumming,GA,Georgia,20,https://eyedoctoratlas.com/georgia/cumming/,https://eyedoctoratlas.com/stats/
+248,Dearborn,MI,Michigan,20,https://eyedoctoratlas.com/michigan/dearborn/,https://eyedoctoratlas.com/stats/
+249,Downey,CA,California,20,https://eyedoctoratlas.com/california/downey/,https://eyedoctoratlas.com/stats/
+250,Elk Grove,CA,California,20,https://eyedoctoratlas.com/california/elk-grove/,https://eyedoctoratlas.com/stats/
