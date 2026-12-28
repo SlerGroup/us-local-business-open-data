@@ -7,6 +7,19 @@ Publicly available state-level (per 100k residents, US Census 2024 population) a
 - **Coverage:** All 50 US states + DC, updated December 2026
 - **Interactive web catalog:** https://slergroup.github.io/us-local-business-open-data/
 
+## Featured 2026 US Home, Emergency & Local Services Benchmarks
+
+High-demand US service directories with state-by-state density data (per 100k residents) and updated 2026 cost & consumer guides:
+
+| Service Category | Open Dataset | State-by-State Stats | 2026 Cost & Consumer Guides |
+|---|---|---|---|
+| **Dental Clinics** (`dentist`) | [us-states.csv](datasets/dentist/us-states.csv) | [dentistsatlas.com/stats/](https://dentistsatlas.com/stats/) | [Emergency Dentist Cost Without Insurance (2026)](https://dentistsatlas.com/guides/emergency-dentist-without-insurance-cost-2026/) · [Root Canal & Crown Cost](https://dentistsatlas.com/guides/root-canal-and-dental-crown-cost-by-state-2026/) |
+| **Plumbing Companies** (`plumber`) | [us-states.csv](datasets/plumber/us-states.csv) | [plumbingatlas.com/stats/](https://plumbingatlas.com/stats/) | [Emergency Plumber After-Hours Rates (2026)](https://plumbingatlas.com/guides/emergency-plumber-cost-after-hours-2026/) · [Water Heater Replacement Cost](https://plumbingatlas.com/guides/water-heater-replacement-cost-by-type-2026/) |
+| **24-Hour Locksmiths** (`locksmith`) | [us-states.csv](datasets/locksmith/us-states.csv) | [locksmithatlas.com/stats/](https://locksmithatlas.com/stats/) | [Car Key Replacement Cost (2026)](https://locksmithatlas.com/guides/car-key-replacement-cost-by-key-type-2026/) · [24-Hour Lockout Rates](https://locksmithatlas.com/guides/emergency-house-lockout-cost-24-hour-2026/) |
+| **Licensed Electricians** (`electrician`) | [us-states.csv](datasets/electrician/us-states.csv) | [electricianatlas.com/stats/](https://electricianatlas.com/stats/) | [Emergency Electrician Hourly Rate (2026)](https://electricianatlas.com/guides/emergency-electrician-hourly-rate-2026/) · [200-Amp Panel Upgrade Cost](https://electricianatlas.com/guides/200-amp-electrical-panel-upgrade-cost-2026/) |
+| **Hotels & Motels** (`hotel`) | [us-states.csv](datasets/hotel/us-states.csv) | [hotelmotelatlas.com/stats/](https://hotelmotelatlas.com/stats/) | [US Hotel & Motel Directory Guides](https://hotelmotelatlas.com/guides/) |
+| **Appliance Stores & Parts** (`appliance`) | [us-states.csv](datasets/appliance/us-states.csv) | [appliancestoreatlas.com/stats/](https://appliancestoreatlas.com/stats/) | [US Appliance Buying & Parts Guides](https://appliancestoreatlas.com/guides/) |
+
 ## Datasets Catalog (124 Categories)
 
 | Category | Total US Locations | States CSV | Top Cities CSV | Live Interactive Stats & Source |
